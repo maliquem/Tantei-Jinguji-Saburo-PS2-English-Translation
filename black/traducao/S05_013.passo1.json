@@ -1,0 +1,50 @@
+{
+ "summary": "Second-floor hallway: quiet and empty. Same no-smoking beats as the lobby, with smoking lines tied to whether he has already gathered information. Menus: nurses' station, lounge, save prompt. Targets: surroundings, floor, hallway; the elevator is farther on and the police are above, so he cannot go up.",
+ "tone_profile": "Silent, polished corridor; Jinguji's dry practicality.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "no smoking, planning next steps",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0052",
+   "mood": "menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0063",
+   "mood": "calm, spotless hallway",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The lounge (meeting place with Hazuki) is on this floor; the nurses' station is the other choice.",
+  "Police are on a floor above, so Jinguji cannot go up.",
+  "Rooms and examination rooms line the hallway."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo in the original: しょうがいだろう = しょうがないだろう ('no point staying')."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Up' = the upper floors beyond the elevator."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,260 @@
+{
+ "summary": "Jinguji outside his office door, about to leave for Director Ninomiya's house in Meidaimae. Mostly stock lines reused across the game: smoking asides (empty pack, buying one, lighting up), item and menu texts, where-to-go prompts, hesitation about visiting the bar, the save prompt, and idle remarks about the surroundings.",
+ "tone_profile": "Dry first-person noir: short sentences, self-mocking about smoking, tired but not gloomy. Menu and item texts are plain and neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "wry, restless",
+   "pacing_hint": "one thought per box, very short"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0047",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one line each"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0067",
+   "mood": "reluctant, arguing with himself",
+   "pacing_hint": "quick back-and-forth, self-questions then self-answers"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0083",
+   "mood": "wry, observant",
+   "pacing_hint": "two or three short boxes per target"
+  }
+ ],
+ "invariants": [
+  "0001-0011: before the meeting he does not know what Ninomiya wants; he only guesses it is not good news for the director.",
+  "Ninomiya General Hospital is in Meidaimae, Setagaya Ward; the director's home is right behind it (0002, 0050).",
+  "Hazuki's running away must stay secret: nobody around her (classmates) may find out, so he cannot just contact the people in her address book (0043).",
+  "Hazuki's notebook: the schedule page notes visits to Manga Castle and Karako; the address page holds only school classmates (0041, 0043).",
+  "The visitor pass lets him come and go freely at Ninomiya General Hospital (0047).",
+  "The office is on the 6th floor in the Kabukicho area; they moved in a few months ago (0069, 0075, 0077).",
+  "This block is reused at several story stages: menu and item texts must not say 'now', 'already' or 'yet'.",
+  "Stock phrases stay identical wherever they recur: 0004 pack empty, 0006 I lit a cigarette, 0024 Not right now.",
+  "Button words (Look / Don't Look, Call / Don't Call, Go / Don't Go, Go In, Go Elsewhere, Cancel, Yes / No) are locked glossary terms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the surroundings in front of the office, not Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "familiar, slightly weary: nothing has changed out there"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is heading to Ninomiya's home but does not yet know why"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Director Ninomiya's business with him",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "curiosity mixed with unease; he knows nothing yet"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "the director",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探偵の俺に用って事は = if he wants a detective like me",
+   "subtext": "the 'not a good story' is bad news FOR THE DIRECTOR (院長にとって), not for Jinguji; keep the same reading in S01_001 0066"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず..行こう = 'one more, then I go'; a resolution, not an invitation",
+   "subtext": "avoid 'For now' and 'Let's go'"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is scolding himself for breaking his own one-cigarette limit"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration as a self-question",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "followed by the Look / Don't Look buttons; same pattern at 0027 and 0039"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "mock-formal",
+   "register_shift": null,
+   "idiom_or_pun": "我が = 'our/my own', pompous on purpose",
+   "subtext": "wry pride in a plain business card"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Hazuki (hidden: 'be found')",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "restrained worry about the girl; no jokes"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Hazuki used the notebook (passive in Japanese)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ようだ is plain inference here, not a vice to copy every time",
+   "subtext": "『』 mark shop names: Manga Castle, Karako"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "nobody must find out Hazuki ran away (agent hidden)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reason he cannot contact the classmates; keep 'ran away', not 'missing'"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "decisive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Right, off I go', not 'Let's go'"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a pretext in his own head for going back inside the building"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なんて = dismissive 'of all things'",
+   "subtext": "rhetorical self-rebuke: no time for a bar"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない = reluctant giving in; NOT 'It can't be helped'",
+   "subtext": "'Oh, all right…' he drops in only briefly (顔を出す = show his face)"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he answers his own doubt and agrees with it"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "daytime and on the job make the visit awkward; Kasumi's bar doubles as an information source"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself ('you', self-address)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "迷惑 = a bother to the bar and its owner, unnamed"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "the game",
+   "addressee": "the player",
+   "register_level": "system prompt, not narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "says 'investigation' (調査), not the usual save wording of the series; pass 2 decides"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "the office moved, not Jinguji's city",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "越して来て = since the office moved here",
+   "subtext": "he compares this view with the old office, 0070"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "this town (Shinjuku / Kabukicho)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "resigned about the clutter that follows him"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "the 6th floor office",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'inconvenient for getting around' kept vague: stairs or lift not stated"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "the crowd of mixed-use buildings",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雑居ビル = multi-tenant buildings",
+   "subtext": "the clutter proves all kinds of people gather here"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そこ = that very ordinariness",
+   "subtext": "he likes the dull sameness"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

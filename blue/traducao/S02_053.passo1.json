@@ -1,0 +1,227 @@
+{
+ "summary": "Alta area again, with Officer Karasuhama on duty (first meeting this day: 'a familiar face'; later 'we meet often'). Jinguji can hand him items: business card, Django matchbook, canned coffee, Lifeboat card, the Twilight Sensation CD, cord, a 100-yen lighter and a ring, each getting a comic reaction. Also destination menu (Yasukuni Street), scenery, and a target-menu on Karasuhama (about himself; about Momoi: Momoi tried to bribe him).",
+ "tone_profile": "Karasuhama: pompous, parade-ground earnestness with a comic streak ('ですぞ', 'ですな', '本官' = this officer). Jinguji: weary, deadpan, patient. Narration dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "friendly, comic",
+   "pacing_hint": "short introduction of Karasuhama"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0131",
+   "mood": "reflective",
+   "pacing_hint": "cigarette and job-reflection copies; ready boxes"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0183",
+   "mood": "comic, deadpan",
+   "pacing_hint": "item-by-item reactions with Karasuhama's lectures"
+  },
+  {
+   "start_line_id": "0184",
+   "end_line_id": "0229",
+   "mood": "neutral",
+   "pacing_hint": "menus, farewell, scenery"
+  },
+  {
+   "start_line_id": "0230",
+   "end_line_id": "0262",
+   "mood": "comic, then firm",
+   "pacing_hint": "talk with Karasuhama; Momoi's bribe story"
+  }
+ ],
+ "invariants": [
+  "Karasuhama calls Jinguji 'Mr. Jinguji'; Jinguji calls him Karasuhama or Officer Karasuhama; he is a patrol officer (巡査) from the police box in front of Alta, full name Kouichirou Karasuhama (晃一郎).",
+  "0003 gives the reading of the name in furigana: keep the introduction (the name and that he is the beat officer nearby).",
+  "Cord and 100-yen lighter were found in Central Park; the lighter is lost property (拾得物), and he warns of theft charges. The ring was also found; Karasuhama offers to keep it, Jinguji says he will hand it in himself, and Karasuhama warns him not to pocket it.",
+  "0160-0167: Karasuhama is a big fan of the idol Tomie Matsuguchi (CD 'Twilight Sensation'); Jinguji only happened to buy it, which crushes him.",
+  "Momoi's attempted bribe: 'Please overlook the small stuff with this, sir.' Karasuhama sent the money back at once and scared Momoi with a roar; he now advises being firm (0260-0261).",
+  "Matchbook of Django: Karasuhama panics that a shop in Kabukicho might exist that he doesn't know; Jinguji says it isn't in Kabukicho."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": "これはこれは = 'well, well'",
+   "subtext": "Greeting between acquaintances."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narrator); the officer is Karasuhama",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "烏浜（からすはま）",
+   "subtext": "The parenthetical reading is part of the text: keep the name as given."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": "本官 = 'this officer'",
+   "subtext": "He already has Jinguji's card."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "lecturing",
+   "register_shift": null,
+   "idiom_or_pun": "たるんでる = slack, sloppy",
+   "subtext": "Forgetting what you handed out is a sign of slackness."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "melodramatic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He prides himself on knowing every shop in Kabukicho; the gag is that he thinks he has missed one."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "deadpan",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This shop isn't in Kabukicho.'"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": "粗引きネルドリップ = coarse-ground flannel-drip coffee",
+   "subtext": "A selling point on a new canned coffee."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lifeboat = an organization supporting ex-offenders' return to society; locals from Kabukicho have also gone there."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "excited",
+   "register_shift": "0162-0163 shouted fan declaration",
+   "idiom_or_pun": null,
+   "subtext": "'Twilight Sensation' is a song by Tomie Matsuguchi; the reading of the family name is unfixed (Matsuguchi chosen)."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "lecturing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Don't pick up just anything."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "lecturing",
+   "register_shift": null,
+   "idiom_or_pun": "窃盗罪に問われたケース = cases charged with theft",
+   "subtext": "Even riding a clearly abandoned broken bicycle has been prosecuted."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "tired",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't be so strict about it.'"
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "lecturing",
+   "register_shift": null,
+   "idiom_or_pun": "ネコババ = pocketing found property",
+   "subtext": "A warning, delivered with suspicion."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "silent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He doesn't answer."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": "スリ = pickpockets",
+   "subtext": "A cop's farewell."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji hesitated and didn't leave; Karasuhama asks what's wrong; Jinguji says it's nothing."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "narration (Jinguji)",
+   "addressee": null,
+   "register_level": "factual",
+   "register_shift": null,
+   "idiom_or_pun": "アルタ前派出所 = the police box in front of Alta, at the East Exit",
+   "subtext": "Officer Kouichirou Karasuhama."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": "なぞ = など (archaic)",
+   "subtext": "Advises coat over umbrella."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks about Momoi, a hostess club manager; this is the cop Jinguji deduced would know Momoi (S02_046 0096)."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "indignant",
+   "register_shift": null,
+   "idiom_or_pun": "賄賂を握らせる = slip a bribe into someone's hand",
+   "subtext": "Momoi tried to bribe him; 0256 quotes Momoi in sleazy slang: 'Please overlook the small stuff with this, sir.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

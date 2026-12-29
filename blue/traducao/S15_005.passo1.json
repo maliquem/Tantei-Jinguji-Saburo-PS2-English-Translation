@@ -1,0 +1,79 @@
+{
+ "summary": "Shinjuku Station South Exit, free-roam block (morning, past the rush peak). Arrival (distracted by the MO, or thinking over Gouzou's story), cigarette purchases, copies of S15_000 reactions, map menu (White Road, Aoyama's House, Cancel), Look Around: station, road (Koshu Kaido), lottery booth, surroundings. A lottery booth callback to his million-yen win.",
+ "tone_profile": "Casual urban musings, dry, observant; a little weary pride at knowing the streets by heart.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "preoccupied",
+   "pacing_hint": "arrival; buying a pack"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0145",
+   "mood": "idle",
+   "pacing_hint": "smoking boxes, map menu"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0169",
+   "mood": "observant",
+   "pacing_hint": "targets with 2-3 boxes each; crowds, traffic, booth"
+  }
+ ],
+ "invariants": [
+  "The morning commuter rush has just passed (0147).",
+  "The Koshu Kaido: built as a trade route between Edo and Shinano (the Nagano area); three lanes each way; slow traffic; plates from all over Japan. The century is the 21st (modern day).",
+  "Booth: he won 1,000,000 yen there once (0162 'I'd never dreamed I'd hit a million').",
+  "Menu labels: White Road (ready), 'Aoyama's House' for 青山直輝宅 (the 〈name〉宅 rule), Cancel (ready).",
+  "Horse-racing days make the crowds much worse (0169)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘まわりの景色は、ほとんど目に入っていなかった’ = hardly noticed the scenery",
+   "subtext": "his mind is on the MO disk"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘豪造親分の話の内容を考えながら’ = thinking over what Boss Gouzou had said",
+   "subtext": "Gouzou told him about Imaizumi's abduction by phone; no details here"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "‘青山直輝宅’ = Aoyama's House",
+   "subtext": "label only; 0141 says 高級マンション, 'luxury apartment building'"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘江戸と信州を結ぶ交易路’ = a trade route linking Edo and Shinshu",
+   "subtext": "trivia; Koshu Kaido is the road's name (Kaido)"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘現在行われている改修工事で、この混雑が解消される事を願いたい’ = I hope the current renovation will ease the crowding",
+   "subtext": "refers to station renovation works"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

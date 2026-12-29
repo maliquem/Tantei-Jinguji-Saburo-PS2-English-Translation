@@ -1,0 +1,45 @@
+{
+ "summary": "Jinguji in the study, restless, wondering why he came here while Touko's mail waits: smoking asides, menu texts, and desk descriptions. Same smoking lines as S11_009 and the same room prompts.",
+ "tone_profile": "Edgy, short sentences, absentminded.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "restless",
+   "pacing_hint": "short self-questions"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0065",
+   "mood": "functional",
+   "pacing_hint": "menu text; stock, then wry desk details"
+  }
+ ],
+ "invariants": [
+  "0000: he can't think why he came to the study; this is no time to be here (0065).",
+  "0050: he bought this desk together with the furnishings when they moved in and likes it.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こんなところにいる場合か = 'is this the time to be here?'"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そんな場合じゃない = this is no time for that"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

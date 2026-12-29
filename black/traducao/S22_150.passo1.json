@@ -1,0 +1,38 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Top of the cupboard: ornaments crowded together, tasteless nouveau-riche collecting; later he remembers the earlier intruder put the cupboard key around here. Then a picture frame ending with 'Iwabe-gumi'.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "contemptuous",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The ornaments (vases, plates, ivory) are expensive without any unifying taste.",
+  "He remembers the earlier intruder put the cupboard key somewhere around here but cannot search it from afar.",
+  "The frame is full of small text and ends with 'Iwabe-gumi'; it looks like a lecture or code of conduct."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Iwabe (implied)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小物が急に大金を持つと = a small-time man who suddenly gets big money; 成金 = nouveau riche",
+   "subtext": "contempt for Iwabe's taste"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "訓辞 = a moral lecture or admonition",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

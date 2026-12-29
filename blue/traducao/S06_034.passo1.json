@@ -1,0 +1,50 @@
+{
+ "summary": "Kabukicho at night, neon and crowds (lit up despite the rain or at night). Smoking asides on the neon and sound (copies where possible), memos, menus (only Cancel), targets: surroundings, shops, signboards, Garandou (copies of S06_031).",
+ "tone_profile": "Noir night-city narration in the past tense; neon, noise, yakuza and tourists; dry wonder.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0121",
+   "mood": "lively, wry",
+   "pacing_hint": "arrival; neon-lit smoking asides"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0144",
+   "mood": "neutral",
+   "pacing_hint": "memos and menus"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0171",
+   "mood": "observant",
+   "pacing_hint": "targets: surroundings, shops, signs; Garandou copies"
+  }
+ ],
+ "invariants": [
+  "Night is the city's identity (0082); lights and sound together deny the night (0083); it is no longer 'night' at this brightness (0087).",
+  "Kabukicho is crowded with office workers and tourists at night; businesses never suffer a recession (0150, 0157).",
+  "Shop and Garandou boxes are copies of S06_031."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Duet of light and sound' that denies the night entirely."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thugs and yakuza = a typical Kabukicho sight; it is no longer unique to this town."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

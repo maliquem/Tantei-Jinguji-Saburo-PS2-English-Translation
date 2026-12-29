@@ -1,0 +1,62 @@
+{
+ "summary": "Visiting room of the detention house. Kuki, now in custody, behind the glass, with a guard writing in back. Look boxes and a short talk: Kuki demands results and drives Jinguji off.",
+ "tone_profile": "Tense, sour. Kuki barks insults even as a prisoner; Jinguji is weary and dry. Narration wonders what made Kuki a cop.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0159",
+   "mood": "confined, tense",
+   "pacing_hint": "independent look boxes"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0166",
+   "mood": "hostile",
+   "pacing_hint": "short barked lines"
+  }
+ ],
+ "invariants": [
+  "Kuki is the client now (he wants out); he still insults Jinguji: ダニ = 'parasite', 貴様 = hostile 'you'.",
+  "Jinguji has made no progress yet (0162).",
+  "The door (0152-0153) leads back into the cells; it is waiting to take Kuki back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original says 九鬼の姿がいる (odd grammar); simply 'Kuki was there.'"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Kuki's attitude",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He seems a little tamer than usual, understandably, being locked up."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji (looking at the guard)",
+   "addressee": "Jinguji",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki snaps because Jinguji is staring at the guard instead of reporting: 'Where are you looking?!'"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Kuki (a policeman sitting on the inmate side)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The humiliation of a cop being on the prisoner's side of the glass explains his temper."
+  }
+ ],
+ "model_used": "claude-opus"
+}

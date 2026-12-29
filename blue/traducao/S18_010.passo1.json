@@ -1,0 +1,96 @@
+{
+ "summary": "Inside White Road: the SO-WHAT members welcome Jinguji out of the rain. Targets for each member, the tape deck where he can listen to “Blue Over the Blue”. Kirino longs to hear and play the complete song; Hidari worries about Eddie and wishes Aiko would visit him.",
+ "tone_profile": "Warm, nostalgic; old men's easy talk; Jinguji polite with his elders.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "warm",
+   "pacing_hint": "arrival branches"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0207",
+   "mood": "dry",
+   "pacing_hint": "no smoking in the studio; targets; mostly ready"
+  },
+  {
+   "start_line_id": "0208",
+   "end_line_id": "0229",
+   "mood": "wistful",
+   "pacing_hint": "Kirino and Hidari lines; deck menu"
+  }
+ ],
+ "invariants": [
+  "The song (“Blue Over the Blue”) is still incomplete; they want to hear the whole thing.",
+  "Eddie is still in a coma (Hidari hopes he recovers).",
+  "Aiko has not yet visited Eddie.",
+  "SO-WHAT arranged for Jinguji to listen to the song here any time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "SO-WHAT",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He came in soaked; they greet him warmly."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong-place nag; continues 0001."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Kirino and the band",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あたしら = 'we' (Kirino is a man, あたし is his quirk); 憧れとる = they've long been in love with that song. Quote runs to 0209."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "探偵さん = Detective."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirino",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite to an elder."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "立ち直って = pull through",
+   "subtext": "Hopes Eddie comes out of it."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "藍子ちゃん = Aiko; wishes she'd show her face at Eddie's bedside."
+  }
+ ],
+ "model_used": "claude-opus"
+}

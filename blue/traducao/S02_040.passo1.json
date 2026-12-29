@@ -1,0 +1,217 @@
+{
+ "summary": "Hub scene on the street in Kabukicho (Ichibangai) in the rain, during the Gamou background check. Jinguji buys or lights cigarettes, thinks about Imaizumi's job, Gamou's four haunts, Kuma and Momoi, then picks where to go next (Pink Angels, King, Toutensou, In Front of Koma Theatre, Garandou). Almost every box is a state-dependent branch: only one variant is shown, depending on what the player did before. The block also holds the menus and the look-around targets (surroundings, shops, signs, Garandou).",
+ "tone_profile": "Dry, tired first-person noir narration in short sentences; self-mocking; rain and crowd as background; cigarettes as punctuation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wet, restless",
+   "pacing_hint": "one or two short scene-setting boxes; rain, crowds"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0014",
+   "mood": "wry, routine",
+   "pacing_hint": "empty pack and vending machine (or no cash), then the lighting line"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0088",
+   "mood": "thoughtful, uneasy",
+   "pacing_hint": "short thought boxes; each state shows 1-3 boxes about the job, Gamou, Kuma or Momoi; independent of each other"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0101",
+   "mood": "idle, observing",
+   "pacing_hint": "cigarette smoke and the crowd; 1-3 boxes, then the 'Now what' prompt"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0160",
+   "mood": "neutral",
+   "pacing_hint": "menus, item prompts and save prompt (mostly ready-made)"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0188",
+   "mood": "casual, descriptive",
+   "pacing_hint": "look-around targets: surroundings, shops, signs, Garandou; 1-3 short boxes each"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense; boxes of different branches are never read in sequence.",
+  "Gamou's four haunts, in this order: his home apartment building in Nishi-Shinjuku, the game cafe King (Sakura Street), the mahjong parlor Toutensou, the hostess club Pink Angels (behind Koma Theatre). Jazz Club Django (matchbook) is NOT one of them.",
+  "The job: Imaizumi (senior underboss of the Kanto Meiji-gumi) hired Jinguji for a background check on Gamou; Gouzou knows and agrees but wants it to be Imaizumi's request, which smells of something behind it.",
+  "Gamou came back after prison, found a younger man above him, felt betrayed; Jinguji sees the expulsion notice as possible, not decided.",
+  "Kuma's last phone call felt distant, as if he was hiding something; Jinguji will meet him tomorrow. Do not say why.",
+  "Cigarette pack: usual brand is Marlboro in the red pack; one branch has no money for a pack; the vending machine is nearby.",
+  "Meiji-gumi office is Imaizumi's office, not Jinguji's agency; both are called 事務所.",
+  "Imaizumi calls him 'Mr. Jinguji'; Jinguji calls Imaizumi by bare surname."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where he is broke: cannot buy a pack even though a vending machine is right there."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつもの赤いパッケージ = the usual red pack (Marlboro Red)",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "a phone somewhere nearby",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Likely leftover from an office scene; the box says a phone is ringing, so cigarettes taste bad in the din. Keep it literal and vague (a ringing phone), not necessarily his."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "a man Jinguji sees or thinks of, unnamed",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナリで飯食ってる = to live off one's looks; 同じ穴のムジナ = same breed, same shady trade",
+   "subtext": "He compares himself: that sort of man earns by appearance; in his own getup he would not earn a cent. Self-mockery."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕事があるうちが華 = while there is work, you are in bloom (be glad of it)",
+   "subtext": "First job in a week, and it comes from a yakuza."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "事務所 here = the Meiji-gumi office where Imaizumi is, then Jinguji's own office in the next box."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji showed up at the Meiji-gumi without business; Imaizumi jokes he came just to smoke. Jinguji's reply is casual and a little embarrassed."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Gouzou and Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gouzou knows and approves, yet wants it handled as Imaizumi's own request: there may be a hidden reason."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Gamou (his view, as Jinguji imagines it)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He did dirty work for the gang, came back expecting a welcome, and found someone younger above him. Jinguji sympathizes and understands why he turned stray."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "野良 = stray (dog): the metaphor runs through 0042, 0056, 0062, 0063",
+   "subtext": null
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "命があるだけでも上等 = being alive at all is already plenty",
+   "subtext": "破門状 going around and being expelled is still hypothetical (conditional); pity but accepts it."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "ambiguous: Gamou or Jinguji himself",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "stray dog whose owner took off the collar",
+   "subtext": "Subject not stated; it reads as a lonely image either of Gamou or of Jinguji after returning to the office. Keep it unassigned."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ピンクエンジェル = Pink Angels without ズ",
+   "subtext": "He raised hell at King and hit the mahjong parlor manager; so Pink Angels may have suffered the same."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yakuza, detective, police: 'pretty much the same breed?' Self-mocking; Kuma would be angry to hear it (熊さん = Kuma)."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The earlier phone call: Kuma sounded distant and as if hiding something. Reason is not given here."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地回りのヤクザ = local yakuza who work the district",
+   "subtext": "People who would know Momoi: neighbors, local yakuza, the beat cops."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "an unnamed person in front of Jinguji who knows Momoi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'彼' in the next box is that same person; do not name him."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Garandou target: the sign says Garandou (an antique shop); in 0188 an identical shop once stood in Nakano."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

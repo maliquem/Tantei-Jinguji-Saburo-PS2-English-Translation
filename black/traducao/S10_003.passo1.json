@@ -1,0 +1,49 @@
+{
+ "summary": "The reception room: shared smoking and menu boxes, then target texts about the room and the leather sofa. Youko did the decor.",
+ "tone_profile": "Dry, light, a little fond.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0029",
+   "mood": "wry, restless",
+   "pacing_hint": "shared smoking boxes"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0054",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0071",
+   "mood": "mild, fond",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere.",
+  "This is the room Jinguji uses least; the decor is Youko's (0057-0059)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0056",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "整った = tidy and put together",
+   "subtext": "best-kept room of the agency"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sofa's subdued color; he likes it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

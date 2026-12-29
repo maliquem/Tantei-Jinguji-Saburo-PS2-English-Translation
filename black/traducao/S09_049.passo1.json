@@ -1,0 +1,55 @@
+{
+ "summary": "Evening outside Mitsuki Kitagawa's apartment house: Youko is gone and so is Mitsuki. Jinguji decides not to go in: meeting Mitsuki by bad luck could ruin everything.",
+ "tone_profile": "Wary, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0052",
+   "mood": "wary",
+   "pacing_hint": "short narration, one object per target"
+  }
+ ],
+ "invariants": [
+  "Mitsuki must not meet Jinguji yet; it could ruin everything (0034).",
+  "Youko is nowhere in sight; Jinguji wonders whether she wrapped up for the day (0044)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鉢合わせしでも = typo for しても (even if I ran into her); 最悪、全てがぶち壊し = at worst everything ruined",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう、今日の調査を切り上げた = had she called it a day?",
+   "subtext": null
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ついでに言えば = 'for that matter'",
+   "subtext": "Neither Youko nor Mitsuki is in sight."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この時間になっても = even at this hour",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

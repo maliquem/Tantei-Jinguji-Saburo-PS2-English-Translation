@@ -1,0 +1,33 @@
+{
+ "summary": "Study of the office again, with the same cigarette and plan variants and the newspaper look-around.",
+ "tone_profile": "Dry, domestic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0097",
+   "mood": "pensive",
+   "pacing_hint": "entering, smoking, plan thoughts"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0179",
+   "mood": "idle",
+   "pacing_hint": "look-around"
+  }
+ ],
+ "invariants": [
+  "Same plan narration as S12_000; keep meanings identical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0177",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same newspaper joke as S12_002/0180; reuse the ready English."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

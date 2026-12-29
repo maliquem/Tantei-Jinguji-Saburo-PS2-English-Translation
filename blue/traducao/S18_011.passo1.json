@@ -1,0 +1,57 @@
+{
+ "summary": "Shinjuku Central Park entrance in fine drizzle: arrival variants, no cigarettes in the park, shared thoughts, move menu (adds Genda's House), plaza, sky and tower targets.",
+ "tone_profile": "Hushed, misty, faintly fairy-tale gloom.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "hushed",
+   "pacing_hint": "arrival branches"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0131",
+   "mood": "dry",
+   "pacing_hint": "smoking and menus"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0149",
+   "mood": "misty",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "Choice 源田照義宅 = 'Genda's House' (same as S30)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "世界が雨に沈んだ様な: as if the world had sunk under the rain."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Place choice: 'Genda's House' (house rule for 〈name〉宅), though it is an apartment."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "the homeless owners of the blue sheets",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "主 = their owners (the homeless), wandering in search of shelter."
+  }
+ ],
+ "model_used": "claude-opus"
+}

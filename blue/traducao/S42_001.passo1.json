@@ -1,0 +1,96 @@
+{
+ "summary": "Pawnshop menus: Jinguji tries to sell items (or buy back, S42_002) and the old manager answers. S42_001 repeats S42_000 with its own cancel prompt.",
+ "tone_profile": "Dry, short, mercantile; the manager is a gruff old shopkeeper (わし-type endings), Jinguji narrates in plain short sentences.",
+ "beats": [
+  {
+   "start_line_id": "S42_001/0000",
+   "end_line_id": "S42_001/0007",
+   "mood": "neutral",
+   "pacing_hint": "system prompt, Dummy"
+  },
+  {
+   "start_line_id": "S42_001/0008",
+   "end_line_id": "S42_001/0115",
+   "mood": "flat refusals",
+   "pacing_hint": "plot items, repeated"
+  },
+  {
+   "start_line_id": "S42_001/0116",
+   "end_line_id": "S42_001/0485",
+   "mood": "bargaining",
+   "pacing_hint": "offer, accept or refuse, buy back"
+  }
+ ],
+ "invariants": [
+  "Pawnshop item menu (sell side S42_000/S42_001, buy side S42_002). Each item keeps one English name in target, description and every branch; the item names must match the inventory names used elsewhere (Gamou's Photo, Gamou's Memo, Sawaguchi's Memo, Jinguji's Card, Pegasus Origami, Gouzou's Cell Phone).",
+  "￥{v}００ = a price whose number comes from {v}, then 00; write it as '{v}00 yen' (no yen sign in the font); keep {v} exactly once per box.",
+  "Case 0 (not sellable now) says using it now is pointless; case 1 on plot items is the manager refusing to buy; sellable junk items get an offer (はい/いいえ) and a buy-back branch (買う/買わない, with a 'not enough money' line).",
+  "Whisky prizes from Bar Kasumi (Japanese 100 coins, Canadian 500, American 1000, Irish 2000, Scotch 3000 per glossary) can be sold but have no buy-back branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shall I stop selling?' prompt (はい/いいえ)"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "gruff old shopkeeper",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "refusal to buy the item"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "narration after the refusal: 'try again another time'"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "items that follow repeat S42_000 box for box"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "the manager",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "label is — in S42_000 (0131); here this box (an offer) carries no speaker name",
+   "idiom_or_pun": null,
+   "subtext": "same manager, offer line; translate as his speech"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "the manager",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "politer than the rest (毎度どうも/お願いいたします)",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "海賊版ライター = counterfeit lighter (see S42_000/0339)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

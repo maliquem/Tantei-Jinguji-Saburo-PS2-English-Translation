@@ -1,0 +1,37 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Sofa, bat, small plates on the wall seen from afar, then identified as gang members' nameplates.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "uneasy, dry",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "A wooden bat leans in the corner; sports gear looks like a weapon in this place.",
+  "The plates are gang members' nameplates, hung on arrival and taken off when leaving to show who is in; he cannot read them from here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "得物 = weapon",
+   "subtext": "a healthy sports tool reads as a weapon here"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "the nameplates",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "札を掛ける / 外す = hang / take down the plate to show in or out",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

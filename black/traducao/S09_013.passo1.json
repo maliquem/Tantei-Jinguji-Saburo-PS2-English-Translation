@@ -1,0 +1,79 @@
+{
+ "summary": "Jinguji drops into Bar Kasumi before the meeting. Kasumi and Manami notice he looks tired. He smokes, relaxes, and is aware of the approaching appointment. The long ready portion covers drink talk and the Violent Crimes Unit hint.",
+ "tone_profile": "Warm, easy bar scene; Kasumi gentle and polite, Manami teasing; Jinguji dry and relaxed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "warm, concerned",
+   "pacing_hint": "relaxed greeting"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0026",
+   "mood": "wry, easy",
+   "pacing_hint": "slow smoke beats; ends with time pressure"
+  }
+ ],
+ "invariants": [
+  "Kasumi knows he smokes Marlboros and keeps a pack for him under the counter.",
+  "Jinguji says work is hard; he came to relax but the appointment is near, so he cannot stay long."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Manami",
+   "addressee": "customer (unseen, then Jinguji)",
+   "register_level": "shop greeting, cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Manami's welcome before she sees who it is; ready as the shop clerk's 'Welcome!'."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mr. Jinguji; she is the polite sister."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "くつろがさせてもらう = let me unwind",
+   "subtext": "Just wants a quiet drink; not a client visit."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She anticipates his need before he asks."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-reflection: he needs idle moments or the work will wear him down."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He turns down the offer to stay longer; the appointment is close."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

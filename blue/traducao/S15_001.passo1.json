@@ -1,0 +1,85 @@
+{
+ "summary": "Inside the Jinguji Detective Agency office (workroom), June 22. Day-card opener ('June 22 / Jinguji Detective Agency' with control codes), thoughts on whom to ask about the MO disk, the cat (meowing, snoring), cigarette stash, many state-based thoughts (copies of S15_000), Look Around (room, cat), menu Go Out / Study / Reception Room, and the thought 'where did I put that file?'.",
+ "tone_profile": "Homely, tired, wry. A little cat humor. Short domestic sentences with trailing …",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "pensive",
+   "pacing_hint": "day card, then whom to ask; the cat reacts"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0083",
+   "mood": "reflective",
+   "pacing_hint": "copies of S15_000 reactions (ready)"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0149",
+   "mood": "comfortable",
+   "pacing_hint": "office description, menu"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0181",
+   "mood": "idle, fond",
+   "pacing_hint": "the room and the cat"
+  }
+ ],
+ "invariants": [
+  "Day card: {a2}{c2}...{xfe03}６月２２日{c0} on line 1 and {a2}{c2}...{xfe03}神宮寺探偵事務所{c0} on line 2; keep every code ({a2}, {c2}, {xfe03}, {c0}) in place on each line; the date is June 22 and the lines are centered by the game (see METODO day card rule).",
+  "He is analog but knows 'digital people'; the person he needs is in the old case files (Naoki Aoyama).",
+  "The cat is a stray living in the office, no name; it meows 'Meow' and snores 'Zzz… zzz…'. 0178-0181: the cat sleeps on a spot he would prefer it avoid; 0176 it has settled in.",
+  "Before going out he has not yet found what he came for (0139: better not leave yet, the key thing is still unfound).",
+  "Boxes 0021-0082 are copies of S15_000/0015-0076 (same English)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘さて・・・誰にするか・・・’ = now… who should I pick…",
+   "subtext": "he is choosing an acquaintance from past case files"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘俺はアナログだが・・・デジタルの知り合いはいる’ = I'm analog, but I know digital people",
+   "subtext": "self-deprecating; the pair analog/digital is the joke"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘まだ肝心の物を探していない’ = I haven't looked for the thing that matters yet",
+   "subtext": "the file with the hacker's info; do not say 'file' if the Japanese does not"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘あのファイル・・・どこにやったんだったかな・・・’ = that file… where did I put it…",
+   "subtext": "talking to himself; trailing"
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘気合を入れんといかんな’ = I'd better pull myself together",
+   "subtext": "watching the sleeping cat makes him sleepy; the contraction ‘いかん’ is a gruff, old-fashioned turn"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

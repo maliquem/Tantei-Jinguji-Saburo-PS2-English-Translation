@@ -1,0 +1,113 @@
+{
+ "summary": "West Exit of Shinjuku Station: Jinguji looks for Maeda, the homeless community's leader and his informant. They talk; Jinguji smokes, shows Takehiko's photo (Maeda half-recognizes the face), asks about a bald, round-faced man with a head scar and Maeda names Nobu, usually at Central Park by the Metropolitan Government Building benches. Then Jinguji picks a destination.",
+ "tone_profile": "Friendly, easy rapport between Jinguji (casual) and Maeda (cultivated, polite).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "relaxed reunion",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0105",
+   "mood": "easy banter",
+   "pacing_hint": "short exchanges, comic about smoking"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0141",
+   "mood": "wrap-up",
+   "pacing_hint": "brisk menu text"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0194",
+   "mood": "observation and info",
+   "pacing_hint": "Maeda explains in full sentences"
+  }
+ ],
+ "invariants": [
+  "Maeda is homeless, leader of the area's homeless and Jinguji's dependable informant; not exactly a friend, close for years.",
+  "Maeda calls him 'Mr. Jinguji'; Jinguji calls him Maeda and uses casual speech.",
+  "Nobu: bald, round face, big scar on head, about 50; Maeda knows him; usually at Central Park, near the Metropolitan Government Building, sitting on benches.",
+  "Maeda says go while it's daylight; at night Nobu moves elsewhere.",
+  "Maeda can't place the photo of Takehiko but thinks he has seen a similar face.",
+  "Jinguji's sweep 'next time I'll bring sake'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "寒さがこたえる = the cold is hard on those who live outside; understated"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "teasing; Maeda's answer is that he is cutting back, not quitting"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "へビースモーカー = heavy smoker (typo ヘ)",
+   "subtext": null
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "らしい = 'just like you'; mock-offended",
+   "subtext": null
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一応 = sort of; faint praise"
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, modest",
+   "register_shift": null,
+   "idiom_or_pun": "リーダーまがい = 'a sort of leader', self-deprecating",
+   "subtext": null
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a fellow homeless man died last month from the cold; leave the end open (trailing off)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

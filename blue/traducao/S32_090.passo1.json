@@ -1,0 +1,70 @@
+{
+ "summary": "Cruiser table: jazz records, an unfinished Pegasus origami (folded the same way as the man Gamou met at the jazz club), an old sports paper with an MLB slump story. He suspects the owner is that man but admits origami is a weak link.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "idle",
+   "pacing_hint": "records"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0068",
+   "mood": "suspicious",
+   "pacing_hint": "Pegasus, repeated"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0073",
+   "mood": "wry",
+   "pacing_hint": "sports paper"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "Half-made Pegasus: the same fold as the man who met Gamou at the jazz club.",
+  "He admits anyone can learn the fold from a book, so he wants more information (0016-0019).",
+  "Sports paper front page: an MLB player who went overseas is slumping; the date is somewhat old."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "the man at the jazz club",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "収得 = (typo for 習得) learn, master",
+   "subtext": "Anyone can learn it from a book."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いささか強引 = a bit forced",
+   "subtext": "Linking the man to the boat by origami alone is a stretch."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "考えものだな = not entirely a good thing",
+   "subtext": "Fame has downsides."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

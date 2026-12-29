@@ -1,0 +1,167 @@
+{
+ "summary": "Jinguji alone in the study, his messy private room inside the office. Smoking asides (Marlboro from the desk drawer), item texts, a prompt to wander the office, and remarks on the room, desk, bookshelf and an antique radio. The radio carries two news items: the stabbing of Ryousuke Konno in Kabukicho and the quick divorce of a singer and an actor.",
+ "tone_profile": "Dry noir, self-mocking about untidiness and smoking; relaxed, a pause before the case. News read in a plain announcer register.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "relaxed, wry",
+   "pacing_hint": "short smoking asides"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0072",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one line each"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0094",
+   "mood": "self-deprecating, fond",
+   "pacing_hint": "two or three short boxes per object"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0104",
+   "mood": "detached, then briefly grim",
+   "pacing_hint": "announcer paragraphs in 3 boxes; his comment brief"
+  }
+ ],
+ "invariants": [
+  "News 1 (0096-0098): freelancer Ryousuke Konno, 29, was found stabbed to death on a Kabukicho street in Shinjuku about 1 a.m. on the 29th. Yodobashi Police Station, Shinjuku, Metropolitan Police Department, says the method matches the Shinjuku serial stabbing case of two cases last year and is increasingly sure it is the same person; keep that as 'leaning toward', not proof.",
+  "News 2 (0101-0102): singer Mika Kunimura (18) and actor Keisuke Tojima (27) announced their marriage on the 27th of this month and announced the divorce today at a press conference; no reason given; a record-fast divorce for a big-name couple.",
+  "The 29th and the 27th both fall in this month; do not name a month.",
+  "The antique radio still works and is fixed by hitting it; it is dusty (0090-0094).",
+  "The study is his own mess; Youko sometimes tidies it; the desk was bought when they moved here; books keep piling up (0074-0088).",
+  "Marlboros are stuffed in the desk drawer (0003)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the study air",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鼻孔をつく = prickles the nose, but 微かな = faintly; not a stench",
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "所在なく = 'at a loose end'",
+   "subtext": "after wandering without purpose"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所の中 = the whole premises (study, reception room, main room)",
+   "subtext": "followed by Yes / No"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所 = the main work room, which Youko keeps",
+   "subtext": "0076 self-mockery: maybe the difference is simply that he is the owner"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Youko tidies up (agent hidden in 見かねた)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she cannot stand the mess; it gets messy again at once"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オーク杉 = 'oak cedar', a compound that is not a real wood",
+   "subtext": "render as 'oak' without adding a fact; pass 2 decides"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the real problem may be his own inability to throw books out; self-mockery"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現役 = still in active service",
+   "subtext": "'I'd like to follow its example' is wry: he wants to keep working like it, though he was hospitalized not long ago; do not explain"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "A も A だが B も B だな = 'I'm no better for hitting it, but it's no better for being fixed that way'",
+   "subtext": "a joke blaming both"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "announcer",
+   "addressee": null,
+   "register_level": "formal broadcast",
+   "register_shift": null,
+   "idiom_or_pun": "続報 = a follow-up report; 刺殺体 = a body found stabbed",
+   "subtext": "0096-0098 are one broadcast over three boxes"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見方を強めています = 'increasingly believe'; hedged",
+   "subtext": "do not claim certainty or name a culprit"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "announcer",
+   "addressee": null,
+   "register_level": "formal broadcast",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "two announcements in one sentence: marriage on the 27th, divorce today"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "announcer",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "異例のスピード離婚 = an unusually quick divorce",
+   "subtext": null
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he switches the radio off to get going"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,77 @@
+{
+ "summary": "Bonus case, FB cipher quiz. Youko studies a mysterious message on the station bulletin board (with small numbers at the lower right) and the player answers four multiple-choice questions: what kind of text, what time, what target, what place. Each choice gets a short Youko reaction; the last lines confirm or restart.",
+ "tone_profile": "Quiz-show menu text. Youko is brisk, curious and a little fed up with 'them'; every reaction is a short, trailing-off question. Casual, warm, never stiff.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "puzzled, determined",
+   "pacing_hint": "short boxes, trailing off"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0039",
+   "mood": "quick Q&A",
+   "pacing_hint": "one-line menu choices, one-line echo each"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0055",
+   "mood": "tentative guess",
+   "pacing_hint": "Youko repeats the chosen answer inside her guess"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0061",
+   "mood": "confirm / retry",
+   "pacing_hint": "OK/No menu, then dummy"
+  }
+ ],
+ "invariants": [
+  "Four question sets in order: kind of text (self-introduction / warning notice / insults / diary), time (8 a.m. / 7 p.m. / midnight / 3 a.m.), what they want (cash / jewels / gold bullion / artwork), where (Bank A / Jewelry Store A / Art Museum A / Tycoon A's house).",
+  "The right answers (from S33_041) are: warning notice, midnight, gold bullion, Bank A. Wrong options must keep the same grammatical shape as the right one.",
+  "Menu choices (0005, 0007, 0009, 0011, 0014, 0016, 0018, 0020, 0023, 0025, 0027, 0029, 0032, 0034, 0036, 0038, 0056, 0057) and Youko's echoes must use the same English words; cases 0040-0055 are built from the same words.",
+  "The numbers at the lower right of the message are part of the clue (line-wrap width); do not explain them yet.",
+  "0058 is the 'try again from the start' line after choosing wrong (違う！！).",
+  "ダミー = Dummy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko, talking to herself and the player",
+   "addressee": null,
+   "register_level": "casual female, fed up",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'奴ら' = the FB gang (Fantastic Bravos), already known to her."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original typo: echo says 午前七時 but the choice is 午後七時. Use 7 p.m., matching the choice and cases 0045."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Youko (or Jinguji's own thought; ending 'か' is masculine-leaning)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep the sense 'pick again from the beginning'; stay neutral in tone."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "menu choice",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choices 0023, 0025, 0027, 0032, 0034, 0036 carry trailing full-width spaces (padding); not text."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

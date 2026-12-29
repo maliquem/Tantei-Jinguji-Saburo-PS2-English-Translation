@@ -1,0 +1,270 @@
+{
+ "summary": "In front of the Meiji-gumi office building (rainy). Jinguji buys or lacks cigarettes at a vending machine; the standard Gamou-case thought branches repeat; he reflects on Mizuno, Gouzou and the dead (Aizawa, Enami). Item-showing exchanges with Mizuno (card, memo, Gouzou's phone, canned coffee, Lifeboat, idol record, watches, lighters). Targets (surroundings, office building, shutter, road, Mizuno) and a talk menu with Mizuno about Momoi, himself and Imaizumi.",
+ "tone_profile": "Dry noir with warmth for Mizuno: hearty, blunt, dialect-heavy, comic, loyal. Reflections on past losses are quiet and a little guilty. Rain and a quiet street.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, practical",
+   "pacing_hint": "arrival; vending machine variants; Mizuno greets"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0111",
+   "mood": "routine, reflective",
+   "pacing_hint": "echo branches; reflections on Mizuno and the Meiji-gumi dead are slower and somber"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0141",
+   "mood": "idle",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0224",
+   "mood": "comic, friendly",
+   "pacing_hint": "item talk: Mizuno loud and blunt, Jinguji dry and resigned"
+  },
+  {
+   "start_line_id": "0225",
+   "end_line_id": "0247",
+   "mood": "courteous",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0248",
+   "end_line_id": "0273",
+   "mood": "observational",
+   "pacing_hint": "targets: street, building, shutter, road, Mizuno"
+  },
+  {
+   "start_line_id": "0274",
+   "end_line_id": "0313",
+   "mood": "chatty, warm, a little tense",
+   "pacing_hint": "Mizuno talks about Momoi, himself and Imaizumi; dialect"
+  }
+ ],
+ "invariants": [
+  "Boxes marked '=' repeat S02_009 lines word for word; they must read the same in every block. Cigarette-state lines (empty pack / lit cigarette / vending machine) are variants of one recurring gag: vary the wording but keep the beats.",
+  "Mizuno (Shunsaku, 27) speaks warm, hearty, blunt dialect (ワシ, っス, ちょる, つかぁさい): render as plain colloquial English, never a real-world regional accent. He calls Imaizumi (兄貴) 'Boss'; 親分/おやっさん = Gouzou. He calls Jinguji 'Mr. Jinguji'.",
+  "Mizuno is one of the 'three' (三人衆) young hotshots of the Meiji-gumi; one of the three is no longer in the gang (0091): do not say dead or left.",
+  "Jinguji feels guilty: in an incident a few months ago several Meiji-gumi members died because of him, Aizawa and Enami among them (0096-0098). Gouzou hid his grief (0106).",
+  "Mizuno was a known delinquent in his youth (0108), is fiercely loyal now (0109), shook down other kids (カツアゲ, 0203) and was in juvenile detention (0185-0187: カンカン = juvenile detention center).",
+  "Lifeboat (ライフボート): an organization that helps ex-offenders return to society (0182).",
+  "Gouzou's cell phone is held by Jinguji for a reason not given; Mizuno bought it (0168-0174).",
+  "Mizuno on Momoi (0283-0297): dislikes him; Momoi measures everything in money and acts big toward civilians (カタギ); slip him money if he looks displeased; do not mention his face (he was beaten by Gamou and is touchy). Mizuno once got angry at Gamou over it; Gamou then confronted Imaizumi about Mizuno; since then, on Imaizumi's word, Mizuno keeps away from Gamou. 'あの男' in 0295 and 0297 is Gamou.",
+  "0143: Gamou is dead when this item line appears; it is shown only after his death.",
+  "Mizuno quit smoking (0223). Jinguji does not drink canned coffee (0176)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual, respectful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hearty greeting"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつもの赤いパッケージ = the usual red pack (Marlboro Red)",
+   "subtext": null
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = 'the trio'; 'one of them is no longer in the gang' left ambiguous",
+   "subtext": null
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aizawa and Enami: names that stay with him"
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "札付きのワル = a known troublemaker with a record",
+   "subtext": null
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "白い物でも黒と言う = would call white black if ordered",
+   "subtext": "Blind loyalty"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Are you giving me your card? Very kind'"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Rare! Even we don't have one... oddly not a bit jealous': the item from Imaizumi is not named; the joke is that it is weird"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual dialect",
+   "register_shift": null,
+   "idiom_or_pun": "ワシに聞いてつかぁさい = 'ask me'",
+   "subtext": null
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさんの携帯 = 'the old man's phone' (Gouzou)",
+   "subtext": null
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "家紋付き携帯 = a phone with a family crest on it",
+   "subtext": "Mizuno's taste"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "カンカン = slang for 鑑別所, juvenile detention center",
+   "subtext": "Jinguji hears it for the first time"
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A record by an idol singer (Matsuguchi) whose fan club he joined; 振り付き = with the dance routine; 0198 'even if I were a fan, I'd pass on dancing'"
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "カツアゲ = shaking down kids for money",
+   "subtext": "0205 若気のいたり = youthful folly"
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "enthusiastic",
+   "register_shift": null,
+   "idiom_or_pun": "下品にも光る時計 = gaudily shining watch",
+   "subtext": "0211 Jinguji: 'you called it tacky, now you praise it'"
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Something deadly is written on it, but the picture is cute': a lighter engraving the translator never sees"
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "泣く子も黙る = fearsome (even a crying child would go quiet)",
+   "subtext": null
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Many regret going in': dark humor about the yakuza office"
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三人衆 = the three young hotshots",
+   "subtext": null
+  },
+  {
+   "line_id": "0276",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He dislikes umbrellas"
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Momoi was beaten by Gamou, touchy about his face"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "あの男 = Gamou",
+   "subtext": "Gamou took offence and went at Imaizumi"
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "漢 = a real man (otoko)",
+   "subtext": "'Gouzou is a man among men and the boss is no less'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

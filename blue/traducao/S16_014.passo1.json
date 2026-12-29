@@ -1,0 +1,46 @@
+{
+ "summary": "South side of Central Park, dark as dusk. No cigarettes, shared reflection boxes, map menu (Park Entrance, West Side, North Side, Under the Footbridge, where he met Ren). Look-around: birds returning, people talking about the end of the rainy season, the walkway to the Metropolitan Government Building, streetlights, high-rises.",
+ "tone_profile": "Quiet, observational, gently wistful; weather as mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "gloomy",
+   "pacing_hint": "arrival captions"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0056",
+   "mood": "idle",
+   "pacing_hint": "smoking and shared reflections; independent branches"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0122",
+   "mood": "neutral",
+   "pacing_hint": "map choices"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0146",
+   "mood": "wistful",
+   "pacing_hint": "look-around boxes, independent"
+  }
+ ],
+ "invariants": [
+  "漣さん = Ren; the footbridge underpass is where Jinguji first met him (0118).",
+  "The park has no cigarette vending machine; the Metropolitan Government Building (都庁) lies across the walkway."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "漣さんと出会ったあの歩道橋の下 = under the footbridge where I met Ren",
+   "subtext": "Calls Asahina Ren 'Ren' without a title."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

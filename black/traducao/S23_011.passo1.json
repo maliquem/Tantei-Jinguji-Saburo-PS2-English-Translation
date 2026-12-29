@@ -1,0 +1,34 @@
+{
+ "summary": "Failure ending: the player did not solve it. Jinguji sighs that everyday knowledge was enough, points to Youko's hints, and invites a retry.",
+ "tone_profile": "Rueful, dry, a bit teasing but kind.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "rueful",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0008",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Youko's hints exist to help; the player may retry.",
+  "Dummy lines 0006-0008."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "まんまと犯人にしてやられる = to be completely outwitted by the culprit",
+   "subtext": "Said in disbelief at the player."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

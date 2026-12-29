@@ -1,0 +1,234 @@
+{
+ "summary": "Jinguji's office in Kabukicho, the day after Gamou's death and the police hold (about June 12), and again that evening. Cat scenes (asleep, missing, petting, hissing), then item/map/save UI and the big shared pool of cigarette and 'what next' musings about the SO-WHAT job (Eddie, the hospital, Alto Music, Satin Doll, White Road), then descriptions of the messy office (room, table, window, phone, cat).",
+ "tone_profile": "Dry, tired, self-mocking first-person noir. Short sentences, trailing dots. Gruff tenderness with the cat; wry guilt over how he treated it that morning. Never sentimental out loud.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "tender, wry",
+   "pacing_hint": "tiny boxes; meows and one dry line to the cat"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0029",
+   "mood": "uneasy, then relieved",
+   "pacing_hint": "cat missing, J pretends not to worry, then finds it; each beat one box"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0032",
+   "mood": "quiet, tired",
+   "pacing_hint": "end of day: one drink, then bed; he hums the song without noticing"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0108",
+   "mood": "idle, practical",
+   "pacing_hint": "reusable one- or two-box musings; pack empty, spares, then job planning"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0149",
+   "mood": "wry",
+   "pacing_hint": "smoking filler lines, mostly pre-translated"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0174",
+   "mood": "neutral",
+   "pacing_hint": "item descriptions and menu text"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0237",
+   "mood": "dry, self-deprecating",
+   "pacing_hint": "three boxes per target; the cat targets get small comic beats"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (俺) in every box. Cat lines are meows only; 0225 is a silent cat (dots). The cat has no name; 相棒 = 'buddy'.",
+  "'朝の事' (0021, 0223, 0226, 0236) = something J did to the cat earlier that morning (he was rough with it). Keep it vague: 'what happened this morning', never say what exactly.",
+  "0030-0032 is the END of the day (bedtime). 0032: he hums 'Blue Over the Blue' without noticing (he has heard the fragment at White Road). Title in 『』 = Blue Over the Blue.",
+  "0031: 相棒 here is the GLASS ('with the full glass for company'), not the cat.",
+  "Cigarette/progress boxes (0033-0108 and 0150-0163) are reused word for word in S06_007 to S06_022 (marked =). Translate them once and keep them location-free: 'here' (ここ) means wherever J stands (office, bar, street, park). 0044-0045 'the first smoke after waking' is also reused outdoors.",
+  "Progress flags behind the musings: 0047-0048 start the SO-WHAT job with a phone call; 0049-0050 Seihokudai General Hospital is in Ichigaya, he may take the train; 0051 hospital is no-smoking; 0052-0053 he recalls Ninomiya General Hospital, Director Ninomiya and Hazuki (previous game); 0055-0056 'that woman' who stared at Eddie with a frozen face (do NOT name her); 0057-0062 he needs basic music knowledge and knows nobody who has it; 0065-0073 Alto Music clerk (Fuyuki), next lead Satin Doll; 0076-0077 the Satin Doll manager seems a good man; 0082 contact SO-WHAT at 'that place' (their office card); 0083-0087 the case goes too smoothly, last night's chill; 0089-0091 White Road is near the South Exit; 0092-0099 best day of work, 'yesterday was the worst, today the best', toast to success; 0100-0106 he should carry something to record music, an old one is somewhere in the office; 0107-0108 the hospital is toward Ichigaya.",
+  "昨日の一件 / あんな事があった翌朝 = the Gamou murder frame-up and the night at Yodobashi (the case with Kuki); not named in these boxes.",
+  "Item boxes (0150-0154, already translated): Imaizumi's memo on Gamou's haunts (now pointless since Gamou is dead), the Django matchbook Gamou dropped, SO-WHAT's business card with their office address and phone, Tsutsumi's memo with Sawaguchi's home address near the Defense Agency in Ichigaya.",
+  "Marlboro spares: the cabinet holds so many cartons that J, who bought them, has lost count (0042).",
+  "Office: reeks of tobacco, liquor and now animal; he hasn't cleaned in a month or two; Kabukicho neon is blocked by the blinds, helped today by the rain; the phone is where 90% of his trouble arrives; answering-machine light is off."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Soft apology to the sleeping cat, gruff voice."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "the cat (mewing)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cat was annoyed by his loud footsteps; 'どうやら怒られたようだ' = I seem to have been scolded by the cat."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "誰の姿もなかった / 正確には猫が見当たらない",
+   "subtext": "Nobody is ever here but the cat, so 'no one' really means the cat is missing; the correction is the joke."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He fears the cat left because of how he treated it that morning."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Last trailing line ('…well, I don't mind') admits he is relieved."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "グラスを相棒に",
+   "subtext": "The glass of liquor is his 'partner' for the walk to the study; not the cat."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "…はずだったのだが",
+   "subtext": "The first cigarette of the day should be bliss; after yesterday it tastes bad."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence trails off while he thinks of a place that knows music; the next box (shop) answers."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ここ' = wherever he is; at night silence and darkness stand out. Keep location-free."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fuyuki is the one who told him about Satin Doll."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two lines of silent dots then he shakes off the chill: last night's incident."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "下手な考え休むに似たり",
+   "subtext": "Proverb: bad thinking is no better than resting (overthinking gets you nowhere). Do not translate literally; use a natural English equivalent."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "古いやつ",
+   "subtext": "'An old one' = an old recording device; the text only says something to record with. Do not name the device."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The office is slowly picking up animal smell; 'まあ、仕方のない事だが' resigned."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "the blinds (and the rain)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雨の手助けも借りて",
+   "subtext": "Personified blinds finish their job with the rain's help."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cats are hard to read; 'but that's not only true of cats' is a jab at people."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シャレにならなくなる",
+   "subtext": "If he touched the wary cat it would stop being a joke (it would scratch)."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "叩いてみた",
+   "subtext": "A light tap/swat to test it; guilt follows (0235 いじめる = pick on, 0236 残酷). Not a beating."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'こいつは相棒だしな' = the cat is my partner; closing resolve to treat it well."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

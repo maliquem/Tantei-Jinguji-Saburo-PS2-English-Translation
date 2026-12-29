@@ -1,0 +1,29 @@
+{
+ "summary": "In front of White Road in the daytime: the quiet, new building (SO-WHAT's studio), the sign, a parked car. Jinguji wants to hear Eddie's song complete. No dialogue.",
+ "tone_profile": "Quiet noir description, gentle self-irony (his own car needs washing).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0186",
+   "mood": "calm, damp",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "ホワイトロード = White Road, a new building; SO-WHAT is the only tenant he knows of (0174).",
+  "Jinguji owns a car he has not maintained (0182-0185).",
+  "He wants the complete version of Eddie's song (0165)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No wonder I didn't know about it': it is a recently built building."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

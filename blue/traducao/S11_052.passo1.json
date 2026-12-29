@@ -1,0 +1,125 @@
+{
+ "summary": "Outside the Lifeboat building. Youko, now a counselor/helper there, meets Jinguji. Their talk is stiff and sad: she refuses his business card, asks about an item's contents, notices his old wallet and canned coffee, says she is in counseling before leaving for New York, probably for good, and asks him to stop digging into Aiko. Also the doorway, rooms and bulletin board descriptions (the letter Ｌ).",
+ "tone_profile": "Restrained, melancholic, intimate. Youko polite and trailing off; Jinguji awkward, gentle.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0132",
+   "mood": "tense, tender",
+   "pacing_hint": "slow; unspoken things between them"
+  },
+  {
+   "start_line_id": "0155",
+   "end_line_id": "0179",
+   "mood": "sad, polite",
+   "pacing_hint": "one item per target; trailing lines"
+  },
+  {
+   "start_line_id": "0192",
+   "end_line_id": "0262",
+   "mood": "melancholic",
+   "pacing_hint": "descriptions, then the Youko dialogue; she walks away"
+  }
+ ],
+ "invariants": [
+  "Youko is a counselor at the Lifeboat and also helps out; she is leaving for New York and may never return to Japan (0176, 0178).",
+  "Why Youko left the agency is NOT stated; keep it vague (0240-0261: his decision, her tears, she is now grateful).",
+  "Youko calls him 先生 (Boss); he calls her 洋子君 (Youko). She refuses his card because the office address and number are unchanged (0156-0160).",
+  "The board shows the letter Ｌ in {c2} color: copy as plain L, keep marks, no explanation.",
+  "The old wallet was a gift (0167-0168); the canned coffee shows he misses her fresh coffee (0171).",
+  "Youko asks him to stop investigating Aiko; he says it is the job (0252-0253)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0156",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "変わられていない",
+   "subtext": "She can already reach him, so she does not need his card: a polite way of keeping her distance, not a literal question."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "いただくわけにはいきません",
+   "subtext": "'I can't accept' = a refusal, softened; trailing apology 0159."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "中身",
+   "subtext": "She asks whether he looked at the contents of the object he is showing; he has only had Kuma examine it (0163: he only asked Kuma to have it appraised/analysed)."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "誰かに貰った物",
+   "subtext": "'Something someone gave me' is meant to be her; he does not say so."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "淹れたてのコーヒー",
+   "subtext": "Freshly brewed coffee = hers; he is telling her he misses it without saying it."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "心の整理",
+   "subtext": "Sorting out her feelings before leaving; 0176-0178 she may not come back to Japan at all."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recalls she said she was going to America (New York), never to return."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "資格さえ",
+   "subtext": "He feels he has no right even to give an opinion because he let her go."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "それが『探偵』",
+   "subtext": "'That is what a detective is': resigned, slightly bitter, not sarcastic."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あれで",
+   "subtext": "'That way' = how things ended between them; reason left unsaid."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

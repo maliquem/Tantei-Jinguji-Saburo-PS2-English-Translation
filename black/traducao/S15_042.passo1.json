@@ -1,0 +1,27 @@
+{
+ "summary": "A park area with a former homeless man nearby. Standard texts plus two lines for looking at and talking to him.",
+ "tone_profile": "Plain and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "plain",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "0037-0038 refer to 'the former homeless man', not named here; do not name him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "元ホームレス = 'the former homeless man' (not named in this block)",
+   "subtext": "Likely the same man as Maeda in S15_041, but not confirmed here; keep generic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

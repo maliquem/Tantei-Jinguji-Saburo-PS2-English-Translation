@@ -1,0 +1,96 @@
+{
+ "summary": "Jinguji stands outside the Tokyo Detention House at night in the rain after the visit with Kuki. Narration variants: buying or lacking cigarettes, carry-over thoughts from the visit, look-around menus (surroundings, prison, sky, wall). A letter 'B' is scrawled on the wall and a mail arrives (clue content elsewhere).",
+ "tone_profile": "Dry, gloomy, rain-soaked noir; short reflective lines; faint dark humor about the 'proud old building'.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "gloomy, planning",
+   "pacing_hint": "scene setting, then a choice of next lead"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0110",
+   "mood": "weary",
+   "pacing_hint": "smoking variants, repeated carry-over thoughts"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0190",
+   "mood": "contemplative",
+   "pacing_hint": "look-around descriptions, two or three lines each"
+  }
+ ],
+ "invariants": [
+  "The prison is the Tokyo Detention House, nickname 'Kosuge' (小菅); the old name was 'Kosuge Detention House' until Showa 45 (1970). The original writes 小萱 (typo), translate as Kosuge.",
+  "The letter on the wall is a single capital B (0171). It is a clue: keep it as one ASCII capital in the color marks.",
+  "Visiting hours are over; he cannot go back in (0157).",
+  "Jinguji's next step: hear an expert first (Miyoshi) rather than rush (0004)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「データ」 = hard facts/data (a detective's basics); 「専門家」 = the forensics expert, Miyoshi (see 0083 'the floor plan Miyoshi showed me')."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「別名コスゲカンゴク」: the nickname is the district name Kosuge plus the word for prison (kangoku). Not a pun; write 'Kosuge' as the nickname and a plain gloss only if needed."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "「お世話になる」: normally 'be indebted to'; here ironic 'being looked after' (i.e. locked up). 「由緒正しき」 mock-solemn 'of proud pedigree'.",
+   "subtext": "Joke: crooked politicians who make the news 'are looked after' here. Keep the dry sarcasm."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "WRITING clue: a single letter 「Ｂ」 scrawled on the wall. Role: clue (pairs with the mail he gets in 0172), not a gag.",
+   "subtext": "Letter is shown in {c2} color; do not explain its meaning and do not turn it into a word."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A mail has arrived on his phone (the 'ready' English may be reused)."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「未決囚専門」 = for unsentenced detainees (pretrial); 「戦後」 = after WWII."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『小萱拘置所』 is the original's mistake for 小菅; era 「昭和４５年」 = Showa 45 (1970)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

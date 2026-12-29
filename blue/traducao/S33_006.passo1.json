@@ -1,0 +1,57 @@
+{
+ "summary": "Close-up of the shelf (upper tiers) and the floor: flooded floor, hand-mixer body with extension cord and no mixer attachment, the attachment itself, juicers, outlet, tiers 4 and 5.",
+ "tone_profile": "Matter-of-fact, mildly puzzled.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0038",
+   "mood": "observational",
+   "pacing_hint": "clues with a puzzle at 0023-0025"
+  }
+ ],
+ "invariants": [
+  "Floor flooded because the hose keeps running.",
+  "Hand mixer body (for whipping cream) has an extension cord attached instead of the mixer attachment.",
+  "The mixer is normally stored on the bottom tier; nobody knows why it is on the floor; it is too big to slip between the shelves.",
+  "The mixer attachment is a separate piece and useless alone; it is paired with the body on the floor.",
+  "Many juicers; those at the back are dusty.",
+  "Outlet has two sockets, no plug in either.",
+  "Tier 4: mostly boxes; not wet. Tier 5: juicers and mixers; not wet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Extension cord in place of the mixer part is the key clue to the trick."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Everyone denies knowing why the mixer is there."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint: it did not pass between the shelves, so it fell from above/was pulled, not carried."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

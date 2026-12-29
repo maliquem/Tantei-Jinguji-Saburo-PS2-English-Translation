@@ -1,0 +1,150 @@
+{
+ "summary": "Staff comments menu: producer, scenario writer, character artist and development staff (planning, graphics, programming) each leave short personal notes about the series and this game.",
+ "tone_profile": "First-person staff notes: candid, modest, a little jokey; ordinary conversational English, each person with a slightly different voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "menu",
+   "pacing_hint": "title and category menu"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0007",
+   "mood": "reflective, fond",
+   "pacing_hint": "producer: three short pages"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0024",
+   "mood": "passionate, frank, grateful",
+   "pacing_hint": "scenario writer: long personal statement, one thought per page"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0028",
+   "mood": "dry, modest",
+   "pacing_hint": "artist: two short pages"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0069",
+   "mood": "light, nostalgic, humorous asides",
+   "pacing_hint": "staff entries, each with a name/role header page then comments"
+  }
+ ],
+ "invariants": [
+  "Role header pages pair a role with a name (name lines use deliberate full-width spacing); keep role then name, names given-name-first in English per the bible",
+  "Producer: 3 years since Tomoshibi (灯火); this is his 5th work with Jinguji",
+  "Scenario writer: first Work Jam entry is Innocent Black; he was a fan; he wrote Jinguji as human, soft, weak yet very cool; past Jinguji read as a flawless superhero; opinions will be split; most staff are ex-Data East and cooperated fully; thanks the producer and the staff and the players",
+  "Artist: third time as a hired illustrator; Jinguji's face is hard to draw, 'innocent' and 'black' (pun on the title)",
+  "0033-0040 planning/scenario and support: Karasuhama 'doesn't snap this time' (joke on his usual outbursts in earlier games)",
+  "Support: 21st century, Jinguji reborn; 'as usual' (相変わらず) is the running word",
+  "Graphics: 'Polygon Jinguji'; joke about a Taisho-era grandfather story and a space setting is marked (ウソ) = a lie",
+  "Programmer: the first game came out in 1987, he was a first-grader",
+  "'This is the 8th Jinguji' in the programmer's note",
+  "Menu entries: Producer, Scenario and Supervision, Character Art, Development Staff, Planning, Graphics, Programming, Go Back, Finish"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "producer",
+   "addressee": "players",
+   "register_level": "polite, personal",
+   "register_shift": null,
+   "idiom_or_pun": "『灯火』 = the series title Tomoshibi",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "scenario writer",
+   "addressee": "players",
+   "register_level": "casual-polite, uses ボク",
+   "register_shift": "gets more casual and emotional from 0014",
+   "idiom_or_pun": "第１騨 is a typo of 第１弾 (first installment)",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "scenario writer about Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "人間くさい/甘っちょろい = human, soft-hearted to the point of naive",
+   "subtext": "he deliberately wrote a flawed Jinguji; keep the tone of a creator explaining his choice"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "scenario writer",
+   "addressee": "players",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺は永久に不滅です（笑） = riff on 'Giants are immortal' (Nagashima line); (笑) = joking",
+   "subtext": null
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "artist",
+   "addressee": null,
+   "register_level": "polite, modest",
+   "register_shift": null,
+   "idiom_or_pun": "傭われ絵師 = hired illustrator, self-deprecating",
+   "subtext": null
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "artist",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まさにイノセント、まさにブラック = wordplay on the title Innocent Black",
+   "subtext": "keep both words recognizable as the title's words"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "support staff member",
+   "addressee": null,
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "joke that the 21st century brought no flying cars or silver tights, so 'as usual'",
+   "subtext": null
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "support staff member",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "烏浜はキレない = in-joke about Karasuhama's blowups in earlier games",
+   "subtext": "KIRERU = loses his temper; he is apparently not doing so this time"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "staff member",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「未完のルポ」 = The Unfinished Report; 'Long!' = she has been with the series that long",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "staff member (credited 'Mystery Case Files')",
+   "addressee": null,
+   "register_level": "casual, wistful",
+   "register_shift": null,
+   "idiom_or_pun": "缶ジュースもプルトップではなくなった = canned drinks no longer have pull-tabs (they have stay-tabs): a nostalgic nod to The Unfinished Report era",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "staff member (backgrounds)",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "苦節×年 = 'X years of hardship', the X is a joke blank",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

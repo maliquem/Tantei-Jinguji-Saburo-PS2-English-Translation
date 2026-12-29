@@ -1,0 +1,370 @@
+{
+ "summary": "Free-roam persuasion scene at Sawaguchi's apartment door (Tadao Sawaguchi, jazz critic, ex-drummer, hoards a private tape collection with an unreleased Eddie take). Jinguji must win him over to hear the tape. Verbs: smoke, ask (about Eddie / Sawaguchi / the song), praise (looks / critique / collection), calm him down, threaten, inventory (magazine, money, jazz record), look, leave. Sawaguchi has five mood levels (0 = furious ... 4 = very pleased); each action gets a reply per mood level, and Jinguji's narration comments on the mood. Repeating a topic angers him. A timer ('se') ends the visit with a door slam. Boxes of other branches are NOT read in sequence.",
+ "tone_profile": "Comic, bickering. Sawaguchi: a man with theatrical, fussy, campy speech (decided), vain, calls Jinguji a 'total amateur' (ド素人); softens into gushing flattery at high mood. Jinguji: dry, self-mocking narration in past tense, polite to Sawaguchi (keigo), blunt only when he threatens (俺). Short menu texts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "tense, comic",
+   "pacing_hint": "door opening lines by mood level, then Jinguji's status comment before the next move"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0071",
+   "mood": "irritated",
+   "pacing_hint": "smoking at the door: always a mistake; mood-graded reactions, then forced exit"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0250",
+   "mood": "probing, snappish",
+   "pacing_hint": "questions about Eddie, Sawaguchi, the song; repeat question = punishment; the song question reveals Tsutsumi leaked the tape"
+  },
+  {
+   "start_line_id": "0251",
+   "end_line_id": "0400",
+   "mood": "flattery game",
+   "pacing_hint": "praise by topic, wording works only once and only if it shows real knowledge; at mood 4 Sawaguchi offers the tape"
+  },
+  {
+   "start_line_id": "0401",
+   "end_line_id": "0446",
+   "mood": "apologetic, then explosive",
+   "pacing_hint": "calming him down; threat ends in a locked door"
+  },
+  {
+   "start_line_id": "0447",
+   "end_line_id": "0599",
+   "mood": "item use, comic",
+   "pacing_hint": "magazine quiz (right answer: unreleased takes are jazz; title 'The Joy of Unreleased Takes'), bribes of 100/1000/10000/100000 yen all fail, jazz record gift works at mood 2+"
+  },
+  {
+   "start_line_id": "0600",
+   "end_line_id": "0638",
+   "mood": "descriptive",
+   "pacing_hint": "look at Sawaguchi (5 mood descriptions) and the surroundings (tidy entrance, quiet building)"
+  },
+  {
+   "start_line_id": "0639",
+   "end_line_id": "0663",
+   "mood": "farewell",
+   "pacing_hint": "leaving: Sawaguchi's goodbye by mood level, from slammed door to warm invitation back"
+  }
+ ],
+ "invariants": [
+  "Sawaguchi is a man with fussy, theatrical, affected speech (camp in word choice, not a caricature). Narration refers to him as 'he'. He calls Jinguji 'you' (あんた), never by name.",
+  "ド素人 = 'amateur' used as an insult for Jinguji ('total amateur', 'rank amateur'); keep it consistent across all boxes.",
+  "The goal never changes: hear Eddie's unreleased take on tape. Sawaguchi guards it because the tape stretches with each play (0014, 0378). He never actually plays it in this scene.",
+  "Tsutsumi (not Eddie's family) told Jinguji about the collection; Sawaguchi calls him an 'old gossip/blabbermouth' (おしゃべり). Sawaguchi first learns here that Jinguji knows about the unreleased take.",
+  "Smoking at his door always makes him angrier (灰 on the entrance floor, he dislikes smoke). 'I lit a cigarette.' is prefilled. At 0027 Jinguji has no cigarettes left.",
+  "Interrupting phrase 'ああ、もうこんな時間' (0059 etc.): the box ends with an open quote and continues in the next box by mood level; open quotes at the end of a box continue in the next box of the same branch (0001, 0003, 0009, 0013, 0044, 0059, 0188, 0190, 0263, 0383, 0404, 0443, 0467-0470, 0476, etc.).",
+  "Magazine quiz (0464-0505): the correct answer is 'Unreleased takes are jazz' (未発表テイクこそジャズ), the wrong ones are 'Improvisation is jazz' (too obvious, he says he wouldn't waste pages on it) and 'The giants are jazz'. In the second question the correct essay title is 'The Joy of Unreleased Takes' (未発表テイクの楽しみ); the wrong one 'The Joy of Jazz Giants' is parallel in form. Wrong and right choices must be the same grammatical shape so they do not give the answer away.",
+  "0491: Jinguji's chain of logic = if improvisation is jazz, then takes never meant for the record/CD are jazz. Keep that logic.",
+  "Bribe amounts: 100 yen, 1,000 yen, 10,000 yen, 100,000 yen; he refuses all as an insult; if Jinguji lacks the bill, he gives up. Use 'yen' spelled out.",
+  "Jinguji conceals that he is a detective (0448-0449); Sawaguchi knows him only as someone sent by Tsutsumi.",
+  "Mood tiers: 0 furious, 1 irritated, 2 neutral, 3 good, 4 very pleased. Narration lines that repeat ('I looked at him again...') follow the tier of the box, not the topic.",
+  "Fixed phrase 仕方ない。出直すか… = Jinguji decides to come back later; do not use 'It can't be helped'.",
+  "Boxes 0070-0071 (and equivalents) carry the speaker label 澤口 but are Jinguji's narration (label error in the original): no quotes.",
+  "Eddie is the SO-WHAT tenor, kept as 'Eddie'; ＳＯ―ＷＨＡＴ = SO-WHAT."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "casual-feminine, theatrical",
+   "register_shift": null,
+   "idiom_or_pun": "いい加減にしてちょうだい = 'give me a break / enough already'",
+   "subtext": "Impatient: Jinguji has not yet stated his business."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "casual, snobbish",
+   "register_shift": null,
+   "idiom_or_pun": "ド素人 = utter amateur; さらさらない = not the slightest intention",
+   "subtext": "Elitist collector refusing to share with a non-expert."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "casual, rude",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日来なさい (come back the day before yesterday) = idiom for 'get lost / not in a million years'",
+   "subtext": "Rejecting the request outright; the idiom is a dismissal, not about time."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "テープ伸びちゃう = magnetic tape stretches with each play; a collector's excuse, and later 0016 (if only it weren't tape) suggests it is a stalling excuse."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "polite-casual",
+   "register_shift": "calmer at mood 2",
+   "idiom_or_pun": null,
+   "subtext": "Same smoking complaint, tone softens with the mood tier (0030 furious, 0050 mild, 0055 apologetic)."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "box continues in the next",
+   "idiom_or_pun": null,
+   "subtext": "A pretext to end the visit once the time limit runs out; the next box is chosen by mood tier."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない…出直すか",
+   "subtext": "Speaker label says 澤口 but this is Jinguji's narration (data error). Same for 0071, 0131, 0132, 0184, 0185, 0249, 0250, 0297, 0298, 0347, 0348, 0399, 0400, 0438, 0439, 0598, 0599, 0618, 0619, 0637, 0638."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "indignant",
+   "register_shift": null,
+   "idiom_or_pun": "『さん』か『先生』くらいつけなさい",
+   "subtext": "He demands an honorific because Jinguji said his bare name. In English use Mr. Sawaguchi / 'sir' or equivalent for the demand; Sawaguchi-sensei in 0095 = 'Mr. Sawaguchi' with exaggerated deference (he later accepts it)."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sawaguchi",
+   "register_level": "very polite, fawning",
+   "register_shift": "casual 俺 in 0088 to keigo",
+   "idiom_or_pun": "プロの評論家に生意気な口を = 'speaking out of turn to a professional critic'",
+   "subtext": "Deliberate flattery to repair the mistake."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "shrill",
+   "register_shift": null,
+   "idiom_or_pun": "素人風情がこの澤口忠雄を！",
+   "subtext": "He refers to himself by full name for grandeur."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おしゃべり = blabbermouth / gossip",
+   "subtext": "Annoyed at Tsutsumi, the leak is how Jinguji knew about the tape."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Sawaguchi (his reaction)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji notes he is not angry, just secretive, and treats Jinguji a bit better because the take is a shared interest."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sawaguchi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "仕事が仕事なら格好も = 'your look matches your line of work'",
+   "subtext": "A clumsy compliment (0259 calls it まずい言葉); Sawaguchi asks what he means and Jinguji clarifies: stylish."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "casual, cutting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeating flattery makes it sound like mockery."
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "scornful",
+   "register_shift": null,
+   "idiom_or_pun": "マイルスとモンクの区別もつかない = can't even tell Miles from Monk",
+   "subtext": "Sarcastic jab at amateurs; Miles Davis and Thelonious Monk."
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "引き合いに出す = cite as a reference",
+   "subtext": "Jinguji praises Sawaguchi by citing the magazine (Jazz Report) he owns; the item is the magazine used again at 0451."
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sawaguchi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "冴え渡る = to be brilliantly sharp",
+   "subtext": "Flattery attributed to Tsutsumi; perhaps invented by Jinguji; keep it ambiguous."
+  },
+  {
+   "line_id": "0351",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "scolding",
+   "register_shift": null,
+   "idiom_or_pun": "付け焼刃の知識 = superficial, last-minute knowledge; おだまり = shut up (camp)",
+   "subtext": "He sees through hollow praise of his collection."
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: Sawaguchi is right, Jinguji has no real knowledge."
+  },
+  {
+   "line_id": "0379",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "マニアという奴は…",
+   "subtext": "Exasperated at the collector mentality."
+  },
+  {
+   "line_id": "0442",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sawaguchi",
+   "register_level": "rough 俺, imperative",
+   "register_shift": "keigo to rough threat",
+   "idiom_or_pun": null,
+   "subtext": "A bluff and a joke; the game punishes it. Keep it blunt but comic."
+  },
+  {
+   "line_id": "0444",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "panicked",
+   "register_shift": null,
+   "idiom_or_pun": "100万年早い = a million years too early (idiom: 'you're nowhere near good enough to')",
+   "subtext": "He stammers (ふ、ふざけんじゃ…) but slams and locks the door."
+  },
+  {
+   "line_id": "0464",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "challenging",
+   "register_shift": null,
+   "idiom_or_pun": "私の言うジャズとは？",
+   "subtext": "A quiz about his own essay: 'What do I say jazz is?'"
+  },
+  {
+   "line_id": "0468",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "indignant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Improvisation is the textbook answer, so he would not have wasted pages saying it; that is why it is wrong."
+  },
+  {
+   "line_id": "0491",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sawaguchi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "レコードやCDに収録予定のなかった未発表のテイク",
+   "subtext": "Jinguji reasons from improvisation to unreleased takes; the 'correct' answer comes from reading the magazine."
+  },
+  {
+   "line_id": "0492",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "gushing, camp",
+   "register_shift": null,
+   "idiom_or_pun": "マーベラス = 'Marvelous!' (katakana, loanword)",
+   "subtext": "Camp enthusiasm; the first big mood swing."
+  },
+  {
+   "line_id": "0511",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "outraged",
+   "register_shift": null,
+   "idiom_or_pun": "それっぽっち = that measly amount",
+   "subtext": "In the 100 and 1,000 yen cases he is insulted by the amount; in the 10,000 and 100,000 cases by the idea of being bought (0531)."
+  },
+  {
+   "line_id": "0548",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とある有名奏者 = a certain famous player",
+   "subtext": "A jazz record already in his inventory; do not name the player."
+  },
+  {
+   "line_id": "0552",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": "宝の持ち腐れ = a treasure wasted on its owner",
+   "subtext": "Backhanded: he envies the record yet insults the owner."
+  },
+  {
+   "line_id": "0559",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "wary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He refuses to be put in debt before knowing what Jinguji wants."
+  },
+  {
+   "line_id": "0571",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "shrewd",
+   "register_shift": null,
+   "idiom_or_pun": "その手には乗らない = I won't fall for that",
+   "subtext": "He guesses the gift is a trade for the tape."
+  },
+  {
+   "line_id": "0642",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ラチが明かない = getting nowhere",
+   "subtext": "Decision to retreat; Jinguji's excuse in 0643 is a white lie."
+  },
+  {
+   "line_id": "0645",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "himself",
+   "register_level": "casual, theatrical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I need jazz to cleanse my mind' while slamming the door; comic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

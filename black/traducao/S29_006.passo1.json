@@ -1,0 +1,69 @@
+{
+ "summary": "Profiles of Burger Burger clerks Kawanishi and Takanobu.",
+ "tone_profile": "Casual, wry; Kawanishi's slackness is gently mocked, Takanobu's is neat and sensible.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "wry, casual",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0016",
+   "mood": "neat, sensible",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0018",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Kawanishi: 21, Jun 1, blood O; failed every university exam, became a rounin, studies slid, parents lost patience and threw him out; gave up university and became a freeter; likes Burger Burger because many young women come, but has no drive for the work itself.",
+  "Takanobu: 21, Sep 20, blood A; university student in economics, job-hunting for a bank; works at Burger Burger; well thought of; secretly dating the shop manager; with job hunting getting serious she thinks it is time to quit the part-time job (and, by the wording, the relationship)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kawanishi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "浪人 = student retaking university entrance exams; 愛想を尽かされ = parents fed up with him",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kawanishi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フリーター = full-time part-timer (freeter)",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kawanishi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "場所柄 = because of the shop's location",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Takanobu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "潮時 = the right time to end something; 'バイト共々' ties the job to the secret relationship",
+   "subtext": "ambiguous: the end of the job and probably of the relationship; keep the same ambiguity"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

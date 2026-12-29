@@ -1,0 +1,99 @@
+{
+ "summary": "Morning of February 4 in Jinguji's cluttered study. Hazuki offstage is noisy (hairdryer); smoking lines; study description. Radio news: Abe, 45, vice director of Ninomiya General Hospital, is a suspect in theft of hospital drugs discovered before dawn on the 3rd; Meidaimae police are questioning him and hospital staff. A second item: Happy Throat Cool, a throat medicine from Kansei Pharmaceutical released on January 25, sells out, and people ignore the dosage.",
+ "tone_profile": "Morning irritation and wry self-awareness. Study narration: messy, lived-in. News: flat anchor voice, formal.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "date card, noisy morning, study",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0055",
+   "mood": "smoking filler, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0077",
+   "mood": "messy room, desk, hi-fi/radio descriptions",
+   "pacing_hint": "short, wry"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0085",
+   "mood": "news broadcast",
+   "pacing_hint": "formal, steady"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0086",
+   "mood": "dismissal",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Date card: February 4, Jinguji Detective Agency.",
+  "News: Abe Susumu, 45, vice director of Ninomiya General Hospital in Setagaya Ward, Tokyo; suspected of stealing the hospital's drugs; discovered before dawn on the 3rd; Meidaimae police station is questioning Abe and hospital staff.",
+  "News: Happy Throat Cool, throat medicine released on the 25th of last month (January) by Kansei Pharmaceutical (漢正製薬), is sold out and gone from pharmacies nationwide; popular for its taste; many do not follow dosage, even people who do not need it.",
+  "Hazuki and Youko are heard offstage; Jinguji is alone in the study."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Hazuki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Where's the hairdryer?' shouted from another room."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Hazuki",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Old people usually wake early' = a jab at Jinguji (32) sleeping in."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compares his messy study to the tidy office."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Announcer",
+   "addressee": "listeners",
+   "register_level": "formal broadcast",
+   "register_shift": null,
+   "idiom_or_pun": "容疑者 = suspect (not yet convicted)",
+   "subtext": "Use 'suspect'; the 3rd is the date of discovery."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Announcer",
+   "addressee": "listeners",
+   "register_level": "formal broadcast",
+   "register_shift": null,
+   "idiom_or_pun": "先月25日 = on the 25th of last month",
+   "subtext": "The scene is February 4, so last month = January."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Announcer",
+   "addressee": "listeners",
+   "register_level": "formal broadcast",
+   "register_shift": null,
+   "idiom_or_pun": "ちまた = the public / the streets",
+   "subtext": "Concern over misuse is growing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

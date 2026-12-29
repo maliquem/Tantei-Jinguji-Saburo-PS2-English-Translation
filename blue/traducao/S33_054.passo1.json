@@ -1,0 +1,93 @@
+{
+ "summary": "School bonus case, resolution. The junior-high girl (name hidden) breaks down and confesses: she staged the theft, did not spend the money, knew the principal would never call the police, and even pointed the school to Jinguji's office, because she wanted to beat a real detective. Jinguji asks the principal to let it go, quoting the principal's own motto. The principal closes the case, though he did nothing.",
+ "tone_profile": "Gentle, slightly comic. Jinguji is kind and a little amused with the girl, polite with the principal; the girl is tearful and cheeky; the principal pompous. Ends on a deflating gag.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "Tearful confession; Jinguji patient and kind",
+   "pacing_hint": "Short lines with sobs; questions then answers"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0028",
+   "mood": "Light, comic wrap-up",
+   "pacing_hint": "Quick; the last two lines are the punchline"
+  }
+ ],
+ "invariants": [
+  "The money was not spent; she will give it back (0004).",
+  "She knew the principal would not report the theft to the police because he cares about the school's reputation (0006-0007).",
+  "She is the one who told the school about Jinguji's office, to challenge a real detective; she was sure she would win (0009-0011).",
+  "Jinguji uses the principal's own saying back at him: 'hate the sin, not the sinner' (0020-0022). Keep it a saying the principal could plausibly have said.",
+  "Principal grants forgiveness 'for the detective's sake' and warns her not to repeat it (0023-0024).",
+  "Her name is hidden (□□□□): never invent a name; Jinguji addresses her politely by name in 0001 (use a neutral address such as 'young lady').",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "the girl",
+   "register_level": "gentle, polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji speaks kindly to a child, politely using her (hidden) name with さん."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "the girl",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm the one who told them about your office': she is the reason the school hired Jinguji."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "the girl",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is disbelieving: all this crime for something so petty."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "the principal",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls the principal 校長先生 (formal title); 0017 the principal answers with 神宮寺さん."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "the principal",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "罪を憎んで人を憎まず: 'hate the sin, not the sinner'. Jinguji says it as if quoting the principal ('you said so yourself').",
+   "subtext": null
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "the principal",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "これにて一件落着: 'And so the case is closed!' (stock formula of historical dramas)",
+   "subtext": "Pompous catchphrase of a period-drama magistrate; the principal takes credit for ending the case."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "the girl (likely)",
+   "addressee": "the principal",
+   "register_level": "cheeky, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "SPEAKER LABEL IS WRONG in the original (known error, resumo). The tone (あんた, ～でしょ) is a cheeky retort at the principal, most likely the girl; the principal's 'Ow' (あう) follows. Translate as a spoken retort; do not assign it to Jinguji's narration."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

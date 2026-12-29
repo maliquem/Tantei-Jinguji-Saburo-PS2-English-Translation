@@ -1,0 +1,56 @@
+{
+ "summary": "Explanatory page on the series tradition of passwords: four-letter alphabet codes typed from the title screen unlock extras. This page appears because the player typed AAAA; it ends with a hint word, DETC.",
+ "tone_profile": "Polite desu/masu game-staff voice, friendly and slightly playful, addressed to the player. Short boxes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "friendly, explanatory",
+   "pacing_hint": "Heading then the rule of passwords, then a meta wink: 'you entered AAAA so this text started'."
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0009",
+   "mood": "teasing hint",
+   "pacing_hint": "Warning that passwords hide anywhere; closing line is a one-word signature password."
+  }
+ ],
+ "invariants": [
+  "Passwords are four-letter alphabet strings entered via the Password menu on the title screen; correct entry starts something tied to that password.",
+  "This page was started by AAAA, shown in {c2}...{c0}; copy ＡＡＡＡ as ASCII AAAA.",
+  "Hints: passwords are hidden in many places; they do not always show up in the message window and are not always labeled 'password'; watch for any four-letter alphabet string.",
+  "Closing word ＤＥＴＣ in {c2} = ASCII DETC; do not translate or explain (this is the signature password for the title screen).",
+  "Heading (0000, 0009) is framed by ■ with {c2}; it contains the term 'Password' in 「」.",
+  "Lines 0010 and 0011 are pre-filled menu entries."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the game staff",
+   "addressee": "the player",
+   "register_level": "polite desu/masu",
+   "register_shift": null,
+   "idiom_or_pun": "恒例 = customary/traditional (series tradition)",
+   "subtext": "Series regulars know this feature already."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the game",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Meta joke: this page exists because the player typed the password AAAA."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the game staff",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "最後に一言 = 'one last word'; the word is the password itself",
+   "subtext": "A password disguised as a sign-off. Leave unexplained."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

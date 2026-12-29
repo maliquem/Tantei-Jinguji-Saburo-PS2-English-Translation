@@ -1,0 +1,110 @@
+{
+ "summary": "Kabukicho on a cloudy but dry day. Jinguji comes back from Garandou or arrives for the first time; the block holds smoking boxes, the shared mood boxes, the cigarette machine purchase and the Surroundings, Shops, Sign and Garandou looks: crowds, shops that vanish and reopen overnight, same-looking signs. Garandou is an old antique shop that reminds him of a twin in Nakano.",
+ "tone_profile": "Dry, observant city narration with mild irony about the neon town's churn and the noise of signs. Short sentences. A tired humor under it.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "wry, absorbed",
+   "pacing_hint": "arrival, cigarette machine, lighting up"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0121",
+   "mood": "idle, reflective",
+   "pacing_hint": "shared mood boxes then menus and prompts"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0143",
+   "mood": "observant, ironic",
+   "pacing_hint": "look boxes in any order, two or three short sentences each"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0150",
+   "mood": "curious",
+   "pacing_hint": "first sight of the shop, then repeat visits"
+  }
+ ],
+ "invariants": [
+  "It is not raining but it will probably rain again (0126-0127).",
+  "Garandou is an antique shop in Kabukicho that looks old and out of place; an identical shop used to be in Nakano (0150).",
+  "Marlboro in a red pack from a cigarette machine (0015)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "天気の気まぐれとは無縁 = untouched by the whims of the weather",
+   "subtext": "the town ignores the sky"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "people come for the name"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "舞台 = stage",
+   "subtext": "each person plays their own life on the same stage"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "満員電車 = a packed commuter train",
+   "subtext": "shops crammed in like rush-hour riders"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "so alike they only confuse customers"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "so loud and yet nobody notices them"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "客の心をつかむ = hook the customers",
+   "subtext": "the old look might be a selling point"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "同じ店が中野にあった: the same shop stood in Nakano before"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

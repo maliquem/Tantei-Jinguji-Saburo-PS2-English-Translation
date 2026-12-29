@@ -1,0 +1,17 @@
+{
+ "summary": "Prompt to leave the jukebox; Yes/No.",
+ "tone_profile": "Neutral system text: short, plain, polite; no character voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "procedural",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Yes/No supplied. 0000: jukebox (ジュークボックス), the CD-changer jukebox."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,174 @@
+{
+ "summary": "Nurses' station, second floor. Jinguji chats with Nanami, is told off for reaching for a cigarette and for his phone, and in the key cutscene is introduced to Dr. Fujisaki, who knew him only as 'Yamada' from the earlier cover story; Jinguji reveals he is the detective Ninomiya hired, and Fujisaki agrees to talk in the lounge.",
+ "tone_profile": "Nanami polite, nervous, warm; Fujisaki polite, eager and a little startled; Jinguji courteous.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "light, comic",
+   "pacing_hint": "quick; smoking gag"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0069",
+   "mood": "neutral",
+   "pacing_hint": "menu text and item reactions"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0083",
+   "mood": "calm",
+   "pacing_hint": "short descriptions"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0109",
+   "mood": "friendly",
+   "pacing_hint": "Nanami's chatter"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0125",
+   "mood": "careful, revealing",
+   "pacing_hint": "Fujisaki's lines are a bit stiff"
+  }
+ ],
+ "invariants": [
+  "Jinguji used the cover name 'Yamada' and a pharma-company ID (back of the visitor pass reads DOCT) earlier; Nanami and Fujisaki are only now learning he is a detective.",
+  "He tells them Ninomiya hired him over Abe's matter.",
+  "Hazuki improvised the 'Yamada' introduction when police were in the hospital.",
+  "DOCT is copied letter by letter; it marks a pharmaceutical company ID, not a person.",
+  "Fujisaki is Abe's former assistant and finds Abe's arrest suspicious.",
+  "Nanami's surname is Sugihara; Jinguji thanks her by it when leaving.",
+  "Nanami already has Jinguji's card; Fujisaki receives it now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence is cut off: he reached for a cigarette."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Fujisaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "喫煙所 = smoking area (the lounge)."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "hurt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker is hurt by something Jinguji did in the phone branch; keep it vague."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Fujisaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ＤＯＣＴ = four-letter code, copy as DOCT; ID for drug-company reps."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fujisaki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "表向きは = on the surface / officially.",
+   "subtext": "Reveals his cover."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Fujisaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls him Yamada, the false name."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeats the name, puzzled."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fujisaki and Nanami",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits he is the detective hired by Ninomiya."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Fujisaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: 'then Mr. Yamada was…'"
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fujisaki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "機転を効かす = to think on one's feet.",
+   "subtext": "Hazuki improvised the alias when police were around."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Fujisaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether the hiring was by Ninomiya, tying the cover to Abe's case."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Fujisaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says Abe's arrest always seemed odd to him: 'so sudden'."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Fujisaki",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Invites him to move away from the nurses; leads to the lounge."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "杉原さん = Ms. Sugihara, Nanami's surname."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

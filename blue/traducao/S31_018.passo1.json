@@ -1,0 +1,408 @@
+{
+ "summary": "Phone menu, part 3: Aiko has vanished after the deduction and Jinguji is racing to find her. He calls Youko (nostalgic, she is helping), Kumano (the police join the search), Mika at the Lifeboat and Sai, and tells them his conclusion that Aiko is probably at Studio 'Bird' in Ichigaya. Other branches are short check-ins after the case (Miyoshi dozing, Kobayashi about to cash in favors, Mizuno, Kasumi, Manami, Hasegawa, Naoki) and refusals ('no time, hurry'). The hospital: Shimizu or Ishigami say Eddie turned sharply worse this morning.",
+ "tone_profile": "Urgent, anxious narration with dry asides; clipped, tired phone talk; short warm moments with Kasumi and Manami; Sai gruff, then drained; comic relief only from Miyoshi dozing off and Kobayashi's drinking tally.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "hurried, wry",
+   "pacing_hint": "Menu and 'no time' refusals; the habit-call to the office repeated from the earlier menu"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0051",
+   "mood": "tender, urgent",
+   "pacing_hint": "Youko call: nostalgic, short; he gives her the location and she moves at once"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0113",
+   "mood": "urgent, trusting",
+   "pacing_hint": "Kumano answers; Jinguji asks police help and plans where to look next; trailing 'who knows Aiko best'"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0165",
+   "mood": "drained, comic",
+   "pacing_hint": "Miyoshi falls asleep mid-call; Kobayashi gloats; Mizuno says the boss is out"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0258",
+   "mood": "warm, brief",
+   "pacing_hint": "Bar Kasumi, Django, SO-WHAT office: repeats of earlier calls; refusals say 'hurry'"
+  },
+  {
+   "start_line_id": "0259",
+   "end_line_id": "0326",
+   "mood": "grave",
+   "pacing_hint": "Hospital: Eddie sharply worse; Shimizu and Ishigami are short and strained"
+  },
+  {
+   "start_line_id": "0327",
+   "end_line_id": "0354",
+   "mood": "tense",
+   "pacing_hint": "Lifeboat: nobody answers, or Mika responds and notes the place"
+  },
+  {
+   "start_line_id": "0355",
+   "end_line_id": "0394",
+   "mood": "quiet",
+   "pacing_hint": "Hasegawa doubts the outcome; Naoki is teasing; refusals"
+  },
+  {
+   "start_line_id": "0395",
+   "end_line_id": "0436",
+   "mood": "anxious, then moving",
+   "pacing_hint": "Sai calls: first searching, then told the place and says his strength just drained away; farewell line asks Jinguji to bring Aiko back"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are non-sequential.",
+  "Aiko has disappeared; Jinguji's conclusion from his information: she is most likely in Studio 'Bird' in Ichigaya (『バード』). Youko, Mika and Sai each say they will tell the others. Chau and the others are searching her likely places; Sai is searching too; the police take the streets.",
+  "Kumano (ワシ, 君 for Jinguji, ～じゃ ending) pledges police help; he speaks of an 'ill feeling' about Aiko's timing. He calls her 藍子 and uses 日比野藍子 in full once (0060).",
+  "In 0078 Kumano says Jinguji looked very pale earlier.",
+  "Eddie turned sharply worse this morning: Shimizu says 'maybe not even today' (今日もつか), Ishigami says 'maybe not until tomorrow' (明日までもつか). Keep both as written (different branches).",
+  "Sai tells Jinguji he cannot come because his strength suddenly drained away; he asks Jinguji to take care of Aiko and tells him the others are there too.",
+  "Hasegawa wonders whether this was right; Jinguji says only that he did his job and Hasegawa did his.",
+  "Miyoshi falls asleep during the call (0126) and Jinguji wakes her; Kobayashi will 'collect on piled-up favors' and drink as much as he likes.",
+  "Boxes ending without a closing quote continue into the next box (e.g. 0045-0046, 0057-0058, 0269-0270, 0300-0301).",
+  "0045 is already translated up to 'I see…': the quote stays open into 0046."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ",
+   "subtext": "Calling Youko feels strangely nostalgic since he has not done it in a while; she has left the office."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is helping to search for Aiko; he wonders if she has found anything."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She still calls him 先生 = 'Boss'."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "スタジオ『バード』",
+   "subtext": "'Based on the information I've got, Aiko is most likely at Studio Bird in Ichigaya'; the studio name is quoted, spell it 'Bird'."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん",
+   "subtext": "He decides to report to Kuma even though he should be hurrying; use 'Kuma'."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "おおう / どらんよ",
+   "subtext": "Hearty greeting; 'we haven't got a lead here yet'."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "念のため",
+   "subtext": "'Just in case': the police keep looking in any event."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ちょうどよかった…熊さんだ' / 'my luck has turned': a small relief."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'さっき' = earlier, when they met; he noticed Jinguji looked unwell."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'At a time like this': she vanished just when it matters; he does not say why."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "周達 = Chau and the others",
+   "subtext": "Division of labor: police do the streets, Chau and the others cover her usual places, Sai roams, so Jinguji looks for new leads."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing question 'who knows Aiko well…?' ends the branch: do not name the person."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": "a woman at the Yodobashi desk",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "熊野警部 = Inspector Kumano",
+   "subtext": "Formal: he asks by rank and name; she calls Kumano by surname only."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, exhausted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ふぁい / ふぇ / ぐぅ = sleepiness; convey by trailing off and a yawn-like pause, not spelled sounds."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "ゆっくり寝てやります",
+   "subtext": "'I'm going home to sleep as long as I like'."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I do it because I want to': he waves off her thanks."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "loud, boastful",
+   "register_shift": null,
+   "idiom_or_pun": "俺様",
+   "subtext": "'It was nothing much for a big shot like me'."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "loud",
+   "register_shift": null,
+   "idiom_or_pun": "貸しを清算",
+   "subtext": "He will cash in all the favors he has been stacking and drink to his heart's content."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "regional yakuza, polite",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = Imaizumi",
+   "subtext": "'The boss isn't in the office right now'; he offers to pass on a message in ワシ speech (plain 'I')."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same as the earlier menu: this branch repeats the Kasumi and Manami calls."
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0269-0270 are one speech: 'Sorry… she can't leave her work right now'; the nurse's name is not repeated."
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, shaken",
+   "register_shift": null,
+   "idiom_or_pun": "今日もつかどうか",
+   "subtext": "'He took a sudden turn this morning… we don't know if he'll last the day.'"
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, pleading",
+   "register_shift": null,
+   "idiom_or_pun": "これで終わりじゃないですよね",
+   "subtext": "'You won't stop here, will you?': she means his search for the song; he answers he will find a way."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, clinical",
+   "register_shift": null,
+   "idiom_or_pun": "明日までもつかどうか",
+   "subtext": "Doctor says 'tomorrow', nurse says 'today'; keep each as written."
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No answer at the Lifeboat: 0331 'something wrong?' vs 0336 'everyone is out looking for Aiko'."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses Mika will be there."
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual-bright",
+   "register_shift": null,
+   "idiom_or_pun": "…っと",
+   "subtext": "She repeats the place name aloud while noting it down."
+  },
+  {
+   "line_id": "0365",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "formal, subdued",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'But was this really the right thing?': a lawyer's doubt about the outcome; do not say which."
+  },
+  {
+   "line_id": "0367",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite, weary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I did my job, you did yours; that's all.'"
+  },
+  {
+   "line_id": "0372",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'事件は終わりを告げた': 'The case had come to an end': a refusal line for this call."
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same joke as the earlier menu: 'next time buy me something better'."
+  },
+  {
+   "line_id": "0395",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm at the Lifeboat, so let me check whether Sai is here first': narration uses bare 崔."
+  },
+  {
+   "line_id": "0411",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, anxious",
+   "register_shift": null,
+   "idiom_or_pun": "馬鹿な事",
+   "subtext": "A euphemism for a rash act; he fears something and does not say what. Keep vague."
+  },
+  {
+   "line_id": "0427",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, soft",
+   "register_shift": null,
+   "idiom_or_pun": "力が抜けちまった",
+   "subtext": "'All my strength just drained out of me': relief and exhaustion; no illness is stated."
+  },
+  {
+   "line_id": "0430",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You'll be fine' (あんたなら大丈夫): trust, not flattery."
+  },
+  {
+   "line_id": "0434",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Take care of Aiko for me.'"
+  },
+  {
+   "line_id": "0436",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Final refusal: no more calls; to Studio Bird."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

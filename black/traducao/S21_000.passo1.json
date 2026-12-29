@@ -1,0 +1,743 @@
+{
+ "summary": "Phone menu while heading to or after meeting Ninomiya. Jinguji can call the office (Youko answers), Youko's phone (she answers 'Misono'), Kuma's direct line (Miyoshi or Kobayashi picks up), an unnamed number that is off, and the Ninomiya house, which switches him through to the hospital.",
+ "tone_profile": "Dry, plain first-person; phone dialogue is polite but warm between Jinguji and Youko, comic when he plays the fool.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "neutral",
+   "pacing_hint": "short menu prompts"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0063",
+   "mood": "light, comic, domestic",
+   "pacing_hint": "quick polite banter; comic exasperation from Youko"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0124",
+   "mood": "light, comic, domestic",
+   "pacing_hint": "same calls via Youko's own phone"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0170",
+   "mood": "light, comic",
+   "pacing_hint": "Miyoshi odd and cheerful; Kobayashi loud"
+  },
+  {
+   "start_line_id": "0171",
+   "end_line_id": "0176",
+   "mood": "flat",
+   "pacing_hint": "out of service message"
+  },
+  {
+   "start_line_id": "0177",
+   "end_line_id": "0256",
+   "mood": "formal, concerned",
+   "pacing_hint": "Ninomiya's calls change with story state"
+  },
+  {
+   "start_line_id": "0257",
+   "end_line_id": "0333",
+   "mood": "neutral",
+   "pacing_hint": "contact list entries, ready"
+  }
+ ],
+ "invariants": [
+  "Youko and Jinguji: she calls him 先生 (Boss) and is polite; the office joke is that he phones her while he is in the office (0054-0056, 0117).",
+  "Receipts and the tax return (確定申告): she tells him not to expense receipts nobody can explain (0032); he says he will be careful (0035); last year he heard the same around this season (0039).",
+  "Kuma's cell phone is in for repair (0160-0161), which is why Jinguji calls the station; the station phone is answered by Miyoshi (forensics officer) or by Kobayashi, who says Kuma is out on rounds (0155).",
+  "Ninomiya has not yet heard from his daughter (0212); Jinguji says he will find her himself (0215).",
+  "Home and hospital are linked by an internal line (0205, 0219); the woman who answers at the house is household staff.",
+  "Hazuki is believed to be at a friend's house (0252)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain self-question",
+   "register_shift": null,
+   "idiom_or_pun": "電話をしまおうか？",
+   "subtext": "'Should I put the phone away?' (hang up and pocket), reply options Yes/No are fixed."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "caller",
+   "register_level": "polite office phone register",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answers with the office name: 'Jinguji Detective Agency.' (神宮寺探偵事務所です)"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual with a friend",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れ",
+   "subtext": "お疲れ is a work greeting, not 'You must be tired'. 'Hey, it's me.' 俺だよ is the usual phone self-introduction."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れさまです",
+   "subtext": "Stock greeting between colleagues: 'Oh, Boss. Hi.' Not 'Good work'."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is on his way to Director Ninomiya; 二宮院長 = Director Ninomiya."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll be at the office, so tell me if you need anything.'"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Just finished talking with Director Ninomiya.'"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He withholds details (詳しい事は後で) and says he is in a hurry: do not make up the reason."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I don't know when I'll be back, but hold the office for me.' 頼んだよ = counting on you."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "確定申告",
+   "subtext": "Tax return time; she is pulling receipts together (領収書). Not 'closing the books'."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "経費で落とす",
+   "subtext": "経費で落とす = write it off as a business expense. Receipts 'nobody can tell what they were for' (何に使ったのかわからない). Dry scolding."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, sheepish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits he tried: 'Not allowed, huh?' 駄目か、やはり = he knew."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flat 'No.' deadpan, no softening."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ≈ hint (Ninomiya 'Yes, please do.') is a different speaker; she says 'Right, please do.'"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "去年もこの時期に = same time last year (tax season). Wry."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: 'I never learn.' Do not use 'grow'."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're very late; where are you?' ずいぶん遅い = he should have been back."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, dry",
+   "register_shift": null,
+   "idiom_or_pun": "あがって",
+   "subtext": "あがる = come up: the office is upstairs. 'Instead of calling, why not come up?' Deadpan, fond."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, startled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is in the same room: 先生！？ = 'Boss!?'."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, bewildered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "何をなさっているんですか = 'What are you doing?' polite, bewildered not angry."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, evasive",
+   "register_shift": null,
+   "idiom_or_pun": "気分転換",
+   "subtext": "'Just a change of pace.' He is bored."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "人を使って遊ぶ",
+   "subtext": "'Don't play around with people for a change of pace.' 使う = use someone as a toy."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, exasperated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You do the strangest things sometimes.' もう… = a sigh."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd been scolded…' passive; keep the sheepish ellipsis."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Youko",
+   "addressee": "caller",
+   "register_level": "polite phone register",
+   "register_shift": null,
+   "idiom_or_pun": "御苑です",
+   "subtext": "Youko answers her own phone with her surname: 'Misono speaking.' (御苑 = Misono). Not the agency name."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Boss, you're in the office…' trailing; she is right in front of him."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma's direct line at the station. Fixed English given."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Miyoshi (女の声)",
+   "addressee": "caller",
+   "register_level": "casual, bright",
+   "register_shift": null,
+   "idiom_or_pun": "はぁい",
+   "subtext": "Unnamed until 0131; casual office answer: 'Yodobashi Station.' The voice is familiar to Jinguji."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どう聞いても",
+   "subtext": "'Sure doesn't sound like Kuma. Not by any stretch.' Mild teasing."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": "熊野はただ今、出掛けております",
+   "subtext": "Humble speech about her own colleague: 'Inspector Kumano is out right now' (table: Miyoshi → Inspector Kumano)."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "三好志保（みよし　しほ）",
+   "subtext": "Kana gloss in the original; English: Shiho Miyoshi. 腕利き = crack/ace."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mr. Jinguji; polite long-time-no-see."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why is a forensics person answering the Criminal Investigations phone?' 刑事課 = Criminal Investigations."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, odd",
+   "register_shift": null,
+   "idiom_or_pun": "行きがかり上",
+   "subtext": "行きがかり上 = 'it just worked out that way, by circumstance'. Her apology for the dull reason is deadpan humor: 'Sorry it's such a boring reason.'"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nobody expects it to be interesting, so don't worry.' Deadpan retort."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, odd",
+   "register_shift": null,
+   "idiom_or_pun": "楽しくやってます",
+   "subtext": "'With so many cases lately I'm having fun.' A forensic officer who enjoys cases: bright, slightly off; do not soften."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Still an oddball.' 風変わり = quirky, eccentric."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cuts the call off: she has a meeting."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Kobayashi (男の声)",
+   "addressee": "caller",
+   "register_level": "loud, rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Barks into the phone: 'Yodobashi Station!' The voice is recognized in the next lines."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, loud",
+   "register_shift": null,
+   "idiom_or_pun": "おめぇ",
+   "subtext": "'That voice! You're Jinguji, aren't you?' Casual rudeness among friends, おめぇ = you."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Inspector Kobayashi?' per table (小林さん → Inspector Kobayashi)."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "何しに電話かけてきやがった",
+   "subtext": "'What do you want calling here?' gruff, not hostile."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "名物",
+   "subtext": "名物 = the local personality/fixture. 警部補 = Assistant Inspector."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "外回り",
+   "subtext": "'Out on rounds (outside the station).'"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, boastful",
+   "register_shift": null,
+   "idiom_or_pun": "この俺様が",
+   "subtext": "俺様 = 'yours truly'; offers to take a message with a swagger."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If it's nothing important, don't call the station.' gruff."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma has no cell phone at the moment (it is being repaired, 0161), which is why Jinguji called the station."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "言ってやがったな",
+   "subtext": "'He said something about sending it for repair.' やがる = coarse, not insulting."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're as lively as ever, Kobayashi.' 小林さん → 'Kobayashi'."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Have to be. Otherwise I couldn't keep going.'"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders whether Kuma is busy; mild concern."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Recorded voice",
+   "addressee": "caller",
+   "register_level": "recorded message",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Out of service area; ready English."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "出ない",
+   "subtext": "The recipient is not named in the text: do not name the person; 'No answer.'"
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Ninomiya",
+   "addressee": "caller",
+   "register_level": "formal phone register",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Picks up on the hospital line after being connected; calls him Mr. Jinguji."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先程、お電話をいただいた = Ninomiya phoned him earlier today, the call that began the job."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, polite lie",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he is still at the office and about to leave; no exaggeration."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, taken aback",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You haven't left yet?' mild reproach, not anger."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "手惑いまして",
+   "subtext": "Original typo for 手間取る: 'I had trouble getting ready.'"
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I might have made a bad impression.' 少し = a little."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "とにかく",
+   "subtext": "とにかく = 'in any case'; do not use 'Anyway'. 'Better hurry.'"
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "二宮先生 = Dr. Ninomiya, as in S16_000; after the first call he is the doctor."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Household woman (女の声)",
+   "addressee": "caller",
+   "register_level": "polite, servant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "二宮でございます = 'This is the Ninomiya residence.' She is household staff; she calls Ninomiya 旦那様 (the master) in S21_001. Do not make her a family member."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Household woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, servant",
+   "register_shift": null,
+   "idiom_or_pun": "うかがっております",
+   "subtext": "'I've been told about you': Ninomiya told them."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nothing in particular has moved, but…' a courtesy check-in."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, worried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それがまだ…: not yet, trailing; his composure cracks next (0214)."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Ninomiya",
+   "addressee": "himself",
+   "register_level": "formal, cracks",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A sigh and her name: はぁ…葉月… spoken to himself."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, reassuring",
+   "register_shift": null,
+   "idiom_or_pun": "必ず私が見つけ出します",
+   "subtext": "A promise: 'I'll definitely find her.' お嬢さん = your daughter."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Contact me at once if you learn anything about Hazuki.' 葉月 by first name."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hospital vs home: 'I'm at the hospital, but call the house and they'll get me.'"
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "内線",
+   "subtext": "内線 = internal line (home and hospital are linked)."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "杉原奈々美さん → Nanami Sugihara; he met and spoke with her earlier."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "How did it go? (どうでした) said eagerly."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She told me various things that may help the investigation.' No detail."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ひとまず",
+   "subtext": "ひとまず = 'for the day / as a first stopping point'; avoid 'For now'. 切り上げさせていただきました = I've wrapped up the search (humble)."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks Hazuki is at a friend's house and in little danger: 判断しています. This is his belief, not a fact."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Closing line: 失礼します, ready English."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

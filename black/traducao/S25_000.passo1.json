@@ -1,0 +1,130 @@
+{
+ "summary": "First deduction board: Jinguji reasons about how long Hazuki intends to stay away and where she is likely to turn up. Two questions: (1) which item she took shows a long runaway (right: the phone charger's AC cord; wrong: clothes in the closet, nail clippers, paperbacks); (2) which places she is likely to visit and where he can find her (right: manga cafe, burger shop, convenience store (Smile Mart); wrong: clothing store, beauty salon, video rental, movie theater).",
+ "tone_profile": "Jinguji thinking aloud in first person, past-free present: dry, reasoned, a little weary ('Let's think again'). Wrong answers get a short self-correcting rebuttal and 'think it over again'; the right answer gets a confident explanation. Board labels (quadro) are clipped.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "reflective",
+   "pacing_hint": "prompt and framing: what the room search gave him"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0019",
+   "mood": "reasoning, then satisfied",
+   "pacing_hint": "Q1: clothes, nail clippers and paperbacks are rejected, the charger cord is confirmed"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0061",
+   "mood": "reasoning, listing options",
+   "pacing_hint": "Q2: pick three places in turn; each wrong place gets a short rebuttal; summary and 'the shop Karako is still unknown'"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0090",
+   "mood": "label",
+   "pacing_hint": "board headers and repeated option labels"
+  }
+ ],
+ "invariants": [
+  "Q1 right answer: the charger cord (AC adapter cord of her cell phone); she would not take it for a day or two. Wrong: clothes in the closet (could be at the cleaners; he never knew how many she had), nail clippers (no evidence they were ever there), paperbacks (no evidence).",
+  "Q2 right answers: manga cafe (free drinks, open 24 hours, students cannot get hotel rooms), burger shop (cheap food, regular spots), convenience store Smile Mart (not a big chain, so there may be a reason, e.g. someone she knows). Wrong: clothing store (no need to buy more clothes), beauty salon (near home, risk of meeting acquaintances), video rental (same), movie theater (possible but hard to find her).",
+  "She is assumed to be on a long runaway living as she normally does; the area is Higashi-Shinjuku; Karako is still an unknown shop.",
+  "Option names on the board and in the menu must match: Manga Cafe, Clothing Store, Beauty Salon, Video Rental Store, Movie Theater, Burger Shop, Convenience Store; cord = Charger Cord; the same words are reused in the board as labels.",
+  "The Q2 menu is asked three times (first pick, next, then the rest); the same seven options appear each time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three things were gained from the room: Hazuki's tastes, her rough range of movement and the rough length of the runaway."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts with the period: even if exact things are unknown, something in the room showed her intent in leaving."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "オチ",
+   "subtext": "'The punch line might be that they were all at the cleaners', wry; he did not know her original wardrobe."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rebuttal for the nail clippers and books: he cannot even say they were in the room, so cannot say she took them."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No trace in the room that nail clippers ever existed; speculation without basis is not allowed."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not a half-hearted runaway, which is trouble for me': wry."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0044 describes manga cafes; 0045 'being a student, Hazuki cannot stay in a hotel, so she will likely visit'; the subject of 0045 is Hazuki, the sentence is truncated in Japanese."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "大手チェーン店じゃない",
+   "subtext": "Smile Mart is not a major chain, which hints at a reason she goes there specifically (something only there, or knowing the clerk)."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "網を張る",
+   "subtext": "Set a net: stake out the shops so she is caught when she shows up."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He still does not know what Karako is and must ask someone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

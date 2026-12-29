@@ -1,0 +1,156 @@
+{
+ "summary": "Kuma arrives early at the office. Jinguji tells him the insurance-murder suspicion; they talk about the stabbing case that has stalled, Vice Director Abe's death, and the stolen drug case. Jinguji nearly mentions the woman, then keeps her out of it.",
+ "tone_profile": "Warm old-friends banter first (Kuma teasing, Youko smiling), then serious, low and tired. Kuma: gruff fatherly 'ワシ' voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "warm, teasing",
+   "pacing_hint": "smoking banter; Kuma jokes about smoking and about being kept waiting"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0094",
+   "mood": "routine",
+   "pacing_hint": "menus and descriptions"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0122",
+   "mood": "grave",
+   "pacing_hint": "detectives talking shop; short sentences; Kuma cautious"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0140",
+   "mood": "pragmatic, hopeful",
+   "pacing_hint": "drug-diversion case, then a half-swallowed remark and a friendly ending"
+  }
+ ],
+ "invariants": [
+  "Kuma came early because Jinguji sounded serious on the phone (0003).",
+  "Kuma has been cutting back on cigarettes (0012) and urges Jinguji to do the same (0015).",
+  "Serial stabbing case: stalled, no clue about the culprit; the scene is giving up; no evidence despite how flashy the case was (0097-0100).",
+  "Jinguji tells Kuma about serial insurance murder, a clever one (0104-0105). There is no physical evidence, only circumstantial (0107-0108).",
+  "Death certificates show nothing suspicious (0110). The bodies are long cremated (0112). Muscle relaxant is reportedly undetectable after cremation (0113).",
+  "Vice Director Abe, thought to be involved, is dead (0114). Jinguji suspects he was killed to destroy evidence (0115); officially it is treated as suicide (0121).",
+  "He says Abe struck him as too brazen to kill himself (0119-0120).",
+  "Kuma knows someone at the precinct handling the drug-diversion case; they are stuck on the trading partners (0124-0125).",
+  "Kuma will check whether a damage report was filed (0128); if so, an official investigation may be possible (0129).",
+  "Jinguji starts to mention testimony and the woman, then drops it (0132-0135). The woman is not named to Kuma.",
+  "Kuma will go back to the station and ask for an investigation (0137); he wants a drink in return (0139).",
+  "Kuma is 56; he calls himself an old man (0017).",
+  "Smoking and empty-pack lines are small, wry and keep the series wording; the 'I lit a cigarette' family stays identical wherever it recurs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He picked up Jinguji's worry and hurried over."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "バカバカ = 'like crazy' repeated, which sounds like 'idiot, idiot'; the joke already has English.",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He means smoking by habit is an addiction/disease."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "pouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A sulk after being teased."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff teasing",
+   "register_shift": null,
+   "idiom_or_pun": "携帯魔人 = cell-phone fiend, invented word.",
+   "subtext": null
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Kuma",
+   "addressee": "Youko",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sets up a joke; Youko plays along with 'three minutes'."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Kuma",
+   "addressee": "Youko",
+   "register_level": "jokingly petty",
+   "register_shift": null,
+   "idiom_or_pun": "イジメる = bully, tease.",
+   "subtext": "Her honest answer ruins his teasing."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "あの世 = the other world: dead, bluntly.",
+   "subtext": "Abe is called 'thought to be involved' (とされる): allegation, not proven."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "low",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably' = his guess, no evidence."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼 = Abe."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decides not to bring up the woman to Kuma."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "とびきり上等のヤツ = the very best stuff, i.e. drink.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,304 @@
+{
+ "summary": "Touko's farewell mail, sent automatically after 72 hours without her updating the mailer. She tells him she is probably dead, asks him to carry on, explains that she hid the evidence on a provider server, that Iwabe's men had been watching her, that her bar story to him was made up, that the photo of Abe is Shiono's, and that she wants the Iwabe-gumi destroyed, not just a few thugs jailed. She signs with her name.",
+ "tone_profile": "A formal, polite letter in Touko's own voice but softer and more exposed than her speech in life: complete polite sentences, apologetic, steady, with a crack at the end. Self-deprecating touches ('I'm an awful woman, aren't I'). No jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "grave, formal",
+   "pacing_hint": "opening: thanks, mechanism, appeal"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0030",
+   "mood": "confessional, anxious",
+   "pacing_hint": "she tells him why she pulled away and that she lied"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0050",
+   "mood": "urgent, resolute",
+   "pacing_hint": "evidence, Shiono, her request"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0052",
+   "mood": "quiet, trembling",
+   "pacing_hint": "last request and signature"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0090",
+   "mood": "functional",
+   "pacing_hint": "smoking, screen and street texts"
+  }
+ ],
+ "invariants": [
+  "The mail is a dead-man switch: sent if she has not updated the mailer for 72 hours (0003-0004). Stay exact: 'three days'.",
+  "If she is still reachable he should call and laugh it off (0005-0006): her wish, written half-hoping.",
+  "The evidence is on the provider's server (0011) so a raid on her room or PC would not destroy it (0012).",
+  "She noticed Iwabe-gumi surveillance when Jinguji showed her a photo at the bar: the man loitering by the South Exit was the man who had been tailing her (0016-0017).",
+  "She decided to cut contact with him (0022-0023); she admits she had dragged him in (0024). 0028: she lied to him; 'what I told you at the bar was all made up'. The extent is vague: do not specify what.",
+  "The photo with Abe was taken by her former lover Yuuichi Shiono; it was sent to her one week after his death (0033-0034). Using the provider to hide evidence was his idea (0035).",
+  "Difference from Shiono: he told her to take the evidence to the police; she meant to take revenge herself (0036-0037).",
+  "Her request: destroy the Iwabe-gumi, not merely a few thugs (0039-0040); the evidence plus his findings can move the police (0041); at least Iwabe and Abe's collusion can be exposed (0042).",
+  "0050: 'I got your revenge' is what she wants to say to Shiono ('that man').",
+  "Signature: 氷室透子 aligned to the right with spaces; keep it as a signature line (Touko Himuro).",
+  "The 『…』 is the document frame, opening in each box and closing at the very end."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the story",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The display changes to the mail text."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thanks him for 'receiving what I left in your hands'."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "この世にはいない = no longer in this world",
+   "subtext": "Plain, not melodramatic."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "メーラー設定を７２時間更新しなかった時 = when I fail to update my mailer settings for 72 hours",
+   "subtext": "Technical mechanism, state exactly."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A little hope that this is a prank."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She quotes the line she hopes he will say."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, solemn",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her last request follows."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, solemn",
+   "register_shift": null,
+   "idiom_or_pun": "復讐をなし遂げたかった = I wished to see my revenge through",
+   "subtext": "Revenge, not 'justice'."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": "from 'I' to a direct appeal using 神宮寺さん",
+   "idiom_or_pun": "遺志 = her last will, what she wanted done",
+   "subtext": "Choose how to render 神宮寺さん (Mr. Jinguji or bare name); the letter is more formal than her speech."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "命を懸けて = risking life",
+   "subtext": "She and Shiono."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, anxious",
+   "register_shift": null,
+   "idiom_or_pun": "監視されていた = being watched",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あの南口にたたずんでいた男 = that man standing around at the South Exit (in the photo)",
+   "subtext": "He showed her a photo at the bar; one man matched her tail."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「偶然」 = coincidence (in brackets as a small hope)",
+   "subtext": "She had hoped it was chance until she saw it was not."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, flat",
+   "register_shift": null,
+   "idiom_or_pun": "ただで済むはずがない = they won't let it go free",
+   "subtext": "They would kill her."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "判断 = judgement",
+   "subtext": "She chose to protect him."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, ashamed",
+   "register_shift": null,
+   "idiom_or_pun": "作り話 = a made-up story",
+   "subtext": "A lie about the bar story; the original does not say which parts."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "同情 = sympathy",
+   "subtext": "She feared he would abandon her only if he did not pity her; she used his kindness."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "嫌な女ですよね = I'm a nasty woman, aren't I",
+   "subtext": "Wry and sorry, the nearest she comes to humour."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "元恋人 = former lover",
+   "subtext": "Shiono took the photo."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "死後１週間経って = a week after his death",
+   "subtext": "The photo reached her a week after he died."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あの人 = 'that man', Shiono",
+   "subtext": "Provider-hiding trick was his."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あいつら = those scum",
+   "subtext": "Rare roughness: personal hatred."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, bitter",
+   "register_shift": null,
+   "idiom_or_pun": "しっぽ切り = lizard's-tail cutting (scapegoats); チンピラ = punks",
+   "subtext": "Two or three small fry arrested is not enough."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "根絶やし = rooted out",
+   "subtext": "Wipe out the Iwabe-gumi."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "無理にとは言いません = I'm not forcing you",
+   "subtext": "She admits the danger."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, trembling",
+   "register_shift": null,
+   "idiom_or_pun": "仇を取る = avenge",
+   "subtext": "What she imagines telling Shiono."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Touko (writing)",
+   "addressee": "Jinguji",
+   "register_level": "polite, quiet",
+   "register_shift": null,
+   "idiom_or_pun": "氷室透子 = signature, right-aligned",
+   "subtext": "End with name only."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Back to ordinary narration: smoking."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

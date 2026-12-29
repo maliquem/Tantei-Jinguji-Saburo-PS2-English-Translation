@@ -1,0 +1,108 @@
+{
+ "summary": "Evening, Jinguji at the office before the night break-in at the hospital. Youko hands him a spare pack and wishes him luck. By phone he and Director Ninomiya settle two favors: confirm around 11 whether Vice Director Abe heads for the pharmacy (no tailing), and tell him the moment Abe goes to the on-call room, where he will be quietly watched. Jinguji will search Abe's office after midnight, when the drug should be there. Ninomiya is eager; Jinguji privately fears an amateur's zeal backfiring.",
+ "tone_profile": "Dry first-person noir, tense and businesslike. Phone talk: Ninomiya formal and earnest, Jinguji polite and exact (private-client register). Youko warm, a little anxious. Smoking and menu boxes stay stock and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0059",
+   "mood": "tense, prepared",
+   "pacing_hint": "short stock lines and menu text, one thought per box"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0068",
+   "mood": "worried, supportive",
+   "pacing_hint": "Youko speaks haltingly, trailing off"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0107",
+   "mood": "controlled, conspiratorial",
+   "pacing_hint": "phone exchange; Jinguji's long instructions are split over several boxes (one speech runs on), then a wry closing thought"
+  }
+ ],
+ "invariants": [
+  "The plan is secret ('covert investigation'): Jinguji will sneak into Vice Director Abe's office after midnight, when he expects the drug to have been placed there; he enters only when Abe has left the room.",
+  "Favor 1: around 11 pm Ninomiya has a trusted person check whether Abe headed toward the pharmacy. No tailing, no need to see him actually enter.",
+  "Favor 2: as soon as Abe goes to the on-call room, Ninomiya tells Jinguji; Ninomiya will have Abe watched discreetly from then on.",
+  "Ninomiya cannot do the checking himself; Jinguji cannot come to the hospital now because wandering patients would notice a stranger.",
+  "Ninomiya says Abe is shut up in his room right now and nothing special has happened.",
+  "Jinguji will wait for the call and be ready to rush over (0099); he waits in front of the hospital (0107).",
+  "Youko knows about the spare key to the Vice Director's Office and wishes him luck (0038-0039). The new business cards in 0035 belong to both of them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji asks Youko",
+   "addressee": "Youko",
+   "register_level": "casual boss to assistant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence trails off: he is asking for the spare cigarettes."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry, casual",
+   "register_shift": null,
+   "idiom_or_pun": "ご忠告、痛み入るよ = 'much obliged for the advice', ironic",
+   "subtext": "Wry reply to her nagging about smoking too much."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Ninomiya",
+   "addressee": "self (thought)",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "張り切っている = Ninomiya sounds fired up; Jinguji is gently worried."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Abe",
+   "addressee": "Jinguji",
+   "register_level": "formal, but familiar toward a subordinate (阿部君)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abe is holed up in his own room; Ninomiya is the senior and uses kun."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sentence continues in 0080: 'around then I'll sneak in when he leaves the room'. 薬剤 = the drug to be planted/kept in Abe's office, stated as Jinguji's hypothesis (私の考えでは)."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 here = Ninomiya addressed as a doctor (not Youko's 'Boss')."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, resolute",
+   "register_shift": "his voice firms up",
+   "idiom_or_pun": null,
+   "subtext": "私はやりますよ = I'll see this through; for Hazuki's sake and the hospital's."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": "self (thought)",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "素人に良くある事 = typical of amateurs",
+   "subtext": "Fears Ninomiya's enthusiasm may backfire."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

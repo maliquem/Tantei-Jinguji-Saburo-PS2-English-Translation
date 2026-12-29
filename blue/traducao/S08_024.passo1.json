@@ -1,0 +1,344 @@
+{
+ "summary": "Inside Garandou, the antique and pawn shop in Kabukicho, run by an old man (Kankichi Hanada). He greets Jinguji; he remembers him via the Eiji Hosokawa case. Jinguji offers many of his belongings: the old man buys at half the purchase price, or refuses (cell phone/machines, wallet with contents, stolen-looking items, cord, half-used lighter, ring without certificate), or says to give some things to someone who wants them (keychain). If Jinguji has gathered everything he gets the password MISY. Descriptions: antique goods, swords, record rack, display shelf with netsuke (a price tag with seven digits), the shopkeeper's looks.",
+ "tone_profile": "Warm, wry, folksy. The shopkeeper is a grumpy-kind old man with old-fashioned speech (じゃ, おる, お主); Jinguji is casual with him and polite only in 'It's been a while'.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0072",
+   "mood": "casual",
+   "pacing_hint": "Entry, no smoking, shared recap thoughts"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0092",
+   "mood": "friendly, forgetful",
+   "pacing_hint": "The card, the old case, the cell phone"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0276",
+   "mood": "repetitive, dry",
+   "pacing_hint": "Item by item: buy-back at half price, refusals, hints"
+  },
+  {
+   "start_line_id": "0277",
+   "end_line_id": "0334",
+   "mood": "wry, amused",
+   "pacing_hint": "Menus, descriptions, the password MISY, the shop's goods"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. The shopkeeper (店長 = shop owner Kankichi Hanada) is an old man: casual, archaic speech (じゃ, おる, お主 = jocular 'you'); he does not hear well in memory (年寄りなもんで).",
+  "Jinguji is casual with him except the polite greeting 'お久しぶりです' (0080).",
+  "Case reference: the Eiji Hosokawa matter from before (細川英二さんの一件). The shopkeeper says 英二さん ('Eiji'), and has a son. No more detail.",
+  "Buy rule: he pays 'half of the purchase price' (買値の半額) at 'his own asking price' (私の言い値); take it elsewhere if not satisfied.",
+  "He refuses: electronic machines (price swings), a wallet with contents inside, stolen-looking goods ('I'll hand you to the police'), cord and a half-used 100-yen lighter (trash), a ring without certificate (needs proof of purchase), a keychain (give it to someone who wants it).",
+  "The password is MISY (copy letter by letter in ASCII capitals, color marks kept).",
+  "Boxes 0015-0054 are the shared recap thoughts (= S08_015/0022-0061).",
+  "A price tag with seven digits (0331): he counts the places one to a million."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "register_level": "folksy, old",
+   "idiom_or_pun": "「はいよ」 = 'Right-o' (casual welcome)"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "register_level": "old, casual",
+   "subtext": "He half-recognizes him: 'Uh... a detective...?'"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「年寄りなもんで」 = being old",
+   "subtext": "Self-deprecating excuse for forgetting."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shopkeeper",
+   "idiom_or_pun": "「細川英二さんの一件」 = the Eiji Hosokawa matter",
+   "subtext": "A past case; give nothing more."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「お主」 = archaic, jocular 'you'",
+   "subtext": "Sudden recognition."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「懇意にして貰っておって」 = he's still on friendly terms with me",
+   "subtext": "「英二さん」 = Eiji (given name + san); he comes by with his son."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "He already received the card once."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「機械関係」 = electronics/machines",
+   "subtext": "The item is the cell phone; not named."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "Value is hard to judge and prices fluctuate."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「買い取らん事もない」 = I won't say I wouldn't buy it",
+   "subtext": "A double negative."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "「仕事に影響がでるんじゃないか？」: selling the phone would hurt his work."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shopkeeper",
+   "idiom_or_pun": "「幻の一枚」 = the phantom record, a legendary rarity",
+   "subtext": "A bootleg (海賊版) with few copies."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「引き取り」 = take off your hands",
+   "subtext": "A specialist shop would pay more."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「警察に突き出す」 = hand over to the police",
+   "subtext": "Stolen goods are never bought."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "A good item, well worn; he compliments it before refusing."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「中身が入ったまま」 = with the contents still inside",
+   "subtext": "He cannot buy it that way."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「私の言い値」 = the price I name",
+   "subtext": "Standard line repeated for every item; the item noun changes."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「買値の半額」 = half the (original) purchase price",
+   "subtext": "'Take it elsewhere if you don't like it.'"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "Item: bag."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "Item: watch."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "Item: netsuke."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "Item: lighter."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「扱ってない」 = we don't deal in this",
+   "subtext": "A keychain; he refuses to buy it."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「個人的に欲しがる人」 = someone who personally wants it",
+   "subtext": "Hint: giving it to such a person might bring something good."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "A cord (ひも): 'Hm, I can't really buy this.'"
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「私が金を貰いたいくらい」 = I ought to be paid for taking it",
+   "subtext": "Obvious trash."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「使いかけの百円ライター」 = a half-used 100-yen (disposable) lighter",
+   "subtext": "Disgusted."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「女物の指輪」 = a woman's ring; 「プラチナ」 = platinum",
+   "subtext": "He is sure of the metal."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「鑑定書」 = certificate of appraisal",
+   "subtext": "No certificate and the store of purchase is unknown."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「購入を証明する物」 = proof of purchase",
+   "subtext": "It might be stolen goods."
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shopkeeper",
+   "idiom_or_pun": "「徹底している」 = you're thorough"
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "Item: whisky."
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「毎度ー」 = 'Thanks, come again!' (shopkeeper's farewell)"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Jinguji",
+   "subtext": "In an age of throwing old things away such shops feel precious."
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Jinguji",
+   "subtext": "A brand-name bag is not an antique; mild joke."
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「和洋折衷」 = a mix of Japanese and Western",
+   "subtext": "Anything goes."
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「シュール」 = surreal"
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ここら辺の、ヤクザが好みそうな物」 = things yakuza around here would like",
+   "subtext": "Many swords."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「風体」 = appearance, get-up",
+   "subtext": "Odd old man; do not describe his looks."
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「これが彼の味」 = that's his charm",
+   "subtext": "A fond joke."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「よくそこまで揃えたなぁ」 = you've gathered quite a collection",
+   "subtext": "He means Jinguji's belongings (持ち物)."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「あんたのその努力を称えて」 = in praise of your effort",
+   "subtext": "A reward: the password."
+  },
+  {
+   "line_id": "0316",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「合い言葉」 = password: {c2}ＭＩＳＹ{c0}",
+   "subtext": "Copy MISY in ASCII; keep color marks."
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "Shopkeeper",
+   "addressee": "Jinguji",
+   "subtext": "'Think it out yourself': he does not explain."
+  },
+  {
+   "line_id": "0323",
+   "resolved_subject": "Jinguji",
+   "subtext": "Prices on the records are fair and strictly set."
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「一、十、百、千、万、十万、百万」 = counting the digits: one, ten, hundred, thousand, ten thousand, hundred thousand, million",
+   "subtext": "A seven-digit price in yen; he counts aloud in shock. The English must count to a million the same way."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Jinguji",
+   "subtext": "'I saw nothing.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

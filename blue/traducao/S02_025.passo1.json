@@ -1,0 +1,73 @@
+{
+ "summary": "Outside Gamou's apartment building in a residential part of Nishi-Shinjuku, rain. Smoking variants (quiet; lighter sound loud; fear of looking like he is waiting), menu (go in, Yodobashi, West Exit, save), targets: surroundings, apartment building, entrance, bike parking.",
+ "tone_profile": "Quiet, stakeout feel; the sound of rain; a detective who doesn't want to linger.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "tense",
+   "pacing_hint": "arrive at Gamou's building; rain, empty street"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0016",
+   "mood": "dry",
+   "pacing_hint": "no cigarettes variants"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0105",
+   "mood": "reflective",
+   "pacing_hint": "smoking on watch; the lighter's click, the smoke stings"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0162",
+   "mood": "calm",
+   "pacing_hint": "menu: enter building, other places, save"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0180",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, building, entrance, bikes"
+  }
+ ],
+ "invariants": [
+  "Gamou's building (マンション) is 10+ years old, a bit worn but relatively upscale for the area; no auto-lock, so anyone can enter (0173-0175).",
+  "Street: new mansions and old-style apartments side by side; almost no people; wife shopping occasionally (0164-0166).",
+  "Bike lot: a scooter, almost certainly not Gamou's (0177-0180).",
+  "Time inconsistency kept: 0101 says 'daytime' here while the next block ends in darkness.",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably nobody thinks anything of me. That's how it is...' flat self-mockery after wondering if he looks like he's waiting for someone."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A detective who doesn't want to stand out': he doesn't want to linger."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Surely not Gamou's': a small joke, a yakuza on a scooter."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

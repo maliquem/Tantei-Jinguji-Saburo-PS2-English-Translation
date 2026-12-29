@@ -1,0 +1,42 @@
+{
+ "summary": "Office inventory: plant (Happy Tree: no luck for him), Youko's chair, drawer (she used to find things four months ago), window, table, desk lamp.",
+ "tone_profile": "Dry, self-mocking inner narration by Jinguji alone in his messy office; short plain sentences; wistful about Youko and the four empty months.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "Menu: return to the investigation? Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0038",
+   "mood": "dry, wistful",
+   "pacing_hint": "Short object boxes"
+  }
+ ],
+ "invariants": [
+  "Four months ago is when Youko left the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "幸福の木",
+   "subtext": "'Happy Tree' is the common name for the plant; joke that it brings him no happiness because he does not water it."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko, unnamed",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone used to find things for him until four months ago."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

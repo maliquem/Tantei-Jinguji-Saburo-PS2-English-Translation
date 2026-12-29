@@ -1,0 +1,52 @@
+{
+ "summary": "Night, entrance to Shinjuku Central Park with the skyscrapers lit behind. First time (0000-0001) and on return (0002). Branches: no-cigarette states in the park, smoking states, inner thoughts, items, a map menu (park south, west, north sides, Yodobashi Station, West Exit, Asou's home, the school), and park targets (surroundings, walkway, streetlight, buildings). The skyline is described as towers that reach the clouds and look lifeless against the greenery.",
+ "tone_profile": "Dry, tired narration with a sharpening focus on tonight's bout.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "determined, slightly unsure",
+   "pacing_hint": "arrival; Jinguji reminds himself where to go"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "wry",
+   "pacing_hint": "no cigarettes in the park; short boxes"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0098",
+   "mood": "focused, rising resolve",
+   "pacing_hint": "thoughts about the five and Takashina (ready by reference), smoking states"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0130",
+   "mood": "neutral",
+   "pacing_hint": "items, map menu, save prompt"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0154",
+   "mood": "quiet, contemplative",
+   "pacing_hint": "targets; the skyline"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Night, rain stopped; he is looking for where Takashina waits for tonight's bout (0001-0002).",
+  "Map labels: 公園南側 'Park South Side', 公園西側 'Park West Side', 公園北側 'Park North Side', 淀橋署 'Yodobashi Station', 新宿駅西口 'Shinjuku West Exit', 日本語学校 'Yamaguchi School'; 麻生恵美子宅 as in S13_033."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「高品との戦いではなかったのでは？」 = a rhetorical negative question ('isn't it...?')",
+   "subtext": "the negative form is muddled; read it as self-reminder that tonight is the fight with Takashina and he must first find where Takashina is. Do not write a flat denial that the fight is tonight."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

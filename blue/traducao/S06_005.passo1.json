@@ -1,0 +1,59 @@
+{
+ "summary": "Same day, night version outside the building (rain, neon spill, empty street): stage-lines for smoking and progress (shared with S06_000), items, menus, a 'finish today's investigation or keep going' choice when going back inside, targets (surroundings, office building, building, vending machine).",
+ "tone_profile": "Same dry tone as S06_000; evening mood: quieter, rain, restful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "quiet",
+   "pacing_hint": "building at night, cigarette availability"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0129",
+   "mood": "steady",
+   "pacing_hint": "shared progress lines, items, menus"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0144",
+   "mood": "decisive",
+   "pacing_hint": "where to go; end the day or continue"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0169",
+   "mood": "calm, wry",
+   "pacing_hint": "targets in the rain"
+  }
+ ],
+ "invariants": [
+  "Time: night, same day (12 June), raining. 'Yesterday was the worst day; today the best' (shared 0064-0067) still applies.",
+  "0134: 'Shall I end today's investigation?' choices: End / Keep Going; 0136: 'I ended the day and decided to go back to the office.' 0133 (caso 0): 'I decided to go back to the office for a while.'",
+  "0139: 'I headed to Bar Kasumi.' 0140 same as S06_000/0139: 'I'd only just been there.'",
+  "0148-0150: the street is dead, not 'the city that never sleeps' (不夜城), Shinjuku has quiet spots; the sound of rain in the dark is soothing.",
+  "0159: building tenants have shrunk rather than grown; 0160: the rain makes it look lonelier.",
+  "Shared boxes marked '=' copy S06_000 (must match its English)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the building",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "当てられる = to be overwhelmed by (light)",
+   "subtext": "'Lit by the glow leaking from the downtown, the office building looked even emptier.'"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不夜城 = the city that never sleeps (a name for Shinjuku/Kabukicho)",
+   "subtext": "'Far from a city that never sleeps, looks like it sleeps all day.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

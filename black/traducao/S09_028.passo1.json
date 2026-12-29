@@ -1,0 +1,360 @@
+{
+ "summary": "Jinguji finds Yokoyama, a formerly homeless man now working at a demolition site, thanks to Maeda's tip. Yokoyama says an acquaintance (Kishi of SV Staff) got him the job and had him collect a residence certificate and family register. Jinguji asks him to fetch a family register extract for Jinguji too, pays a small advance and promises the rest tomorrow after noon.",
+ "tone_profile": "Wary, blunt, working-class banter on Yokoyama's side; Jinguji polite, patient, a little manipulative. Noise and dust of a demolition site in winter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wary, then relaxed",
+   "pacing_hint": "short exchanges; Jinguji names Maeda to win trust"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0027",
+   "mood": "casual",
+   "pacing_hint": "smoking asides; Yokoyama scrounges a cigarette"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0039",
+   "mood": "neutral",
+   "pacing_hint": "menu and item texts"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0116",
+   "mood": "probing, gradually forthcoming",
+   "pacing_hint": "Q&A topics; Yokoyama shrugs things off"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0143",
+   "mood": "neutral",
+   "pacing_hint": "menu and scene description"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0176",
+   "mood": "bargaining, grumpy",
+   "pacing_hint": "small favor for money; complaints about the cold"
+  }
+ ],
+ "invariants": [
+  "Yokoyama is not married, never was, has no family (parents dead, no siblings) and has no life insurance.",
+  "Yokoyama dislikes yakuza; he knows the Kanto Meiji-gumi only as the gang with turf in this area and knows none of them.",
+  "The man who got Yokoyama the job: about thirty, long hair, flashy, edgy-looking, scary but good-natured; he found Yokoyama sleeping at the station about three months ago.",
+  "The card: SV Staff Co., Ltd., Personnel Development Section Chief, Kazunori Kishi (きし かずのり), with a phone number; Jinguji copies the number into his notebook and returns the card.",
+  "Kishi had Yokoyama collect his residence certificate and family register and file an address change 'to submit to the company'; he also provided a bed.",
+  "Jinguji asks Yokoyama for a family register extract (戸籍抄本) and pays a token advance, the rest on delivery; he returns tomorrow after noon (0120, 0165, 0172).",
+  "Jinguji does not hand out his card unless asked (0039)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "unnamed man (男)",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "兄ちゃん = 'kid / buddy'",
+   "subtext": "The speaker is not named until 0003; may be Yokoyama or a site worker. Keep unnamed."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Denies being a debt collector, as Yokoyama feared in 0003."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "前田 = Maeda, the homeless man at the West Exit (Yokoyama says 前さん, 'Mae')",
+   "subtext": "Naming Maeda is how he earns trust."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿西口 = Shinjuku West Exit, where Maeda lives",
+   "subtext": "Fragment answering 'Maeda?'."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オレにも１本くれよ = 'give me one too'",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いらねえ = no need for a light; he keeps the cigarette for later",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "きつい = strong (Marlboro)",
+   "subtext": "The 'die early' line (0025) is a rough friendly joke, not a threat."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煙草代もバカにならねえ = the cigarette money adds up",
+   "subtext": null
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "電話なんかやめとけよ = 'cut out the phone stuff'",
+   "subtext": "He feels ignored."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "素性を明かす = reveal one's identity",
+   "subtext": "Nothing to gain, something to lose."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Startled: Jinguji guessed 'staffing agency' though Yokoyama never told even Maeda."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "教えてやらねえ事もねえ = 'I might not refuse to tell you'",
+   "subtext": "Grudging consent."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ねえな = a shrug",
+   "subtext": "Never 'It can't be helped'."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: no woman would marry a man like me."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "保険掛けてどうすんだよ = 'what would a loner do with insurance?'",
+   "subtext": "Insurance-murder clue: no family, no beneficiary. Keep it flat."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シマ = turf",
+   "subtext": null
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "任侠に厚い / 義理堅い = said to be chivalrous and honor-bound; 所詮 = in the end",
+   "subtext": "Admits the reputation, still refuses contact."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おもねる = to fawn on",
+   "subtext": "'Some of my coworkers'."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちっと怖い感じの兄ちゃん = a somewhat scary-looking young guy",
+   "subtext": "The referrer (Kishi); not named until the card at 0090."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チャラチャラ = flashy, flippant; 尖った = edgy",
+   "subtext": "Do not make him sound like a gangster outright."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人材開発課長 = Personnel Development Section Chief",
+   "subtext": "Card text; reading given in the text."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まあ、当然か = of course he had not heard of it",
+   "subtext": "Hints at a front company; do not state it."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "駅で寝ている = sleeping in the station",
+   "subtext": null
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "会社に提出するから = 'to submit to the company'",
+   "subtext": "Core of the clue."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "住民票 = residence certificate; 戸籍 = family register; 住所の変更手続き = address change filing",
+   "subtext": null
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "面度 = typo for 面倒 (a hassle)",
+   "subtext": null
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "面倒くせぇ = 'what a bother'",
+   "subtext": "He prefers to talk now."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "車の誘導 = guiding vehicles at the site",
+   "subtext": "Hence idle time."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "私にも = 'for me too'",
+   "subtext": "He asks for another copy; reading of 戸籍抄本 is given."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず、これで = 'this much to start with', handing over some money",
+   "subtext": "Not the 'for now' filler."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "交通費にもなりゃあしねえ = 'not even enough for carfare'",
+   "subtext": "Haggling."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "チッ = tongue click; 仕方ねぇな = 'fine'",
+   "subtext": "Never 'It can't be helped'."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not fetched yet; come tomorrow after noon."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "謝礼 = a fee for the favor",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

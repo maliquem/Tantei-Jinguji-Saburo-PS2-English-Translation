@@ -1,0 +1,210 @@
+{
+ "summary": "Back at the office Jinguji finds Imaizumi (Meiji-gumi underboss) waiting with Youko. Imaizumi fishes about how busy Jinguji is, then drops whatever he wanted to ask and leaves. Youko, told about the Hazuki job, guesses he went to Bar Kasumi and heads out. Alone, Jinguji answers the ringing desk phone: Kumano, asking to come over with bourbon. Also holds item descriptions, targets and Youko/Imaizumi profile text.",
+ "tone_profile": "Dry, understated; friendly teasing between Jinguji and Youko; Imaizumi courteous with an unspoken worry; Kumano jovial, old-fashioned; comic beats must stay light.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "surprise, courteous greeting",
+   "pacing_hint": "quick exchange"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0158",
+   "mood": "Imaizumi hesitates, then withdraws",
+   "pacing_hint": "awkward pauses, trailing ellipses"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0110",
+   "mood": "business talk: the runaway job",
+   "pacing_hint": "brisk, informative"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0131",
+   "mood": "teasing, tender, then solitude",
+   "pacing_hint": "light, then quiet"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0187",
+   "mood": "warm banter with an old friend",
+   "pacing_hint": "quick back-and-forth, ends on a faint worry"
+  }
+ ],
+ "invariants": [
+  "Imaizumi arrived about 5 minutes before Jinguji; Youko told him Jinguji would be back soon.",
+  "Imaizumi asks whether Jinguji is busy, is told he just took a job and will be busy for days, and then says it is better not to ask: do not say what he wanted.",
+  "Hazuki job facts (told to Youko): a runaway daughter, caused by a fight with her father; the reason is unknown and Director Ninomiya seems to be hiding it; she looks like a spirited girl.",
+  "Youko guesses (does not hear from anyone) that Jinguji went to Bar Kasumi; branch 0116 = today, 0117 = last night.",
+  "Caller on the desk phone is Kumano (voice recognised before name); he says he is nearby and will come with good bourbon; Jinguji will set out two glasses; Kumano wants hot water.",
+  "Kumano knows Jinguji is alone because if Youko were there she would have answered the phone.",
+  "Dialogue ends with Jinguji wondering whether Kumano's visit is just a break from work or something more (0187)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Imaizumi (アタシ)",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "御苑さん = Youko, called by her surname Misono (glossary: Ms. Misono); Imaizumi stays polite and a bit musical."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Declines to light up because Imaizumi has something to say."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Breaks off mid-sentence as he is about to light up; Youko's silent look stops him."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle reproach: using the phone in front of a guest is rude."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has not seen the visitor pass before: she asks what it is."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "節がある = there is something about him, he seems to",
+   "subtext": "Hint that Ninomiya hides the cause of the fight; keep as suspicion, not fact."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, playful",
+   "register_shift": null,
+   "idiom_or_pun": "名探偵の助手 = the great detective's assistant (playful boast)",
+   "subtext": "Answers no to his question: she simply deduced it. 0128 echoes the phrase."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent: caught out, a little embarrassed."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "the caller (unknown)",
+   "register_level": "muttering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Grumbles: call when Youko is here (she normally answers)."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "泣く子も黙る = so fearsome even a crying child goes quiet",
+   "subtext": "親分 in 0135 = Boss Gouzou (the Meiji-gumi boss)."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Probing whether Jinguji could take on something."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Withdraws what he came to ask (a favour or job); reason left unsaid."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "もう充分いただきました = I have had plenty already",
+   "subtext": "Polite refusal of coffee."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "男の声 label = unnamed Man; ワシ gives him away",
+   "subtext": "Jinguji recognises him at once."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deduction: Youko would have answered, so Jinguji is alone. Youko-kun = Youko."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "フォッフォッフォ = Kumano's chuckle",
+   "subtext": null
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "お湯 = hot water for diluting bourbon; 邪道 in 0182 = heretical way to drink it",
+   "subtext": null
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それとも… trails off: suspects Kumano may have a work reason."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

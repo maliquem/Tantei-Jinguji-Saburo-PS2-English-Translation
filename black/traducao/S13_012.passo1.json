@@ -1,0 +1,23 @@
+{
+ "summary": "Office search lines: no cigarettes, a spare pack should be in the desk; sofa. Only the first two boxes need translating; the rest is prepared.",
+ "tone_profile": "Plain, flat, one object per box.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "low-key",
+   "pacing_hint": "two lines"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0042",
+   "mood": "idle",
+   "pacing_hint": "one line"
+  }
+ ],
+ "invariants": [
+  "The spare cigarettes are in the desk at the office."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

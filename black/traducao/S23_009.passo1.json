@@ -1,0 +1,135 @@
+{
+ "summary": "Deduction menu: the player names the culprit (Kuroda or Shirakawa) then picks the suspicious thing in her photo. All wrong choices get a dry hint to look elsewhere. The correct path: Shirakawa > Paper Delivery > Delivering > Day of the Week > Sunday (no evening paper on Sunday). 'Neither' is rejected.",
+ "tone_profile": "Quiz host: patient, dry, a little teasing; wrong answers get nudges, never scorn.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "neutral, inviting",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0080",
+   "mood": "dry nudging",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0116",
+   "mood": "dry nudging",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0153",
+   "mood": "hinting, coaxing",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0154",
+   "end_line_id": "0217",
+   "mood": "patient, dry",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0220",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Right answer: Shirakawa > Paper Delivery > Delivering > Day of the Week > Sunday. The date, time or place of delivery are wrong.",
+  "Dec 25 is a Sunday; evening papers are not delivered on Sundays (but they are on Saturday).",
+  "The culprit made a mistake: the photo is old. Photos are not the only key.",
+  "Kuroda's tree is a real fir; Shirakawa's tree is not (decoy).",
+  "Clock in Shirakawa's photo: 'Dec 25 PM 5:02'.",
+  "Kuroda's ski wear is a snowboarder style; the Santas are a Dec-25-only event this year.",
+  "Dummy lines 0218-0220."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "Jinguji addresses the player ('you') as a quiz host",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks the player to name the culprit."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ボーダー = snowboarders (boarders)",
+   "subtext": "Not 'border'."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": "dry warning",
+   "idiom_or_pun": null,
+   "subtext": "Joke warning: don't call a woman's face strange."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma' mentioned the Santa event (S23_005 0013-0014)."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reads the clock aloud: December 25, PM 5:02."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The answer needs a bit of knowledge about newspapers; Youko's hint is allowed."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lines 0126-0129 lack quote marks in the original: same speech as 0121-0124."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "plain",
+   "register_shift": "encouraging",
+   "idiom_or_pun": null,
+   "subtext": "Saturday: evening papers are delivered; the player was close."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Didn't I say the culprit made a mistake?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,60 @@
+{
+ "summary": "Under the footbridge at night in rain: the place of the murder-night flight. Smoking asides, ready boxes, menus (only 'Cancel' as destination), targets: surroundings, passage, street lamps, sky.",
+ "tone_profile": "Dark, oppressive noir narration in the past tense; he does not like being here; dry self-reproach.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0118",
+   "mood": "eerie",
+   "pacing_hint": "arrival and smoking asides (copies)"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0139",
+   "mood": "neutral",
+   "pacing_hint": "inventory memos and menus"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0163",
+   "mood": "oppressive",
+   "pacing_hint": "targets: surroundings, passage, lamps, sky"
+  }
+ ],
+ "invariants": [
+  "It is night and raining here (daytime variant is S06_029).",
+  "Ren is not here (0147).",
+  "He feels like a cornered criminal under the bright lamp, then chides himself for thinking the worst (0154-0156).",
+  "0162 is the fixed 'Good grief...' (ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The night' = the murder-night flight; no details."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Will it ever be a good memory? No, not soon."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The glare makes him feel like a cornered culprit."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "A short set in the Meiji-gumi office: shared boxes and a shrine target; the last target text is a view down on Kabukicho streets.",
+ "tone_profile": "Dry, sparse.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0039",
+   "mood": "wry, sparse",
+   "pacing_hint": "shared boxes"
+  }
+ ],
+ "invariants": [
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere.",
+  "0038 label is ダンボール箱 (Cardboard Box, ready) but 0039 describes the view from a window; an original mismatch, do not 'fix' the label."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0039",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ここから = from here (the window)",
+   "subtext": "label and text do not match in the original"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

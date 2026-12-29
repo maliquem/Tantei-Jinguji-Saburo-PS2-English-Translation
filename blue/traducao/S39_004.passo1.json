@@ -1,0 +1,80 @@
+{
+ "summary": "Files of Assistant Inspector Yuusuke Kobayashi (51, Mar 10, A), forensic officer Shiho Miyoshi (24, Dec 24, A) and Officer Kouichirou Karasuhama (37, Jan 1, A): Kobayashi the sports-club type with the station baseball team and a mystery hair gag; Miyoshi the odd, brilliant chemist; Karasuhama the upright officer who corrects 'Torihama' and wants a wife.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Comic details, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "comic, warm",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0016",
+   "mood": "quirky",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0029",
+   "mood": "comic",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Kobayashi: Assistant Inspector (警部補), Yodobashi. Miyoshi: forensics officer (鑑識官), Yodobashi. Karasuhama: Officer, police box in front of Shinjuku Alta.",
+  "Kobayashi 51; Mar 10; A. Miyoshi 24; Dec 24; A. Karasuhama 37; Jan 1; A.",
+  "Kobayashi: same year as Inspector Kumano (同期, 0003); sports university; baseball, judo, rugby; coaches and captains the station baseball team and drafts every rookie (0006); catchphrases 「俺様」 and 「今度おごれ」 (0007).",
+  "0008: Yodobashi's 'seven wonders' gag: his hair goes white as a case nears its end and returns to normal when solved.",
+  "Miyoshi: national university science graduate, worked at a drug company, then took the civil service exam; odd sensibility, top forensics, chemistry; also pathology, acoustics, information processing; hobbies: odd objects and forensics; met Jinguji through Kumano.",
+  "Karasuhama: private university in Tokyo; corrects 'Torihama' every time (0023); wants to marry, goes to a matchmaking agency, no luck yet (0025-0026)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "口癖 = verbal tic; 俺様 = self-important 'me, the great'; 今度おごれ = 'you're buying next time'",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "七不思議 = the station's 'seven wonders'",
+   "subtext": "running gag"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "病心理学 is a slip for 病理学 (pathology); 検死解剖学 = forensic anatomy",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "トリハマ = Torihama (烏浜 mistaken for 鳥浜)",
+   "subtext": "the gag only works if the wrong name is written in Roman letters"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "結婚相談所 = marriage bureau",
+   "subtext": "comic"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

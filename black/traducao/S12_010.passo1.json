@@ -1,0 +1,142 @@
+{
+ "summary": "Night. A man warns Jinguji to stop meddling, saying he has told him already. If he has been given something, he should throw it away. Realizing Jinguji knows nothing, the man backs off. Jinguji demands to know if he killed Touko Himuro; the man answers only with silence and a warning that he will end up like that woman.",
+ "tone_profile": "Man: cold, minimal, quietly menacing; no accent. Jinguji: shaken, then angry and rough (貴様).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "menacing, cold",
+   "pacing_hint": "short blunt lines; Jinguji reacts"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0014",
+   "mood": "tense, confrontational",
+   "pacing_hint": "Jinguji's demand, a pause, then the man's veiled answer"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0050",
+   "mood": "neutral",
+   "pacing_hint": "stock and ready text"
+  }
+ ],
+ "invariants": [
+  "The man had already warned him once ('I told you', 0000). Do not say who he is; in this block he is only 'the man' (男).",
+  "He assumes Jinguji may be holding something 'entrusted' to him (預かっているもの) and tells him to throw it away; when it's clear he doesn't know, he lets it go (0002-0004). Keep it vague.",
+  "0010: Jinguji asks whether he killed Touko Himuro; the man gives no answer (0013, silence) and his reply 'if you don't want to end up like that woman' (0014) neither confirms nor denies. Keep the ambiguity.",
+  "Jinguji uses 貴様 (rough, hostile): English 'you' with force; 'that woman' (あの女) = Touko; the man doesn't name her.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "cold, flat",
+   "register_shift": null,
+   "idiom_or_pun": "言ったはずだ = I told you; 首を突っ込む = stick your nose into",
+   "subtext": "a warning already given; no raised voice"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "casual, strained",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a grunt or gasp; short"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "cold, flat",
+   "register_shift": null,
+   "idiom_or_pun": "預かっているもの = something entrusted to you",
+   "subtext": "he assumes Jinguji holds something; unspecified, keep the vagueness; お前のためにならない = it won't be good for you"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "confused, rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "genuinely lost"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he decides Jinguji truly doesn't know; だったら、いい = then that settles it"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "邪魔をした = sorry to have disturbed you (cold courtesy)",
+   "subtext": "mildly ironic; no warmth"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "sharp, commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a sudden stop"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "tense, controlled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he lowers his voice for the key question"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "hostile, rough",
+   "register_shift": "貴様",
+   "idiom_or_pun": null,
+   "subtext": "he accuses; keep the dots as a pause"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he repeats under his breath"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a roar; one or two exclamation marks at most"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "cold, menacing",
+   "register_shift": null,
+   "idiom_or_pun": "あの女 = that woman (Touko, unnamed)",
+   "subtext": "a threat that also gives nothing away; 手を引く = withdraw from it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

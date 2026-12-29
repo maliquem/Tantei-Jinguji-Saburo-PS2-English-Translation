@@ -1,0 +1,57 @@
+{
+ "summary": "In front of the Koma Theatre, Kabukicho, daytime. Jinguji buys cigarettes, usual recap and plan boxes, move menu (King, Kabukicho), save prompt. Descriptions: giant movie billboards, passersby, fans at stage greetings, people resting in the plaza.",
+ "tone_profile": "Dry, mildly bored observer; the plaza is lively but the sky is murky and he is not in the mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "familiar",
+   "pacing_hint": "arrival at the Koma Theatre front"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0011",
+   "mood": "light",
+   "pacing_hint": "buying cigarettes (settled)"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0187",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes; menu; save prompt"
+  },
+  {
+   "start_line_id": "0188",
+   "end_line_id": "0200",
+   "mood": "observant, flat",
+   "pacing_hint": "descriptions: billboards, crowds, people resting in the plaza"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "Takashina often works as a punching bag here (S12_033/0064); nothing about that in this block.",
+  "Not raining today, so many people look up at the billboards (0192).",
+  "0194: he says he won't be going to the movies any time soon."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0197",
+   "resolved_subject": "fans in the plaza",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "舞台挨拶 = cast and director's on-stage greeting at a film's premiere",
+   "subtext": null
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he can't afford the time or money to go to the movies"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

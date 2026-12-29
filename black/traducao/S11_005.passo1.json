@@ -1,0 +1,83 @@
+{
+ "summary": "Bar Kasumi before opening. Kasumi welcomes Jinguji; Manami is home with a cold. Cigarette offer (Marlboros) and a long run of ready boxes (bar menu, jukebox). He leaves with a word for Manami.",
+ "tone_profile": "Gentle, hushed; Kasumi calm and polite, Jinguji easy and a bit apologetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0049",
+   "mood": "warm, relaxed",
+   "pacing_hint": "short polite exchanges"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0410",
+   "mood": "functional",
+   "pacing_hint": "menu text; stock"
+  }
+ ],
+ "invariants": [
+  "Manami is out with a cold; Kasumi says it isn't serious and that she is resting at home after taking medicine (0005-0007).",
+  "0000: the bar is not open yet; Kasumi's first words are an apology before she recognizes him.",
+  "0002: Jinguji says sorry for turning up early, as usual.",
+  "Drink and ingredient names stay as in the glossary.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kasumi",
+   "addressee": "an unseen caller at the door",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sorry, we're not open yet…', cut off by the next box"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あら = soft 'oh'"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual-friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いつもの事ながら = 'as always', apologetic about coming early"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "歓迎しますわ = 'you're always welcome'; ladylike ending"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "１人にさせておいて = 'leaving her on her own'; he worries Manami is alone at home"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sends regards to Manami"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

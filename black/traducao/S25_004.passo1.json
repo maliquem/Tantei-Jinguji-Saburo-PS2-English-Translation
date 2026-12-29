@@ -1,0 +1,76 @@
+{
+ "summary": "Deduction board 2: Abe will steal again tonight and hide the drugs in his own Vice Director's Office safe; his accomplice (Head Nurse Takagi, for paperwork only; the theft itself is Abe alone); he goes to the pharmacy around 11 PM; Jinguji will sneak into Abe's room after midnight.",
+ "tone_profile": "Jinguji's private thinking: dry, clipped, self-checking. Past-case facts as 'I was told'; deductions in plain present; wrong picks answered with a mild self-rebuke.",
+ "beats": [
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0014",
+   "mood": "analytic",
+   "pacing_hint": "where Abe will hide the drugs"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0030",
+   "mood": "analytic",
+   "pacing_hint": "who the accomplice is; elimination of others"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0039",
+   "mood": "analytic",
+   "pacing_hint": "time of the theft"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0053",
+   "mood": "resolved",
+   "pacing_hint": "plan: sneak in after midnight"
+  }
+ ],
+ "invariants": [
+  "Right answers: the safe in his own office (Vice Director's Office); Head Nurse Takagi; around 11 PM; after midnight.",
+  "Takagi's night-duty days never overlapped Abe's, so she is not part of the theft itself; the theft is Abe alone. Her role (per later scenes) is documents only.",
+  "Director Ninomiya, Hazuki, Nanami and Fujisaki are ruled out by lack of testimony.",
+  "Abe sleeps in the on-call room, so his office is likely empty around 12:30.",
+  "Goal of the break-in: evidence of drug theft."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Accomplice' here is Jinguji's working theory; it is explained in 0029-0030 as not theft-related."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ninomiya was cleared long ago; Jinguji adds that considering every possibility is still necessary."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Fujisaki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "助手 = assistant",
+   "subtext": "Jinguji has not met him yet; he only knows him as Abe's assistant."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Takagi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subtle: she is the right pick as accomplice yet not in the theft."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

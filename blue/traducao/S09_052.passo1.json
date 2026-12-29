@@ -1,0 +1,209 @@
+{
+ "summary": "Free-roam hub at Hanazono Shrine, night (June 15) with a few daytime variants. Jinguji arrives with an empty cigarette pack (no machine nearby), then state-dependent thoughts: he suspects the woman he met is Eddie's granddaughter Aiko, learns the Lifeboat is an NPO for ex-offenders, is rattled by Aiko's strong rejection, learns she has a record from three years ago, and plans to check it through Kuma via Officer Karasuhama because Yodobashi is under Kuki's thumb. Targets: surroundings, shrine, torii, komainu (night, rain, silence). Menu: go to the Lifeboat, other places, cancel, save.",
+ "tone_profile": "Quiet, rainy, dry first-person noir; tired, observant, self-mocking; reflective about silence, shrines and the past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "quiet, wry",
+   "pacing_hint": "arrival at the shrine, empty pack variants, short"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0056",
+   "mood": "thoughtful, probing",
+   "pacing_hint": "thought boxes by story state: Eddie's song, Aiko as granddaughter, the Lifeboat, her rejection, her record, Kuma/Karasuhama message"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0068",
+   "mood": "calm, nostalgic",
+   "pacing_hint": "daytime smoking reveries at the shrine"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0121",
+   "mood": "neutral",
+   "pacing_hint": "menu boxes and prepared lines"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0151",
+   "mood": "eerie, peaceful",
+   "pacing_hint": "targets: surroundings, shrine, torii, komainu; night silence, rain, lamps"
+  }
+ ],
+ "invariants": [
+  "Aiko is Eddie's granddaughter as told by the SO-WHAT members; 0020 confirms 'that woman' turned out to be Aiko (as expected).",
+  "Aiko Hibino works at the Lifeboat, an NPO that rehabilitates former offenders; the Lifeboat is near Hanazono Shrine, on the edge of Kabukicho.",
+  "Aiko has a record from three years ago (0040); this is a lead, not yet known in detail.",
+  "Jinguji cannot visit Yodobashi directly; his message to Kuma goes through Officer Karasuhama (0047-0052).",
+  "Cigarette pack empty and no vending machine nearby: he cannot smoke at the shrine at night (0001-0011).",
+  "The man Jinguji met here before (0064) stays unnamed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『メンバー』 = SO-WHAT members (they named Aiko as Eddie's granddaughter)."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『思い当たる人物』 = someone comes to mind",
+   "subtext": "A woman he already met; he suspects she is Aiko. Do not name her here; 0020 confirms."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A phone call is enough just to confirm; visiting would bother the busy person. The person to be called is not named."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『会社・・・ではなさそうだが』 = doesn't look like a company",
+   "subtext": "He is looking at the Lifeboat building and cannot tell what kind of place it is."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『拒否反応』 = rejection reaction; 触れてはいけない傷 (0033) = a sore spot (wound) not to be touched",
+   "subtext": "Aiko reacted strongly when he raised the granddaughter question; the 'wound' is her family past, not stated."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『前科』 = criminal record; she went to prison three years ago (S09_053 0270-0272). Who knows about it: a police friend."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『あんな事』 = 'that business'",
+   "subtext": "Refers to the recent trouble with Yodobashi/Kuki that makes visiting there awkward; not spelled out."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『最高の友人』 = the best friend (wry)",
+   "subtext": "The friend is Kumano (Kuma), the police inspector; 0047 says he could not reach Kuma directly."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『例の陰湿な男』 = that creepy/sly man",
+   "subtext": "Kuki. If Kuki spotted him, he would make a fuss and cause trouble for the friend."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『よく現れる場所』",
+   "subtext": "The acquaintance is Officer Karasuhama; the place is his police box in front of Alta (not named in the text)."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『新宿をこよなく愛す、真面目な警官』 describes Karasuhama; do not name him in this box unless the English needs it."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『よそよそしい』 = distant, cold",
+   "subtext": "The Yodobashi staff are cold toward him since Kuki arrived (0050)."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『また明日は明日で考えよう』 = I'll think about it tomorrow",
+   "subtext": "Closing the day; not defeat."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『ある男』 = a man he met at this shrine long ago; no name, no hint of who. 0065-0066: he did not know he clung to the past this much."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『中央公園に次いで』 = second only to Central Park",
+   "subtext": "The shrine is Shinjuku's second-quietest spot."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『沈黙が支配している』 = silence rules",
+   "subtext": "Night mood: eerie, not scary-movie."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『狛犬』 = komainu, guardian lion-dogs",
+   "subtext": "Small bodies that look dependable; keep 'komainu' and add no gloss beyond what the box says."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『我々にとっては』 = 'for us (Japanese)': shrines matter to the culture."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

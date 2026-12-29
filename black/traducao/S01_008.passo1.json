@@ -1,0 +1,65 @@
+{
+ "summary": "Short scene in the office after Kumano's talk: Jinguji wonders whether 'that thing' is what stands between him and Youko. Smoking counter lines (first, second, third), room and furniture descriptions, and a menu to go to the office or the study. Many menu boxes are pre-translated.",
+ "tone_profile": "Introspective, tired, quiet; unresolved feeling about Youko; plain, one object per box.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "pensive, wistful",
+   "pacing_hint": "slow, trailing"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0010",
+   "mood": "mechanical smoking counts",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0035",
+   "mood": "menus",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0042",
+   "mood": "plain description",
+   "pacing_hint": "flat"
+  }
+ ],
+ "invariants": [
+  "The wall between Jinguji and Youko is caused by 'that' (あれ), an unnamed event; do not name it.",
+  "There is a spare pack of cigarettes on the office desk.",
+  "Menu: 事務所内 and 書斎 (study) are the move destinations; the study is a separate room of his own."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あれ = that (the unnamed event)",
+   "subtext": "Continues Kumano's hint in S01_007: he wonders if it is the cause of the wall, or himself (0001)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "１回目/２回目/３回目 = first/second/third time",
+   "subtext": "Counts the cigarettes lit in this scene; deadpan."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所内 = inside the office (menu choice, no ready translation)",
+   "subtext": "Needs a short Title Case choice that pairs with Study."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

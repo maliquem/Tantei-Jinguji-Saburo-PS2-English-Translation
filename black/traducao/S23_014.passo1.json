@@ -1,0 +1,94 @@
+{
+ "summary": "Kumano, on vacation at the inn, is stopped by an investigator: the hot spring has been closed for 3 days for construction and a body was found near the open-air bath. Kumano barges in, boasting of 30 years as a detective and that he is Inspector Kumano of Yodobashi; the investigator does not know him (he looks like a bear) but shows crime-scene photos.",
+ "tone_profile": "Comic bickering: Kumano blusters; the investigator is flat and deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "relaxed",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0013",
+   "mood": "comic, indignant",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0027",
+   "mood": "bombastic",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0033",
+   "mood": "deadpan, concession",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Hot spring closed for construction for 3 days; body found near the open-air bath.",
+  "It is not even a mixed bath (the investigator).",
+  "Kumano is Inspector Sanzou Kumano, Yodobashi Station, Shinjuku, Metropolitan Police Dept; 30 years as a detective.",
+  "The investigator is not sure it is a crime; offers photos taken at the time of discovery.",
+  "Dummy lines 0031-0033."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "informal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Already a fixed EN: 'Hm?'."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kumano",
+   "addressee": "investigator",
+   "register_level": "familiar, loud",
+   "register_shift": null,
+   "idiom_or_pun": "ふもーっ = his grunting tic",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": "混浴露天風呂殺人事件 = 'mixed-bath open-air bath murder case', a TV-drama-style title",
+   "subtext": "He imagines it as a TV drama."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "熊野 sounds like 熊 (bear)",
+   "subtext": "The pun is made explicit in 0022."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "investigator",
+   "addressee": null,
+   "register_level": "polite, flat",
+   "register_shift": "reveals his thought",
+   "idiom_or_pun": "本当に熊に似てやがる = 'really does look like a bear'",
+   "subtext": "He admits he was laughing inside; the joke relies on 熊 = bear."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite, weary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is not even confirmed to be a crime."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

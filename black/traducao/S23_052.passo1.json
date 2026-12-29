@@ -1,0 +1,68 @@
+{
+ "summary": "After the date part, Jinguji explains the first trick (upside down, read as look-alike digits); Kumano calls it a warm-up and moves to the place name: pick from Nishi-Shinjuku, Okubo, Higashi-Shinjuku, Kabukicho, or More (Waseda, Kagurazaka, Iidabashi, Akebonobashi, Yotsuya, Go Back); neutral replies for every pick, then 'Good, got it'.",
+ "tone_profile": "Cocky Jinguji, admiring Youko, amused Kumano.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "confident, banter",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0028",
+   "mood": "neutral quiz",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0031",
+   "mood": "test filler",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Date solution method: flip it upside down, read the letters as digits of similar shape (matches S23_044 and S23_051 hints). This is the 'warm-up' (小手調べ); the place cipher is the real test.",
+  "The correct place name is Waseda (the pick in the 'More' submenu); every pick gets the shared 'I see…'.",
+  "Place choices keep the fixed English names (Nishi-Shinjuku, Okubo, Higashi-Shinjuku, Kabukicho, Waseda, Kagurazaka, Iidabashi, Akebonobashi, Yotsuya); 'More' opens the second page, 'Go Back' returns."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, bragging",
+   "register_shift": null,
+   "idiom_or_pun": "見立てる = treat as, liken to",
+   "subtext": "He is explaining his date solution."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "言うのー = 'you talk big'",
+   "subtext": "Amused teasing."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "小手調べ = a warm-up test; 本番 = the real thing",
+   "subtext": "Challenges him to keep up."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "地名 = place name (the district), not the photo",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

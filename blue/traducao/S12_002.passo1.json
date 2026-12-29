@@ -1,0 +1,34 @@
+{
+ "summary": "Study of the office: smell of tobacco, cigarette variants and the usual 'what to do next' narration, look-around menus (bookshelf, newspapers, etc.).",
+ "tone_profile": "Dry, domestic, lonely noir; small wry observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0097",
+   "mood": "pensive",
+   "pacing_hint": "entering and smoking variants, plan thoughts"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0182",
+   "mood": "idle",
+   "pacing_hint": "look-around descriptions"
+  }
+ ],
+ "invariants": [
+  "He keeps spare Marlboros in the desk drawer here (0003-0008).",
+  "Same plan thoughts as S12_000/0014-0099; do not change meanings across blocks."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0180",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Newspaper uses: he can turn away newspaper salesmen with a high success rate; general statement, so present tense is allowed in the 'ready' English."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

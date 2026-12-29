@@ -1,0 +1,37 @@
+{
+ "summary": "In front of the Alta Building, Yasukuni Street area, with the Alta screen and the buildings as targets; nearly all ready.",
+ "tone_profile": "Dry, rainy city observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0190",
+   "mood": "dry, busy",
+   "pacing_hint": "smoking thoughts and street targets; branches separate"
+  }
+ ],
+ "invariants": [
+  "He stands near the Alta Building on a rainy day; the screen is the Shinjuku landmark.",
+  "In the first smoking branch he lacks money for cigarettes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0180",
+   "resolved_subject": "pedestrians",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "車道から水飛沫: splashes from cars; practical warning"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "people meeting up",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "wording repeats 待ち合わせ",
+   "idiom_or_pun": null,
+   "subtext": "the original repeats itself; one natural 'lots of people meeting under the monitor' is enough"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

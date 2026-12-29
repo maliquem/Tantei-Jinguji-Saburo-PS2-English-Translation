@@ -1,0 +1,317 @@
+{
+ "summary": "Shinjuku Station West Exit rotary with Maeda, leader of the homeless: item reactions (card, canned coffee, a Tomie Matsuguchi item, string/100-yen lighter/ring as 'déjà vu', whisky, Canadian, bourbon, Irish, 1940 Scotch), then the question menu with payment options. Maeda tells about Chau (burned face after leaving the mafia, now kinder, absent night before last), about Takashina (punching-bag job, rainy-day absences, alcoholism, past killing). Ends with 'more info from Lifeboat directly'.",
+ "tone_profile": "Warm, friendly exchange with a courteous, educated Maeda; dry humor around the liquor; Maeda's account of Chau is somber, wry and compassionate.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "easy, friendly",
+   "pacing_hint": "arrival at the rotary"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0216",
+   "mood": "relaxed banter",
+   "pacing_hint": "item-by-item small talk about cards, coffee, whisky"
+  },
+  {
+   "start_line_id": "0217",
+   "end_line_id": "0281",
+   "mood": "neutral",
+   "pacing_hint": "menus and target boxes"
+  },
+  {
+   "start_line_id": "0282",
+   "end_line_id": "0357",
+   "mood": "somber, informative",
+   "pacing_hint": "Chau's story, absence, payment choice"
+  },
+  {
+   "start_line_id": "0358",
+   "end_line_id": "0431",
+   "mood": "informative, dry",
+   "pacing_hint": "Takashina's story and payment choice"
+  }
+ ],
+ "invariants": [
+  "Maeda (私, です/ます) calls him 'Mr. Jinguji'; Jinguji calls him 'Maeda'; Maeda is a leader of the homeless around the West Exit and Central Park, rumored ex-associate professor.",
+  "Chau: originally a student, guided as a side job, used a Chinese mafia as backer (threatened rivals, beat them), loved a woman, left the mob, kept guiding straight; his savings were taken, his face burned, the woman left; he is back only recently; he has become kinder to the homeless; the mafia now looks the other way; he was not at Ichibangai night before last.",
+  "Takashina: moves among Koma front, Hanazono Shrine, Central Park; police nag; he rests on rainy days; heavy drinker/alcohol dependent; his prior killing came from a drunken fight with a civilian (not a yakuza) after being egged on as ex-champ; night before last he took off.",
+  "Payment choices: 10,000 yen (medicine for a feverish friend), 5,000 yen (food), 1,000 yen (Maeda refuses: too little for this info), or pay nothing; Maeda says it's 'investigation cooperation money'.",
+  "Jinguji promises Maeda a bottle next time (今度、酒、持ってくよ).",
+  "Jinguji's next step is to question the Lifeboat people directly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どうも = hello/thanks; neutral greeting."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A card exchange: Maeda says he will contact him with news."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "松口登美枝 = idol/artist Tomie Matsuguchi (reading Matsuguchi/Matsukuchi unsure)",
+   "subtext": "Nostalgia for a pop idol of their youth; they're of a similar generation."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was still a kid and living a decent life then; he jokes his present life isn't indecent."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke invitation to join them on the streets; Jinguji declines because he still has things to do."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "デジャビュー = déjà vu",
+   "subtext": "Jinguji (0177-0178) feels he picked up the same object once before; Maeda names it déjà vu; Jinguji says it is probably a mistake."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "チャンポン = mixing different drinks",
+   "subtext": "They drink mixed bar leftovers; pure whisky is rare."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "命の水 = water of life (whisky)",
+   "subtext": "In winter they depend on it."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual, explanatory",
+   "register_shift": null,
+   "idiom_or_pun": "パーセンテージ = percentage (share of the dominant grain); single malt is the term in 0205",
+   "subtext": "American whiskey is mostly blended, classified by the largest share."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Scotch: a 1940 vintage bottle; Maeda: it'd be undrinkable if you knew the price."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "聞き込み = canvassing; he offers to answer anything he can."
+  },
+  {
+   "line_id": "0279",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "死活問題 = a matter of life and death",
+   "subtext": "Long rain is deadly for the homeless."
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chau was often in the media, which may be why he wasn't killed (the mafia couldn't touch a public figure)."
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Then that face was the price.' The burn on Chau's face."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "足を洗おう = (wanting to) wash one's feet = leave the underworld",
+   "subtext": "Chau wanted out of the underworld and clashed with the Chinese mafia."
+  },
+  {
+   "line_id": "0297",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ケツ持ち = backer/protector",
+   "subtext": "He had the mafia as backer and got arrogant, threatening and beating rivals."
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "とっかえひっかえ = swapping one after another",
+   "subtext": "Money, power, looks and women: the old Chau."
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three losses: his hoarded money, his face burned, and the woman left."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "虫けら扱い = treated like vermin",
+   "subtext": "Before, he looked down on the homeless; now kinder."
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "見て見ぬフリ = pretend not to see",
+   "subtext": "'それで' loosely links to his changed state; the mafia now ignores him."
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一番街 = Ichibangai, Kabukicho's main street, where Chau usually stands; Maeda patrols there lately."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, grateful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He'll use it for a feverish friend's medicine."
+  },
+  {
+   "line_id": "0346",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, proud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He declines 1,000 yen as too much for so little information; 0349 adds he accepts only the thought."
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "高品のおっさん = 'old man Takashina'",
+   "subtext": "Maeda uses a familiar 'おっさん' about Takashina; Jinguji only called him さん."
+  },
+  {
+   "line_id": "0374",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takashina has been off for days, resting on rainy days because the ground is slippery."
+  },
+  {
+   "line_id": "0379",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "アルコール依存症 = alcohol dependence",
+   "subtext": "His crime also came from a drunken brawl."
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "殺し = a killing; keep neutral between murder and manslaughter."
+  },
+  {
+   "line_id": "0386",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "シロート = civilian/outsider (not yakuza)",
+   "subtext": "'If it had been yakuza, it'd be one thing': the victim was a bystander; he was dragged in."
+  },
+  {
+   "line_id": "0389",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No work means no money, so he may resume tonight."
+  },
+  {
+   "line_id": "0392",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will bring a bottle next time as thanks."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

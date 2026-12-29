@@ -1,0 +1,38 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Park search for Chou's keychain (west side, near the entrance, south side; this area; near the stairs). Choices use Go / Hold Off. Small trash: a bottle cap; nothing else.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0056",
+   "mood": "patient, wry",
+   "pacing_hint": "short boxes; dot lines for the search pauses"
+  }
+ ],
+ "invariants": [
+  "He is looking for Chou's lost keychain (キーホルダー) in Shinjuku Central Park.",
+  "Menu texts: 'Go West', 'Go to Entrance', 'Go South'; Go / Hold Off.",
+  "The stairs hold only a plastic bottle cap; no keychain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "search strategy: narrow the area"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wry about litter"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,113 @@
+{
+ "summary": "In front of Alto Music next to the Alta Building. Shop-front pop signs like a street stall. Nothing learned here. Smoking and shared recap thoughts (= S08_015), demo music as BGM. Map choices (go in, In Front of Alta, Yasukuni Street), save prompt. Descriptions: customers after work, the sign (a joke that an 'instrument' shop sells CDs and DVDs), the entrance (a white-and-red guitar tagged ASK), DVD posters (a worldwide animated hit).",
+ "tone_profile": "Dry, relaxed; light self-deprecating jokes (old guy, silly pun); no pressure.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "busy",
+   "pacing_hint": "Arrival; the crowd; nothing found"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0106",
+   "mood": "idle",
+   "pacing_hint": "Smoking, shared recap thoughts, demo song as BGM"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0133",
+   "mood": "neutral",
+   "pacing_hint": "Choices and save"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0156",
+   "mood": "light, wry",
+   "pacing_hint": "Descriptions: shoppers, sign joke, entrance, DVD posters"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. Fuyuki, the clerk inside, has nothing more to tell him (0125).",
+  "Boxes 0016-0055 are the shared recap thoughts (= S08_015/0022-0061).",
+  "The sign joke (0141-0143) needs the shop name 'Alto Music' to read as 'instrument shop' that sells CDs and DVDs: pass 2 must make it work.",
+  "The guitar's price tag reads ASK (copy letters in ASCII; not a word to explain)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「営業用のポップ」 = sales POP signs; 「露店」 = street stall",
+   "subtext": "The shop front looks like a stall."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "No clue here either; trails off with 'Next is...'."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "subtext": "Whether records become CDs or DVDs, good music is good music."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「デモ曲をＢＧＭに」 = demo tracks as background music",
+   "subtext": "He enjoys the smoke for a while."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「冬木から得られる情報はもうない」",
+   "subtext": "He has finished with Fuyuki; move on."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "subtext": "He expected fewer customers at night; office workers on their way home drop by."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「楽器のアルトなのにＣＤやＤＶＤを扱ってる」 = a shop called Instrument Alto that sells CDs and DVDs",
+   "subtext": "Sets up the joke in 0142."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「看板に偽りあり」 = false advertising",
+   "subtext": "A silly pun on the sign."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "Embarrassed at his own joke."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「オジサン」 = 'old guy' (in quotes)",
+   "subtext": "Self-teasing about joining the middle-aged."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ＡＳＫ」 = ASK on the price tag; 「いわれ」 = a story behind it",
+   "subtext": "The tag says ASK (letters only)."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "subtext": "DVDs are cheaper and released sooner; many switch from video."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "subtext": "The anime film was a worldwide hit; unnamed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

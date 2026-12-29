@@ -1,0 +1,111 @@
+{
+ "summary": "Detention House visiting room, before the solution: Jinguji files the papers and meets Superintendent Kuki behind the glass. No smoking, shared progress thoughts, menus, targets (glass, guard, door, Kuki). Kuki barks: did you find proof? Then don't come; get me out and catch the real culprit.",
+ "tone_profile": "Cold, ironic, contained; Kuki arrogant and barking, Jinguji curt. Past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0102",
+   "mood": "cold",
+   "pacing_hint": "arrival, smoking, shared thoughts, menus"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0135",
+   "mood": "ironic",
+   "pacing_hint": "descriptions"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0140",
+   "mood": "hostile",
+   "pacing_hint": "Kuki's short outbursts"
+  }
+ ],
+ "invariants": [
+  "Kuki is still Jinguji's client here and still demands proof of his innocence; the solution is not known yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "接見に望んだ is a typo (= 'went in for'): he went in for the visit with Superintendent Kuki after filing the forms."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "the glass",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Just this pane decides which side a person is on in life."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Like a zoo': wry, at Kuki's expense."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "the guard",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ロクな記録にならない = with Kuki only shouting, the record won't be worth much: sarcasm."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "the guard",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "会話の記録している is a typo (= 'recording the conversation'); they haven't said anything worth recording."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A police officer in the detainee's chair: humiliating for Kuki. 0132: yet to Jinguji he looks perfectly at home there (irony)."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "That attitude won't be cured as long as he lives."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Curt: 'No. I'm still investigating.'"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Then quit coming every time; he said to come only when the proof is found."
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,53 @@
+{
+ "summary": "North side of Central Park, in mist: free-roam thoughts, then observations: puddles, litter and bins, the Metropolitan Government Building as the Tower of Babel, the wide staircase where students gather, empty because the seats are wet.",
+ "tone_profile": "Dry, contemplative noir in the damp air; mild irony about the building; sluggish mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "hazy, quiet",
+   "pacing_hint": "arrival and smoking beats"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0184",
+   "mood": "reflective",
+   "pacing_hint": "puddles, litter, government building, stairs"
+  }
+ ],
+ "invariants": [
+  "The Metropolitan Government Building reminds him of the Tower of Babel; he muses whether heaven will punish those who aimed at the sky.",
+  "The stairs are normally a hangout for students after school; none today because the seats are wet.",
+  "His heavy feet are 'mental' (精神的)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "条例 = a (metropolitan) ordinance",
+   "subtext": "Very little litter; he half-guesses at a rule, then notes the bins."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "定番 = standard hangout",
+   "subtext": "Students sit on these stairs after school; today the seats are wet."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "足も今日は重たく = even my legs feel heavy today",
+   "subtext": "He says it's a mental, not physical, matter."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,27 @@
+{
+ "summary": "Central Park in daylight. Stock lines: empty pack, menus, destinations, look-around texts about the area. Targets: trees, streetlight.",
+ "tone_profile": "Quiet, observant noir. Short descriptive sentences; small dry asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0099",
+   "mood": "calm, observant",
+   "pacing_hint": "one thought per box, short"
+  }
+ ],
+ "invariants": [
+  "Standard phrases stay identical across scenes: 'The pack was empty…', 'Not right now.', 'The Iwabe-gumi guys…', 'So far they don't seem to have tracked down where I am.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "= S15_035/0068: same wording."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

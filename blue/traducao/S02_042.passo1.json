@@ -1,0 +1,81 @@
+{
+ "summary": "Evening/night on Sakura Street, in front of the game cafe King, in rain and neon. Same smoke-and-think pattern as the other street hubs: buy a pack or run out of money, light up, brood over Imaizumi's job, Gamou, Kuma and Momoi, watch the neon. Gamou is not here; entering King again is pointless because Gamou just caused trouble there. Menus lead to Pink Angels, Toutensou, In Front of Koma Theatre, Kabukicho, or inside King. Targets: surroundings, the game cafe, signs, people around.",
+ "tone_profile": "Dry noir narration, short sentences, neon and rain imagery, slightly weary admiration for the district.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "garish, wet",
+   "pacing_hint": "opening image of neon and umbrellas, then the cigarette purchase lines"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0086",
+   "mood": "thoughtful",
+   "pacing_hint": "state thoughts shared with S02_040; independent short boxes"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0097",
+   "mood": "lyrical, idle",
+   "pacing_hint": "neon and smoke images, 1-2 boxes"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0160",
+   "mood": "neutral",
+   "pacing_hint": "menus and saves, one new refusal about not entering King"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0187",
+   "mood": "descriptive",
+   "pacing_hint": "targets: surroundings, the game cafe full of young people, signs, passers-by; no sign of Gamou"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Location: Sakura Street, the game cafe King. Time: night, rain, neon.",
+  "Gamou is not seen here; Jinguji decides not to go into King because Gamou has just caused a scene there and is unlikely to return.",
+  "Gamou's four haunts and the pack/money rules are the same as in S02_040 (boxes marked = are copies).",
+  "Branch boxes are exclusive; do not connect them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アイデンティティー = identity",
+   "subtext": "Night is the district's identity; no one can deny it."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "light and sound",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二重奏 = duet",
+   "subtext": "The glare and noise 'deny' that it is night: loud and bright even in the dark."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has just seen the aftermath of Gamou's disturbance at King; he judges Gamou will not return there tonight."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looks for Gamou in the game cafe crowd and finds no one; time to move on."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

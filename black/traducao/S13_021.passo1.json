@@ -1,0 +1,175 @@
+{
+ "summary": "Enami and Aizawa of the Meiji-gumi show up at the office uninvited, on Gouzou's orders, to guard Jinguji. Enami chatters, Aizawa only grunts; Jinguji reluctantly lets them stay, planning to send them off the next day.",
+ "tone_profile": "Comic relief within a tense story: Enami cheerful and pushy, Aizawa a silent wall, Jinguji dry and worn out.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "startled, comic",
+   "pacing_hint": "quick exchange at the door"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0051",
+   "mood": "dry, neutral",
+   "pacing_hint": "smoking with comic hosting, then stock menu"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0066",
+   "mood": "wary, wry",
+   "pacing_hint": "two-box target lines"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0114",
+   "mood": "exasperated, comic",
+   "pacing_hint": "rapid back-and-forth; Aizawa's うっす as running gag"
+  }
+ ],
+ "invariants": [
+  "Enami (young Meiji-gumi member) and Aizawa (large, mid-twenties looking, a stranger to Jinguji) come on the boss's (おやっさん = Gouzou) order to stay with Jinguji as bodyguards (0071, 0096).",
+  "Jinguji had already said he did not need protection (0072). Enami refuses to leave; the stay lasts until Jinguji's safety is certain (0087). Jinguji plans to send them home the next morning (0104).",
+  "Aizawa says only 'うっす' every time (grunt acknowledgment); keep it one repeated line, no other speech.",
+  "Enami bought a Marlboro carton at a nearby convenience store to offer a pack (0012); Aizawa is told to light Jinguji's cigarette; Jinguji refuses and lights it himself (0017-0022).",
+  "Youko's desk is empty; the office has an upper floor (maisonette) (0056-0058, 0082, 0093). Stock lines recur across the game and must stay identical: pack empty, I lit a cigarette, Not right now, the save prompt, button words (Look/Don't Look, Call/Don't Call, Cancel, Yes/No)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Enami, speaking from outside the door",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "announces himself as Meiji-gumi's Enami"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Enami",
+   "addressee": "Aizawa",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "あがらせていただけ = mock-polite order: 'let's go in / get on in'",
+   "subtext": "comic: invites themselves in"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Aizawa",
+   "addressee": "Enami",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "うっす = 'Yes, sir' grunt (Osu)",
+   "subtext": "his only line"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "こんな事もあろうかと = 'I figured this would happen'",
+   "subtext": "comic over-preparation; a carton of Marlboros, offers one pack"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Enami",
+   "addressee": "Aizawa",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "火ぃ付けて差し上げろ = overly humble 'light it for him' to an underling",
+   "subtext": "comic servility"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "ご存分に = 'go right ahead, don't mind us'"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "地だ = 'this is my natural face'",
+   "subtext": "deadpan retort"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "おやっさん = Gouzou; 'as you guessed'"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "あれほど、いいと言った = he had refused, firmly"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "張り付く = stick close, stay on you",
+   "subtext": "とにかく: avoid 'Anyway'"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "（あいざわ）is a reading gloss, not part of the speech; write just the name"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Enami",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "メゾネット = maisonette (two-level unit)",
+   "subtext": "admires the place; ignoring Jinguji"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "命の恩人 = the man who saved the boss's life",
+   "subtext": "why they owe him protection"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "とりあえず: avoid 'For now'; he'll put up with them for one night"
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "first time he sees Aizawa; age hard to tell, mid-twenties at a guess"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

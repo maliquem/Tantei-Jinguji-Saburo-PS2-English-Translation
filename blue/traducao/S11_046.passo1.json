@@ -1,0 +1,47 @@
+{
+ "summary": "Night outside Seihokudai General Hospital: visiting hours over, no way in, cigarette pack refill from a vending machine, quiet descriptions of the road, the building, entrance, blood donation bus; a memo on the ground reads DOCT.",
+ "tone_profile": "Quiet, rainy, solitary noir narration in the past tense; wry asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0191",
+   "mood": "hushed, lonely",
+   "pacing_hint": "short observation boxes by target; each branch stands alone"
+  }
+ ],
+ "invariants": [
+  "It is night; visiting is not possible and the front entrance is closed (a night outpatient entrance exists).",
+  "The memo on the road says ＤＯＣＴ in color {c2}; copy the four letters in plain ASCII (DOCT) and never explain them.",
+  "Choosing 中に入る at this hour gives 'they won't be open this late'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0169",
+   "resolved_subject": "memo found on the road",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ＤＯＣＴ",
+   "subtext": "Password-like letters for the bonus menu: copy as DOCT, keep the {c2}{c0} marks and the blank first line."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "やっていない",
+   "subtext": "'They won't be open' = visiting hours/the entrance are closed at this hour."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Night hospitals look eerie; ghost stories about hospitals (next box) are a general remark."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

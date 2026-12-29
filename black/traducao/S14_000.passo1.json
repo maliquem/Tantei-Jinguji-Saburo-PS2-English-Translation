@@ -1,0 +1,78 @@
+{
+ "summary": "Feb 14 at dawn on Harumi Pier. Jinguji must find warehouse HK-6, where Youko should be. All items and phone are refused for lack of time; he heads for the warehouse district.",
+ "tone_profile": "Urgent, hushed, exhausted; very short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "anxious, exhausted",
+   "pacing_hint": "single thoughts, trailing off"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0030",
+   "mood": "urgent, neutral",
+   "pacing_hint": "refusal lines and menu"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0041",
+   "mood": "hushed, observant",
+   "pacing_hint": "two boxes per target"
+  }
+ ],
+ "invariants": [
+  "Day card (0000): 'February 14' / 'Harumi Pier'. The night has ended (0001).",
+  "Youko should be in the warehouse numbered HK-6 (0004); the information came from Yoshii (see S14_001).",
+  "Every item use is refused: 'no time', 'not now' variants (0008-0023). Wiretap tape: stolen from the Iwabe-gumi (0022).",
+  "Dawn, nobody around, a big warehouse with several doors (0032, 0036). Stock lines recur across the game and must stay identical: pack empty, I lit a cigarette, Not right now, the save prompt, button words (Look/Don't Look, Call/Don't Call, Cancel, Yes/No)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "夜が明けちまった = colloquial 'dawn has broken on me'",
+   "subtext": "a night lost looking for her"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "ＨＫ６号倉庫 = Warehouse HK-6; write HK-6"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "悠長な事 = leisurely thing",
+   "subtext": "no time for the notebook"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "the matches are irrelevant now"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "something to do before the tape"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

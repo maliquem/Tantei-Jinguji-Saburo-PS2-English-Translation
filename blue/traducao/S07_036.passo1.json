@@ -1,0 +1,74 @@
+{
+ "summary": "Under the footbridge on the south side of Central Park, in the cloudy daytime. Jinguji remembers the night he fled as a suspect and met Ren (the sax player) here. Free-roam set: smoking, plan variants, items, menus (back to park south side), and surroundings, passage, streetlamp and sky.",
+ "tone_profile": "Gloomy daytime, reflective, a little haunted.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "uneasy",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0119",
+   "mood": "dry, reflective",
+   "pacing_hint": "empty pack, smoking and plan variants (afternoon)"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0143",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0164",
+   "mood": "haunted, heavy",
+   "pacing_hint": "memories of the flight and Ren, the dim passage, lamp, clouds"
+  }
+ ],
+ "invariants": [
+  "Daytime (afternoon), overcast: 'こんな昼下がりに'; the streetlamp is not lit.",
+  "The man who played the sax here that night is Ren (漣さん); Jinguji uses 'Ren' without a suffix. He is not here now.",
+  "Jinguji fled the scene of Gamou's death as a suspect; he remembers it as a bad experience."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "「こんな昼下がり」 = this afternoon",
+   "subtext": "Loitering and smoking in the afternoon makes him feel like a good-for-nothing."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「漣さん」",
+   "subtext": "The sax player he met that night, Ren Asahina; he calls him 'Ren'."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「サックスの音に導かれて」",
+   "subtext": "He came here that night following the sound of a sax in the dark."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「被疑者として逃亡する経験」",
+   "subtext": "'Running as a suspect': an experience better never had."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

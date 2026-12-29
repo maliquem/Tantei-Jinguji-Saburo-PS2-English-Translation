@@ -1,0 +1,66 @@
+{
+ "summary": "Returning to the office at night: cat, cat food, cigarette variants, plan thoughts, look-around menus (room, table, window, phone, cat).",
+ "tone_profile": "Tired, a little tender about the cat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "tender, wry",
+   "pacing_hint": "cat greeting"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0165",
+   "mood": "pensive",
+   "pacing_hint": "cigarette and plan variants"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0208",
+   "mood": "idle",
+   "pacing_hint": "look-around"
+  }
+ ],
+ "invariants": [
+  "Tonight he will not drink (0011-0012: 'Not tonight... absolutely not')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「キャットフードだな」: the cat is asking for food; 'Cat food, right? I know.'"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「お預け」: 'being told to wait' (dog/pet command), he is the one denied.",
+   "subtext": "He feeds the cat and denies himself the drink; the later hint ('Absolutely not', 0012) matters to his promise."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Neon shows through the blinds; he likes the office partly because of it."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Cats are free and easy': mild envy of the cat."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

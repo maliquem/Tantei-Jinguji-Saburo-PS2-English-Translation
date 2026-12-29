@@ -1,0 +1,466 @@
+{
+ "summary": "Outside the Japanese-language school in West Shinjuku where Chau studies. Togashi (internal affairs) keeps turning up. He greets Jinguji from out of sight (the voice label hides him until Jinguji says his name), steps aside when Chau comes out, and later comments on Jinguji's cards, the origami owner and the drinks Jinguji brings. Jinguji questions Chau on a break: where was he the night before last, and does he want a murder suspicion? Chau stonewalls ('we won't say anything') and goes back to class. Many item-use exchanges: giving his card, the Lifeboat pamphlet, whisky to Chau and Togashi.",
+ "tone_profile": "Dry narration plus sharp, guarded dialogue. Togashi is light, needling, ironic ('Detective', 'great detective'), then drops the mask to warn Jinguji off the origami owner (the Pale Horse) with fire/moth imagery. Chau mixes broken Japanese (when playing dumb or short of words) with fluent, angry lines when cornered; keep that shift, never spell an accent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "wary, sly",
+   "pacing_hint": "first visit: Togashi's voice, then Togashi himself, then Chau appears on break"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0040",
+   "mood": "dry, flat",
+   "pacing_hint": "return visits; Togashi still there or gone; cigarette purchase"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0178",
+   "mood": "neutral",
+   "pacing_hint": "settled smoking/planning boxes; comments on being near Togashi or Chau"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0212",
+   "mood": "hostile, stubborn",
+   "pacing_hint": "Jinguji hands Chau his card, the Lifeboat pamphlet, whisky; Chau shuts him out"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0273",
+   "mood": "teasing, then menacing",
+   "pacing_hint": "items shown to Togashi: card, origami warning, whisky talk, rare bottle; memo"
+  },
+  {
+   "start_line_id": "0274",
+   "end_line_id": "0312",
+   "mood": "neutral",
+   "pacing_hint": "move menu, save prompt, surroundings, school building"
+  },
+  {
+   "start_line_id": "0313",
+   "end_line_id": "0361",
+   "mood": "terse, probing",
+   "pacing_hint": "targets Togashi and Chau; the short interrogation 0336-0345; Togashi's quips"
+  }
+ ],
+ "invariants": [
+  "0001 is spoken by an unseen man (label 声 'Voice'); 0002 Jinguji names him Togashi. Do not reveal the name in 0001.",
+  "Togashi is a police officer (Kuma greeted him, 0315); his motives stay unclear. Jinguji calls him あんた, Togashi calls Jinguji 探偵 / 探偵さん ('Detective') and, sarcastically, 名探偵 ('great detective').",
+  "Chau is alone only in these scenes: he is in class (周 is 'still in class'), comes out on break, then 休憩、終わりです ('break's over') and goes back in.",
+  "Question asked of Chau: where was he the night before last (一昨日の夜 / 二日前)? Jinguji knows Chau skipped guide work that night. Chau refuses: 'you're not police, no duty to answer'.",
+  "Chau misses the word 不利 (0343, 'Fu-ri?'), so Jinguji rephrases as murder suspicion.",
+  "Togashi warns about the origami owner (the Pale Horse): burn / fire / moth, and mentions Gamou, already dead, as the moth that burned.",
+  "The whisky comments depend on which bottle (Canadian, American, rare) is shown; each is its own branch.",
+  "The memo from Imaizumi lists Gamou's haunts and is now useless since Gamou is dead (0260-0261)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Togashi, unseen",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker label is 'Voice'; Jinguji identifies him in 0002"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, sly",
+   "register_shift": null,
+   "idiom_or_pun": "さすが・・・と言っておくかな = 'I suppose I should say: impressive'",
+   "subtext": "he is startled that Jinguji already knows his name (いつの間に)"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "curt, plain form",
+   "register_shift": null,
+   "idiom_or_pun": "張り込み = stakeout",
+   "subtext": "he suspects Togashi is staking out the school"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": "そういう事にしておこうか = 'let's say so'",
+   "subtext": "neither confirms nor denies"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "friendly, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "邪魔者は消えてるよ = 'I'll make myself scarce'",
+   "subtext": "he leaves Jinguji to Chau"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Chau",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the hostility is Chau's, not Togashi's; 0133 warns himself not to be swallowed by Chau's words"
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken, deliberately dense",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he calls himself the one who beat Jinguji up and refuses the card: 'we are not people who exchange cards'"
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, sharp",
+   "register_shift": "from broken to fluent as he gets irritated",
+   "idiom_or_pun": "探偵さん = 'Detective'",
+   "subtext": "mocks handing a card to the man who attacked you"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, cold, defensive",
+   "register_shift": "fluent here; no broken English",
+   "idiom_or_pun": null,
+   "subtext": "he reads the pamphlet as an insult"
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "blunt, accusing",
+   "register_shift": null,
+   "idiom_or_pun": "建前 = official front, stated purpose versus real aim",
+   "subtext": "questions whether the Lifeboat's mission is only a facade"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "訴える = file a complaint, sue",
+   "subtext": "dares Jinguji to go to the police"
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "私達 = 'we', the five of them closing ranks",
+   "subtext": null
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "sarcastic, nearly fluent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reads the bottle as a bribe or a drunken interrogation"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "懐柔 = win over, soften up",
+   "subtext": "a rare expensive bottle will not buy him"
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "一応、礼儀として = 'out of courtesy, for form's sake'",
+   "subtext": "he hands over his card on principle"
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same lines were first spoken by an unnamed man (label 'man'); now Togashi is known, so 'the man' no longer applies"
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "察しはついている = 'I can guess'",
+   "subtext": "he has already worked out who Togashi is"
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "sharp, dropping the mask",
+   "register_shift": "needling to openly hostile",
+   "idiom_or_pun": "お前の出る幕なんてない = this is no place for you; 探偵は探偵らしく = 'a detective should stay a detective'",
+   "subtext": "he fears Jinguji is getting too close"
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "取り乱す = lose composure",
+   "subtext": "Togashi is usually relaxed; this is unusual"
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Togashi, speaking of the Pale Horse (the origami's owner)",
+   "addressee": "Jinguji",
+   "register_level": "menacing, measured",
+   "register_shift": null,
+   "idiom_or_pun": "火傷じゃすまない = 'a burn is the least of it'; start of one fire image carried through 0231 (playing with fire), 0232 (getting too close to the flame) and 0233 (the moth)",
+   "subtext": "origami owner = the Pale Horse; he names no one"
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "dry, defiant",
+   "register_shift": null,
+   "idiom_or_pun": "火遊び = playing with fire",
+   "subtext": "picks up Togashi's fire image and turns it around"
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "cold, warning",
+   "register_shift": null,
+   "idiom_or_pun": "火に近づきすぎて = getting too close to the flame",
+   "subtext": null
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Gamou, already dead",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "哀れな蛾 = a pitiful moth drawn to the flame",
+   "subtext": "implies Gamou was killed for getting too close; Togashi knows more than he says"
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual banter",
+   "register_shift": null,
+   "idiom_or_pun": "アメリカ大統領だってコーラ位飲む = even the US President drinks cola",
+   "subtext": "rank has nothing to do with taste"
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いける口 = a drinker who can hold it",
+   "subtext": "he saw Togashi's reaction to the Canadian whisky"
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "dry, warning",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'don't pry; it would be embarrassing if you guessed wrong' about why he can't sleep without drink"
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "wistful",
+   "register_shift": null,
+   "idiom_or_pun": "苦いばっかりで甘くない = all bitter, nothing sweet",
+   "subtext": "bitterness of whisky and of youth"
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "しがない貧乏探偵 = just a shabby, poor detective",
+   "subtext": null
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "dry, ironic",
+   "register_shift": null,
+   "idiom_or_pun": "お褒めに預かる = humble-formal 'to be praised'",
+   "subtext": "surprised Togashi would compliment him"
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "酔狂 = eccentric, with money to waste",
+   "subtext": "he does not believe it was a gift"
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the memo was given by Imaizumi and lists where Gamou went"
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma greeted him, so he is surely police"
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奴 = Chau"
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is cut off by 0328; he was about to say where Chau stands as a tout at night"
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "名探偵 = 'great detective', ironic",
+   "subtext": "apology is mock"
+  },
+  {
+   "line_id": "0335",
+   "resolved_subject": "Chau",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "前髪で隠している = hides it under his bangs",
+   "subtext": "the burn scar is a sore point for him"
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken Japanese",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'my lack of sleep is my business; did I bother you?'"
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "２日前 = two days ago (the night before last, as in 0338)",
+   "subtext": "he knows Chau skipped his guide shift"
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken Japanese",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'why must I answer? you're not police, no duty'"
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "feigned or real incomprehension",
+   "register_shift": null,
+   "idiom_or_pun": "フリ？ = he echoes the word from 0342 (fu-ri, 'disadvantage') without understanding it",
+   "subtext": "the English needs a word Chau could plausibly not follow, then Jinguji rephrases in 0344"
+  },
+  {
+   "line_id": "0344",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "容疑がかかって = come under suspicion",
+   "subtext": "a hint that Chau could be suspected of the Genda killing"
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "直球 = a straight fastball; 'too direct'",
+   "subtext": "mild criticism of Jinguji's approach"
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "terse, a bit rough",
+   "register_shift": null,
+   "idiom_or_pun": "四六時中 = around the clock",
+   "subtext": "he asks why Togashi keeps tailing him"
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, wry",
+   "register_shift": null,
+   "idiom_or_pun": "暇人 = someone with time on his hands",
+   "subtext": "a non-answer: he will not explain"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has not finished questioning, so he cannot leave"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

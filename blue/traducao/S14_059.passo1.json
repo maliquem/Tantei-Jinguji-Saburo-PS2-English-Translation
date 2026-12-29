@@ -1,0 +1,141 @@
+{
+ "summary": "In front of the Tokyo Detention House (Kosuge). Togashi, the man who keeps turning up, appears. Look Around targets plus the talk: Jinguji says he has guessed who Togashi is, an internal affairs inspector of the Metropolitan Police HQ police administration department (Special Affairs Unit 1), and that Togashi has long been investigating Kuki. They agree Kuki is innocent of the killing. Jinguji says Togashi told him to get firm proof, and heads to the visiting room.",
+ "tone_profile": "Dry, sparring. Togashi: light, needling, with a smile; Jinguji: casual, wary, a little irritated, grudgingly respects him. Narration: dry musings about prisons and walls.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "uneasy",
+   "pacing_hint": "arrival; Togashi walks out of the detention house, Jinguji sees he is always one step ahead"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0092",
+   "mood": "wry",
+   "pacing_hint": "cigarette boxes with thoughts on Togashi and the prison"
+  },
+  {
+   "start_line_id": "0195",
+   "end_line_id": "0220",
+   "mood": "contemplative",
+   "pacing_hint": "look-at boxes: surroundings, detention house, sky, wall, Togashi"
+  },
+  {
+   "start_line_id": "0221",
+   "end_line_id": "0246",
+   "mood": "tight, testing",
+   "pacing_hint": "short clipped Q and A; Jinguji reveals his deduction, Togashi confirms"
+  }
+ ],
+ "invariants": [
+  "Togashi: Special Affairs Unit 1 (特務１課), internal affairs inspector of the Metropolitan Police HQ's police administration dept. He has been secretly investigating Kuki. (Unit name 'Special Affairs Unit 1' is a suggested translation awaiting her decision.)",
+  "Jinguji guesses it from Togashi's free access to police stations and detention houses and from his turning up wherever Kuki is involved; Togashi confirms with 'As expected of you…'.",
+  "Both agree: Togashi has plenty of proof of Kuki's past corruption, but the killing is a different matter: innocent. Jinguji says even a nasty man is innocent if he is innocent.",
+  "Togashi had earlier told Jinguji to get firm proof (『確証を握れ』); Jinguji throws it back. 'Good luck' (健闘を祈る) is Togashi's goodbye.",
+  "Jinguji does not treat Togashi as an enemy, but he will not team up with him (different positions).",
+  "Kosuge: the ready lines give 'Kosuge Prison' as the nickname; the original writes 小萱 by mistake for 小菅.",
+  "Fixed lines keep the same English: 'I lit a cigarette.', 'Not right now.', 'Save your investigation up to here?'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "light, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "‘お疲れさん’ = good work/hello (casual greeting among colleagues)",
+   "subtext": "'what a coincidence' is ironic: he is never there by chance"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘そんな事ができるのは・・・やはり・・・’ trails off",
+   "subtext": "he already suspects what Togashi is; do not say it yet"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘特務１課’ = Special Affairs Unit 1 (0079 calls them お目付け役, a watchdog or overseer)",
+   "subtext": "police internal investigators who expose misconduct inside the force"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘気に食わないやつだが、敵ではない’ = I don't like him, but he's not an enemy",
+   "subtext": "no alliance either"
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual, ironic",
+   "register_shift": null,
+   "idiom_or_pun": "‘監察官殿’ = Inspector (mock-formal 殿)",
+   "subtext": "teasing farewell after the reveal"
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘正体に察しがついた今でも’ = even now that I've worked out who he is",
+   "subtext": "this box only comes after the reveal"
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual, rude",
+   "register_shift": null,
+   "idiom_or_pun": "‘あんたの正体だよ’ = I mean who you really are",
+   "subtext": "あんた for an older, higher-ranking man; tone is blunt but not hostile"
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘本庁警務部の内部監察官’ = internal affairs inspector of the Police HQ General Affairs/Administration Dept.",
+   "subtext": "he states it as a guess ('…is that it?' in 0228)"
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "terse",
+   "register_shift": null,
+   "idiom_or_pun": "‘殺しは、無実’ = as for the murder, innocent",
+   "subtext": "Kuki is guilty of corruption, not of Genda's death"
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘『確証を握れ』’ = 'get hard proof'",
+   "subtext": "Togashi gave this advice in an earlier scene; 'you're the one who said it' reminds him"
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘行き先は・・・ひとつしかない’ = only one place to go",
+   "subtext": "the visiting room, to question Kuki"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

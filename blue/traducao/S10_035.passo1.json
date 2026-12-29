@@ -1,0 +1,182 @@
+{
+ "summary": "Lifeboat conference room: Jinguji finds Aiko. She is cold and closed; he tries items (card already received; others make her ask him to stop; the brochure draws a brief interest), then questions. About herself he gets only that she works late and sometimes sleeps over; she snaps that no matter how much he digs she does not know a song called 'Blue Over the Blue' (a denial that betrays her). About Toyama (asked as 'old friends', without naming him) she bursts out that her old friends never gave in even to police threats and will not talk to a detective about her, money and sweet words fail. Menu: Look, Office, Go Out, save prompt; descriptions of the room, desk, whiteboard, phone and Aiko.",
+ "tone_profile": "Aiko is formal and icy (desu/masu), with sharp edges; she drops into raw, feminine plain speech when she is frightened or angry (0143-0149). Jinguji is polite, unshakable, a little dry. Narration notes the hostility and a hint of strain in her face.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0070",
+   "mood": "tense",
+   "pacing_hint": "arrival; smoking denial and shared self-talk, mostly copies"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0094",
+   "mood": "cold, clipped",
+   "pacing_hint": "items offered and refused; short replies from Aiko"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0123",
+   "mood": "quiet, observant",
+   "pacing_hint": "save prompt, room and desk descriptions, Aiko description"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0139",
+   "mood": "tense",
+   "pacing_hint": "repeat visit: short volleys; she cuts him off"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0150",
+   "mood": "rising, defensive",
+   "pacing_hint": "she explodes over the question about old friends; box quote runs over several boxes"
+  }
+ ],
+ "invariants": [
+  "Aiko says she does not know a song called 'Blue Over the Blue' (0138); the audience should sense she is lying, so keep her denial flat and over-firm, not an explicit lie.",
+  "Aiko addresses him only as 'you' (あなた), never by name; Jinguji calls her Aiko once (0141).",
+  "Aiko's 'old friends' never gave in even to police threats and will not talk; no money or sweet talk will work (0147, 0149). She never names Toyama; Jinguji does not name him either.",
+  "She had already received his card (0072); Jinguji does not hand it over again.",
+  "Aiko stays at the Lifeboat overnight often; she says counseling is never 'done'.",
+  "In 0129 her glare recalls her delinquent days, which Jinguji knows from Toyama's account."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0072",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You already gave me one before' = refuses the card; the narration 0073 says she rejected it as if rejecting him."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal request, chilly",
+   "register_shift": null,
+   "idiom_or_pun": "「やめていただけませんか」",
+   "subtext": "A polite but unmistakable 'Could you please stop?'; the items shown (cases 1-3) are unnamed, so keep the line generic."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, a little softer",
+   "register_shift": "interest flickers",
+   "idiom_or_pun": null,
+   "subtext": "She recognizes the Lifeboat brochure; 'Are you interested in our work?' Jinguji answers noncommittally."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite but uses 俺",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Well, I'll be going.' He says 俺 here; keep the line polite and light."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Aiko's hatred is aimed at me, no, at Eddie'; he wonders what lies between the two."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「焦燥」",
+   "subtext": "Impatience or restlessness: he thinks Aiko seems pressed, perhaps by the clock on Eddie's life."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I don't think you gave one real answer to my questions yesterday.'"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd heard rumors... detectives really are persistent.' Jinguji replies 'That's the trade' (ready)."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「悪かった頃」",
+   "subtext": "'Her bad old days' = her delinquent past; her glare recalls it. Jinguji knows this from Toyama."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「泊まり込み」",
+   "subtext": "He has heard she often stays overnight at work (source not stated)."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, agitated",
+   "register_shift": "formal to cutting",
+   "idiom_or_pun": null,
+   "subtext": "0137 and 0138 are one speech (0137 is left open): 'Stop prying into me. However much you look into me, it's pointless.'"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, cold",
+   "register_shift": null,
+   "idiom_or_pun": "『ブルー、オーバー・ザ・ブルー』",
+   "subtext": "She says she does not know any song called Blue Over the Blue. Use the fixed title Blue Over the Blue; 'any song called ...' not 'song named...'."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "raw, feminine plain speech",
+   "register_shift": "from desu/masu to plain",
+   "idiom_or_pun": null,
+   "subtext": "0142-0145 are one speech spread over boxes; the quote opens in each. 'What do you mean?! Old friends... don't tell me you...!'"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "plain, intense",
+   "register_shift": null,
+   "idiom_or_pun": "「仲間思い」",
+   "subtext": "Her old friends were loyal to their own; 'no one would ever say anything that could put me at a disadvantage.'"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "plain, fierce",
+   "register_shift": null,
+   "idiom_or_pun": "「警察の脅しにも屈しなかった」",
+   "subtext": "They did not buckle even under police threats; so they surely will not talk to a detective."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

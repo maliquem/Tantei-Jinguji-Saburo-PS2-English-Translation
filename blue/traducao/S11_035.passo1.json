@@ -1,0 +1,87 @@
+{
+ "summary": "Yodobashi lobby. After the talk, Jinguji and Kumano return to reception; Kumano greets Togashi, who smiles and leaves; Kumano cannot answer who he is and leaves too. Jinguji thinks about the five Lifeboat names on the account list and decides to probe the Lifeboat-Kuki link. Later boxes: smoking branches, shared thought boxes, menu texts, and targets (surroundings, counter, notices, poster).",
+ "tone_profile": "Dry, observant, slightly wary; tension around Togashi.",
+ "beats": [
+  {
+   "start_line_id": "S11_035_0000",
+   "end_line_id": "S11_035_0022",
+   "mood": "uneasy, curious",
+   "pacing_hint": "dialogue with long silences, then thoughts"
+  },
+  {
+   "start_line_id": "S11_035_0023",
+   "end_line_id": "S11_035_0176",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking branches and menus; shared thought boxes read the same as S11_032"
+  },
+  {
+   "start_line_id": "S11_035_0177",
+   "end_line_id": "S11_035_0199",
+   "mood": "dry, mildly ironic",
+   "pacing_hint": "short target boxes"
+  }
+ ],
+ "invariants": [
+  "Kumano calls the man 'Mr. Togashi' (富樫さん, polite); Togashi answers 'Thanks for your work' and leaves with a smile.",
+  "Jinguji recognizes the man (あいつ、また) but only now learns his name; Kumano won't explain.",
+  "The five Lifeboat members on Kuki's account list are Chau, Saiga, Takashina, Asou and Yabunaka.",
+  "Kumano says 'come anytime if something comes up'; Jinguji thanks him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_035_0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あいつ、また・・・",
+   "subtext": "he has seen this man before without a name; now hears 'Togashi'"
+  },
+  {
+   "line_id": "S11_035_0005",
+   "resolved_subject": "Togashi",
+   "addressee": "Kumano",
+   "register_level": "casual, light",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れさん = routine 'good work'",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_035_0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そう簡単には答えられない人物 = Kumano's silence tells that Togashi is not someone he can discuss"
+  },
+  {
+   "line_id": "S11_035_0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ただの偶然なのか、それとも = coincidence, or a link; Aiko's name was absent from the list"
+  },
+  {
+   "line_id": "S11_035_0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "意味もなく = for no reason; this is the return-visit box"
+  },
+  {
+   "line_id": "S11_035_0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "取り残された感じ = feeling left behind",
+   "subtext": "cops are busy; he feels outside, not very bothered"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

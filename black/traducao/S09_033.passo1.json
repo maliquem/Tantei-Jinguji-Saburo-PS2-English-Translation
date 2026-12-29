@@ -1,0 +1,34 @@
+{
+ "summary": "Outside Yodobashi Police Station. Jinguji recalls that Kobayashi said he would pass on information after the official announcement, then picks where to go (go in, West Exit, Central Park).",
+ "tone_profile": "Dry, a little uneasy near the police; wry about smoking in front of a police station.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "uneasy",
+   "pacing_hint": "station exterior, no cigarettes"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0090",
+   "mood": "neutral",
+   "pacing_hint": "menus and examine texts"
+  }
+ ],
+ "invariants": [
+  "Kobayashi told Jinguji he would pass on information once the official announcement was over (0001); that is why Jinguji comes.",
+  "Jinguji will not smoke in front of the station (0004)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小林さん = Kobayashi; 情報を流す = to pass on information",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

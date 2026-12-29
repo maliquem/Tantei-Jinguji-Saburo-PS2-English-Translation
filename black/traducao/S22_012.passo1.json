@@ -1,0 +1,52 @@
+{
+ "summary": "Main office room (variant): door to study, refrigerator, whiteboard with a scrawl (YMGS), printer, map, water heater.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0012",
+   "mood": "wry",
+   "pacing_hint": "door; fridge"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0020",
+   "mood": "puzzled",
+   "pacing_hint": "whiteboard; Youko's scrawled YMGS"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0027",
+   "mood": "wry",
+   "pacing_hint": "printer"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0037",
+   "mood": "neutral",
+   "pacing_hint": "map; water heater"
+  }
+ ],
+ "invariants": [
+  "YMGS (0019) is a bonus password: copy letter by letter in ASCII, keep {c2}{c0}; Jinguji does not know what it means; never explain.",
+  "0018: the scrawl is in Youko's handwriting."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Study door description varies by branch; keep both."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

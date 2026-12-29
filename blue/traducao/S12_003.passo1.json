@@ -1,0 +1,33 @@
+{
+ "summary": "Guest room of the office: no real business, cigarette variants, plan thoughts, look-around menus, a plant he forgets to water.",
+ "tone_profile": "Quiet, self-deprecating.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0094",
+   "mood": "idle",
+   "pacing_hint": "short lines, plan thoughts"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0172",
+   "mood": "wry",
+   "pacing_hint": "look-around"
+  }
+ ],
+ "invariants": [
+  "No spare cigarettes here; fetch from the workroom or the study (0002, 0004, 0006)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Water it later, if I don't forget': the subject is a potted plant; the ready English leaves it as 'water it'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,116 @@
+{
+ "summary": "Kumano and the investigator study the scene photo: the victim's feet are sticking out of the snow behind the men's bath, buried by snow from the roof. The briefing: victim Nobuhiro Tanuma, 42, finance company president, had lent a lot of money to the inn; invited by the proprietress; came with a friend who is his business partner; likely suffocated; estimated time of death 4:00-8:00 pm yesterday; found at 8:00 pm by the friend and an employee; waterworks next to the women's changing room, workers never saw him. Two variants (case 0 and case 1); case 1 adds that he wore a yukata.",
+ "tone_profile": "Comic setup (Kumano's disappointment that the victim is a man) that settles into a plain procedural briefing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "comic, deadpan",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0039",
+   "mood": "procedural, plain",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0067",
+   "mood": "procedural, plain",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0070",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Victim: Nobuhiro Tanuma (田沼伸広), 42, finance company president; reading of his name is written in kana.",
+  "He lent the inn a large sum; came on the proprietress's invitation with a friend who is a co-owner of his company.",
+  "Likely suffocation (to be confirmed by autopsy); buried in snow from the roof (probably an accident per the investigator).",
+  "Time of death 16:00-20:00 yesterday; found about 20:00 yesterday by the friend and an employee after the friend reported him missing at the front desk.",
+  "Only his ankles were visible; plumbing work was going on next to the women's changing room but the workers never saw him.",
+  "Scene: behind the men's bath; nothing else around.",
+  "Case 1 only: he wore a yukata (0063).",
+  "Name written 田沼 (S23_020 has 田村 by mistake: use Tanuma).",
+  "Dummy lines 0068-0070."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "毛ずねの足 = hairy shins",
+   "subtext": "Joking: the victim is a man."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kumano",
+   "addressee": "investigator",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "付き物 = the usual accompaniment",
+   "subtext": "Hints he expected a young woman."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "deadpan",
+   "register_shift": "sarcastic",
+   "idiom_or_pun": "実は好きなアイツと…えろラブコメ = an erotic rom-com trope where one unknowingly ends up in a hot spring with a crush",
+   "subtext": "He guesses Kumano's cliche and mocks it."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "deadpan",
+   "register_shift": "sarcastic",
+   "idiom_or_pun": "視聴者に媚びきった = pandering to viewers",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": "investigator",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "主婦層 = housewife audience",
+   "subtext": "Meta joke about TV drama ratings."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "（たぬま　のぶひろ）= reading in kana",
+   "subtext": "The reading is only for the name."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "昨日 = yesterday",
+   "subtext": "Relative to the day of the report."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A possible alibi detail: nobody saw him near the construction."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

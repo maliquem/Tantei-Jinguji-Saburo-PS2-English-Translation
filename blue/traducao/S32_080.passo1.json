@@ -1,0 +1,59 @@
+{
+ "summary": "On the cruiser: a small stereo with a record player on top, the shelf beside it, table, cabin, Pegasus (copies). The stereo plays CD, MD and records but has no cassette deck.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "curious",
+   "pacing_hint": "stereo"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0030",
+   "mood": "idle",
+   "pacing_hint": "table, cabin"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0049",
+   "mood": "suspicious",
+   "pacing_hint": "Pegasus copies"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "The stereo plays CDs, MDs and records; there is no cassette deck (0014)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shelf next to the stereo is worth a closer look."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows nothing about audio and has no stereo at the office, so everything looks luxurious."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cassette deck: matters for the cassette in S32_092."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

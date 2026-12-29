@@ -1,0 +1,379 @@
+{
+ "summary": "Evening/night at the Lifeboat after Jinguji waits for Mika to come out, then talks to her. Hub boxes (state-dependent thoughts, cigarette variants) as in S09_052. With Mika he shows items: gives his card, plays Eddie's scat or the played version of the song (she has never heard it), shows the pamphlet, the woman's bag and the ring (she teases him). Mika's talk menu: Aiko's private life (Mika says Aiko's parents are dead and she has no relatives), Eddie (she has never heard the name), Aiko's past (Aiko was in prison three years ago; Sai three times). Targets at night: surroundings, Lifeboat, entrance, bulletin board (NYGE on a peeling poster), Mika.",
+ "tone_profile": "Dry noir narration; Mika is bright, teasing, warm and loyal to Aiko; Jinguji gentle and patient; late evening, rain, closed building.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "waiting, anticipatory",
+   "pacing_hint": "short: he waits for Mika outside the Lifeboat until dark"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0102",
+   "mood": "reflective",
+   "pacing_hint": "cigarette variants and state-dependent thought boxes; the Lifeboat from the street"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0160",
+   "mood": "light, teasing",
+   "pacing_hint": "showing items to Mika: card, scat/played song, pamphlet, bag, ring; her playful lines"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0203",
+   "mood": "neutral",
+   "pacing_hint": "menus, refusals, where to go next"
+  },
+  {
+   "start_line_id": "0204",
+   "end_line_id": "0228",
+   "mood": "quiet, melancholy",
+   "pacing_hint": "targets at night: entrance, bulletin board with NYGE, Mika"
+  },
+  {
+   "start_line_id": "0229",
+   "end_line_id": "0287",
+   "mood": "candid, tender then probing",
+   "pacing_hint": "Mika's talk: private life, Eddie, Aiko's past; she hesitates and then tells"
+  }
+ ],
+ "invariants": [
+  "Mika is a volunteer who works another job and volunteers in between (0148).",
+  "Mika believes Aiko's parents are both dead and she has no relatives left (0246); Jinguji knows about Eddie and does not tell her.",
+  "Mika has never heard the name Eddie/Masakuni Edo from Aiko (0253, 0259) and has never heard the song (0124, 0130, 0132).",
+  "Aiko was in prison three years ago (0270-0272); Mika does not know the crime (0276).",
+  "Mika says the director (Sai) has been to prison three times (0278); keep 'three'.",
+  "The letters on the poster are NYGE: copy letter by letter in plain ASCII capitals (0221), no explanation.",
+  "Jinguji gives Mika his card; the repeat gives a teasing exchange (0111-0115).",
+  "Jinguji has a woman's bag and a ring he found; he has no girlfriend (0156-0158)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『先ほどの彼女』 = Mika, whom he met a moment ago; he waits until she leaves work."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Variant: Mika is already gone, so waiting is pointless."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『見当が付かなかったうちの一人』",
+   "subtext": "He too was one of those who could not guess what the Lifeboat is; wry."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Items are shown only after speaking first; polite not to start by holding something out."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, bright",
+   "register_shift": null,
+   "idiom_or_pun": "『私にもくれるんですか』 = you're giving one to me too?",
+   "subtext": "He has already handed out cards to others at the Lifeboat; she is pleased, not surprised."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『探偵さん』 = Detective",
+   "subtext": "She calls him Detective; a lightly teasing 'thanks'."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "『気がある』 = to have a crush on",
+   "subtext": "She jokes that his repeated card-giving means he likes her."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "『可愛い』",
+   "subtext": "'Cute/endearing', said fondly of a flustered man; not 'pretty'."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu: Eddie's scat (the humming from the hospital tape) or the played version of the song."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『ちょっと怖い』",
+   "subtext": "The scat sounds eerie to her; she does not recognize it."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She likes the played version ('lovely') but has never heard it before."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『更正』 (original typo for 更生) = rehabilitation",
+   "subtext": "Asking about the pamphlet; he is genuinely interested."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "gets serious",
+   "idiom_or_pun": "『心の傷』 = emotional wound",
+   "subtext": "Society discriminates, but the offender's own emotional wounds are the bigger obstacle; the Lifeboat's main activity is that care."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『いい品はいい』 = good things are good",
+   "subtext": "Her own quoted maxim; keep the quote shape."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『普通に働いていればね』 = if I had a normal job",
+   "subtext": "She implies she cannot afford it because volunteering takes her time; 0148 explains she works elsewhere and volunteers on the side."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A man carrying a woman's bag; she assumes it is a present for someone."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『不思議な人』 = odd/mysterious person",
+   "subtext": "Fond puzzlement, not suspicion."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He found the ring (the one from the park) and still has it; he says he has no girlfriend."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "『モテそう』 = looks popular with women",
+   "subtext": "Mild flirting."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rule: he does not use his phone while someone is talking to him."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『お疲れさまでした』",
+   "subtext": "Standard goodbye between colleagues; it means thanks for your trouble, not 'you must be tired'."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Checking priors means the police (Kuma); 0176-0179: call first."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『所長の崔さん』 = Director Sai",
+   "subtext": "The Lifeboat light is on; he thinks Sai is still inside."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Title password NYGE inside {c2}…{c0}: copy exactly; the rest of the poster is unreadable in the rain."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『正確には』 = to be precise",
+   "subtext": "She guesses he wants to hear about Aiko from her; 0233 he praises the guess."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『悪口』 = badmouthing",
+   "subtext": "She loves and respects Aiko, so don't expect gossip. She calls her 'Aiko-san' (drop the san)."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Probing whether Aiko has a boyfriend; Mika says she has never shown any sign."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『天涯孤独』 = all alone in the world",
+   "subtext": "Aiko told the staff (so Mika believes) that both parents died and no relatives remain; this is false given Eddie. Keep the claim as hearsay ('they say')."
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『そう言ったのか、彼女が？』 = did SHE say that? He knows it conflicts with Eddie; Mika's 0248 'Isn't that so?' shows she knows nothing."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He moves from the name Eddie to playing the song."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "hesitates then agrees",
+   "idiom_or_pun": "『悪口になっちゃうかも』 = it might turn into badmouthing",
+   "subtext": "Hesitation about repeating gossip; Jinguji promises it will not count as badmouthing (0267)."
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『刑務所にいた事がある』 = has been in prison",
+   "subtext": "Aiko was in prison; she thinks three years ago ('I think she said')."
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration (no speaker plate)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reads like speech but has no speaker: translate as narration/thought; he decides to look into her record."
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『所長なんか三回も行ってる』 = the director has gone three times",
+   "subtext": "Sai has been in prison three times (the sheet says four elsewhere; keep Mika's 'three'); 0279 asks 'prison?'."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "turns modest",
+   "idiom_or_pun": "『わかってあげられる』 = can understand them",
+   "subtext": "The omitted subject is Sai and Aiko together: because they served time they understand the people who come here; she feels she can't match them."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says that sensing this proves she does good work."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

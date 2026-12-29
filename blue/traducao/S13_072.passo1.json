@@ -1,0 +1,96 @@
+{
+ "summary": "At the entrance of the Shinjuku Lifeboat on a gloomy day; Chau may be there; menu of rooms to enter or places to go; Jinguji observes the NPO and its setting; Chau brushes him off.",
+ "tone_profile": "Gloomy, lonely mood; dry narration; Chau is mocking and evasive in broken, short speech.",
+ "beats": [
+  {
+   "start_line_id": "S13_072_0000",
+   "end_line_id": "S13_072_0162",
+   "mood": "arrival under cloud, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_072_0163",
+   "end_line_id": "S13_072_0188",
+   "mood": "somber observation of the Lifeboat",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "S13_072_0189",
+   "end_line_id": "S13_072_0194",
+   "mood": "mocking brush-off by Chau",
+   "pacing_hint": "clipped"
+  }
+ ],
+ "invariants": [
+  "Chau calls Jinguji 'detective' and refers to 'yesterday's' talk; he says he is busy and leaves for the back path.",
+  "Chau mocks Jinguji with a smirk (嘲笑); he may know something.",
+  "The Lifeboat supports former offenders' return to society; it is financed by donations and fees; counseling originated in America.",
+  "Choices: Go Inside (Conference Room, Office), Hanazono Shrine, Yabunaka's House, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_072_0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「怪しい雲」",
+   "subtext": "Ominous clouds; the 0002 variant says murky clouds (濁った雲): same weather, different wording."
+  },
+  {
+   "line_id": "S13_072_0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「とりあえず」",
+   "subtext": "'First of all'; it only means he'll try Chau first, not a stopgap."
+  },
+  {
+   "line_id": "S13_072_0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「隅とはいえこの歌舞伎町に」",
+   "subtext": "Sentence breaks across 0170-0171: even tucked in a corner of Kabukicho, the NPO could open an office thanks to the staff's efforts."
+  },
+  {
+   "line_id": "S13_072_0179",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「この間見たように」",
+   "subtext": "'As I saw the other day': visitors are not always friendly to the Lifeboat."
+  },
+  {
+   "line_id": "S13_072_0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「士気が高まってしまう」",
+   "subtext": "Chau's sneer unconsciously fires Jinguji up (gets his fighting spirit up)."
+  },
+  {
+   "line_id": "S13_072_0189",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken, short",
+   "register_shift": null,
+   "idiom_or_pun": "「昨日の探偵さん」",
+   "subtext": "Cheeky greeting: 'yesterday's detective'; use broken English, no accent spelling."
+  },
+  {
+   "line_id": "S13_072_0192",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken, mock-polite",
+   "register_shift": null,
+   "idiom_or_pun": "「お疲れね」",
+   "subtext": "Mocking farewell ('you must be tired'), tone of sarcasm."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

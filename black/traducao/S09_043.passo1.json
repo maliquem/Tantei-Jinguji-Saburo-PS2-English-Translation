@@ -1,0 +1,111 @@
+{
+ "summary": "Jinguji visits the apartment house of Mitsuki Kitagawa, in a quiet residential street, where Youko is carrying out the background check on Mitsuki. He asks how it is going; she asks him to leave soon so neither stands out. He stays away from the neighborhood on purpose: his wandering could become gossip and hurt the later investigation.",
+ "tone_profile": "Professional, warm banter; Youko focused and a touch mock-hurt, Jinguji fond and teasing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "brisk",
+   "pacing_hint": "Youko is surprised to see him"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0077",
+   "mood": "neutral",
+   "pacing_hint": "menu and exit choices"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0092",
+   "mood": "observational",
+   "pacing_hint": "examine texts"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0102",
+   "mood": "warm, playful",
+   "pacing_hint": "check-in; Youko urges him to go"
+  }
+ ],
+ "invariants": [
+  "Youko is investigating Mitsuki Kitagawa around her apartment house (0090); Jinguji avoids being seen lest the neighbors gossip (0067).",
+  "Youko calls Jinguji 'Boss' (先生); he calls her Youko.",
+  "Mitsuki's room has its curtains closed; she may be out or pretending (0086-0088).",
+  "Youko will report details later (0097). The apartment house is about ten years old."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "近所の噂 = neighborhood gossip; 後々の調査 = the later investigation",
+   "subtext": "He leaves it to Youko."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "居留守 = pretending not to be home",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "調査をしている最中 = in the middle of investigating",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "私の様子を見に = to see how I was doing",
+   "subtext": null
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "信用なりませんか = ungrammatical for 信用なりません; 'don't you trust me?'",
+   "subtext": "Playfully hurt."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "悪目立ち = standing out in a bad way",
+   "subtext": "She is politely telling him to go."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "申し訳ありませんが、そろそろ・・・ = 'sorry, but it's time...'",
+   "subtext": "Trails off: please leave."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same request, shorter."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

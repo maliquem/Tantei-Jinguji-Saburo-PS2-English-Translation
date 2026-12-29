@@ -1,0 +1,81 @@
+{
+ "summary": "Jinguji in front of Alta in Shinjuku at night, menu of places to go, and idle thoughts about the crowd, the monitor, the intersection and the Alto Music sign.",
+ "tone_profile": "Reflective dry noir; city observation, wry self-mockery; no plot revelations.",
+ "beats": [
+  {
+   "start_line_id": "S13_067_0000",
+   "end_line_id": "S13_067_0116",
+   "mood": "arrival, smoking, choosing destination",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_067_0117",
+   "end_line_id": "S13_067_0140",
+   "mood": "melancholy city watching",
+   "pacing_hint": "slow, two-sentence boxes"
+  }
+ ],
+ "invariants": [
+  "The location is the front of Alta (Alta Building, big screen Altavision) in Shinjuku; it is night and a weekday.",
+  "Jinguji has been to New York; the intersection there was much bigger.",
+  "The sign is Alto Music (楽器のアルト); the Alta/Alto echo is deliberate.",
+  "Place choices are labels: Yasukuni Street, Saiga's house (same English everywhere), Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_067_0111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": "「雑賀元晴宅」",
+   "subtext": "Map label; same English as in the other blocks (Saiga's house)."
+  },
+  {
+   "line_id": "S13_067_0120",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「年寄りくさいな」",
+   "subtext": "Self-mocking: he sounds like an old man for grumbling about the young."
+  },
+  {
+   "line_id": "S13_067_0124",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ニューヨークを思い出す」",
+   "subtext": "Reminded of New York; the real NY crossing was bigger (0125)."
+  },
+  {
+   "line_id": "S13_067_0129",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Monitor' target = Altavision, the giant screen."
+  },
+  {
+   "line_id": "S13_067_0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「『楽器のアルト』」",
+   "subtext": "Shop name Alto (Alto Music); Alta (building) vs Alto (shop) is the gag from S06_042."
+  },
+  {
+   "line_id": "S13_067_0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「気づいたらもう無くなっている」",
+   "subtext": "Shops in Shinjuku vanish before you notice; general truth, can be present or past."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

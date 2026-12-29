@@ -1,0 +1,58 @@
+{
+ "summary": "Main office room: computer, phone, whiteboard, map, books, houseplant.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0008",
+   "mood": "wry",
+   "pacing_hint": "the only computer; sticky notes"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0012",
+   "mood": "wry",
+   "pacing_hint": "phone; sales and prank calls"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0022",
+   "mood": "neutral",
+   "pacing_hint": "whiteboard; map"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0031",
+   "mood": "neutral",
+   "pacing_hint": "books"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0037",
+   "mood": "warm",
+   "pacing_hint": "houseplant"
+  }
+ ],
+ "invariants": [
+  "Only one computer in the agency; Youko uses it.",
+  "The sticky notes carry an unidentified phone number."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing hook: a phone number he cannot place."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

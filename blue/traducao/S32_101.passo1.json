@@ -1,0 +1,31 @@
+{
+ "summary": "TV, remote, tea chest, trash can with only a patient card, locks and window.",
+ "tone_profile": "Jinguji's dry first-person narration in past-tense-free thought: short, musing, concrete.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0044",
+   "mood": "Methodical",
+   "pacing_hint": "Medium"
+  }
+ ],
+ "invariants": [
+  "Genda lived alone in a bare, Showa-style one-room apartment; only a small TV/VCR combo is a luxury.",
+  "Everything shown is repeated menu text: the same object gets the same English every time it appears.",
+  "Do not reveal how Genda died or who did it: Jinguji only suspects Kuki and doubts it.",
+  "Only the crumpled patient card (Genda's name) is in the trash can; nothing else.",
+  "Jinguji finds the room too tidy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Crumpled patient card from a hospital: a clue."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

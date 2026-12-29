@@ -1,0 +1,77 @@
+{
+ "summary": "Daytime, rain, at the Alta Building crossing in front of the giant Alta screen in Shinjuku. Fixed empty-pack and vending-machine lines, reused Eddie-hunt monologues, two map labels (Alto Music, Yasukuni Street) and look-at descriptions of the crowd, the crossing, the Alta Vision screen and the crammed shop signs.",
+ "tone_profile": "Dry, grumbling city-and-weather observation; mild complaints about umbrellas and crowds; self-aware ('that turned into a mere gripe').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "weary",
+   "pacing_hint": "arrival; empty pack lines (fixed)"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0143",
+   "mood": "routine",
+   "pacing_hint": "reused monologues, smoking lines, menus, map labels"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0172",
+   "mood": "grumbling, observant",
+   "pacing_hint": "short musings per object: rain, crossing, screen, signs"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Daytime rain in Shinjuku; the area is 'In Front of Alta' (アルタ前).",
+  "Map labels: 楽器のアルト = Alto Music (the store), 靖国通り = Yasukuni Street.",
+  "No facts about the case here; only mood."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0140",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu label",
+   "register_shift": null,
+   "idiom_or_pun": "「楽器のアルト」 = Alto Music (store); echoes アルタ (Alta) in the building next door",
+   "subtext": "Alta/Alto sound-alike works in English."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'喧躁' is a typo for 喧騒 (din); 'compared with the usual din' is the point."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gloomy humidity makes him feel as if living underwater."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「そうはいかないのが社会ってもんか」 = that's just how society works (can't stay home)",
+   "subtext": null
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is annoyed at umbrella-holding people meeting under the screen; 0167 'it turned into just a gripe'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

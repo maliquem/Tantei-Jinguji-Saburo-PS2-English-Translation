@@ -1,0 +1,28 @@
+{
+ "summary": "Outside near the office. Almost entirely stock: out of cigarettes and he buys a pack at a vending machine; at the end a remark on the many mixed-tenant buildings around the office. Only part of the block is shown.",
+ "tone_profile": "Dry, plain, short remarks.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0039",
+   "mood": "neutral, wry",
+   "pacing_hint": "short stock boxes"
+  }
+ ],
+ "invariants": [
+  "He buys the pack at a vending machine near the office (0001).",
+  "The area around the office is full of multi-tenant buildings (雑居ビル), a sign of many kinds of people gathering (0038-0039)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雑居ビル",
+   "subtext": "A building with many small unrelated tenants."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

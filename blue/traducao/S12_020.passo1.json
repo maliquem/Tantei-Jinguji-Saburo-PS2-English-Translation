@@ -1,0 +1,77 @@
+{
+ "summary": "South Exit Vision (big screen) at night: damp mist and electronic lights, crowds, Jinguji smoking and replaying the investigation plan. Target boxes (surroundings, monitor, station, buildings) give melancholy city atmosphere. Map choices: White Road, Takashina's house.",
+ "tone_profile": "Lonely, reflective city noir; the quiet sadness of crowds at night; dry self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "hazy, melancholy",
+   "pacing_hint": "arrival in the mist, lights"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0169",
+   "mood": "neutral",
+   "pacing_hint": "map choices and save"
+  },
+  {
+   "start_line_id": "0170",
+   "end_line_id": "0198",
+   "mood": "contemplative",
+   "pacing_hint": "short observation boxes by target"
+  }
+ ],
+ "invariants": [
+  "The place is the big screen (大型ビジョン) in front of Shinjuku Station's south exit.",
+  "The monitor is switched off at midnight and loneliness settles on the place.",
+  "Jinguji notes he has not laughed while drinking in a long time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "湿度が高いせいだろうか = maybe because of the humidity",
+   "subtext": "靄 = thin haze; the electronic lights (0002) are screens and neon."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "大きな喧騒も無く、それでいて沈黙も無く = neither loud nor silent",
+   "subtext": "A strange in-between feeling."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "真の静寂 = true silence",
+   "subtext": "Only hours after the station lights go out."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mockery; he hasn't drunk and laughed for a long time."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "When the monitor is cut at night, loneliness takes over the square."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

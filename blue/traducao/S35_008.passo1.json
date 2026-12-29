@@ -1,0 +1,190 @@
+{
+ "summary": "Deduction board at Genda's room. Facts so far: Genda's autopsy (from Miyoshi) found a malignant cancer spread through his body; the victim was too close to the wall to leave room for a killer; the knife with Kuki's prints has a handle wrapped in the same leather as Kuki's business card case (stolen with his wallet before the crime); a calendar pinned to the flimsy wall hides a 2 cm scar 130 cm above the floor. The final lines pose the question of what these facts mean.",
+ "tone_profile": "Jinguji's analytical monologue, terse and concrete, getting more excited near the end; no conclusion stated.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "Calm, taking stock",
+   "pacing_hint": "Special opener for this room (not the shared one)"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0019",
+   "mood": "Matter-of-fact",
+   "pacing_hint": "Autopsy: the illness is cancer"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0044",
+   "mood": "Puzzled",
+   "pacing_hint": "Victim too close to the wall; Kuki's prints"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0063",
+   "mood": "Analytical",
+   "pacing_hint": "Leather of the knife handle = business card case"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0083",
+   "mood": "Alert",
+   "pacing_hint": "What hides the scar: the calendar"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0106",
+   "mood": "Tense, almost there",
+   "pacing_hint": "Scar size and height; last lines leave it open"
+  }
+ ],
+ "invariants": [
+  "Autopsy (university hospital, via Miyoshi): a tumor was found; it is malignant cancer, spread throughout the body, Genda had little time left. 腫殤 is a typo for 腫瘍: write tumor.",
+  "The one question about the victim and the wall: the victim was too close to the wall (not too far, not elsewhere, not embedded). Because of it, there was no room for a killer to stand. The room is about 6 tatami: one adult lying down fills it.",
+  "Kuki's prints are on the murder knife, but Kuki says he does not know it. Jinguji finds it hard to believe a man like Kuki would be so careless.",
+  "The leather on the knife's handle matches the leather of Kuki's business card case (right choice; not gloves, belt, knife). The card case, set with his wallet, was pickpocketed in a crowd before the incident, per Kuki. Info comes from Miyoshi and others.",
+  "The calendar hides the scar (right choice; not bookshelf, chabudai, tea chest). It was pinned with pins to the flimsy wall instead of the sturdy wood pillar right next to it, and would fall by its own weight there: so it was clearly put there to hide the scar.",
+  "The scar is about 2 cm in diameter (right choice) and 130 cm above the floor. A 50 cm scar would have made a huge noise heard by the whole building and the landlord next door.",
+  "Do NOT state what the scar and the cancer mean together (the solution comes in the next block).",
+  "Wording difference: scar is called 壁の傷 (wall) in 0065/0066/0093 and 柱の傷 (pillar) in 0072/0075/0078/0101: same scar."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三好 = Miyoshi (forensics).",
+   "subtext": "He got the autopsy info before coming here."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腫殤 = typo for 腫瘍 (tumor).",
+   "subtext": "Biblia: translate as the intended word."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "結核 = tuberculosis (once called a deadly disease).",
+   "subtext": "Wrong answer: not a disease that forms tumors. Same for pneumonia (0013, 煩わせる = misprint for 患う) and cirrhosis (0016)."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "即死したはずの被害者 = a victim who must have died instantly.",
+   "subtext": "The question is about the position of the body relative to the wall; choices: Too far / Elsewhere / Too close / Embedded in it."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "…できたし = 'and', continues in 0029.",
+   "subtext": "0028-0029 is one chain of reasoning across two boxes: if it were too far, the killer could stage anything, and the room is tiny."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Victim too close to the wall = no room for the killer to stand. State the problem, not the answer."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki said he does not know the knife; 0044: unlikely he would be careless enough to leave prints."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "名刺入れ = business card case; すられた = pickpocketed.",
+   "subtext": "'He said it was stolen in a crowd before the incident.' Do not say who stole it."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "壁に穿たれた傷 = a hole/mark gouged in the wall.",
+   "subtext": "'It looked like something someone tried to hide.' Scar is on the pillar in later lines: same mark."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "茶箪笥 = chadansu (tea cabinet), a small low piece.",
+   "subtext": "Keep the same English as in the earlier S32 blocks."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Genda (the room's owner)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ピンで留めてあった = pinned with pins.",
+   "subtext": "Calendar pinned to the fragile wall, not the sturdy wooden pillar next to it."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The landlord next door' (大家, Nishiwaki, a man) would also have noticed the noise."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "直径約２ｃｍ = about 2 cm in diameter; １３０ｃｍ.",
+   "subtext": "Use ASCII digits and 'cm' (5 cm / 1 m / 50 cm / 2 cm as choices)."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do the size and position of the scar mean?' Rhetorical build-up: leave it a question."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = dummy text.",
+   "subtext": "Translate 'Dummy'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

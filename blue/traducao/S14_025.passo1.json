@@ -1,0 +1,38 @@
+{
+ "summary": "Yodobashi Police Station exterior, daytime, with the press outside. Unready: arrival boxes (0000-0002), Surroundings, Yodobashi Station (two murders in a week, an elite officer a suspect), Entrance, Kuma's and Kobayashi's feelings.",
+ "tone_profile": "Tense, watchful, quietly sympathetic to Kumano.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0156",
+   "mood": "tense",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "Two murders in a week: Gamou and Genda; the suspect for Genda is Superintendent Kuki, a serving officer.",
+  "Press (media) waits outside for an announcement.",
+  "Place: Yodobashi Police Station. Kuma and Kobayashi are the people hit hardest; do not say why."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0137",
+   "resolved_subject": "the police station",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "不夜城 = 'city that never sleeps' used as a title for Kabukicho",
+   "subtext": "Even the station that covers it cannot hide its shock at two murders in a week."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Kuma and Kobayashi",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "特に熊さんなどは = Kuma especially",
+   "subtext": "Trailing off on purpose: Kumano is closest to Kuki or to the shame; the text does not say."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

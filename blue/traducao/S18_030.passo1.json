@@ -1,0 +1,85 @@
+{
+ "summary": "Outside the Shinjuku Lifeboat. On the day of the reckoning (caso 0 > caso 1) Jinguji pauses in the rain: 'Blue… Kind of Blue' — when will this deep blue dark end? — and goes in to where they are waiting. Also a return variant, smoking, shared progress thoughts, and targets (surroundings, the Lifeboat, entrance, bulletin board).",
+ "tone_profile": "Melancholy, rain and jazz; the title phrase as a quiet sigh. Descriptions humane, a little weary. Past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "melancholy resolve",
+   "pacing_hint": "0001-0003 slow, fragmentary; the title line breathes"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0049",
+   "mood": "neutral",
+   "pacing_hint": "return variant, smoking, shared thoughts, menus"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0130",
+   "mood": "lonely, humane",
+   "pacing_hint": "descriptions"
+  }
+ ],
+ "invariants": [
+  "0002: カインド・オブ・ブルー = Kind of Blue (the Miles Davis album and the game's title). Keep 'Blue… Kind of Blue.'",
+  "0003: 彼らの待つ場所 = the place where 'they' wait: Aiko and the group; do not name them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": "lyrical",
+   "idiom_or_pun": "ブルー: blue as mood, the music, and 'Blue' (Aiko's nickname); 蒼く深い闇 uses 蒼, the same blue as in the Pale Horse",
+   "subtext": "When will this deep blue darkness lift? The case, Aiko's sorrow and the rain at once. Don't explain the layers."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Resolve, not eagerness: 'Time to go in. To where they're waiting…'"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Return variant: pelted by the drops falling from the sky, he came back to the front of the Lifeboat."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "捨てたもんじゃない = 'not so bad after all'",
+   "subtext": "Places like this make him feel the world isn't all bad."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "former offenders",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "元犯罪者 = former offenders who come here, each with their own feelings."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A new poster is up, but it has nothing to do with him."
+  }
+ ],
+ "model_used": "claude-opus"
+}

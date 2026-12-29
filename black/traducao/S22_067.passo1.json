@@ -1,0 +1,52 @@
+{
+ "summary": "Hazuki's vanity contents: Bottle (spray, makeup remover, lotion refill bottles) and Soap (three unopened bars labeled 'Karako'; the name also appears in her notebook diary).",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "dry",
+   "pacing_hint": "bottle: many containers like a forest"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0006",
+   "mood": "alert, a little surprised",
+   "pacing_hint": "soap: 'Karako' rings a bell from her diary"
+  }
+ ],
+ "invariants": [
+  "Three unopened soaps with a faint fragrance, label 'Karako' (0003); the same name appeared in Hazuki's notebook diary, which he read just before (0005). Keep the name 'Karako' identical to that diary entry.",
+  "Containers: hair spray, makeup remover, lotion refill bottles, standing close together like a forest (0001)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "林立 = crowded upright like a forest; metaphor for many bottles.",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カラコ = Karako (Katakana name on the label; a brand or a person is not stated).",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Karako, the name in the notebook diary (手帳の日記)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not say what Karako is: brand, person or nickname. Keep the ambiguity."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

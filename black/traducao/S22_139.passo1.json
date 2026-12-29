@@ -1,0 +1,28 @@
+{
+ "summary": "The door of Iwabe's office: he cannot go in unarmed; he wants at least one piece of evidence of insurance murder to get Youko freed; keep searching.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "resolute, grim",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "He won't face them empty-handed; he wants any evidence of insurance murder to get Youko released (0001).",
+  "The verb is 釈放 (release from custody); stay vague about who holds her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "丸腰 = unarmed / with nothing in hand; 釈放 = release",
+   "subtext": "he needs leverage, not necessarily a weapon"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

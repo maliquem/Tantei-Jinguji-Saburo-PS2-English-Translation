@@ -1,0 +1,630 @@
+{
+ "summary": "Shinjuku Central Park, night with misty rain. Jinguji has walked here without meaning to, recalling that he heard the sax here on a rainy day. Maeda, the homeless liaison and informant, greets him. Branches: smoking lines, items he shows Maeda (card, canned coffee, an idol record, string, 100-yen lighter, ring, whiskies), destination menu, targets (surroundings, plaza, sky, buildings, Maeda). Maeda talk: he jokes about Jinguji joining the park, tells (hearsay) the story of Ren Asahina and his rival brother, and Chou's whereabouts.",
+ "tone_profile": "Damp, melancholy, tender. Narration: lonely, reflective, rain imagery. Maeda: educated, dry, gently teasing, speaks politely but never servile.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "damp, nostalgic",
+   "pacing_hint": "he arrives at the park; rain; recalling the sax; Maeda's voice"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0107",
+   "mood": "idle, wry",
+   "pacing_hint": "no cigarettes in the park; shared recap thoughts; smoking lines about night air and smoke"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0192",
+   "mood": "light, easy",
+   "pacing_hint": "Maeda reacts to each item: card, coffee, idol record, found things (déjà vu), whisky talk, memo"
+  },
+  {
+   "start_line_id": "0193",
+   "end_line_id": "0220",
+   "mood": "neutral",
+   "pacing_hint": "destination menus and refusals; he will not leave while searching for the sax"
+  },
+  {
+   "start_line_id": "0221",
+   "end_line_id": "0259",
+   "mood": "melancholy, misty",
+   "pacing_hint": "targets: surroundings, plaza, sky, buildings; the damp park, the homeless camp, the skyscrapers behind the veil"
+  },
+  {
+   "start_line_id": "0260",
+   "end_line_id": "0323",
+   "mood": "quiet, revealing",
+   "pacing_hint": "Maeda: running joke about joining the park; Asahina's story told slowly with pauses; Chou's whereabouts"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Boxes 0024-0063 are the shared recap from S08_010 (same English).",
+  "Maeda is the leader of the homeless in Central Park and Jinguji's informant. Rumor (not fact): he was once a university associate professor. Maeda speaks politely and calls Jinguji 'Mr. Jinguji'; Jinguji speaks casually to him ('Maeda').",
+  "Running gag: Maeda invites Jinguji to join the park life; 'any time' (0129, 0272, 0278, 0283). Jinguji's answer 'I still have things to do' is the real answer.",
+  "Asahina's story (all hearsay, 'らしい'): 25 years ago Ren practiced where the water purification plant used to stand; a rival sax player nearly killed him out of envy of his talent; the rival was his own elder brother; Ren quit the pro stage and wandered with his sax; last year the brother died after prison and heavy drinking; Ren came back to Shinjuku. The brother is not named; Jinguji's reaction (0307) is just '!!': do not spell out that he links this to Taka.",
+  "The déjà vu items: Jinguji says he feels he has picked up the same string / 100-yen lighter / ring before; Maeda says 'déjà vu?'; Jinguji calls it creepy. Keep the unexplained eeriness; it echoes his missing past (0277: he knows nothing about himself).",
+  "Whisky facts: American whiskey is often made mainly with corn but also barley or rye; American whiskey is rarely single malt because it is mostly blended and classed by the dominant grain percentage. Irish: Maeda used to drink it. The 1940 vintage Scotch is a bottle Jinguji won; Maeda says he couldn't drink it if he knew the price.",
+  "Chou (長さん) is said to be around Kabukicho lately, tired of convenience-store bento in the park area, but often in the park in the daytime."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he drifted here without meaning to ('なぜか')"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he realizes he heard the sax here, on a rainy day"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Maeda (revealed in 0005)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "unlabeled voice; do not name him in this box"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「他と同じく」 = like the others (the park's homeless)",
+   "subtext": "he hasn't seen Maeda or the rest of the homeless lately"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'話の相手でもしてもらおう' = he'll get Maeda to talk with him"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ジッポの音」 = the clink of the Zippo",
+   "subtext": "the quiet park makes it ring"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry joke: smoking in the dark could look suspicious"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「人の心もそうありたい」 = I wish people's hearts could do likewise",
+   "subtext": "he wishes people could blend into the world as smoke does"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he accepts the business card"
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks if he already gave Maeda a card; Maeda says yes"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'缶コーヒーなんかで悪いがな': sorry it's only canned coffee"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, nostalgic",
+   "register_shift": null,
+   "idiom_or_pun": "「松口登美枝」 = Tomie Matsuguchi (idol; reading unconfirmed)",
+   "subtext": "the idol is from about 20 years ago; Maeda isn't sure of the name"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「同年代」 = same generation",
+   "subtext": null
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, wry",
+   "register_shift": null,
+   "idiom_or_pun": "「ガキ」 = a kid; 「まともな生活」 = a normal life",
+   "subtext": "he was a kid then, back when his life was normal"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he claims life in the park is not bad; 'わずらわしい事もない' = no hassles"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "invites Jinguji to join the park's homeless: a joke with a trace of sincerity"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he declines: he still has things to do"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ひも・・・ですか？' the cord found in the park"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, light",
+   "register_shift": null,
+   "idiom_or_pun": "「デジャビュー」 = déjà vu",
+   "subtext": null
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a 100-yen lighter is unlike Jinguji, who uses a Zippo"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he guesses the ring is a gift for a woman"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'落とした人探しているでしょうに': the one who lost it is probably looking for it"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「薄気味悪い」 = creepy",
+   "subtext": "he is uneasy about the déjà vu"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「チャンポン」 = mixing different drinks together",
+   "subtext": "they drink mixed leftovers from bars; 'we' = the park's homeless"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, wry",
+   "register_shift": null,
+   "idiom_or_pun": "「命の水」 = water of life (whisky)",
+   "subtext": null
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「バーボン」 = bourbon",
+   "subtext": "this is his favorite brand; mostly corn makes it bourbon"
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual, knowledgeable",
+   "register_shift": null,
+   "idiom_or_pun": "「ブレンド」 = blended",
+   "subtext": "American whiskey is mostly blended, so it is classed by the dominant grain percentage"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「らしい」 = apparently",
+   "subtext": "he won the 1940 vintage; he does not know its value"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, astonished",
+   "register_shift": null,
+   "idiom_or_pun": "「流通」 = on the market",
+   "subtext": null
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'if you heard the price you couldn't drink it'"
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he can't leave Maeda without talking"
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he came for the sax and will not leave the park"
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「あの音を鳴らしている奏者」 = the player making that sound",
+   "subtext": "he means the unknown sax player"
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「あの夜」 = that night",
+   "subtext": "the night he heard the sax in despair and anxiety; do not specify the night"
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「裏切られた」 = betrayed",
+   "subtext": "the day was fine, and now the rain is back, even in the rainy season"
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "the homeless residents",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「この公園の主達」 = the park's masters (the homeless)",
+   "subtext": "wry: they are glad to sleep in their own homes"
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "the residents",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「青いビニールシート」 = blue vinyl sheets",
+   "subtext": "their shelters are empty tonight; the owners are out looking for dry places"
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Jinguji",
+   "addressee": "the sky",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「水を差す」 = to dampen (water)",
+   "subtext": "pun with rain; keep the water image"
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "the sky",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「秋の空」 = the changeable autumn sky",
+   "subtext": "fickle as autumn weather; even without autumn the sky changes its mind"
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Maeda (rumor)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「噂によると」 = rumor has it; 「助教授」 = associate professor",
+   "subtext": "hearsay only"
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'この間は大変だったらしい': he heard Jinguji went through a lot lately (Gamou)"
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, joking",
+   "register_shift": null,
+   "idiom_or_pun": "「商売変え」 = changing trades",
+   "subtext": "the joke: become one of us"
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he would like to laugh it off but can't"
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「自分の事は何も」 = nothing about myself",
+   "subtext": "echoes his missing past; keep it plain"
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「落ちてはいない」 = you haven't fallen yet",
+   "subtext": "he says Jinguji isn't down yet"
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "people who talk that way tend to manage; 'そういった事を言う人' = those who answer 'when I feel like it'"
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「おまえ」 = you (casual, between friends)",
+   "subtext": null
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「漣さん」 = Ren",
+   "subtext": "he asks where Asahina is"
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「２５年ぶり」 = after 25 years",
+   "subtext": "Asahina said it had been 25 years since he was last in Shinjuku"
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「浄水場の跡地」 = the site of the water purification plant",
+   "subtext": "before the skyscrapers; he used to practice there"
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he doesn't like that era in particular; he just feels out of place now"
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, hearsay",
+   "register_shift": null,
+   "idiom_or_pun": "「らしい」 = apparently",
+   "subtext": "rival sax player back then"
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "the rival",
+   "addressee": null,
+   "register_level": "polite, hearsay",
+   "register_shift": null,
+   "idiom_or_pun": "「殺されかかった」 = was nearly killed",
+   "subtext": "he was jealous of Ren's talent"
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "the rival",
+   "addressee": "Jinguji",
+   "register_level": "polite, hearsay",
+   "register_shift": null,
+   "idiom_or_pun": "「実の兄貴」 = his own older brother",
+   "subtext": "兄貴 here means older brother (not a yakuza boss)"
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "register_level": "polite, hearsay",
+   "register_shift": null,
+   "idiom_or_pun": "「放浪の旅」 = wandering",
+   "subtext": "quit the professional stage and wandered with his sax"
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "the rival (Ren's brother)",
+   "addressee": "Jinguji",
+   "register_level": "polite, hearsay",
+   "register_shift": null,
+   "idiom_or_pun": "「酒びたり」 = steeped in drink",
+   "subtext": "died last year after prison and heavy drinking; the name Taka is not said"
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「久方ぶり」 = after a long time",
+   "subtext": "that is why he came back to Shinjuku"
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "long silence, line left open without a closing quote"
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "shock",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reacts with '!!' (he has linked something); do not spell out the link"
+  },
+  {
+   "line_id": "0308",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks Jinguji to forget what he said"
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "everywhere is the same: no good news anywhere"
+  },
+  {
+   "line_id": "0316",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "「おかげさまで」 = thanks to you / luckily",
+   "subtext": "he says he is surviving without starving; wry"
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「コンビニ弁当」 = convenience-store bento",
+   "subtext": "Chou is tired of the bento around here, so he's near Kabukicho"
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he can be found in Kabukicho; in the daytime he is often in the park"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

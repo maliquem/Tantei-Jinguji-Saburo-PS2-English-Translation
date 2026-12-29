@@ -1,0 +1,122 @@
+{
+ "summary": "The suspects are gathered: Anno (employee, 22, cleaned the changing room), Iizuka (55, kerosene tank inspector), Kuwashima (42, shoveled the passage and bath), the four-man construction crew called the Quartet, and the investigator himself, Hanateshigawara. Per-person questioning: That Day, What They Noticed, The Victim. The investigator also gives the time of death and cause.",
+ "tone_profile": "Absurd comedy (a quartet speaking in sing-song lines, an impossible name) mixed with plain testimony; Kuwashima is overly military-polite, Iizuka is a chatty old woman, Anno is soft.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "comic, absurd",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0041",
+   "mood": "comic, sing-song",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0081",
+   "mood": "plain testimony",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0101",
+   "mood": "deadpan",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Anno Kaori, 22, inn employee: went at about 5 pm, entered via the passage shoveled by Kuwashima, unlocked the changing room, cleaned 30 minutes and tidied until about 6 pm, locked up and returned the same way; greeted the workers going and coming; heard no snow fall.",
+  "Iizuka Kimiko, 55: came about 6 pm, checked both kerosene tanks via the passage for about 30 minutes, found nothing wrong; saw only the workers; did not hear any snow fall.",
+  "Kuwashima Manjirou, 42: went about 4 pm with a shovel, cleared the path 20 minutes, entered with a key, shoveled the open-air bath, done about 5 pm, locked and returned; greeted the workers going and back.",
+  "Four workers (Kitazato, Nishimura, Minamikawa, Higashino) worked together all day; they saw the three people only; no one else, not the victim.",
+  "Time of death 4:00-8:00 pm yesterday; found about 8 pm by the victim's friend and an employee; likely suffocation.",
+  "Victim: Nobuhiro Tanuma, 42, finance company president; the original in 0091 and 0093 writes 田村 by mistake: use Tanuma."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite, rude",
+   "register_shift": null,
+   "idiom_or_pun": "その他大勢 = 'the rest of the crowd / extras'",
+   "subtext": "He dismisses the workers."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "deadpan",
+   "register_shift": null,
+   "idiom_or_pun": "東西南北カルテット = East-West-South-North Quartet (their surnames contain the four directions)",
+   "subtext": "A joke on the surnames Kita (north), Nishi (west), Minami (south), Higashi (east)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "deadpan",
+   "register_shift": null,
+   "idiom_or_pun": "花勅使河原 次郎左右衛門 = a comically long, old-fashioned name",
+   "subtext": "Gag name; the reading in kana is given in the original."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kumano",
+   "addressee": "investigator",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "ほんまかいな = 'Is that for real?' (Kansai dialect tone)",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": "investigator",
+   "register_level": "reproving",
+   "register_shift": null,
+   "idiom_or_pun": "言葉の使い方を勉強 = go learn how to use words",
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "the four workers",
+   "addressee": "Kumano",
+   "register_level": "singsong",
+   "register_shift": null,
+   "idiom_or_pun": "〜 = sing-song endings",
+   "subtext": "They chant in alternating lines, like a quartet."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Iizuka",
+   "addressee": "Kumano",
+   "register_level": "chatty, rustic",
+   "register_shift": null,
+   "idiom_or_pun": "〜んよ/〜ねぇ",
+   "subtext": "An older rural woman's speech."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Kuwashima",
+   "addressee": "Kumano",
+   "register_level": "military-formal",
+   "register_shift": null,
+   "idiom_or_pun": "はいっ！ / であります",
+   "subtext": "Over-formal, loud and stiff."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "grumbling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Remarks on the rudeness of the investigator, who overhears at 0084."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

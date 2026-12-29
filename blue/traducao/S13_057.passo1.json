@@ -1,0 +1,59 @@
+{
+ "summary": "Entrance hall of Chau's building: marble walls, cool air, silence; glass auto-door to the inner hall; an intercom panel. He can press 403 (Chau), 402 or 405: nobody answers; pressing again is pointless. Cannot smoke here. Targets: Surroundings, Back Hall, Automatic Door, Intercom.",
+ "tone_profile": "Cold, quiet, a bit claustrophobic; dry humor about security being a nuisance for a detective.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "blinding contrast, tense",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0113",
+   "mood": "silent, eerie",
+   "pacing_hint": "targets"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0127",
+   "mood": "waiting, empty",
+   "pacing_hint": "buzzer attempts"
+  }
+ ],
+ "invariants": [
+  "Room labels: the full-width numbers 403, 402, 405 become 'Room 403' etc. in plain ASCII digits; 403 is Chau's.",
+  "Nobody answers any of the three rooms; Jinguji concludes they are out. 0123 and 0127 are the prepared 'No use pressing it again'.",
+  "No smoking in the lobby (prepared lines)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0117",
+   "resolved_subject": "Chau (possible whereabouts)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guesses: school, work, or the Lifeboat (the last one is the loaded guess). Original has a small typo (a doubled word) before 'might be'; read it as 'or maybe the Lifeboat'."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: he could not afford to live in a place like this anyway."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry professional complaint: top-notch security is a nuisance for a detective."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

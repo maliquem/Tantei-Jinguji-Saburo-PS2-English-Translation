@@ -1,0 +1,70 @@
+{
+ "summary": "Files of Dr. Nobuhiko Ishigami (44, Sep 4, O, doctor at Seihokudai General Hospital, Eddie's physician) and nurse Manami Shimizu (32, Dec 5, B): Ishigami the calm, humane doctor whose only son has an incurable illness, who sees his son in every patient; Shimizu the unshockable nurse who secretly likes Dr. Ishigami best.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Quiet, humane; a light joke at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "quiet, moving",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0015",
+   "mood": "comic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0018",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Ishigami: doctor at 'Seihokudai General Hospital'. Shimizu: nurse at 'Seihokudai General Hospital'.",
+  "Ishigami 44; Sep 4; O. Shimizu 32; Dec 5; B.",
+  "Ishigami: calm, many operations; 'Edo's attending physician' (江戸の主治医) = Eddie's doctor (0003); a rare humane doctor at a university hospital because his only beloved son has an illness modern medicine cannot cure (0005); powerless as a doctor for his own son (0006); irritation, then deep thought about what he can do (0007); sees his son in each patient and shuttles between his son and the hospital (0008).",
+  "Shimizu: rural high school, then nursing school; elder care (0012); after elder-care toileting work nothing surprises her (0013); nurse-station talk is mostly about favorite male doctors and she joins in, unmarried; Dr. Ishigami is her secret favorite (0015).",
+  "Hospital: Seihokudai General Hospital (the S06 variant with 学 is the same place)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Ishigami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "江戸の主治医 = Eddie's attending physician",
+   "subtext": "Edo is Eddie's surname: say 'Eddie's'"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人情家 = a kind-hearted man",
+   "subtext": "rare at a university hospital; the reason is the son"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Shimizu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "下の世話 = intimate bodily care of the elderly",
+   "subtext": "図太い神経 = thick-skinned"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Shimizu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a girlish secret crush; light joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

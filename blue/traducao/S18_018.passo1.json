@@ -1,0 +1,49 @@
+{
+ "summary": "Shinjuku Station West Exit in the rain: arrival, smoking with shared thoughts, move menu, surroundings (homeless gone underground), station building (rooftop beer garden), traffic circle.",
+ "tone_profile": "Dry city observation, rain-soaked.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0113",
+   "mood": "dry",
+   "pacing_hint": "arrival, smoking, menus"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0127",
+   "mood": "observant",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [],
+ "cjk_notes": [
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice line: 'I started toward Genda's apartment.'"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Follows 0117: no homeless people in sight."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "the station building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この時期 = this time of year (early summer): the roof becomes a beer garden; 0123 doubts anyone goes in this weather."
+  }
+ ],
+ "model_used": "claude-opus"
+}

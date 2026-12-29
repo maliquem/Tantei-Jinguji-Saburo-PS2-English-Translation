@@ -1,0 +1,22 @@
+# Ignore copyrighted game data, builds, databases, and patches (patches are distributed via Releases)
+*.bin
+*.cue
+*.chd
+*.iso
+*.xdelta
+*.redb
+*.trava
+*.raw
+*.mpg
+*.wav
+*.stm
+build/
+emu/
+extracted/
+roms_raw/
+Material/
+entrega/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

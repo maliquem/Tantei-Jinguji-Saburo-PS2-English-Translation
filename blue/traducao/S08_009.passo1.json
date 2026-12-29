@@ -1,0 +1,339 @@
+{
+ "summary": "Bar Kasumi hub, evening. Jinguji drops in after a long absence; Kasumi and Manami greet him, Kasumi supplies his Marlboros and worries about his smoking and drinking. Branches: item talk with the sisters, coin-to-bottle exchange menu, target descriptions (interior, shelf, jukebox, cards, darts, glass), Kasumi and Manami chat, Manami's true-or-false quiz (password reward), Indian poker and darts offers, Camus drinking lines, and the 'Go Out' / save menu.",
+ "tone_profile": "Warm, unhurried noir interlude. Narration: dry, fond, self-mocking about smoking and drink. Kasumi: polite, gentle, quietly worried. Manami: casual, teasing, sing-song, competitive.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "warm, relaxed",
+   "pacing_hint": "greetings after a long absence; short lines; the sisters introduced in narration"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0091",
+   "mood": "idle, wry",
+   "pacing_hint": "Marlboro and smoking loops; Kasumi's gentle warnings; self-mocking short thoughts"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0376",
+   "mood": "light, teasing",
+   "pacing_hint": "the sisters react to each item he shows; then the bottle-exchange menu in polite service speech"
+  },
+  {
+   "start_line_id": "0377",
+   "end_line_id": "0537",
+   "mood": "cozy, reflective",
+   "pacing_hint": "target descriptions: interior, shelf, Kasumi; short narration, no hurry"
+  },
+  {
+   "start_line_id": "0538",
+   "end_line_id": "0591",
+   "mood": "soft, slightly melancholy",
+   "pacing_hint": "Kasumi chat; weather talk; refills and gentle limits"
+  },
+  {
+   "start_line_id": "0592",
+   "end_line_id": "0648",
+   "mood": "playful, competitive",
+   "pacing_hint": "Manami's true-or-false quiz in quick rounds; Jinguji answers dryly; Manami sulks"
+  },
+  {
+   "start_line_id": "0649",
+   "end_line_id": "0710",
+   "mood": "idle, curious",
+   "pacing_hint": "jukebox (carved letters), cards, darts, coin limit speech"
+  },
+  {
+   "start_line_id": "0711",
+   "end_line_id": "0752",
+   "mood": "content, mellow",
+   "pacing_hint": "Camus drinking lines escalate by glass; Kasumi clears the glass and says that's enough"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are non-sequential: each box must stand on its own.",
+  "Kasumi and Manami Amanuma are the bar's owners and sisters (Kasumi older, Manami younger); their parents died in a traffic accident and left them the bar. Kasumi says 'Mr. Jinguji'; Manami says bare 'Jinguji', 'mister' only when teasing.",
+  "Quiz (Manami, 4 questions) and correct answers: Q1 bats are mammals = TRUE; Q2 Egypt's desertification is said to be caused by the pyramids = TRUE ('said to be', 0638-0639); Q3 human blood vessels end to end are about 10,000 km = FALSE (about 100,000 km); Q4 gold conducts heat and electricity better than silver = FALSE (silver is higher). All four right (caso 1) gives the password GSJI.",
+  "The quiz choices are the symbols for true and false (maru and batsu); those two symbols are not in the English character set, so the choice labels must be words (True / False). Question texts keep the same facts and numbers (10,000 km vs 100,000 km).",
+  "Password GSJI: copy letter by letter in plain ASCII; Manami refuses to say what it is for ('figure it out yourself'). Do not explain it.",
+  "The carved letters on the jukebox (0661-0662) are ESBK: copy letter by letter in plain ASCII, keep the color marks; Jinguji does not understand them.",
+  "Coin-to-bottle exchange: Japanese whisky 100 coins, Canadian 500, American 1000, Irish 2000, Scotch 3000. Bottles can be kept at the bar or taken home; a bottle he already owns cannot be taken the same way. At 100 coins the bar starts giving a bottle service.",
+  "Jinguji's usual drink is Camus (cognac). Kasumi gets Marlboros from under the counter for him.",
+  "Original contradiction kept as written: Manami calls the watch a digital watch, Kasumi asks whether it is quartz or hand-wound (different branches, 0178 vs 0185).",
+  "Jinguji's lighter facts: the black lighter is from the World War era and old; the roller-type lighter is gas, not oil."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, welcoming; bare 'Jinguji', no Mr.",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "just says his name, glad and a little reproachful that he has stayed away"
+  },
+  {
+   "line_id": "0533",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「ここまで来るのに」 = to get the bar this far (running it, building it up)",
+   "subtext": "her hardships are only implied; keep them vague"
+  },
+  {
+   "line_id": "0537",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「長女であるゆえ」 = because she is the elder daughter",
+   "subtext": "as the eldest she has to stay composed even when she would rather not"
+  },
+  {
+   "line_id": "0539",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「今の俺にはちょうどいい」: gloomy weather suits his mood; a self-pitying aside, she reacts softly"
+  },
+  {
+   "line_id": "0544",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, sympathetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "what he failed at is not named (a game or bet outcome); keep it neutral, like 'too bad'"
+  },
+  {
+   "line_id": "0546",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she is quietly amused by his disappointed reaction, then denies anything is wrong (0548)"
+  },
+  {
+   "line_id": "0550",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, modest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he waves off her praise: he just happened to know"
+  },
+  {
+   "line_id": "0594",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「姉思いのやさしい子」 = a kind girl who looks out for her sister",
+   "subtext": null
+  },
+  {
+   "line_id": "0601",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, sing-song",
+   "register_shift": null,
+   "idiom_or_pun": "「○×クイズ」 = true-or-false quiz (maru = true, batsu = false)",
+   "subtext": null
+  },
+  {
+   "line_id": "0602",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual quiz-host",
+   "register_shift": null,
+   "idiom_or_pun": "「ホ乳類」 = mammals (kanji misspelled in the original)",
+   "subtext": "statement is true"
+  },
+  {
+   "line_id": "0604",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「ウソッ」 = 'No way!', not an accusation of lying",
+   "subtext": "she is astonished that he got it right"
+  },
+  {
+   "line_id": "0606",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual quiz-host",
+   "register_shift": null,
+   "idiom_or_pun": "「と言われている」 = is said to be",
+   "subtext": "statement is true as a claim; the hedge 'is said to' must stay"
+  },
+  {
+   "line_id": "0609",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he answered by guess and is not sure he was right; Kasumi confirms in 0610"
+  },
+  {
+   "line_id": "0610",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, delighted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi, not Manami, confirms the answer because Manami is speechless"
+  },
+  {
+   "line_id": "0613",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual quiz-host",
+   "register_shift": null,
+   "idiom_or_pun": "「１万キロ」 = 10,000 km",
+   "subtext": "statement is false: the real figure is about 100,000 km (0615)"
+  },
+  {
+   "line_id": "0615",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "「１０万キロ」 = 100,000 km",
+   "subtext": "'はずれ' = wrong; she is cheerfully astonished at the fact herself"
+  },
+  {
+   "line_id": "0619",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he knew this one: he had heard the figure of about 100,000 km"
+  },
+  {
+   "line_id": "0623",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'wrong, silver is higher' (statement had gold higher)"
+  },
+  {
+   "line_id": "0628",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, playful sulk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'さすが' is mock-grudging praise"
+  },
+  {
+   "line_id": "0629",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「まだまだだな」 = you've still got a long way to go",
+   "subtext": null
+  },
+  {
+   "line_id": "0633",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, sing-song",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "password for the title screen; copy GSJI letter by letter with the color marks"
+  },
+  {
+   "line_id": "0635",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing, sing-song",
+   "register_shift": null,
+   "idiom_or_pun": "「ひみつでーす」 = 'it's a secret~'",
+   "subtext": "she will not say what the password opens"
+  },
+  {
+   "line_id": "0638",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「一応」 = officially/supposedly",
+   "subtext": "he picked false, but the pyramids are indeed supposed to be the cause"
+  },
+  {
+   "line_id": "0643",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he slipped on a question he should have known"
+  },
+  {
+   "line_id": "0646",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, deflated",
+   "register_shift": null,
+   "idiom_or_pun": "「かなわない」 = I can't match you",
+   "subtext": null
+  },
+  {
+   "line_id": "0647",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he says she learned something from the quiz too"
+  },
+  {
+   "line_id": "0648",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, sulky",
+   "register_shift": null,
+   "idiom_or_pun": "「ぶつぶつ」 = muttering",
+   "subtext": "she wanted to win; the line trails off into grumbling"
+  },
+  {
+   "line_id": "0661",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ESBK is a hidden code: copy letter by letter in ASCII with the color marks; he thinks it may be a prank"
+  },
+  {
+   "line_id": "0679",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hostess courtesy",
+   "register_shift": null,
+   "idiom_or_pun": "「インディアンポーカー」 = Indian poker (cards held to the forehead)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

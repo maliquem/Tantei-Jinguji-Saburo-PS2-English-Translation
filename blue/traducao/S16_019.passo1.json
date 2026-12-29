@@ -1,0 +1,75 @@
+{
+ "summary": "The Forensics room at Yodobashi Station. Most boxes are already translated. Jinguji skips cigarettes (Miyoshi would lecture him). Miyoshi has no progress to report; Jinguji has no lead either. Her running gag: she asks for a mermaid mummy (or a kappa mummy) as a gift, and means it. Look-around boxes on equipment, the PC and Miyoshi.",
+ "tone_profile": "Deadpan comic exchange with Miyoshi (polite but odd, flat delivery); Jinguji tolerant and resigned; descriptive boxes dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wry",
+   "pacing_hint": "entry caption and no-smoking thought"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0172",
+   "mood": "observational",
+   "pacing_hint": "equipment, PC, Miyoshi look boxes, independent"
+  },
+  {
+   "start_line_id": "0173",
+   "end_line_id": "0190",
+   "mood": "deadpan comic",
+   "pacing_hint": "Miyoshi's flat requests, Jinguji's weary replies; the mummy beat lands at 0186-0189"
+  },
+  {
+   "start_line_id": "0191",
+   "end_line_id": "0198",
+   "mood": "wry",
+   "pacing_hint": "PC look boxes"
+  }
+ ],
+ "invariants": [
+  "Miyoshi calls him 神宮寺さん = 'Mr. Jinguji'; Jinguji calls her Miyoshi.",
+  "She asks him to bring a gift next time: a mermaid mummy, or a kappa mummy if none (0184); she says she is serious (0186).",
+  "Jinguji agrees to bring a souvenir; she says she is not counting on it but will wait (0189).",
+  "No progress on either side (0174, 0177)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "科捜研 = the Forensic Science Laboratory (popular name)",
+   "subtext": "Cases too big for this room are sent to the lab, called 'Kasouken' by everyone."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "熊さんや小林さん = Kuma and Kobayashi",
+   "subtext": "Like Kuma and Kobayashi, she shares information with a mere private detective."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, flat",
+   "register_shift": null,
+   "idiom_or_pun": "河童のミイラ = kappa (river imp) mummy",
+   "subtext": "A serious request delivered with a straight face, which is the joke."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I don't expect it, but I'll be waiting': sarcasm kept dry, not warm."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

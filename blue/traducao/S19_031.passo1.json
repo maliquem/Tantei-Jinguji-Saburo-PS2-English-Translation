@@ -1,0 +1,155 @@
+{
+ "summary": "Lifeboat conference room: Mika, near tears, can't explain what happened and sends Jinguji to Sai; later he reassures her that Aiko is strong and promises to find her. Targets: the silent, half-empty room, the blank whiteboard (a metaphor for Aiko's pure, easily marked heart), the phone that won't ring, Mika's darkened face.",
+ "tone_profile": "Gloomy, tender; Mika's brightness dimmed; Jinguji steady for her sake.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "alarm / worry",
+   "pacing_hint": "arrival variants"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0117",
+   "mood": "urgent",
+   "pacing_hint": "smoking, monologue, Mika's first lines, menus"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0149",
+   "mood": "melancholy, reflective",
+   "pacing_hint": "targets; whiteboard metaphor"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0164",
+   "mood": "comforting, then resolve",
+   "pacing_hint": "short exchanges"
+  }
+ ],
+ "invariants": [
+  "Mika does not know the details; Sai does.",
+  "Nobody has called with news (0160).",
+  "Jinguji swears to Mika and to himself to find Aiko."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "I (had encouraged her)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "先程勇気づけた = I'd encouraged her a while ago",
+   "subtext": "Later state, after 0153-0157."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "要領を得ない = she couldn't get it out coherently",
+   "subtext": null
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "this place",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Odd forward-looking line in a crisis; keep: this place, too, might become a good memory for me."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "she = Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0124: and now she is the one asking for help."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "the seats",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "美加しか座るものがおらず = no one but Mika sitting here",
+   "subtext": null
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "people's hearts",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "If hearts were like whiteboards, wiped clean however much was written",
+   "subtext": "0133: 'she' = Aiko; trailing."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "pure hearts",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "白ければ白いほど…マーカーのあとが目立ってしまう = the whiter the board, the more the marks show",
+   "subtext": "General truth in present; 0135 Aiko hurts because she loved her parents and Eddie."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "待つ時ではない動く時だ = not the time to wait but to move (missing comma in the original)",
+   "subtext": null
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "she = Mika",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gloom doesn't suit her."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "she = Aiko",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassurance he half needs himself."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "藍子さんを、お願い = please, Aiko… (look after her / find her)",
+   "subtext": null
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "Mika polite in her plea",
+   "idiom_or_pun": "藍子さんをお願いします = 'Please find Aiko'",
+   "subtext": null
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A vow to Mika and to himself."
+  }
+ ],
+ "model_used": "claude-opus"
+}

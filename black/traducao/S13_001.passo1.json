@@ -1,0 +1,265 @@
+{
+ "summary": "Back at the office after the Meiji-gumi visit, Jinguji sends Youko away on indefinite leave. Pressed, he tells her the truth: Gouzou's house was attacked by the serial stabber, who is an Iwabe-gumi hitman, and Jinguji bluffed him that he holds evidence to destroy the Iwabe-gumi. He then wounds her on purpose (she would only be a burden) so that she stays away. Before that, the block holds stock smoking lines, item and menu texts, and his own thinking: with no real evidence, the only hope is a witness, Mitsuki Kitagawa.",
+ "tone_profile": "Dry first-person noir, tired and tight. The talk with Youko starts evasive, turns pleading on her side, then deliberately cold on his. Youko: polite, warm, firm. Menu and item texts: plain and neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "uneasy, evasive",
+   "pacing_hint": "short exchange; the silence at 0004 is a beat"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0055",
+   "mood": "neutral, functional",
+   "pacing_hint": "stock smoking lines, item and menu texts, one box each"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0071",
+   "mood": "stuck, grim, then a thin hope",
+   "pacing_hint": "thought by thought; 0061 is a turn (Wait.)"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0095",
+   "mood": "heavy, quiet",
+   "pacing_hint": "two or three short boxes per target"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0129",
+   "mood": "pleading against refusal",
+   "pacing_hint": "she pushes, he deflects, then tells her; she begs to stay"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0153",
+   "mood": "cold, then hollow",
+   "pacing_hint": "his harsh run 0132-0139 is fast and clipped; the aftermath is slow and silent"
+  }
+ ],
+ "invariants": [
+  "The man who came to the office yesterday is the serial stabber and an Iwabe-gumi hitman (0110, 0113). He is never named here: keep him 'that man'. 'Apparently' he is also mixed up in the insurance murders (0113): hearsay, not certain.",
+  "Gouzou's house was attacked; Gouzou survived, most of his men were killed, by one man (0107).",
+  "Jinguji lied to that man that he holds enough evidence to wipe out the Iwabe-gumi, to protect Gouzou; he expects the man to come for him (0114-0115).",
+  "Jinguji froze before that man: 'all I could do was stand there' (0136). Keep the admission.",
+  "Evidence: Yokoyama's forged family register would only make a low-level fall guy take the blame; nothing can destroy the Iwabe-gumi (0059-0060). The only hope is Mitsuki Kitagawa as a witness, and approaching her is suicidal because she is under the Iwabe-gumi's thumb (0062-0066).",
+  "Youko is sent away 'for a while' with no end date, from today (0096). His excuse of a holiday is a lie she sees through (0100-0101).",
+  "His real reason is her safety (0117-0118). The cruelty at 0132-0139 is deliberate; he apologises to her only in thought (0142).",
+  "Youko says she trusts him but asks him to stay alert and somewhere safe (0146-0147).",
+  "Speech runs on across consecutive boxes where the original has no closing bracket (0002-0003, 0104-0105, 0108-0109, 0117-0118, 0122-0124, 0134-0137).",
+  "Item texts: the card is the agency's official card; the matchbook says Night Hag and Kabukicho and was taken from Iwabe's desk (0054-0055); the Maglite and stun gun are as in the item list.",
+  "Stock phrases stay identical wherever they recur: pack empty, I lit a cigarette, Not right now, Save your investigation up to here?"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was worried because 'just talking with Imaizumi and his men' should not take this long; she is hinting that she suspects more."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably I'm worrying too much' is a polite brush-off; she does not believe it."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Now that things have come to this' = the attack and the hitman's visit; he must keep Youko away from himself for a while."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "He has to tell her; there is no way to hide it. Not a shrug."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三下の尻尾切り",
+   "subtext": "Tail-cutting: the gang sacrifices a low-ranking nobody and the case stops there."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "contemptuous あの女",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That woman' = Mitsuki Kitagawa; if she told the police everything, there might be a case."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "息の掛かった / のこのこ / 自殺行為",
+   "subtext": "A woman under Iwabe-gumi influence; to stroll up to her in this situation is suicide."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She looks at him suspiciously; 'that thing' (0091) = what happened with the Meiji-gumi."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, kind boss",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君",
+   "subtext": "Boss-to-assistant address (Youko). The blank lines inside the original box are a pause."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A cover story: 'it's nothing, I just haven't given you time off lately'. Meant to sound weak."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": "from worried to insistent",
+   "idiom_or_pun": null,
+   "subtext": "'Don't lie to me': she sees through him."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives in: 'All right.' The box has no closing quote: he goes straight on at 0105."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Only one man' did the killing: stress how few he was against many."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "荷担しているらしい",
+   "subtext": "'Is said / seems to be involved' in the insurance murder case: not certain."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He states the plain reason: staying near him is dangerous."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "なおさら",
+   "subtext": "'All the more so' because he is in danger: she wants to stay."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "blunt",
+   "register_shift": "after a long pause",
+   "idiom_or_pun": null,
+   "subtext": "A flat 'No.' that costs him."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "cold",
+   "register_shift": "turns harsh on purpose",
+   "idiom_or_pun": "何になる",
+   "subtext": "'What good would you do?' Rhetorical cruelty to make her go; it hurts her (0138)."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "立ちすくむ",
+   "subtext": "The man (hitman) left even Jinguji frozen on the spot; 'you saw him' = she saw him at the office."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "resigned, wounded",
+   "idiom_or_pun": null,
+   "subtext": "'All right': hurt acceptance, not agreement."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "Youko (silent)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silent apology for what he said."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I trust you, but don't let your guard down': she trusts his skill, fears for him."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もてあそんだ",
+   "subtext": "He fidgets with the cigarette pack without lighting up; the empty room feeds the silence."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

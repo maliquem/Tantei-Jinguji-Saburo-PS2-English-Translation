@@ -1,0 +1,195 @@
+{
+ "summary": "Inside Toutensou. The manager (the same man is labeled 男 'man' until Jinguji works out he is the manager, then 店長) is terrified and bruised: Gamou beat him and takes money from him. Jinguji tries to get him talking: card, matchbook, canned coffee, a bluff about Gamou. The man mistakes him for a yakuza, then for another gang. Asked about Gamou, King, Pink Angels and Momoi, he finally says Momoi is a bully toward weak people and servile to strong ones, and a violent loose cannon when he snaps. Return visit: the manager recognizes Jinguji ('You again'). Jinguji can also leave or buy cigarettes from him.",
+ "tone_profile": "Tense, pitiable comedy: the manager is jumpy and whining, Jinguji calm, dry, a little sympathetic; terse narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "uneasy",
+   "pacing_hint": "entering an empty parlor with one man; or being recognized"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0095",
+   "mood": "wry",
+   "pacing_hint": "cigarette purchase from the manager, shared thoughts, his complaints about ash and wanting him gone"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0125",
+   "mood": "quiet",
+   "pacing_hint": "menu and prompts; ready-made"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0162",
+   "mood": "tense, comic",
+   "pacing_hint": "item attempts, each ending with Jinguji's silence; the manager's rants about yakuza and cans of coffee"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0177",
+   "mood": "neutral",
+   "pacing_hint": "menus, leaving or staying"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0215",
+   "mood": "investigative",
+   "pacing_hint": "targets and the bluff; the man blurts out that Gamou took his money"
+  },
+  {
+   "start_line_id": "0216",
+   "end_line_id": "0270",
+   "mood": "frightened, grudging",
+   "pacing_hint": "topics: Gamou, King, Pink Angels, Momoi; short answers; the Momoi answers are longer"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). The parlor is almost empty; the manager's cheek is swollen, his glasses cracked. Gamou did it and takes money from him by force; this has happened often and customers fled.",
+  "The 男 (before) and 店長 (after) are the same man; the label changes once Jinguji realizes he is the manager.",
+  "The manager believes Jinguji is a yakuza (Meiji-gumi or another gang); Jinguji never says he is; he does not hand over his card because the manager would stop talking.",
+  "Pink Angels is a place where the Meiji-gumi hangs around; Momoi was treated badly there and is said to resent it.",
+  "Momoi: full name Masaharu Momoi, manager of Pink Angels; weak toward the strong, harsh to the weak, treats yakuza and police very differently from underlings; when he snaps he goes out of control.",
+  "The manager does not know King and says it first as a stranger's name, then angrily denies knowing it.",
+  "Jinguji's canned-coffee offer is read as a trap: accepting anything from yakuza brings trouble."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "wary, colloquial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recognizes him from the first visit: 'You again…'."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He buys a pack from the manager with his change; the parlor sells cigarettes."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "colloquial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoking is fine, but do not drop butts on the floor."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Revealing his job would shut the man up, so the card stays in his pocket."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "man (manager)",
+   "addressee": "Jinguji",
+   "register_level": "agitated",
+   "register_shift": null,
+   "idiom_or_pun": "交番じゃない = 'I'm not a police box'",
+   "subtext": "He takes the matchbook as a request for directions. The next box: if you want directions, go to the police. The matchbook is from Jazz Club Django."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "man (manager)",
+   "addressee": "Jinguji",
+   "register_level": "agitated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks even a can of coffee is a yakuza pretext; 'what more do you want to take from me'."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "panicked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shown an item (likely a photo of Gamou, inferred): 'I don't want to see that face'. Keep 'that face' literal."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "閑古鳥が鳴く = the cuckoo is calling: dead quiet, no customers",
+   "subtext": "Opening hours but no one here."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": "manager",
+   "register_level": "casual, a little sly",
+   "register_shift": null,
+   "idiom_or_pun": "カマをかける = to fish for information with a bluff",
+   "subtext": "He says 'he' (あいつ) without naming Gamou to see how the man reacts."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "man (manager)",
+   "addressee": "Jinguji",
+   "register_level": "panicked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He assumes Jinguji is a collector for Gamou's side: 'I already paid!'. This confirms Gamou extorts money here and that he is the manager."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "frightened",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if Jinguji is from the Meiji-gumi; Jinguji only says that nobody said so."
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Jinguji",
+   "addressee": "manager",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おさえる = to restrain, rein in",
+   "subtext": "Asking why the gang does not come to stop Gamou makes the manager think he is from a rival gang."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "frightened",
+   "register_shift": null,
+   "idiom_or_pun": "立ち回る = frequent, hang around",
+   "subtext": "Pink Angels is where the Meiji-gumi hangs out; Momoi was badly hurt (by Gamou) and reportedly resents it."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "colloquial",
+   "register_shift": null,
+   "idiom_or_pun": "強い者には弱く、弱い者には強く = timid with the strong, bullying with the weak",
+   "subtext": null
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "colloquial",
+   "register_shift": null,
+   "idiom_or_pun": "キレる、ヤケ起こす = to snap, to lash out recklessly",
+   "subtext": "Once Momoi snaps he goes out of control with anyone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

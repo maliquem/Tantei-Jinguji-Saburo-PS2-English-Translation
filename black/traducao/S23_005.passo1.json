@@ -1,0 +1,72 @@
+{
+ "summary": "Photo-inspection menu for Kuroda's photo (ski resort, Dec 25, 5:00 pm). The player examines each object or person; Jinguji describes it, then offers to borrow Youko's help, which gives harmless trivia (analog clock, Santa Claus origin, real fir tree, chair lifts, ski prices).",
+ "tone_profile": "Dry noir observation for Jinguji; Youko is bright, chatty and a little trivia-minded.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0016",
+   "mood": "dry, observant",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0053",
+   "mood": "observant, then light trivia from Youko",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Photo: ski resort, the scene at the time of the crime, 5:00 pm.",
+  "The street clock here is an analog clock showing 5:00, the time of the crime, and cannot easily be moved.",
+  "Santas are a new event this year, Dec 25 only; Kuroda had no direct contact with them and got no present (not everyone gets one).",
+  "Kuroda wears ski wear with snow on her jacket (probably fell just before); she looks like she is forcing a smile.",
+  "The tree is a big Christmas tree; Youko says it looks like a real fir.",
+  "Youko's hints are trivia, not clues; the offer line is the same in every object (fixed).",
+  "Santa's origin: Bishop Nicholas; red and white from a drink maker's ad."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "Jinguji addresses the player ('you') as a quiz host",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers to ask Youko for a hint; the player chooses."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This ski resort' launched the Santa event this year; relayed from what Kuma said (S23_009 0062)."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji/player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plain fashion trivia, not a clue."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "slightly complaining",
+   "idiom_or_pun": null,
+   "subtext": "Reacts to resort food prices."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

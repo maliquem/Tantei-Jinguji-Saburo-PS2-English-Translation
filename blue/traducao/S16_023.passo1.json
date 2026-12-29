@@ -1,0 +1,24 @@
+{
+ "summary": "Inside the antique shop Garandou. The shopkeeper greets him; almost all dialogue and menu boxes are already translated and hidden. Only a few look-around boxes need work: the shop is cramped and shabby but has many antiques.",
+ "tone_profile": "Dry, wry observations of a dingy but charming shop.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "casual",
+   "pacing_hint": "shop greeting"
+  },
+  {
+   "start_line_id": "0295",
+   "end_line_id": "0336",
+   "mood": "wry",
+   "pacing_hint": "look-around boxes about the shop and its antiques; independent"
+  }
+ ],
+ "invariants": [
+  "ガラン堂 = Garandou; its manager is the folksy old shopkeeper.",
+  "Most boxes here are fixed phrases or already translated; keep consistent."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

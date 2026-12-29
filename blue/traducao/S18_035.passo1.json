@@ -1,0 +1,61 @@
+{
+ "summary": "A shorter variant of the end of the confession (S18_034/0031-0048): several boxes merged into one. Aiko's regret about her past and engagement, Kuki's blackmail, her apology to Youko, Chau taking the blame, Youko's self-reproach, Mika's outburst, Sai, Kumano's arrival.",
+ "tone_profile": "Same as S18_034: quiet, plain, painful, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "grief, apology, closure",
+   "pacing_hint": "merged boxes; same English as S18_034 where the Japanese is the same"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0014",
+   "mood": "neutral",
+   "pacing_hint": "Dummy text"
+  }
+ ],
+ "invariants": [
+  "Where a merged box is word-for-word the Japanese of S18_034 (0031-0033, 0037-0038, 0047-0048), reuse the same English joined.",
+  "Same facts as S18_034: Youko was used without knowing; Kuki blackmailed Aiko through her fiancé; using Youko was the group's idea."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "= S18_034/0031+0033 joined. She should have come clean about her past before getting engaged."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ハイ = 'Yes…', same meaning as S18_034/0035."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "わかってます differs from S18_034/0040 ('Don't worry about me'): 'I know' (that you didn't mean to deceive me). Then her self-reproach."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji / the group",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "= S18_034/0047+0048 joined: Miyoshi contacted him; soft 'let's hear it at the station'."
+  }
+ ],
+ "model_used": "claude-opus"
+}

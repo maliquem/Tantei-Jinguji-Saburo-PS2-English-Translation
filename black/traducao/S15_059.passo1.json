@@ -1,0 +1,46 @@
+{
+ "summary": "Jinguji at a locked, taped-shut door in the Mitsuki/Iwabe-gumi trail: buys cigarettes if out, then looks at door, mailbox and intercom. Mostly ready stock lines; only the examine boxes need fresh English.",
+ "tone_profile": "Dry first-person noir, past tense, one short thought per box; Jinguji staking out a door, no jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0063",
+   "mood": "quiet, watchful",
+   "pacing_hint": "very short boxes, one observation each"
+  }
+ ],
+ "invariants": [
+  "The duct tape on the door means nobody is home (0057-0059); do not say whose room it is, the boxes do not.",
+  "Nobody answers the knock or intercom (0063); no hint yet of where the occupant went."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reasoning aloud: sealed shut therefore absent. 閉じられている = taped shut, not 'closed'."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Checking the mail slot/box: no mail piled up. Dry, no conclusion drawn."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "小汚い = shabby and grubby",
+   "subtext": "Just a physical remark on the door; no value judgment about the occupant."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

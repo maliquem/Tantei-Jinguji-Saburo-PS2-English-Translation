@@ -1,0 +1,87 @@
+{
+ "summary": "The lottery booth at the South Exit. He peeks in; the young clerk (Kisae Oota) is filing her nails, bored. A long conversation (most boxes ready) where she chats in gal slang, calls him 'mister', and lets him ask. Menu: About Imaizumi (she has never heard of him and asks whether it's his girlfriend), Anything Unusual (she says it's slow; she's busy selling tickets). Final boxes: he wants to try his luck again.",
+ "tone_profile": "Comic, light; clerk is a bubbly early-2000s gal ('totally', 'like', stretched vowels and ~); Jinguji is dry and amused; greed gently mocked.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "idle, wry",
+   "pacing_hint": "on a whim he peeks in"
+  },
+  {
+   "start_line_id": "0258",
+   "end_line_id": "0268",
+   "mood": "silly, chatty",
+   "pacing_hint": "clerk's patter and answers"
+  },
+  {
+   "start_line_id": "0279",
+   "end_line_id": "0281",
+   "mood": "tempted",
+   "pacing_hint": "he thinks of buying a ticket"
+  }
+ ],
+ "invariants": [
+  "Clerk = Kisae Oota, 18-20 (age contradiction stays), early-2000s gal slang, calls him 'mister' (オジサン) as in 'the million-yen mister'.",
+  "She does not know Imaizumi and asks if it is his girlfriend; he does not tell her about the kidnapping.",
+  "Her answers: nothing unusual, just slow; she is devoted to selling tickets and doesn't watch the surroundings.",
+  "Menu labels: 'About Imaizumi', 'Anything Unusual' (ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0258",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "‘枯れたリーマン’ = withered salaryman (dried-up, past it)",
+   "subtext": "flirty compliment: he is cool compared with them"
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "‘オジサンの彼女か何か？’ = your girlfriend or something, mister?",
+   "subtext": "she hears 今泉 as a person's name and guesses a woman (not clear in the Japanese)"
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "‘記憶メモリ少ないしー’ = my memory (memory) is small",
+   "subtext": "redundant '記憶メモリ' is her ditzy computer-slang joke: 'my brain's RAM is small'"
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "‘なんか暇って感じ〜’ = like, kind of slow",
+   "subtext": "she says it is idle (in the booth)"
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "‘ケンメー’ = 懸命 (devoted, trying hard) in kana slang",
+   "subtext": "she is, like, totally devoted to selling tickets"
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘欲というのは恐ろしいものだ’ = greed is a frightening thing",
+   "subtext": "self-aware: the thrill of the win calls to him"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

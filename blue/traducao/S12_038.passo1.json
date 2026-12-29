@@ -1,0 +1,72 @@
+{
+ "summary": "West side of Central Park at night, rain stopped but damp. Jinguji arrives, finds no cigarettes, the usual recap and plan thoughts, then descriptions of the lit payphone, humid air, benches and an ashtray.",
+ "tone_profile": "Quiet, lonely, wry: the ashtray is a small mirror of Jinguji's own loneliness.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "gloomy",
+   "pacing_hint": "dusk; damp road to the west side"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes in the park"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0101",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0164",
+   "mood": "neutral",
+   "pacing_hint": "smoking variants, move menu, save prompt"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0187",
+   "mood": "lonely, wry",
+   "pacing_hint": "descriptions: payphone glowing in the dark, humid air, empty benches, a lone ashtray"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "The payphone is lit and unused; payphone in a park is kept (公衆電話 = payphone) as a contrast to Jinguji's cell phone.",
+  "The ashtray box 0184 is a dig at the ashtray in his own office.",
+  "The humidity is the last of the pleasant kind: now it is tolerable, later in the year it will be unpleasant (0170)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0166",
+   "resolved_subject": "the payphone",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分の存在を誇示している = flaunting its own existence (the phone is personified)",
+   "subtext": null
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "どこぞの探偵事務所 = 'a certain detective's office', his own",
+   "subtext": "his own ashtray is overflowing"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "the old faded ashtray",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "孤独には慣れている = used to loneliness",
+   "subtext": "the ashtray stands for Jinguji himself"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

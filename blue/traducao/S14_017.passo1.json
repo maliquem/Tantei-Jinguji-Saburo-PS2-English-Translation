@@ -1,0 +1,38 @@
+{
+ "summary": "Shinjuku Station South Exit, day and night variants. Opening: Jinguji arrives with a sore cheek from Takashina's punches (or still buzzing from last night's fight). Unready boxes are only the opening and the 'Surroundings' target about the crowd (day/night/station crowding).",
+ "tone_profile": "Dry, tired, observational; short sentences; slightly humorous about his sore cheek.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0155",
+   "mood": "tired, observant",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "He fought Takashina last night (boxing match); the cheek still hurts in case 0.",
+  "Same place name as the map label: Shinjuku Station South Exit.",
+  "Narration in past tense; scenery text must not add plot."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "食らいすぎ = took too many punches",
+   "subtext": "Self-mocking: he lost or at least took a beating; the pain is still there."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Alternate opening: he is still wound up from last night's fight and arrives without noticing the walk."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

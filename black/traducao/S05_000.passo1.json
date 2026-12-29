@@ -1,0 +1,144 @@
+{
+ "summary": "Outside the Jinguji agency, Hazuki hustles Jinguji toward the hospital and nags him about smoking in front of a minor. The player can choose menu items (notebook, cell phone, card, visitor pass), look at Hazuki or move on. Jinguji's smoking lines show a mood of unfinished business: the job (finding Hazuki) is done but nothing feels settled. Hazuki worries about her father and Jinguji tells her to cheer him up.",
+ "tone_profile": "Brisk, teasing street banter. Hazuki impatient and mouthy, Jinguji dry and unbothered; a thread of restlessness in the narration; warm and serious in the last Hazuki exchange.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "setting, cluttered morning air",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0032",
+   "mood": "smoking gags: Hazuki scolds; narrator broods",
+   "pacing_hint": "short, varied"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0083",
+   "mood": "menu items and filler",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0099",
+   "mood": "light teasing about looks",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0107",
+   "mood": "serious but tender; Hazuki worried about her father",
+   "pacing_hint": "slower"
+  }
+ ],
+ "invariants": [
+  "The two are heading to Ninomiya General Hospital together; Hazuki leads.",
+  "Hazuki is a minor and objects to Jinguji smoking around her ('moral sense').",
+  "Jinguji's brooding lines: the job itself (finding Hazuki) is done, yet he feels uneasy; he knows why and what he must do, and the text does not say.",
+  "Hazuki is worried about her father; Jinguji tells her only she can cheer him up."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You won't die if you don't smoke': scolding, not literal."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "モラルってものを疑う = I doubt you have any morals",
+   "subtext": "'Smoking in front of a minor'."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "見返す = prove someone wrong / show them up",
+   "subtext": "He agrees with her, which is why she cannot snap back; line 0019 is her fuming."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The cause of the unease and 'what I should do' stay unnamed (not Hazuki)."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "物好き = someone who takes on things that are none of their business; 首を突っ込む = stick one's nose in",
+   "subtext": "He admits he is meddling beyond the job; 性分 = just how I am."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (phoning)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hazuki complains he should not phone in front of her without a reason."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji's card",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You already gave me one the other day'."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is waiting for him to start walking."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "シミ = blemish / age spot / stain",
+   "subtext": "Cruel joke; she panics ('うそっ'), he says 'Just kidding'. 0099: she clearly worries about it. Keep a word for a skin spot that reads as a believable gag for a sixteen-year-old."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her words sound as if she has not seen her father for ages; she explains: 'with things the way they are'."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Hazuki",
+   "addressee": "Hazuki",
+   "register_level": "casual",
+   "register_shift": "gruff to kind",
+   "idiom_or_pun": "おまえ",
+   "subtext": "Jinguji uses 'おまえ' for Hazuki here = affection."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,55 @@
+{
+ "summary": "Gamou's apartment, the phone target. Final-realization branch: 'Time to call the police... wait, maybe this phone...' Other branches: an ordinary cordless phone with an answering machine, but something about it nags him.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense; thoughts in short trailing fragments. Wry, wary, a little self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "uneasy, puzzled",
+   "pacing_hint": "short, hesitant"
+  }
+ ],
+ "invariants": [
+  "The phone has a cordless-handset antenna and an answering-machine function; an ordinary phone.",
+  "Jinguji senses something wrong but does NOT say what in this block. The reason (power off, no dial tone, unlit lamp) is given only in S32_071."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Interrupted thought: the phone is what felt wrong."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lists features, then 'Hm?' as he catches something."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何の変哲もない = perfectly ordinary",
+   "subtext": "Ordinary, yet something snags (引っかかる)."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何か気になる = something bothers me",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

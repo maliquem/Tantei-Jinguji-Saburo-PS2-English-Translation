@@ -1,0 +1,65 @@
+{
+ "summary": "Evening, outside Asou Emiko's apartment house in Nishi-Shinjuku, a second visit. Arrival (0000) or leaving (0001); no-cigarette and smoking states; items; menu (go inside, Central Park, Yodobashi, West Exit, the school); targets: surroundings (quiet old residential area), apartment house (red walls, one lit window on the second floor), entrance (damp, dark, like a cave mouth), notices (still stuck on the door).",
+ "tone_profile": "Gloomy, damp; the building is described like a cave.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "flat",
+   "pacing_hint": "arrival; no place to buy cigarettes"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0098",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0127",
+   "mood": "neutral",
+   "pacing_hint": "items, menu, save prompt"
+  },
+  {
+   "start_line_id": "0128",
+   "end_line_id": "0145",
+   "mood": "gloomy",
+   "pacing_hint": "targets: surroundings, apartment house, entrance, notices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Menu 他の場所へ = 'Somewhere Else', 中に入る = 'Go Inside' (ready).",
+  "Notices (張り紙) are still on the wall and door; some attack Asou, others are warnings (0143-0145): harassment goes beyond the notices.",
+  "The apartment looks empty from outside but a second-floor window is lit (0134)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0133",
+   "resolved_subject": "target label",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "「アパート」 = apartment house (a small old walk-up, not a mansion)",
+   "subtext": "same English as the other アパート/マンション labels in this group"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「住人がいる事を感じさせない空気が、」 ends with a comma and the sentence continues in 0136 (余計にそう感じさせる…)",
+   "subtext": "write 0135 and 0136 as one sentence split across two boxes: the lack of any sign of tenants makes the building look even creepier"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "direct harassment, not only the notices, is implied"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

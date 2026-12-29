@@ -1,0 +1,341 @@
+{
+ "summary": "Free-roam day after the MO disk comes into play. Jinguji stands outside Naoki Aoyama's high-end apartment building in south Shinjuku (observation targets, mailbox, intercom, glass lobby, auto-lock) and later gets buzzed in. Most boxes are shared 'what next' recaps (MO disk, Naoki, Maeda/Chou, Pale Horse) and smoking/no-smoking self-talk reused across the group.",
+ "tone_profile": "Jinguji's dry first-person narration in the past tense, short sentences, self-mocking asides about his own old building and office; Naoki sounds like a cocky 14-year-old on the intercom.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "short scene-setting lines"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0109",
+   "mood": "idle, wry",
+   "pacing_hint": "recaps and smoking self-talk, two or three short boxes each"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0121",
+   "mood": "neutral",
+   "pacing_hint": "menu: go out / go inside / cancel, save prompt"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0136",
+   "mood": "dry, wry",
+   "pacing_hint": "observation targets: surroundings, mailbox, control panel"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0152",
+   "mood": "brisk, light",
+   "pacing_hint": "quick intercom exchange; Naoki brushes him off"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0163",
+   "mood": "uneasy, wry",
+   "pacing_hint": "glass lobby, locked door, then Naoki opens it"
+  }
+ ],
+ "invariants": [
+  "Jinguji needs Naoki Aoyama (14, hacker, met through an earlier case) to open the protected MO disk; he wants an informant on Imaizumi from the police side and the homeless side (Maeda, Chou).",
+  "Imaizumi has been kidnapped by The Pale Horse; Jinguji keeps this from the police; the police know nothing about Imaizumi or The Pale Horse.",
+  "Naoki says the analysis will take until tomorrow; Jinguji must come back later.",
+  "Naoki lives alone in a top-floor unit of an auto-lock building with glass walls; the lock is released from his room.",
+  "Jinguji's own building is old and his office mailbox fills with ads; keep the self-mocking comparisons.",
+  "Youko is gone (not explained here); 'if Youko were here' is regret, not a reason."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (recalling)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is recalling which unit is Naoki's: the largest room on the top floor (最上階の一番広い部屋)."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Return visit: he has already hired Naoki and does not expect the work to be finished so soon (もう仕事は頼んだ)."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain grumble",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'またＭＯか' is a groan at this same disk showing up again as an item he has to deal with, not a second disk. The box is reused in many scenes."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Counterfactual wistfulness: if Youko were still around he could have left this to her (洋子君がいてくれれば). No reason for her absence is given."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Naoki",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "いわゆる、ハッカーというやつだ = 'what you'd call a hacker'",
+   "subtext": "He broke into a network and tampered with a database in an earlier case; stated as a fact, not admiration."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not know how the boy got the money (どういう経緯で手に入れた金か知らないが); mild suspicion, left open."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "マンション = an apartment building, not a mansion",
+   "subtext": "Contrast with Jinguji's own old building (俺の古マンション)."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "未成年の分際で = 'for a mere minor'",
+   "subtext": "Disapproving but half amused at a minor living alone in a luxury flat."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "表の住人と裏の住人 = people of the front side and the back side",
+   "subtext": "Front side = the police (Kobayashi, Kuma); back side = the homeless network (Maeda, Chou). Not yakuza."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had just seen Chou in person a moment ago and now has to search again: bad timing, a miss."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "すれ違い = they missed each other",
+   "subtext": "Chou was on the north side of the park a little earlier; they crossed paths without meeting."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'電話の指示' = the instructions from the voice-changer call (go to Shinjuku Station). Train travel means no smoking for a while."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He must work out the real destination from the caller's words (the metro riddle); 'recall the words on the phone'."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Defying the Meiji-gumi should not go unpunished, so The Pale Horse is either reckless or very strong (next box)."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He doubts Chou knows anything about Imaizumi or The Pale Horse, but moving beats sitting and smoking."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refusal to leave: he came here to see Naoki and cannot just go back."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "殺風景 = drab, bleak",
+   "subtext": "Simple design reads as bleak, but it is nothing like how bleak his own office is (a different order of problem)."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continues 0128: the slot is small to keep out junk; at his office nearly all mail is ads, so a slot this size would do."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "advertisers / flyer distributors",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders whether the flyer companies judge the level of the neighbourhood and skip it."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ないと言っては過言ではない = it is no exaggeration to say there are none",
+   "subtext": "Practically every new building has an auto-lock."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "cynical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Auto-locks are one more sign of how much crime there is in Japan."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "cynical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Conversely, crime happens even in auto-lock buildings."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Naoki (not yet named)",
+   "addressee": "Jinguji",
+   "register_level": "casual, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Labelled 'young man's voice' before he is identified; later boxes (0141) are labelled Naoki's voice. Same person."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Naoki",
+   "register_level": "casual with a kid",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirms who he is talking to, then identifies himself as the detective."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "slangy, teenage",
+   "register_shift": null,
+   "idiom_or_pun": "マジ？ = for real?",
+   "subtext": "Surprised that the detective is actually at the door."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No need to ring again: the lock is already open."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん = Detective",
+   "subtext": "The box has no closing quote: it flows into 0150."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Naoki had said the work would take until tomorrow."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A glass-walled entrance makes a man like him (a detective who works unseen) uneasy."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence continues into 0158: would such total transparency not get in the way of daily life; then again, people bothered by it would not live here."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The door is still locked; he has to call Naoki on the panel to get in."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Voice over the intercom: the door is open."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

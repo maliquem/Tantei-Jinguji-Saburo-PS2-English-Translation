@@ -1,0 +1,96 @@
+{
+ "summary": "West side of Shinjuku Central Park, no one around and no Chou. Shared smoking/recap/menu boxes, then descriptions: surroundings (haze fading after two dry days), payphones, benches, the lone ashtray as a smoker's last stronghold.",
+ "tone_profile": "Wry, damp, a little resigned; Jinguji's smoker's humour about the ashtray.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "weary",
+   "pacing_hint": "arrival; first visit vs return"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0145",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps, menus"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0171",
+   "mood": "damp, wry",
+   "pacing_hint": "two-box observations; ashtray musings"
+  }
+ ],
+ "invariants": [
+  "Chou is not on the west side.",
+  "It has not rained for two days; the white haze over the park is fading but humidity remains.",
+  "Many payphones in the park; only a few places have two side by side; they are disappearing as cell phones spread.",
+  "The ashtray is where smoking office workers find a moment's peace; smoking spots are vanishing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only the dampness spoils the clear air; a half-finished wish."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "白さ = whiteness, the haze after rain",
+   "subtext": "The white haze wrapping the park thins two days after the rain; 0150: it will return if it rains again."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even people with a home hate this season; 'even if you are not homeless'."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Clause ends on a comma and runs into the ready box 0160, which starts 'True,'; write 0159 as a lead-in."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two-box sentence with 0163: the wet wooden benches still have no one using them."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two-box sentence with 0165: normally someone sits there day or night, but not on damp benches."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "最後の砦 = last stronghold",
+   "subtext": "While the world calls for quitting smoking, the lone ashtray looks like a smokers' last fortress."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

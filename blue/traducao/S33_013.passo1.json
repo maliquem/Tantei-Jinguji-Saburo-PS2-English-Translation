@@ -1,0 +1,62 @@
+{
+ "summary": "Sushi case hub. Kumano chooses to hear testimonies (Sara, Uchida, Hiyoko, manager, part-timer), view photos, or announce he gets it; then a recap of the rules before analysis.",
+ "tone_profile": "Procedural; the officer reports testimony flatly; Kumano ponders in old-man speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "menu",
+   "pacing_hint": "hub"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0026",
+   "mood": "building to a deduction",
+   "pacing_hint": "recap of rules"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0029",
+   "mood": "test",
+   "pacing_hint": "Dummy"
+  }
+ ],
+ "invariants": [
+  "Sara: went to the toilet midway; the staff swapped while he/she was in there; nobody else acted oddly.",
+  "Uchida: nothing unusual; could not eat much because he/she feared his/her own sushi was poisoned too.",
+  "Hiyoko: nothing unusual; remembers Sara's first plate was anago; complained to the shop, wanting some service in place of plates not being put out.",
+  "Manager: customers entered nearly together; he was behind the counter at first, after the swap he stayed in the office counting the day's takings; no plates put out after customers came.",
+  "Part-timer: swapped with the manager midway; insists he/she put out no plates.",
+  "Recap: customers took only plates in front; belt runs clockwise; one lap = 1 min 20 s; orange: toro, ikura, anago; blue: egg, kappa, salmon."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Sara",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gender of Sara, Uchida, Hiyoko, part-timer not stated; keep neutral."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "皿を出さないかわりに、何かサービスしろ",
+   "subtext": "Hiyoko wants a freebie since the shop stopped sending out plates at closing."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker plate Kumano but this is a menu prompt: 'Whose?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

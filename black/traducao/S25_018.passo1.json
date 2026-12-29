@@ -1,0 +1,89 @@
+{
+ "summary": "Deduction board (arms case, Asami Pier): Miyake saw Nirasaki and David meet at the pier. Nirasaki's gun was not issued or passed on by the Meiji-gumi (forbidden) nor mail-ordered; he obtained it himself. 'Function' on his memo is the Kabukicho club where Fulkian David hangs out; gun plus port means smuggling.",
+ "tone_profile": "Jinguji's private thinking: dry, clipped, self-checking. Past-case facts as 'I was told'; deductions in plain present; wrong picks answered with a mild self-rebuke.",
+ "beats": [
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0014",
+   "mood": "analytic",
+   "pacing_hint": "how Nirasaki got a gun; wrong picks as confusion"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0030",
+   "mood": "analytic",
+   "pacing_hint": "what 'Function' is; chain linking David and Nirasaki"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0039",
+   "mood": "resolved",
+   "pacing_hint": "gun trade plus port = smuggling"
+  }
+ ],
+ "invariants": [
+  "Right answers: obtained on his own; Function = club in Kabukicho; smuggling.",
+  "Kanto Meiji-gumi forbids guns, so gang issue or gang member handing one over is wrong; no mail-order evidence exists.",
+  "David is a Fulkian dealer of some kind at the club Function; Nirasaki is linked to him.",
+  "Years ago Nirasaki possibly contacted a Fulkian gun broker; whether the broker was David is open.",
+  "Nirasaki's gun matches the new-model pistol, thought to be Eastern European.",
+  "Pier is where the two were seen meeting; smuggled guns are probably landed at Asami Pier."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence is left hanging on purpose; the choices complete it."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "映画のような話 = something out of a movie",
+   "subtext": "Mail order dismissed as fantasy but not impossible; no information supports it."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The Function I know' = he has heard of the club; denies a bar/cafe by that name matters not."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Nirasaki's gun",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "新型拳銃 = new-model pistol (a specific type from earlier scenes)",
+   "subtext": null
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Smugglers",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "寄港している = (ships) call at port; sentence grammar is loose",
+   "subtext": "Meaning: smuggled new pistols are coming in through Asami Pier. 'Nirasaki's source' is unstated."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will think it over again at the office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

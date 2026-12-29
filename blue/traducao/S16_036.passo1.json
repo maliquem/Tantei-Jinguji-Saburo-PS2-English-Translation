@@ -1,0 +1,259 @@
+{
+ "summary": "Yodobashi Police Station after Jinguji took the decoded MO data to the police. Kumano pushed the higher-ups and the police raided the Pale Horse hideout the same day, but the gang was gone. Jinguji waits, Kumano returns gloomy, Jinguji realizes Toba got away and deduces where the gang went (the yacht APOCALYPSE at Hayama Marina) through a four-choice question, and leaves without telling Kumano. Also smoking variants, reflections, target descriptions (surroundings, counter, notices, Kumano) and Jinguji handing Kumano something while Kumano is absent-minded.",
+ "tone_profile": "Tense, deflated then sharpening; Jinguji's dry narration; Kumano old-fashioned and tired (ワシ, 〜わい), Jinguji speaks to him plainly as a friend ('Kuma').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "tense, helpless",
+   "pacing_hint": "summary of the raid and the wait, short boxes ending on Kumano's face"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0059",
+   "mood": "wry",
+   "pacing_hint": "smoking in a police station, ashtray, thoughts about taking advantage of Kumano"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0119",
+   "mood": "awkward, sad",
+   "pacing_hint": "Kumano drifts off; repeated absent-minded replies"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0149",
+   "mood": "urgent, sharpening",
+   "pacing_hint": "deduction prompt, four choices, then the dash out"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0174",
+   "mood": "neutral observation",
+   "pacing_hint": "save prompt and three looks per target"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0189",
+   "mood": "deflated",
+   "pacing_hint": "Kumano reports the empty raid"
+  }
+ ],
+ "invariants": [
+  "The police raid on the Pale Horse hideout found nobody; Toba got away cleanly and nobody knows where the gang is. Jinguji alone suspects where.",
+  "Right deduction: アポカリプス (the yacht APOCALYPSE, 'the Apocalypse'). Wrong choices: 蒼いペガサス (not relevant), 黙示録 ('why am I saying that now'), アジト (they won't go back to the hideout).",
+  "Jinguji does not tell Kumano ('would cause confusion; no time'); he apologizes and runs out.",
+  "Kumano calls him 'Jinguji'; Jinguji calls him 'Kuma' (熊さん). Kumano speaks like an old cop: ワシ, わい.",
+  "The MO data's reliability plus Kumano's persuasion got the raid that day; keep it as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "口説く = persuade (the higher-ups)",
+   "subtext": "'データの信憑性の高さと相まって': Kumano's pushing plus the data's credibility; 急襲 = a sudden raid."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'タバコ' in katakana here; same as cigarettes. The pack was nearly gone by the time Kuma returned."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reads the failure in Kumano's face before a word is said."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "weary, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji hands him something (unnamed in the box); Kumano thanks him mechanically."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "weary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same thing handed over again; Kumano has forgotten he already got one (0065)."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'考え事をしておってな': \"I was lost in thought.\" Loops many times with the same line."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toba (and the gang with him) slipped away cleanly; Jinguji realizes they now have no known location."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "心当たり = has a guess/idea",
+   "subtext": "A lead only he has; next box 0128 is the prompt 'What is it?'."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "黙示録 = the Book of Revelation",
+   "subtext": "A wrong choice, but it points toward the right one (APOCALYPSE)."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "今更 = 'at this late stage'",
+   "subtext": "He scolds himself for dwelling on it now."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "号 = suffix for a ship's name",
+   "subtext": "'アポカリプス号': the yacht, 'the Apocalypse'."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano notices Jinguji's sudden change and calls out."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'混乱を招く恐れ': telling Kumano now would cause confusion; he has no time."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "負い目 = a sense of owing or guilt",
+   "subtext": "He leaves feeling guilty toward Kuma."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "逆をつく = do the unexpected, the opposite of what's expected",
+   "subtext": "He considers 'going back to the hideout' as a trick, then drops it."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "にらめっこ = a staring contest",
+   "subtext": "Jinguji's long wait with the notices is over."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "人相書き = a wanted drawing or written description of a face",
+   "subtext": null
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou's murder, Kuki's arrest and now this: a run of events."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, weary",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ = I (old man)",
+   "subtext": "'パトカーで意気込んで': we went in the patrol cars all fired up."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "〜わい = old-fashioned sentence ending",
+   "subtext": "Nobody was there when they arrived."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, weary",
+   "register_shift": null,
+   "idiom_or_pun": "皆目、見当がつかん = no idea at all",
+   "subtext": "They have no idea where the gang went."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "ぬけぬけと = shamelessly",
+   "subtext": "'そこで、ぬけぬけと帰ってきたわけだ': \"so we came back empty-handed, bold as brass\"; 参ったわい = \"what a mess\"."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'彼らのこれからの行動': he fears what the gang will do next; a cop cannot stay calm about that."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

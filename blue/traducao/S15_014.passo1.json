@@ -1,0 +1,68 @@
+{
+ "summary": "South side of Shinjuku Central Park in the search for Chou. Shared smoking boxes and recaps, map choices, and park descriptions: surroundings, walkway toward the Metropolitan Government Building, birds, streetlight.",
+ "tone_profile": "Tired, damp, observant; short sentences; Jinguji's mild irony about the park and the government building.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "weary",
+   "pacing_hint": "arrival, tired"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0146",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps, menus"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0164",
+   "mood": "gloomy, calm",
+   "pacing_hint": "observations: birds, walkway, footbridges, streetlight"
+  }
+ ],
+ "invariants": [
+  "Chou is not on the south side in any branch.",
+  "The rain has stopped; the park is wet and gloomy; birds and the homeless have returned.",
+  "The government building (Tocho) is across the walkway; footbridges extend from the sub-center."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has come out of a pavement made dark by branches and cloud into the south side."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Return visit; he feels unusually tired."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt that Chou is really in this park at all."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Among the birdsong, only Chou's distinctive voice is missing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

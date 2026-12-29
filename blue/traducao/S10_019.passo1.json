@@ -1,0 +1,207 @@
+{
+ "summary": "Interrogation room at Yodobashi Station, afternoon of the day the Lifeboat five are held. Kobayashi grills Teruo Takashina, 50, ex All-Japan middleweight champion turned 'punching-bag' for hire, while Jinguji watches and then steps in. Takashina refuses to talk about why they attacked Jinguji, sweats and shakes when Jinguji offers him a thing he wants out of sight, and flares up whenever Aiko Hibino is mentioned: he trusts her to cure him. Rest of the scene: menus, bare room, Desk, Kobayashi, Takashina looks.",
+ "tone_profile": "Dry, observant first-person narration; Jinguji reads people at a glance. Kobayashi bullies with sarcasm. Takashina is gruff and old-fashioned, cracks into stammering when his weakness or Aiko is touched. Jinguji's needling is quiet, not cruel.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "tense, bullying",
+   "pacing_hint": "Kobayashi hammers, Takashina repeats the same refusal each time"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0011",
+   "mood": "idle, watchful",
+   "pacing_hint": "two-box asides about not smoking, then sizing up the man"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0051",
+   "mood": "wary, then agitated",
+   "pacing_hint": "business-card and brochure exchanges are curt; the sweating beat is short sharp bursts"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0059",
+   "mood": "neutral",
+   "pacing_hint": "system prompts and menu choices"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0086",
+   "mood": "reflective",
+   "pacing_hint": "short observations; look boxes can be read in any order"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0096",
+   "mood": "baiting, then a revealing flare",
+   "pacing_hint": "Jinguji's lines are slow and dry; Takashina's outbursts are broken and stuttering"
+  }
+ ],
+ "invariants": [
+  "Takashina Teruo, 50, former All-Japan middleweight champion, now a 殴られ屋 (lets people hit him for money). Kobayashi only hints, as a question, that he once killed a man with his fists and can no longer hit: do not state it as fact.",
+  "Takashina admits he is the one who attacked Jinguji (0014) but will not say why; 'the others are the same' (0026).",
+  "Takashina's shaking, sweating and thirst, and Jinguji's remark that even a good counselor cannot cure 'your illness', hint at a drinking problem; the text never names it. Keep it unnamed.",
+  "Takashina believes Aiko will cure him: she promised (0094). Her name makes him lose control (0095-0096).",
+  "Jinguji was himself held in a room like this days ago, with roles reversed (0062).",
+  "Kobayashi is called by name only (no Mr.) in Jinguji's narration; Jinguji hands out his business card (0012-0016).",
+  "Jinguji does not press charges (set in S10_020/S10_021): nothing here may say otherwise."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kobayashi reading the file aloud",
+   "addressee": "Takashina",
+   "register_level": "bullying cop talk",
+   "register_shift": null,
+   "idiom_or_pun": "殴られ屋 = a man who lets strangers hit him for money (punching-bag service); 情けない = pathetic",
+   "subtext": "contempt for a fallen champion"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Takashina",
+   "addressee": "Kobayashi",
+   "register_level": "old-fashioned rough (わしゃ = I)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "defiant, already nervous"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Takashina",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks, does not assert, whether he can no longer punch after killing a man with his own fists; the subject of 殴り殺しちまう is Takashina"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji (the card)",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the original has no closing quote on 0013: one speech runs into 0014, so open the quote in both boxes and close it in 0014"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough; お前さん is patronizing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he calls him a man who does not get it when told no"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, pressing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no closing quote in the original: the sentence runs into 0022"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, pressing",
+   "register_shift": null,
+   "idiom_or_pun": "建前 = the official pretext as against the real motive; the kanji used for rehabilitation is a typo for the usual one; translate as rehabilitation",
+   "subtext": "he asks whether the Lifeboat mission is just a front"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "street threat",
+   "register_shift": null,
+   "idiom_or_pun": "ぶっ殺すぞ = hot-headed threat",
+   "subtext": "he takes the jab at the Lifeboat personally"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "他の皆 = the other four of the five; they are all keeping silent"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "stammering, panicked",
+   "register_shift": "gruff to shaken",
+   "idiom_or_pun": null,
+   "subtext": "そいつ is the thing Jinguji is holding out; the lines never name it (in the sister scene S10_020 the same offer is a drink). Use 'that' and 'this', do not name the object"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a bargain: talk and he gets the thing"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "立場は逆 = he sat on the other side of this room after Gamou's death, a few days ago"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji narrating about Kobayashi",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "小林さん = Kobayashi, no Mr. in English (both Kobayashi lines in this block)"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, baiting",
+   "register_shift": null,
+   "idiom_or_pun": "カラカラ = bone dry (thirsty)",
+   "subtext": "he talks about beer on purpose to see Takashina squirm"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, sarcastic; あんた",
+   "register_shift": null,
+   "idiom_or_pun": "病気 = illness (unnamed); 優秀なカウンセラー = Aiko, said sarcastically",
+   "subtext": "even a top counselor cannot fix this; he is poking at her promise"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "agitated",
+   "register_shift": "stammer on the name",
+   "idiom_or_pun": null,
+   "subtext": "あ、藍子さん: stutter on 'Aiko'; respectful toward her only"
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "ムキになる = flares up",
+   "subtext": "her name is the trigger"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

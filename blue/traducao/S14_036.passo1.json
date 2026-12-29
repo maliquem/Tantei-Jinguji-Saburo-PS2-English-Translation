@@ -1,0 +1,17 @@
+{
+ "summary": "Shinjuku Station West Exit at night; unready: arrival and a few boards (station sign, rotary). Mostly ready.",
+ "tone_profile": "City at night, wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0148",
+   "mood": "busy night",
+   "pacing_hint": "descriptive pairs"
+  }
+ ],
+ "invariants": [
+  "Place: Shinjuku Station West Exit at night; the rain is off but may come back."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,153 @@
+{
+ "summary": "Lifeboat conference room. Jinguji questions Aiko about the record and jazz (she denies knowing it and hates jazz), tells her Eddie woke once and asked to cancel the song search, and she asks him to stop digging. Sai (director) is searching for sweets, jokes about a whisky, and offers a pamphlet. Room descriptions.",
+ "tone_profile": "Aiko cold, clipped, formal; Sai loud, comic, big-hearted; Jinguji polite with a dry wit.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0136",
+   "mood": "wary",
+   "pacing_hint": "arrivals; a Sai aside"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0227",
+   "mood": "tense, then comic",
+   "pacing_hint": "interview with Aiko, then the whisky and pamphlet with Sai"
+  },
+  {
+   "start_line_id": "0241",
+   "end_line_id": "0335",
+   "mood": "uneasy, then light",
+   "pacing_hint": "room descriptions; Aiko's cold farewell; Sai and the sweets"
+  }
+ ],
+ "invariants": [
+  "Aiko denies having heard the record, seen it, or liking jazz; do not reveal that she lies.",
+  "Aiko apologizes for the attack two days ago; Jinguji says drop it.",
+  "Jinguji tells Aiko that her grandfather (おじいさん) Eddie woke once, then asked to cancel the search; the client will not cancel.",
+  "Mika has told Jinguji not to let Sai drink; he refuses to share the whisky.",
+  "Sai has already gotten Jinguji's card and Jinguji Sai's (card gag, 0190-0196).",
+  "Sai is a sweet-tooth: he hides snacks from Mika (0321-0333).",
+  "Sai is the Lifeboat director (所長) and was in prison; 0316 says he was caught by police in the past."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite probing",
+   "register_shift": null,
+   "idiom_or_pun": "ＩＣＵ",
+   "subtext": "He hints she visited Eddie's ICU (intensive care) while she denies knowing the record by 江戸さん; Edo = Eddie, said formally."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "押し付けられた",
+   "subtext": "The pamphlet was pushed on him by the director (所長 = Sai); polite lie to keep her talking."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "こういうもので",
+   "subtext": "A stock phrase when handing over a business card: 'this is who I am'."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "待ってたのね",
+   "subtext": "Sai thought Jinguji was waiting for something; gag about swapping cards."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "百聞は一見にしかず",
+   "subtext": "Proverb: seeing once beats hearing a hundred times; he wants to show him the place."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "いける口",
+   "subtext": "'Do you drink?'"
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "エチルやメチル",
+   "subtext": "Ethyl and methyl alcohol: he is joking he can't drink industrial alcohol."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "折り紙付き",
+   "subtext": "Idiom 'certified quality'; not about origami (no Pegasus link)."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ウィスキーの王様",
+   "subtext": "King of whiskies; the bottle is a high-end gift, unnamed."
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Eddie (reported by Jinguji)",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "嫌がるだろう",
+   "subtext": "'You'd hate it': Eddie's guess that she would not want to meet the band."
+  },
+  {
+   "line_id": "0308",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, urgent",
+   "register_shift": null,
+   "idiom_or_pun": "私達の事",
+   "subtext": "'Us' = Aiko and the Lifeboat people; she asks him not to dig further."
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji (mistaken for Mika)",
+   "register_level": "casual panic",
+   "register_shift": null,
+   "idiom_or_pun": "美加ちゃん、違うんだ",
+   "subtext": "Sai thinks Mika caught him raiding the guest snacks; the 'documents' excuse is a transparent lie."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "いかん、いかん",
+   "subtext": "He catches himself doodling on the whiteboard; self-scolding, comic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

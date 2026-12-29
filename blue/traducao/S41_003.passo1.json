@@ -1,0 +1,676 @@
+{
+ "summary": "Jinguji questions Sai, director of the Lifeboat, in his office about Aiko Hibino, whom Mika says has been acting strangely. Sai deflects with jokes, anecdotes and phone-call excuses; he is evasive because Aiko told him not to talk. The player chooses a verb (smoke, ask, tell, praise, soothe, press, give an item or money, look, leave). Each action gets a different reply depending on Sai's composure, from cheerful stonewalling to silent or flustered. The only real turning point is the Press branch at composure 4 (0522-0535): Sai gives in and promises to tell, on condition Aiko never learns he did. The actual information is not in this block.",
+ "tone_profile": "Dry first-person noir with comic undertones; Jinguji short and polite, Sai booming, joking, 'Wahaha', then stammering when cornered. Narration is deadpan; the humor comes from Sai dodging.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "stalemate, wary",
+   "pacing_hint": "Opening menu state; Sai's lines get shorter and more rattled from case 0 to case 4; narration stays dry and short"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0060",
+   "mood": "comic, stubborn",
+   "pacing_hint": "Smoking branch; Sai cheerfully tries to shoo Jinguji out; each cigarette is a standoff; the phone-call exit is a stock gag"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0302",
+   "mood": "evasive, joking, then cornered",
+   "pacing_hint": "Asking and telling branches; Sai deflects with chatter and anecdotes, goes quiet at case 3, stammers at case 4"
+  },
+  {
+   "start_line_id": "0303",
+   "end_line_id": "0451",
+   "mood": "playful, awkward",
+   "pacing_hint": "Praise and soothe branches; Sai laughs it off; Jinguji's deadpan makes the mood too warm for his own good"
+  },
+  {
+   "start_line_id": "0452",
+   "end_line_id": "0549",
+   "mood": "tense, then a breakthrough",
+   "pacing_hint": "Pressure branch; 0523-0535 is the one turning point where Sai finally gives in; keep it brisk and spare"
+  },
+  {
+   "start_line_id": "0550",
+   "end_line_id": "0894",
+   "mood": "awkward, comic",
+   "pacing_hint": "Giving money, a canned coffee or a bottle; Sai reacts differently at each composure level; money boxes are short"
+  },
+  {
+   "start_line_id": "0895",
+   "end_line_id": "0978",
+   "mood": "quiet, observant",
+   "pacing_hint": "Looking at Sai and the room; leaving; short exit lines"
+  }
+ ],
+ "invariants": [
+  "The case of Sai's composure runs 0 (cheerful, deflecting) to 4 (flustered). The same menu action gets different lines per level; keep each level's mood distinct: 0 jokes, 1 forced business smile, 2 troubled, 3 silent, 4 sweating and stammering.",
+  "This block never gives the information Jinguji is after: what is strange about Aiko, what happened two nights ago, who was on duty. Sai only agrees to talk (0528-0535). Do not state or hint at anything more.",
+  "Jinguji has no proof that Aiko lied or that anything happened two nights ago (0123-0126); he is bluffing and fishing.",
+  "Aiko told Sai not to talk about her (0002). Sai asks not to be named as the source (0531), and Jinguji promises.",
+  "Mika told Jinguji that Aiko had seemed off for the last day or two (0259, 0276). Sai complains Mika is a chatterbox. Mika calls Sai 'Director'; Sai calls her Mika.",
+  "Sai calls Jinguji 'Detective' (探偵さん), never by name. Sai calls Aiko by given name only (君 mostly, ちゃん once at 0281). Jinguji says 'Sai' and 'Aiko', 'Aiko Hibino' for the formal full name, and speaks polite English to Sai.",
+  "The office is no-smoking. Lighting a cigarette is Jinguji's way to hold the floor; the cigarette burning and the can or bottle emptying are timers. Pocket ashtray = portable ashtray.",
+  "Money choices are 100 yen, 1,000 yen, 10,000 yen and 100,000 yen; if Jinguji lacks the amount he cannot hand it over. Sai reads small sums as insultingly small and large sums as a possible bribe; he offers a receipt at 0646. Write 'yen' out in full.",
+  "Gifts: canned coffee, Japanese, Canadian, American, Irish and Scotch whisky, in rising price. Sai notices the Irish and Scotch are expensive (0836). Whisky at midday is a joke to Sai, not a problem.",
+  "Several lines are reused by reference (=) across cases; the wording must work in every case where it recurs.",
+  "Sai's stock exits: a phone rings, he asks Jinguji to step out (0047-0058). Jinguji's own lines there are polite offers to leave."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いっやー = a drawn-out 'oh boy'",
+   "subtext": "Polite brush-off: 'come back later' is really 'go away'."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aiko has told Sai not to talk about her. He says it with a grin but it is the real reason he stonewalls."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "まいる = 'I give up / what am I going to do with her'",
+   "subtext": "Sai pretends to complain about Mika's chatter; Mika is the one who told Jinguji things earlier."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai's smile is a mask: eyes not laughing."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タバコ吸う = 'smoke' as a menu verb",
+   "subtext": "Menu: Smoke. The office is no-smoking; lighting up is a pressure tactic, not a habit."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Series line, already supplied: I lit a cigarette."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "携帯灰皿 = portable ashtray",
+   "subtext": "He stubs out the cigarette only because he has to; he gives up ground."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai thanks him as if Jinguji were being considerate, then dismisses him. Polite on the surface, an order underneath."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai's cheerful tone leaves no room to refuse: this is being thrown out politely."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji acts as if he did not hear. This is deliberate defiance, not absent-mindedness."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The cigarette is his timer: as long as it burns, Sai has to stay and talk."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "日比野藍子さん = full name with courtesy",
+   "subtext": "Jinguji uses her full name to Sai, the formal way a detective asks about a third party."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "口が堅い = tight-lipped",
+   "subtext": "He says it as a boast; it is also a refusal."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "嫌われるわけだ = 'no wonder she dislikes you'",
+   "subtext": "Sai knows Aiko dislikes Jinguji; a dig that is half friendly."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "そういう商売 = 'that's the trade'",
+   "subtext": "A dry, self-aware answer."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "因果なもんだ = 'a rotten line of work'",
+   "subtext": "Sai sympathizes; both of them have jobs that make people dislike them."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tells Jinguji to persuade Aiko herself, then laughs at the circularity (本末転倒)."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "おかしい = 'off / not herself'",
+   "subtext": "Jinguji probes whether Sai noticed anything strange about Aiko lately."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "Switches to a trivial anecdote to change the subject",
+   "idiom_or_pun": "なのに藍子君ときたら・・・ = 'and yet Aiko...' (trails off)",
+   "subtext": "Deliberate deflection: a smashed teacup. The trailing line is a complaint he does not finish. Sai uses 'Aiko' with 君."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same dodge with a different anecdote: a document thrown out by mistake."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日の担当者 = whoever was on duty two nights ago",
+   "subtext": "A bluff to throw Sai off balance: the usual crew was not all there that night. Do not say what happened."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji only infers that something happened; he has no proof (see 0123)."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai was not there and Aiko told him nothing: a truthful but evasive answer."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "つまり・・・ = 'so, in other words...' (leads into the menu choice)",
+   "subtext": "The line breaks off before the choice, so it must read as an unfinished sentence."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: accusing Aiko of lying. It is a mistake: he has no evidence."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai catches the bluff and scolds him mildly, as an elder."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing: he will keep quiet about it as a favor."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether Aiko alone was on duty that night. Sai's silence at 0134 is the answer."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "美人には弱い = 'weak for a pretty woman'",
+   "subtext": "He babbles to fill the quiet; this is the 'chatter' mode."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "アメリカンドリームばり = 'American-dream style'",
+   "subtext": "Sai boasts about his own success story; no content, just stalling."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "第一部完結 = 'end of part one'",
+   "subtext": "Joking serial-story phrasing for the boast."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『もォ、所長ったら少しは仕事して下さい！』 = Sai imitating Mika",
+   "subtext": "He does an impression of Mika, who calls him Director (所長)."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "敵増やすだけ = 'you only make enemies'",
+   "subtext": "A warning, half joking."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どこの誰かもわからないじいさん = 'some old guy nobody knows'",
+   "subtext": "Sai complains Mika chatters about him to strangers; this echoes the SO-WHAT old men. Do not name him."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A trap: both choices (agree / disagree) are about Mika, not the case."
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "藍子ちゃん",
+   "subtext": "Here Sai says -chan instead of -kun; just Aiko in English."
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "信頼できる情報元なき情報は信用しない = 'I don't trust information without a reliable source'",
+   "subtext": "Sai demands who said it; Jinguji cannot give Mika's name without risk."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いかん = 'you mustn't' (old-fashioned)",
+   "subtext": null
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flattery of Sai's work with ex-convicts; sincere and a tactic."
+  },
+  {
+   "line_id": "0377",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "もてる = 'popular with women'",
+   "subtext": "A non sequitur compliment meant to unsettle him."
+  },
+  {
+   "line_id": "0400",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "マドンナ = 'the office madonna / star'",
+   "subtext": "Praising Aiko; Sai misreads it as a crush."
+  },
+  {
+   "line_id": "0401",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "惚れたか = 'fallen for her?'",
+   "subtext": "Teasing; misunderstanding that Jinguji lets stand."
+  },
+  {
+   "line_id": "0454",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji tells him he does not have to keep smiling; Sai takes it as a joke and shoos him off."
+  },
+  {
+   "line_id": "0457",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "頭冷やす = 'cool off'",
+   "subtext": "Sai is joking but also pushing him out."
+  },
+  {
+   "line_id": "0523",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Key push: he reads Sai's flustered state as proof Sai suspects Aiko."
+  },
+  {
+   "line_id": "0525",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's claim: Sai suspects Aiko yet is letting it go. Treat as the central accusation; Sai does not deny it."
+  },
+  {
+   "line_id": "0528",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "プロには敵わん = 'I can't beat a pro'",
+   "subtext": "Sai gives in. The actual information comes in another scene; this block only has the promise."
+  },
+  {
+   "line_id": "0531",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Condition: Aiko must never know Sai talked. Jinguji agrees."
+  },
+  {
+   "line_id": "0551",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "持ち物 = inventory menu",
+   "subtext": "Choose how much money to hand over, as a 'donation'."
+  },
+  {
+   "line_id": "0556",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "非営利団体 = non-profit organization",
+   "subtext": "Sai drifts into thanks, then freezes when he sees how little it is."
+  },
+  {
+   "line_id": "0636",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai gratefully takes a real sum."
+  },
+  {
+   "line_id": "0644",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai worries the money is meant to buy information."
+  },
+  {
+   "line_id": "0646",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "領収書を切る = write a receipt",
+   "subtext": "Sai wants it to be a clean donation, so he offers a receipt."
+  },
+  {
+   "line_id": "0652",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "情報料 = information fee",
+   "subtext": "Same worry as 0644, said outright."
+  },
+  {
+   "line_id": "0660",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "買収 = bribery",
+   "subtext": "In the flustered state he calls it bribery."
+  },
+  {
+   "line_id": "0711",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A gift of a canned drink; the bottle cases reuse the same line."
+  },
+  {
+   "line_id": "0716",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He opens the can for Sai; a small pressure tactic: Sai stays at least until it is empty."
+  },
+  {
+   "line_id": "0745",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "豪気 = 'big-hearted, generous'",
+   "subtext": "Surprised by whisky at midday; a hint of irony."
+  },
+  {
+   "line_id": "0805",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "またいい酒を = 'a good one again'",
+   "subtext": "'Again' here is just 'once more such a fine drink'; do not invent an earlier gift."
+  },
+  {
+   "line_id": "0836",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai realizes the bottle is expensive."
+  },
+  {
+   "line_id": "0841",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "またいい酒を",
+   "subtext": "As in 0805."
+  },
+  {
+   "line_id": "0897",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai uses his smile to laugh everything off."
+  },
+  {
+   "line_id": "0909",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: point out Sai's expression. This breaks Sai at caso 3."
+  },
+  {
+   "line_id": "0911",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeats the accusation of 0525 about Aiko."
+  },
+  {
+   "line_id": "0912",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "べきかどうか悩んでいる",
+   "subtext": "Jinguji says Sai is torn about whether to stay silent; the subject he must keep silent on is not named."
+  },
+  {
+   "line_id": "0947",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さすがは非営利団体",
+   "subtext": "Dry joke: the office is bare because the group is non-profit."
+  },
+  {
+   "line_id": "0965",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ラチが明かない = 'getting nowhere'",
+   "subtext": null
+  },
+  {
+   "line_id": "0966",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A flimsy excuse to leave; Sai is glad."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

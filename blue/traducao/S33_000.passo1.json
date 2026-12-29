@@ -1,0 +1,48 @@
+{
+ "summary": "Bonus case frame: Jinguji welcomes the player at Elbowar and offers to tell an old case.",
+ "tone_profile": "Casual, friendly, host-to-guest; contractions.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "Warm, casual, a touch dark at the end",
+   "pacing_hint": "Relaxed"
+  }
+ ],
+ "invariants": [
+  "Jinguji speaks to the player as 'you' in a restaurant called Elbowar (French restaurant).",
+  "It is a hot day; the case happened in muggy weather.",
+  "The opening speech is one long quote across boxes 0000-0007: open quotes in each box, close only at 0007.",
+  "Dummy boxes (ダミー) are test text: 'Dummy'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おっ",
+   "subtext": "Friendly surprise: the player came to see him already."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'muggy' remark refers to the case's weather."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tea-time story, but a bit bloody."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

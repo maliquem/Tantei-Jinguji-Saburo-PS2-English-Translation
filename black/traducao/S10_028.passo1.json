@@ -1,0 +1,133 @@
+{
+ "summary": "Construction site (demolition). Yokoyama hands over the family register extract: three months ago he married a woman he does not know. Jinguji, who suspected this, confirms to himself that Yokoyama is the culprits' target and the case is a serial insurance murder. He reassures Yokoyama, gives instructions (don't act, tell no one, call him at once if Kishi of the staffing agency contacts him or anyone summons him) and a card. A foreman shouts and Yokoyama returns to work. If Yokoyama is absent, Jinguji just notes he has gone.",
+ "tone_profile": "Tense, quiet, sympathetic; Yokoyama is scared and rough-spoken, Jinguji steady and firm. Demolition drill noise as background. Plain, warm, no pity.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "arrival",
+   "pacing_hint": "brief"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0073",
+   "mood": "smoking, menus, items",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0091",
+   "mood": "site description, Yokoyama's face",
+   "pacing_hint": "plain, atmospheric"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0107",
+   "mood": "the register and Yokoyama's shock",
+   "pacing_hint": "slow, short lines"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0124",
+   "mood": "reassurance and instructions",
+   "pacing_hint": "firm, deliberate"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0131",
+   "mood": "Yokoyama returns to work",
+   "pacing_hint": "brief, wistful"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "The register extract shows Yokoyama married about three months ago; he does not know the woman.",
+  "Jinguji did not know for sure, only thought it possible; he now believes Yokoyama was the culprits' next target and it is a serial insurance murder case.",
+  "Instructions: if Kishi of the staffing agency contacts him, call Jinguji at once; do not go if anyone summons him; tell no one; Jinguji's card handed over and put in Yokoyama's wallet.",
+  "Yokoyama calls Jinguji 兄ちゃん (kid); Jinguji uses polite speech at first and switches to firm informal ('I'll solve this') once Yokoyama is shaken; he calls him 横山さん once."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "戸籍 = family register; 'get it' = go to the ward office",
+   "subtext": null
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "やはり = he had expected this"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he truly does not know her"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "admits only a possibility, not certainty"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": "firm",
+   "register_shift": "from polite to firm",
+   "idiom_or_pun": null,
+   "subtext": "calming him, taking charge"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "promise that he will resolve this"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yokoyama",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "人材派遣会社の岸 = Kishi of the staffing agency (SV Staff)",
+   "subtext": null
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Yokoyama",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he needs reassurance, 'can I trust you?'"
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "an unnamed worker (声)",
+   "addressee": "Yokoyama",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "foreman or co-worker, off-screen, no name"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

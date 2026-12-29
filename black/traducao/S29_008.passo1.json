@@ -1,0 +1,69 @@
+{
+ "summary": "Profiles of Karako owner Sanae Yuuki and clerk Naoya Ichikawa.",
+ "tone_profile": "Friendly, a little wry about money for Yuuki; gentle for Ichikawa.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "friendly, wry",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0015",
+   "mood": "gentle, quiet",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0017",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Yuuki: 35, Feb 17, blood A; sharp businesswoman who owns the variety shop Karako; husband and one elementary-school son; met her husband in school and married right after graduation; the couple aim to get the boy into a famous private junior high; worried about cram-school and mock-exam fees, always watching for a profitable deal.",
+  "Ichikawa: 20, Nov 2, blood A; part-timer at Karako since high school, now the longest-serving; trusted by owner Yuuki; works days and attends a night vocational school; quiet days; a high-school girl who visits often keeps him going (she is not named); loves pigs, not real ones but plush toys and illustrations, which he collects."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Yuuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やり手 = a sharp, capable operator; 巷で評判 = known around town",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Yuuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭を抱える = at her wits' end; いい儲け話 = a good money-making opportunity",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "narration; the girl is unnamed (possibly Hazuki, but the text does not say)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "keep her unnamed"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Ichikawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブタ = pigs; keep the 'real ones' versus plush/illustration distinction",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

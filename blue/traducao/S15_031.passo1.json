@@ -1,0 +1,44 @@
+{
+ "summary": "Odd leftover block: the intro says Jinguji arrives at the rehabilitation room, but the targets are a CD shop (CDs, jazz corner, clerk) with dummy text ('It's something.', 'It's a clerk.'). Shared no-smoking and recap boxes; exit choices (Go Out, Back Office, Office).",
+ "tone_profile": "Plain, mostly shared boxes; placeholder lines are flat and meaningless.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0117",
+   "mood": "idle, wry",
+   "pacing_hint": "arrival, no-smoking lines, recaps, menus"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0131",
+   "mood": "flat",
+   "pacing_hint": "unfinished placeholder targets"
+  }
+ ],
+ "invariants": [
+  "Targets 0119-0131 are leftover placeholders ('there are many CDs', 'it's something', 'it's a clerk'): translate them literally, do not invent content.",
+  "Exit choices: Go Out, Back Office (事務所), Office (オフィス).",
+  "Smoking is not allowed here; Jinguji follows 'smoke where you can' as his policy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "リハビリルーム = rehabilitation room",
+   "subtext": "The intro names a rehab room, but the targets and descriptions are a CD shop; keep each as written."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Placeholder text for the target 'clerk' (店員); no real content."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

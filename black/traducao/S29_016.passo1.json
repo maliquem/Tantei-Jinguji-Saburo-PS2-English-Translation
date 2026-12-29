@@ -1,0 +1,78 @@
+{
+ "summary": "Profiles of the homeless men Akihiro Maeda and Chou (Takahiro Nagaoka).",
+ "tone_profile": "Plain and warm; no pity in the wording, a touch of humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "plain, warm, no pity",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0023",
+   "mood": "plain, warm, comic",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0025",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Maeda: 39, May 7, blood AB; occupation none; until four years ago an associate professor of law at a famous private university; married a powerful professor's daughter; framed in a faculty feud for a crime he never committed and lost his standing; his wife served him divorce papers; he left the world to live homeless and uses his knowledge for his friends; loved as their leader yet nicknamed 'Mae the worrywart'; a reliable informant for Jinguji.",
+  "Nagaoka: 61, Oct 30, blood A; his construction company folded 15 years ago; jobs never lasted; wife left over his drinking and took the two children to her family home in Gunma; homeless in a Shinjuku underpass; gentle but a weepy drunk; goes by Chou and has not used his real name in years; collects badges and keychains, over 100, lately the 'Mad Dog' series of crazy-looking dogs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "教授の資格を剥奪 = stripped of the qualification to be a professor; his academic career ended",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "his friends call him Mae, the worrier",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「心配性の前ちゃん」 = 'Mae the worrywart'; Mae is the locked short form",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "情報屋 = informant",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Nagaoka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あだ名は長さん = his nickname is Chou (locked)",
+   "subtext": null
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Nagaoka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい感じでイカレた犬 = nicely crazy dogs, a joke",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

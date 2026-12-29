@@ -1,0 +1,166 @@
+{
+ "summary": "Feb 1 morning in the office. Branches: Youko greets him (she tidied up the glasses after Kuma's visit and drinking session last night, and wishes she had been there); Jinguji smokes, tells her he slept in the study, then gives her Hazuki's schedule book and asks her to quietly sound out Hazuki's high-school classmates without revealing the runaway (Ninomiya's condition: the school must not learn of it, she could be suspended). He himself will work the Higashi-Shinjuku shops. Also look targets, a few reflections on Youko, and the choice menu (Go Out, Study, Reception Room).",
+ "tone_profile": "Warm, light office banter between Jinguji (casual, a little sheepish) and Youko (always polite, gentle, calls him Boss). Narration is dry and understated; his feelings for Youko are only hinted.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "sheepish, warm",
+   "pacing_hint": "short exchanges; alternative openings when Youko is or is not there"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0039",
+   "mood": "relaxed, wry",
+   "pacing_hint": "smoking asides; Youko's concern for his health runs a few boxes"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0086",
+   "mood": "neutral, functional",
+   "pacing_hint": "item texts, menus, save prompt"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0105",
+   "mood": "idle, quietly fond",
+   "pacing_hint": "two to three short boxes per target"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0137",
+   "mood": "businesslike, cooperative",
+   "pacing_hint": "briefing of Youko in medium-length turns; Youko leaves at the end"
+  }
+ ],
+ "invariants": [
+  "Kuma came to the office yesterday and there was a drinking session (0003, 0004, 0088); Youko was not there and tidied the glasses.",
+  "Jinguji slept in the study because going upstairs was too much trouble (0024).",
+  "Task for Youko: quietly sound out the girls in Hazuki's schedule book, all high-school classmates (0109, 0110, 0111), without letting anyone learn she ran away from home.",
+  "The condition comes from Director Ninomiya: if the school finds out, Hazuki could be suspended (0113, 0114).",
+  "Jinguji says Hazuki is going from friend to friend's house but doubts a truant would stay with schoolmates (0116, 0117).",
+  "Jinguji works the shops in Higashi-Shinjuku; Youko will join if she has time (0128, 0131). Youko takes the schedule book (0121, 0122, 0124).",
+  "The office window looks over Kabukicho (0097); the agency is on the sixth floor (0087).",
+  "Youko is addressed as Youko by Jinguji (君 is only a friendly suffix); she calls him Boss (先生)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Caught off guard: he did not expect her in yet."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kuma",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is half-confessing that there was a party and a mess."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "だと思いました: 'I thought as much'",
+   "subtext": "Gently shows she saw it coming; no scolding."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wishes she had been at the party."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kuma",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "何だかんだ: 'for all his fussing'",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 = Boss. She guesses he slept in the study."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そんな繊細な体じゃない: 'I'm not that delicate'",
+   "subtext": null
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nothing has changed from before' puzzles him; do not explain what 'before' was."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji (about Youko's smile)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her smile once meant only peace to him and now means more. Keep it as vague as the Japanese."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "アドレス: addresses (where the friends live / contact details)",
+   "subtext": null
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, businesslike",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Never let them guess' is the key instruction."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You, of all people, can get close without raising their guard': trusts her manner with teenage girls."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Right away, I'll go now.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,316 @@
+{
+ "summary": "First scene with Hazuki at the agency. Youko comes back from an errand, Hazuki mistakes her for Jinguji's wife, they settle into the reception room, and Jinguji questions Hazuki about why she ran away: she followed Vice Director Abe at night, saw him take something out of a box in a dark room, and fled when he shouted. Around that sit stock smoking lines, item and menu texts, and idle remarks about the room.",
+ "tone_profile": "Light, teasing banter at first (Hazuki cheeky, Jinguji dry, Youko warm), turning quiet and careful when Hazuki confides. Jinguji stays patient and wry. Menu and item texts neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "comic, lively",
+   "pacing_hint": "fast back-and-forth; Hazuki's misunderstanding, then tea order"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0069",
+   "mood": "wry, functional",
+   "pacing_hint": "one short box each; Hazuki complains about smoke and phone, item texts neutral"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0154",
+   "mood": "hesitant, then confiding",
+   "pacing_hint": "Jinguji probes slowly; Hazuki's account is long, breathless, with pauses"
+  },
+  {
+   "start_line_id": "0155",
+   "end_line_id": "0180",
+   "mood": "idle, light",
+   "pacing_hint": "short narration per target; Hazuki teases again"
+  }
+ ],
+ "invariants": [
+  "Hazuki ran away from home; she tells Jinguji only after he promises not to tell anyone, police included (0075-0079).",
+  "The night she sneaked in: 'three days ago' here (0091). She has a face pass, so entering was easy. She followed Abe, vice director and surgeon, on his night-duty day.",
+  "Nana (nurse Nanami Sugihara) told her two things: Abe acts furtive on his night-duty days, and he scolded Nana harshly in his room on a night shift for just coming to call him (0102-0105).",
+  "Abe picked the night-duty days himself, avoids holiday work and being called outside hours, and is disliked by nurses and doctors (0116-0123).",
+  "Hazuki told her father to look into Abe; he refused: 'you must not suspect people lightly' (0125-0126). That is why she investigated alone.",
+  "About 11 p.m. Abe entered a room; with the lights off he took something out of a cardboard box. Hazuki remembered Nana said Abe did a lung removal operation that day, and feared organ trafficking (0134-0141).",
+  "She made a noise, Abe shouted 'Who's there?!', she ran. She does not know whether he recognized her (0142-0144).",
+  "Hazuki's father Ninomiya is described as a man who has now changed in her eyes ('I never thought Dad was that kind of person', 0083); she does not yet say what exactly he did.",
+  "Youko is introduced as Jinguji's assistant only; there is no wife and no child (0005-0008).",
+  "Jinguji kept the photo from Dr. Ninomiya; Hazuki already has Jinguji's business card from earlier (0059).",
+  "Hazuki says the nurse story is from Nana; Nana is not present in this scene."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko, just back from an errand",
+   "addressee": "Jinguji",
+   "register_level": "polite assistant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She had not expected him back yet; she was out shopping on the way (0002), trailing off when she notices Hazuki."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Hazuki, pointing at Youko",
+   "addressee": "Jinguji",
+   "register_level": "casual, teen",
+   "register_shift": null,
+   "idiom_or_pun": "妻子持ち = has a wife and child(ren)",
+   "subtext": "Hazuki jumps to the conclusion that Youko is his wife. She calls him 神宮寺さん (Mr./plain Jinguji; she is polite-cheeky at first)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "'Where is the kid?' answers 妻子 (wife and child)",
+   "subtext": "He denies both halves of the claim: no wife, and obviously no child."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Disappointed it was not juicy gossip; 'I was surprised for nothing'."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Hazuki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko greeted her by name (葉月ちゃん) though no one had introduced them. Hazuki is startled."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "名探偵 = great detective",
+   "subtext": "Joke: Youko is a better detective than he is. The real reason is that she had been briefed about Hazuki."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Hazuki",
+   "addressee": "Youko (answering Jinguji's request for tea)",
+   "register_level": "cheeky, entitled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Earl Grey or Darjeeling with warm milk is a picky order in a modest office; Jinguji's silence (0018) is exasperation."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Youko",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Modest about the cheap tea leaves, but promises to do her best; kind to the guest."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Hazuki",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "誰かさん = a certain someone",
+   "subtext": "'A certain someone' is Jinguji, not named. Deliberate dig, said in front of him."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji (as smoker)",
+   "addressee": "Hazuki",
+   "register_level": "firm but guilty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hazuki's argument is about her own future health; he gives in with わかったよ (All right...)."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's your business if you get lung cancer, but don't drag me along.'"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has just read him: 'Is your personality pretty bad?' Said after he agrees secondhand smoke is worse."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "gruff, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says the phone is rude. His comeback: there were no cell phones when he was a student; she reacts that it shows his age."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "筋 = the proper thing",
+   "subtext": "He kept the photo from her father (二宮先生); 'it is only right to give it back to the person who left it', mock logic for keeping it."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "direct",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts with 君 (you), a gentle adult-to-girl address."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her fear is not of police trouble itself (0080) but that her father is involved; she asks for secrecy first."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He promises plainly; the promise matters for later scenes."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "張る = tail / stake out",
+   "subtext": "She means follow him and watch, like a detective."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo in the original: 副院長で、。 (stray punctuation). Read as: He is the vice director, a surgeon, and a nasty, unpleasant man."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Abe (the one doing the scolding)",
+   "addressee": "Nana",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夜勤 (nurse night shift) vs 宿直 (doctor's night duty)",
+   "subtext": "Nana was on night shift (夜勤) and went to Abe's office on his night duty (宿直). Keep the two terms distinct."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She anticipates his doubt that Nana is lying out of spite; defends Nana as a good girl (0109)."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks whether furtive behavior alone was enough to make her tail the vice director."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Abe (quoted by Hazuki)",
+   "addressee": "staff, as reported",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nested quote of Abe's public line about working like any other doctor; Hazuki adds that he does not match the words (0118)."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Hazuki",
+   "addressee": "her father",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her quoted line to Dad and his reply are both inside 『 』 (nested quotes inside her speech)."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That day' only (not 'noon'); S02_011 says noon (お昼). Nana is the source. Do not add the time here."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A TV story about doctors who took organs without consent. She means unauthorized organ removal."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Abe (shouting from out of view)",
+   "addressee": "the unseen intruder",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not see who it is. Hazuki fears her identity is known (0144)."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji (silent)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker plate is blank but the box has quotes: a silent reaction to being teased, same as his earlier ellipsis."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cheerful on the surface; he sees moments of anxiety."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Noisy because of Hazuki; contrast with the usual calm office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,63 @@
+{
+ "summary": "Outside the Japanese-language school where Chau studies, at night after the rain. Jinguji buys cigarettes, usual recap and plan boxes with hints of impatience, move menu, save prompt. Descriptions: the impressive building, the plate with ads, the entrance with mostly Asian students and many nationalities.",
+ "tone_profile": "Dry, observant narration. Quiet curiosity about the students; less tense than S12_035.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "calm",
+   "pacing_hint": "arrives in front of the school"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "light",
+   "pacing_hint": "buying cigarettes (or not enough money)"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0111",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes; 'Well… Now what…'"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0168",
+   "mood": "neutral",
+   "pacing_hint": "move menu, save prompt"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0188",
+   "mood": "observant",
+   "pacing_hint": "descriptions: area, building, plate, entrance full of different nationalities"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "The school is in the West Exit area; Chau attends it (周が通う日本語学校).",
+  "Foreign students are mostly Asian and come to work in Japan (0185); 外人 here = foreigners, plain tone.",
+  "Settled phrases for cigarettes, vending machines and the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "外人 = foreigners",
+   "subtext": "not even Kabukicho shows so many different nationalities"
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wonders what language they speak among themselves"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

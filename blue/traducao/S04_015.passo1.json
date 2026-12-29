@@ -1,0 +1,248 @@
+{
+ "summary": "Free-roam hub at Sakura Street (the game cafe King), the first of Gamou's haunts. Two states share the block: (a) tailing Gamou before the murder (caso 'fim > caso 0', echo lines about the stray dog, the Django matchbook, the old jazzmen's job, Gamou's open door) and (b) Jinguji on the run after waking next to Gamou's body (cigarette-less panic, 'who framed me', neon reflections, cop patrols). Also menu text (memo item, 'where to go' choices, save prompt) and examine-the-surroundings boxes. Narrator Jinguji, first person, past tense.",
+ "tone_profile": "Dry noir self-talk, short sentences. State (a): routine, bored, professional. State (b): tense, tired, self-mocking, rain and neon imagery. Smoking beats are a running gag, several boxes already translated.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "weary, practical",
+   "pacing_hint": "short; cigarette-buying micro-scene (no money / bought a pack / no time)"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0076",
+   "mood": "tense, reflective",
+   "pacing_hint": "short two-line thoughts; each case is a stand-alone mood beat, tailing state then fugitive state"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0160",
+   "mood": "bleak, atmospheric",
+   "pacing_hint": "neon/night descriptions, then the fugitive's loop of 'nowhere to hide'; smoking refusals mostly pre-translated"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0188",
+   "mood": "neutral",
+   "pacing_hint": "menu: item text, destination choices with one-line answers, save prompt"
+  },
+  {
+   "start_line_id": "0189",
+   "end_line_id": "0235",
+   "mood": "wary, lonely",
+   "pacing_hint": "examine targets (surroundings, game cafe, signs, passers-by); two or three short boxes each"
+  }
+ ],
+ "invariants": [
+  "Two states share boxes: before the murder Jinguji tails Gamou as a job; after it he is a fugitive. Do not let tailing lines sound hunted, or fugitive lines sound routine.",
+  "Gamou is dead from the fugitive state on (0207: 'Gamou, a regular here, was no longer in this world'); in the tailing state he is alive and Jinguji follows him.",
+  "Jinguji still feels the weight and cold of the pistol in his right hand (0231). He was knocked out and woke beside the body; do not say who did it.",
+  "Cigarettes: the pack is empty at 0002/0005/0007; buying a Marlboro (red pack, from a vending machine) is the fix. 0013 'can't afford' = no time to stop, not necessarily no money.",
+  "野良犬 (stray dog) = Gamou, always a metaphor: he barks to look tough and seems to be looking for an owner (飼い主).",
+  "Gamou's haunts come from the memo Imaizumi gave Jinguji; the memo lists shops in Kabukicho. The matchbook is Jazz Club Django (Shinjuku Gyoen).",
+  "The old jazzmen (SO-WHAT) ask for a song search; Eddie is the indispensable member, his only kin is a grandchild nobody can find (0036-0041). 'I want to see a miracle' = Eddie waking.",
+  "Choice labels and answers keep one English per place across the group: 他の場所へ, 東天荘, ピンクエンジェルズ, コマ劇場前, 歌舞伎町, やめる (= Cancel).",
+  "Map and menu labels must match the decisions list (e.g. Koma Theatre as a one-line label); in narration the full natural phrase ('in front of the Koma Theatre') is fine."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narrator), after the crime",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He ran from the crime scene into the crowd; 'blended into the crowd' (人混みに紛れて). The fugitive state starts here."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has no money on him, not even enough for cigarettes; 'Great' (まいったな) is dry frustration."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "余裕はない",
+   "subtext": "No time/slack to stop for a pack while being hunted."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Gamou (the 'stray dog')",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "野良犬 ... キャンキャンと吠える",
+   "subtext": "Gamou barking out of bluff; his 'owner' is the organization he answers to, he looks lost without one."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji about Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "几帳面と言うか単純と言うか",
+   "subtext": "Gamou is either methodical or simple-minded: his fixed routine makes tailing easy."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "奇跡を見てみたい",
+   "subtext": "He wants to see Eddie wake up; a quiet wish, no melodrama."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Gamou came home straight; 'that man' = the one who was with Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou and the man seem to have only made contact, not stayed together."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Gamou (his door)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Door left open; 'drunk and forgot to close it?' then an ominous 'or...'. Do not reveal the body."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "紫煙",
+   "subtext": "紫煙 = cigarette smoke (literary), not purple smoke."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ハメた",
+   "subtext": "ハメる = frame; he cannot ask the Meiji-gumi for help because they are tied to the case. Until he knows who framed him he avoids people he knows."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "the neon and noise",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "二重奏が...全否定するように",
+   "subtext": "Light and sound are so loud they seem to deny that it is night; imagery, keep it figurative."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あっち側の人間",
+   "subtext": "He now belongs to 'the other side' of the street scene: the hunted, outside normal life."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "fugitives in general",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "緊張の二文字",
+   "subtext": "'The two characters for tension' is a set phrase: tension never leaves a fugitive. Do not translate 'two characters'."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Imaizumi gave the memo",
+   "addressee": null,
+   "register_level": "item description",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Memo of Gamou's haunts; boxes 0161-0162 already translated."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reason not to call: he is being hunted and does not want to drag anyone in; short and flat."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice answers: 'I headed for the street where Toutensou is' (a mahjong parlor), etc. Each is Jinguji walking there."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "何十年も昔",
+   "subtext": "Hyperbole: it feels like decades ago, though it was only minutes. Keep the exaggeration."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "もうこの世にいない",
+   "subtext": "Gamou is no longer alive: Jinguji acknowledges it. Plain, no drama."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Once the body is identified the police will check Gamou's regular places, so Jinguji should leave first."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "Not 'for now': he means 'somewhere I can settle down, first of all'."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji's right hand",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He held the pistol at the scene (it was in his hand when he woke); he still feels its weight and cold."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold rain pulls him back to reality: 'What I should do is run.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

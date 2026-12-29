@@ -1,0 +1,622 @@
+{
+ "summary": "Coffee shop near Shinjuku South Exit at lunchtime. Jinguji meets Yukio Hiiragi, Takehiko's former colleague at Urakawa Trading, who thinks he is being blackmailed. Jinguji reveals Takehiko is dead, learns Hiiragi shifted the project blame onto Takehiko, who covered for him and quit, and that Takehiko in his nightmares said only Hiiragi's name and 'Don't worry about it'. Hiiragi breaks down and is told to visit the grave. Also item/menu texts, surroundings, smoking asides and a graffiti password KTGW on the table.",
+ "tone_profile": "Tense, then quietly sad. Hiiragi: polite, corporate, flustered, defensive, then broken and sincere. Jinguji: polite with a stranger, calm, patient, a little steely, then gentle. No melodrama in the wording; let the silences carry it.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "awkward, formal first meeting",
+   "pacing_hint": "short polite exchanges"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0037",
+   "mood": "functional",
+   "pacing_hint": "smoking asides and item texts, one line each"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0116",
+   "mood": "guarded, probing",
+   "pacing_hint": "question menus; Hiiragi evasive, suspicious of blackmail, tension rises"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0139",
+   "mood": "functional, observational",
+   "pacing_hint": "save prompt, surroundings, Hiiragi's state in narration"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0170",
+   "mood": "wary, then stunned",
+   "pacing_hint": "Jinguji reveals Takehiko is dead; Hiiragi lashes out"
+  },
+  {
+   "start_line_id": "0171",
+   "end_line_id": "0193",
+   "mood": "revelation",
+   "pacing_hint": "slow, heavy; Jinguji lets Hiiragi realize Takehiko never blamed him"
+  },
+  {
+   "start_line_id": "0194",
+   "end_line_id": "0237",
+   "mood": "confession, grief",
+   "pacing_hint": "Hiiragi's long halting confession, one thought per box; Jinguji mostly silent; gentle close"
+  },
+  {
+   "start_line_id": "0238",
+   "end_line_id": "0243",
+   "mood": "observational",
+   "pacing_hint": "table remarks, graffiti"
+  }
+ ],
+ "invariants": [
+  "Hiiragi (Yukio, 45) was Takehiko's colleague who joined the company in the same year (同期) and was his friend since joining; both led the failed project.",
+  "Hiiragi did not know Takehiko was dead until 0062/0063; he first suspects Jinguji of blackmail (0074) and does not know why Jinguji approached him (0072).",
+  "Jinguji is a detective hired by Takehiko's mother to investigate Takehiko's life since he left the company; Takehiko was missing for two years (0083-0088).",
+  "Takehiko was found collapsed in a park, already dead; official cause is respiratory failure, 'something like heart failure' (0064-0066): keep exactly this vague.",
+  "Takehiko worked at an auto repair shop and married during his disappearance (0056); Hiiragi hears this as proof he was somewhat happy (0059).",
+  "Takehiko was forced to resign after the project failed (0046); Hiiragi admits the failure was really his and he steered the blame onto Takehiko (0195-0196).",
+  "Takehiko had covered for Hiiragi, saying he too was responsible; Hiiragi used that in his report, then begged on his knees citing his wife and two children (0198-0205); Takehiko handed in his resignation the next day (0208).",
+  "In nightmares Takehiko said only Hiiragi's name and 'Don't worry about it' (0171, 0179-0183); he never complained about Hiiragi to anyone else (0169, 0171).",
+  "Takehiko vanished because he could not forgive himself for resenting Hiiragi: 'It's my fault for not being able to forgive him' (0217-0222).",
+  "Jinguji promises not to harm Hiiragi or tell anyone what he says (0079-0081); he tells Hiiragi to visit Takehiko's grave (0235).",
+  "The graffiti on the table reads KTGW (copy letter by letter in ASCII, keep the {c2}{c0} marks; never explain it).",
+  "Do not name the cause of Takehiko's death or hint at murder; do not name anyone behind the scheme.",
+  "Stock phrases stay identical wherever they recur (empty pack, I lit a cigarette, Not right now, Save your investigation up to here?).",
+  "Button words (Look / Don't Look, Yes / No, Cancel, Go Out, Go In, Go Elsewhere) are locked glossary terms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Hiiragi (label is just 男, 'man', until Jinguji confirms him)",
+   "addressee": "Jinguji",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "nervous: he expected someone else or something unpleasant"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite, stranger register (私)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thanks him for coming at lunchtime although he is busy"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cannot step out to buy cigarettes mid-meeting; will go without for now"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Hiiragi's irritation, observed by Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "文句こそ言わないものの = although he doesn't actually complain",
+   "subtext": "Hiiragi dislikes the smoke but is too uneasy to say so"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "smoking would only earn a sour look"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he must not reveal he is a detective yet"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "formal business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offers the card at this point in the route"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he already got a card; mild puzzlement"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "polite, startled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "flustered at seeing Takehiko's photo: 'W-what is this?'"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Hiiragi",
+   "addressee": "himself",
+   "register_level": "gasp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the shock of the photo; he cuts himself off"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "同期 = joined the company in the same year",
+   "subtext": "らしい = he has this from others; checking, not accusing"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "anxious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "what did Takehiko say about the company after he left? He fears being blamed"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "辞める事を強要された = he was pressed into quitting; do not soften"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "clipped, defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "downplays: they only entered the company at the same time, nothing more"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "changes the subject; he knew Takehiko had vanished"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "trailing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'And he…?' leading Jinguji to say where Takehiko was"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "puzzled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if Takehiko is alive, why not just ask him about his disappearance directly?"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "formal, gentle (お亡くなりになりました)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a hard fact delivered carefully"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "answers 'an accident or something?' with 'No': respiratory failure, 'like heart failure'; stay vague"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "formal, sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "demands answers before he gives any"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "angry, panicked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he assumes blackmail: 'Even if you threaten me I won't pay'"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "calm, steely",
+   "register_shift": null,
+   "idiom_or_pun": "あなたが困るんじゃありませんか = 'wouldn't that be a problem for you?'",
+   "subtext": "a counter-bluff: it would be Hiiragi in trouble; the company would hear of it"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hiiragi has something to hide (相当やましい事); do not say what"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite, factual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reveals he was hired by Takehiko's mother"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "two years of silence since Takehiko left the company"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "らしい = hearsay; Takehiko and Hiiragi were the two project leads"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite, probing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "why only Takehiko? question aimed at Hiiragi's guilt"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": "少なくとも、上はそう判断しました = 'at least that was management's judgment'",
+   "subtext": "distances himself: he does not say he agrees"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite, apologetic opening",
+   "register_shift": null,
+   "idiom_or_pun": "失礼ですが = 'forgive me, but'",
+   "subtext": "probing for friction between the two"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takehiko often said Hiiragi's name; Jinguji lets him wonder why"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "just listening one-sidedly will not move things forward; he needs to press"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "引きずり出したも同然 = practically dragged him out",
+   "subtext": "he forced this meeting; guilt and understanding"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji (observing Hiiragi)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "after the confession: aged all at once; at heart not a bad man"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks permission to ask questions first"
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "angry, defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "why dig this up now? he is cornered"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "bitter",
+   "register_shift": null,
+   "idiom_or_pun": "恨み言 = grudge-words, complaints against him",
+   "subtext": "'So what if he said bad things about me, he's dead'"
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "angry, panicked",
+   "register_shift": null,
+   "idiom_or_pun": "つるし上げる = publicly grill; あいつの母親 = rude 'his mother'",
+   "subtext": "he lashes out at Takehiko's mother; do not make him polite here"
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "firm, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaks for Takehiko's mother: she was proud of her only son"
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "calm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he said Hiiragi's name only when having nightmares"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "probing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rhetorical: what kind of dream makes a man say that?"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "bitter self-reproach",
+   "register_shift": null,
+   "idiom_or_pun": "しゃあしゃあと = shamelessly",
+   "subtext": "he thinks Takehiko must have hated him"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "calm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gently denies it"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Takehiko (quoted by Jinguji)",
+   "addressee": "Hiiragi",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": "気にするな = 'Don't worry about it'",
+   "subtext": "the phrase Takehiko mumbled in his sleep; the emotional key"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takehiko had wanted to tell him that all along since vanishing"
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "絡んでいらっしゃる = you are involved",
+   "subtext": "confronts Hiiragi: he is tied to why Takehiko vanished"
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "formal, resigned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "decides to confess; keep him formal and halting, no fancy language"
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "remorseful",
+   "register_shift": null,
+   "idiom_or_pun": "親友 = best friend since joining",
+   "subtext": "the betrayal stings because they were close friends"
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "remorseful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takehiko, though not responsible, claimed some responsibility to shield Hiiragi"
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Hiiragi (quoting his own plea)",
+   "addressee": "Takehiko",
+   "register_level": "desperate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "quoted inside 『』: 'I have a wife and two kids. I can't lose my job. So please.'"
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "ashamed",
+   "register_shift": null,
+   "idiom_or_pun": "お人好し = a soft touch, too kind",
+   "subtext": "he calculated that kind Takehiko would forgive him"
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "ashamed",
+   "register_shift": null,
+   "idiom_or_pun": "強要されていた辞表 = the resignation letter he was being pressured to give",
+   "subtext": "Takehiko said nothing and quit the next day"
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "broken, trailing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even so, he…' unfinished: Takehiko forgave him anyway"
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "puzzled, wounded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "why would Takehiko vanish when he did nothing wrong?"
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takehiko could not forgive himself for resenting Hiiragi"
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Takehiko (quoted by Jinguji)",
+   "addressee": null,
+   "register_level": "mumbled in sleep",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『あいつを許せない自分が悪い』: 'It's my own fault for being unable to forgive him'; あいつ = Hiiragi"
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "gentle, pointed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "you know his nature better than I do"
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wishes Takehiko had simply hated him"
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "that was not the kind of man Takehiko was"
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Takehiko (in his head)",
+   "register_level": "raw, informal self-address",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wanted to apologize all along"
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "kind",
+   "register_shift": null,
+   "idiom_or_pun": "お墓参り = visit the grave",
+   "subtext": "closes the scene gently"
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "the graffiti, read by Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "KTGW with {c2}{c0}: a code for the bonus menu; copy as KTGW, no explanation"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

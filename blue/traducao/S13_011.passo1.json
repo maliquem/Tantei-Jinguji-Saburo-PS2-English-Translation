@@ -1,0 +1,40 @@
+{
+ "summary": "The lottery booth at the south exit, June 20. He peeks in at a bored young saleswoman. Mostly ready boxes (fillers, Kisae's gal talk). Visible bits: asking about the five (she does not know such a 'weird name'), whether anything unusual has happened (sales are down even on non-rainy days, she is 'totally devoted to selling tickets' and does not look around), and his thought that he will not win a million again but greed is scary.",
+ "tone_profile": "Kisae: early-2000s gal slang, lazy, bubbly. Jinguji: patient, amused.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wry",
+   "pacing_hint": "peeking in"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0266",
+   "mood": "light",
+   "pacing_hint": "banter, buying, flyers (mostly ready)"
+  },
+  {
+   "start_line_id": "0267",
+   "end_line_id": "0285",
+   "mood": "light, wry",
+   "pacing_hint": "questions, her answers, his luck-test thought"
+  }
+ ],
+ "invariants": [
+  "Kisae Oota (the clerk) speaks gal slang; she calls him 'mister'; 'ケンメー' is 懸命 said lazily ('devoted').",
+  "0267: she does not know a person with 'a weird name' (the name asked about is not in the visible text)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0272",
+   "resolved_subject": "Kisae Oota",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ケンメー = 懸命 pronounced lazily (hard-working, devoted)",
+   "subtext": "Self-parody: she is devoted to selling tickets and ignores the rest; keep it breezy."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

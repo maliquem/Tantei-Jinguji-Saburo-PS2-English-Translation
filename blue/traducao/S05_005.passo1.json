@@ -1,0 +1,114 @@
+{
+ "summary": "Same night. Jinguji enters the cold, dark office; the stray cat (his 'buddy') greets him. Block is mostly shared 'cigarette' reaction lines whose cases are story stages (waiting with Kuki's cigar smoke, Kuma's explanation, the video of Gamou's murder, Revelation 6:8 / The Pale Horse, exhaustion), plus item/target descriptions of the office. Ends with a knock or caller at the door at a bad hour (0109-0110).",
+ "tone_profile": "Jinguji alone: weary, dry, self-mocking, a flicker of warmth for the cat. Short past-tense narration; present tense for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "cold, then softened",
+   "pacing_hint": "slow; the cat is the one exception"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0073",
+   "mood": "tired, tense, bitter",
+   "pacing_hint": "short reactions about smoking; many stage variants of one idea"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0103",
+   "mood": "lonely, homesick, dry humor",
+   "pacing_hint": "target descriptions: room, table, window, phone, cat"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0110",
+   "mood": "warm, then interrupted",
+   "pacing_hint": "talk to cat; the cat hisses and a visitor spoils the toast"
+  }
+ ],
+ "invariants": [
+  "Setting: Jinguji's office, night, rainy season; the room is cold; the cat has been alone all day (thin, a little wet). The cat has no name: 'buddy' (相棒).",
+  "The cigarette lines in 'caso 1' are shared with S05_006 and S05_007 and describe stages of the evening (interrogation with Kuki, Kuma's explanation, the video, Pale Horse). Keep each line self-contained and consistent wherever it is reused; = copies must read the same everywhere.",
+  "'この男' + cigar (0010, 0012) refers to Kuki (Superintendent) in the interrogation stage; in S05_006 the same lines are reused for the night visitor, so keep 'this man' without a name.",
+  "The video (0031-0032): a video of Gamou's murder sent to the police; Jinguji asks what the Pale Horse gain from it. Revelation chapter 6 verse 8 = the pale horse (0039-0040). Do not add anything beyond that.",
+  "0095: Imaizumi's job came in and trivial jobs dried up: Jinguji calls it an odd coincidence/fate. 0096: ninety percent of his trouble arrives through the phone (existing translation reads: ninety percent of my troubles came in through this thing).",
+  "0106: 'tonight I toast with you' (the cat): the toast Jinguji mentions is a beer/drink for the two of them; 0060 he wants one glass of beer and sleep.",
+  "Items: memo from Imaizumi listing Gamou's places; Django matchbook (Gamou dropped it); SO-WHAT card; memo from Tsutsumi with Sawaguchi's address near the Defense Agency in Ichigaya (already translated)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "cat",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "相棒 = buddy/partner",
+   "subtext": "'You're the only exception': everything else in his life is cold tonight."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kuki (shared stage) / the man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I figured this man would treat me as the culprit from the start; reaction as predicted': Jinguji's cynicism about Kuki."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逆なでる = rub the wrong way",
+   "subtext": "Impulse to light up to provoke Kuki; he drops it (0018)."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That panic of Kuki's': something shook him (the whispered news in S05_007); Jinguji does not know what."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Last one of the day': literal, a decision, not a farewell."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "因縁めいている = fated, as if it had a curse",
+   "subtext": "Wry; the job coincided with the dry spell."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Let it stay quiet like this. Forever.' Dark humor, short last word."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勘弁してくれ = give me a break",
+   "subtext": "Someone is at the door (cat hissed at 0108); he goes reluctantly to the entrance (0110)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,65 @@
+{
+ "summary": "Day, the square in front of the Koma Theatre in Kabukicho, full of young people sitting on the ground. Cigarette-purchase branches, thoughts, items; map menu (King, Kabukicho, Chau's apartment); targets: surroundings (youth hangout; Jinguji finds a keychain on the ground), buildings (the area was planned for a Kabuki theater, hence the name), signs (Koma's big billboard, a movie he fancies), passersby (enka fans, kids).",
+ "tone_profile": "Easy, a little wistful; dry self-mockery about childhood memories of billboards.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "flat",
+   "pacing_hint": "arrival; cigarette purchase branches"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0099",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0124",
+   "mood": "neutral",
+   "pacing_hint": "items, menu, save prompt"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0150",
+   "mood": "relaxed, wistful",
+   "pacing_hint": "targets: surroundings (keychain found), buildings, signs, passersby"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The keychain he finds (0129-0131 ready) is the fluffy keychain he later shows Miyoshi.",
+  "Kabukicho's name comes from a plan to open a Kabuki theater here (0136); today's look is far from it (0137).",
+  "Map labels: キング 'King', 歌舞伎町 'Kabukicho' (ready); 周耀明宅 as in S13_047."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0136",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「歌舞伎座を開く予定」 = a plan to open a Kabuki theater (Kabuki-za)",
+   "subtext": "the town's name comes from it (という = it is said)"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「こうまじまじ見てみると」 ends 0141 mid-sentence and continues in 0142 (それほど大きくはなかったのかと…)",
+   "subtext": "write 0141 and 0142 as one sentence across two boxes: the billboards he saw as a kid looked huge; looking now, they were not that big"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「演歌歌手」 = enka singers; 「長蛇の列」 = a long queue",
+   "subtext": "the plaza is not only for youths: middle-aged women queue for enka shows"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

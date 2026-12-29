@@ -1,0 +1,180 @@
+{
+ "summary": "Daytime, outside the Lifeboat, June 19. Mika spots Jinguji. He shows her items (cards, Eddie's scat and performance recordings, brochure, bag, ring) for light banter and to test whether she knows Eddie's song. He asks to question her before lunch; she agrees (answer only what she wants). Ask menu: About Aiko (Aiko has been odd since yesterday morning, a few hours after the death; Sai keeps night logs), About Chau and the Others (they have not come back for counseling; only Aiko and Sai know their schedule), About Sai (a 'tanuki' who must be handled with patience, a drink, and a cornered strike).",
+ "tone_profile": "Mika: bright, teasing, casual ('Detective'); drops her guard when worried about Aiko. Jinguji: easy and wry with Mika, careful when asking. Narration: dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "light",
+   "pacing_hint": "arrival; Mika greets him"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0102",
+   "mood": "flat",
+   "pacing_hint": "cigarette and musing fillers"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0191",
+   "mood": "teasing",
+   "pacing_hint": "item banter, one item per mini-exchange; the song test (0148-0164) is quietly serious"
+  },
+  {
+   "start_line_id": "0192",
+   "end_line_id": "0242",
+   "mood": "flat",
+   "pacing_hint": "menus and target descriptions"
+  },
+  {
+   "start_line_id": "0243",
+   "end_line_id": "0254",
+   "mood": "negotiating",
+   "pacing_hint": "lunch, bribery joke, compromise"
+  },
+  {
+   "start_line_id": "0255",
+   "end_line_id": "0313",
+   "mood": "probing, then worried",
+   "pacing_hint": "ask menu: Aiko, Chau and the others, Sai"
+  }
+ ],
+ "invariants": [
+  "Mika: Aiko has acted strangely since yesterday morning, only hours after the incident (0264-0266). She does not know why. Jinguji draws no conclusion beyond the alibi idea (0280).",
+  "Aiko normally sleeps over; the night person logs every walk-in and phone call, and Sai has the logs (0267-0278). Jinguji decides to ask Sai for the logs of the night before last (0280-0281).",
+  "Chau and the others have not come to counseling lately; only Aiko and Sai know their schedule (0285-0288).",
+  "Mika's tips on Sai are clues for a later scene: he always smiles and steers talks his way; a smile that drops is an opening (0296-0298); do not try to beat him in words when he is at ease; bring a drink because he cannot leave without finishing it, and it silently says 'I am staying to talk' (0306-0311); corner him until speechless, then hit hard (0304); he feigns insensitivity but is considerate (0312). Mika asks that he not tell Sai she said so (0299).",
+  "Mika has another job; the Lifeboat is volunteer work for her (0179).",
+  "Item prompts: the scat and performance versions are the same song; Mika says she has never heard it (0155, 0163).",
+  "Menu labels fixed by decision: About Aiko, About Chau and the Others, About Sai."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, bright",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん = 'Detective'",
+   "subtext": "Her stock address for him in this block."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "何度も名刺くれる = \"why do you keep giving me your card?\"",
+   "subtext": "He keeps handing her cards; she jokes he is flirting. 0145-0147: he stammers, she says he is cute."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "本当に聞いた事はないかと思ってね = 'I wondered whether you'd really never heard it'",
+   "subtext": "He is testing whether she knows Eddie's song; she says no (0155)."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": "ないわ (0155) vs ないですね (0163)",
+   "idiom_or_pun": null,
+   "subtext": "The tiny change of register is original; do not read meaning into it."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "確かに普通に働いていればね = 'sure, if one worked a normal full-time job' (affording such a bag)",
+   "subtext": "CHECK the ready English ('Not if you work a regular job'), which may invert the sense: she means a normal job would allow it, but the Lifeboat is volunteer work with another job on the side (0179)."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "モテそう = 'looks like you'd be popular'",
+   "subtext": "Genuine surprise that he has no girlfriend; light flirt."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "買収 = bribery (a buy-off)",
+   "subtext": "If she answers over a free lunch it counts as bribery; 0249: 'depends how you look at it'."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ＯＫ in full-width letters",
+   "subtext": "Write plain OK. The restaurant queues up, so be quick."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "なるほど、あるのか = 'I see, so there is'",
+   "subtext": "He reads her hesitation (0258) as a yes."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "昨日の…朝から = 'since yesterday morning'",
+   "subtext": "She broke two rice bowls that morning; 0266 narration: 'so, a few hours after the incident' (the incident is not named)."
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": "self-correction",
+   "idiom_or_pun": "昨日…いや、一昨日も = 'yesterday... no, the day before yesterday too?'",
+   "subtext": "He steers to the night of the incident without saying so."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "狸 (tanuki, raccoon dog) = sly old fox who smiles and gets his way. Mechanism: IDIOM/animal metaphor (not wordplay). Role: CLUE about how to handle Sai.",
+   "subtext": "Jinguji echoes it (0295) and Mika explains in 0296. English needs a familiar animal (e.g. fox) or tanuki with the explanation already present."
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, vivid",
+   "register_shift": null,
+   "idiom_or_pun": "グウの音も出せなく = left without a word to say (idiom: not even a squeak)",
+   "subtext": "Corner him with facts first, then hit directly: a tip, role CLUE."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "無言の意志表示 = 'a silent signal of intent'",
+   "subtext": "The drink says 'I'm here for a while'; any similar quiet gesture works (0311)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

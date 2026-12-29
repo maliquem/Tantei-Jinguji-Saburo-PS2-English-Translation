@@ -1,0 +1,68 @@
+{
+ "summary": "At the Yodobashi Police Station, Jinguji's smoking lines recap where the case stands: Takehiko's two years, Mitsuki as the one thread, the staffing-agency lead, Hiiragi, and the homeless men. Choices let him go in, head to the station's west exit, or head to the park.",
+ "tone_profile": "Dry noir, short wry sentences; self-mocking about smoking in front of a police station.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "tense, wry",
+   "pacing_hint": "short; no cigarette"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0067",
+   "mood": "reflective",
+   "pacing_hint": "short progress recaps tied to what the player has learned so far"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0120",
+   "mood": "calm",
+   "pacing_hint": "menu text and two narration lines about the crest"
+  }
+ ],
+ "invariants": [
+  "Narration reflects the player's progress: wife Mitsuki is the only thread at first; later he knows Takehiko's address and workplace; Nitta's owner and Takehiko share an acquaintance (0033); Maeda is usually at Shinjuku Station's west exit (0048); Hiiragi is the key (0066-0067).",
+  "Maeda is the homeless authority (0040, 0047); Nobu is the park contact (0061).",
+  "Jinguji does not like smoking at a police station (0006, 0003)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0033",
+   "resolved_subject": "Takehiko; the owner (社長) of Nitta Auto Repair",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "社長 = the owner (Nitta)",
+   "subtext": "A friend in common introduced Takehiko to the shop; do not name the friend"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels uneasy investigating a dead man among those grieving him"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choices: Go In, Shinjuku Station West, Shinjuku Central Park; 'headed for' wording may repeat from ⇒ ready lines"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "the police crest (the 'cherry blossom' emblem)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "桜の代紋 = the police emblem; also a yakuza-style word, here the police crest",
+   "subtext": "Already translated ⇒; no change"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

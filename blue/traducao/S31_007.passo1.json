@@ -1,0 +1,241 @@
+{
+ "summary": "Phone menu, part 1 (early case: Jinguji alone, Kuki newly in charge at Yodobashi, Eddie in a coma). Jinguji phones people from a target menu. Branches by target and by first call/repeat call/time of day: Yodobashi (Kumano can't talk; or Kuki answers and Jinguji stays silent), Meiji-gumi (Mizuno, Imaizumi out), Bar Kasumi (Kasumi or Manami), Django (closed by day / no SO-WHAT gigs), Office SO-WHAT (they rehearse at White Road, near Shinjuku South Exit), Seihokudai hospital (ask for nurse Shimizu or Dr. Ishigami, or hang up). Plus bare refusals ('no need, I'm already there') and four bare phone-book labels.",
+ "tone_profile": "Dry, lonely, self-mocking narration; short phone talk; warm hostess courtesy from Kasumi, sing-song teasing from Manami; Kumano apologetic and old-fashioned; Kuki barks; Mizuno rolls his words but is polite; hospital staff polite and gentle.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "empty, wry",
+   "pacing_hint": "Yes/No menu, then short self-mocking thoughts about calling the empty office out of habit"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0051",
+   "mood": "tense, quiet",
+   "pacing_hint": "Yodobashi: Kumano speaks low and apologizes; Kuki barks and Jinguji says nothing (silence boxes); then refusals"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0077",
+   "mood": "polite, guarded",
+   "pacing_hint": "Meiji-gumi: Mizuno courteous, 'the boss is out'; Jinguji brief"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0188",
+   "mood": "warm, idle",
+   "pacing_hint": "Bar Kasumi: Kasumi gentle and unhurried, Manami quick and teasing; each call ends with 'I'll drop by sometime'; several ring boxes"
+  },
+  {
+   "start_line_id": "0189",
+   "end_line_id": "0206",
+   "mood": "flat",
+   "pacing_hint": "Django: no answer by day, or the master says SO-WHAT has no gig booked"
+  },
+  {
+   "start_line_id": "0207",
+   "end_line_id": "0226",
+   "mood": "neutral, brisk",
+   "pacing_hint": "Office SO-WHAT: confirms they rehearse at White Road near Shinjuku South Exit"
+  },
+  {
+   "start_line_id": "0227",
+   "end_line_id": "0297",
+   "mood": "worried, restrained",
+   "pacing_hint": "Hospital: reception, then Shimizu (Eddie unchanged) or Ishigami (still critical); ends on 'I have to hurry'"
+  },
+  {
+   "start_line_id": "0298",
+   "end_line_id": "0301",
+   "mood": "neutral",
+   "pacing_hint": "bare phone-book labels, not sentences"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are not sequential: each stands alone, and repeat-call branches ('again', 'second time') follow the first call in that same target only.",
+  "Menu 0000 is 'Put the phone away?'; 0001/0002 are Yes/No (already given).",
+  "Kumano (Yodobashi) cannot talk now and says Jinguji should not phone there much: Kuki is watching Kumano ('that man'). Kumano calls Jinguji 'Jinguji'; Jinguji calls him 'Kuma'.",
+  "Kuki answers one branch; Jinguji says nothing; Kuki thinks it is a prank call to the police ('いたずら電話') and swears to track the caller down; he does not recognize Jinguji. Jinguji concludes he should avoid phoning there.",
+  "Mizuno: the boss (Imaizumi) is not in the office. Jinguji declines to leave a message.",
+  "Bar Kasumi branches depend on whether Jinguji went recently and on time of day. In the evening calls Jinguji has already been to the bar that day (Kasumi: 'glad you came today'). Morning call: Jinguji apologizes for 'this morning' (he phoned earlier).",
+  "Django: by day nobody answers (not open yet). The master says SO-WHAT has no gig booked there for a while; the club is hot every night.",
+  "Office SO-WHAT: the band rehearses at the studio 'White Road' near Shinjuku South Exit.",
+  "Hospital: Eddie (Masakuni Edo) is in a coma; Shimizu is his nurse, Ishigami his attending physician. Shimizu: Eddie is unchanged and she asks Jinguji to find the song. Ishigami: still in a dangerous state.",
+  "Shimizu/Ishigami call-in menu has a third option 'Nothing' (wrong number): the receptionist hangs up politely.",
+  "The four last boxes are phone-book entry names: Lifeboat, Daijirou Hasegawa, Naoki Aoyama, Kazuo Sai (same English as everywhere else)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko left four months ago; the office is empty. Keep it dry, not self-pitying."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Kumano (answers the phone)",
+   "addressee": "caller",
+   "register_level": "old-fashioned dialect (じゃが)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 男の声 is Kumano; Jinguji recognizes him at once (0021)."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, hushed",
+   "register_shift": null,
+   "idiom_or_pun": "あの男に目をつけられている = that man has his eye on me",
+   "subtext": "'That man' is Kuki; Kumano avoids naming him on the station phone."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Kuki",
+   "addressee": "unknown caller",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "いたずら電話 = prank call; ブチ込んでやる = I'll throw you in the lockup",
+   "subtext": "Kuki does not know who is on the line."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Kuki",
+   "addressee": "caller",
+   "register_level": "insult",
+   "register_shift": null,
+   "idiom_or_pun": "ダニ = parasite",
+   "subtext": null
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Imaizumi (the 兄貴)",
+   "addressee": null,
+   "register_level": "polite yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = the boss",
+   "subtext": "Mizuno means Imaizumi. Use 'the boss' (no 'aniki')."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ = plain 'I'",
+   "subtext": "Offers to pass the word to the boss."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "何か面白い事言った方がよかった？ = should I have said something funny?",
+   "subtext": "Jinguji asked 'how have you been'; she jokes back. Manami is the riddle-loving, wannabe detective."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sorry about this morning': he had phoned her earlier today (earlier call or visit branch)."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "'やっぱり' が余計 = the 'as I thought' was uncalled for",
+   "subtext": "Manami just said he must be bored, as expected. His retort is mock offense."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "polite-casual",
+   "register_shift": "slips into desu/masu",
+   "idiom_or_pun": null,
+   "subtext": "Reproachful and teasing: 'aren't you coming tonight?'"
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れさん = take care / hang in there",
+   "subtext": "She is hanging up because the bar is busy."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "常連 = regular",
+   "subtext": "He has been to the bar today."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The line rings with no answer: Django is closed in the daytime. Ring boxes 0190-0193 are silent ellipses of growing length."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "SO-WHAT office woman",
+   "addressee": "Jinguji",
+   "register_level": "business polite",
+   "register_shift": null,
+   "idiom_or_pun": "お世話になっております = standard business greeting",
+   "subtext": "Box is a greeting only; the answer is in the next box."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "menu choice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0232, 0241, 0250 are choice labels (Title Case, short): ask for Shimizu / ask for Ishigami / Nothing."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite but plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Eddie's attending nurse'; give her name as Shimizu. Jinguji drops to plain speech with staff (すまないが) but is courteous."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls him 'Eddie' with her, 'Mr. Edo' with Ishigami (0282). Eddie is unchanged."
+  },
+  {
+   "line_id": "0288",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have to hurry': Eddie is dying and the song must be found in time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

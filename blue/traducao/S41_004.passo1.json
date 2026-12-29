@@ -1,0 +1,549 @@
+{
+ "summary": "Jinguji visits Kuki in the detention center visiting room (Kuki is jailed for Genda's murder and is Jinguji's client). Jinguji's aim is to find out how Kuki knew about The Pale Horse and what ties him to it. The scene is a pressure meter: every verb (Ask, Soothe, Praise, Threaten, Items, Look, Move) pushes Kuki through four states (blustering rage, sneering defiance, cornered and evasive, sweating in silence). Wrong moves make him slam the table or storm out; right moves crack his nerve. A guard calls time at the end of any branch, and each exit line depends on Kuki's state. The branch ends with Kuki promising the truth (the truth itself is not in this block).",
+ "tone_profile": "Interrogation duel. Kuki: arrogant, barking, insulting (kisama, parasite, Hmph), cracking into stammers ('F-Fun', 'Ku...') as he is cornered. Jinguji: dry, cool, sly; bluffs and flatters on purpose; self-mocking narration in the money gags (short sentences, understated, tired). Narration is past tense in the finished text; thoughts like 'どうするか' are quick, present-feeling asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "tense, calculating",
+   "pacing_hint": "opening goal thought, Kuki's first outbursts, then short turn-intro narration of Kuki's state"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0032",
+   "mood": "wry, resigned",
+   "pacing_hint": "no smoking here; time-up exits, one set of lines per Kuki state"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0097",
+   "mood": "confrontational",
+   "pacing_hint": "same question repeated: Kuki stonewalls with the tip-off story, then storms out or cracks"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0156",
+   "mood": "probing, sarcastic",
+   "pacing_hint": "asking about Kuki himself; Kuki says it is not his business"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0208",
+   "mood": "backfiring, comic",
+   "pacing_hint": "soothing a man who is too angry; usually backfires"
+  },
+  {
+   "start_line_id": "0209",
+   "end_line_id": "0325",
+   "mood": "sly, sarcastic",
+   "pacing_hint": "flattering Kuki, then 'praising' himself as a veiled threat"
+  },
+  {
+   "start_line_id": "0326",
+   "end_line_id": "0380",
+   "mood": "cold, pressing",
+   "pacing_hint": "hinting he will quit the job; Kuki's wall starts to crack"
+  },
+  {
+   "start_line_id": "0381",
+   "end_line_id": "0491",
+   "mood": "dry comedy",
+   "pacing_hint": "money gag: one raised finger, Kuki misreads the amount; Jinguji checks his wallet"
+  },
+  {
+   "start_line_id": "0492",
+   "end_line_id": "0534",
+   "mood": "shock, upper hand",
+   "pacing_hint": "showing the blue origami Pegasus; Kuki recognizes it"
+  },
+  {
+   "start_line_id": "0535",
+   "end_line_id": "0582",
+   "mood": "observant",
+   "pacing_hint": "descriptions of Kuki's state, the guard and the silence in the room"
+  },
+  {
+   "start_line_id": "0583",
+   "end_line_id": "0614",
+   "mood": "cold bluff, then relief",
+   "pacing_hint": "fake walk-out breaks Kuki ('I'll tell the truth'); plain exit lines otherwise"
+  }
+ ],
+ "invariants": [
+  "Setting: the visiting room of the detention center, with one guard present. No smoking: lighting up would get Jinguji thrown out (0013).",
+  "Kuki is Jinguji's client (依頼人) and wants him to find the real culprit who framed him for Genda's murder (0102). Jinguji's real goal in this scene: find the link between The Pale Horse and Kuki (0000).",
+  "Kuki's story is that an anonymous tip-off (タレコミ) told him about The Pale Horse (0002, 0036). Jinguji cannot fully disprove it (0039, 0055) but does not believe it: it is a stalling lie. This block does not reveal the real link (arms dealing, Toba, etc.).",
+  "Kuki is head of the Organized Crime Control Headquarters and a fast-track Superintendent (警視). He insists on that authority (0038, 0284).",
+  "Indictment is near (起訴も近い): Kuki says time is short; Jinguji uses it as pressure (0327).",
+  "Kuki's four states: the game tracks his composure; keep the narration of each state distinct: raging and slamming the table (counterproductive), sneering/regaining composure, cornered and evasive/resentful, sweating in silence ('almost cracked', one more push).",
+  "Money: the lines at 0385, 0404, 0423, 0441 are the same line for four different amounts and Jinguji only holds up ONE finger, so the amount must never be stated in those lines. The amounts are the menu choices 100 / 1,000 / 10,000 / 100,000 yen.",
+  "Money gag: with 100 yen, Kuki misreads the amount by two or three digits (0389); with 1,000 yen, by one or two digits (0408); no remark at 10,000 or 100,000. If Jinguji lacks the cash, he gives up on giving it (0400-0402, 0419-0421, 0438-0439, 0456-0457). The money would be sent later as a deposit (差し入れ), not handed over in the room (0382).",
+  "'Pretend to hand it over' (0458-0460): Jinguji holds up three fingers at random, knowing he will not pay. It is a deliberate lie.",
+  "The blue Pegasus is the blue origami Pegasus of The Pale Horse. Kuki recognizes it and drops 貴様 for おまえ in shock (0500). Jinguji claims he has his own tie to The Pale Horse (0501): keep it as vague as the original, not 'I am a member'.",
+  "The walk-out bluff (0584-0601) is a bluff: Jinguji pretends to quit and walk out, and Kuki breaks ('I'll tell you the truth'). 落ちた = he has cracked. The truth itself is told in another block.",
+  "Jinguji calls Kuki 九鬼 in narration and 九鬼警視 when formal (0385); Kuki calls Jinguji 貴様 and 探偵; Jinguji says あんた to Kuki.",
+  "Menu terms already decided in the lote: 'Hold Off' for やめておく at 0602 and 0614 (they come ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His goal for the visit: he has to find out how Kuki is tied to The Pale Horse."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "胸クソ悪いツラ = a face that makes me sick",
+   "subtext": "Kuki greets his own lawyer-detective with contempt, so the insult is raw, not playful."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive, stammering",
+   "register_shift": "bluster collapsing into 'F-Fun'",
+   "idiom_or_pun": null,
+   "subtext": "Kuki says Jinguji seems to be connected to 'The Pale Horse's Toba'. This is Kuki's guess or a deflection; nothing says Toba's role beyond that."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "いい気になる = get a big head",
+   "subtext": "Kuki is trying to hide that he is unsettled."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ヤケを起こす = lose control out of desperation",
+   "subtext": "Kuki is in 'raging' state; Jinguji sees this as dangerous for the interrogation."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "つまみ出す = be thrown out by the scruff",
+   "subtext": "He wants a cigarette to calm down but cannot."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "常識をわきまえる = show common sense",
+   "subtext": "He does not want Kuki to sneer at him ('鼻で笑われたくなければ')."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "the guard",
+   "addressee": "both",
+   "register_level": "polite, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Visiting time is over (the guard has no name or gender)."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Four exit variants follow, one per Kuki state: furious (0017-0019), glaring (0020-0022), relieved and warning him not to bring this up again (0023-0027), too beaten even to insult (0028-0032). Jinguji's narration after each matches that state."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "時間を食わせる = eat up my time",
+   "subtext": "'起訴も近い' = the indictment is near: Kuki's time is short."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "Not 'it can't be helped'. He accepts the situation and will come back later."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "gruff, deflated",
+   "register_shift": "from あんた/貴様 to 探偵 as a flat goodbye",
+   "idiom_or_pun": null,
+   "subtext": "Even calling him 'Detective' sounds hollow: Kuki has no fight left (0030)."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "タレコミ = tip-off from an informant",
+   "subtext": "A prepared excuse. Jinguji suspects it is false."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "一介の探偵ごとき = a mere detective like you",
+   "subtext": "Pulls rank as head of the Organized Crime Control Headquarters."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits he cannot flatly deny the tip-off story, but he does not believe it."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts to say 'Kuki...' and is cut off as Kuki leaves."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "cool, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "適当な嘘 = a lie made up on the spot",
+   "subtext": "He is calling out Kuki's lie in advance."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "罪を被せられる = be framed, have a crime pinned on you",
+   "subtext": "'Framed for Genda's murder' is Kuki's version and what Jinguji is hired to prove. 'What have you been doing all this time?' hints at Kuki's hidden dealings."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'それはもちろん…' trails off; Jinguji has no better answer than 'of course it matters'."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "こっちもこっちで = on my side too",
+   "subtext": "Kuki is no fool: a sloppy lie from Jinguji would not work on him either, so he must stay careful."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "事欠かない = there is no shortage of",
+   "subtext": "He means: you have more than enough reasons to be locked up here."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual, patronizing",
+   "register_shift": null,
+   "idiom_or_pun": "ヤケになる = go wild in desperation",
+   "subtext": "Soothing him is a clumsy move that sets him off."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "取って食う = devour (bully)",
+   "subtext": "Used on a Kuki who is already cornered; he regains confidence, which is why Jinguji regrets it (0175)."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You look worn out; wipe the sweat' reads as a jab; Kuki hears it as mockery."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "flattering, backhanded",
+   "register_shift": null,
+   "idiom_or_pun": "キャリア組とはいえ = fast-track or not",
+   "subtext": "The 'praise' contains barbs ('even if you are fast-track', 'if only you were not locked up in here'); Kuki objects 'you always add one word too many' (一言余計, 0213). Keep the barb so that complaint still makes sense."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "flattering, backhanded",
+   "register_shift": null,
+   "idiom_or_pun": "署長どころか警視総監も = not just station chief but Commissioner",
+   "subtext": "Praise phrased as 'would have been possible' = he will not get there now."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "fishing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He claims The Pale Horse is backed by promising young political and business leaders, then hints Kuki must be linked to them. A probing flattery, not a statement of fact."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki sees through the flattery and mocks it."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "俺を誰だと思っている",
+   "subtext": "'Praising himself' is a bluff to show he cannot be fooled."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "ダニ = tick, parasite",
+   "subtext": "'A tick is only ever a tick' = a parasite stays a parasite."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "cold, boastful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If I got serious I could get you out of here' is a bluff/lure; the next line warns that without honesty he will rot in a cell for life. Kuki takes it as a threat (0295)."
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual, needling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Isn't time short before the indictment? Are you OK wasting it?' = pressure."
+  },
+  {
+   "line_id": "0349",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "打ち切る = cut off, quit the job",
+   "subtext": "Hints he will drop the case; 0351 'take it however you like' leaves it open whether it is a threat or just a fact."
+  },
+  {
+   "line_id": "0382",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "差し入れ = sending items or money to a detainee",
+   "subtext": "He cannot pass cash in the room, but can send a deposit afterwards."
+  },
+  {
+   "line_id": "0385",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "polite-ish",
+   "register_shift": "九鬼警視 is deliberately formal",
+   "idiom_or_pun": null,
+   "subtext": "Same line for 100, 1,000, 10,000 and 100,000 yen: the amount is shown only by a raised finger, so Kuki is free to misjudge it."
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Well, I suppose that much will do': he thinks the amount is big."
+  },
+  {
+   "line_id": "0389",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "２〜３ケタ = two or three digits",
+   "subtext": "Kuki is off by two or three digits: he imagines 10,000 to 100,000 yen. Jinguji lets the mistake stand."
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "貢ぐ = lavish gifts or money on someone",
+   "subtext": "'I'm not pleased to be doted on by a parasite.' Kuki sneers; he is not fooled."
+  },
+  {
+   "line_id": "0396",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Suspicious: 'What are you up to?'"
+  },
+  {
+   "line_id": "0401",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not even 100 yen' is the joke: he is that broke."
+  },
+  {
+   "line_id": "0456",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'１０万もあっただろうか' = did I even have 100,000 yen? He checks the wallet anyway."
+  },
+  {
+   "line_id": "0459",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, cynical",
+   "register_shift": null,
+   "idiom_or_pun": "この場しのぎの嘘 = a stopgap lie",
+   "subtext": "He admits promising money he will not send is a convenient lie, ironic for a man pressing Kuki to stop lying."
+  },
+  {
+   "line_id": "0492",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Look at this' while holding up the blue origami Pegasus; Kuki refuses to look in the early state (0493-0494)."
+  },
+  {
+   "line_id": "0500",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "shocked",
+   "register_shift": "drops 貴様 and says おまえ",
+   "idiom_or_pun": null,
+   "subtext": "'Why do YOU have that? Impossible!' proves Kuki knows what the Pegasus means (The Pale Horse)."
+  },
+  {
+   "line_id": "0501",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "cool, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "信じようが信じまいが",
+   "subtext": "'I have my own ties to The Pale Horse': vague on purpose; it means they have contacted or targeted him, not that he works for them."
+  },
+  {
+   "line_id": "0584",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "見捨てるフリ = pretend to abandon him",
+   "subtext": "A calculated bluff, which is why 0593 reads as an act."
+  },
+  {
+   "line_id": "0591",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "cold, dismissive",
+   "register_shift": null,
+   "idiom_or_pun": "酔狂 = whim, eccentricity",
+   "subtext": "'I'm not idle enough or eccentric enough to work for nothing'; 0593 'there are plenty of detectives out there' is the final cut."
+  },
+  {
+   "line_id": "0590",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive, panicking",
+   "register_shift": null,
+   "idiom_or_pun": "探偵の分際で = a mere detective",
+   "subtext": "He is losing control, still insulting."
+  },
+  {
+   "line_id": "0599",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "落ちた = he has cracked (interrogation slang)",
+   "subtext": "The tone is quiet satisfaction."
+  },
+  {
+   "line_id": "0607",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual, polite opening",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Just remembered something I have to do' is a pretext for leaving."
+  },
+  {
+   "line_id": "0608",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "悠長 = leisurely, so slow; いいご身分 = nice life you have",
+   "subtext": "Kuki mocks Jinguji for leaving at a time like this. Variants at 0610 and 0612 match Kuki's state (0610: 'I hired a useless detective')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

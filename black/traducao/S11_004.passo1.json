@@ -1,0 +1,65 @@
+{
+ "summary": "February 11 day card, then a short run of fragmentary thoughts: Touko's remembered line about the other person being alive, Jinguji's unfinished reflection, and 'time to go'. A dummy menu entry follows (test text of the original).",
+ "tone_profile": "Fragmentary, hushed, bitter; trailing ellipses.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "hushed, numb",
+   "pacing_hint": "long pauses; broken sentences"
+  }
+ ],
+ "invariants": [
+  "0000 is a date card: two lines, centered by the engine, with color marks: 'February 11' and 'Jinguji Detective Agency'.",
+  "0002-0003: Touko's remembered words: you're lucky, the other person is still alive. The object is left open, as in the original.",
+  "0009/0010/0011: ダミー = dummy text of the original: 'Dummy'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Touko (remembered speech)",
+   "addressee": "Jinguji",
+   "register_level": "casual, quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "相手が生きていて = 'that the other person is alive'; unfinished; the other person is unspecified"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "生きている = alive; he agrees but doubts"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "unfinished: 'In the end, I…'"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "来たのか = 'so I came after all'; subject probably Jinguji; keep as short and open as the original"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そろそろ = it's about time; tired resolve"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

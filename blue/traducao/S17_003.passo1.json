@@ -1,0 +1,59 @@
+{
+ "summary": "The reception room (the guests' room) of the office. Cigarette variants, shared reflections, menus, and descriptions where Jinguji notes it is the one tidy room, the glass table shows every stain, a picture bought at 'her' request, and a plant withering because he forgot to water it.",
+ "tone_profile": "Quiet, a little wistful; dry first-person narration in the past tense; faint regret about the past.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wry",
+   "pacing_hint": "no spares in this room; he must fetch some elsewhere"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0141",
+   "mood": "settled",
+   "pacing_hint": "reflections, smoking filler, menus, a hesitation about smoking in a guest room"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0187",
+   "mood": "wistful, self-reproachful",
+   "pacing_hint": "three short looks per target: table, picture, plant"
+  }
+ ],
+ "invariants": [
+  "The reception room is a guest room: he hesitates to fill it with smoke; no spare packs here, they are in the workroom and the study.",
+  "The picture was bought at 'her' request (to calm clients); the box does not name her, presumably Youko, who is gone. Keep the pronoun 'she' without naming.",
+  "The plant is neglected and his fault; use 'it'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has no real business here; murmured on entering."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『ブルー、オーバー・ザ・ブルー』 is a shared reflection box; identical to S17_000."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "腫殤 is a typo for 腫瘍 (tumor)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

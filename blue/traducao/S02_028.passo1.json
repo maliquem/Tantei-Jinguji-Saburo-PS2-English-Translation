@@ -1,0 +1,552 @@
+{
+ "summary": "Shinjuku Central Park entrance at night, in the rain. Jinguji arrives with an empty pack, thinks over the Gamou job (Imaizumi's request, Gamou the stray dog, the four places to check, Kuma's odd phone call, how to get Momoi to talk), and can show his card, netsuke or keychains to Chou, the homeless man, who forgets him every time and gives the bonus password GOAI after enough keychains. Menus, then surroundings, plaza, sky and Chou descriptions and small talk.",
+ "tone_profile": "Wet, lonely noir; dry self-mockery; wry thoughts about yakuza loyalty; Chou is slow, gentle and kind with drawn-out endings.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "quiet, rainy",
+   "pacing_hint": "scene-setting; pack-empty variants, resigned"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0091",
+   "mood": "wry, reflective",
+   "pacing_hint": "short thoughts on Imaizumi's job and Gamou; each branch is one idea"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0132",
+   "mood": "calm, lonely",
+   "pacing_hint": "smoke and night-air images; ends 'Well… Now what…'"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0326",
+   "mood": "warm, comic",
+   "pacing_hint": "Chou: slow, repeats himself, forgets Jinguji's name; keychain gags; GOAI at the end"
+  },
+  {
+   "start_line_id": "0327",
+   "end_line_id": "0352",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0353",
+   "end_line_id": "0367",
+   "mood": "bleak, atmospheric",
+   "pacing_hint": "descriptions of lights, plaza, sky"
+  },
+  {
+   "start_line_id": "0368",
+   "end_line_id": "0392",
+   "mood": "gentle",
+   "pacing_hint": "about Chou, then greeting small talk"
+  }
+ ],
+ "invariants": [
+  "Chou (長さん) is the homeless man in the park. Do not confuse him with Chau (周, Yiu-ming Chau). He calls Jinguji 兄ちゃん = 'kid'; Jinguji calls him 'Chou'.",
+  "Chou always forgets who Jinguji is: 'Who are you?' then 'Oh, the detective Jinguji'. He has been given a card before (0140) and does not remember. Keep this gentle gag.",
+  "Chou collects keychains. 'I don't have this one' (俺ぁ、持ってない奴だよぉ) means he does not own it yet: that is why he is thrilled.",
+  "GOAI (0183, {c2}ＧＯＡＩ{c0}) is a password: copy in plain ASCII, keep both color marks, never explain it. Chou says it after Jinguji has given him several keychains.",
+  "Netsuke shown to Chou: see-no-evil monkey from Nikko Toshogu (0146), crab, monkey trainer (猿回し), dragon with openwork and ink inlay. Chou names the monkey, crab, dragon himself; Jinguji names the monkey trainer.",
+  "Chou's stammer on the first sound of the keychain noun (に、肉 / て、鉄砲 / い、犬 / く、車 / め、目玉): keep a first-letter stammer in English.",
+  "Jinguji is 32; the 'old age' joke in S02_031 is self-mockery, not fact.",
+  "Gamou is called a 'stray dog' (野良犬) and the gang the 'owner' in the narrator's metaphors; Jinguji fears being seen as a yakuza errand boy.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "Not 'it can't be helped': a shrug, he gives up on getting cigarettes in the park."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナリで飯食ってる / 同じ穴のムジナ",
+   "subtext": "Thought triggered by his own look: 'living off appearances'; 'birds of a feather' = people like him and those who make a living by looks; yet his outfit would not earn him a cent now. Keep it vague and self-mocking; do not name the 'others'."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "同じ穴のムジナの割には",
+   "subtext": "Continues 0020: 'for all we are two of a kind, in these clothes I would not earn a cent'."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It has been a while since Imaizumi called me; first job in a week, and from a yakuza.' Keep 'a week' as written."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "使いっ走り",
+   "subtext": "'errand boy for the yakuza'; self-deprecating."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕事があるうちが華だ",
+   "subtext": "'while there is work, I am in bloom' = while you are in demand you are at your best; resigned, not proud."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とにかく",
+   "subtext": "Not 'anyway'. 'First thing now: head for the Meiji-gumi office. No good comes of keeping a yakuza waiting.' The 'office' is the gang's, not his own."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The office where Imaizumi is is not far from my office' (two different offices)."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Odd self-reproach: he went all the way to the Meiji-gumi and left without seeing Imaizumi; 'I've been off lately.'"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi, underboss of the Kanto Meiji-gumi: why did he go to the trouble of summoning me? Do not guess the answer."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He saw Jinguji lighting up at his door: 'Did you come here to smoke, Mr. Jinguji?'"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi looks at him doubtfully; Jinguji should get back to the investigation 'before my rating drops' (his standing with the client)."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boss Gouzou knows and approves, yet it is to be Imaizumi's request, not the boss's: smells like something behind it. Do not say what."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "汚い仕事",
+   "subtext": "Gamou did the dirty work for the gang and the boss, came back (from prison) expecting a welcome, and found a man younger than himself above him (Imaizumi, 34, vs Gamou, 45)."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Anyone, not only Gamou, would find that hard to swallow.'"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "野良",
+   "subtext": "His excess loyalty and sense of betrayal made him a stray (野良 = stray dog)."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "List of the four places Gamou might stop by: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the hostess club Pink Angels. 0057 version ends with だ (flat), same list."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "Not 'for now/anyway': 'I'll make a round of all of them.'"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "破門状が回って破門になる",
+   "subtext": "A letter of expulsion circulated to other gangs and Gamou expelled: pity him, but he keeps his life; still conditional, not done."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You can live without being a yakuza.' Then: first check his usual haunts."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Gamou (or Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飼い主に首輪を外された野良犬",
+   "subtext": "Stray whose owner took off its collar, wandering without purpose: most likely Gamou, but could echo Jinguji. Write it without naming either."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Django is perhaps a regular haunt: Gamou has a range Imaizumi does not know about."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飼い犬 / 野良犬",
+   "subtext": "Distrusts the gang yet still thinks he is its pet dog, unaware he is already a stray."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He raged at King, hit the mahjong parlor manager; so 'Pink Angel' (short form) too, probably."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry joke",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yakuza, detectives, police: all the same? Kuma would be angry to hear it. Kuma = 熊さん."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "表側",
+   "subtext": "'the front side' = the legitimate/official channel; police hold an information network neither yakuza nor detectives have."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma sounded different on the phone just now: distant, as if hiding something from me. Keep it a hunch; no cause stated."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He got a promise to meet Kuma tomorrow."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Failed to get Momoi talking; he must read his character: ask people who know Momoi."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Who knows a Kabukicho man: neighbors, local yakuza (地回り), and the patrol officers."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "願わくは",
+   "subtext": "'I'd like people's hearts to be like that too': to melt into any scene. Quiet, no preaching."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives his card: 'if you ever have trouble, come any time'. Chou answers 'thanks, kid'."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou already has this card (he says Jinguji gave him one before) and has forgotten; Jinguji apologizes."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見ザル",
+   "subtext": "Chou says 'Mizaru…' = the see-no-evil monkey; the katakana ザル echoes Japanese 'saru'. Use 'see-no-evil monkey' (Nikko Toshogu, three wise monkeys)."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This is a monkey trainer's netsuke' (猿回し, street performer with a monkey)."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "透かし彫り / 墨入れ",
+   "subtext": "Craft words for the dragon netsuke: openwork carving, ink-filled lines; Chou the expert."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大事にしんさい: western dialect, 'take good care of it'; warm and old-fashioned."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou looks at a keychain figure: 'What is this… a person?'"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He now remembers Jinguji's name once prompted; calls him 'a good guy'."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "'It's no use to me anyway': a shrug, not 'it can't be helped'."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only in the branch where Jinguji has already given several keychains ('so many keychains')."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しょうがねえよな",
+   "subtext": "Chou accepts the refusal gently: 'Oh well, that's how it is.' Not 'It can't be helped'."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stammer: M-meat keychain; 'I've never eaten meat like this.'"
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Stylish… sparkly and pretty, though I don't get it.'"
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stammer: 'E-eyeball?' (a keychain that looks like an eyeball)."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stammer: 'A-a bullet… cool.' 鉄砲の弾 = gun bullet."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stammer: 'D-dog plush… so cute.'"
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stammer: 'C-car keychain… nice color.'"
+  },
+  {
+   "line_id": "0346",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "Not 'for now': 'First, let me go see Gamou's place.' Short, 2 lines."
+  },
+  {
+   "line_id": "0356",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'plastic sheets' (ビニールシート) are the homeless shelters seen by day; keep them as plastic sheeting, no commentary."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『ナイアガラの滝』",
+   "subtext": "Nickname of the park's wall fountain; dry, no water, 'maybe to save money'."
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou 'doesn't remember me, which is a pain, but is a kind old man'; he helped on past cases."
+  },
+  {
+   "line_id": "0373",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Many look down on the homeless; for a detective such ties are valuable. Plain, no sermon."
+  },
+  {
+   "line_id": "0376",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "rough, slow",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You… who are you?' opens a greeting; he then recognizes him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

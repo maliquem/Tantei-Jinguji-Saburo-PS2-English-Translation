@@ -1,0 +1,221 @@
+{
+ "summary": "Inside Yodobashi Police Station reception with Assistant Inspector Kobayashi. Comic item-showing (card, matchbook, MO, Gouzou's phone, Lifeboat brochure, netsuke, lighters, whisky), then topics to ask about: Imaizumi, the Meiji-gumi, the Lifeboat, Kuki, The Pale Horse. Jinguji hides Imaizumi's kidnapping and The Pale Horse from the police.",
+ "tone_profile": "Gruff buddy banter with Kobayashi (loud, rude, friendly, 俺様 'big shot'); Jinguji dry and cagey; narration observes a station on edge.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "wry",
+   "pacing_hint": "arrival; Kobayashi greets him or is gone"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0125",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0229",
+   "mood": "gruff, comic",
+   "pacing_hint": "item-by-item banter; Kobayashi barks, Jinguji deflects"
+  },
+  {
+   "start_line_id": "0230",
+   "end_line_id": "0244",
+   "mood": "neutral",
+   "pacing_hint": "menus and save prompt"
+  },
+  {
+   "start_line_id": "0245",
+   "end_line_id": "0271",
+   "mood": "uneasy, observant",
+   "pacing_hint": "descriptions of the station and Kobayashi"
+  },
+  {
+   "start_line_id": "0272",
+   "end_line_id": "0285",
+   "mood": "gruff",
+   "pacing_hint": "Kobayashi's opening and closing lines"
+  },
+  {
+   "start_line_id": "0286",
+   "end_line_id": "0330",
+   "mood": "guarded, gruff",
+   "pacing_hint": "question topics, short answers"
+  }
+ ],
+ "invariants": [
+  "Jinguji does not tell Kobayashi about Imaizumi's kidnapping or The Pale Horse; the police know nothing of either.",
+  "Jinguji tells Kobayashi he wants to thank Imaizumi for a drink; that is a cover story.",
+  "Four months ago (February) there was a big incident that nearly wiped out the Meiji-gumi; Gouzou is still strong; Kobayashi calls the boss bare '豪造'.",
+  "Kobayashi is an Assistant Inspector (警部補), never 'Inspector Kobayashi'; he calls himself 俺様 ('this big shot'); Jinguji calls him Kobayashi.",
+  "Kuki is a Superintendent; Kobayashi dislikes him but hopes it is a mistake and says it is off the record.",
+  "Jinguji was beaten with bats by the Lifeboat five; Kobayashi says he is too soft and will lock them up next time."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "鉢合わせた = bumped into",
+   "subtext": "First mention uses the rank (警部補); later narration uses 小林さん."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "しけたツラ = a gloomy mug",
+   "subtext": "Needles him about his sour expression."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was waiting for Jinguji ('finally showed up')."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comma ends the box and flows into 0263: on TV, victims' families hand out flyers at ticket gates, but not in this town."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ポーズ = a pose",
+   "subtext": "Kobayashi's friendliness is an act; inwardly he is hurt by Kuki's scandal (不祥事)."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "外回り = out on the beat, outside the station",
+   "subtext": "He assumes Jinguji came for Kuma; Kuma is out. Branch-dependent; Miyoshi's box says Kuma is stuck on press duty. Keep both as written."
+  },
+  {
+   "line_id": "0276",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "煮え切らねぇ野郎 = wishy-washy guy",
+   "subtext": "Impatient with Jinguji hesitating."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ends the chat for now because he is out of time; Jinguji says he has heard enough."
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kobayashi knows nothing about the kidnapping."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual, deflecting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A made-up reason: Imaizumi treated him to drinks and he wants to thank him; Kobayashi answers with a noncommittal 'hmm' (0295)."
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "例の事件 = that incident",
+   "subtext": "The big incident four months ago; later narration (0302) dates it."
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "There was a rumor that Gouzou would retire; now everything is back as before. Gouzou is named without a title."
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ボコられた = got beaten up",
+   "subtext": "You are too kind; most people would demand damages after being beaten with bats."
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, boastful",
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = big shot; ブチ込んで = throw in jail",
+   "subtext": "If they attack him again, this time Kobayashi will jail them himself (今度こそ)."
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "曲がりなりにも = after all, whatever else",
+   "subtext": "He is hard to like, but still a Superintendent."
+  },
+  {
+   "line_id": "0323",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "オフレコ = off the record",
+   "subtext": "Top brass are in an uproar; he is not in a position to comment."
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has never heard of The Pale Horse; Jinguji brushes it off (0327)."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will keep The Pale Horse from the police until Imaizumi's safety is confirmed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

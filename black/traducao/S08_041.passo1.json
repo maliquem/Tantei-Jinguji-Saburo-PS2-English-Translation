@@ -1,0 +1,89 @@
+{
+ "summary": "Outside the Ninomiya family house in Meidaimae, with the hospital nearby. Jinguji, between steps of the case, finds no reason to go in, thinks about the informant woman's story and the insurance-murder link between Takehiko Kitagawa and Abe, and checks the intercom (the housekeeper says the master is at the hospital). Idle remarks about the quiet neighborhood, the house and the car; menu texts to move on.",
+ "tone_profile": "Dry, restless first person. Short observational boxes, uneasy and self-mocking about smoking. Menu texts neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "uneasy, driven",
+   "pacing_hint": "one thought per box; smoking asides"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0050",
+   "mood": "functional",
+   "pacing_hint": "menu text, one line each"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0081",
+   "mood": "idle, observant",
+   "pacing_hint": "two or three short boxes per target; intercom exchange is brief and polite"
+  }
+ ],
+ "invariants": [
+  "The informant woman's story about the deaths needs verifying: he has a bad feeling and wants the truth fast; the insurance murder series now links Takehiko Kitagawa and Abe.",
+  "Ninomiya should be at the hospital; Hazuki should be at school (or, in the other case, Ninomiya is already talking to Hazuki at home or hospital); the only person home would be the housekeeper.",
+  "Via the intercom the housekeeper says 'the master' (旦那様) is at the hospital; Jinguji says 'This is Jinguji'.",
+  "A pack-empty box here has no vending machine nearby; it is the stock smoking opener.",
+  "Choices are Go In (to the house; must use the intercom first), Go Elsewhere, Ninomiya General Hospital, Cancel; Save prompt Yes / No.",
+  "The house is large but not lavish, the car is a midsize domestic model, the neighborhood is quiet and upscale."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two variants: 0 = Ninomiya is at the hospital, not here; 1 = no need to see him, since he is probably talking to Hazuki by now."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの女 = the informant woman (unnamed), not Mitsuki."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Going in = going up to the house; 上がり込む means barging in uninvited."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "Not 'it can't be helped': he gives in and decides to ring just to be sure."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "the housekeeper (voice only)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "家政婦; she calls Ninomiya 旦那様, 'the master'."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ninomiya is probably in the middle of speaking with Hazuki; leaving them alone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

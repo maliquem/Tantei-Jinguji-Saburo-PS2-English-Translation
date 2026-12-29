@@ -1,0 +1,40 @@
+{
+ "summary": "Reception area: client sofa (some dust), guest ashtray (he rarely uses it), table (cleaned thoroughly when Youko was there, less now but better than elsewhere), partition, painting, lamp, ceiling light hung from the 2nd floor (came with the tenancy, stylish), plant (a palm-family plant whose name he forgot, placed to calm clients).",
+ "tone_profile": "Dry, self-mocking first-person inventory of the messy office; wry and lonely, never sentimental out loud. Short plain statements about objects; habits and thoughts in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0070",
+   "mood": "neutral",
+   "pacing_hint": "menu; many repeats"
+  }
+ ],
+ "invariants": [
+  "Office = Jinguji's own detective office (agency, 6th floor, also his home). Youko is his former assistant, gone for months; he calls her Youko (洋子君). Where the text says only 'she' or 'the woman who used to be my assistant', keep her unnamed.",
+  "He drinks mostly beer these days (cans, bottles, snacks) and rarely cleans; rubbish piles up with nobody to take it out. Keep the self-mocking admission, no moralizing.",
+  "Same object = same English name in every box and every block (targets are shared across S32_021-039).",
+  "The ceiling light was already installed in the rented unit.",
+  "The plant here is a palm-family plant (name forgotten), distinct from the Happy Tree."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "調査 = the case he is working on; 戻る = stop poking at the furniture and get back to it. Pause prompt copied in every block; same English everywhere."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Contrast: Youko cleaned carefully; since she left it is less clean, though still better than other spots."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

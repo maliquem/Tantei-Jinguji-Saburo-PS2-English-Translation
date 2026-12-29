@@ -1,0 +1,69 @@
+{
+ "summary": "Failure branch: Jinguji notices the photo order is wrong and tells Youko to explain; she cowers, admits the mistake and names the first photo (in A-L order) she misplaced, with the clues she should have noticed.",
+ "tone_profile": "Comic scolding; Youko cringing, then briskly analytical.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "tense, comic",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0029",
+   "mood": "analytical, rueful",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0032",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Correct order (A to L): J=1, C=2, H=3, B=4, A=5, I=6, G=7, L=8, F=9, E=10, K=11, D=12 (A=5 B=4 C=2 D=12 E=10 F=9 G=7 H=3 I=6 J=1 K=11 L=8). Only visible facts in each photo may be stated; they are the clues.",
+  "Clues Youko says she should have noticed: A (5th): wilted morning glory, newspaper. B (4th): morning glory blooming, newspaper, shutters not closed. C (2nd): morning glory blooming, newspaper. D (12th): wilted morning glory, water in the bucket. E (10th): road wet, water in the bucket. F (9th): raining, water in the bucket. G (7th): morning glory wilted, shutters not closed. H (3rd): morning glory blooming, newspaper, shutters closed. I (6th): road wet, bucket empty. J (1st): light not on, bucket empty. K (11th): water in the bucket. L (8th): raining, bucket empty.",
+  "Only one photo is named per play (the first wrong one in A to L order); each branch is independent.",
+  "Clue words must match those used in the photo comments (S23_025-030): morning glory, newspaper, bucket, road wet, rain, shutters."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "stern but amused",
+   "register_shift": null,
+   "idiom_or_pun": "この訳 = the reason for this",
+   "subtext": "He demands an explanation; he does not yet know what happened."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "terrified",
+   "register_shift": null,
+   "idiom_or_pun": "はいいいぃぃ = a drawn-out squeak, 'Y-yes'",
+   "subtext": "Cringing."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "rueful",
+   "register_shift": null,
+   "idiom_or_pun": "〜だったのね = I see, so it was...",
+   "subtext": "She realizes her mistake; the ordinals here are fixed numbers, not {v}."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "rueful",
+   "register_shift": null,
+   "idiom_or_pun": "注意しなきゃならなかったんだわ = I should have paid attention to",
+   "subtext": "Feminine 〜わ; the clue list is what she overlooked."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

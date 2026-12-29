@@ -1,0 +1,93 @@
+{
+ "summary": "Burger Burger (Shinjuku branch), seen from outside and from just inside, on the second day of leg-work. Stock smoking lines and menus, plus variants for first arrival, return after a failed or successful approach, and observation boxes about the quiet street, the franchise logo and the crowded shop.",
+ "tone_profile": "Dry noir narration, short sentences, light irony.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "observant, neutral",
+   "pacing_hint": "entry or return line"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0027",
+   "mood": "wry, reflective",
+   "pacing_hint": "stock smoking lines plus outcome of the approach"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0070",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0085",
+   "mood": "observant, dry",
+   "pacing_hint": "one or two boxes per target"
+  }
+ ],
+ "invariants": [
+  "The shop is Burger Burger (quoted with brackets in 0000 and 0078), a nationwide franchise; this is the Shinjuku branch.",
+  "Outcome branches: 0018-0020 = the approach to the clerk failed; 0024-0025 = it succeeded, so the place is covered if Hazuki Ninomiya shows up.",
+  "0053 only appears after a failed attempt, 0054 only after a successful one. 0057 = Jinguji keeps away from the manga cafe because that girl will make a scene again; 0058 = the clerk there already agreed, no need to go back.",
+  "0002 returns after a failed or pending attempt; 0003 returns hoping 'yesterday's girl' (Takanobu) is in, not Hazuki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "hopes a second visit goes better"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "昨日の彼女 = the girl he spoke to yesterday (Takanobu)",
+   "subtext": "not Hazuki"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とにかく = whatever happened, in any case",
+   "subtext": "stock line, not filler"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "self-reproach",
+   "register_shift": null,
+   "idiom_or_pun": "俺とした事が = and me of all people",
+   "subtext": "stock line"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの女店員 = Yukari",
+   "subtext": "he fears she will cause a scene again"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he must wait for a lull to speak to the staff"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

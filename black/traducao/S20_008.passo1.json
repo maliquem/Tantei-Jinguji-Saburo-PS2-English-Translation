@@ -1,0 +1,24 @@
+{
+ "summary": "Map menu, same layout as S20_006 for later story state.",
+ "tone_profile": "Plain first-person narration and menu text, short, dry, lightly self-talking; choices are fixed labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral, functional",
+   "pacing_hint": "one line each"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0071",
+   "mood": "neutral, tentative",
+   "pacing_hint": "ask, go, don't go"
+  }
+ ],
+ "invariants": [
+  "Choices Hold Off / Go Somewhere Else are fixed labels (0001, 0003): the question 0000 must lead into them.",
+  "Targets added here: west exit, Central Park, Yodobashi Station, Mitsuki's apartment, Nitta Auto Repair, Takehiko's apartment."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

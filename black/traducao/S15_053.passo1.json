@@ -1,0 +1,27 @@
+{
+ "summary": "Jinguji arrives, senses Li is here and shouts his name. The rest is smoke and area lines.",
+ "tone_profile": "Urgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "urgent realization",
+   "pacing_hint": "very short"
+  }
+ ],
+ "invariants": [
+  "He is calling Li's name aloud, so Li is likely close or dead."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Li",
+   "register_level": "shout",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Shouted name: 'Li!!'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

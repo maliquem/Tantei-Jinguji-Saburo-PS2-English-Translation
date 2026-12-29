@@ -1,0 +1,82 @@
+{
+ "summary": "Room search of Jinguji's office: the view outside the window. Shared 'back to the investigation?' prompt with Go Back / Don't Go Back, then four targets: Left Building, Center Building, Buildings, Sky.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "idle, observant",
+   "pacing_hint": "two or three short boxes per target"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0012",
+   "mood": "idle, mildly amused at himself",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0021",
+   "mood": "calm, wry",
+   "pacing_hint": "short; sky box 0019-0020 is a small reflection"
+  }
+ ],
+ "invariants": [
+  "The office looks out on Kabukicho buildings; the left one is a real-estate company's own building with an organized-crime backer, and its staff look like civilians (0004-0006).",
+  "The Center Building is a tenant building (service-industry offices), the company next door; 'tenant' is the agency's own kind of building too (0009)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared prompt, used in every S22 block: 'Shall we get back to the investigation?', he asks himself/the player; the buttons are Go Back / Don't Go Back."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the building (self-owned by some company; rumor says real estate)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "という話だったな = 'as I'd heard'; hearsay, not first-hand",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カタギ = civilian (not yakuza)",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is wandering the room while others work; self-aware that he is no better than the napping clerk."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Tokyo's sky is said to be murky' is a stock complaint about pollution; he turns it on his own perception (0020).",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

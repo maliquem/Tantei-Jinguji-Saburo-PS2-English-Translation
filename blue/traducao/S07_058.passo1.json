@@ -1,0 +1,33 @@
+{
+ "summary": "Night in front of Alto Music beside the Alta Building. Reused monologues and map lines are mostly prepared; the unique lines describe the store at night: the large lit window, after-work salarymen, long hours, and the sign reading 'Alto Music' (an instrument store that sells CDs, DVDs and all audio goods).",
+ "tone_profile": "Quiet night observation, dry, mild appreciation for a shop that stays open late.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "calm",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0150",
+   "mood": "observant",
+   "pacing_hint": "the store at night: lights, customers, sign"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; night; the store is Alto Music; no case facts."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「楽器のアルト」 = the shop name in quotation marks",
+   "subtext": "Same sign as S07_053/0149 but here the name is in 「」; keep consistent 'Alto Music'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,120 @@
+{
+ "summary": "Series introduction, second set: games 5 to 7 (second era: Unfinished Report, At the End of the Dream, Before the Lamp Goes Out) and the compilation 'Early Collection' re-release. Menu items for other eras.",
+ "tone_profile": "Back-cover blurb prose as in S39_029: short teasing sentences with trailing ellipses.",
+ "beats": [
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0009",
+   "mood": "suspenseful",
+   "pacing_hint": "Game 5 blurb; last two boxes announce the revival of the series."
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0018",
+   "mood": "anxious, dark",
+   "pacing_hint": "Game 6 blurb with rhetorical questions."
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0026",
+   "mood": "tragic",
+   "pacing_hint": "Game 7 blurb; emotional crescendo at the end."
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0033",
+   "mood": "promotional, informative",
+   "pacing_hint": "Re-release description."
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0036",
+   "mood": "neutral",
+   "pacing_hint": "Menu entries."
+  }
+ ],
+ "invariants": [
+  "Dates: November 1996 (game 5), April 1998 (game 6), November 1999 (game 7), September 1999 (Early Collection).",
+  "Game 5: a single airmail letter starts everything; sender an old friend; Jinguji is entrusted with a mysterious key; the key leads to the friend's unfinished report manuscript; missing persons, cannabis trade, serial murders of foreigners seem separate but link through the report; a huge evil emerges; revival after six years; opens the 'second era'.",
+  "Game 6: Jinguji takes a stalker case for Youko's best friend Yuka; after seeming solved, Yuka disappears days later; links to missing-women cases around Shinjuku?; the meaning of a mysterious phrase in Yuka's memo?; twisted revenge against loved ones; a sad criminal trapped by the past; Jinguji's own past returns as a flashback nightmare; will morning come at the end of the dream.",
+  "Game 7: a bloodied young man, Masataka, bursts into the office one night; around the same time requests to find a missing person and to investigate a gun-smuggling ring; the two cases tangle; the scene shifts to Austria, Masataka's place of memories; when love for a dear person shatters, sorrow turns to madness; Jinguji confronts a man who stopped time.",
+  "'Early Collection' (復刻版, September 1999): a full port of the four first-era games (Central Park, Yokohama Port, Dangerous Duo, As Time Goes By), with hints/explanation modes, topics and mini-games, art and sound galleries, and introductions to the second-era games; a valuable 'Jinguji database'. Title in English: Early Collection as in the original (full-width Ｅａｒｌｙ　Ｃｏｌｌｅｃｔｉｏｎ).",
+  "Titles and menu items consistent with S39_029 and S39_031.",
+  "0034 (「第１期」) is a unique menu item; 0035 and 0036 are pre-filled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "the sender",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "託される = to be entrusted with",
+   "subtext": "A friend of long ago; do not reveal his fate (he left an unfinished report)."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "the key",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "遺稿 = posthumous manuscript; 未完のルポ = unfinished report",
+   "subtext": "The word 遺稿 reveals the friend is dead; keep as in the original."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the series",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "６年の歳月を経て = after six years",
+   "subtext": "The series paused for six years; this game reopens it."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "game 6",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "頻発する = frequently occurring",
+   "subtext": "Rhetorical questions; keep as questions."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "game 6",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "この夢の終わりに、朝は訪れるのか = will morning come at the end of this dream?",
+   "subtext": "Echoes the title, 'At the End of the Dream'."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "対畤 = typo for 対峙 (to face off against)",
+   "subtext": "'The man who had stopped time' faces Jinguji."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "the compilation",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "完全移植 = complete port",
+   "subtext": "The four first-era games."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "the compilation",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺データベース = a Jinguji database",
+   "subtext": "Praise for its value as a series reference."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

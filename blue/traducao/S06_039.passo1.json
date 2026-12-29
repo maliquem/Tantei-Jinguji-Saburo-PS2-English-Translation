@@ -1,0 +1,260 @@
+{
+ "summary": "Inside the doctors' room, Shimizu introduces Eddie's attending physician Dr. Ishigami and leaves. Jinguji gives his card and states his purpose. Branches: smoking-refusal asides (shared), Ishigami's small talk when Jinguji shows items (the watch, lighter, bottles of whisky), then the question menu (the hospital, Ishigami, nurse Shimizu, Eddie's condition: heart, kidneys and lungs, ten days at most, never woke since admission) and flavor text for room targets.",
+ "tone_profile": "Polite, measured doctor-and-detective talk; Ishigami courteous, a little vain about brands; Jinguji dry and respectful; sober tone on Eddie's prognosis.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "formal, tense",
+   "pacing_hint": "short introduction by Shimizu; Jinguji sizes up the doctor"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0101",
+   "mood": "idle, wry",
+   "pacing_hint": "same shared smoking-refusal boxes as S06_038; one or two lines each"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0147",
+   "mood": "light, polite",
+   "pacing_hint": "card exchange, purpose of the visit, then banter about the watch, lighter and each whisky; ends on Ishigami's remarks"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0160",
+   "mood": "neutral",
+   "pacing_hint": "notebook and phone prompts, menus, save prompt"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0185",
+   "mood": "observational",
+   "pacing_hint": "room targets: shelf, window, electron microscope, Ishigami himself"
+  },
+  {
+   "start_line_id": "0186",
+   "end_line_id": "0197",
+   "mood": "somber, puzzled",
+   "pacing_hint": "first topic: Eddie sleeping and singing the same phrase; Ishigami admits medicine cannot explain it"
+  },
+  {
+   "start_line_id": "0198",
+   "end_line_id": "0259",
+   "mood": "measured, grave at the end",
+   "pacing_hint": "question menu; ordinary hospital and doctor facts, then the prognosis (ten days at most) and Jinguji's miracle line"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches stand on their own. Doctor is Nobuhiko Ishigami (internal medicine, about 40); nurse is Shimizu; patient is Eddie = Masakuni Edo.",
+  "Hospital = Seihokudai General Hospital; the hospital is run by the medical school of Seihokudai University (0201).",
+  "Eddie's illness: heart, kidneys and lungs; surgery would no longer help; at most ten more days (0244-0247).",
+  "Eddie has not regained consciousness even once since admission (0249); do not soften this.",
+  "Eddie sleeps but sometimes sings the same phrase over and over; medicine cannot explain it (0188-0192, 0197).",
+  "Ishigami has already received Jinguji's card once (0110).",
+  "Ishigami will not discuss patients' private matters (0107).",
+  "Jinguji drinks the strong American whisky every day (0134) and Ishigami urges a checkup (0135-0139); whisky barreled in 1940 (0145), aged over fifty years (0146).",
+  "Marriage question (0222-0225): Ishigami goes cold; do not reveal any reason."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'主治医' = attending physician; Edo is the patient's formal name."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: Jinguji gave him a card already; the doctor suggests he might be tired and offers a checkup."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, genial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite probing about whether detective work pays well; light comedy."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'But you wear a fine watch, so you must be an exceptionally good detective': mild flattery."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, enthusiastic",
+   "register_shift": null,
+   "idiom_or_pun": "ブランド物には目がない = has a weak spot for brand goods",
+   "subtext": "He loves luxury goods; shows his vanity."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "研修医時代 = resident years",
+   "subtext": "Residents earn almost nothing, so he drank cheap Japanese whisky."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "軽口 = light-bodied, easy to drink (not a wisecrack)",
+   "subtext": "Canadian whisky is smooth; he drinks too much of it."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "良薬口に苦し = good medicine tastes bitter (proverb)",
+   "subtext": "He says the proverb must be a lie, since whisky was medicine and tastes good."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ishigami",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "筆舌し難い = beyond words",
+   "subtext": "Deadpan: the rare bottle's taste is indescribable."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "inverted word order",
+   "idiom_or_pun": null,
+   "subtext": "'Have you met him, the patient?' Slightly stilted doctor's phrasing."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He finishes Jinguji's sentence: 'I thought he was sleeping…' / 'He's singing.'"
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "天命 = fate, the span of life heaven gives",
+   "subtext": "He admits what he cannot fix."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ちゃんとした形で = in proper form, as a complete song",
+   "subtext": "He would like to hear Eddie's song played properly."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "臨床より論文 = papers over clinical practice",
+   "subtext": "University hospitals favor publishing; the young doctors focus on patients."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ishigami",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Short acknowledgement ('I see…'); this box is filled automatically."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, cold",
+   "register_shift": "warm to curt",
+   "idiom_or_pun": null,
+   "subtext": "After a silence, he asks if the question has anything to do with treatment; Jinguji realizes it is taboo (0225). No reason is given."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "清水君 = Shimizu (he uses -kun for a subordinate)",
+   "subtext": "Drop the suffix in English."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "口うるさい = nags a bit",
+   "subtext": "Her only flaw is that she nags, and it is for the patients' sake."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "病棟とオペ室 = ward nurses versus operating-room nurses",
+   "subtext": "Shimizu is a ward nurse; the night duty and call-outs are for her."
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, grave",
+   "register_shift": "sentences trail off",
+   "idiom_or_pun": null,
+   "subtext": "'Even with surgery…' is left unfinished; then he asks if the band told Jinguji."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, reluctant",
+   "register_shift": null,
+   "idiom_or_pun": "もって、あと10日 = ten more days at most",
+   "subtext": "Doctor does not like saying it aloud; sets the deadline of the job."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ishigami",
+   "register_level": "polite, murmured",
+   "register_shift": null,
+   "idiom_or_pun": "ジャズは奇跡を起こす = jazz works miracles (SO-WHAT's motto)",
+   "subtext": "Ishigami does not understand (0255); Jinguji brushes it off (0256). Same motto as S06_038 0267."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,76 @@
+{
+ "summary": "Night in front of the big screen (Vision) at the south exit of Shinjuku Station; misty with humidity. Jinguji half-remembers he was to meet someone tonight, but not here. Same smoking/pack variants and reflections as S13_017, then menus and target descriptions of the surroundings and the buildings.",
+ "tone_profile": "Hazy, slow, atmospheric noir; dry thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "hazy, restless",
+   "pacing_hint": "arrival in the mist; pack/vending-machine variants"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0128",
+   "mood": "focused",
+   "pacing_hint": "duplicates of day-2 thoughts, menus, ready boxes"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0157",
+   "mood": "descriptive, calm",
+   "pacing_hint": "crowds in the haze and skyscrapers"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). It is a misty night near the big screen at the south exit; do not call it Alta Vision.",
+  "He is meant to meet someone tonight (Takashina, in front of Koma Theatre) but not at this place (0003)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the mist is caused by high humidity; the haze glows with electronic lights"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sentence is cut at ・・・ and continues in 0003: he was supposed to meet someone somewhere today"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he knows for sure the meeting place is not here (the meeting is the Koma Theatre fight)"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "high-risk fight tonight; he decides to approach Takashina's apartment (menu 0123-0124)"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Shinjuku buildings",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "new openings and renewals slowed; the skyline has become a familiar sight"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

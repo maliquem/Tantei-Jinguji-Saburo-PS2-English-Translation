@@ -1,0 +1,37 @@
+{
+ "summary": "Jinguji decides not to smoke in a delicate spot, examines notebook and door, and chooses the intercom over knocking.",
+ "tone_profile": "Dry first-person noir, past tense, one short thought per box; Jinguji staking out a door, no jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0032",
+   "mood": "careful, a little tense",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "He does not smoke here (0000) because the situation calls for care; ready lines elsewhere in the block cover the notebook menu text.",
+  "The door is tidy (0031); an intercom exists (0032) and that is how he will announce himself."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "常識知らず = lacking common sense/manners",
+   "subtext": "Self-deprecating but serious: lighting up while casing a door would be rude or reckless. 'I'm not that clueless', not a joke."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choosing to use the intercom instead of the door/knock; 使おう is a plan, not a command. Avoid 'Let's'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

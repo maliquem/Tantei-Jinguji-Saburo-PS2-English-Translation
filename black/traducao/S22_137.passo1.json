@@ -1,0 +1,28 @@
+{
+ "summary": "Iwabe's office: a hanging scroll; two katana on an antler-like stand with the short one wrongly on top; a new boss showing off.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "dry, mocking",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Two swords (long and short) on a stand like deer antlers, tasteless luxury (0003); he has heard the short blade goes on top, but here it is sloppy (0004).",
+  "He mocks a new boss trying to look important (0005)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "把 is probably a typo for 箔: 箔をつける = give oneself prestige; 付け焼刃 = last-minute show",
+   "subtext": "mockery of Iwabe as a green boss; translate as intended word"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,68 @@
+{
+ "summary": "A room inside the Lifeboat building called the rehab room (リハビリルーム), reached via the Lifeboat building; its look-around data is unfinished: Surroundings describe many CDs, a Jazz Corner target (Jazz Corner), and two dummy placeholder targets whose text is just 'It's something.' and 'It's a clerk.' Besides these: cigarette refusal lines (ready), shared self-talk copied from S10_029, movement choices (Go Out, Office, Cancel) and the save prompt.",
+ "tone_profile": "Jinguji's plain, short narration. The placeholder lines are flat and deliberately empty.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0083",
+   "mood": "neutral",
+   "pacing_hint": "arrival, cigarettes and shared self-talk; ready or copied boxes"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0094",
+   "mood": "neutral",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0107",
+   "mood": "flat",
+   "pacing_hint": "CD, jazz corner and dummy boxes: very short"
+  }
+ ],
+ "invariants": [
+  "Dummy text (0102-0107): 何かだ / 店員だ are test strings of the original; translate them as bland placeholder lines ('It's something.' / 'It's a clerk.') and the labels as 'Something' and 'Clerk'; do not invent content.",
+  "The target 'Jazz Corner' and CD lines come from a CD-shop template; keep them literal, no inventing of a shop name.",
+  "0089-0090 reuse 'Office' from S10_033/0145-0146 (ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Rehab room' (リハビリルーム): the room's role is not explained in this block."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Target name 'Jazz Corner' (a section of a CD shop); template leftover, likely unused in the finished game."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": "「何か」",
+   "subtext": "Placeholder target 'Something' and its two lines are test data; the Japanese text itself reads 'it is something.'"
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Placeholder: 'It's a clerk' (the target label is still 何か); test data, keep it bare."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

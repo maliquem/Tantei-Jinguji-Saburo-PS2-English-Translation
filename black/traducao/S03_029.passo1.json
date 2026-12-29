@@ -1,0 +1,87 @@
+{
+ "summary": "Jinguji reports by phone that the proof is found; Ninomiya will confront Abe himself and Jinguji keeps watch outside. Ninomiya summons Abe, who first deflects, mocks, and denies; Ninomiya refuses to be cowed and produces the evidence. The rest are menu texts in Ninomiya's office, where Ninomiya hands over the key to the Vice Director's Office.",
+ "tone_profile": "Taut confrontation; Ninomiya stiff and brave, Abe polite and sneering. Narration minimal.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "resolve",
+   "pacing_hint": "short phone exchange"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0031",
+   "mood": "cold confrontation",
+   "pacing_hint": "Abe's lines smooth, Ninomiya's stammering firm"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0071",
+   "mood": "everyday menu text",
+   "pacing_hint": "one line each"
+  }
+ ],
+ "invariants": [
+  "Abe is being confronted over his theft of drugs; he denies and counter-threatens through Ninomiya's earlier submission.",
+  "Jinguji will stay outside as lookout and not be present at the confrontation.",
+  "The vice director's office key came from the director (Ninomiya).",
+  "Ninomiya admits he gave in to Abe's threats before."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Scene break: time/place jump to the confrontation; Jinguji is not present"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Abe",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fishing: 'has the young lady caused more trouble?'; underlying contempt"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Abe",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大人しくさせてあげます = I'll make her behave; a veiled menace, keep ambiguous"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Abe",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This' is the evidence; what exactly is revealed in the next scene"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu target: look at the director (Ninomiya)"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Memory line: talked to the director and got the key; says nothing about which night"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

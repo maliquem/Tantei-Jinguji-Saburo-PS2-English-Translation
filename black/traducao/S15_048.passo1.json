@@ -1,0 +1,27 @@
+{
+ "summary": "Jinguji in a public place where smoking would be improper; item lines and a wanted poster. Almost nothing new; most boxes are prefilled.",
+ "tone_profile": "Neutral, routine.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "routine menu lines",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Jinguji will not smoke here. A wanted poster is on the wall (not identified)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "He says he is not so lacking in manners as to smoke here. Dry and self-aware."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

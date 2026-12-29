@@ -1,0 +1,259 @@
+{
+ "summary": "Jinguji questions Shouka, a former hostess of the closed club Lily, about her coworker Sachiko Suda (working name Norika), who is wanted for the case. Menu-driven: Observe, Ask (how long she worked at Lily; her working name; her job there; closeness to Sachiko; Mutsumi Ichikawa's character, closeness and contact; Sachiko's work; where Sachiko is now), Show (the photo of Sachiko), Smoke, Notebook, Items, and End Questions. Main findings: Shouka worked at Lily about a year until it went under; her working name is the same as her name and she dislikes using it now; Sachiko was not close to her (same age, a popular, sharp hostess, a bit quick-tempered, left soon after Shouka joined); the person closest to Sachiko was Mutsumi Ichikawa (working name Kaede, the big-sister type), who lives in a large apartment building called Maison de Seagull in Nishi-Shinjuku and may still be in touch with Sachiko; Shouka does not have the phone number with her.",
+ "tone_profile": "Soft, shy and gentle on Shouka's side (polite desu/masu, trailing off); Jinguji kind and a little protective, casual with her (calls her by given name). Light humor in her self-doubt about hostess work, no jokes at her expense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "gentle, careful",
+   "pacing_hint": "opening and observation: his impression of her, depending on how well she trusts him"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0045",
+   "mood": "shy, warm",
+   "pacing_hint": "Shouka's time at Lily, her working name, and the choice about whether she is bad at hostess work; she is hurt by one answer and cheered by the other"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0098",
+   "mood": "informative, friendly",
+   "pacing_hint": "Sachiko and Mutsumi: who was close to whom, Mutsumi's address, Sachiko's character and whereabouts"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0128",
+   "mood": "quiet",
+   "pacing_hint": "Show / smoke / notebook / items, and the choice to end the questioning"
+  }
+ ],
+ "invariants": [
+  "Shouka worked at Lily from the summer three years ago until it closed: just under a year. Sachiko left soon after Shouka joined; they are the same age.",
+  "Shouka was not close to Sachiko; Mutsumi Ichikawa (working name Kaede, the 'big sis' of the club) was. Mutsumi may still be in touch with Sachiko. Shouka and Mutsumi keep in touch from time to time; Mutsumi quit the club partway.",
+  "Mutsumi's home: a big apartment building called Maison de Seagull (メゾン・ド・シーガル, colored text {c1}…{c0}) in the Nishi-Shinjuku area; Shouka can only give a rough location and has been there a few times.",
+  "Shouka did not bring her notebook with her phone numbers, so she cannot give Mutsumi's number; in the other branch (low trust) she simply declines to give a woman's number.",
+  "Sachiko's working name at Lily was Norika (ノリカ); Shouka confirms the photo is the Norika / Sachiko she knew.",
+  "Shouka's own working name at Lily is the same 祥香 (Shouka); she says it felt like someone else's name so she could do the job, and is embarrassed to use it now.",
+  "Whether Shouka is good or bad at hostess work: in the 'yes' answer she is hurt; in the 'no' answer she is cheered. Jinguji says kindly she could keep any customer happy.",
+  "If there are no cigarettes, Jinguji pockets a spare pack from the office stock; Jinguji's smoking is tied to his resolve to treat her carefully (she is delicate) and to listen well."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Well…' then 'time to hear what Shouka knows about Sachiko'. Uses full-width ellipsis ……; write one …"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She looks down: he feels as if he is grilling a young, innocent woman. The three observation states (head down / polite distance / fully trusting) show her trust level."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls her by given name, no honorific; she answers politely (です/ます)."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "源氏名",
+   "subtext": "Her working name was also Shouka (the same as her real given name, per the text of 0018 she wanted a name that would let her feel like someone else but ended up with her own). 'Genji-na' = hostess working name; do not explain the term."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, hurt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Are you asking because I look bad at that kind of thing?' She suspects he thinks she is no good as a hostess."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ああ。' answers her question 'is that why you're asking?' with yes; ready-made English begins with 'Yeah.' and continues in 0029."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "casual, frank",
+   "register_shift": null,
+   "idiom_or_pun": "こびる / 下世話な冗談",
+   "subtext": "He means he can't picture her fawning over men or laughing at crude jokes: a compliment about her character, but she takes it as criticism of her job."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, wounded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks he sees her job as lesser. Later lines (0032-0035) show she still loves the job, but doubts herself."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": "relieved",
+   "idiom_or_pun": "嘘でも",
+   "subtext": "'Even if it's a lie' = even if you're just being nice, it gives me confidence. She calls him 神宮寺さん: 'Mr. Jinguji'."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, casual",
+   "register_shift": null,
+   "idiom_or_pun": "かえで姉さん",
+   "subtext": "'Big sister Kaede': Kaede is the club working name; real name Mutsumi Ichikawa. 'Sis Kaede' / 'Kaede'; keep 'Kaede' (working name) and 'Mutsumi Ichikawa' (real name)."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shouka",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "市川睦美さん",
+   "subtext": "Jinguji uses the full name with さん: polite about a third party (a woman he has not met); English 'Mutsumi Ichikawa' or 'Ms. Ichikawa'."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "男らしい",
+   "subtext": "Tall, imposing and beautiful, yet 'manly' in manner; Shouka apologizes for the odd phrase. Positive description, not mocking; Jinguji says he gets what she means."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, awkward",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refuses to give Mutsumi's number (not enough trust). In the next branch she is happy to talk but left her notebook at home."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "メゾン・ド・シーガル",
+   "subtext": "The coloured text is a place that goes into the notebook; 'a big apartment building' (マンション = large modern apartment block). Keep name consistent with the S41 glossary: Maison de Seagull."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "アバウト",
+   "subtext": "'I can only be vague about it; sorry'. English slang 'about' is not needed."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sachiko: sharp, a good talker, popular with customers, 'unlike me' (Shouka is the same age but feels less mature)."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite, light",
+   "register_shift": null,
+   "idiom_or_pun": "玉にキズ",
+   "subtext": "'Her only flaw was that she was a bit quick to fight.' Said with a small laugh; the 'se' branch means the player has already seen her photo or notes that Sachiko is violent."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nameplate is a dash and no 「」, but this is Shouka speaking: 'You already gave me your card a moment ago.' Same line as 0119 (labelled 祥香). Reply when Jinguji tries to hand her the card again."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No 「」 in the original: 'What is that?' when Jinguji shows her something she has no connection to."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "買い置き",
+   "subtext": "'No cigarettes; I stuffed the spare pack from the office stock in my pocket.' Not the sentence 'I lit a cigarette' (0112, 0115 ready-made)."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She has a delicate side; I should be careful not to hurt her with a careless word.' Refers to Shouka."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Shouka",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ごつい顔",
+   "subtext": "No quotes in the original: 'What a rough-looking face.' Reacts to an item (probably a photo of a hard-faced man); the item is not specified in this block."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I got valuable information; the rest depends on me' = he now has to work out what to do with it."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not enough asked yet; ending now would let Shouka go home. Why the 'End Questions' option is a warning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

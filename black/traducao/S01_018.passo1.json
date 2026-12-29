@@ -1,0 +1,76 @@
+{
+ "summary": "Jinguji outside Smile Mart (convenience store) at night. Same structure as S01_013/016: scene-setting, result lines for this shop (the clerk was tougher than expected), destination menu, and idle remarks.",
+ "tone_profile": "Dry first-person narration; plain menu text.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "tired",
+   "pacing_hint": "scene-setting"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0023",
+   "mood": "wry, rueful",
+   "pacing_hint": "smoke lines then short thoughts"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0076",
+   "mood": "functional",
+   "pacing_hint": "menu text and prompts"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0089",
+   "mood": "observant, idle",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "0020-0021: the convenience-store clerk (Kisae in the main plan) was tougher than expected; wrong opponent today, try again another day.",
+  "0057: Smile Mart clerk was no use; try again when a different clerk is on.",
+  "0059: the shop name 漫画キャッスル is a typo for まんがキャッスル; translate as Manga Castle.",
+  "0085: Smile Mart is a favorite of Hazuki's and she goes there often.",
+  "0083: Smile Mart is not a big chain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "とりあえず: here simply 'at least / for the moment', not a stock 'for now'."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "the convenience store clerk",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The clerk from before' = the one he just talked to; she turned out tougher than expected."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Dry joke: cars keep passing behind him but no people.",
+   "subtext": null
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "the clerk",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can see the idle clerk standing at the register."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

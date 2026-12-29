@@ -1,0 +1,61 @@
+{
+ "summary": "Shortly after midnight, Jinguji waits outside Ninomiya General Hospital for the right moment to break in. Ninomiya phones: Abe has gone to the on-call room after visiting the pharmacy area. Jinguji gives it ten more minutes. Mostly menu/target boxes with night-time and spare-key remarks.",
+ "tone_profile": "Quiet, tense, nighttime noir; short dry thoughts; nothing lingers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "waiting, steeling himself",
+   "pacing_hint": "very short, fragments"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0037",
+   "mood": "procedural phone call",
+   "pacing_hint": "clipped, practical"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0074",
+   "mood": "cold, still night",
+   "pacing_hint": "atmospheric one-liners"
+  }
+ ],
+ "invariants": [
+  "Time is about 00:20, around midnight; Jinguji moves at 00:30 (言い 12時30分).",
+  "Abe went toward the pharmacy about 23:30, then back to his room, then to the on-call room; by his usual pattern he won't return to the vice director's office until morning.",
+  "Jinguji waits 10 more minutes in case Abe comes back for something.",
+  "Ninomiya permits cell phone use in the vice director's office; Ninomiya is having Abe watched.",
+  "Jinguji is alone; nobody is around."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "12:20 at night, not noon; two hours of waiting"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asking permission to use a phone inside the hospital (interference with equipment)"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "12:30 = half past midnight"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

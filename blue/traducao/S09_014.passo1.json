@@ -1,0 +1,267 @@
+{
+ "summary": "White Road, 6/15: the band (Shiohama, Kirino, Hidari) rehearse and brief Jinguji. KEY branches on Eddie's granddaughter's name. Branch A (before he has met her): Shiohama suddenly remembers that the title 'Blue Over the Blue' plays on the proverb 藍より青し, so the 藍 gives the name Aiko; Hidari and Kirino agree; Jinguji asks if she is 'Edo Aiko'; they say her mother's surname, Hibino, so she is Aiko Hibino; none of them has ever met her. Branch B: Jinguji asks them the name; Kirino remembers only 'Aiko' (in sound), Hidari confirms; Jinguji had assumed the name would carry 'blue' like the title. Branch C (after he has found her): Jinguji tells them she is in Shinjuku but refuses to know Eddie; the band, shaken, realize the song must be heard beside her; they ask Jinguji to persuade her. Targets: band members, instruments, the tape deck.",
+ "tone_profile": "Warm, affectionate band banter turning to wistful sorrow. Old men: Shiohama excitable and a bit of a clown (ワシ), Kirino blunt-warm (あたし, male), Hidari dry. Jinguji polite and steady with them, narration quiet and moved.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "bright, expectant",
+   "pacing_hint": "scene card, then Shiohama shouting after a take"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0217",
+   "mood": "routine, team spirit",
+   "pacing_hint": "smoking refusals, shared recaps, prepared dialogue"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0261",
+   "mood": "insight, wry fondness",
+   "pacing_hint": "name-recall branches; the title's meaning clicks; short back and forth"
+  },
+  {
+   "start_line_id": "0262",
+   "end_line_id": "0343",
+   "mood": "heavy, compassionate",
+   "pacing_hint": "slow exchange after Jinguji reports on Aiko; band reaches a plan"
+  }
+ ],
+ "invariants": [
+  "Scene card: June 15, White Road (keep {a2}{c2}{xfe03} codes, no leading spaces).",
+  "The song is nearly done: only part of the chorus is missing.",
+  "The title 'Blue Over the Blue' is a play on 藍より青し: the 藍 (indigo) of Aiko; 'blue' alone does not give the name. The band only remembers the sound あいこ, not the kanji, until Shiohama links the proverb.",
+  "Eddie's family name is Edo; Aiko uses her mother's surname, Hibino. The band has never met her and cannot say whether she has visited Eddie.",
+  "The band knows of the death of Eddie's son and his wife (心中) and sees why Eddie never spoke of his family; do not specify more than the text.",
+  "The song only means something to Eddie if he hears it beside his granddaughter; the band asks Jinguji to persuade Aiko to meet Eddie, and he accepts as part of the job.",
+  "They call Jinguji 'Detective'; Jinguji speaks to them politely."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0218",
+   "resolved_subject": "Shiohama",
+   "addressee": "Hidari, Kirino, Jinguji",
+   "register_level": "excited, casual old man",
+   "register_shift": null,
+   "idiom_or_pun": "「『藍より青し』の『藍』だ。それで・・・藍子だよ！」: the proverb 藍より青し (the blue from the indigo is bluer than the indigo; student surpasses master); its 藍 is the name's 藍",
+   "subtext": "KEY pun. He cannot recall the name until the proverb brings it. English must give Shiohama a memory jog that lands on 'Aiko' through 'indigo' (ai = indigo; ko = child): same logic, same answer. 'Blue Over the Blue' stays as written."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama, group",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "「『ブルー、オーバー・ザ・ブルー』ってのは/そういう意味だったんだな！」: so that is what the title means",
+   "subtext": "Delighted click: the title is the proverb (bluer than the indigo) and also 'Blue' = her nickname hidden in it."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Kirino",
+   "addressee": "group",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「エディらしいというか」: so very Eddie, to hide her name in the title",
+   "subtext": "Wry affection for Eddie's cleverness; Kirino speaks as a man."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「江戸藍子」: Edo is Eddie's real surname (江戸正国), from which 'Eddie' comes",
+   "subtext": "He assumes she has Eddie's surname; Hidari corrects (0222): it is her mother's."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「母方の苗字」: her mother's surname",
+   "subtext": "Hidari trails off hunting for the name; Kirino supplies Hibino in 0223."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "murmur",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He repeats the full name to store it. In this branch he has not yet linked it to anyone."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual, a bit rueful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Until just now we couldn't even recall her name': proof that none of them knows her."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worth hunting for; 0232 hopes she might turn up easily."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「あいこ」: given in kana only, as a sound",
+   "subtext": "He remembers the reading but not the kanji; do not give the spelling 'Aiko' meaning yet."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks if any of them knows Eddie's granddaughter's name."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual, unsure",
+   "register_shift": null,
+   "idiom_or_pun": "「あいこ」",
+   "subtext": "Same hazy memory as 0243."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「てっきり曲名と同じ、/青がつくものと思っていたが・・・」: he had taken for granted that her name would contain 青 (blue), like the song title; 'Aiko' has no 'blue'",
+   "subtext": "KEY. He only knows the nickname 'Blue' and the title; hearing 'Aiko' he thinks he was wrong. He has not yet connected 藍 (indigo). English: his assumption is that the name would have 'blue' in it, and it doesn't, so 'Wrong again?'; this must stay consistent with the later indigo link. Do not let him say 'indigo' here."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's Aiko-san, I'm fairly sure' (さん for a granddaughter he's never met)."
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "worried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reads Jinguji's face and asks what is wrong."
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「日比野藍子との事」",
+   "subtext": "He tells them in as much detail as he can about the earlier meeting with Aiko Hibino and her refusal; no content is given."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Hidari",
+   "addressee": "group",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「息子夫婦の心中の件」: the way Eddie's son and his wife died (心中 = double suicide / murder-suicide)",
+   "subtext": "Keep the band's term; do not add details or say who was responsible."
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Shiohama",
+   "addressee": "group",
+   "register_level": "emotional old man (ワシ)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm sad' - he nearly cries for Eddie."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Hidari",
+   "addressee": "group",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「とんだ思い違い」: a big misunderstanding",
+   "subtext": "They had thought finishing the song was enough; it isn't. 0304-0306 land the point: it has to be heard next to his granddaughter, else it is not 'Blue Over the Blue' for Eddie."
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "Kirino",
+   "addressee": "group",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hearing it next to his granddaughter' completes Hidari's sentence; the 'Blue' of the title is Aiko herself."
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "Shiohama",
+   "addressee": "group",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「藍子ちゃん」: -chan, affectionate for a girl he never met",
+   "subtext": "No honorific in English; 'Aiko' alone carries the warmth."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "wheedling",
+   "register_shift": null,
+   "idiom_or_pun": "「物は相談なんだが」: 'I've got something to ask you'",
+   "subtext": "He does not finish; Jinguji finishes his request in 0311."
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "dry, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「本当に調子がいいんだから」: you really are a smooth operator / always fishing for favors",
+   "subtext": "Affectionate rib at Shiohama ('Shio'); Hidari calls him 塩さん."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You were hired to find a song, and we're asking this too': a courteous check."
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「彼女が『ブルー、オーバー・ザ・ブルー』に/繋がる以上」: since she is tied to the song",
+   "subtext": "He accepts because she is part of the song."
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "Shiohama",
+   "addressee": "group",
+   "register_level": "mournful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Poor Eddie… I couldn't bear it' (ワシ)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

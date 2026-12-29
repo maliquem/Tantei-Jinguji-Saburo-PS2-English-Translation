@@ -1,0 +1,44 @@
+{
+ "summary": "Developer test menu and test captions: background display test, character display test, BGM test, continuous movie playback. Captions explain what the test is showing at each step.",
+ "tone_profile": "Terse technical test captions, casual developer voice. Not narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "functional",
+   "pacing_hint": "menu labels"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0026",
+   "mood": "playful-technical",
+   "pacing_hint": "one caption per box"
+  }
+ ],
+ "invariants": [
+  "0005 carries color codes {c1}{c2}; keep them around the same words.",
+  "0008/0014/0015: Kuma (熊さん) appears suddenly, then Youko cross-fades in; the test uses Kuma and Youko sprites.",
+  "0023: movie playback starts 5 seconds after the button is pressed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いかかでしたか = typo of いかがでしたか: 'How was that?', a developer addressing the tester."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "クロスフェードらしいぞ = 'looks like a crossfade', casual note to self."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,87 @@
+{
+ "summary": "Visiting room at the detention house: Kuki behind glass snaps at Jinguji, who asks if he is still hiding something. Kuki, who is his client, orders him to find the culprit. Description of the room, glass, guard and door.",
+ "tone_profile": "Cold, claustrophobic; Kuki barks and insults; Jinguji answers dry and contemptuous.",
+ "beats": [
+  {
+   "start_line_id": "S13_083_0000",
+   "end_line_id": "S13_083_0117",
+   "mood": "tense meeting, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_083_0118",
+   "end_line_id": "S13_083_0146",
+   "mood": "oppressive observation",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "S13_083_0147",
+   "end_line_id": "S13_083_0154",
+   "mood": "hostile exchange, standoff",
+   "pacing_hint": "barked lines"
+  }
+ ],
+ "invariants": [
+  "Kuki is Jinguji's client (he pays him); he orders him to find the culprit.",
+  "Jinguji asks if Kuki is still hiding something; Kuki dodges.",
+  "Jinguji reluctantly helps because he cannot let a man be wrongly charged.",
+  "The visiting room is about 6 tatami mats, with glass partition and a guard."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_083_0113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「動物園のごとき面会室」",
+   "subtext": "Likens the visiting room to a zoo (people behind glass)."
+  },
+  {
+   "line_id": "S13_083_0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「悪くないが」",
+   "subtext": "Wry thought: keeping Kuki locked up is not a bad idea, but he needs him."
+  },
+  {
+   "line_id": "S13_083_0133",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "「貴様」",
+   "subtext": "Insulting 'you'; he snaps because Jinguji stares at the guard."
+  },
+  {
+   "line_id": "S13_083_0147",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant",
+   "register_shift": null,
+   "idiom_or_pun": "「探偵」",
+   "subtext": "Calls him 'Detective' as a contemptuous bare address."
+  },
+  {
+   "line_id": "S13_083_0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "rough",
+   "register_shift": "Jinguji drops politeness with Kuki",
+   "idiom_or_pun": "「自分の立場がわかっていない」",
+   "subtext": "Kuki is the one behind glass and still acts like a boss."
+  },
+  {
+   "line_id": "S13_083_0151",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant",
+   "register_shift": null,
+   "idiom_or_pun": "「雇っているのは俺なんだぞ」",
+   "subtext": "'I'm the one who hired you': he is the client."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,62 @@
+{
+ "summary": "Lifeboat conference room, June 22. Jinguji finds Mika there. Look-around boxes (whiteboard, phone, Mika) and a short talk where Mika teases him: did he come just to see her?",
+ "tone_profile": "Light, slightly flustered. Mika is bright and teasing; Jinguji is caught off guard and says little. Narration is dry and self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0178",
+   "mood": "calm, idle",
+   "pacing_hint": "independent look boxes; each branch stands alone"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0188",
+   "mood": "playful, awkward",
+   "pacing_hint": "quick back-and-forth; Jinguji's silences carry the joke"
+  }
+ ],
+ "invariants": [
+  "Mika calls him 探偵さん = 'Detective'.",
+  "0183 Mika says it was a joke, then 0184 turns it back on him ('or is it true?'); Jinguji never answers.",
+  "Jinguji has no business here (0180); he is just passing through."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0164",
+   "resolved_subject": "Mika (the one who would erase the board)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He imagines Mika is the type to wipe the board clean herself after meetings, without being asked."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji (came to see her)",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mock-flirting: 'If you came to see me, just say so.' Not a real advance."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration (thought)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He honestly does not know how to answer; comic helplessness, not romance."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "居づらい = uncomfortable to stay, awkward",
+   "subtext": "Mika keeps pressing; he wants out."
+  }
+ ],
+ "model_used": "claude-opus"
+}

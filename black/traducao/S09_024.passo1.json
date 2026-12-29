@@ -1,0 +1,134 @@
+{
+ "summary": "Jinguji waits on Yasukuni Street for Touko, smoking and growing impatient. She arrives late with a flirtatious excuse. In the other branch, after their meeting, she sets the same time and place for tomorrow, and he privately wonders how far to trust her.",
+ "tone_profile": "Dry noir narration; Touko teasing and brisk; Jinguji clipped and wary.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "expectant",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0011",
+   "mood": "wary, businesslike",
+   "pacing_hint": "Touko brisk, he trails off"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0027",
+   "mood": "idle, impatient",
+   "pacing_hint": "smoking beats while waiting; the last line is cut off by her voice"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0032",
+   "mood": "teasing",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0059",
+   "mood": "restless",
+   "pacing_hint": "waiting beats; same arrival repeated for the second wait branch"
+  }
+ ],
+ "invariants": [
+  "Touko arrives late; she says she could not decide what to wear 'since it's a date'; Jinguji rejects the label.",
+  "After the meeting: they will meet again tomorrow at the same time and place; Touko wants to hear who 'they' are soon, given his progress.",
+  "Jinguji does not fully trust Touko and thinks he must watch his back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The end-of-meeting exchange; same place and time tomorrow."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The original sentence is unfinished: 'keeping in close contact is only natural' (the subject drops). She is justifying tomorrow's meeting."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, pushy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She presses him to reveal who 'they' are; do not say who 'they' are, only 'them'."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reluctant assent; she has already left."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sentence breaks off mid-reach for a cigarette, interrupted by her voice in the next box."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The plaque is 'Touko's voice': she speaks from off-screen. 神宮寺さん is a teasing polite form; per the address table she says bare 'Jinguji'."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, flirtatious",
+   "register_shift": null,
+   "idiom_or_pun": "デート = date",
+   "subtext": "She is mocking, not serious."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual, curt",
+   "register_shift": null,
+   "idiom_or_pun": "いつから、そんなものになった = since when did this become that",
+   "subtext": "He rejects 'date': 'Since when is this a date?'"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "つれない = cold, unresponsive",
+   "subtext": "She says he is being cold; the box ends in 'まあ、いいわ' dropped (let it go)."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off mid-sentence like 0027."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,37 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Door reminder, then the cupboard in stages: a small cupboard in the light; the earlier intruder opened it and hid the key; he remembers someone opening it; it is a storage cupboard with a toolbox; finally the cupboard where the screwdriver was.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "alert, deducing",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "Someone entered the room earlier, opened and closed the cupboard and hid its key somewhere; Jinguji saw this from hiding.",
+  "The cupboard cannot be opened until he finds that key; it holds tools (toolbox, a screwdriver)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "the earlier intruder (a man, unnamed)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さっきの奴 / あいつ = that guy from before",
+   "subtext": "keep him as vague as the Japanese; no name or gender beyond 'that guy'"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the earlier intruder",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

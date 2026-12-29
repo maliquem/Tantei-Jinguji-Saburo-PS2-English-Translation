@@ -1,0 +1,433 @@
+{
+ "summary": "Morning, the office. Jinguji comes back at dawn; Youko notices his tired face and does not smell liquor on him; he says he was drinking and she sees through it. A phone rings (Forensics results he expects). Branch: he reaches the door and finds Fumie there; she asks about Touko Himuro; he invites her in. Branch: phone call from Kumano; Jinguji cuts it short to go see him.",
+ "tone_profile": "Youko: warm, worried, trailing sentences, polite. Jinguji: tired, evasive, curt. Fumie: slow, apologetic, very polite. Kumano on the phone: brisk, friendly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "tender, worried",
+   "pacing_hint": "Youko pushes gently; he deflects"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0026",
+   "mood": "restless, pressing",
+   "pacing_hint": "smoking branches resolve to action"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0061",
+   "mood": "functional menu text, then a surprise at the door",
+   "pacing_hint": "Fumie's entrance is the turn"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0087",
+   "mood": "functional",
+   "pacing_hint": "target text"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0095",
+   "mood": "urgent, clipped",
+   "pacing_hint": "phone call; ends abruptly"
+  }
+ ],
+ "invariants": [
+  "Youko does not mention Touko, and Jinguji says nothing about last night. Do not add either. He says he 'was drinking' (0003); she notes he doesn't smell of liquor (0004). Keep the mismatch as is.",
+  "Fumie's question (0055) 'Do you know a woman named Touko Himuro?' is a polite opener: she already knows he does (Touko referred her); she is hedging because she lied earlier (see S12_003 0056). Keep it a question.",
+  "Kumano's call: no progress in the investigation, but Forensics found things; Jinguji says he'll come right over and hangs up before Kumano can finish (0092-0095). S12_006 confirms he cut the call.",
+  "Youko: 'Boss'; Jinguji: Youko. Fumie: Mr. Jinguji; Jinguji: Mrs. Kitagawa. Kumano: Jinguji; Jinguji: Kuma.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, worried",
+   "register_shift": null,
+   "idiom_or_pun": "朝帰り = coming home in the morning (after a night out)",
+   "subtext": "she says it gently; she senses something is wrong"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he gives a reason that doesn't quite fit; ちょっと = a little, vague"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, trailing",
+   "register_shift": null,
+   "idiom_or_pun": "お酒臭くない = you don't smell of liquor",
+   "subtext": "she catches his lie but won't push; sentence trails off"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, concerned",
+   "register_shift": null,
+   "idiom_or_pun": "疲れた顔 = a worn-out face",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a reason that is true and incomplete; no detail"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, gently insistent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "puts his rest before the coffee"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, pleading",
+   "register_shift": null,
+   "idiom_or_pun": "たまには = just this once, for a change",
+   "subtext": "a soft scolding with a plea"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, anxious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "worry rising"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, anxious",
+   "register_shift": null,
+   "idiom_or_pun": "倒れる = collapse",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration, groggy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wakes or turns; phone ringing is the next beat"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "ようやく = at last",
+   "subtext": "he assumes it's the Forensics report"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a thin hope; the final な is a muttered aside"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plain resolve"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "一刻も早く = as soon as possible",
+   "subtext": "serial stabbing case; he doesn't name a suspect"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he decides to stop smoking and get going"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "グズグズ = dawdle",
+   "subtext": "self-scolding"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reaches for the knob; trailing, the door opens from outside in the next box"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "surprise; she is already at the door"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mrs. Kitagawa, with a question mark"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "narration; 北川文枝 stands there"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "唖然 = stunned, speechless",
+   "subtext": "plain narration"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "押し掛ける = turn up uninvited",
+   "subtext": "she is apologizing for the unannounced visit"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks what's going on, kindly"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she hesitates; keep it short"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": "ご存知ですか = do you know (honorific)",
+   "subtext": "a hedged opener; she wants to see if he will speak of Touko first"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, restrained",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a quiet yes; the dots hide his own feelings"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he guesses why she has come; the dots are a pause"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same as 0054"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": "お時間 = your time",
+   "subtext": "she asks if he has time; courtesy"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he sets aside his rush"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he invites her in"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a plain observation: the office is as it always was"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "an odd quiet; no explanation"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he knows she's out; the dots are an undertone of worry"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plain narration"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the peace is strange, given what has happened; keep it understated"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "もしもし = hello (phone); 熊野だよ = it's Kumano",
+   "subtext": "casual friendliness"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": null
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he jumps to Touko Himuro; 'Himuro' here, never Touko, in dialogue"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, official",
+   "register_shift": null,
+   "idiom_or_pun": "捜査上の進展 = developments in the investigation",
+   "subtext": "no news, but Forensics found things"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, abrupt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he cuts the call short in his hurry"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "電話でも = over the phone would do",
+   "subtext": "surprised; the dots cut off a protest"
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "short resolve, he hurries"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,96 @@
+{
+ "summary": "Jinguji outside his office building in the gloom, thinking through what to do next: the Lifeboat attack, Eddie's collapse, Kuki's arrest, Genda's tie to the Lifeboat. Many narration variants about whom to question (Sai, Mika, Aiko, Chau and the four others, Maeda, Kuma, Youko, Chou), the vending machine and surroundings.",
+ "tone_profile": "Dry, weary, practical; Jinguji talks himself through leads. Short sentences, a few wry asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "gloomy",
+   "pacing_hint": "arrival, cigarette variants"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0099",
+   "mood": "pensive",
+   "pacing_hint": "two to four short thought lines per lead"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0204",
+   "mood": "idle",
+   "pacing_hint": "look-around menus"
+  }
+ ],
+ "invariants": [
+  "Genda, the man Kuki supposedly killed, was tied to the Lifeboat (0017).",
+  "Five clients: Chau, Takashina, Yabunaka, Asou, Saiga (0047). Lifeboat staff: Sai (director), Mika, Aiko.",
+  "Chau and Takashina skipped work on the night of the attack (0057); this comes from Maeda.",
+  "Jinguji already has the five clients' addresses at 0049."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "「廃墟然」 = looking like a ruin.",
+   "subtext": "Bleak weather mirrors his mood."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At the police station entrance (玄関), the Lifeboat group and Kuki crossed paths and their faces were 'not ordinary' (尋常じゃない). Refers to what Jinguji saw after the attack."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「歌舞伎町の番人」: 'Kabukicho's watchman' = Yodobashi Station.",
+   "subtext": "Light metaphor, keep it."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mika told him where Youko is now; Youko is also tied to the Lifeboat (0053 'one more familiar face')."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Chou, I hope his memory is all right': Chou (the homeless friend) may have seen Chau; keep the worry mild."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「日本語学校」 = Japanese-language school that Chau attends; they can meet in front of it after class."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chau said he had 'become nicer to homeless people', so he knows some by name; Jinguji thinks of Chou."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

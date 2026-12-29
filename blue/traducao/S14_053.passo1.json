@@ -1,0 +1,71 @@
+{
+ "summary": "In front of the Lifeboat building. Variant 1: Youko waits outside and confronts Jinguji for investigating Genda's death for Kuki and suspecting Aiko and the others, then goes inside. Variant 2: after getting the videotape from Youko, he returns and worries about verifying it, as if he doubted her. Unready: all the Youko dialogue, the monologue, the Surroundings, Lifeboat, Entrance, Bulletin Board targets.",
+ "tone_profile": "Painful, restrained; Youko hurt and formal; Jinguji quiet and self-reproaching; dry narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0030",
+   "mood": "hurt, tense",
+   "pacing_hint": "short exchange, pauses in boxes"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0040",
+   "mood": "heavy, quiet",
+   "pacing_hint": "short broken thoughts"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0193",
+   "mood": "lonely",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Youko now works at the Lifeboat; she calls Jinguji 'Boss'; he calls her 'Youko'.",
+  "She says 'everyone told me'; the group already guessed Jinguji works under Kuki's job (0028).",
+  "Jinguji has not finished the Aiko job; this is another job (別件).",
+  "Youko has only heard about Kuki ('a terrible man'), never met him.",
+  "Do not reveal that Youko and the group staged the scene; her reaction is hurt and plain, not guilty or sly.",
+  "In variant 2, the tape is to be checked by Kuma; 'what was missing' is vague (0039)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hurt",
+   "register_shift": null,
+   "idiom_or_pun": "藍子さんの事を調べていたはずでは？ = you were supposed to be investigating Aiko",
+   "subtext": "She knows he was hired about Aiko and accuses him of switching sides."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "信じられません = I can't believe it",
+   "subtext": "Disbelief and hurt that he is suspecting them; not a statement about Genda."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "まるで彼女の言葉を疑っているみたいだ",
+   "subtext": "He is having a tape checked because he cannot take her word for it: it feels like doubting her."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "欠けているものの正体 = what was missing",
+   "subtext": "He realizes what has been missing since she left (trust or her company); keep it vague and unsaid."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

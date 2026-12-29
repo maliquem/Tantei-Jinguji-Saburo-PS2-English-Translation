@@ -1,0 +1,104 @@
+{
+ "summary": "Night at the door of Sawaguchi's flat in the Ichigaya building: empty-pack/no-smoking lines (fixed), reused Eddie-hunt monologues, item descriptions, menus (Go Out), then close observation of the door (mailbox, peephole, lock), the intercom, the nameplate (odd symbols left by burglars/salesmen) and the electric meter (a detective's trick to tell if someone is only pretending to be out).",
+ "tone_profile": "Dry, procedural, slightly self-mocking detective details; he is polite about hour (too late to ring).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0098",
+   "mood": "routine",
+   "pacing_hint": "reused fixed lines and monologues"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0120",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0146",
+   "mood": "observant, dry",
+   "pacing_hint": "door, intercom, nameplate, electric meter: short procedural thoughts"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; it is night. Sawaguchi lives alone (nameplate 澤口 忠雄); no newspapers in the mailbox, so he is not away on a long trip.",
+  "He does not ring the bell because it is too late to call on someone (0134-0135). The electric meter spinning fast suggests Sawaguchi is probably at home (0145-0146).",
+  "The odd symbol under the nameplate is a mark made by burglars or salesmen who check on a house; harmless if a salesman, worth caution if burglars."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice reply: he decides to go outside."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reasoning from an empty mailbox slot: no accumulating newspapers means no long trip; 0124 adds the caveat that he may simply take no paper."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「縦より横がピッキングし難い」 = keyholes are said to be harder to pick horizontally than vertically",
+   "subtext": "Hearsay ('らしい'), keep it hedged."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: he should not worry about other people's locks (he is a detective who might be tempted)."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Sawaguchi works with sound he might not hear the chime."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「澤口　忠雄」",
+   "subtext": "Nameplate in quotes: the kanji name 澤口 忠雄 (Tadao Sawaguchi); the inference is only that he lives alone."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'みるよう' is a typo for みよう; he'll check his office nameplate too, though there's nothing worth stealing."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「探偵のイロハ」 = detective ABCs",
+   "subtext": "居留守 = pretending not to be home; checking the electric meter is a classic way to tell."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,284 @@
+{
+ "summary": "Yodobashi Station, interrogation room, after Kuki's arrest for Genda's murder. Mostly Jinguji's thought boxes keyed to the player's choices (smoking not allowed here, where to go next, goals after Eddie woke, the Lifeboat five, Kuki), plus the target boxes for the room and Kumano. Core scene: Kumano, angry at Kuki, reveals Kuki's bank account at Tokyo Shinjuku Bank with monthly transfers from Genda; Jinguji asks if Chau, Saiga, Takashina, Yabunaka and Asou also paid in (all do), Hibino does not.",
+ "tone_profile": "Jinguji's dry, tired noir narration, then a grave, angry-sad Kumano who confides as a friend. Dialogue spoken, short, with trailing ellipses.",
+ "beats": [
+  {
+   "start_line_id": "S11_032_0000",
+   "end_line_id": "S11_032_0003",
+   "mood": "weary, wry",
+   "pacing_hint": "short; he is led back to the same room again"
+  },
+  {
+   "start_line_id": "S11_032_0014",
+   "end_line_id": "S11_032_0100",
+   "mood": "reflective, resolute",
+   "pacing_hint": "paired thought boxes, each branch stands alone, no 'again'"
+  },
+  {
+   "start_line_id": "S11_032_0119",
+   "end_line_id": "S11_032_0156",
+   "mood": "brusque",
+   "pacing_hint": "same exchange repeated per target; keep identical"
+  },
+  {
+   "start_line_id": "S11_032_0167",
+   "end_line_id": "S11_032_0186",
+   "mood": "dull, cold room; Kumano gloomy and angry",
+   "pacing_hint": "descriptive, 1-3 short boxes per target"
+  },
+  {
+   "start_line_id": "S11_032_0187",
+   "end_line_id": "S11_032_0202",
+   "mood": "Kumano's rage and shame, Jinguji calming him",
+   "pacing_hint": "broken lines, silences, short replies"
+  },
+  {
+   "start_line_id": "S11_032_0203",
+   "end_line_id": "S11_032_0259",
+   "mood": "tense, investigative, then quiet",
+   "pacing_hint": "quick question and answer; Jinguji deduces aloud, then withholds his sources"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Kumano speaks washi style; Jinguji calls him Kuma, Kumano calls him Jinguji (神宮寺君).",
+  "Smoking is not allowed in the interrogation room; the player cannot smoke or use the phone here.",
+  "Jinguji was held in this same room for about half a day over the Gamou murder (0168); do not change the length.",
+  "Kuki's bank account is at Tokyo Shinjuku Bank; transfers came monthly for years from Teruyoshi Genda.",
+  "No bankbook was found, neither at Kuki's home nor on him.",
+  "Kuki arrested Genda twice and personally interrogated him, so he had leverage.",
+  "Chau, Saiga, Takashina, Yabunaka and Asou ARE in the account list; Hibino (Aiko) is NOT.",
+  "Jinguji does not tell Kumano where the names came from, so as not to disturb the investigation.",
+  "Jinguji says it is 'not just a killing'; Kumano admits it is only a hunch and asks him to forget it.",
+  "A press conference is about to start.",
+  "Kumano gives the account information although it is classified, because he owes Jinguji.",
+  "Eddie has regained consciousness (branch lines); Eddie refused the song search; Jinguji will keep searching."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_032_0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "この間といい = 'like the other time'",
+   "subtext": "refers to his earlier detention here over Gamou; he keeps ending up in this room"
+  },
+  {
+   "line_id": "S11_032_0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "曲探し = the job of finding Eddie's song",
+   "subtext": "this branch is after Eddie woke up; hope that the search might be over"
+  },
+  {
+   "line_id": "S11_032_0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ケリを付け = settle it, put an end to it",
+   "subtext": "一昨日の襲撃 = the attack by the Lifeboat five two days ago"
+  },
+  {
+   "line_id": "S11_032_0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is entering a room where the lawyer Hasegawa waits"
+  },
+  {
+   "line_id": "S11_032_0056",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "ご遠慮なさらずに = please don't hold back, come in",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_032_0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sarcasm about Kuki: the world might be better off if he stayed locked up; 世の中のためには is ironic"
+  },
+  {
+   "line_id": "S11_032_0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "塀の中 = behind bars",
+   "subtext": "うるさいやつ = Kuki, who is now in custody; Jinguji can ask freely"
+  },
+  {
+   "line_id": "S11_032_0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "格好のネタ = a perfect story for the media",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_032_0077",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "同じ事 = an earlier police scandal several years ago that also hurt Kumano; do not say which"
+  },
+  {
+   "line_id": "S11_032_0092",
+   "resolved_subject": "Kuki (not named)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "なりを潜めている = has gone quiet, lying low",
+   "subtext": "subject is dropped; fits Kuki in custody (next box 'ask everything'), not Kumano"
+  },
+  {
+   "line_id": "S11_032_0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "相棒 = buddy",
+   "subtext": "the stray cat, not a person"
+  },
+  {
+   "line_id": "S11_032_0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "半日ほど = about half a day; the original gives other durations elsewhere, keep as written"
+  },
+  {
+   "line_id": "S11_032_0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "懐かしい思い出ではあるが = wry: a 'fond memory' that still stirs anger"
+  },
+  {
+   "line_id": "S11_032_0189",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "借りがある = I owe you",
+   "subtext": "he breaks confidentiality out of gratitude and as a cop; 警官として is not an official capacity"
+  },
+  {
+   "line_id": "S11_032_0192",
+   "resolved_subject": "Kumano (about Kuki)",
+   "addressee": "Jinguji",
+   "register_level": "angry, old-fashioned",
+   "register_shift": "breaks down into short bursts",
+   "idiom_or_pun": null,
+   "subtext": "無実であろうとなかろうと = whether he is innocent or not, he is unforgivable to Kumano as a cop"
+  },
+  {
+   "line_id": "S11_032_0194",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he had believed even Kuki had a police sense of justice and calls himself a fool for it; past tense"
+  },
+  {
+   "line_id": "S11_032_0208",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ユスリ、あるいは、タカリ = extortion, or sponging/shaking down",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_032_0214",
+   "resolved_subject": "Jinguji (about Kuki)",
+   "addressee": "Kumano",
+   "register_level": "casual, thinking aloud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "直接受け取るために = Kuki went to the scene to collect payment in person this time, so no transfer; Jinguji does not explain further (0216)"
+  },
+  {
+   "line_id": "S11_032_0221",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "前歴 = prior record",
+   "subtext": "asks whether Kuki had handled Genda's earlier cases"
+  },
+  {
+   "line_id": "S11_032_0224",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "弱味を握る = hold a weakness over someone",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_032_0227",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "そう言えば = come to think of it",
+   "subtext": "he remembers the names on his own list and decides to ask about other remitters"
+  },
+  {
+   "line_id": "S11_032_0241",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "周達 = Chau and the others",
+   "subtext": "the five Lifeboat clients, not including Aiko"
+  },
+  {
+   "line_id": "S11_032_0245",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he withholds the source of the names; the stated reason is not to confuse the investigation"
+  },
+  {
+   "line_id": "S11_032_0248",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "シロ / クロ = white / black: innocent / guilty",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_032_0254",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "勘で = on a hunch; just a hunch; a cop should not speak on hunches, so he withdraws it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

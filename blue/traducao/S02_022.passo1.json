@@ -1,0 +1,53 @@
+{
+ "summary": "North side/crossroads of Shinjuku Central Park in rain; skyscrapers hidden in mist. Same variants, menu to entrance/south/west, targets: surroundings, ground puddles, Tocho, stairs.",
+ "tone_profile": "Gloomy and still; rain on pavement, flat gray sky.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "atmospheric",
+   "pacing_hint": "tops of the towers lost in rain"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0011",
+   "mood": "dry",
+   "pacing_hint": "no cigarettes"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0096",
+   "mood": "wry",
+   "pacing_hint": "job reminders (copies) and idle smoking"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0152",
+   "mood": "calm",
+   "pacing_hint": "menu to entrance/south/west, save"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0169",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, ground, Tocho, stairs"
+  }
+ ],
+ "invariants": [
+  "The park is a crossroads; almost no one around; puddles reflect a distorted city; rainwater runs down the stairs like waterfalls (0168-0169).",
+  "Target 階段 already has the English 'Stairs'.",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His idle body would benefit from the climb: mild self-mockery about being out of shape."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

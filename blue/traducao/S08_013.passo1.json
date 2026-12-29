@@ -1,0 +1,468 @@
+{
+ "summary": "Inside the White Road studio with SO-WHAT (Shiohama, Kirino, Hidari). Jinguji shows what he has found: his business card, the Django matchbook, a magazine, a tape, whisky bottles, an idol record, and above all Toba's record 'Blue Over the Blue'. The old men are eager and childlike; the record is a rough, unfinished piece with a sax credited only as 'Taka'. No one knows Taka; Jinguji half-recognizes the melody. Targets: Shiohama, Kirino, Hidari, the tape deck. No smoking in the studio.",
+ "tone_profile": "Warm, bantering old-men chorus; Jinguji polite with clients; narration dry but touched by their hope. Light humor from Shiohama's childishness and Hidari's nagging.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "expectant",
+   "pacing_hint": "entering the studio; three pairs of eyes turn to him"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0076",
+   "mood": "wry",
+   "pacing_hint": "no-smoking lines and the shared Eddie recap thoughts"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0112",
+   "mood": "polite, trusting",
+   "pacing_hint": "business card, matchbook, memo: short exchanges, then the old men's thanks"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0178",
+   "mood": "lively, nostalgic",
+   "pacing_hint": "reactions to each item (magazine, tape, record, idol record, whisky); the record scene is the one slower, important beat"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0200",
+   "mood": "neutral",
+   "pacing_hint": "menus, leaving, equipment"
+  },
+  {
+   "start_line_id": "0201",
+   "end_line_id": "0281",
+   "mood": "warm, hopeful, then baffled",
+   "pacing_hint": "targets: Shiohama, Kirino, Hidari, the deck; each member reacts to the missing 'Taka'"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Boxes 0019-0058 are the shared recap from S08_010 (same English).",
+  "SO-WHAT's motto 'Jazz makes miracles' (ジャズは奇跡を起こす) appears in 0205, 0232, 0233: use the same English each time; 0247: Jinguji says he took the job because he wanted to see a miracle.",
+  "The record's title is “Blue Over the Blue” (the title text is cut off after 'or…' in 0129). It is a provisional, unfinished piece; Eddie seemed reluctant to play it at the live where it was recorded. A guest tenor invited Eddie to a 'tenor battle' repeatedly.",
+  "The sax on the record is credited only as 'Taka' (タカ). No SO-WHAT member knows who Taka is; Kirino thinks the record predates SO-WHAT. Jinguji half-recognizes the melody but cannot say from where. Do not reveal who Taka is or where he heard the melody.",
+  "Hidari has played with Eddie for nearly 20 years (0264). Shiohama drinks beer and says 'Wash' ('わし'); the old men call Jinguji 'Detective'.",
+  "The studio blocks cell phones and smoking; Jinguji's cigarette lines in this block are refusals.",
+  "Box 0227 is labeled as Shiohama's speech but is narration: translate as narration, no quotes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'探偵さん' = 'Detective'"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "cordial, old",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reads Jinguji's face and guesses he found something"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, eager",
+   "register_shift": "stammers on the first word: 'そ、それで'",
+   "idiom_or_pun": null,
+   "subtext": "eager, hardly able to wait"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "SO-WHAT's three members",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「三人の視線が一斉に」 = three pairs of eyes at once",
+   "subtext": null
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Shiohama",
+   "addressee": "Kirino, Hidari",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'エディ…やっぱりいい曲を作るよな': they are praising Eddie's song (item not named here; keep generic 'song')"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he declines early thanks: the job is not finished"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sound is poor but audible; it is the tape"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he explains the tape was badly stored, so nothing more can be heard"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "borrowed from Toba (S08_012/0000 says it was handed over); keep each as written"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Kirino",
+   "addressee": "Shiohama",
+   "register_level": "casual, surprised",
+   "register_shift": null,
+   "idiom_or_pun": "「知らんかったな」 = I didn't know",
+   "subtext": "none of them knew this record existed"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "polite, reading aloud",
+   "register_shift": null,
+   "idiom_or_pun": "「ブルー、オーバー・ザ・ブルー、ないしは」 = 'Blue Over the Blue, or...'",
+   "subtext": "reads the title off the record; the alternate title is cut off and trails away; keep the cut-off"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "polite, thinking aloud",
+   "register_shift": null,
+   "idiom_or_pun": "「仮の曲」 = a provisional song",
+   "subtext": "he works out the piece is an unfinished draft"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eddie did not want to play this piece at the live that was recorded"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "「再三、再四」 = again and again",
+   "subtext": "the guest tenor kept inviting Eddie to a tenor battle; 'だが…' = but Eddie did not (trails off)"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Kirino (describing Eddie)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eddie starts to play the theme, stops, starts, stops, then drifts into ad-lib; the recording shows this"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Shiohama",
+   "addressee": "Hidari",
+   "register_level": "casual, excited",
+   "register_shift": null,
+   "idiom_or_pun": "「左ちゃん」 = Hidari (nickname form)",
+   "subtext": "he thinks he can guess how Eddie would have continued and asks Hidari to play it"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「共演者」 = fellow performer",
+   "subtext": "he asks about the sax player on the record"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'タカとしか書いてない' = it only says 'Taka'"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「自主制作」 = self-produced (privately pressed)",
+   "subtext": "he guesses the live's organizer pressed it themselves"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he knows the melody, not the name 'Taka'; do not reveal where he heard it"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "next step: find where he heard this melody"
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "eyes shine like a boy's"
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「歳は俺の倍以上」 = more than twice my age",
+   "subtext": "he feels beaten in energy"
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「ジャズは奇跡を起こす」 = Jazz makes miracles",
+   "subtext": "SO-WHAT's motto"
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「俺自身に芽生えつつある輝き」 = a spark beginning to grow in me",
+   "subtext": "he is finding purpose again; keep it understated"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'その答え' = the answer to the song's missing part; Taka might know"
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Kirino",
+   "addressee": "Shiohama",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「塩さん」 = Shio",
+   "subtext": "the nickname for Shiohama; he is scolding him for jumping ahead"
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, childlike",
+   "register_shift": null,
+   "idiom_or_pun": "「もったいぶらないで」 = stop holding out on us",
+   "subtext": null
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "casual, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "「駄々」 = tantrum (throw a tantrum)",
+   "subtext": null
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "old-man casual",
+   "register_shift": null,
+   "idiom_or_pun": "「わしゃ」 = I (old man's 'wash')",
+   "subtext": null
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he teases that the detective might give up on them"
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Shiohama (looking at Jinguji)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「左さん」 = Hidari (narration, no suffix)",
+   "subtext": "'Shiohama took Hidari's words seriously and looked at me pleadingly'"
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "old-man casual, begging",
+   "register_shift": null,
+   "idiom_or_pun": "「後生だから」 = for pity's sake",
+   "subtext": null
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker label 塩浜 is wrong: it is narration (no quotes)"
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「ジャズは奇跡を起こす」 = Jazz makes miracles",
+   "subtext": "he has started to believe it over the last few days"
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Kirino",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「記憶の辞書」 = the dictionary of his memory",
+   "subtext": null
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Kirino",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gruff on the surface; warmth for his friends"
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he thinks the record predates SO-WHAT's formation; Kirino is a man; plain English"
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "「あたしら」 = we (Kirino, man's casual 'atashi')",
+   "subtext": "plain English 'we'; no feminine marker"
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirino",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「奇跡を見たくて」 = because I wanted to see a miracle",
+   "subtext": "echoes the band's motto"
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he feels Jinguji has been consoling him all day"
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the old men's expectations grow day by day"
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「迷宮に迷い込んでしまった」 = has wandered into a labyrinth",
+   "subtext": "he feels as lost as they are about Taka"
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "「２０年近く」 = nearly 20 years",
+   "subtext": "nearly 20 years with Eddie and he has never heard the name Taka"
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'じゃないとエディが…': if not, Eddie will die; left unsaid"
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has only his own memory left to rely on"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

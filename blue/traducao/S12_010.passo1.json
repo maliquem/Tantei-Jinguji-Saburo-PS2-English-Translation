@@ -1,0 +1,66 @@
+{
+ "summary": "Jinguji outside his office building in the rain, thinking about the next lead. Cigarette variants, plan thoughts, item notes (SO-WHAT contact memo), look-around menus.",
+ "tone_profile": "Dry, damp, patient.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "gloomy",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0141",
+   "mood": "pensive",
+   "pacing_hint": "plan thoughts and items"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0196",
+   "mood": "idle",
+   "pacing_hint": "look-around"
+  }
+ ],
+ "invariants": [
+  "The memo holds SO-WHAT's office address and phone number (0142)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0142",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A memo with contact details for SO-WHAT (the band); items keep the same name as elsewhere."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Memo from Tsutsumi with Sawaguchi's home address; 「防衛庁」 = the Defense Agency (the 2000s name), in Ichigaya."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It doesn't feel like a corner of the entertainment district': a deserted street."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I rely on the Chinese restaurant in this building two or three times a week': he eats there (not that he runs it)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

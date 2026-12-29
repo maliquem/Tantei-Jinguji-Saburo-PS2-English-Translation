@@ -1,0 +1,158 @@
+{
+ "summary": "Deduction screen 3: about the Eddie case. Questions: who damaged Sawaguchi's tape (answer: the radio station), where to meet the other Eddie fan Tsutsumi mentioned (answer: Hayama), the name of that man's boat (answer: Apocalypse, アポカリプス). Wrong options get a short monologue; correct ones a confirming one. The boat name makes Jinguji think of 'that man' (Toba).",
+ "tone_profile": "Jinguji thinking aloud; light, bookish asides about Revelation; the end hints, then backs off ('No, surely not').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "reflective",
+   "pacing_hint": "intro (shared)"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0019",
+   "mood": "puzzling",
+   "pacing_hint": "who damaged the tape"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0040",
+   "mood": "puzzling",
+   "pacing_hint": "where to find the other fan: Hayama and the cruiser"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0063",
+   "mood": "ominous",
+   "pacing_hint": "boat name; Revelation references"
+  }
+ ],
+ "invariants": [
+  "Answers: the radio station (ラジオ局); Hayama (葉山, Hayama Marina); Apocalypse (アポカリプス).",
+  "Tape reasoning: Sawaguchi, a maniac collector, would not mishandle his treasure; Tsutsumi values it, Eddie is his life's teacher and dear friend; Eddie himself might destroy a take he does not want out, but this tape was recorded without his knowledge; the radio station people are the ones who understand its value least.",
+  "Place reasoning: Tsutsumi talked about a cruiser/cruising; Shinjuku and Ichigaya are inland (no sea); Yokohama has a sea but it did not seem right.",
+  "The other man invited Tsutsumi to go cruising; if he keeps the cruiser at Hayama Marina, going there may reveal something.",
+  "Decoy names: Armageddon (actually only a place name, often 'translated' as final war), Abaddon (devil in Revelation who appears with locusts when the fifth trumpet sounds), Iscariot (the disciple who betrayed his master). None is relevant; the right one is Apocalypse, from the Revelation written by John, a 'book of destruction'.",
+  "Closing lines: naming a boat after a book of doom reminds him of that man; then 'No. Surely not...'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "破損させた = damaged, ruined.",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "マニア = collector / enthusiast; お宝 = treasure.",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "テイク = a recorded take.",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "連中 = bunch of people (slightly dismissive).",
+   "subtext": "Not 'the radio staff' as individuals; the station as a whole."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "クルーザー = cruiser (pleasure boat).",
+   "subtext": null
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "海のない = landlocked.",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "クルージング = cruising on a boat.",
+   "subtext": null
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ハルマゲドン = Armageddon; the 'place name' remark: Har-Magedon (Megiddo).",
+   "subtext": null
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "第五のラッパ = the fifth trumpet; いなごの軍勢 = locust army; 黙示録 = Book of Revelation.",
+   "subtext": null
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "イスカリオテ = Iscariot (Judas).",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ヨハネ = John.",
+   "subtext": null
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "あの男 = Toba, unnamed.",
+   "subtext": "Do not name him; the hesitation in 0061 is the point."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "—",
+   "addressee": null,
+   "register_level": "system",
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = test text; 'Dummy'.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

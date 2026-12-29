@@ -1,0 +1,74 @@
+{
+ "summary": "Inside the antique shop Garandou in Kabukicho, run by the old manager Kankichi Hanada, who remembers Jinguji from the Eiji Hosokawa case. Most boxes are ready (selling items: wallet, record, flexi disc, bag, watch; the manager buys at half price and never buys stolen goods). Not-ready boxes: the manager's lines about the pirated jazz record, targets (surroundings, antiques) and thoughts.",
+ "tone_profile": "Old-man folksy for the manager ('じゃ', 'のう'); Jinguji polite-casual with him; dry narration with mild nostalgia in the descriptions.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "wry",
+   "pacing_hint": "entry; no smoking in the shop"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0060",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0102",
+   "mood": "casual, businesslike",
+   "pacing_hint": "dialogue with the manager about selling items; mostly ready boxes"
+  },
+  {
+   "start_line_id": "0296",
+   "end_line_id": "0340",
+   "mood": "nostalgic, dry",
+   "pacing_hint": "targets: surroundings, antiques"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The manager of Garandou is Kankichi Hanada ('店長'), an old man who knows Jinguji from the Eiji Hosokawa case (0081-0086); he says he will not buy stolen goods (0101-0102).",
+  "The record Jinguji offers is a bootleg jazz record, a rare pressing known as a 'phantom' item among collectors (0098).",
+  "Shop price rule: half of the buying price (ready lines)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": "the manager",
+   "register_level": "casual with an old acquaintance",
+   "register_shift": null,
+   "idiom_or_pun": "「幻の一枚」 = a legendary 'phantom' pressing among collectors; 「海賊版」 = a bootleg",
+   "subtext": "few copies were made, so collectors prize it"
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the old building does not bother him because it is an antique shop"
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the age of the building surprises him and makes him nostalgic"
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ブランド物のバッグは骨董品とは言わない」 = brand-name bags are not antiques",
+   "subtext": "wry remark about the shop's odd stock"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

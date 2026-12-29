@@ -1,0 +1,171 @@
+{
+ "summary": "Night stakeout outside Mitsuki Kitagawa's apartment house in Okubo. Youko waits with Jinguji; Mitsuki and a man are inside, and the man's car is parked at the curb. Jinguji wants a clean photo of the man to show Imaizumi. Look-and-examine texts for the surroundings, the car, its alarm and side mirror (which shows the letters UKCP), the man, Mitsuki and Youko. If he sets off the car alarm, the man storms out shouting. Youko goes home after noting the plate.",
+ "tone_profile": "Cold, patient, dry noir: short sentences, self-mocking about the long wait and the cold. Youko is polite and a little excited; the angry man is crude and loud.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "tense, quiet",
+   "pacing_hint": "short exchange in whispers"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0073",
+   "mood": "weary, waiting",
+   "pacing_hint": "one thought per box, smoking asides"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0146",
+   "mood": "observant, wary",
+   "pacing_hint": "two or three short boxes per target; physical description"
+  }
+ ],
+ "invariants": [
+  "Night, outdoors, cold; Jinguji is on a stakeout with Youko. The man's identity is not stated in this block: he is only 'the man' (男), who looks like a yakuza. Do not name him Yoshii here.",
+  "Youko has noted the plate number (0094-0096) and then leaves for the station; the plate check at the Land Transport Bureau comes later (S11_001).",
+  "Photos are for Imaizumi, to identify the two people as possible links to the culprit group (0008-0009, 0056).",
+  "0130: the letters on the side mirror are the 4-letter bonus-menu code UKCP, color 2. Copy them in plain ASCII; Jinguji only wonders if it is a maker's name.",
+  "0116/0118: the choices are 'don't do it' / 'do it' (set off the car alarm to lure the man out); the prefilled 'Don't Play'/'Play' reads wrong and should be checked in pass 2 (suggest 'Don't' / 'Do It').",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko; the 2 people = Mitsuki Kitagawa and the man",
+   "addressee": "Jinguji",
+   "register_level": "polite desu/masu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cut off after 'それから…' by the next box; report-style, low voice"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko; the man's car = the car of the man who is with Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (thought); 奴ら = the culprit group behind the insurance murders",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "照会 = have Imaizumi check the photos against what the Meiji-gumi knows",
+   "subtext": "the two are likely tied to the group; Imaizumi may identify them"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "phone calls draw attention on a stakeout; gentle reminder, not a rebuke"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji (habit)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "general habit: phone off during stakeouts; present tense is fine"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Mitsuki and the man (the car leaves)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the man did not notice Jinguji"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "the man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "盛大な足音 = loud stomping; he went back to the apartment in a foul mood"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "北川美月 is in that room with a man; keep the man unnamed"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'for now Mitsuki should be alone, probably': the man is out; hedged"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "friendly boss",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = 'Youko' (no honorific in English)",
+   "subtext": null
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "worried he will catch a cold; warm"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "防犯装置 = car alarm (vibration-triggered buzzer), not a house security system",
+   "subtext": null
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "the man (shouting)",
+   "addressee": "whoever touched his car",
+   "register_level": "rough, yakuza-like",
+   "register_shift": null,
+   "idiom_or_pun": "命知らず = someone with no fear of death (reckless fool)",
+   "subtext": "angry, crude; no accent"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザな感じ = looks like a yakuza; カタギ = civilian",
+   "subtext": "only an impression, not a fact"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "age guess: late 30s to early 40s"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

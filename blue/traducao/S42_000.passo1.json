@@ -1,0 +1,195 @@
+{
+ "summary": "Pawnshop menus: Jinguji tries to sell items (or buy back, S42_002) and the old manager answers. S42_000 is the sell branch.",
+ "tone_profile": "Dry, short, mercantile; the manager is a gruff old shopkeeper (わし-type endings), Jinguji narrates in plain short sentences.",
+ "beats": [
+  {
+   "start_line_id": "S42_000/0000",
+   "end_line_id": "S42_000/0008",
+   "mood": "neutral",
+   "pacing_hint": "system prompt, Dummy test items"
+  },
+  {
+   "start_line_id": "S42_000/0009",
+   "end_line_id": "S42_000/0113",
+   "mood": "flat refusals",
+   "pacing_hint": "plot items, repeated"
+  },
+  {
+   "start_line_id": "S42_000/0114",
+   "end_line_id": "S42_000/0483",
+   "mood": "bargaining",
+   "pacing_hint": "offer, accept or refuse, buy back"
+  }
+ ],
+ "invariants": [
+  "Pawnshop item menu (sell side S42_000/S42_001, buy side S42_002). Each item keeps one English name in target, description and every branch; the item names must match the inventory names used elsewhere (Gamou's Photo, Gamou's Memo, Sawaguchi's Memo, Jinguji's Card, Pegasus Origami, Gouzou's Cell Phone).",
+  "￥{v}００ = a price whose number comes from {v}, then 00; write it as '{v}00 yen' (no yen sign in the font); keep {v} exactly once per box.",
+  "Case 0 (not sellable now) says using it now is pointless; case 1 on plot items is the manager refusing to buy; sellable junk items get an offer (はい/いいえ) and a buy-back branch (買う/買わない, with a 'not enough money' line).",
+  "Whisky prizes from Bar Kasumi (Japanese 100 coins, Canadian 500, American 1000, Irish 2000, Scotch 3000 per glossary) can be sold but have no buy-back branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "the pawnshop manager (店長)",
+   "addressee": "Jinguji",
+   "register_level": "gruff old man, わし-type: 買い取れん, のう, じゃ",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "refuses to buy plot items (cards, memos, tapes, evidence): they are not for sale"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the record is Eddie's, borrowed from Toba: not the player's to sell"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "欠番 = numbered but unnamed placeholder slots (19th to 24th item)",
+   "subtext": "never reachable in play; keep as neutral placeholders such as 'Blank Slot' with the numbers 19 to 24"
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old-man shopkeeper",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a buying price offer, ending in a question 'how about it?'"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "中々見る目がある = you have a good eye",
+   "subtext": "the item is for sale and he hints at a price: 'I might part with it for ...'"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ツケはきかん = no credit, no running a tab",
+   "subtext": "the player does not have enough money"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ソノシート = flexi disc (thin vinyl sheet that came as a magazine supplement)",
+   "subtext": "nursery-rhyme record: junk item"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "the manager",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "label is — (narration) but the box is the manager's offer: speech in quotes, same as 0117",
+   "idiom_or_pun": null,
+   "subtext": "labeling slip in the original; translate as the manager's line"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "the manager",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "more polite than his usual gruff voice (毎度どうも/お願いいたします)",
+   "idiom_or_pun": null,
+   "subtext": "keep a politer, almost businesslike tone only if it reads naturally; same shopkeeper"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a famous jazz player's record, jacket dingy: a hint of value, not plot"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "limited overseas release by a famous band: a valuable record"
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一角鯨 = narwhal (its tusk), not a unicorn horn",
+   "subtext": "expensive dragon netsuke carved from narwhal tusk"
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "monkey covering its eyes with both hands = the 'see no evil' monkey (見ザル)",
+   "subtext": "one of the three-monkeys netsuke"
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "海賊版ライター = counterfeit (knock-off) lighter; the term list says 'bootleg' for recordings, but here it is a fake lighter",
+   "subtext": "the next two lighters are a promotional novelty lighter and a WWII soldiers' lighter"
+  },
+  {
+   "line_id": "0400",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "keychain with a huge slab of meat: comic item"
+  },
+  {
+   "line_id": "0410",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナザールボンジュ = nazar boncuk, the Turkish evil-eye charm",
+   "subtext": null
+  },
+  {
+   "line_id": "0435",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plot items picked up in Central Park (cord, 100-yen lighter, ring) are not sold"
+  },
+  {
+   "line_id": "0445",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "prizes from the coin game at Bar Kasumi"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

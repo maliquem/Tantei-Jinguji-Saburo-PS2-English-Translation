@@ -1,0 +1,134 @@
+{
+ "summary": "Second Bar Kasumi visit, set after Chau's provocation: he is not in the mood to drink (0534, 0618-0619). Greetings, drink choices, descriptions of Kasumi and Manami, the jukebox and darts. Key scene (0627-0653): Manami says she is 'not up to' being his assistant, using the wrong word 役不足; Jinguji or Kasumi corrects her.",
+ "tone_profile": "Warm, teasing; comedic scene built on a misused word; Kasumi gentle, Manami sing-song.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "warm",
+   "pacing_hint": "greetings"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0541",
+   "mood": "relaxed",
+   "pacing_hint": "drinks and descriptions, mostly shared text"
+  },
+  {
+   "start_line_id": "0542",
+   "end_line_id": "0626",
+   "mood": "friendly, light",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "0627",
+   "end_line_id": "0653",
+   "mood": "comic",
+   "pacing_hint": "quick back-and-forth, setup then correction"
+  },
+  {
+   "start_line_id": "0654",
+   "end_line_id": "0770",
+   "mood": "mellow",
+   "pacing_hint": "jukebox, darts, closing"
+  }
+ ],
+ "invariants": [
+  "役不足 means the ROLE is too small for the person (an insult to whoever offered it); Manami uses it to mean 'I'm not good enough' (that would be 力不足). The correction text states the true meaning (0638, 0646).",
+  "In the branch 「ツッコむ」 Jinguji corrects her himself (0635-0640) and Kasumi adds 'Manami should study more' (0641). In the branch 「何もしない」 Kasumi corrects Manami first (0644-0647) and Jinguji learns the meaning from her (0649), so he must not seem to know it there.",
+  "Jinguji offered 'assistant' as the role (0632); in the Tsukkomi branch he follows with 'then how about detective?' (0635), and she still says 役不足 (0636): she insists she's not up to either."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0570",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "IDIOM (not a pun): 「明日は雪」 = 'it'll snow tomorrow' = an unthinkable event, said because Jinguji turned down a drink.",
+   "subtext": "Role: gag; it is rainy season, so snow makes it funnier. English can use 'Sis, better pack for snow tomorrow' or a similar 'the sky will fall' idiom."
+  },
+  {
+   "line_id": "0632",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Then how about being my assistant?' is a casual joke after she said detectives look like fun (0629)."
+  },
+  {
+   "line_id": "0633",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, polite-tinged",
+   "register_shift": null,
+   "idiom_or_pun": "PUN/MISUSE (meaning of a set phrase, not sound). 「役不足」 = 'role beneath my ability' but she means 'I lack the ability'. Role in the scene: the GAG (she is usually all energy and little study, 0651) AND the setup for a teaching beat (0638/0646/0649). It is not a clue.",
+   "subtext": "PASS 2: recreate with a common English word or phrase people misuse so the user says something that sounds humble but is literally insulting, and keep the same wording in 0633 and 0636 and the explanation lines. Candidates: 'underwhelmed' used for 'overwhelmed' ('I'd be totally underwhelmed'; true meaning = not impressed, so it insults the offer); 'beneath me' for 'beyond me'. Pick one and use the identical word in 0633, 0636, 0638, 0646, 0649."
+  },
+  {
+   "line_id": "0635",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "Logic joke: he tests her by offering a BIGGER role (detective) if assistant was 'too light'.",
+   "subtext": "In the Tsukkomi branch (choice 0634) he plays the straight man. The choice label on 0634 (ツッコむ) needs a short English like 'Call Her Out' or 'Correct Her'."
+  },
+  {
+   "line_id": "0636",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, protesting",
+   "register_shift": null,
+   "idiom_or_pun": "Repeat of the same misused word (see 0633).",
+   "subtext": "She thinks he did not listen: 'That's why I said I'm not up to it!' With the misused word in place the line must still show she means modesty."
+  },
+  {
+   "line_id": "0638",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "gently lecturing",
+   "register_shift": null,
+   "idiom_or_pun": "Explains the true meaning: the role given is too light for one's ability.",
+   "subtext": "Needs the English word's real meaning as a plain definition. Keep the 'You mean X, not Y' shape."
+  },
+  {
+   "line_id": "0644",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "polite, gentle scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Manami, that's rude to Mr. Jinguji': she does not say why until 0646; Manami's 'Huh? Why?' in 0645 is genuine confusion."
+  },
+  {
+   "line_id": "0646",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "Same explanation as 0638, in Kasumi's voice.",
+   "subtext": "Same English definition; polite, softened endings."
+  },
+  {
+   "line_id": "0649",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So THAT is what it means': Jinguji did not know the true meaning in this branch. Past tense narration, thought."
+  },
+  {
+   "line_id": "0651",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'All spirit as ever': she is lively but sloppy; this is the joke's payoff."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

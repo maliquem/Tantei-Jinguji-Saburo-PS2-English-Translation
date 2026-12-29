@@ -1,0 +1,23 @@
+{
+ "summary": "The reception room: no spares here (they are in the workroom and the study), shared progress thoughts, room targets including a plant he forgets to water. Almost everything is ready.",
+ "tone_profile": "Dry, slightly sheepish.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "dry",
+   "pacing_hint": "no business here; no spares"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0117",
+   "mood": "dry",
+   "pacing_hint": "shared thoughts and targets; ready"
+  }
+ ],
+ "invariants": [
+  "No spare cigarettes in the reception room; they are in the workroom and the study."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,165 @@
+{
+ "summary": "Outside the Lifeboat building, then free-roam talk with Mika. Jinguji (cigarettes, monologues about what to do next: question the five clients Chau/Takashina/Yabunaka/Asou/Saiga, Aiko, Sai, Youko, Maeda, Chou), gives Mika a business card, chats about the brochure, the bag, the found ring, then asks about Aiko, Chau's group, Genda and Sai. Many near-identical monologue variants depending on what he already did.",
+ "tone_profile": "Dry noir narration in past tense, short sentences, self-mocking; Mika is bright, teasing, casual ('Yeees' energy); Jinguji polite-casual with her. Menu/choice boxes plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "gloomy, then friendly",
+   "pacing_hint": "short: building under grey sky, Mika greets him"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0211",
+   "mood": "pensive, tired",
+   "pacing_hint": "cigarette boxes, then 1-3 line monologue variants (planning); many repeat"
+  },
+  {
+   "start_line_id": "0246",
+   "end_line_id": "0345",
+   "mood": "light, teasing",
+   "pacing_hint": "quick banter with Mika; item prompts; map choices"
+  },
+  {
+   "start_line_id": "0346",
+   "end_line_id": "0392",
+   "mood": "quiet, observant",
+   "pacing_hint": "target descriptions (surroundings, board, Mika) then Mika scene ending with her running off"
+  },
+  {
+   "start_line_id": "0397",
+   "end_line_id": "0525",
+   "mood": "light with an edge of worry",
+   "pacing_hint": "question menu; Mika answers in short chatty bursts; Sai profile runs several boxes"
+  }
+ ],
+ "invariants": [
+  "Facts Jinguji knows: Genda (killed, supposedly by Kuki) was linked to the Lifeboat; Kuki and the five met at the police station door and looked strange; the five (Chau, Takashina, Yabunaka, Asou, Saiga) have skipped sessions for two days; Aiko has acted odd since yesterday morning, i.e. a few hours after the killing.",
+  "Aiko is the assigned counselor of Genda and the five; Mika is not (she cites confidentiality and 'not my case').",
+  "Chau guides in Kabukicho (Club Domingo), Takashina is a punching-bag man (in front of Koma, Hanazono Shrine, Central Park); both skipped work the night before last. Youko is also connected to the Lifeboat; Mika told him where she is (Hanazono Shrine).",
+  "Mika: Sai is the sly one who steers every talk; do not push with words, bring a drink or similar signal; he cannot leave food unfinished; 'Just keep it between us' about her tips.",
+  "Mika gets a card from Jinguji (second time: 'why keep giving me cards?', she teases he fancies her); he has the found ring and the bag he says he bought at an antique shop.",
+  "Do not reveal what really happened to Genda or why Aiko is odd; Jinguji only suspects.",
+  "Boxes marked = repeat earlier text and must stay identical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "探偵さん = 'Detective' as a friendly nickname, not a title."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The trailing 'and...' (そして・・・・) is Youko, left unnamed on purpose; box 0061 calls her the 'familiar person'."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worry about Chou: 記憶は大丈夫 = is his memory alright (he is old and forgetful), not 'was he hurt'."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "気があるとか = 'do you have a thing for me?'; playful, she knows the answer (0255 'you're cute')."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『いい品はいい』 is a tautology she quotes as a motto ('good stuff is just good'); keep the plain ring of it."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Only if you had a regular job' - the Lifeboat is volunteer work; staff earn their living elsewhere (0273)."
+  },
+  {
+   "line_id": "0380",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, firm",
+   "register_shift": "playful to firm",
+   "idiom_or_pun": null,
+   "subtext": "守秘義務 = confidentiality duty; 担当も違う = 'and it's not my case'. She hints (0384) that their jobs show where to find them."
+  },
+  {
+   "line_id": "0402",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual joking",
+   "register_shift": null,
+   "idiom_or_pun": "Word joke without a pun: 買収 = bribery.",
+   "subtext": "If she answers while he treats her to lunch, it would count as bribery. Dry humor (graça)."
+  },
+  {
+   "line_id": "0460",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "狸 (tanuki) = cunning, smiling schemer; an animal metaphor, not a pun.",
+   "subtext": "Sai smiles and steers every conversation his way. An English equivalent animal ('fox') or plain 'sly one'; keep 0461 'a raccoon dog?' reaction coherent with the choice."
+  },
+  {
+   "line_id": "0463",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, quoting Sai",
+   "register_shift": null,
+   "idiom_or_pun": "『じゃ、そういう事で！』 = Sai's catch-all closing line ('So, that's settled!'), 0464 mocks it.",
+   "subtext": "It means nothing; he just ends the talk. The English must be a fake-conclusion phrase that 'what is settled?' can answer."
+  },
+  {
+   "line_id": "0471",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "グウの音も出せなくなる = cannot say a word back (idiom).",
+   "subtext": "Advice: corner Sai until he has no reply, then hit hard. A tip for later (the game rewards it)."
+  },
+  {
+   "line_id": "0482",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai only acts careless; he is attentive at heart. Pays off in S12_076."
+  },
+  {
+   "line_id": "0418",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Broke two rice bowls' = clumsy, unlike Aiko; sign that she is shaken. 'Yesterday morning' = a few hours after the killing (0420); keep the timing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

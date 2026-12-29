@@ -1,0 +1,51 @@
+{
+ "summary": "Shinjuku Station South Exit: arrival variants by stage (on the way to Miyoshi; detour on the way to Genda's; time to go to the Lifeboat where Aiko waits), smoking with shared thoughts, station, gate and overpass targets.",
+ "tone_profile": "Dry city observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "purposeful",
+   "pacing_hint": "three separate arrival branches"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0142",
+   "mood": "dry",
+   "pacing_hint": "smoking and targets"
+  }
+ ],
+ "invariants": [
+  "0002: Aiko is waiting at the Lifeboat (late stage)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "つい: he stopped by out of habit despite meaning to go to Genda's apartment."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "this area",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The south exit has settled in as a shopping spot."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "the overpass",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Built to avoid congestion, yet little used; 0142 wonders if the new shopping area lacks appeal."
+  }
+ ],
+ "model_used": "claude-opus"
+}

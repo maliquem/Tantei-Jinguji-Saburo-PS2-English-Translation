@@ -1,0 +1,86 @@
+{
+ "summary": "Bonus sushi case opens. Kumano, finally out of a long meeting and starving, is called to a poisoning at a conveyor-belt sushi restaurant in Kabukicho 1-chome. A patrol officer briefs him: victim Sachi Usuo collapsed foaming at 20:02; four customers (including the victim) entered together at closing time, plus manager and part-timer.",
+ "tone_profile": "Comic, old-cop bluster from hunger; Kumano narrates in old-man speech; the officer is stiff and polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "comic, hungry",
+   "pacing_hint": "Kumano's hunger, then excitement at sushi"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "terse",
+   "pacing_hint": "Radio dispatch"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0019",
+   "mood": "brisk, procedural",
+   "pacing_hint": "briefing"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0022",
+   "mood": "test",
+   "pacing_hint": "Dummy"
+  }
+ ],
+ "invariants": [
+  "Scene is narrated by Kumano (ワシ), not Jinguji.",
+  "Dispatch: poisoning in the precinct area, at a conveyor-belt sushi shop in Kabukicho 1-chome.",
+  "Call came at 20:02 from the manager (110 call): a customer collapsed foaming at the mouth.",
+  "Victim: Sachi Usuo (幸 薄男).",
+  "Staff: manager and part-timer; customers: four including the victim, who arrived nearly together, as the manager was closing up; they accepted only leftover toppings.",
+  "0017 and 0018 are two versions of the same manager statement; both stay."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Released' from meeting; held in a conference room, 軟禁."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "立ち食いそば = standing noodle shop",
+   "subtext": "He would have run to a noodle shop if outside; instead stuck in the meeting."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シャリとネタのハーモニー = harmony of rice and topping",
+   "subtext": "Mock-heroic, musical metaphor; keep playful."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "radio dispatcher",
+   "addressee": null,
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plate says 放送 (broadcast)."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Name 幸　薄男 hints at 'unlucky' (幸薄い); gag only, no explanation."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

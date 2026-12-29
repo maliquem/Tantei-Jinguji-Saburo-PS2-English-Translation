@@ -1,0 +1,140 @@
+{
+ "summary": "In front of the Alta Building (Shinjuku Alta, Alta Vision), Yasukuni-dori side, in the rain. Karasuhama of the police box nearby spots Jinguji in a fugitive branch but does not know about the case yet; Jinguji slips away. Same shared thought pools, memo item, destination menu (Yasukuni Street) and targets: surroundings, intersection, the Alta monitor and the buildings. He is tired of running.",
+ "tone_profile": "Dry noir; Karasuhama is pompously formal and absurdly upright (本官, ～ですな); Jinguji's lines tight and hurried when he talks to him; weary reflection after.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "tense, comic",
+   "pacing_hint": "arrival and the encounter with Karasuhama, who is oblivious; Jinguji hurries off"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0174",
+   "mood": "restless, dry, hunted",
+   "pacing_hint": "shared pools: cigarette, tailing, neon night, flight"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0196",
+   "mood": "neutral",
+   "pacing_hint": "memo item, no-phone refusal, destination menu, Save prompt"
+  },
+  {
+   "start_line_id": "0197",
+   "end_line_id": "0237",
+   "mood": "weary, wry",
+   "pacing_hint": "three-box looks at the crowd, intersection, monitor, buildings"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Each branch stands alone.",
+  "Karasuhama does not know about the Gamou case or Jinguji's status, so no arrest: 'the word has not got round' (0006). Jinguji asks if he has heard of any incident; Karasuhama says no, then salutes and goes.",
+  "Karasuhama says 本官 (this officer) and addresses him as Mr. Jinguji; he asks if he is tailing someone without an umbrella.",
+  "Jinguji does not want to be arrested by an acquaintance: if Karasuhama helped him, the backlash would land on Karasuhama, so he must avoid being caught (0207-0209).",
+  "The Alta Building is in front of the police box (派出所); the news has not yet reported the case (0226).",
+  "The only Alta menu choice is Yasukuni Street (靖国通り)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'But...' then 'Spotted?': a beat before Karasuhama speaks."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous, formal",
+   "register_shift": null,
+   "idiom_or_pun": "～ですかな",
+   "subtext": "'Isn't that Mr. Jinguji? In such a hurry without an umbrella, are you tailing someone?' Parade-ground courtesy; no contraction-heavy speech."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "clipped, anxious",
+   "register_shift": "drops the usual 'Officer'",
+   "idiom_or_pun": null,
+   "subtext": "Uses bare 'Karasuhama' under stress; asks if he has heard of any incident."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "本官",
+   "subtext": "本官 = this officer (self-reference). 0012 'Then this officer will take his leave.'"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'How long will I keep running?'"
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "派出所",
+   "subtext": "派出所 = police box (same as 交番). 'And I have an acquaintance here' = Karasuhama; he doesn't want him to see the arrest."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "情けを期待してはいけない",
+   "subtext": "He must not count on leniency: if Karasuhama went easy on him the blame would fall on Karasuhama."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, bitter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Passers-by ignore him, unaware that police are after him."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "非日常",
+   "subtext": "What was everyday yesterday has turned into the extraordinary for him."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "報道規制",
+   "subtext": "Wonders if the police imposed a news blackout; the case is not on TV yet."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Signboards: consumer finance, banks, a general music-instrument store; a mixed bag that is the town."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

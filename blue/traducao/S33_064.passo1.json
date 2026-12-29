@@ -1,0 +1,59 @@
+{
+ "summary": "Jinguji's explanation, first half, with diagrams: he lays the testimonies out on a time line, starting with Gyeongmun (first in; a blue-towel person remained when he left), then Jinyeong (entered at the same time as a necklace person), then Seongyeon, and begins on Taeryeong.",
+ "tone_profile": "Lecturing, methodical; Jinguji drops the banter and explains step by step. Each line points to a diagram (draw a line, shaded part).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "Step-by-step deduction",
+   "pacing_hint": "One testimony per step; clear and plain"
+  }
+ ],
+ "invariants": [
+  "References to images (線を引く, 斜線部, 'this time') must stay vague enough for the picture to carry them: do not describe what the picture shows beyond the text.",
+  "Facts in order: Gyeongmun enters first (0001); Gyeongmun says a blue-towel person remained when he left (0002); blue towels: only Jinyeong and Taeryeong (0003); Jinyeong says he entered at the same time as a necklace person (0005); necklaces: only Gyeongmun and Taeryeong (0006).",
+  "0007-0009: because Gyeongmun entered first, Taeryeong cannot have entered before him, so the one who entered with Jinyeong is Gyeongmun; 0010: Jinyeong also says the person who entered with him left first; 0011: this backs up Gyeongmun's claim that a blue-towel person was left.",
+  "0012: Taeryeong says there was already one person inside when he entered; sentence ends in '…' and continues in S33_065.",
+  "Gender-neutral references to the suspects (no he/she); use names.",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and the detective",
+   "register_level": "casual, lecturing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "まず初めに = 'first of all'; the lecture begins."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "仮にこのように線を引いておこう = 'let's tentatively draw a line like this' (diagram)."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "POSSIBLE ORIGINAL SLIP: it attributes 'there was already one person inside when I entered' to Seongyeon, but 0012 attributes the same words to Taeryeong and S33_065 0002 gives Seongyeon's testimony as 'two were already inside' (also S33_061 0024). The conclusion in 0008 (Taeryeong cannot have entered before Gyeongmun, who was first) needs a statement of 'one already inside' by Taeryeong. Needs her decision: translate as Taeryeong's testimony, or keep as written?"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing off with … : the next screen shows the diagram; keep it open-ended."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,253 @@
+{
+ "summary": "Shinjuku Station, South Exit side, at night with wet streets, the lottery booth shuttered. Cigarette variants and shared musings, item/map/save menus (the map adds White Road), targets: station, road, lottery booth, surroundings.",
+ "tone_profile": "Dry night-city noir; tired, observant; short flat sentences about faces, noise and light on wet asphalt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "tired, observant",
+   "pacing_hint": "evening commuters; this spot is ideal for watching faces"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0087",
+   "mood": "idle",
+   "pacing_hint": "shared filler"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0098",
+   "mood": "observant",
+   "pacing_hint": "night smoking lines: young voices, the night air, faces"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0155",
+   "mood": "neutral",
+   "pacing_hint": "filler, item/map/save menus"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0182",
+   "mood": "observant",
+   "pacing_hint": "targets: station, road, lottery booth, surroundings at night"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Night, wet roads and a rainy day (0165-0168, 0179): do not write a dry night. The lottery booth is closed for the evening (0147, 0171): no clerk here.",
+  "Map: 0147 booth is closed ('doesn't seem to be open now'), a refusal line, not a movement line; 0149 he walks toward South Exit Vision; 0150-0151 White Road (label 'White Road'; 0151 'I headed for White Road').",
+  "0090-0092: the night air of Shinjuku has its own smell, strongest when he is carrying a case; 'only I would feel that'.",
+  "0093: only one thing changes between day and night here: the expressions on people's faces.",
+  "0177-0178: the crowd peaks just before the last train, then the place turns into somewhere else (future, not past)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "日も落ちると",
+   "subtext": "'Once the sun sets': evening rush toward home, not late night yet."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足を止める人間はごく稀",
+   "subtext": "Almost nobody stops here; he does, because it suits his job."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最高の場所とも言える",
+   "subtext": "The best place to look at many faces at once: a detective's view, not tourism."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一番のパワー",
+   "subtext": "Young voices carry the most energy in the din; 疲れなどまだ知らないかのように = as if they knew no fatigue."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一種独特の匂い",
+   "subtext": "'Air with its own smell': the mood of the night, not a literal odor."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事件を抱えている時",
+   "subtext": "'When I'm carrying a case', i.e. working one."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "そんなのは俺だけだろうがな",
+   "subtext": "'Probably only I feel that': dry self-mockery."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一つだけ変わる事がある",
+   "subtext": "'Exactly one thing changes': people's expressions; it is why he never tires of the city."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "吐き出された煙草の煙",
+   "subtext": "The smoke he exhaled drifts into the dark."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "周囲を包む熱気",
+   "subtext": "熱気 = the buzz and heat of the crowd, not weather. At night the town shows another face than by day."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "思いつめた顔",
+   "subtext": "思いつめた = brooding or desperate; list of faces."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今はやっていないようだ",
+   "subtext": "Why he does not go: the booth seems closed now."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "歩き出した",
+   "subtext": "Map movement line: he starts walking toward South Exit Vision."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "安らぎの我が家",
+   "subtext": "More people go into the station than come out: they finish the day and head to the comfort of home."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "へッドライト",
+   "subtext": "Typo with へ for ヘ; headlights on the wet road."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それ自体が一つのネオン",
+   "subtext": "The brighter road is itself like a neon sign."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そのせいかどうか",
+   "subtext": "'Whether or not that is why': he little hears people talk on a rainy day; hedged guess."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "店じまい",
+   "subtext": "The booth shuts at dusk; 'must have closed for the evening'."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "途方もない確率",
+   "subtext": "Absurd odds; yet everyone comes believing in a miracle."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "姿を変える事だろう",
+   "subtext": "Prediction: after the last train the place will look like a different place."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神秘的な世界",
+   "subtext": "City lights reflected in wet ground make a mysterious world."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "浸ってしまいそうだな",
+   "subtext": "'I could just soak in this space': a rare lapse into mood."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不思議な空間に変わっていく",
+   "subtext": "The lively streets turn into a strange space as people go home."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,109 @@
+{
+ "summary": "In front of South Exit Vision (the giant screen) in the rain. Arrival, smoking menu with the shared monologue (0013-0065, same as S19_005), move/save menus, targets: surroundings, monitor, station, buildings.",
+ "tone_profile": "Grey, observational, faintly lonely; the city keeps flowing while he searches.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "crowded, grey",
+   "pacing_hint": "arrival; smoking ready"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0065",
+   "mood": "see S19_005",
+   "pacing_hint": "shared monologue, filled from S19_005"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0120",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0147",
+   "mood": "observational, wistful",
+   "pacing_hint": "targets; 0122-0123 one sentence"
+  }
+ ],
+ "invariants": [
+  "The shared monologue follows S19_005 exactly.",
+  "White Road is SO-WHAT's rehearsal studio near the South Exit (0115)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the area in front of South Exit Vision",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "群をなしていた = were gathered in crowds",
+   "subtext": null
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一気に掛け登った = ran straight up the stairs",
+   "subtext": "Urgency."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "this open space",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One sentence with 0123: between Times Square and the East Exit gates (keep as written)."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "nobody",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "だれも誰かを捜そうとして = nobody is here looking for anyone",
+   "subtext": "With 0126 (ready): 'except people in my line of work' — quiet irony while he searches for Aiko."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "the monitor",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "虚しく見えてしまう = looks hollow",
+   "subtext": "His mood colours the screen."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "this town",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ざらにある = happens all the time",
+   "subtext": null
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "the gates at the top of the stairs",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "With 0140: small, but busy because of the meeting spots in front."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "this area",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "落ち着いてきた = has settled down",
+   "subtext": "A wave of new openings and renovations is over."
+  }
+ ],
+ "model_used": "claude-opus"
+}

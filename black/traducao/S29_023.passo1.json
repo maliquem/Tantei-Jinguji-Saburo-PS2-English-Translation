@@ -1,0 +1,54 @@
+{
+ "summary": "System text explaining 'passwords': four-letter codes entered on the title menu; reveals the current one (AAAA) and a signature code (SJOP).",
+ "tone_profile": "Friendly developer-to-player voice, polite and light.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "friendly, informative",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0011",
+   "mood": "neutral",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  }
+ ],
+ "invariants": [
+  "Both codes are plain letters: AAAA and SJOP, copied letter by letter in ASCII capitals; never explained or translated.",
+  "The title-menu word for 'password' must match the English of the title menu (『パスワード』); the heading (0000 and 0009) carries {c2}...{c0} and centering spaces.",
+  "Passwords are hidden around the game, not always shown in the message window and not always labeled as passwords: the text warns the player to watch for any four-letter string.",
+  "The page explains why the player is seeing it: AAAA was entered correctly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration (the developers)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "■「パスワード」とは・・・■ = heading in the style of 'What is a Password?'; the first line of the box is empty",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the developers speaking to the player",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "正しいパスワードＡＡＡＡを入力したので = because the correct password AAAA was entered",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the developers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最後に一言 = 'one last word' before the signature code SJOP",
+   "subtext": "SJOP is the sign-off code, not a word to translate"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

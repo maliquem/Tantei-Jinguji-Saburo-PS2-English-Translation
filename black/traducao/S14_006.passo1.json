@@ -1,0 +1,68 @@
+{
+ "summary": "Evening on Yasukuni Street in the snow, Jinguji decides where to go. Not the office (police, gang), not the police station, not Youko's hospital; he picks a business hotel as a hideout.",
+ "tone_profile": "Lonely, numb, wintry noir; slow.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "lonely, numb",
+   "pacing_hint": "reflective boxes, smoking beats"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0050",
+   "mood": "neutral",
+   "pacing_hint": "items, then place choices with reasons"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0061",
+   "mood": "wistful, observant",
+   "pacing_hint": "two boxes per target"
+  }
+ ],
+ "invariants": [
+  "Setting: Yasukuni Street, snow falls on people with umbrellas, white breath (0000, 0052-0057).",
+  "Choices and reasons: Office: police may be there and the gang may wait (0034-0035). Police station: not going to the police now (0037). Business hotel: away from the office, unrelated, his hideout (0039-0044). Youko's hospital: he cannot face her (0046-0047).",
+  "He buys a pack at a vending machine (0004). Tape: Iwabe bugged and recorded gang talk at the Iwabe-gumi office (0031). Stock lines recur across the game and must stay identical: pack empty, I lit a cigarette, Not right now, the save prompt, button words (Look/Don't Look, Call/Don't Call, Cancel, Yes/No)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "'Where should I go, I…' trailing off"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "喧躁 = typo for 喧騒 (hubbub)",
+   "subtext": "the noise sounds far away"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "今から: 'at this stage'",
+   "subtext": "self-criticism for sentiment"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "どの面下げて = 'how can I show my face'",
+   "subtext": "guilt toward Youko"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

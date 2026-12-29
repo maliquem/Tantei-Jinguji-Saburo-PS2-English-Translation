@@ -1,0 +1,37 @@
+{
+ "summary": "In front of the South Exit Vision screen: humid wind before rain; shared thought sets; look boxes about the monitor, the station and the buildings; people glued to cell phones.",
+ "tone_profile": "Observant, mildly wistful about a city that never stops changing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0147",
+   "mood": "observant",
+   "pacing_hint": "independent boxes"
+  }
+ ],
+ "invariants": [
+  "Thought sets 0013-0053 are copies of S16_000/0015-0055.",
+  "0143-0144 are one sentence split over two boxes (ads don't work because everyone is looking at their phones)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0133",
+   "resolved_subject": "shops in this town",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ざらだ = it happens all the time",
+   "subtext": "A shop that was there a few months ago turning into a new one is common here."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "people waiting",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He used to watch the monitor to kill time while waiting; now everyone stares at their cell phones."
+  }
+ ],
+ "model_used": "claude-opus"
+}

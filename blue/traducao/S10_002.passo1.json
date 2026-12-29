@@ -1,0 +1,83 @@
+{
+ "summary": "Study (書斎) at the agency, June 16. A day card ('June 16 / Jinguji Detective Agency') opens the scene; he is half awake and thinks the ringing phone is Kuma. State-dependent boxes repeat the same worries as S10_000 (waiting for Kuma, Toyama, Aiko, NY, the attack, asking Kobayashi). Targets: desk (old wooden desk, Kuma frowns at the clutter), file shelf (records of past jobs, mostly handwritten), newspapers (piled up for clippings), plus the 'wander around the office?' menu.",
+ "tone_profile": "Slow, lived-in, self-mocking; comfort of the study, smell of ink; the phone rings in the other room.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "drowsy, hopeful",
+   "pacing_hint": "day card; half asleep; phone: is it Kuma?"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0094",
+   "mood": "waiting",
+   "pacing_hint": "study door, packs, and the same story-state thoughts"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0127",
+   "mood": "idle",
+   "pacing_hint": "memo, phone, wander menu and room description"
+  },
+  {
+   "start_line_id": "0128",
+   "end_line_id": "0151",
+   "mood": "warm, wry",
+   "pacing_hint": "targets: desk, file shelf, newspapers; each with 'the phone is ringing' fallback"
+  }
+ ],
+ "invariants": [
+  "The card text is June 16 and Jinguji Detective Agency, with the code marks {a2}{c2}{xfe03}{c0}: keep all marks once each.",
+  "He expects Kuma's call (0002, 0094, 0109).",
+  "The memo from Imaizumi listing Gamou's haunts no longer matters since Gamou is dead (0095-0096)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "day card + narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two centered card lines (date, agency) then a few trailing ellipsis lines; the card is 6/16."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『熊さんからか・・・？』 = from Kuma? (Kumano)."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『顔をしかめる』 = frowns",
+   "subtext": "Kuma scowls at the mess every time he sees the desk."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『宝』 = treasure",
+   "subtext": "The old case files are the agency's irreplaceable treasure."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『新聞勧誘』 = newspaper subscription solicitors",
+   "subtext": "A dry joke: stacked newspapers help turn them away; keep 'subscription salesmen' sense."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

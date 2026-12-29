@@ -1,0 +1,417 @@
+{
+ "summary": "Phone menu (Jinguji's cell), early in the Kuki case, after the five Lifeboat clients beat him up and Kuki is arrested. He keeps dialing out of boredom and habit. His own office has nobody to answer. Yodobashi Station: the receptionist, sleepy Miyoshi, busy Kuma, and Kobayashi, who gives the work places/addresses of the five attackers and the name of Saiga's old bank (Tokyo Shinjuku Bank, same bank as Kuki's account), which Jinguji sees as too neat a match; he then thinks of asking Maeda at the West Exit. Meiji-gumi: Mizuno, subdued, Imaizumi is out. Bar Kasumi (Kasumi or Manami by time of day). Django: SO-WHAT has no gig. SO-WHAT office: rehearsal at White Road. Hospital: Shimizu or Ishigami, Eddie unchanged and critical. Lifeboat: Sai plays 'Mama Sai'. Hasegawa: nothing new. Last two boxes are contact names (Naoki Aoyama, Kazuo Sai).",
+ "tone_profile": "Dry, tired, self-mocking first-person. Calls are short, trailing, casual with friends and polite with the hospital, the band office and the lawyer. Kobayashi is loud and counts favours. Miyoshi is comic and half asleep. Sai is a booming joker. The Kobayashi call is the one plot-relevant call and turns briskly serious in the thought boxes 0069-0076.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "wry, hollow",
+   "pacing_hint": "one thought per box; silent dots then a sigh; the office is empty"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0076",
+   "mood": "businesslike, then a spark of purpose",
+   "pacing_hint": "receptionist brief; Kobayashi barks and grumbles; Jinguji writes the five addresses; ends on the bank coincidence and the plan to see Maeda"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0112",
+   "mood": "comic, resigned",
+   "pacing_hint": "sleepy Miyoshi; busy Kuma; short"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0125",
+   "mood": "subdued",
+   "pacing_hint": "Mizuno hesitant; Jinguji brief"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0234",
+   "mood": "warm, easy",
+   "pacing_hint": "short friendly exchanges; trailing dots; Manami teasing"
+  },
+  {
+   "start_line_id": "0235",
+   "end_line_id": "0261",
+   "mood": "routine, flat",
+   "pacing_hint": "no gig; band is at rehearsal; courteous"
+  },
+  {
+   "start_line_id": "0262",
+   "end_line_id": "0329",
+   "mood": "polite, subdued, worried",
+   "pacing_hint": "receptionist formal; Shimizu gentle; Ishigami blunt and hurried"
+  },
+  {
+   "start_line_id": "0330",
+   "end_line_id": "0352",
+   "mood": "comic, awkward",
+   "pacing_hint": "Sai booming, Jinguji flat; Sai's mama act"
+  },
+  {
+   "start_line_id": "0353",
+   "end_line_id": "0367",
+   "mood": "neutral",
+   "pacing_hint": "polite, nothing new"
+  },
+  {
+   "start_line_id": "0368",
+   "end_line_id": "0369",
+   "mood": "neutral",
+   "pacing_hint": "contact names only"
+  }
+ ],
+ "invariants": [
+  "Unlabelled boxes are Jinguji's own thoughts or narration; most are short present-tense thoughts about whether to dial (direct thought: present tense is fine) or short past/reaction beats. Each box or branch must stand alone: no 'again' unless the original says it (S31_011/0029 'just called', 0288 'call again').",
+  "Menu structure: phone-contact targets 1 office, 2 Yodobashi Station, 3 Kanto Meiji-gumi, 4 Bar Kasumi, 5 Django, 6 SO-WHAT office, 7 Seihokudai General Hospital, 8 Lifeboat, 9 Hasegawa, 10 Naoki Aoyama, 11 Sai Kazuo. The last one or two boxes of a block are bare contact-list names (not speech). Branches are by time of day and by earlier calls: 'no need to call, I'm already there' boxes are for when he is at that place.",
+  "Jinguji says Imaizumi's name bare (今泉); Mizuno calls Imaizumi 兄貴 = 'Boss' (no 'aniki'). Jinguji addresses Kobayashi as 小林さん = 'Kobayashi', Kumano as 熊さん = 'Kuma', Miyoshi bare, Kasumi and Manami bare, Sai as 崔さん = 'Sai' (polite verbs), Hasegawa and hospital staff politely.",
+  "The five attackers and their addresses, in this order, in the notebook boxes 0050-0054 (each is name then address on two lines): Yiu-ming Chau, Kabukicho 2-chome Hills Shinjuku #403; Motoharu Saiga, Shinjuku 1-chome Higashi-Shinjuku Heights #201; Teruo Takashina, Sendagaya 5-chome Naito-sou, room 2; Kenichi Yabunaka, Shinjuku 5-chome Saito Heights #1; Emiko Asou, Nishi-Shinjuku 2-chome Maison Honmachi #102. Kobayashi dictates; Jinguji writes them in his notebook.",
+  "Saiga told Kobayashi (earlier interrogation) that he had been a bank employee before becoming a civil servant. The bank is Tokyo Shinjuku Bank; he worked in accounting. Jinguji notes that it is the same bank where Kuki's account is (0070): too neat to be chance (0071). 'Them' in 0072 = the five.",
+  "Kobayashi's running gag: Jinguji owes him a drink for each favour ('今度おごれよ!'); Jinguji agrees. Jinguji does not tell Kobayashi why he wants the attackers' addresses (0039) and Kobayashi lets it go; he tells Jinguji to press charges next time he is attacked.",
+  "Jinguji's next idea after the call is to ask Maeda (the street-wise leader of the homeless), probably at the West Exit (0074-0076).",
+  "Hospital: the receptionist knows Eddie only by his real name Masakuni Edo; Jinguji asks for Shimizu (the nurse in charge) or Ishigami (the doctor in charge); neither is free on the first call. When Shimizu does come, she asks about the song (Eddie's piece) and Jinguji says he is managing. Ishigami: Eddie still in a dangerous state. Never state a number of days left.",
+  "Django: SO-WHAT has no gigs booked for a while. SO-WHAT office: the band is rehearsing at White Road (rehearsal).",
+  "Sai's act: he picks up with a silly 'Lifeboat-desu' and, when he calls Jinguji lonely and bored like himself, offers a drink and says to come to Pub Lifeboat where 'Mama Sai' will comfort him, in a wheedling feminine voice. Jinguji finds it creepy.",
+  "Kasumi, evening branch: she is glad he came 'today' (he visited the bar earlier that day); the 0160 apology 'for this morning' also refers to earlier the same day. Do not say what he did that morning beyond what the line says.",
+  "Hasegawa: the court-appointed lawyer (for Kuki); no news from either side.",
+  "Miyoshi's lines are sleepy: she trails off and falls asleep mid-call (0089 snoring). Jinguji tells her to rest."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nobody answers at the office since Youko left; he is lonely. Keep the dry self-reproach."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd rather think it was just habit': a tiny wish that someone, i.e. Youko, would pick up. Keep it unsaid."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yodobashi receptionist",
+   "register_level": "polite (私-level, desu/masu-like)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks for Inspector Kumano or Assistant Inspector Kobayashi, in that order."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual with a polite tag (小林さん)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kobayashi?' with no honorific in English."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The ones who attacked me' = the five Lifeboat clients (Chau, Saiga, Takashina, Yabunaka, Asou). Jinguji is quietly using police records; Kobayashi senses trouble (0035 嫌な予感)."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, caring",
+   "register_shift": null,
+   "idiom_or_pun": "告訴しろ = file a formal complaint; 殺されてからじゃ遅い = it will be too late once you're dead",
+   "subtext": "Kobayashi scolds him for not pressing charges."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "メモできるか = can you take a note?",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing dots after 102: the list ends there; keep the trail."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls Saiga's earlier statement: before being a civil servant he had been a bank employee (order: bank first, then civil servant). 'Interrogated earlier' = when Kobayashi questioned the five."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bank name is a quoted proper noun (Tokyo Shinjuku Bank). 経理 = accounting department."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "今度おごれ = buy me a drink next time",
+   "subtext": "Running gag of favours owed; not a real request for money."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Of all banks: the one holding Kuki's account is the same one Saiga used to work for. 'Them' in 0072 = the five."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda knows the street; 'this time of day' he would be at the West Exit. Maeda is a man; do not add titles."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, drowsy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She trails off mid-answer ('no pro... no progress'): keep the sleepy break in the sentence."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, concerned",
+   "register_shift": null,
+   "idiom_or_pun": "もたんぞ = you won't hold up (you'll collapse)",
+   "subtext": null
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, old-man じゃ speech",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma says he is swamped. Jinguji is not annoyed; he just lets him go. 0105 is already supplied as 'All right…'."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "gruff-polite, regional ワシ/っス",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = Boss (Imaizumi)",
+   "subtext": "He assumes Jinguji wants Imaizumi, begins to say something and stops; Imaizumi is not in the office. Do not hint at the kidnapping yet."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "gruff-polite",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ = I (Mizuno's regional/old speech)",
+   "subtext": "He offers to pass a message to Imaizumi."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "お久しぶりです = it's been a while",
+   "subtext": "Used when he has not been to the bar lately (branch 0127)."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual-warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'朝' = this morning (earlier the same day). Keep it as 'this morning' without saying what he did."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『やっぱり』が余計 = the word やっぱり in Manami's 0175 is the thing he objects to; English must repeat the same word in both lines (e.g. 'too' / 'after all')",
+   "subtext": "Manami teases him for being bored, like her."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "polite-teasing",
+   "register_shift": "Manami drops into です/ます here, half-sulking, half-flirting",
+   "idiom_or_pun": null,
+   "subtext": "She is asking if he is not coming tonight."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He did visit the bar earlier today; she is thanking him for that."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "常連 = regular customer",
+   "subtext": null
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Master of Django",
+   "addressee": "Jinguji",
+   "register_level": "polite, salesman's",
+   "register_shift": null,
+   "idiom_or_pun": "ＳＯ―ＷＨＡＴさん = honorific for the band",
+   "subtext": "The band has no gig booked at Django; he keeps trying to book them. Hard sell for his nightly shows."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hospital receptionist",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He uses Eddie's real name Masakuni Edo (江戸正国) and 'the nurse in charge Shimizu'; the hospital does not know the nickname Eddie."
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": "In narration and with Shimizu he uses 'Eddie'; with the receptionist he used the formal name",
+   "idiom_or_pun": null,
+   "subtext": "'Eddie's condition unchanged?'"
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle, worried",
+   "register_shift": null,
+   "idiom_or_pun": "曲 = the song (Eddie's piece) he was asked to find",
+   "subtext": "She is asking how the search is going and asks him to do it for Eddie's sake."
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, doctor's, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "危険な状態 = critical condition",
+   "subtext": "Eddie is still in a dangerous state; staff cannot let down their guard."
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Time is running out. Do not add the ten-day figure."
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "booming, joking",
+   "register_shift": null,
+   "idiom_or_pun": "ライフボートどぇす = silly stretched 'Lifeboat-desu', like testing a microphone",
+   "subtext": "Played as a joke: he says 'ah, ah' first."
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He assumes Jinguji is lonely and bored like himself."
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "みなまで言うな = say no more",
+   "subtext": null
+  },
+  {
+   "line_id": "0344",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "我慢しちゃって = you're holding it in / putting up a front",
+   "subtext": null
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "wheedling, mock feminine",
+   "register_shift": "Sai switches into a feminine 'mama' voice (わよう, 慰めてやるよう)",
+   "idiom_or_pun": "崔ママ = 'Mama Sai', hostess-bar mama joke at Pub Lifeboat",
+   "subtext": "Jinguji finds it creepy (0349)."
+  },
+  {
+   "line_id": "0353",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "長谷川 is the court-appointed lawyer for Kuki; narration calls him 国選弁護士の長谷川."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether any new information has come up."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

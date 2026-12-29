@@ -1,0 +1,107 @@
+{
+ "summary": "Hanazono Shrine (targets: surroundings, shrine, torii, komainu). Same pattern as the Yasukuni Street block: out-of-cigarettes variants, shared smoke reflections, item/menu boxes, then quiet descriptions of the shrine. An oasis of silence in Shinjuku; no people, gray cloudy day.",
+ "tone_profile": "Calm, wistful, dry first-person narration in the past tense; slow and observant, mild irony (komainu as security cameras).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "hushed",
+   "pacing_hint": "two-box arrival: city noise vanishes at the shrine"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "wry, mundane",
+   "pacing_hint": "no vending machine nearby: he has to go without"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0054",
+   "mood": "brooding, resolved",
+   "pacing_hint": "same shared reflections as S16_028; stand-alone boxes"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0119",
+   "mood": "idle, nostalgic",
+   "pacing_hint": "shrine mood, a memory of a man met here, smoking filler, item prompts"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0142",
+   "mood": "gentle observation",
+   "pacing_hint": "three short looks per target, any order"
+  }
+ ],
+ "invariants": [
+  "Hanazono Shrine (花園神社); the Lifeboat sits behind it. Rain has paused; the sky is overcast, no worshippers.",
+  "Shared reflection boxes 0013-0054 are identical to S16_028; same story state, nothing new.",
+  "The komainu at the Yasukuni Street entrance is a bronze cultural property behind wire mesh; the others stand with front legs stretched out (some komainu elsewhere rest a paw on a ball)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'以前この場所で出会ったある男': a man he met here earlier; not named in the box, do not name him."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": "酉の市 = the Tori-no-Ichi festival of the Day of the Rooster (the box says December)",
+   "subtext": "Keep the festival name, no long explanation; also antique markets (骨董品市) and Bon dances (盆踊り)."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'行ってみた事はないが': he has never gone to any of those events."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Up close, many parts of the shrine are modernized, which has let him down more than once."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'赤い２本の柱' = the two red posts of the torii standing out among thick trees."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "まるで監視カメラのようだ",
+   "subtext": "Wry joke: the guardian beasts watch everyone who enters, like security cameras."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'痛ましい姿': the caged bronze komainu looks pitiful behind the mesh."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

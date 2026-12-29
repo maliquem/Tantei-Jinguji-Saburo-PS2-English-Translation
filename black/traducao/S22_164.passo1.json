@@ -1,0 +1,38 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Cupboard opens; the toolbox (pliers, wrench, screwdriver, nails), and a cardboard box labeled 'Powerful Hand Cleaner' (a small vacuum).",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "purposeful",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The cupboard opens; the toolbox has pliers, a wrench, a screwdriver and nails.",
+  "He takes one big flathead screwdriver (to pry open a drawer later); pliers, wrench, nails are not needed.",
+  "The cardboard box is labeled 『パワフル・ハンドクリーナー』 and holds a neatly packed small vacuum."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the screwdriver will pry the locked desk drawer (see S22_169)"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『パワフル・ハンドクリーナー』 = product name on the box; keep as a title in quotes",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,51 @@
+{
+ "summary": "In front of Yodobashi Police Station: arrival variants (to hear Miyoshi's report; no business left; detour), a late branch where he is oddly sure the rain will stop soon. Smoking, shared thoughts, entrance targets.",
+ "tone_profile": "Dry; one quiet note of hope (0004).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "purposeful, then hopeful",
+   "pacing_hint": "separate branches"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0131",
+   "mood": "dry",
+   "pacing_hint": "smoking, menus, targets"
+  }
+ ],
+ "invariants": [
+  "0004: late stage; the rain stopping soon mirrors the case nearing its end, but the text says only rain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-reproach: 'What am I doing…' (thought, present allowed)."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "妙な確信 = an odd certainty; metaphor for the case, keep it about the rain."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice line: 'I headed for Genda's apartment.'"
+  }
+ ],
+ "model_used": "claude-opus"
+}

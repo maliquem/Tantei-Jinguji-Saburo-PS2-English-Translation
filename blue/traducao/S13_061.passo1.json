@@ -1,0 +1,59 @@
+{
+ "summary": "Inside the hospital lobby (outpatient hours): crowded reception, electronic number board, exam rooms, nurses hurrying. Cannot smoke. Targets: Surroundings, Number Board, Reception, Exam Room. Jinguji compares the reception's busyness to the counter at Yodobashi Police Station and muses on how impersonal the board feels.",
+ "tone_profile": "Dry, observational, mildly critical of the impersonal system; sympathetic toward the nurses.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "entering"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0092",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0118",
+   "mood": "reflective",
+   "pacing_hint": "two to three lines per target"
+  }
+ ],
+ "invariants": [
+  "Lobby with number board above reception; patients are called by number.",
+  "Cell phones should not be used in the hospital (0085).",
+  "Targets keep the same English as in S13_060 and S13_062 where they repeat (Surroundings, Entrance...)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0108",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "one counter saves lives, the other protects people's daily lives (police)",
+   "subtext": "A wry parallel: both jobs are hard help-people jobs, 'helping people isn't easy either'."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pharmaceutical reps are paged by company name; he has heard those names many times."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He first dislikes the board, then concedes that with so many patients they probably have no choice; unfinished thought in 0100."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

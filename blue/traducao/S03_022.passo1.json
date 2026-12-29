@@ -1,0 +1,65 @@
+{
+ "summary": "Free-roam: in front of the game cafe King on Sakura Street, Kabukicho. Opening: he feels out of place among the young crowd. Smoking and ambience variants (vending machine pack; observing the crowd). Map choices (Toutensou, Pink Angels, Koma Theatre, Kabukicho, other place). Targets: surroundings, the game cafe (Gamou is not there today; too crowded to enter), signboards, passersby with umbrellas.",
+ "tone_profile": "Observational, wry, tired; rain and crowds.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "out of place",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0071",
+   "mood": "idle",
+   "pacing_hint": "smoking and crowd variants"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0128",
+   "mood": "neutral",
+   "pacing_hint": "menu and place choices"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0153",
+   "mood": "observational",
+   "pacing_hint": "target descriptions"
+  }
+ ],
+ "invariants": [
+  "King is a game cafe (ゲーム喫茶) on Sakura Street; Gamou is not there today (0135).",
+  "Map choices use place labels from the lot: Toutensou, Pink Angels, Koma Theatre (label 'Koma Theatre'), Kabukicho.",
+  "Rain makes the days blur (0131-0132): 'a day has passed since yesterday' feels untrue."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "場違い = out of place",
+   "subtext": "Many young people hang around the game cafe."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "喧躁 is a variant of 喧騒",
+   "subtext": "Treat as 'hustle and bustle'."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continuous rain distorts his sense of dates."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

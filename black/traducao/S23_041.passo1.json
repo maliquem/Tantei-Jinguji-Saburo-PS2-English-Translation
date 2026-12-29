@@ -1,0 +1,65 @@
+{
+ "summary": "Photo 2 of the quiz, a shrine: offering box, pine tree, fortune slips, flowerpot, guardian dogs, plum tree, each with Kumano's comment.",
+ "tone_profile": "Appreciative, comic old man.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0024",
+   "mood": "appreciative, comic",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Offering box: old but fine; on top is a 'wani-guchi' (flat shrine gong).",
+  "Pine: a fine pine, maybe 100 years old.",
+  "Fortune slips: not visible from here; they seem to be tied up, sold at the shrine office; Kumano boasts he has only ever drawn 'good luck'.",
+  "Flowerpot: what it holds is unclear; a rather large pot.",
+  "Guardian dogs: charmingly ugly; thick cod-roe lips.",
+  "Plum tree: several buds; an elegant sight."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "わに口 = wani-guchi (flat gong)",
+   "subtext": "Explain briefly or use 'gong'."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "ここからは見えんが = can't be seen from here",
+   "subtext": "The slips are not visible in the photo."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "boasting",
+   "register_shift": null,
+   "idiom_or_pun": "吉 = good luck",
+   "subtext": "He claims never to have drawn anything else."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "affectionate",
+   "register_shift": null,
+   "idiom_or_pun": "タラコ唇 = cod-roe lips",
+   "subtext": "Comic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

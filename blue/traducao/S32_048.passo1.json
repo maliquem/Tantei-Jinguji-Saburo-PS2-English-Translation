@@ -1,0 +1,51 @@
+{
+ "summary": "Glass table with something on it (a Bible, unlikely for Gamou), Gamou's body (clearly shot; who did this, why, and why wasn't I killed), sofa, TV, window.",
+ "tone_profile": "Tense, hushed, clinical: Jinguji alone in the dark with the body, thinking like a detective; short sentences, dry understatement, unease under the calm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "tense",
+   "pacing_hint": "menu with the key questions beat"
+  }
+ ],
+ "invariants": [
+  "Setting: Gamou's apartment, dark, rainy night. Jinguji was knocked out, woke beside Gamou's body, and is searching before calling the police. He will not turn on the light and wants to leave no traces.",
+  "Gamou is dead (shot with a pistol); who did it and why stay unknown. Jinguji does not know why he himself was left alive. Do not guess the culprit.",
+  "The people who hit Gamou and Jinguji left and shut the door behind them; the door was open when Jinguji came in.",
+  "Same object = same English name in every box and every block (targets shared across S32_040-064).",
+  "A Bible lies on the table; Gamou doesn't seem the type to read it.",
+  "Gamou was certainly shot with a pistol.",
+  "Questions (0020-0022): who did this, why, and why wasn't Jinguji killed? Leave unanswered."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same pause prompt as S32_040 0000-0005."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'聖書何てもの' = 'something like a Bible' (なんて); casual disbelief."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Key open question: why he was left alive."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,88 @@
+{
+ "summary": "Files of Kimio Fuyuki (30, Apr 28, A, record shop clerk at Alto Music) and Michitaka Tokiwa (52, Oct 30, A, owner of Satin Doll): Fuyuki the jazz maniac who talks endlessly and keeps losing girlfriends; Tokiwa the silver-haired gentleman who left a salaryman job to take over his father's jazz bar and worries about his idle student son.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Light, affectionate.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "comic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0016",
+   "mood": "gentle, comic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0019",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Fuyuki: record shop clerk. Tokiwa: owner of 'Satin Doll'.",
+  "Fuyuki 30; Apr 28; A. Tokiwa 52; Oct 30; A.",
+  "Fuyuki: clerk at the shop 'Alto Music' (楽器のアルト); owns recordings from official to bootleg (0003); top-class jazz knowledge, endless talk (0004); haunts jazz bars and cafes lecturing (0005); some women are moved by it but it never lasts (0006); looking for a girlfriend: 「どなたか立候補してください」 (Would anyone volunteer?) (0007).",
+  "Tokiwa: longed for jazz bars since student days; left salaried work and took over his father's shop (0011); silver-haired, an apron suits him; the shop turns 20 this year; many regulars; some older women come just for the master (0013); family man, so nothing improper happens (0014); worry: his university-student son idles around; he wants him to help in the shop (0015-0016).",
+  "0011 ('near retirement') and 0012 (20th anniversary) clash with age 52: keep as written or phrase neutrally; flagged in the report."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懇々と湧き出す泉 = an endlessly welling spring (懇々 is a slip for 滾々)",
+   "subtext": "a flood of talk"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "蘊蓄 = expert trivia",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Fuyuki",
+   "addressee": null,
+   "register_level": "polite, joking",
+   "register_shift": null,
+   "idiom_or_pun": "立候補 = volunteer / run as a candidate",
+   "subtext": "passive in love (受身); the ellipsis is a sigh"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Tokiwa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "脱サラ = left the salaryman life",
+   "subtext": "定年間近 = near retirement; conflicts with age 52"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マスター = the bar's master",
+   "subtext": "older women come for him"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "間違いが起きる = nothing improper happens"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

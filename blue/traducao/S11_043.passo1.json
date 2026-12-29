@@ -1,0 +1,43 @@
+{
+ "summary": "Koma Theatre front at night: the plaza is turning into something different from daytime. Cigarette variants, thought boxes, menus; targets: signs (movie posters lit up), passersby (drunks, people waiting, hostesses), surroundings. Jinguji wants to see a movie but has no time.",
+ "tone_profile": "Night, calm, mild wry; same style as S11_040 at night.",
+ "beats": [
+  {
+   "start_line_id": "S11_043_0000",
+   "end_line_id": "S11_043_0012",
+   "mood": "shifting dusk",
+   "pacing_hint": "arrival then cigarette variants"
+  },
+  {
+   "start_line_id": "S11_043_0175",
+   "end_line_id": "S11_043_0190",
+   "mood": "wry",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "The plaza is a nighttime version of S11_040: fewer people than usual because of the rain, but still many compared with other districts.",
+  "Jinguji says he would watch a movie when he has free time, not now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_043_0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "the drunks of the previous box",
+   "subtext": "ついつい足を運んでしまった = their feet carried them here without thinking"
+  },
+  {
+   "line_id": "S11_043_0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここで働いているであろう女性達 = women who probably work here (hostess work), said with discretion"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

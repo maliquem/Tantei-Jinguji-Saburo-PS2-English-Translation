@@ -1,0 +1,75 @@
+{
+ "summary": "Under the footbridge on the south side of Central Park at night. Same place as S12_047, now dark under a streetlight; Ren is not here. Jinguji relives the night he fled, feels cornered by the light, and mulls the clouds and the rain that will come back.",
+ "tone_profile": "Brooding, uneasy narration; self-aware about his habit of taking things darkly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "uneasy",
+   "pacing_hint": "arrival; no one in sight"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes in the park (settled)"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0161",
+   "mood": "brooding",
+   "pacing_hint": "smoking, planning, menu, save prompt (settled)"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0186",
+   "mood": "oppressive",
+   "pacing_hint": "descriptions: memories, walkway, glaring streetlight, clouds that won't clear"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "漣さん = Ren (Ren Asahina, the sax player); Jinguji notes he is not here (0169). Call him Ren.",
+  "The night he fled still weighs on him; he does not want to come back here, but 'in a different sense' (0171).",
+  "The streetlight makes him feel like a cornered criminal (0177), then he scolds himself for always imagining the worst (0178-0179)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "漣さん = Ren (Jinguji's way of naming Ren Asahina, no -san in English)",
+   "subtext": "he came hoping to find him"
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I don't want to come here, though for a different reason': it is not the dark he fears but the memory of the chase"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "the streetlight",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "追い詰められた犯人 = a cornered culprit",
+   "subtext": "he feels like a hunted man"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "いつまた泣き出すのか = when will the sky start to cry again",
+   "subtext": "figurative: the sky weeps; rain is coming back (0186)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,139 @@
+{
+ "summary": "Feb 1, morning, outside the Jinguji Detective Agency. A phone call from Director Ninomiya (reached through the cell phone item) reports a bank withdrawal on Hazuki's passbook dated today at the Shinjuku Station branch, so she is probably still near Shinjuku. Jinguji decides to keep working the shops of Higashi-Shinjuku. The rest is menu text, smoking asides, the save prompt and idle remarks on the surroundings and the office building.",
+ "tone_profile": "Dry, plain narration. Phone call: Ninomiya formal and anxious, Jinguji courteous and calm. Item and menu texts are short and functional; the smoking asides are small and wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "brisk, routine",
+   "pacing_hint": "short opening; the phone starts ringing"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0022",
+   "mood": "wry, functional",
+   "pacing_hint": "smoking asides and item texts, one idea per box"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0047",
+   "mood": "anxious but hopeful",
+   "pacing_hint": "phone call, short exchanges, then Jinguji's plan for the day"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0075",
+   "mood": "neutral, functional",
+   "pacing_hint": "item texts, choices, save prompt"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0094",
+   "mood": "idle, observant",
+   "pacing_hint": "two short boxes per target; boxes with the phone ringing are one-liners"
+  }
+ ],
+ "invariants": [
+  "Today is Feb 1 (0027): the withdrawal on Hazuki's passbook is dated today, at the Shinjuku Station branch (0027, 0029).",
+  "Ninomiya went to the ATM this morning and updated the passbook because Jinguji told him to (0025).",
+  "Nanami told Ninomiya yesterday about her phone talk with Hazuki; Hazuki is safe so far (0038, 0040).",
+  "Jinguji's plan: keep working the shops of Higashi-Shinjuku, which he already covered yesterday (0046, 0047).",
+  "Jinguji says Hazuki was there at least until just now, but cannot say she still is (0031, 0033).",
+  "The agency is on the sixth floor of its building, a recent move (0085, 0087); 0078 says a few months. Keep both as written.",
+  "Item text: Hazuki's photo and the job is to find Hazuki Ninomiya (0057). The visitor pass is for Ninomiya General Hospital (0061, 0063).",
+  "Bar Kasumi: Jinguji has just been there (0071) and is uneasy about going in the daytime on the job (0069)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0023",
+   "resolved_subject": "Ninomiya (the unnamed 'man's voice' on the phone)",
+   "addressee": "Jinguji",
+   "register_level": "formal phone greeting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "二宮先生: 'Dr.' because Ninomiya was his doctor",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No closing bracket: the speech runs straight on into 0030 as one speech."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, excited",
+   "register_shift": "politeness slips into eagerness",
+   "idiom_or_pun": null,
+   "subtext": "He is asking Jinguji to confirm that Hazuki is in or near Shinjuku."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite client voice (私)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The tip fits what he already planned to do today."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Nanami (奈々美君, Ninomiya calls her like a junior)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She spoke with Hazuki by phone yesterday and told Ninomiya."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "ようです: Ninomiya infers from Nanami's report, he does not know",
+   "subtext": "Relief that she is unharmed."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一旦戻る: going back inside the building for a moment",
+   "subtext": null
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He went to Bar Kasumi a little while ago; going again would only bother them."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji (we = the agency and himself)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The new view is much like the old one."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

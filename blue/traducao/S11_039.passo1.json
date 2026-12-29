@@ -1,0 +1,60 @@
+{
+ "summary": "Inside Garandou, the antique shop. Opening boxes: nostalgic smell, something written ('Ｊ', a colored letter), a mail arrives; the shopkeeper greets him (店長). Most dialogue boxes are already translated elsewhere (235 ready). Unready: surroundings and netsuke/antique target boxes: Jinguji finds the shop shabby but charming, and hides from something he sees ('I didn't see a thing').",
+ "tone_profile": "Nostalgic, gently amused, with a small embarrassed joke.",
+ "beats": [
+  {
+   "start_line_id": "S11_039_0000",
+   "end_line_id": "S11_039_0005",
+   "mood": "nostalgic, curious",
+   "pacing_hint": "arrival, small mystery, greeting"
+  },
+  {
+   "start_line_id": "S11_039_0342",
+   "end_line_id": "S11_039_0347",
+   "mood": "mellow",
+   "pacing_hint": "short observational boxes"
+  },
+  {
+   "start_line_id": "S11_039_0348",
+   "end_line_id": "S11_039_0386",
+   "mood": "wry",
+   "pacing_hint": "antiques target; 0382-0384 are a small comic beat"
+  }
+ ],
+ "invariants": [
+  "The letter in 0002 is Ｊ in full-width form; write it as ASCII J; keep the {c2} and {c0} marks, once each.",
+  "The shopkeeper is the Garandou manager (店長, Hanada); he greets with 'はいよ、いらっしゃい'.",
+  "Brand-name bags are not antiques (0349).",
+  "Smoking is not allowed here (series lines)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_039_0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "Ｊ = the letter J in color",
+   "subtext": "he doesn't know what it means; it is a password letter in the notebook mechanism, not explained here"
+  },
+  {
+   "line_id": "S11_039_0343",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ボロい = shabby, run-down",
+   "subtext": "he means it affectionately: 独特の雰囲気"
+  },
+  {
+   "line_id": "S11_039_0383",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "！！ = he sees something startling (price or an embarrassing item) among the netsuke; the next box 'I didn't see a thing' is the comic cover; the item is not specified"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

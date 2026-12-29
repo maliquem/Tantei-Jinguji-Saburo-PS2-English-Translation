@@ -1,0 +1,45 @@
+{
+ "summary": "Office inventory: desk, radio (tape recorder find again), case files. Files: he looks for a recent client in the past case files and picks Naoki Aoyama, a junior-high boy and genius hacker he once traced for a hacking victim; the case ended without police; he never met the boy face to face. He recalls that Naoki lives in a Yoyogi apartment close to the South Exit.",
+ "tone_profile": "Dry, self-mocking inner narration by Jinguji alone in his messy office; short plain sentences; wistful about Youko and the four empty months.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "Menu: return to the investigation? Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0047",
+   "mood": "dry, nostalgic",
+   "pacing_hint": "The files scene is a one-time lead (se) plus reflections"
+  }
+ ],
+ "invariants": [
+  "Naoki Aoyama: junior high school student, genius hacker.",
+  "Jinguji traced him on behalf of a hacking victim; Naoki showed remorse and the client chose to keep police out; Jinguji never met him in person.",
+  "Naoki's apartment is in Yoyogi, near the South Exit (Jinguji recalls the address).",
+  "Past case files cover everything since Jinguji opened the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reuses an old client file for a different matter and tells himself that is fine."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He deliberately never faced the boy, so Naoki does not know who traced him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

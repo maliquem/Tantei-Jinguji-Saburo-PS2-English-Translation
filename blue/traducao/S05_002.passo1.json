@@ -1,0 +1,171 @@
+{
+ "summary": "6/11, second interrogation, around midday. Kuki promises long detention. Smoking and item lines repeat S05_001. The new core: Jinguji turns the tables with questions on four points (dying message 6-8, motive, head wound, weapon) and a deduction: Kuki said Jinguji's lack of gunpowder residue came from showering and changing clothes, but then Gamou's blood could not be on his shirt. Correct choice is the weapon; the other three show no contradiction. Then a sub-puzzle: who hit him on the back of the head (himself / Gamou / someone else) with the correct answer 'someone else'.",
+ "tone_profile": "Sparring, cold, increasingly sharp; Kuki blusters and flusters, Jinguji dry and calculating. Black humour in the 'hit myself' gag.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0113",
+   "mood": "grinding",
+   "pacing_hint": "same loops as S05_001: smoking variants, card, item and drink gags, menus"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0137",
+   "mood": "worn down",
+   "pacing_hint": "desk, ashtray, Kuki free-look; time creeping past noon"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0182",
+   "mood": "turn of the tables",
+   "pacing_hint": "Jinguji spots the contradiction; four-choice deduction; the weapon argument"
+  },
+  {
+   "start_line_id": "0183",
+   "end_line_id": "0258",
+   "mood": "probing, sharp",
+   "pacing_hint": "ask about 6-8, motive, head wound, weapon; Kuki bristles and slips"
+  }
+ ],
+ "invariants": [
+  "DEDUCTION: the correct pick is 凶器 (weapon). Kuki said (0255, 0257) that the missing gunpowder residue is explained by showering and changing clothes. Jinguji's reply (0175-0181): if he had changed clothes after killing Gamou, no blood would remain on his shirt; so he never showered or changed, and the faint residue means he did not fire.",
+  "The three wrong options (dying message, motive, head wound) each get 'I don't see any contradiction' (0159, 0165, 0171): do not make them sound contradictory.",
+  "Each quoted claim must match what Kuki actually says in the ask-about branch: dying message 'no way I'd know what it means' (0189, 0191); motive 'how would I know, we'll make you spit it out' (0199); head wound 'no proof any other person was in the room' (0243); weapon 'shower and change clothes' (0255, 0257).",
+  "0145: besides the prints, Gamou's blood is found on Jinguji's shirt (new fact; he did not notice it).",
+  "0187-0190: the dying message is 『６−８』; Kuki is visibly rattled when asked its meaning. Keep it as a hint only; do not reveal the Pale Horse link here.",
+  "0201-0214: Jinguji had a bruise/wound on his head; Kuki first blames a scuffle with Gamou, then admits police found no signs of one (0205). Kuki says the blunt object was the murder weapon, the gun (0210). Jinguji notes it contradicts Kuki's earlier word (0213).",
+  "0217-0242: the blow hit the back of the head. Sub-choice (0219, 0228, 0235): the lead-in 'So whoever hit me was...' (0218, 0234) is completed by the option: Jinguji himself / Gamou / someone else. Correct: someone else (0236-0238): another person was in the room, killed Gamou and put the gun in his hand; he turns the burden of proof back on Kuki (0241).",
+  "0221-0225: Kuki scoffs at 'I hit myself'; Jinguji says it was a joke; Kuki: 'What's strange is your head.' Keep the おかしい echo.",
+  "0245-0256: the arrest's deciding evidence is the prints; the residue is trace only; the difference between firing and being made to hold a fired gun is large (0252).",
+  "No prior knowledge of the Pale Horse is stated here; 0038-0039 show the Revelation lines only as a condition-based variant."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "吐く = spill (confess)",
+   "subtext": "he will get his confession whatever happens"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki forces a confession although 0006 (S05_001) said he did not need one; keep both as written"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive, おまえ",
+   "register_shift": null,
+   "idiom_or_pun": "ガイシャ = the victim (police jargon)",
+   "subtext": "blood on the shirt as proof"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual, あんた",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he opens the trap"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "player must pick the topic where Kuki contradicted himself"
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'just like the blood, the residue couldn't have been got rid of'",
+   "subtext": "hypothetical: if I had fired, I could not have washed the residue off without losing the blood; trace amounts mean no firing"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the ≈ hint is for the bonus cases, where Jinguji says 'we' to the player; here it is Jinguji's own thought: 'What should I ask about?'"
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "flustered, aggressive",
+   "register_shift": "stammer at 0189",
+   "idiom_or_pun": "'you want me to say it?'",
+   "subtext": "he reacts as if he knows more than he lets on"
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he notices Kuki's slip; keep it a question"
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual, あんた",
+   "register_shift": null,
+   "idiom_or_pun": "'not you, the prosecutor'",
+   "subtext": "the prosecutor will want a motive"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "知った事を！ = 'Like I'd know!' (probable typo for 知った事か)",
+   "subtext": "he lets slip that the gun hit him"
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "おかしな話 / おかしいのはおまえの頭 = pun on strange/funny",
+   "subtext": "Kuki throws Jinguji's own phrase back"
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the framer killed Gamou and put the gun in Jinguji's hand"
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "微量 = trace amount",
+   "subtext": "faint residue shows he only held the gun"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

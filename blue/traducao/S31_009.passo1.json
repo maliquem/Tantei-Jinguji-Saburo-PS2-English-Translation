@@ -1,0 +1,254 @@
+{
+ "summary": "Phone menu, part 3. Branches: Yodobashi (Kobayashi: Jinguji says he is stuck and asks for advice, Kobayashi says come to the station; or Miyoshi's repeat-call tantrum; or Kobayashi's 'you must be bored'), Meiji-gumi (Mizuno again), Bar Kasumi, Django, Office SO-WHAT (a woman gives the coded messages 'SO' then 'WH'; the second contradicts the first), hospital (same as before, Shimizu cheerful 'Eddie's song'), Lifeboat (Sai teasing, then Mika's fake-drama skit: a staged breakup that Sai overhears and joins as the angry father; it ends as a gag).",
+ "tone_profile": "Dry noir with strong comic phone banter. Jinguji is a good-natured straight man; Sai and Mika perform a deliberate parody of melodrama; the SO-WHAT messages are a puzzle played straight.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "empty, wry",
+   "pacing_hint": "same opening as S31_007"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0084",
+   "mood": "wry, comic",
+   "pacing_hint": "Yodobashi: Kobayashi helpful or gruff; Miyoshi grumpy ('むきー'); Jinguji left feeling pointless"
+  },
+  {
+   "start_line_id": "0085",
+   "end_line_id": "0098",
+   "mood": "polite, guarded",
+   "pacing_hint": "Meiji-gumi: Mizuno"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0156",
+   "mood": "warm, idle",
+   "pacing_hint": "Bar Kasumi"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0174",
+   "mood": "flat",
+   "pacing_hint": "Django"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0199",
+   "mood": "puzzled, curious",
+   "pacing_hint": "Office SO-WHAT: a message in letters, then a second call returns different letters; the woman is slightly irritated"
+  },
+  {
+   "start_line_id": "0200",
+   "end_line_id": "0267",
+   "mood": "worried, restrained",
+   "pacing_hint": "Hospital"
+  },
+  {
+   "start_line_id": "0268",
+   "end_line_id": "0349",
+   "mood": "comic, deadpan",
+   "pacing_hint": "Lifeboat: Sai's offer of a better woman; Mika's fake breakup scene escalates, Sai joins, Jinguji loses patience, all laugh"
+  },
+  {
+   "start_line_id": "0350",
+   "end_line_id": "0352",
+   "mood": "neutral",
+   "pacing_hint": "bare phone-book labels"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are non-sequential.",
+  "Kobayashi branch: Jinguji says he is stuck and wants advice; Kobayashi says to come to the station; Jinguji says he will come right away (0023-0027). In the repeat branch Kobayashi is annoyed Jinguji has nothing to say.",
+  "Miyoshi: 'bad intent' (悪気) joke: she says if he did mean ill that would be a problem too.",
+  "Office SO-WHAT first call message is the letters SO ({c2}…{c0}); second call is WH ({c2}…{c0}); Jinguji notices they differ and says he will think about it. The woman says she asked if he had something to write with. Letters are copied exactly in plain ASCII capitals; do NOT explain, expand, or join them (bonus-menu password).",
+  "Jinguji does not learn here who sent the message; keep the question open.",
+  "Hospital: same as S31_007 (Shimizu asks for the song; Ishigami says Eddie's condition is dangerous; 'Nothing' hangs up).",
+  "Lifeboat Sai branch: Jinguji asks for Aiko; Sai says he can't see her; Sai offers to set him up with another woman, suggests Mika, then says it was a joke; Aiko is strong-willed and will say nothing. Jinguji says he understands.",
+  "Lifeboat Mika branch: Mika is the staff member he calls 'Mika'. She answers in a normal voice, then slides into a fake breakup scene (a staged soap opera). The 'informant' line (0303) is part of the act. Sai overhears and plays the angry father ('Dad'); Mika calls Sai 'Director' (所長) in the real voice and 'Dad' in the act. The whole thing is a joke they do when bored.",
+  "Phone-book labels (0350-0352): Daijirou Hasegawa, Naoki Aoyama, Kazuo Sai."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "行き詰っている = stuck on the case",
+   "subtext": "Real request for advice."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "困ったちゃん = a little troublemaker",
+   "subtext": "She quotes him (with 'heh heh') as in S31_008; playful."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "comic outburst",
+   "register_shift": null,
+   "idiom_or_pun": "むきー = 'Grrr!' (cartoon rage)",
+   "subtext": null
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "悪気 = ill intent",
+   "subtext": "Jinguji said 'I meant no harm'; she answers that if he had any, that would be a separate problem."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "へいへい = yeah, yeah",
+   "subtext": "She brushes him off."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Then what do you want?!' Annoyed but not angry; ends with 'you must have a lot of free time'."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ = plain 'I'",
+   "subtext": "Offers to relay the message to the boss."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "SO-WHAT office woman",
+   "addressee": "Jinguji",
+   "register_level": "business polite",
+   "register_shift": null,
+   "idiom_or_pun": "{c2}ＳＯ{c0} = the letters S and O",
+   "subtext": "Keep the colour tags once each; the letters in plain ASCII. A trailing full-width space follows the tag."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "SO-WHAT office woman",
+   "addressee": "Jinguji",
+   "register_level": "business polite",
+   "register_shift": null,
+   "idiom_or_pun": "{c2}ＷＨ{c0} = the letters W and H",
+   "subtext": "Second message differs from the first; Jinguji points it out (0196)."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "SO-WHAT office woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, slightly irked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Didn't I ask if you had something to write with?' She thinks he mis-copied; she does not know the message changed."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yes…' a quiet answer to her plea 'please (find the song)'."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai's idea: forget Aiko and meet 'a good woman' (Mika). Jinguji objects; it is a joke."
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He addresses Mika by name with no honorific."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, acted",
+   "register_shift": null,
+   "idiom_or_pun": "密告者 = informant",
+   "subtext": "Part of the act. Do not make it sound like a real confession."
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "melodramatic",
+   "register_shift": null,
+   "idiom_or_pun": "この関係もこれっきりに = let's end this relationship here",
+   "subtext": "A parody of a soap-opera breakup line."
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "bright, casual",
+   "register_shift": "drops the act",
+   "idiom_or_pun": null,
+   "subtext": "Admits she always wanted to say a line like that."
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "booming",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai overhears from nearby and joins the act."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Mika",
+   "addressee": "Sai",
+   "register_level": "acted",
+   "register_shift": null,
+   "idiom_or_pun": "お父さん = Dad",
+   "subtext": "In the act Mika is Sai's daughter; in 0320 she calls him 所長 (Director). Keep both."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "見栄を張る = put on a front",
+   "subtext": "'Pretending to be busy again?' Jinguji insists he is."
+  },
+  {
+   "line_id": "0344",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "bright, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "不倫もの = an affair story",
+   "subtext": "She wants the next skit to be an affair plot; Jinguji says no."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

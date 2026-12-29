@@ -1,0 +1,100 @@
+{
+ "summary": "In front of the jazz bar Satin Doll, a short walk off Yasukuni Street. Quiet and unexpectedly calm. He wonders whether he heard the sound here; it is another blank. Vending machine and smoking lines, shared recap thoughts (= S08_015), soft music spilling out. Map choices (go in, Yasukuni Street), save prompt. Descriptions: surroundings, the thick oak soundproof door, the small neon sign (you cannot tell what kind of shop), the walls covered in old band posters.",
+ "tone_profile": "Quiet, warm, a little weary; gentle belief in music's healing; dry observations about soundproofing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "calm",
+   "pacing_hint": "Arrival; quiet street; a blank"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0113",
+   "mood": "idle, warm",
+   "pacing_hint": "Smoking and recap thoughts; music leaking from the bar; choices"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0134",
+   "mood": "calm",
+   "pacing_hint": "Save prompt; descriptions of surroundings, door, sign, walls"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. The jazz bar is Satin Doll (owner Tokiwa, not named here).",
+  "Boxes 0018-0057 are the shared recap thoughts (= S08_015/0022-0061).",
+  "Map label to go to Yasukuni Street: Yasukuni Street. The door is 'black oak' (黒い樫)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "subtext": "Just off Yasukuni Street, yet surprisingly quiet."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "Wonders if he heard the sound here and decides to just ask."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "subtext": "He is sure he heard it somewhere but cannot place it."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "subtext": "Music has a gentle power to heal the heart."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「恩恵にあずかる」 = to enjoy the benefit",
+   "subtext": "He enjoys the sound for the length of one cigarette."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "subtext": "Hardly any people near the shop; only a faint murmur and pleasant music."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「コインパーキング」 = coin parking lot"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「樫」 = oak",
+   "subtext": "Faint music comes through the heavy door."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "subtext": "A thick door that muffles sound so neighbors do not complain."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "subtext": "So well soundproofed that you cannot tell what the shop is."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "subtext": "A plain neon-only sign."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "subtext": "Many posters are torn or ruined by rain."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "subtext": "The posters are indispensable to the shop's history."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

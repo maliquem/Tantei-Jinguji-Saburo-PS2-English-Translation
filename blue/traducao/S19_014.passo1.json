@@ -1,0 +1,103 @@
+{
+ "summary": "Outside Yodobashi Police Station. Arrival and exit lines by state (hoping Kuma will help; back out into the rain to search; already knows where Aiko is). Smoking with the shared monologue, move menu, targets: surroundings, the station, entrance, riot shield.",
+ "tone_profile": "Grey, oppressive building; dry self-irony about police stations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "eerie quiet, urgent",
+   "pacing_hint": "state branches, each alone"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0137",
+   "mood": "neutral",
+   "pacing_hint": "smoking (0021-0073 = S19_005), menus"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0164",
+   "mood": "oppressive, dry",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "In narration 淀橋署 = 'Yodobashi Police Station' (or 'Yodobashi'); the target label 0147 is ready.",
+  "0129: he already knows where Aiko probably is."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不気味な静けさ = an eerie stillness",
+   "subtext": null
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "寄り道 = a detour",
+   "subtext": "If he can get the police's help, it's worth it (trails off)."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "雨の世界の住人に戻った = became a citizen of the rain again",
+   "subtext": "Recurring image (S19_022/0001)."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "I (went out)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fragment completing 0006: 'to look for Aiko…'."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "この警察にも頼るほかない = I had no choice but to lean on the police too",
+   "subtext": "Faint irony after the Kuki affair; he waits for a call."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Yodobashi Police Station",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Covers the Shinjuku Station area; one of the busiest in Japan."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "免許の更新 = renewing my driver's license; お世話になりたくはない = I'd rather not be 'looked after' here",
+   "subtext": "Wry joke: the other reason to come is being arrested."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "this town",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The town never lets them rest."
+  }
+ ],
+ "model_used": "claude-opus"
+}

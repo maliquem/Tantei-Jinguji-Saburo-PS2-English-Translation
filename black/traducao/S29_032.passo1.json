@@ -1,0 +1,28 @@
+{
+ "summary": "Menu card for the short drama 'Elevator' with Start Playing / Finish buttons.",
+ "tone_profile": "Menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "menu",
+   "pacing_hint": "title then two buttons"
+  }
+ ],
+ "invariants": [
+  "Title: Short Drama 'Elevator'; the same title appears in S30_000 as Radio Drama",
+  "Button wording: Start Playing / Finish; leading full-width spaces are padding only"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "title card",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "S29_032 says ショートドラマ (short drama), S30_000 0032 says ラジオドラマ (radio drama); the original is inconsistent, keep each as written"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

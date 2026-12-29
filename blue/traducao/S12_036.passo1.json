@@ -1,0 +1,64 @@
+{
+ "summary": "Central Park (Shinjuku Central Park) at dusk and by night after the rain has stopped. Jinguji arrives, cannot find cigarettes, then the usual recap and planning thoughts, move menu and save prompt. Descriptions of the park, walkways, skyscrapers and the dark.",
+ "tone_profile": "Quiet, damp, moody noir narration by Jinguji; sensory (insects, wind, cars far off). Short sentences, present tense only in direct thought.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "gloomy",
+   "pacing_hint": "arrival at dusk under dark clouds"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes in the park"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0102",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes; one per branch"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0174",
+   "mood": "neutral",
+   "pacing_hint": "smoking variants, move menu, save prompt"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0196",
+   "mood": "atmospheric",
+   "pacing_hint": "descriptions of park, darkness, buildings; two or three boxes each"
+  }
+ ],
+ "invariants": [
+  "Jinguji narrates everywhere; no dialogue.",
+  "Rain has stopped but clouds remain; this is the rainy season (June), evening.",
+  "Parks have no cigarette vending machines; ashtrays exist.",
+  "Central Park first mention in a scene: 'Shinjuku Central Park' (0000 or 0001); the map label is 'Central Park'.",
+  "Boxes with ⇒ keep their settled English; branches stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "副都心 = Nishi-Shinjuku's skyscraper district (sub-center); 暗雲 = dark clouds, also ominous",
+   "subtext": null
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "the people still in the park",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'everyone' is guessed, not seen"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

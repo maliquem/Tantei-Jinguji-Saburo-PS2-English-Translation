@@ -1,0 +1,135 @@
+{
+ "summary": "Outside Gamou's apartment building in a quiet residential block of Nishi-Shinjuku, at night. Pack empty: he buys one (or lacks the money, 0003-0005), smokes, the silence bothers him. Menus (go in, Central Park, Yodobashi, West Exit), descriptions of the alley, the building, the entrance and bicycles (a circus bear on a tiny bicycle joke).",
+ "tone_profile": "Quiet, drab, a little comic; the silence is odd for a man used to Kabukicho.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "lifeless",
+   "pacing_hint": "arrival / leaving"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "wry",
+   "pacing_hint": "buying a pack from a vending machine, or no money"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0088",
+   "mood": "wry",
+   "pacing_hint": "shared thoughts"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0140",
+   "mood": "still, uneasy",
+   "pacing_hint": "night-quiet smoking; ready boxes"
+  },
+  {
+   "start_line_id": "0141",
+   "end_line_id": "0156",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0180",
+   "mood": "dry, humorous",
+   "pacing_hint": "alley, the building, entrance, bicycles"
+  }
+ ],
+ "invariants": [
+  "Gamou's building is an apartment building (マンション), no auto-lock, of low grade; 'more than ten years old' (築十数年).",
+  "'Go in' leads to the floor in S02_035.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where he is broke: pack empty, vending machine near, but no money for even a pack. Keep it dry."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the usual red package' = a Marlboro pack, known from 0011; do not name the brand here."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "梅雨",
+   "subtext": "June, rainy season: nights still chilly; no summer feeling."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The silence rings in his ears; for a man used to Shinjuku's noise it is unsettling."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If I could not see Opera City far off, it would not feel like Nishi-Shinjuku': a real landmark (Tokyo Opera City), keep the name."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "十人十色",
+   "subtext": "'ten people, ten colors' = to each his own; light."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Low grade for a yakuza executive-class man; 'fits an outdated yakuza'."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'About a dozen years old': not new; the original is inconsistent on building ages, keep as written."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou on a bicycle, with that build…; punchline 0180: it recalls the brown bear in a circus. Keep it funny and short."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

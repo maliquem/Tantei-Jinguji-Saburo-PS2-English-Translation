@@ -1,0 +1,84 @@
+{
+ "summary": "Evening, Jan 30. Jinguji finishes the day's legwork and comes back to the office building, where Youko waits upstairs; menus let him go back in, visit Bar Kasumi or keep investigating. Smoking asides, night-time Shinjuku mood.",
+ "tone_profile": "Dry, tired noir narration; short sentences; wry about smoking; quiet cold-night atmosphere; light worry about the runaway girl.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "weary, evening return",
+   "pacing_hint": "slow, short"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0013",
+   "mood": "wry smoking asides",
+   "pacing_hint": "brief, one thought per box"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0064",
+   "mood": "menu refusals/permissions",
+   "pacing_hint": "plain, functional; inner voice of duty"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0080",
+   "mood": "night street, distant noise, loneliness",
+   "pacing_hint": "descriptive, unhurried"
+  }
+ ],
+ "invariants": [
+  "Jinguji lives in the office building (his is the only tenant that doubles as a residence); Youko is waiting for him at the office.",
+  "Hazuki is a runaway whose disappearance must stay secret; he hopes she has not caught a cold in midwinter.",
+  "He smokes outside because Youko would make him turn on the fan if he smoked in front of her.",
+  "He has just been to Bar Kasumi once today (0056, 0063): do not go again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (I)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一通りの調査 = the round of investigation he planned for the day",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why smoke out here instead of inside? Because Youko would nag about the fan (callback to the S01_001 gag)."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slightly guilty: Youko is waiting at the office while he drops by the bar."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: he admits it is a long shot that a teenage girl would be in a bar."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うち = his own place/office",
+   "subtext": "His is the only tenant that also serves as a residence, so the other offices are still working."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

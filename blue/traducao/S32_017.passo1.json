@@ -1,0 +1,80 @@
+{
+ "summary": "Office inventory: Youko's old monitor (with a sticky note reading OKER, password), newspaper stacks, cardboard boxes, desk (money she left behind: 1,000 / 2,000 / 5,000 / 10,000 yen or two 10,000 yen bills; or nothing), whiteboard, map. Jinguji pockets the money with a mental apology to Youko.",
+ "tone_profile": "Dry, self-mocking inner narration by Jinguji alone in his messy office; short plain sentences; wistful about Youko and the four empty months.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "Menu: return to the investigation? Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0094",
+   "mood": "wry, wistful",
+   "pacing_hint": "Money is random; later reading says nothing left. Keep tone gentle, not comic."
+  }
+ ],
+ "invariants": [
+  "Password OKER on a sticky note on the monitor: keep {c2}...{c0} and capital letters.",
+  "Amount found at the desk depends on the case: 1,000; 2,000; 5,000; 10,000; or 2 x 10,000 yen; the last time no money is left.",
+  "Youko left the money on purpose or by accident; he takes it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0020",
+   "resolved_subject": "Youko, who left the note",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "OKER in {c2}: password; copy exactly."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A joke apology said in his head."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "２０００円札",
+   "subtext": "A rare 2,000-yen note; the rarity is the point."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She must have left it deliberately because she knew he would be broke."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "へそくり",
+   "subtext": "Her secret stash of cash, now gone."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Later' is his recent catchphrase."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

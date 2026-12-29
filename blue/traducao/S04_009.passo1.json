@@ -1,0 +1,128 @@
+{
+ "summary": "In front of Yodobashi Police Station (where Kuki and Kuma are). Shared smoking and fugitive lines, plus place-specific lines: no cigarette is smoked comfortably in front of a police station; destination menu (Go Inside is refused because Kuki would make trouble for Kuma); targets Surroundings, Yodobashi Station, Entrance (cherry-blossom crest), Shield (police riot shield).",
+ "tone_profile": "Dry noir; uneasy, small guilt, a sense of being unwelcome; irony about the police; Kuki's menacing presence haunts the place.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "wry, cautious",
+   "pacing_hint": "arrival and empty-pack lines tuned to the station setting"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0087",
+   "mood": "uneasy",
+   "pacing_hint": "smoking in front of the police station; small-guilt jokes about smokers' lot"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0176",
+   "mood": "hunted",
+   "pacing_hint": "shared fugitive lines"
+  },
+  {
+   "start_line_id": "0177",
+   "end_line_id": "0191",
+   "mood": "tense",
+   "pacing_hint": "menu; going inside refused on the spot"
+  },
+  {
+   "start_line_id": "0192",
+   "end_line_id": "0218",
+   "mood": "oppressed",
+   "pacing_hint": "look-at targets; Kuki's snake-like eyes in the crest; the shield as a dry observation"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. This box is only visited in states before or after the murder; most boxes carry fugitive mood.",
+  "0180-0181: choosing Go Inside is refused; Kuki's face flashed; he will not trouble Kuma (熊さん).",
+  "0193-0198, 0201-0207: Kuki's attitude has changed the place; a man watching Jinguji at reception is unknown to him; Kuma and Kobayashi (小林さん) are friendly but now the building feels hostile.",
+  "0209: the cherry-blossom crest (桜の代紋) is the police emblem; Kuki has snake-like eyes (蛇のような目).",
+  "0214-0215: the shield is a duralumin riot shield; the piece mentions shootings a few times a year.",
+  "Destinations here: Shinjuku Central Park, Gamou's apartment, Shinjuku Station West Exit, Other Places."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pre-murder: he came here sure Gamou is not here, almost on a whim (確信しつつも)."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "考えもの",
+   "subtext": "Smoking openly here is questionable (not forbidden, but unwise)."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "肩身の狭い喫煙者",
+   "subtext": "A smoker's lot: feels a little guilty even though it is not illegal."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The pressure of the police station makes even his usual cigarette taste off."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Kuki's attitude",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "周りを威嚇するような雰囲気",
+   "subtext": "The station's mood is like Kuki's threatening attitude."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "a man at reception",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An unknown man at the reception desk watched Jinguji warily; Jinguji does not know who he is (一体、あの男は何者)."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん / 小林さん",
+   "subtext": "Kuma and Kobayashi look out for him; yet the building feels hostile now."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "the crest",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "桜の代紋, 蛇のような目",
+   "subtext": "The police crest equals Kuki's snake-like, menacing eyes."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "the shield",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders if the shield is for the shootings that happen a few times a year; 0218 hopes it never has to be used."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

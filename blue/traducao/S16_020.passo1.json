@@ -1,0 +1,41 @@
+{
+ "summary": "Shinjuku Station area (station building, traffic circle, highway buses, underpass stalls): crowded, restless, under looming clouds. Jinguji buys Marlboros from a nearby machine or, in one case, is too broke to. Shared reflection boxes, map menu, look-around boxes about people never standing still.",
+ "tone_profile": "City-in-motion noir narration, dry and observational; rainy-season gloom.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0054",
+   "mood": "restless",
+   "pacing_hint": "buying (or failing to buy) cigarettes; shared reflections; independent branches"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0121",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0145",
+   "mood": "wry, observant",
+   "pacing_hint": "look-around boxes, independent"
+  }
+ ],
+ "invariants": [
+  "Jinguji's brand is Marlboro (red pack), bought from a vending machine.",
+  "One branch: he lacks even the small change for a pack (0002).",
+  "It has stopped raining for days but looks ready to start again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "the stall word has a slip for street stalls",
+   "subtext": "Stalls near the underpass entrance sell magazines, accessories, toys; most people walk past."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

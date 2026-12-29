@@ -1,0 +1,62 @@
+{
+ "summary": "Jinguji on Yasukuni Street at night; menu to move; idle observations on traffic, taxis, the Big Underpass, Kabukicho neon and cinemas.",
+ "tone_profile": "Reflective, dry; city mood piece; mild humor about drunks and cinema posters.",
+ "beats": [
+  {
+   "start_line_id": "S13_068_0000",
+   "end_line_id": "S13_068_0125",
+   "mood": "arrival, choosing next stop",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "S13_068_0126",
+   "end_line_id": "S13_068_0151",
+   "mood": "melancholy night observation",
+   "pacing_hint": "unhurried; two-sentence boxes"
+  }
+ ],
+ "invariants": [
+  "Setting: Yasukuni Street, night; heading toward Shinjuku from here leads to the Big Underpass (大ガード).",
+  "Kabukicho lies just behind (the famous city that never sleeps).",
+  "Place choices: In Front of Alta, Saiga's house (same English as S13_067), Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_068_0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「通称大ガード」",
+   "subtext": "A local nickname, 'the Big Underpass', is how people call it."
+  },
+  {
+   "line_id": "S13_068_0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「不夜城として名高い歌舞伎町」",
+   "subtext": "Kabukicho, famed as the city that never sleeps."
+  },
+  {
+   "line_id": "S13_068_0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ネオンという名の花」",
+   "subtext": "Neon as a flower that blooms only in cities; extended metaphor over the whole box."
+  },
+  {
+   "line_id": "S13_068_0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cinema signs are hand-painted billboards he found exciting as a kid; today's feel less vivid."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

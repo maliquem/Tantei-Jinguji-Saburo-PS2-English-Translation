@@ -1,0 +1,107 @@
+{
+ "summary": "On the cruiser, main salon: stereo (brought in later; the owner loves music), Pegasus origami hung from the ceiling, seats, a low table with an old sports paper, a jazz record and a Pegasus origami, speakers. Pegasus branches: he links the origami to 'those men' and to the man from the jazz club who met Gamou and tried to recruit him, but admits it is too early to conclude. He has already seen a Bible (see S32_087).",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "idle",
+   "pacing_hint": "menu, stereo"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0049",
+   "mood": "suspicious, tense",
+   "pacing_hint": "chain of deductions about the origami"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0071",
+   "mood": "wry",
+   "pacing_hint": "seats, table, speakers"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "Pegasus origami: made of paper, hung from the ceiling; the same kind folded by the man who met Gamou at the jazz club and approached Jinguji (勧誘).",
+  "He suspects, but cannot yet say, that this man owns the boat. Always a question or doubt ('maybe', 'can't conclude yet').",
+  "The Bible, the Pegasus origami and the boat's name together make him feel he is closing in (核心に近づいた).",
+  "Few people know such a complicated fold, yet anyone who knows it can do it: both thoughts stand; he refuses to conclude."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "システムコンポ = component stereo",
+   "subtext": "Seen from behind; clearly brought in later."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの男達 = 'those men' (plural: the black-clad Pegasus men), not 'that man'",
+   "subtext": "First suspicion, voiced as a question."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Feeling of closing in: the Bible, the origami and the boat's name."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "the man at the jazz club",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勧誘した男 = the man who tried to recruit me",
+   "subtext": "Links the origami to Gamou's contact; hint, not proof."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Origami swaying with the boat looks playful."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "早計 = premature (jumping to conclusions)",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ミニ = his Mini (car)",
+   "subtext": "Cushion firmness compared with his car's seat."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What could that mean?': a pointed beat."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

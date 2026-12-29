@@ -1,0 +1,483 @@
+{
+ "summary": "Under the footbridge in Central Park: rain on the walkway, Ren Asahina's sax (he may have left). Jinguji tries to talk to him, apologizing for disturbing the music, and uses items: business card, a tune recording, Eddie's sheet music, the damaged tape, the bootleg record, a canned coffee, the jazz LP he bought to study. Ren's replies on jazz and Eddie. Topics to ask about (the song, his brother, the record, Eddie): Ren plays 'Blue Over the Blue' (taught by his late elder brother Takayuki 'Taka'); only part of the song; Eddie's 'Blue' is apparently the name of his grandchild. Ends with Jinguji realizing he should have looked into Eddie's family. Plus smoking, shared recap thoughts, map choice (Park South Side), save prompt and mood descriptions (the night of the murder recalled, lamplight on Ren's face, the sky, rain returning).",
+ "tone_profile": "Quiet, humane, hushed. Ren is mellow, gentle, a little shy and sad; Jinguji is polite and warm, with 'Ren' and 'Detective'. Rain, dark and sax: restrained melancholy, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "hushed",
+   "pacing_hint": "Rain under the bridge; Jinguji calls out to Ren; or Ren has gone"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0107",
+   "mood": "idle",
+   "pacing_hint": "Smoking and shared recap thoughts"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0148",
+   "mood": "gentle, curious",
+   "pacing_hint": "Giving or showing items to Ren: card, tune, sheet music, tape, record, coffee, LP"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0165",
+   "mood": "neutral",
+   "pacing_hint": "Menus and save"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0212",
+   "mood": "heavy, tender",
+   "pacing_hint": "Descriptions of the underpass, walkway, lamp, sky and Ren; first words exchanged"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0241",
+   "mood": "tender",
+   "pacing_hint": "About the song: the tune, Ren's brother, the request to play it again, Eddie in hospital"
+  },
+  {
+   "start_line_id": "0242",
+   "end_line_id": "0277",
+   "mood": "warm, sad",
+   "pacing_hint": "About his brother, the record, Eddie; 'Blue' is Eddie's grandchild"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. Jinguji calls Asahina 'Ren' (漣さん) and talks casually with courtesy; Ren (俺) calls him 'Detective' (探偵さん), speaks mellow and informal.",
+  "Ren plays the tune 'Blue Over the Blue' (『ブルー、オーバー・ザ・ブルー』), Eddie's song; Ren knows only part of it, taught by his elder brother (兄貴 here = his sibling, not a yakuza 'aniki').",
+  "Ren's elder brother is Takayuki Asahina, 'Taka' on the bootleg; the English calls him by his name and 'my brother'. Ren speaks of him in the past tense (兄貴はすごい男だった): do not state his fate.",
+  "The bootleg's title (0257) is: Live, Edo 'Eddie' Masakuni, featuring Taka (江戸“エディ”正国). One English title everywhere in the group (also S08_031/0245 'featuring Taka').",
+  "Eddie is in hospital and unconscious (意識不明の危険な状態); Jinguji reveals it to Ren in confidence. Ren was never an acquaintance of Eddie (only his tenor playing).",
+  "'Blue' is said to be the name of Eddie's grandchild (孫): the text does not give the sex; keep neutral unless an earlier box fixes it.",
+  "Eddie wrote the sheet music for a bass player (ベースの演奏用): keep as written even though Eddie plays tenor (known contradiction).",
+  "The talk about the night of the murder is only 'that night' (あの夜) and 'a case': no names, no details.",
+  "Boxes 0020-0059 are the shared recap thoughts (= S08_015/0022-0061)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "subtext": "「誰の姿も映してはいない」: the flickering lamp lights nobody; Ren is not here."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "idiom_or_pun": "「漣さん」 = Ren",
+   "register_level": "polite, casual"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "「こちらも仕事だ」: he does not want to disturb his playing, but he is on a job too."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「探偵さん」 = Detective",
+   "register_level": "mellow, informal",
+   "subtext": "Surprised, a question, not a greeting."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "subtext": "He had not thought sax and rain would go together so well."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "He would like to just keep listening, but cannot."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "idiom_or_pun": "「話を聞かせてもらおう」 = let me hear what he has to say / ask him",
+   "subtext": "Apologetic toward Ren."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "Surprised to be handed the card ('For me?'); item is the business card (see 0114)."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "subtext": "Offers him contact: call any time."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「名刺はもういただいた」 = I already got your card",
+   "subtext": "Mild; Jinguji apologizes."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "The item (a recording) is best played after more talk; item not named."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "『ブルー、オーバー・ザ・ブルー』 = Blue Over the Blue",
+   "subtext": "Recognizes the tune by ear when played."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "'Sort of': he has heard that melodic part before."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "idiom_or_pun": "「ベースの演奏用に書いた楽譜」 = sheet music Eddie wrote for the bass",
+   "subtext": "Keep 'bass' as written (see invariants)."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「スイングすれば何でもいい」 = as long as it swings, anything goes",
+   "subtext": "A loose, casual explanation; one sentence is split across boxes: 'the essence of jazz has an easy-going, whatever-swings side'."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "Every performance differs anyway, so few leave scores."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「吹いて覚えろ」 = learn it by blowing (playing) it",
+   "subtext": "He admits it may sound cold (突き放してる)."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "He can tell it is Eddie: his style is distinctive."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「破損箇所」 = damaged parts of the tape",
+   "subtext": "Too many to pick out the tune exactly."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "「探偵さんが言っていたレコード」: the record you mentioned (the bootleg)."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "He is momentarily silent and brushes it off; seeing his brother's name moves him but this is not said."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "subtext": "「曲を聴かせてもらったお礼」: thanks for letting me hear the song; gives a canned coffee (0143)."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "subtext": "「ジャズの勉強目的で買ってみた」: he bought the jazz album to study jazz (cf. S08_031/0139); the album is not named."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "'Nostalgic record', a good basic one: you can learn the basics from it alone."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "subtext": "「あのレコードを届ける」: delivering the bootleg to the client side comes first; he leaves."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「あの夜」 = that night",
+   "subtext": "The scene recalls the night of the murder and his flight; not said outright. He wants no more of that."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "subtext": "Only the sound of rain; he and Ren alone in the narrow dark space."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "subtext": "Nobody around; Ren seems to be away."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "subtext": "The shadows of lamplight on Ren's face seem to show how great his past torment was."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "subtext": "In the dark the only light is Ren's sax, a spark of hope."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "Sky and clouds personified: 「俺達に澄み切った空を見せるのが嫌なようだ」",
+   "subtext": "As if the clouds refuse to show a clear sky."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「いつまた泣き出すのか」 = when it will cry (rain) again",
+   "subtext": "Metaphor for rain."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「機嫌を直してくれてもいい」 = the sky could stop sulking",
+   "subtext": "Rain starts again heavily."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「やれやれ」 = series sigh (Good grief)",
+   "subtext": "Dreading walking in the rain again."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「前田からは聞いている」 = Maeda told me",
+   "subtext": "About Ren's past; no details here."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「実の兄に殺されかけた」 = nearly killed by his own (blood) brother",
+   "subtext": "Jinguji can only imagine how much it hurt; not discussed with Ren."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "register_level": "polite apology",
+   "idiom_or_pun": "「演奏中に申し訳ない」"
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "Prompts him: 'You wanted to ask me something, didn't you?'"
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "Menu prompt; the topic labels are 曲の事, 兄の事, レコードの事, エディの事 (About the Song / Your Brother / the Record / Eddie, not 'About Me')."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「いつもの曲」 = the tune he always plays",
+   "subtext": "'Unfortunately it isn't my original.'"
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ジャズ通」 = jazz buff",
+   "subtext": "Surprised the detective knows the title."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "subtext": "He denies being a jazz buff and asks where Ren learned it."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「兄貴」 = my elder brother (sibling)",
+   "subtext": "A hesitant, softened admission: from my brother. Not a yakuza 'boss'."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "He does not know the song in its complete form; his brother taught him."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「照れる」 = feel shy/embarrassed",
+   "subtext": "He has not played it in front of people for a long time."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「アレンジ」 = his own arrangement of the part he knows",
+   "subtext": "A caveat before agreeing."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "idiom_or_pun": "「漣さんにだから明かす」 = I'm telling you because it's you",
+   "subtext": "He confides the job; 「エディの仲間」 = Eddie's bandmates (SO-WHAT)."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "subtext": "To play it for Eddie, who is in hospital."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "idiom_or_pun": "「意識不明の危険な状態」 = unconscious and critical",
+   "subtext": "Said gravely."
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Ren Asahina",
+   "idiom_or_pun": "「はにかみながらも」 = a little bashfully but still",
+   "subtext": "He plays it."
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Ren Asahina",
+   "idiom_or_pun": "「リテイク」 = retake",
+   "subtext": "He asked for many retakes; the session ran into the middle of the night."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji",
+   "subtext": "He obtained a new part of the melody (新たなメロディ)."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "idiom_or_pun": "「お兄さん」 = your brother (respectful)",
+   "subtext": "He asks the name of the brother who taught the song."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「朝比奈孝之」 = Takayuki Asahina",
+   "subtext": "Jinguji repeats it, recognizing 'Taka'."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "subtext": "Asks whether the 'Taka' on the record is his brother."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ケンカ売った」 = picked a fight with / challenged",
+   "subtext": "A show where his brother challenged Eddie; nobody else could."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「同じテナーとして」 = as a fellow tenor player",
+   "subtext": "Ren plays tenor too; he felt even frustrated or envious (悔しい)."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "Past tense (だった); no mention of how or when."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "idiom_or_pun": "『ライブ　江戸“エディ”正国　フューチャリング　タカ』 = the bootleg's title",
+   "subtext": "Quote the title the same everywhere."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren Asahina",
+   "idiom_or_pun": "「自主制作」 = privately made / self-produced",
+   "subtext": "Made by the show's organizer, not an official release."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "A self-produced record is hard to get and little known."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "Denies knowing Eddie personally."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「テナーとしてのエディ」 = Eddie as a tenor player",
+   "subtext": "Knows only his music, not his private life."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「孫の名前らしい」 = apparently a grandchild's name",
+   "subtext": "Hearsay; 孫 does not mark the sex."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "Hearsay chain: Eddie let it slip to Ren's brother when they drank together; Ren is not sure of the occasion (飲んだ時だったか)."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "idiom_or_pun": "「探偵のいろは」 = the ABCs of detective work; 「俺とした事が」 = of all people, me",
+   "subtext": "He should have looked into Eddie's family long ago; he reproaches himself (どうかしてる = I'm not myself)."
+  },
+  {
+   "line_id": "0276",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "subtext": "Repeats: 'Blue' is apparently the name of Eddie's grandchild."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

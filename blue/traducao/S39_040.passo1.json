@@ -1,0 +1,29 @@
+{
+ "summary": "Bonus menu header page: 'Landmark Guide, Real Version 2/3'. Short intro: this shows places from the game in graphics and text. Menu: Read On, Back, Quit. The place pictures are images, redrawn later.",
+ "tone_profile": "Neutral, plain guide voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "neutral",
+   "pacing_hint": "title card, one intro line, menu"
+  }
+ ],
+ "invariants": [
+  "Title: Landmark Guide, Real Version, page 2 of 3 (名所案内リアル版２／３); 'Real version' (photo-style) versus 'Comical version' (S39_044). Page numbers must be consistent across 040, 041, 044.",
+  "0001 is the intro line reused on S39_041 (and with an extra sentence on 044).",
+  "Choices are copies of the 037 labels: Read On, Back, Quit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リアル版 = the realistic (photographic) version, as opposed to コミカル版 (comical)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

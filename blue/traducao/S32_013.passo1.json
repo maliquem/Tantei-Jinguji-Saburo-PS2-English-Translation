@@ -1,0 +1,43 @@
+{
+ "summary": "Office inventory: study door, trash bags, fridge, whiteboard, printer, water heater. Whiteboard: this month's schedule is nearly empty because he is alone; in one reading he finds the letters TICH written there that he does not remember writing (password).",
+ "tone_profile": "Dry, self-mocking inner narration by Jinguji alone in his messy office; short plain sentences; wistful about Youko and the four empty months.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "Menu: return to the investigation? Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0039",
+   "mood": "dry, wry",
+   "pacing_hint": "Short object boxes; one puzzle box"
+  }
+ ],
+ "invariants": [
+  "Password TICH appears on the whiteboard with {c2}...{c0}; keep the mark.",
+  "The whiteboard is nearly empty because he works alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "TICH in {c2}: copy letters exactly; he does not know who wrote it."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko, in memory",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her mood suffered when he missed her calls."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,37 @@
+{
+ "summary": "Dark room with a household shrine: apples on an offering stand, a polished mirror, sake bottles with wrapping paper, and a barrel with a straw covering. The room is the Iwabe-gumi's office.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "uneasy, wry",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Shrine: apples on a sanbo (offering stand), faint scent (0001); mirror reflects the dark room, eerie (0005).",
+  "Sake: bottles with celebration wrapping, 'maybe something to celebrate' / 'stand-in for ritual sake' (0007-0008); a ten-sho barrel (about 18 liters) covered with straw, still unopened, for celebrations (0016)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "神棚 = household Shinto altar; 三方 = wooden offering stand",
+   "subtext": "keep these culturally specific words understandable"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": "none",
+   "idiom_or_pun": "一升ビン = 1.8-liter sake bottle; のし紙 = gift wrapping paper",
+   "subtext": "celebration for the new boss"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,78 @@
+{
+ "summary": "Files of Akihiro Maeda (39, May 7, AB, unemployed) and Takahiro Nagaoka, called Chou (61, Oct 30, A, unemployed): Maeda, once an associate professor of law, framed in a faction fight and left by his wife, now leader of the homeless and Jinguji's informant, nicknamed 'Mae the worrier'; Chou, ruined when his company failed, divorced, sleeping in a Shinjuku underground passage, a tearful drunk who collects badges and keychains (100+) and loves the Murder Dog keychains.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Sympathetic, slightly wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "sad, dignified",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0022",
+   "mood": "gentle, comic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0025",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Maeda: occupation unemployed. Takahiro Nagaoka: unemployed; nickname Chou (長さん), used so long he cannot remember using his real name (0019).",
+  "Maeda: taught law as associate professor at a famous private university in Tokyo until four years ago (0003); married the daughter of a powerful professor; framed for something he did not do in a faction fight and stripped of his post (0005); his wife served divorce papers (0006); became homeless; uses his knowledge for friends; the leader they call 'Mae the worrier'; Jinguji's reliable informant (0010).",
+  "0005: 教授の資格を剥奪 although he was 助教授 (associate professor): keep a neutral wording like losing his academic standing, no added detail.",
+  "Chou: his construction company went bankrupt 15 years ago; later jobs never lasted; wife left with the daughter and son to her family home in Gunma; he has no income and lives in a Shinjuku underground passage; gentle when sober, a crying drunk; collects badges and keychains, over 100; favorite Murder Dog 'Bokusatsu-kun' (0021); keychains of 'pleasantly crazy' dogs (0022)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "教鞭を振るう = teach",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心配性の前ちゃん = 'Mae the worrier'",
+   "subtext": "a nickname in quotes; the friends call him Mae"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "泣き上戸 = a tearful drunk",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボクサツ君 echoes 撲殺 (to beat to death): a dark pun on a keychain brand 'Murder Dog'",
+   "subtext": "keep as a brand name; pass 2 chooses the rendering"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい感じでイカレた = pleasantly crazy",
+   "subtext": "affectionate"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,41 @@
+{
+ "summary": "Outside the office building, evening of June 20. The night is closing in and his appointment (a three-round bout with the punching-bag man, Takashina) is near; he does not want to waste his booking. Cigarettes, thought branches, items, map choices (Bar Kasumi: no, he would look like he ran away).",
+ "tone_profile": "Taut, ready to fight, a bit ironic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "taut",
+   "pacing_hint": "the appointment is near"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0097",
+   "mood": "resolute",
+   "pacing_hint": "cigarettes and thought branches (copies)"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0152",
+   "mood": "flat",
+   "pacing_hint": "items, menus, map; most boxes ready"
+  }
+ ],
+ "invariants": [
+  "Three rounds with the 殴られ屋 are booked for tonight (0001-0002): same term as in S12_079.",
+  "Going to Bar Kasumi now would look like running away (0114); entering the building is pointless (0112).",
+  "No use for the phone now (0107-0108)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "予約をフイにする = to waste a booking",
+   "subtext": "He had to reserve the bout; being late would forfeit it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

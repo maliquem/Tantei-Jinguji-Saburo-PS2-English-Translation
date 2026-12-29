@@ -1,0 +1,95 @@
+{
+ "summary": "A letter from Tokio (Morishima Tokio, from the 'Silver case' tie-in) to Jinguji: borrowing or lending a light for a cigarette is a taboo for him, but he allowed an exception once; they will probably meet again, and he warns Jinguji not to get killed.",
+ "tone_profile": "Dry, laconic, hardboiled letter in a man's voice, a little wry, no sentimentality.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "title card",
+   "pacing_hint": "colored title"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0004",
+   "mood": "casual, wry",
+   "pacing_hint": "two lines per page; one thought continues across pages"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0007",
+   "mood": "sardonic, then curt farewell",
+   "pacing_hint": "short, last line stands alone"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0011",
+   "mood": "signature and menu",
+   "pacing_hint": "dedication and signature on separate lines; buttons"
+  }
+ ],
+ "invariants": [
+  "Speaker is Tokio Morishima (モリシマトキオ) writing to Jinguji",
+  "Core idea: he never asks for or gives a light for a cigarette (bad past experience); the exception was a one-off, and the game's own Borrow action is the in-joke",
+  "He and Jinguji are 'cut from the same cloth' (same hole, same badger) and may meet again",
+  "Mujina (badger/tanuki) lore: in old tales the mujina fools people; today humans are blacker-hearted, so the mujina has lost face",
+  "Last line: 'Take care, fellow traveler. Don't get killed.'",
+  "Dedication line ends with the title 'To Mr. Jinguji'; signature Tokio Morishima (given name first) on the last line"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Tokio",
+   "addressee": "Jinguji",
+   "register_level": "casual, man to man",
+   "register_shift": null,
+   "idiom_or_pun": "火を貸すだの借りるだの = the whole light-lending ritual",
+   "subtext": "The letter refers to the first meeting of the two characters (Silver case crossover); keep the wording of lending and borrowing a light tied to cigarettes"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Tokio and Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "同じ穴のムジナ = idiom 'birds of a feather / two of a kind' (literally badgers of the same hole)",
+   "subtext": "He says they are two of a kind; the mujina idiom is picked up in the next two pages, so the English should carry the badger image from 0004 or 0005"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Tokio",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ムジナ人を化かす = badgers bewitch people; paired with 腹黒い (black-hearted)",
+   "subtext": "A dry joke: the badger tricks, but people are now the worse tricksters"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "ムジナ (the badger)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "形無し = loses face, is put to shame",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Tokio",
+   "addressee": "Jinguji",
+   "register_level": "casual, curt",
+   "register_shift": null,
+   "idiom_or_pun": "ご同輩 = fellow (of the same trade/spirit)",
+   "subtext": "Affectionate but gruff; 殺されるなよ is a blunt warning, not a threat"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Tokio",
+   "addressee": "Jinguji",
+   "register_level": "polite dedication",
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺賛江 = typo; 賛江 stands for さんへ, 'to Mr.' (glossary: To Mr. Jinguji)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

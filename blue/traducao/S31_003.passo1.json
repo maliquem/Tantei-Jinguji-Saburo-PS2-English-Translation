@@ -1,0 +1,256 @@
+{
+ "summary": "Phone menu, part 1. Jinguji, idle and alone in the office, calls people from the phone menu. Branches are by call target: Kobayashi or Miyoshi at Yodobashi Station (idle chat, no business), Mizuno then Imaizumi at the Meiji-gumi (progress report on the Gamou check; the blue Pegasus origami reaction), Bar Kasumi (Kasumi or Manami, wants him to visit), plus bare menu labels and refusals when he is already at the place or called just before.",
+ "tone_profile": "Dry, lonely, mildly self-mocking narration; light comic phone banter with Kobayashi and Miyoshi; polite, soft talk with Kasumi; teasing Manami; courteous yakuza register for Imaizumi and Mizuno.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "empty, wry",
+   "pacing_hint": "short narration; Yes/No menu then self-deprecating thoughts about calling the empty office out of habit"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0056",
+   "mood": "idle, comic",
+   "pacing_hint": "quick banter; Kobayashi barks then hangs up; Miyoshi is sleepy and ironic; the juice-spill joke lands at the end"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0119",
+   "mood": "tense, guarded",
+   "pacing_hint": "Meiji-gumi calls: Mizuno clumsy, Imaizumi polite; the Pegasus origami makes Imaizumi go silent; later calls are short reports"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0196",
+   "mood": "warm, relaxed",
+   "pacing_hint": "Bar Kasumi calls: Kasumi gentle and formal, Manami cheerful and pushy; each ends with 'I'll drop by soon'"
+  },
+  {
+   "start_line_id": "0197",
+   "end_line_id": "0203",
+   "mood": "neutral",
+   "pacing_hint": "bare menu labels, not sentences"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Calls are non-sequential: each branch stands on its own.",
+  "Imaizumi is told only: Gamou met someone at Jazz Club Django (Shinjuku Gyoen), face not seen, the only clue is a blue Pegasus origami; Imaizumi reacts (!!) and goes silent, so he knows something. Do not reveal what he knows.",
+  "In the 'Gamou left town' branch Imaizumi says he does not know where Gamou went and asks Jinguji to find out.",
+  "Jinguji tells Imaizumi that a police officer got in his way (not a rival gang); resolved now.",
+  "Kobayashi is an Assistant Inspector at Yodobashi (never 'Inspector Kobayashi'); Miyoshi is in Forensics but ends up answering the phone.",
+  "Jinguji is at Yodobashi / at the Meiji-gumi / at Bar Kasumi in the 'already here' refusals (0056, 0115, 0196), so no call is needed.",
+  "0004: nobody answers at his own office (Youko is gone). Keep this sadness, no explanation.",
+  "Marked repeats (=) such as the ring-tone dots are filled in automatically."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He almost phoned his own office; no one picks up since he let Youko go. Quiet melancholy, not a joke."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": "Wonders how Kuma (Kumano) is; he dials Yodobashi Station."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "神宮寺だが = 'It's Jinguji.' Use 'Kobayashi' without a title."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, barking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gruff but friendly: no reason, no calls. He then rushes off (0030-0031) to end the call."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji (not yet recognized)",
+   "register_level": "polite",
+   "register_shift": "0041 she realizes she answered wrongly and switches to the formal phone greeting",
+   "idiom_or_pun": null,
+   "subtext": "Answers sleepily with a casual 'who...?' then corrects herself ('oops, wrong')."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She complains that with few cases she got stuck on phone duty; こんな電話 = 'this kind of phone job', which Jinguji reads as insulting his call."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": "暇 vs 忙しい",
+   "subtext": "Joke: she says she was idle, but she just spilled juice, so now she is 'busy' cleaning. 0054 'yabe' = oops; she hangs up as she spills."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Police are not idle like him."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "yakuza rough-polite",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = Imaizumi",
+   "subtext": "兄貴 here means Imaizumi (his boss), not Jinguji: 'you want the Boss, right?'; per the address table Mizuno calls Imaizumi 'Boss'. Dialect ending っス / くだせえ."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reports that Gamou met someone at Jazz Club Django; first time Imaizumi hears of the club."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'!!' = a sharp inhale, not words. Same at 0072 after the Pegasus origami: he recognizes the clue but says nothing (0074 is silence)."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You know who that is?' Imaizumi stays silent; Jinguji lets it go."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アタシ = plain 'I'. Truthful 'I don't know' in this branch."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No, it's fine.' (waves off the apology); box 0108 is a half sentence ended by the next box."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それとは逆の奴 = 'the opposite sort': the police."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will not keep calling unless there is real progress."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'Let's just follow Gamou for now' with a light touch; avoid stock 'for now'."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle hint that he has not visited lately; she says 'Mr. Jinguji' (Jinguji-san)."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "めちゃくちゃだな",
+   "subtext": "'That makes no sense at all' (fondly); about her demand to come even if busy."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can't you come today?'"
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teases that she thought of a hard riddle for his next visit (her running gag)."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Manami",
+   "addressee": "customer who just came in",
+   "register_level": "bright bar greeting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Welcome!' to a customer, then to Jinguji 'busy now, bye'. Not addressed to him."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0197-0203 are menu labels (names of phone targets), not sentences: Jazz Club Django, SO-WHAT Office, Seihokudai General Hospital, Lifeboat, Daijirou Hasegawa, Naoki Aoyama, Kazuo Sai."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

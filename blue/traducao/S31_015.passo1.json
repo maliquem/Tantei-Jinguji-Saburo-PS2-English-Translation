@@ -1,0 +1,212 @@
+{
+ "summary": "Same phone menu, later stage: Naoki's job on the MO disk is nearly or fully done. Office with Youko's greeting. Yodobashi: Miyoshi or Kobayashi's favour gag. Meiji-gumi: the unnamed loud member again, who in the last call is simply raging; Jinguji apologises for 'last time' and the thug says apologies do not settle things. Bar, Django, SO-WHAT office, hospital as before. Lifeboat: Sai's 'Lifeboat-desu' act. Hasegawa: nothing new. Naoki: first call he says it will be done by the time Jinguji arrives; second, 'what are you doing?', third, analysis finished: Jinguji thanks him, Naoki jokes he wants a better purchase next time and says he will be busy with a new job. Last box: contact name.",
+ "tone_profile": "Dry, tired, comic. The thug is cartoonishly loud. Naoki is boyish and teasing, with a smug streak when thanked. Jinguji short and warm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "wry, hollow",
+   "pacing_hint": "Youko's voice on the machine"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0068",
+   "mood": "comic, resigned",
+   "pacing_hint": "Miyoshi; Kobayashi's favours"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0139",
+   "mood": "comic, exasperated",
+   "pacing_hint": "thug shouts; Jinguji deflates; last call longer"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0196",
+   "mood": "warm, easy",
+   "pacing_hint": "same as before"
+  },
+  {
+   "start_line_id": "0197",
+   "end_line_id": "0223",
+   "mood": "routine, flat",
+   "pacing_hint": "no gig; rehearsal"
+  },
+  {
+   "start_line_id": "0224",
+   "end_line_id": "0289",
+   "mood": "polite, subdued",
+   "pacing_hint": "hospital"
+  },
+  {
+   "start_line_id": "0290",
+   "end_line_id": "0311",
+   "mood": "comic",
+   "pacing_hint": "Sai's act"
+  },
+  {
+   "start_line_id": "0312",
+   "end_line_id": "0326",
+   "mood": "neutral",
+   "pacing_hint": "Hasegawa"
+  },
+  {
+   "start_line_id": "0327",
+   "end_line_id": "0363",
+   "mood": "boyish, brisk",
+   "pacing_hint": "Naoki short; thanks; wry banter"
+  },
+  {
+   "start_line_id": "0364",
+   "end_line_id": "0364",
+   "mood": "neutral",
+   "pacing_hint": "contact name"
+  }
+ ],
+ "invariants": [
+  "Unlabelled boxes are Jinguji's own thoughts or narration; most are short present-tense thoughts about whether to dial (direct thought: present tense is fine) or short past/reaction beats. Each box or branch must stand alone: no 'again' unless the original says it (S31_011/0029 'just called', 0288 'call again').",
+  "Menu structure: phone-contact targets 1 office, 2 Yodobashi Station, 3 Kanto Meiji-gumi, 4 Bar Kasumi, 5 Django, 6 SO-WHAT office, 7 Seihokudai General Hospital, 8 Lifeboat, 9 Hasegawa, 10 Naoki Aoyama, 11 Sai Kazuo. The last one or two boxes of a block are bare contact-list names (not speech). Branches are by time of day and by earlier calls: 'no need to call, I'm already there' boxes are for when he is at that place.",
+  "Jinguji says Imaizumi's name bare (今泉); Mizuno calls Imaizumi 兄貴 = 'Boss' (no 'aniki'). Jinguji addresses Kobayashi as 小林さん = 'Kobayashi', Kumano as 熊さん = 'Kuma', Miyoshi bare, Kasumi and Manami bare, Sai as 崔さん = 'Sai' (polite verbs), Hasegawa and hospital staff politely.",
+  "Naoki branches: (1) 'I'll be done by the time you come'; (2) rude-polite 'What are you doing?' (he expects Jinguji at his place) and Jinguji says he'll come as soon as he can; (3) 'the analysis should be finished already', Jinguji thanks him, Naoki says next time he wants an even better thing bought for him ('more fun being bought something'; the earlier payment was a wristwatch, not named here), Jinguji says Naoki is richer, Naoki is busy with a new job and says goodbye. Jinguji's 'ありがとうな' is real thanks.",
+  "The Meiji-gumi member remains nameless; in the last call he says 'apologies don't make the police unnecessary' and 'I'll fold you up', and Jinguji says 'I know'. Keep the threats childish.",
+  "Kobayashi and Miyoshi: as in S31_014/S31_011."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0052",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, loud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same favour gag as S31_014 with slightly different wording."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "なめた真似 = disrespectful stunt",
+   "subtext": "The incident is the same unspecified one."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long stretched yells (おおおお, ぇぇぇ): keep as a drawn-out shout."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "gang member",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologises for 'last time' without saying what."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "謝って済む話なら警察はいらねー = if apologising were enough we'd not need the police",
+   "subtext": null
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Childish behaviour."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "たたむぞ = I'll fold you (beat up)",
+   "subtext": null
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off: he notices Jinguji is oddly docile today."
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A polite wrap-up in this block ('Ha ha, well then')."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual, boyish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks the work will be finished by the time Jinguji comes; sounds unsure ('I think')."
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "rude-polite",
+   "register_shift": "Naoki switches from casual to pointed polite です",
+   "idiom_or_pun": null,
+   "subtext": "'What are you doing?' = why haven't you come yet?"
+  },
+  {
+   "line_id": "0349",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The analysis should be done already (it is)."
+  },
+  {
+   "line_id": "0351",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "cocky, boyish",
+   "register_shift": null,
+   "idiom_or_pun": "買ってもらう = have someone buy it for me",
+   "subtext": "Hints at the wristwatch payment without naming it."
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Jinguji",
+   "addressee": "Naoki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You've got more money than me.'"
+  },
+  {
+   "line_id": "0355",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will be busy with another job; Jinguji guesses 'already a new job' (0356)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,90 @@
+{
+ "summary": "Subway riddle, step 1 (June 22). The Pale Horse holds Imaizumi; a disguised male voice on Boss Gouzou's cell phone sends Jinguji, carrying the MO disk, around the subway. At the subway's Shinjuku Station he must read a note off the bulletin board to prove he is there; then 'Ichigaya Station in 10 minutes'. He picks JR or the Toei Shinjuku Line.",
+ "tone_profile": "Thriller, cat and mouse. The voice is cool, mocking, in control; Jinguji is terse. Look boxes are reflective (crowds at the gates, life underground).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "tense",
+   "pacing_hint": "short phone exchange"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0163",
+   "mood": "tense under routine",
+   "pacing_hint": "look boxes; some interrupted by the voice"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0115",
+   "mood": "decision",
+   "pacing_hint": "line choice"
+  }
+ ],
+ "invariants": [
+  "The voice (男の声) is unnamed; never hint who it is or who is behind it.",
+  "The bulletin-board note is read word for word: 'Sorry. 5 minutes late. Wait for me. Yumi' (a random stranger's message, only proof of presence).",
+  "Next stop: Ichigaya Station, within 10 minutes; 'by subway?' - 'Suit yourself'.",
+  "Choice 0112 ＪＲ線 (JR) or 0114 都営新宿線 (Toei Shinjuku Line, runs straight to Ichigaya). The JR route is the slow one: the voice scolds him in S15_037 caso 0.",
+  "He goes by subway/train because cars would hit traffic (0139).",
+  "He carries the MO disk to trade for the hostage (0129).",
+  "The voice notices when he dawdles (0121, 0156): he is being watched or tracked; keep it implicit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "the voice",
+   "addressee": "Jinguji",
+   "register_level": "cool, mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reading the board proves he really is at that station; 0006 Jinguji grudgingly admires the trick."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Yumi (stranger who wrote the note)",
+   "addressee": "the voice",
+   "register_level": "casual note",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plain message in English, in quotes as he reads it aloud; no meaning for the case."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "the voice",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "お好きなように = suit yourself",
+   "subtext": "He leaves the route to Jinguji; the choice matters for timing."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "脱力感 = deflated feeling",
+   "subtext": "Rainy season: he often comes up from the subway expecting sun and finds rain."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "the voice",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He looked at the ticket gates instead of moving; the voice knows; his 'pardon me' in 0158 is sarcastic politeness."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "target label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "地下鉄料金表 = fare chart with route map; target limit ~10 glyphs, e.g. 'Fare Chart'. Target 0155 (ticket gates) = 'Ticket Gates'."
+  }
+ ],
+ "model_used": "claude-opus"
+}

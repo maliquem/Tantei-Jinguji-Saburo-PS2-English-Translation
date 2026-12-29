@@ -1,0 +1,59 @@
+{
+ "summary": "Outside Ninomiya General Hospital. Smoking asides, items, then a choice to go inside, to the director's house or elsewhere; short remarks on the grounds, the building and the February sky.",
+ "tone_profile": "Dry, quiet, a little dreary.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "wry, contemplative",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0044",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0057",
+   "mood": "quiet, observant",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "He has no business inside the hospital right now (0004, 0037).",
+  "He already got plenty of information here; the point is how to use it (0005). Stay vague about what the information is.",
+  "It is February (0054)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Information from the hospital: keep vague."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "堂に入る = looks practiced, polished",
+   "subtext": "Wry about how expert he has become at lighting up."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Perhaps it is the building itself that feels cold; mood, not a literal temperature joke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

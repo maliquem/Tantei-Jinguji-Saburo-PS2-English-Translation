@@ -1,0 +1,30 @@
+{
+ "summary": "Jinguji outside Nitta Auto Repair at night: the shutter is already down, so the shop is closed. Mostly stock boxes.",
+ "tone_profile": "Flat, functional, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "quiet, matter-of-fact",
+   "pacing_hint": "one short box per target"
+  }
+ ],
+ "invariants": [
+  "Nitta Auto Repair is closed: shutter down, business hours over (0000, 0045).",
+  "End-of-day thoughts in the ready boxes: the day's haul was enough, he will print today's photos and show Imaizumi tomorrow, and the culprit group is more unsettling the more he learns; stay consistent.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "シャッター = the shop shutter, as target label"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

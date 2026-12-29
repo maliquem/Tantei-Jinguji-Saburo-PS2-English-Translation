@@ -1,0 +1,103 @@
+{
+ "summary": "Yasukuni Street at night: heavy traffic, taxis. He wonders if he heard the sound near here. Vending machine and smoking lines, shared recap thoughts (= S08_015). Map choices (Alta front), save prompt. Descriptions: surroundings (taxis, the Big Underpass), the road (a red-faced drunk pair resembles a pair he saw days ago), the buildings full of bars (a thought of dropping by Bar Kasumi), cinemas (all-night shows, popcorn).",
+ "tone_profile": "Dry, tired, slightly wistful; city noise; a flicker of unease at the drunk pair.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "busy",
+   "pacing_hint": "Arrival; doubt about memory"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0112",
+   "mood": "idle",
+   "pacing_hint": "Vending machine, smoking, shared recap thoughts"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0146",
+   "mood": "wry, wistful",
+   "pacing_hint": "Choices; descriptions of road, buildings, cinemas"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense.",
+  "Boxes 0015-0054 are the shared recap thoughts (= S08_015/0022-0061).",
+  "0132-0134: two drunk men with arms around each other look like a pair he saw 'a few days ago'. The original names nobody: keep the chance resemblance (他人の空似) open.",
+  "The Big Underpass (大ガード) is the low railway underpass; it keeps tall trucks off this road.",
+  "Bar Kasumi appears in 0140 as a place he might drop by when the job lets up."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "subtext": "He cannot tell whether he heard the sound in a shop near here; he curses his own unreliable memory."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "subtext": "Hard to catch a taxi at this hour; at midnight there are plenty."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「大ガード」 = the Big Underpass (railway underpass)",
+   "subtext": "Toward Shinjuku the road goes under it."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "subtext": "Because of the low underpass tall trucks hardly come through."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "subtext": "With so many cars he feels there are more cars than people in the country."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "subtext": "Watching the endless flow, he feels left behind."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "subtext": "Taxis take drunk customers to the suburbs for good fares."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "subtext": "Two red-faced men, arms over each other's shoulders, slump near the roadway."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "subtext": "He feels he saw a pair like that a few days ago."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「他人の空似」 = a chance resemblance between strangers",
+   "subtext": "He dismisses it with a question; nothing is confirmed."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "A thought of Bar Kasumi when the job is done."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "subtext": "Students queue for an all-night preview of a hot new movie."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「嘆かわしい話だ」 = it's deplorable",
+   "subtext": "Popcorn is missing at many cinemas; a joking lament."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

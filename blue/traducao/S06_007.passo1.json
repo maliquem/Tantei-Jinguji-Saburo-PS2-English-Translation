@@ -1,0 +1,125 @@
+{
+ "summary": "The study (書斎) behind the office. Fetching Marlboros from the desk drawer, shared cigarette/progress musings, then study-specific smoking lines, item/map/save UI, and target descriptions: room, desk, file shelf, newspapers. The study is the room where he is most at ease.",
+ "tone_profile": "Dry, tired, quietly contented; the one room that feels like his. Short sentences, self-mocking about his untidiness and his handwriting.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "calm",
+   "pacing_hint": "entering and returning; one box each"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0074",
+   "mood": "idle, practical",
+   "pacing_hint": "pack empty / spares, then shared musings reused from S06_006"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0083",
+   "mood": "content",
+   "pacing_hint": "smoking lines unique to the study"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0114",
+   "mood": "wry",
+   "pacing_hint": "mostly pre-translated"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0134",
+   "mood": "neutral",
+   "pacing_hint": "item and menu text"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0158",
+   "mood": "dry, fond",
+   "pacing_hint": "three boxes per target; mess and handwriting jokes"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Setting: the study off his office; Marlboro spares are stuffed in the DESK DRAWER here (office: cabinet). He wears a suit (0008).",
+  "0044-0108 equivalents (= S06_006) are shared; keep them identical to S06_006.",
+  "0116 and the item boxes repeat S06_006 (Imaizumi memo useless now that Gamou is dead; Django matchbook; SO-WHAT card; Sawaguchi memo near the Defense Agency in Ichigaya).",
+  "Kuma (熊さん, Kumano) frowns at the desk clutter whenever he sees it (0145). Use 'Kuma'.",
+  "Files: old case records are mostly handwritten, newer ones typed, but J's own are mostly handwritten and sloppy (0150-0151).",
+  "Menu choice 部屋を出る = leave the room (not 'go outside'); 0130 'I left the study'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A faint smell of cigarettes meets him at the door: it is his own smoke from earlier."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Marlboros are crammed into the desk drawer; he takes one pack."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He crushes the empty pack, tosses it, then pockets a sealed pack from the drawer into his suit."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoking here is a bit more special than in the office."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Despite the mess he is calmest here; guesses it is the faint smell of ink."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Kuma (Kumano)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん",
+   "subtext": "'Kuma' every time; he scowls at the desk and tells J to tidy up."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アナログな上に手抜き",
+   "subtext": "'Analog on top of sloppy: hopeless.' Self-mocking about his handwritten files."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新聞勧誘を高確率で追い払える",
+   "subtext": "Dry joke: a pile of old newspapers is a good way to drive off newspaper-subscription salesmen. Do not explain how."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,42 @@
+{
+ "summary": "Night, in front of Yodobashi Police Station. Wandering state; smoking thoughts repeat S11_014. Move menu (go in, West Exit, Central Park). Station and entrance descriptions are ready.",
+ "tone_profile": "Dry, aimless.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "aimless",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0062",
+   "mood": "restless, neutral",
+   "pacing_hint": "mostly ready"
+  }
+ ],
+ "invariants": [
+  "Same summons-doubt lines as S11_014. Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "self-reproach: he is at the wrong place with nothing to do; rhetorical question"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "所在なく = with nothing to do, aimlessly",
+   "subtext": "he drifts in without purpose, which fits his mood; do not add a reason"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

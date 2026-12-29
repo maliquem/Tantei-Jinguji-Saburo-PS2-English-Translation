@@ -1,0 +1,76 @@
+{
+ "summary": "Bar Kasumi, before opening. Manami and Kasumi welcome Jinguji; he sits at the counter, asks about the man in the photo (Takehiko), and the usual bar content follows (smoking lines, menus, long cocktail and jukebox sections, mostly already translated).",
+ "tone_profile": "Warm, light bar comedy; Kasumi gentle and polite, Manami teasing and quick, Jinguji dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "warm, teasing",
+   "pacing_hint": "Manami starts to turn him away, Kasumi recognizes him; quick banter"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0045",
+   "mood": "relaxed",
+   "pacing_hint": "menus, small talk, Jinguji asks if they've seen the man in the photo"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0604",
+   "mood": "cozy",
+   "pacing_hint": "ready lines (cocktails, jukebox)"
+  }
+ ],
+ "invariants": [
+  "Kasumi and Manami have not seen the man in the photo (Takehiko); Jinguji says he is not looking for him (he is dead).",
+  "Kasumi buys the Marlboros for Jinguji when he is out."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Manami",
+   "addressee": "(customer at the door)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お店はまだ・・・ = 'we're not open yet...'",
+   "subtext": "She says it before seeing who it is."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "teasing",
+   "idiom_or_pun": "ええ、本当に。 = agreeing it is a nuisance, then 'just kidding' at 0004",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "いえ、ありませんけど = 'No, I haven't...'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

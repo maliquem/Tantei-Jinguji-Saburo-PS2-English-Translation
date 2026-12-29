@@ -1,0 +1,51 @@
+{
+ "summary": "The stuck item is Abe's schedule book. Entries 'stay' and 'Shinjuku N' appear on the days after Abe's night duty (1/16, 27, 30). He reasons about what 'Shinjuku N' is: a handover place, a person, a group. It all points to diversion.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "interested, reasoning",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0021",
+   "mood": "deductive, careful",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0041",
+   "mood": "stock",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Entries '泊' (overnight duty) and '新宿Ｎ' are written only on the days after Abe's night duty (0001-0002, 0010-0011); dates 1/16, 1/27, 1/30 (0011).",
+  "Meaning of 'Shinjuku N' is unknown: possibly a handover place, a person, or a group (0015-0016); he only concludes that Abe does something fixed after obtaining the drugs (0004).",
+  "He judges that diversion is a fair guess, though not confirmed (0005, 0021).",
+  "N is full-width in the original: write plain N."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "泊 = overnight duty (shorthand in the diary)",
+   "subtext": "the day-after pattern matters"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "deductive",
+   "register_shift": "none",
+   "idiom_or_pun": "宿直の明けた日 = the day night duty ends",
+   "subtext": "glossary lists the nights; entries are the next morning"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

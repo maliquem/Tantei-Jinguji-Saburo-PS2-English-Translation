@@ -1,0 +1,36 @@
+{
+ "summary": "Central Park in daylight. Stock lines: empty pack, menus, destinations, look-around texts about the area. Targets: map, pigeons. He can head to Yodobashi (cannot turn himself in) or Shinjuku Station, West Exit.",
+ "tone_profile": "Quiet, observant noir. Short descriptive sentences; small dry asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0099",
+   "mood": "calm, observant",
+   "pacing_hint": "one thought per box, short"
+  }
+ ],
+ "invariants": [
+  "Standard phrases stay identical across scenes: 'The pack was empty…', 'Not right now.', 'The Iwabe-gumi guys…', 'So far they don't seem to have tracked down where I am.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出頭 = turning oneself in",
+   "subtext": "Same line as S15_033/0053: it is the reason he cannot go in."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そもそも = for that matter, to begin with",
+   "subtext": "Not only the Iwabe-gumi: hardly anyone is there. Dry understatement."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

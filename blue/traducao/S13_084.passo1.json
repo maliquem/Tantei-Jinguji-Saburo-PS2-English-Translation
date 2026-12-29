@@ -1,0 +1,43 @@
+{
+ "summary": "Night outside the detention house: empty, dark street; observations on the white building, sky of dark clouds, and the wall that splits two worlds.",
+ "tone_profile": "Cold, eerie, slow.",
+ "beats": [
+  {
+   "start_line_id": "S13_084_0000",
+   "end_line_id": "S13_084_0116",
+   "mood": "arrival, smoking, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_084_0117",
+   "end_line_id": "S13_084_0136",
+   "mood": "night dread",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "It is night and it is not raining but the sky is clouded; no stars.",
+  "The wall and building feel cold and eerie."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_084_0122",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Target label: detention house (same English as S13_082)."
+  },
+  {
+   "line_id": "S13_084_0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「非情さ」",
+   "subtext": "The wall conveys ruthlessness: no one gets over it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

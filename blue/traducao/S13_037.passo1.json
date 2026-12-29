@@ -1,0 +1,46 @@
+{
+ "summary": "Night, north side of Shinjuku Central Park, damp air. No-cigarette and smoking states, inner thoughts, items, map menu; targets: surroundings, ground (puddles gone; Jinguji notices something lying there and picks up a ring), Metropolitan Government Building, stairs.",
+ "tone_profile": "Quiet, damp, a little lonely; short dry remarks on the city at night.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "flat",
+   "pacing_hint": "arrival; no cigarettes in the park"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0097",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states (same as S13_032)"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0101",
+   "mood": "neutral",
+   "pacing_hint": "items, map menu, save prompt"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0149",
+   "mood": "lonely, wry",
+   "pacing_hint": "targets; the ring on the ground at 0134-0135"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. The ring he finds on the ground (0134-0135: 指輪) is a found object (拾った) that he keeps; later he shows it to Miyoshi and says he found it.",
+  "The rain stopped two days ago; the ground has almost no puddles."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「指輪か」 = a ring (the thing lying on the ground at 0134)",
+   "subtext": "found, not given; he will pick it up in the next box"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

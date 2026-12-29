@@ -1,0 +1,43 @@
+{
+ "summary": "Shinjuku Ward Office: the building least like Kabukicho. Narration says he traced Eddie's family register to the woman Aiko Hibino, Eddie's granddaughter, who lives at the edge of Kabukicho behind Hanazono Shrine. Descriptions of staff, building and road.",
+ "tone_profile": "Dry, civic, slightly oppressive.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "dry, informative",
+   "pacing_hint": "arrival with key fact"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0116",
+   "mood": "stiff, observational",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Aiko Hibino is Eddie's granddaughter; her address is at the edge of Kabukicho, behind Hanazono Shrine.",
+  "He found her through Eddie's family register (戸籍)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「『日比野藍子』」: the full written name; 藍 = indigo",
+   "subtext": "First time the kanji appears as a result of paperwork; keep the name 'Aiko Hibino'. Do not explain 藍 here."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「日本人の目つきは、未だに慣れる事ができない」",
+   "subtext": "Odd line as written: he says he can't get used to the way Japanese people look at others. Translate as is."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

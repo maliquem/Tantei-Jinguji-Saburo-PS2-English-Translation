@@ -1,0 +1,92 @@
+{
+ "summary": "Rotary in front of Shinjuku Station West Exit at night. Vending machine pack purchase, smoking among the traffic noise and the city's rule of mutual indifference (0097-0099: he chose this town for that). Menus (Central Park, Yodobashi, Gamou's place), descriptions of the rotary, station buildings, express bus stops.",
+ "tone_profile": "Busy, bright night; a lonely man at home in the crowd.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "bright, noisy",
+   "pacing_hint": "station light; buying a pack"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0086",
+   "mood": "wry",
+   "pacing_hint": "shared thoughts"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0142",
+   "mood": "wistful",
+   "pacing_hint": "smoking among traffic; indifference rule"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0156",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0176",
+   "mood": "observational",
+   "pacing_hint": "rotary, buildings, buses"
+  }
+ ],
+ "invariants": [
+  "Keep 0097-0099 quiet: mutual indifference is the unwritten rule of the city, he finds it comfortable; no melodrama.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カタギ",
+   "subtext": "'civilians' (non-yakuza) at work vs him: the gap he feels."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お節介 / 勧誘",
+   "subtext": "If you break the rule you're taken for a busybody or a solicitor (a pitch); plain."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rain sends people through the underground passages to the station."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "稼ぎ時",
+   "subtext": "Rain is annoying for him but prime earning time for taxi drivers."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不夜城",
+   "subtext": "Even here the town never sleeps; traffic drops only at dawn."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

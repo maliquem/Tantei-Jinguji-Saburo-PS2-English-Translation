@@ -1,0 +1,250 @@
+{
+ "summary": "In front of the Shinjuku Lifeboat building. Takashina (one of the five who attacked Jinguji) is at the entrance on some visits. Jinguji tries a business card, a brochure and a mystery item on him; Takashina refuses to talk and panics at the item. Also smoking variants, shared reflections, item/map menus, and target descriptions (surroundings, Lifeboat, entrance, bulletin board, Takashina).",
+ "tone_profile": "Dry noir narration; tense and rough in the Takashina exchange (Takashina curt and threatening, Jinguji blunt and casual); gentle melancholy in the Lifeboat target descriptions.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wary",
+   "pacing_hint": "arrival; Takashina at the door or nobody there"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0097",
+   "mood": "wry, brooding",
+   "pacing_hint": "smoking variants, shared reflections, thoughts about the Lifeboat building"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0137",
+   "mood": "tense, rough",
+   "pacing_hint": "short exchanges: card refused, brochure, then a loop where an item makes Takashina sweat and shout"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0166",
+   "mood": "idle",
+   "pacing_hint": "item prompts and map menu"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0194",
+   "mood": "melancholy observation",
+   "pacing_hint": "three short looks per target"
+  },
+  {
+   "start_line_id": "0195",
+   "end_line_id": "0199",
+   "mood": "gruff, comic-bitter",
+   "pacing_hint": "one rebuffed approach; he walks off"
+  }
+ ],
+ "invariants": [
+  "Takashina is one of the five Lifeboat clients who attacked Jinguji behind the batting center. He is rough and curt ('Tch'), calls Jinguji 'Detective' and 'you'; Jinguji uses a casual, blunt register with him.",
+  "Takashina refuses to say why they attacked: 'I won't say anything; same for the rest.' Do not reveal any motive.",
+  "The item in 0113-0137 is not named in the boxes: Takashina panics and says 'get that thing out of here'. Use 'it/that thing'; do not name it.",
+  "殴られ屋 = 'human punching bag' (lote decision). Lifeboat target is the 'Lifeboat', not an invented longer name.",
+  "Takashina lost his position and honor yet his old training is why he can do the punching-bag trade."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'曲探しから始まった今回の事件': the case began as a search for Eddie's song; he wonders whether it ends here."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Short, wary: Takashina is standing at the entrance."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いらねえよ: refuses the card with contempt."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'俺はお前を襲った犯人だぞ': \"I'm the one who jumped you\"; baffled why Jinguji hands him a card."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "お前さん = 'pal, you' (condescending)",
+   "subtext": "Second card offered; he is exasperated."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He holds up a Lifeboat brochure and asks whether the attack fits what the Lifeboat is supposed to do."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "建前 (tatemae) = the official front",
+   "subtext": "'建前だけか？' = is the rehabilitation talk just a front?"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ぶっ殺すぞ = 'I'll kill you'",
+   "subtext": "A threat from a man provoked about his group."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'他の皆も一緒だ': the other four will say nothing either."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough, panicked",
+   "register_shift": "from threats to shaky panic",
+   "idiom_or_pun": null,
+   "subtext": "'そいつ' = the item Jinguji shows; Takashina sweats and stammers in the neighboring boxes. It is a repeating loop, the same reaction each time."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, probing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'喋るならこれをやろう': he offers to take the item away or hand it over if Takashina talks; the item is unnamed."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'とりあえず': tentative, \"might as well try talking to Takashina\"."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ゴールデン街 is Golden Gai (Shinjuku bar alley), deserted by day; the Lifeboat's block feels the same."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "駆け込み寺 = a temple that shelters people in trouble",
+   "subtext": "The Lifeboat as a sanctuary for badly wounded people; translate the sense, not the temple."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "躇躊 is a typo for 躊躇 (hesitate)",
+   "subtext": null
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bulletin board outside the Lifeboat entrance (not the station board of the notebook clues); he finds it sad that nobody uses it."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "殴られ屋 = human punching bag",
+   "subtext": null
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'地位や名誉はすでに失った': he once had standing as a boxer and has lost it; the old training still lets him take hits."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'探偵か、何の用だ？': he calls Jinguji 'Detective' with no respect."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あんた: plain, neutral 'you'."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'けっ、んなもんねぇよ！': \"Tch, no time for that.\""
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'相変わらずの反応だな': same cold reaction as always, with a sigh."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

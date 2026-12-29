@@ -1,0 +1,28 @@
+{
+ "summary": "In front of Yodobashi Police Station: tense atmosphere, nobody at the entrance, Jinguji hesitant; the door recalls the day he was held. No dialogue.",
+ "tone_profile": "Wary, dry; the station as an unfriendly place.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0199",
+   "mood": "wary",
+   "pacing_hint": "short boxes, 2-3 lines"
+  }
+ ],
+ "invariants": [
+  "He does not need to go in (0157); 'that guy' might find him (0158): 奴 is unnamed, most likely Kuki; keep unnamed.",
+  "The door recalls the earlier detention (0189-0190)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0158",
+   "resolved_subject": "'that guy' (奴)",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed hostile person; Kuki is the likely one but the text does not say."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

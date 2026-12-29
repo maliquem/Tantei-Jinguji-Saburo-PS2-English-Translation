@@ -1,0 +1,78 @@
+{
+ "summary": "Bonus menu: 'Landmark Guide' (text version). A neutral guide introduces three real places from the game: Hayama Marina (Toba's cruiser), Tokyo Detention House (where Kuki was held), Shinjuku Gyoen (where Jinguji and Imaizumi met), with history and facts. Menu: back to start / quit.",
+ "tone_profile": "Short, plain, friendly tourist-guide voice (desu/masu), informative; no jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "friendly, informative",
+   "pacing_hint": "title card, intro, Hayama Marina facts"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0010",
+   "mood": "informative",
+   "pacing_hint": "Tokyo Detention House: size and history of names"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0016",
+   "mood": "informative",
+   "pacing_hint": "Shinjuku Gyoen: history from Edo to now, ticket prices"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0019",
+   "mood": "closing",
+   "pacing_hint": "closing title card, menu"
+  }
+ ],
+ "invariants": [
+  "Hayama Marina lies between Zushi Beach and Morito Beach; one of Japan's leading yacht harbors, with a long history and tradition; many celebrities' boats are moored there. Toba's cruiser was moored there.",
+  "Tokyo Detention House: about 210,000 square meters, the largest in the country. Meiji 11 (1878): the Meiji government bought a brick factory and built a jail, which became 'Kosuge Prison' (the original writes 小萱; intended 小菅, Kosuge). Through the Meiji and Taisho eras it was renamed several times with changes of jurisdiction and law; Taisho 11 (1922) it became 'Kosuge Penitentiary'. After the war the old Tokyo Detention House in Sugamo was taken over by GHQ and its function was added at Kosuge. Showa 33 (1958): the requisition ended, the Detention House returned to Sugamo and Kosuge became 'Kosuge Penitentiary' again. Later the old Detention House was abolished, its function moved to Kosuge, Kosuge Penitentiary closed and the present name 'Tokyo Detention House' was adopted.",
+  "Era dates: keep the era names of the original; add Western years only if pass 2 chooses to (Meiji 11 = 1878, Taisho 11 = 1922, Showa 33 = 1958, Heisei 13 = 2001).",
+  "Shinjuku Gyoen: the site was part of the Edo residence Tokugawa Ieyasu gave to his retainer Naito Kiyonari when he entered Edo Castle; after the Meiji Restoration the government set up the 'Naito-Shinjuku Experimental Station' for modern agriculture, on land turned in by the Naito family and neighboring land it bought; it then passed to the Imperial Household Ministry and was renamed 'Shinjuku Botanical Garden'; after the war it opened to the public as the 'National Garden Shinjuku Gyoen' under the Ministry of Health and Welfare; in Heisei 13 (2001) the ministry reorganization moved it to the Ministry of the Environment, as it is today.",
+  "Admission: adults 200 yen, elementary and junior high students 50 yen, small children free ('it seems', secondhand).",
+  "The character set has no superscript: write 'square meters'.",
+  "The last stop is where Jinguji and Imaizumi met (0011): do not say when or why."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "the guide",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小萱監獄 / 小萱刑務所 / 小萱: typo for 小菅 (Kosuge); translate as Kosuge Prison / Kosuge Penitentiary / Kosuge. 監獄 = prison (old term), 刑務所 = penitentiary.",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明治大正と = through the Meiji and Taisho eras",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "接収 = requisition by the occupation forces (GHQ); 接収解除 (0009) = end of requisition.",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "'ちなみに' = by the way; そうです = reported hearsay ('apparently'); light tone.",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

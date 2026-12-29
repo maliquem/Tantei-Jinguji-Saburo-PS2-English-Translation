@@ -1,0 +1,28 @@
+{
+ "summary": "Page-turn teaser: Kuki, put in the detention house, what ending will he meet? Choices: Back to First Page, Back, Quit.",
+ "tone_profile": "Neutral narrator, mock-dramatic teaser.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "teaser",
+   "pacing_hint": "one teaser line then three navigation choices"
+  }
+ ],
+ "invariants": [
+  "No speaker. Do not state how Kuki's case ends. 0002 'Back' and 0003 'Quit' are copies of S39_037; 0001 'Back to First Page' is reused by pages 041 and 044.",
+  "0003 begins with a full-width space (layout padding)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "結末 = ending/outcome, parallel to 運命 = fate in S39_037",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

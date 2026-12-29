@@ -1,0 +1,55 @@
+{
+ "summary": "North side of Central Park at night: ground, the Metropolitan Government Building and the wide stairs, all dark in the rain. Same free-roam set.",
+ "tone_profile": "Damp, tired, a little self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "subdued",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0118",
+   "mood": "dry, reflective",
+   "pacing_hint": "empty pack, smoking and plan variants"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0146",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0162",
+   "mood": "atmospheric, weary",
+   "pacing_hint": "surroundings, ground, Metropolitan Government Building, stairs"
+  }
+ ],
+ "invariants": [
+  "Night, drizzle. The only exit is Cancel; the map options are not listed.",
+  "The Metropolitan Government Building is called 都庁 (fixed: Metropolitan Government Building)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0155",
+   "resolved_subject": "the Metropolitan Government Building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「実在感がないように見える」",
+   "subtext": "In the rain it looks unreal, as if not there."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "「もう、年かな」",
+   "subtext": "He is 32; the joke is that climbing stairs tires him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

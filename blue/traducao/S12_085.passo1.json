@@ -1,0 +1,99 @@
+{
+ "summary": "Visiting room of the detention house, June 19. Kuki is already there behind glass. Jinguji tries giving him his business card (scorned: 'a parasite's card') and other items (Kuki cannot take things in here; one item startles him: 'why do you have that?!'). Asked if he found anything, Kuki shouts and sends him off. Targets: surroundings, glass, guard, door, Kuki. Jinguji does not like Kuki but will not overlook a wrongful charge (0185-0186).",
+ "tone_profile": "Kuki: arrogant, shouting, insulting ('parasite', 'two-bit detective', 'you'). Jinguji: silent, dry; narration observant and a little sympathetic despite himself.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "tense",
+   "pacing_hint": "Kuki already in the room"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0117",
+   "mood": "flat",
+   "pacing_hint": "no-smoking fillers and musings"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0146",
+   "mood": "hostile",
+   "pacing_hint": "item reactions: card (first time and repeat), one startling item, others rejected"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0186",
+   "mood": "grim",
+   "pacing_hint": "menus and targets: glass, guard, door, Kuki"
+  },
+  {
+   "start_line_id": "0187",
+   "end_line_id": "0192",
+   "mood": "angry",
+   "pacing_hint": "'did you find anything?' and the dismissal"
+  }
+ ],
+ "invariants": [
+  "Kuki's insults: ダニ = parasite, ヘボ探偵 = two-bit detective, 貴様 = you (hostile). He wants out at once (0123, 0126).",
+  "0127: Kuki is shaken by a particular item, but the original does not name it. Do not name it either ('that', 'something like that').",
+  "Jinguji does not want to help Kuki but cannot ignore a wrongful charge (冤罪, 0185-0186); do not say Kuki is innocent.",
+  "Visits are time-limited; the guard counts the time (0171-0173). The door leads to the solitary cells (0177)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0119",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant, aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "ダニの名刺 = \"a parasite's card\"; the toilet-paper insult continues in 0120 (not even good as toilet paper)",
+   "subtext": "Crude contempt; keep crude."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Stuck in here I can't even take your card': he is behind glass."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "shaken, then barking",
+   "register_shift": "alarm (0127) to bluster (0129-0130)",
+   "idiom_or_pun": null,
+   "subtext": "He recognises the item; his refusal to answer (0130) shows he is hiding something. Keep it vague."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "少しは物を考えてこい = 'think a little before you come'",
+   "subtext": "Contemptuous scolding."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even I have never gone through that door': he has been held by police but never past this door."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As foul-mouthed as ever.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

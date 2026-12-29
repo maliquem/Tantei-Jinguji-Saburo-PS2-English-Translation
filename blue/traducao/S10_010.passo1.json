@@ -1,0 +1,74 @@
+{
+ "summary": "Shinjuku Central Park (Chuo Koen), rain has stopped for the first time in a while. He comes to clear his head but still cannot stop thinking about Aiko. Cigarette lines (no vending machine in the park; ashtrays everywhere), same story-state thoughts, a destination menu (Yodobashi Police Station, Shinjuku West Exit, others), targets: surroundings (a few people returning), plaza (homeless with pigeons), sky (black clouds), buildings (towers).",
+ "tone_profile": "Lonely, reflective, rain-washed; wry and weary.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "weary, thoughtful",
+   "pacing_hint": "arrival under heavy clouds; Aiko stays on his mind"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0117",
+   "mood": "waiting",
+   "pacing_hint": "cigarettes, thoughts and menus"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0125",
+   "mood": "neutral",
+   "pacing_hint": "destination menu"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0144",
+   "mood": "gray, quiet",
+   "pacing_hint": "targets: surroundings, plaza, sky, buildings"
+  }
+ ],
+ "invariants": [
+  "Aiko still occupies his thoughts even when he wanted a break (0003).",
+  "No cigarettes are sold in the park; the ashtrays are plentiful (0013).",
+  "The rain has stopped for the first time in a long time (0127)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『頭から藍子の事が離れられない』 = can't shake it from his head",
+   "subtext": "About Aiko's case; not romantic."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『梅雨が明けなくては』 = until the rainy season ends",
+   "subtext": "People will fully return only when the rainy season is over."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "dark humor",
+   "idiom_or_pun": "『どこへ逃げればいいのか』 = where should I run",
+   "subtext": "Figurative: homeless people hide when it rains; he asks where he would flee; not a literal escape."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『無機質』 = inorganic, lifeless",
+   "subtext": "Towers look lifeless against the greenery."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

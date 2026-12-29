@@ -1,0 +1,124 @@
+{
+ "summary": "Jinguji reaches the west side of Central Park, rain just stopped. Out-of-cigarettes variants, then state-dependent smoking reflections (waiting for Kuma's call after leaving a message with Karasuhama, Toyama, Aiko's dark past, New York, the attack by the Lifeboat five), then park ambience and object descriptions (payphone, bench, ashtray with a lighter in it).",
+ "tone_profile": "Dry first-person noir narration, short tired sentences, self-mocking, damp rainy-season mood. Nobody speaks aloud; past tense in English.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "quiet, damp",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0011",
+   "mood": "wry, resigned",
+   "pacing_hint": "short boxes, quick"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0053",
+   "mood": "brooding, guilty about Kuma, curious about Aiko",
+   "pacing_hint": "measured; each case is a standalone variant"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0118",
+   "mood": "idle, tired",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0143",
+   "mood": "observational, mildly melancholic",
+   "pacing_hint": "slow, short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; all boxes are narration or thought, no dialogue.",
+  "His pack is empty in the 0001-0011 variants; the park sells no cigarettes, there is no vending machine inside, ashtrays are plentiful.",
+  "0013-0014: last night he left a message with Karasuhama to pass to Kuma (熊さん); he now waits for Kuma's phone call.",
+  "0017-0018: he keeps imposing on Kuma, this time and always.",
+  "Toyama (戸山) knows Aiko; he works alone at the formwork factory (戸山型枠) in Ichigaya; Aiko's past is dark and does not match her looks (0019-0030).",
+  "0031: Aiko was once in New York; the coincidence reminds Jinguji of his own distant past (no details).",
+  "0033: Aiko changed after losing someone she knew.",
+  "0040-0047: the Lifeboat five (former offenders) attacked him; his arm no longer hurts; he cannot afford to be hospitalized; he now holds an advantage over them; why they attacked him is still unknown.",
+  "0049: he will ask Kobayashi about Toyama's temperament; 0050-0051: Aiko is Toyama's old friend, he will ask about Toyama's character without giving Toyama's name.",
+  "0140-0141: a lighter is found lying near the park ashtray.",
+  "Time and weather: afternoon, thick clouds, cold wind, puddles, rainy season has not ended yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「昨夜の烏浜への伝言」 = the message he gave Karasuhama last night for Kuma (熊さん = Kumano, nickname Kuma)",
+   "subtext": "He is waiting passively; Kuma has to relay it without Kuki noticing."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「迷惑を掛けっぱなし」 = keeps causing trouble and never makes up for it",
+   "subtext": "Guilt toward Kuma; Kuki is pressuring him because of Jinguji."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「因果な商売」 = a trade with an unlucky, thankless side",
+   "subtext": "He dislikes digging into Aiko's past."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「奇妙な符合の一致」 = strange coincidence",
+   "subtext": "Jinguji also lived in New York once; keep it vague, no details."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「この俺にでも・・・・」 trails off: even he has lost someone; do not say who."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「死活問題」 = a matter of livelihood (a stay in hospital would cost him work and money)",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「アドバンテージ」 = leverage over the attackers (he can choose not to press charges)",
+   "subtext": "Uses the English loanword; render as plain 'advantage'/'edge'."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko (implied)",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「戸山の名を伏せて」 = without giving Toyama's name",
+   "subtext": "He plans to ask Aiko about Toyama without telling her why."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

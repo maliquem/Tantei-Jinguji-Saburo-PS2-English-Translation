@@ -1,0 +1,118 @@
+{
+ "summary": "Subway riddle, step 3, at Monzen-nakachou. The voice: 'Ride Edo back to your town. But don't attach anything extra.' Jinguji works out Edo = the Oedo Line (not Eddie, whose surname is also 江戸), 'your town' = Shinjuku, and 'nothing extra' = plain Shinjuku Station, not Shinjuku-nishiguchi, Higashi-shinjuku or Nishi-shinjuku-gochome. Wrong stations (Roppongi, Tochomae, Yoyogi, the other Shinjukus) send him back to Monzen-nakachou.",
+ "tone_profile": "Tense, sardonic, a little weary ('Good grief… still not over'). The voice is smug; Jinguji's reasoning is methodical.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0041",
+   "mood": "tense",
+   "pacing_hint": "three arrival variants: right first time (0000-0012), late (0013-0028), after a wrong station (0029-0041)"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0098",
+   "mood": "puzzling",
+   "pacing_hint": "step-by-step menu: what is 'Edo', which line, which town, which station"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0217",
+   "mood": "frustrated",
+   "pacing_hint": "wrong-station loops, each returns to Monzen-nakachou"
+  }
+ ],
+ "invariants": [
+  "RIDDLE MECHANISM (names, readable in romaji): 江戸 'Edo' = 大江戸線 Oedo Line (the name contains Edo); 'your town' = Shinjuku (Jinguji's town); 余計なものは付けるな = add nothing to the name, so plain 'Shinjuku' Station. Answer: Shinjuku Station on the Oedo Line.",
+  "English recreation: works as is in English: 'Ride Edo back to your town. And don't tack anything extra on.' 'Oedo' visibly contains 'Edo'; the wrong Shinjuku stations visibly add pieces. Use official sign spellings for the Oedo stations: Shinjuku-nishiguchi (or, to match the ready 'Nishi-Shinjuku-gochome', Shinjuku-Nishiguchi), Higashi-Shinjuku, Shinjuku, Nishi-Shinjuku-gochome; same spelling in choices and in 'This is …' lines.",
+  "0050 'Surely it can't be Eddie': Eddie's real name is Masakuni Edo, so 'Edo' also points to a person; the English keeps this because his surname Edo is known.",
+  "Menus: 0049 人物の名前 / 0052 路線の名前 / 0059 場所の名前 = 'A Person's Name' / 'A Line's Name' / 'A Place Name' (same grammatical shape); 0055 新宿線 'Shinjuku Line' (wrong), 0057 大江戸線 'Oedo Line' (right); town choices Shibuya, Harajuku, Shinjuku, Ikebukuro; 0065 考える / 0090 考えない.",
+  "0010/0023/0039 Jinguji echoes the refrain from S15_037/0011 ('No exceptions… right.'): same English words as there.",
+  "Wrong-station loop (0103-0112): voice asks 'Where?', he names it, voice: 'Then sorry, but back you go… can't have you going places I didn't name.' He returns to Monzen-nakachou.",
+  "Role: clue/obstacle under time pressure; no comedy beyond the voice's sarcasm.",
+  "Do not reveal who the voice is; 0011 'See you at the next station' keeps the chase going."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'For someone who barely heard it, you figured it out pretty well.' His reply in 0004 = 'Lucky guess.'"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "the voice",
+   "addressee": "Jinguji",
+   "register_level": "cool",
+   "register_shift": null,
+   "idiom_or_pun": "江戸に乗って = ride 'Edo' (the Oedo Line); 余計なもの = anything extra (added to the name)",
+   "subtext": "Keep the riddle literal and short; don't explain it in the voice's line."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji (late)",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Variant after a slow trip: 'Slow as ever.'"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji (went to a wrong station first)",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Laughs that he actually got it wrong earlier."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "the voice",
+   "addressee": null,
+   "register_level": "narration (reasoning)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls the words 'ride Edo' and asks himself what they mean; leads to the Person/Line/Place menu."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Normally it would mean a place, but not this time': Edo as the old name of Tokyo is the false lead."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My town, with nothing added, is Shinjuku': the solution stated plainly."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where he skipped thinking: he only rules out places that look unrelated, so the menu still has wrong Oedo stations."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows it's Shinjuku but the Oedo Line has many stations with Shinjuku in the name."
+  }
+ ],
+ "model_used": "claude-opus"
+}

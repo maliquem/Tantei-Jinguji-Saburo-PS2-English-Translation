@@ -1,0 +1,615 @@
+{
+ "summary": "Outside Mitsuki Kitagawa's door at Sun Royal Okubo. Jinguji rings the intercom and confronts Mitsuki about her sham marriage to Takehiko. She admits she was born and raised in Japan to Chinese parents, was pregnant by a man who died in an accident, and wanted her child to have Japanese nationality; she arranged the marriage through a broker, the homeless Takehiko refused payment, she housed him in an apartment and had him work at an auto repair shop. The baby was lost; she kept the name Kitagawa because of past discrimination. Jinguji decides not to go to the police and will tell Takehiko's mother he was a kind man. Also stock questioning menus, smoking and surroundings.",
+ "tone_profile": "Guarded, tense; then Mitsuki drops formality (あたし, casual feminine, angry, then raw and vulnerable). Jinguji: polite, direct, firm, then gentle. The final stretch is quiet and humane; no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "functional",
+   "pacing_hint": "smoking asides and item texts, one line each"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0079",
+   "mood": "guarded",
+   "pacing_hint": "first questioning menu: paperwork, living together, birthday; Mitsuki evasive"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0107",
+   "mood": "waiting, tense",
+   "pacing_hint": "intercom silence, surroundings, Mitsuki's reactions"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0137",
+   "mood": "confrontation",
+   "pacing_hint": "Jinguji presses; she snaps and reveals she was born in Japan"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0172",
+   "mood": "confession",
+   "pacing_hint": "long single-box confession; fragile, quick to anger then sad"
+  },
+  {
+   "start_line_id": "0173",
+   "end_line_id": "0182",
+   "mood": "release, quiet",
+   "pacing_hint": "short humane closing exchange"
+  },
+  {
+   "start_line_id": "0183",
+   "end_line_id": "0190",
+   "mood": "functional",
+   "pacing_hint": "repeat intercom lines"
+  }
+ ],
+ "invariants": [
+  "Mitsuki's birth name is 陳美月 (Chen Meiyue, glossary); the marriage name Kitagawa stays where the text uses it; Jinguji says 美月さん = Mitsuki.",
+  "Jinguji accuses her of a sham marriage (偽装結婚) for permanent residency; she denies it: she has had permanent residency since birth, was born and raised in Japan, only her parents are Chinese (0131-0135).",
+  "Her real reason: over a year earlier she was pregnant by the man she was to marry, who died in an accident; she married a Japanese man so the child could have Japanese nationality as well as Chinese (0141-0149). She herself cannot be Japanese unless the government approves naturalization (0149).",
+  "The baby did not survive, said only as 'it didn't work out' (0163): do not specify miscarriage or stillbirth.",
+  "She used a broker who arranges sham-marriage partners for money (0151); do not name the broker or hint at any larger scheme. Takehiko, a homeless man, was chosen as her partner (0155).",
+  "Takehiko refused any money; she told him that with no fixed address the marriage would not be approved, so he lived in an apartment she paid for from savings; the guarantor was a man at the auto repair company the broker introduced; she had him work there as thanks (0157-0160).",
+  "Jinguji asks about a staffing agency (0033); she answers only about the broker (0151-0159): do not merge the two.",
+  "She had said earlier she had never been to the Okubo apartment (0040); marriage date: January 14 of last year (0038); Takehiko lived in the Okubo apartment since January of last year (0042).",
+  "She treated Takehiko's mother coldly on the phone and kept the funeral simple because she was confused (0168-0171).",
+  "Jinguji will not go to the police and will tell Takehiko's mother her son was truly a kind man (0175-0179).",
+  "Takehiko's family register shows no child (0161).",
+  "Stock phrases stay identical wherever they recur (empty pack, I lit a cigarette, Not right now, Save your investigation up to here?).",
+  "Button words (Look / Don't Look, Yes / No, Cancel, Go Out, Go In, Go Elsewhere) are locked glossary terms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "ほめられた行為ではない = not a laudable act",
+   "subtext": "too rude to smoke at someone else's front door"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "polite, guarded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "declines gently but firmly"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "常識に欠けている = lacking common sense",
+   "subtext": "smoking now would be rude given the situation"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "polite, guarded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "suspicious: what do you want?"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "covers: nothing, sorry"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he decides not to reveal he is a detective to her"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "strategic reason, not shyness"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she says Takehiko's name wistfully on seeing the photo"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite, probing",
+   "register_shift": null,
+   "idiom_or_pun": "ご主人 = husband; 借りる手続き = lease procedure",
+   "subtext": "accuses her of arranging the rental without living there"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite, probing",
+   "register_shift": null,
+   "idiom_or_pun": "人材派遣会社 = staffing agency",
+   "subtext": "the agency that gave Takehiko work also found the apartment: what is her tie to it?"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "polite, defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she admits the procedure but nothing more; あたし appears here"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite, pointed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "去年の１月１４日 = January 14 of last year; keep as in the original"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite, building a case",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "nearly the same date as the wedding: they never lived together"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite, pressing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a wife would know; the question tests the marriage"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I forgot' is a weak lie"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has covered the basics and moves to the main point"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she is standing right in front of him, so the intercom is pointless"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "either not home or ignoring him"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "guarded, via intercom",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the voice only, no face"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "先日おうかがいした = the one who called on you the other day",
+   "subtext": "do not say 'yesterday' here; 0105 says 昨日"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "startled, angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'また、あなた' = 'You again?'; keep the exasperation"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji's narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "after a pause she comes out"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji (observing)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she is calmer than yesterday, still stiff"
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji (observing)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she glares, but seems ready to tell the truth"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "polite, wary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks what he wants"
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal, firm",
+   "register_shift": null,
+   "idiom_or_pun": "失礼を承知で = fully aware it is rude",
+   "subtext": "opens the accusation"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "偽装結婚 = sham marriage (glossary)",
+   "subtext": null
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "本名 = real name; 国籍は中国 = Chinese nationality",
+   "subtext": "the kana in parentheses give the Chinese name's Japanese reading; English: Chen Meiyue, no reading note"
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dramatic irony: her Japanese is perfect because she is Japanese-born"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal, cold logic",
+   "register_shift": null,
+   "idiom_or_pun": "婚姻によって得られるもの = what marriage gives (status, residency)",
+   "subtext": null
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal, analytical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takehiko had no apparent gain, so she must have had one"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "永住権 = permanent residency",
+   "subtext": "the guess she then angrily corrects"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "furious",
+   "register_shift": "drops all politeness: casual feminine, あたし, from here on",
+   "idiom_or_pun": null,
+   "subtext": "she is insulted"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "furious",
+   "register_shift": null,
+   "idiom_or_pun": "生まれた時から = since I was born",
+   "subtext": "she already has permanent residency"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bitter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "born and raised in Japan; her parents were Chinese, 'that's all'"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "defiant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offers to show proof"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "quiet, raw",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "over a year ago she was pregnant by the man she was going to marry"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he died in an accident"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "explaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a Japanese spouse lets the child take Japanese nationality"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "explaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "also Chinese nationality, so the child could choose later"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "bitter",
+   "register_shift": null,
+   "idiom_or_pun": "帰化を認められなければ日本人になれない = cannot become Japanese unless naturalization is approved",
+   "subtext": "she does not want her child to be like her"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "careful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'used the homeless Takehiko' is Jinguji's wording; she does not deny it"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": "ブローカー = broker",
+   "subtext": "a broker who arranges sham partners for a fee; do not name or expand"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "evasive, honest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she genuinely does not know the broker's details"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "softened",
+   "register_shift": null,
+   "idiom_or_pun": "北川さん here = Takehiko (Mr. Kitagawa)",
+   "subtext": "the shift to praise shows she respected him"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "explaining",
+   "register_shift": null,
+   "idiom_or_pun": "住所不定 = no fixed address",
+   "subtext": "she lied to him so he would accept an apartment"
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "explaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the guarantor was the broker's contact at an auto repair company"
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the job was her way of repaying him"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "gentle, probing",
+   "register_shift": null,
+   "idiom_or_pun": "戸籍 = family register",
+   "subtext": "there is no child on Takehiko's register: where is the baby?"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "hushed",
+   "register_shift": null,
+   "idiom_or_pun": "駄目になってしまった = it didn't work out, euphemism",
+   "subtext": "the child was lost; leave the cause unstated"
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "tired, honest",
+   "register_shift": null,
+   "idiom_or_pun": "手放したくなかった = didn't want to let go",
+   "subtext": "why she did not divorce"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自分の苗字 = her own surname (Chen); she suffered discrimination because of it"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "北川さんに...武彦さんの母親に = 'Mrs. Kitagawa, I mean Takehiko's mother'",
+   "subtext": "北川さん here is Fumie, not Mitsuki or Takehiko"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "rueful",
+   "register_shift": null,
+   "idiom_or_pun": "口が裂けても言えない = could never say it, even at gunpoint",
+   "subtext": "she could not tell the mother it was a sham"
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "remorseful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "何がなんだかよくわからなかった = confusion after his death; the funeral was small"
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "remorseful",
+   "register_shift": null,
+   "idiom_or_pun": "恩を仇で返す = repay kindness with ingratitude",
+   "subtext": "she regrets treating him that way"
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "tense",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "expects him to go to the police"
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "kind",
+   "register_shift": null,
+   "idiom_or_pun": "好意を踏みにじる = trample on his goodwill",
+   "subtext": "Takehiko meant to help her; reporting would undo that"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the marriage was a present Mr. Kitagawa left her; say it plainly"
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he will tell Takehiko's mother 'your son was truly kind': あなたの息子さん is his address to the mother"
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji's narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he leaves; faint sound of crying"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

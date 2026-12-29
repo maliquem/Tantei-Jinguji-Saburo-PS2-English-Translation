@@ -1,0 +1,96 @@
+{
+ "summary": "Hallway on Gamou's floor, in front of his door. Jinguji can't smoke here (almost does, stops), checks Imaizumi's memo, refuses to break in or ring the intercom, then leaves when it is dark. Targets: surroundings, door, a katsudon bowl, intercom.",
+ "tone_profile": "Cautious, dry, self-aware; professional restraint; a little humor about his rusty instincts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "restrained",
+   "pacing_hint": "can't smoke in a shared corridor"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0105",
+   "mood": "wry",
+   "pacing_hint": "smoking refusals (many one-line variants)"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0134",
+   "mood": "calm",
+   "pacing_hint": "Imaizumi's memo, not entering, leaving, save"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0162",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, door, bowl, intercom"
+  }
+ ],
+ "invariants": [
+  "Gamou is not seen or heard; no sign of anyone inside (0144, 0157).",
+  "Jinguji does NOT break in ('even I can't play burglar', 0121) and does not ring the intercom (0155-0162).",
+  "The memo is Imaizumi's note of Gamou's haunts (several Kabukicho shops) (0106-0107).",
+  "A katsudon bowl sits outside the door: Gamou eats delivery, a single middle-aged man (0148-0153).",
+  "Outside it is dark when he leaves (0129).",
+  "0012/0094 end mid-sentence on purpose ('I lit a…' then stops); 0143 is a lone ellipsis.",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Truncated on purpose: he starts to say 'I lit...' and stops (cannot smoke here); pair with 0013 'Oops, I can't smoke here.'"
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answer to the 'enter the room' choice (0126): he won't act like a thief."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bowl lets him guess Gamou's diet; the joke is that a bachelor's habits are alike."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even if he's a deputy underboss': a yakuza bachelor living like any middle-aged man."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared fact: both single; tastes differ."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "勘が鈍る = instincts dull",
+   "subtext": "'First job in a while; my instincts must have dulled'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

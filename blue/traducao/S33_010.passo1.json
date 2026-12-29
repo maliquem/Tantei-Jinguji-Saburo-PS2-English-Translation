@@ -1,0 +1,44 @@
+{
+ "summary": "Reward scene. Jinguji praises the deduction, treats the player to Elbowar French food and gives two letters (P, L), part of a title password; the player will understand as the game advances.",
+ "tone_profile": "Warm, proud host.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "warm",
+   "pacing_hint": "praise, treat, letters"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0007",
+   "mood": "test",
+   "pacing_hint": "Dummy"
+  }
+ ],
+ "invariants": [
+  "Elbowar is described as the best restaurant in Shinjuku.",
+  "Letters P and L are given as a gift; they are colored (c2); keep the color marks around the letters.",
+  "He will explain later when the game progresses."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Treat' (おごり) is Jinguji paying."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Letters in full-width Ｐ and Ｌ: ASCII P and L; they are password letters, never explained."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,105 @@
+{
+ "summary": "Variant of the first Hazuki scene, played in the reception room: stock smoking, menu and item texts, then the interview. Hazuki gives the same account of following Abe at night (here dated the 29th, 'three days ago'), with the flashback part carried in boxes that have no speaker plate, plus target remarks and the save prompt.",
+ "tone_profile": "Same as the first interview scene: teasing, then confiding. Slightly condensed retelling; menu texts neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "wry, functional",
+   "pacing_hint": "stock texts"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0121",
+   "mood": "hesitant, then confiding",
+   "pacing_hint": "the same story with minor wording changes"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0151",
+   "mood": "neutral, light",
+   "pacing_hint": "menu, target remarks, a teasing line"
+  }
+ ],
+ "invariants": [
+  "Same facts as S02_008: Abe is vice director and a surgeon; Nana is the source; Hazuki followed Abe at night and ran when he shouted.",
+  "Here Hazuki says it happened 'three days ago, on the 29th' (0067); S02_008 says only three days ago. The date is part of the original contradictions; keep as written.",
+  "The lung removal surgery was at noon of that day (0114).",
+  "Hazuki promised secrecy; she is not afraid of police trouble, she wants wrongs corrected (0056-0059)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0067",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives '29th' as a date; keep it, even though other scenes say differently."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No speaker plate and no 「」, but these are Hazuki's words (あたし, ～の): the continuation of her speech in 0107 and 0115. Translate as her first-person speech; Pass 2 should decide on quotes per the bible (speech runs over boxes)."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same: Hazuki's speech without a plate."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same: Hazuki's speech without a plate."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Abe (shouting)",
+   "addressee": "the unseen intruder",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not see who it is."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "cheeky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I've never met anyone like you' is about being funny to tease, not romance."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji (silent)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker plate blank but quotes: silent reaction to the teasing."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The fact that I rarely dared to use it' differs in wording from the prefilled sibling; the sense is the same: he hardly uses the ashtray, in awe of Youko's cleaning."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

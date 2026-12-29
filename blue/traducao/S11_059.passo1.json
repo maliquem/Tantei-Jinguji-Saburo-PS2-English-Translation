@@ -1,0 +1,308 @@
+{
+ "summary": "Lawyer visit (with Hasegawa present) to Kuki in the Tokyo Detention House, through glass, after Kuki's arrest for Genda's murder. Kuki barks, insists Jinguji must take the case, dangles his knowledge of The Pale Horse ('something happens within a month'), denies the killing and hides why he went to Genda's. Jinguji ends up half convinced he is innocent and floats a frame-up theory. Block also holds Jinguji's narration variants after the visit (smoking rule, next leads), business-card reactions, look-around menus.",
+ "tone_profile": "Dry noir narration; Kuki arrogant and barking with 'parasite' insults, Jinguji flat and sparring; claustrophobic, cold prison room. Narration short; Jinguji's curiosity about Kuki grows.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "tense, sarcastic",
+   "pacing_hint": "short barks"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0148",
+   "mood": "reflective, neutral",
+   "pacing_hint": "menu/narration variants; business-card jabs"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0188",
+   "mood": "quiet, uneasy",
+   "pacing_hint": "look-around descriptions, one or two lines each"
+  },
+  {
+   "start_line_id": "0189",
+   "end_line_id": "0227",
+   "mood": "confrontational then ominous",
+   "pacing_hint": "Kuki's hard sell, laugh, Pale Horse hook"
+  },
+  {
+   "start_line_id": "0228",
+   "end_line_id": "0306",
+   "mood": "probing, suspicious",
+   "pacing_hint": "question-and-answer menu; Kuki evasive; ends on frame-up hunch"
+  }
+ ],
+ "invariants": [
+  "Kuki is held in the Tokyo Detention House for the murder of Genda; Hasegawa (court-appointed lawyer) is present at the visit; Jinguji has NOT yet formally accepted the job (0193, 0195).",
+  "Kuki says he knows about The Pale Horse and that 'within a month' something will happen to overturn the country's underworld; he knows nothing more detailed (0202, 0222-0224).",
+  "Kuki's fingerprints are on the murder weapon; he denies touching it and says a pro who did it would wipe it clean (0237-0241). Do not make him confess or admit anything.",
+  "Why Kuki went to Genda's place: to collect something he did not get because Genda was already dead; what it was stays unsaid, only that a police officer cannot easily say it and that Jinguji can guess (0268-0275). Do not name blackmail or money.",
+  "Aiko and her group looked at Kuki with hatred 'that night' (0215); reason not given.",
+  "Jinguji's hunch at the end: the frame-up may have targeted both the dead man and Kuki; Kuki himself had said the possibility was high (0299-0305)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「接見」 = a lawyer-style visit to a detainee through glass; Hasegawa sits in, which is why Jinguji can see Kuki at all. Keep 'with Hasegawa sitting in'."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "rude, commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「探偵」 as a contemptuous address ('Detective!' with a sneer, not a title of respect). 「遅いぞ」 = 'You're late', as if Jinguji were his subordinate."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "dry, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「こんなところに入れられてまで」 = 'even after being put in a place like this': he is amazed Kuki has not changed in jail."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「一昨日の襲撃」 = the beating the five Lifeboat clients gave him two days ago. 『蒼ざめた馬』 stays in the same bracketed title style as elsewhere (The Pale Horse)."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "unclear, most likely Kumano (his usual big-hearted bluster is gone)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「いつもの豪快さも、なりを潜めている」: the subject is not named. It belongs to the case that follows the Kuma/Kuki leads; check the neighbors with `le` before choosing a pronoun, and stay neutral if still unsure."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not 'I won't take your card' but 'in here I cannot even receive one'; he is angry at his own helplessness and takes it out on Jinguji. 「貴様」 = 'you' with contempt."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "shocked, bullying",
+   "register_shift": "rattled, then covers with a bark (0131)",
+   "idiom_or_pun": null,
+   "subtext": "「それは・・・！？」: Kuki recognizes the item Jinguji holds up and is rattled. The text never names it; keep 'that'/'something like that'. Do not reveal what it is."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "insulting",
+   "register_shift": null,
+   "idiom_or_pun": "「へボ探偵」 = 'two-bit detective' (decided). 「少しは物を考えてこい」 = 'use your head a little'.",
+   "subtext": "He scolds Jinguji for offering a card to a man who cannot accept things inside."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「いつの日かの逆」: it reverses the time Jinguji himself sat on the lockup side (the Gamou frame-up). 'The tables are turned' feeling, not a general proverb."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「この間は危うく行きそうになった」 = he nearly ended up on the other side of the glass himself recently."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「逆ならいざ知らず」 = 'if it were the other way around, fine', i.e. he could imagine Kuki locking him up but never this view."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "「世界は、自分中心に回ってると信じてる」: set phrase for a self-centered man.",
+   "subtext": "Narration about Kuki; 'He truly never changes.'"
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "firm, level",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「そっちこそ、よく聞け」 turns Kuki's 'Are you listening?' (0192) around; 'I never said I'd taken the job.' 「依頼」 = job."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Kuki",
+   "addressee": "Hasegawa",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「おい、あんた！」 is aimed at Hasegawa (the lawyer), who then answers 'Mr. Jinguji is not formally...' (0195). Not at Jinguji."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "sneering",
+   "register_shift": null,
+   "idiom_or_pun": "「首をとった」: 'taken my head' = think you have won/got the upper hand.",
+   "subtext": "「引き受けるさ」 = 'you WILL take it' (a prediction/command to Jinguji), not 'I accept'. 0200 repeats: you will take it, no matter what."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "dry, incredulous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You trust a private eye, a parasite (ダニ), more than the police?' Hints that Kuki distrusts his own side because of The Pale Horse. Keep the insult 'parasite' as Jinguji quoting Kuki."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "harsh",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「そうじゃない」 = it is not that he trusts Jinguji; he has leverage (information). 『蒼ざめた馬』 = The Pale Horse."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「あの夜」 = the night of the attack, when Aiko's group met Kuki at the police station door (see S12_000/0028). Her people stared at him with hatred; Jinguji cannot let it go, and that is his reason to say yes."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "「闇社会を引っくり返そうなんて」: overturn the whole underworld.",
+   "subtext": "Kuki knows only that it will happen 'within a month' (0224): do not add detail."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "clipped questioning",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Your fingerprint? It was on the weapon.' 「凶器」 = murder weapon (Genda's killing)."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "cold, professional",
+   "register_shift": null,
+   "idiom_or_pun": "Parallel structure: 'If I didn't do it, I'd never touch it. If I did, I'd wipe it clean.'",
+   "subtext": "A dark quip that works as a CLUE: a pro would never leave prints, so the prints point to a setup (0242 'That's what a pro does'). Keep both halves parallel."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「情報屋」 = informant/snitch. Kuki dodges: 'Even if yes, I won't answer' (0249)."
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "insulting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You would only curse yourself for hiring an incompetent detective': a barbed answer, he is not agreeing."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You were called there to give information, what was it?' = Kuki was summoned to Genda's place; passive 呼び出された."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "reluctant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「受け取るもの」 = something to collect/pick up. Left vague on purpose."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "「反吐が出る」: it makes him want to retch.",
+   "subtext": "He can guess what it was and could confirm it (0274 ウラをとる = verify with a source), but the text does not say; disgust is at Kuki's conduct, not at being lied to. Do not spell out."
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual cop talk",
+   "register_shift": null,
+   "idiom_or_pun": "「ホトケさん」: cop slang for the corpse (decided: 'the body').",
+   "subtext": "Question: was the killer after the victim's death itself, or after getting Kuki into this spot (0301)? 'Both could be possible.'"
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ECHO (writing): 「青ざめ」 (turned pale) sits a few lines after 蒼ざめた馬 (Pale Horse). Same verb 蒼ざめる in a different kanji. Mechanism: shared word. Role: faint ominous echo, not a gag.",
+   "subtext": "In English 'Kuki went pale' lands naturally next to 'Pale Horse'; keep 'pale' for both if it reads smoothly, never force it."
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Back-reference: Kuki himself had said earlier ('the possibility is high') that it was a setup. Use 'had said'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

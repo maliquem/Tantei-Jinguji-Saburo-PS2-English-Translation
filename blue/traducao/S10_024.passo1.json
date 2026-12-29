@@ -1,0 +1,102 @@
+{
+ "summary": "Inside Garandou, an antique shop in Kabukicho: swords, bags, records, netsuke. The old, plump, jolly manager greets Jinguji, praises the items he carries and gives him the password MISY without explaining it. The block holds shared smoking boxes, Surroundings, Antiques, Manager looks and the browsing boxes. Jinguji is tempted to buy a sword and stops himself.",
+ "tone_profile": "Warm and amused first-person narration; the shop's eccentricity softens his tiredness. The manager is folksy and a bit cryptic. A recurring self-scolding joke: 'No, no.'",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "easy, curious",
+   "pacing_hint": "entry and greeting"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0291",
+   "mood": "idle",
+   "pacing_hint": "smoking boxes, shared mood boxes, menus and prompts"
+  },
+  {
+   "start_line_id": "0292",
+   "end_line_id": "0307",
+   "mood": "amused, tempted",
+   "pacing_hint": "look boxes in any order; short wry lines"
+  },
+  {
+   "start_line_id": "0308",
+   "end_line_id": "0335",
+   "mood": "folksy, cryptic",
+   "pacing_hint": "short exchange with the manager; password line stands alone; item looks end with the price shock"
+  }
+ ],
+ "invariants": [
+  "The manager (店長) is Garandou's owner, an old, plump, cheerful man (Kankichi Hanada).",
+  "The password is MISY, in {c2}...{c0}: copy letter by letter in plain capitals, never explain it. Jinguji asks what it means and the manager says 'work it out yourself' (0317-0319).",
+  "The shop sells swords, bags, records and netsuke; the sword price tag runs into the millions of yen (0332).",
+  "Jinguji does not buy a sword (0297-0298, 0333)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Garandou manager",
+   "addressee": "Jinguji",
+   "register_level": "folksy, old",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "self-scolding",
+   "register_shift": null,
+   "idiom_or_pun": "いかん、いかん = no, no, stop that",
+   "subtext": "he almost buys on impulse, with no money to spare"
+  },
+  {
+   "line_id": "0297",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "wistful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wants a sword"
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "骨董品 = antiques",
+   "subtext": "brand-name bags do not count as antiques"
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここら辺 = this area: swords the local yakuza would like"
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "伸び伸び = free and easy",
+   "subtext": "doing what you love keeps you young"
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry, polite euphemism",
+   "register_shift": null,
+   "idiom_or_pun": "個性的な顔 = a face with character",
+   "subtext": "he means the manager is odd-looking, said kindly"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

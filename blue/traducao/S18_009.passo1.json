@@ -1,0 +1,42 @@
+{
+ "summary": "Outside the rehearsal studio White Road (South Exit): arrival and leaving variants, smoking with shared thoughts, street and parked-car targets.",
+ "tone_profile": "Dry, with a lift of warmth after seeing SO-WHAT.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "warm",
+   "pacing_hint": "arrival/leaving branches"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0132",
+   "mood": "dry",
+   "pacing_hint": "smoking and targets"
+  }
+ ],
+ "invariants": [
+  "No cigarettes for sale near White Road."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calmer now, he will head to Genda's apartment."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼ら = the SO-WHAT old men; they lifted his mood."
+  }
+ ],
+ "model_used": "claude-opus"
+}

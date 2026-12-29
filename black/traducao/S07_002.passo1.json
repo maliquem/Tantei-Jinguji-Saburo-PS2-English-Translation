@@ -1,0 +1,77 @@
+{
+ "summary": "The study. Jinguji takes a spare pack from the drawer, smokes, then heads out. Radio news: a robber in women's clothes tripped in heels and was caught; then gossip about the singer Mika Kunimura (18) being seen at an Osaka hotel with Shousuke Tojima (27), the twin brother of her ex-husband, the actor Keisuke Tojima. Also a debug box.",
+ "tone_profile": "Quiet, wry, small comedy from the news items; Jinguji deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wry",
+   "pacing_hint": "one smoking/entry branch at a time"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0058",
+   "mood": "neutral",
+   "pacing_hint": "menus and descriptions of the study objects"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0069",
+   "mood": "amused, deadpan",
+   "pacing_hint": "news items read in announcer voice; Jinguji's one-line reactions"
+  }
+ ],
+ "invariants": [
+  "Singer Mika Kunimura is 18; the man is Shousuke Tojima, 27, twin brother of actor Keisuke Tojima, her ex-husband just divorced; she and Shousuke were seen in a secret meeting at an Osaka hotel.",
+  "The robbery is at a convenience store (Jadock) in Kasai, Edogawa Ward, Tokyo, about 3 p.m.; 30,000 yen stolen; tripped about 10 meters away and was caught; said the disguise backfired.",
+  "0001 is a debug box: if shown, it is a bug; keep the {c1}...{c0} marks."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0060",
+   "resolved_subject": "Announcer",
+   "addressee": null,
+   "register_level": "news broadcast",
+   "register_shift": null,
+   "idiom_or_pun": "女装した強盗 = a robber dressed as a woman; keep it plain, no jokes added",
+   "subtext": null
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "間抜けな奴 = 'what an idiot'",
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Announcer",
+   "addressee": null,
+   "register_level": "news broadcast",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Entertainment-news tone."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Announcer",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Names without kana: Mika Kunimura, Keisuke Tojima, Shousuke Tojima (glossary choices); 27 belongs to Shousuke, 18 to Kunimura.",
+   "subtext": null
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すごいな = 'Wow, that's something'",
+   "subtext": "Dry, not admiring."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

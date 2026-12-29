@@ -1,0 +1,161 @@
+{
+ "summary": "Kabukicho while Chou is nowhere to be found. Gouzou's borrowed cell phone rings and the voice-changed kidnapper demands the goods and tells Jinguji to come to Shinjuku Station in ten minutes; map choices (Garandou, In Front of Koma Theatre, Somewhere Else), item descriptions and street observations (shops, signs, Garandou).",
+ "tone_profile": "Dry, tense at the phone call; observations of the district are wry and fatigued.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "weary",
+   "pacing_hint": "arrival; first visit or return from Garandou; phone rings in some branches"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0138",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps; ringing phone interrupts"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0143",
+   "mood": "neutral",
+   "pacing_hint": "item descriptions"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0152",
+   "mood": "tense, clipped",
+   "pacing_hint": "short phone exchange with the altered voice"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0175",
+   "mood": "neutral, urgent",
+   "pacing_hint": "menus; urgency overrides"
+  },
+  {
+   "start_line_id": "0176",
+   "end_line_id": "0210",
+   "mood": "wry, weary",
+   "pacing_hint": "targets: surroundings, shops, signs, Garandou"
+  }
+ ],
+ "invariants": [
+  "The caller uses a voice changer; Jinguji wonders if it is Toba but cannot confirm; no identity is established.",
+  "Phone call: 'the goods?' / 'I have them. The hostage?' / 'Safe. Alone?' / 'Alone.' / 'Come to Shinjuku Station in ten minutes.'",
+  "The phone is Gouzou's cell phone, lent to Jinguji.",
+  "While it rings, he cannot attend to anything else; 'it might be The Pale Horse'.",
+  "Items: Imaizumi's memo of Gamou's haunts, Django matchbook, SO-WHAT card, Tsutsumi's memo with Sawaguchi's address (Ichigaya near the Defense Agency).",
+  "Garandou used to have a shop in Nakano."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Impatience held back; he looks at the sky just before the phone rings."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone Gouzou lent him is ringing."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answering comes first; cigarettes can wait."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "caller (unidentified male voice)",
+   "addressee": "Jinguji",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "ブツ = 'the goods'",
+   "subtext": "Slang for the item: the MO disk."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders if it is Toba's voice but cannot verify through the voice changer."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": "caller",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have it. The hostage?': bargaining, not pleading."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "caller",
+   "addressee": "Jinguji",
+   "register_level": "curt, commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We'll check that': they will verify he is alone; ten minutes at the station."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is not his own cell phone that is ringing but the one Gouzou lent him."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-critical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wandering a menu while the phone rings makes no sense; is he flustered?"
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Given the sky, it will probably rain again."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Too many signs: they overwhelm rather than guide; many would just give up."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The same shop existed in Nakano; he wonders what became of that one."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

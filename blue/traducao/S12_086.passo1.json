@@ -1,0 +1,46 @@
+{
+ "summary": "Night, in front of the detention house, June 19. Fillers, musings, flavor about the prison and the wall, a closed visiting room (visiting hours are over), and night-time target descriptions: surroundings, the building glowing white, the dark sky, the wall.",
+ "tone_profile": "Eerie, quiet, solitary.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "eerie",
+   "pacing_hint": "arrival after dark"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0107",
+   "mood": "pensive",
+   "pacing_hint": "fillers and musings (copies)"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0159",
+   "mood": "flat",
+   "pacing_hint": "flavor, menus; visiting hours are over (0155)"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0178",
+   "mood": "eerie",
+   "pacing_hint": "targets at night"
+  }
+ ],
+ "invariants": [
+  "Visiting hours are over; he cannot go in (0155).",
+  "It is not raining, but clouds still hide the stars (0170-0171, 0173)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'White against the night': the building looks eerie combined with the silence."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

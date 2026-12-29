@@ -1,0 +1,78 @@
+{
+ "summary": "In front of the Shinjuku Lifeboat at night, dim streetlights and rain. Arrival, cigarette boxes (no money to buy a pack), menu Go Inside (Conference Room / Office, both 'too late at night to go in'), Hanazono Shrine, Look Around targets: surroundings, Lifeboat, entrance (closed), bulletin board. The last box (0147-0148) is a small 'Hm? No, just my imagination.'",
+ "tone_profile": "Quiet nocturnal noir with a note of sadness for people the world ignores; short thoughts, mostly present-day musings in past narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "dim, wry",
+   "pacing_hint": "arrival; the pack is empty, vending machine near but no money"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0123",
+   "mood": "functional",
+   "pacing_hint": "menu and save boxes"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0148",
+   "mood": "melancholy, watchful",
+   "pacing_hint": "look-at boxes 2-3 per target; last box a flicker of unease"
+  }
+ ],
+ "invariants": [
+  "It is late at night and the Lifeboat entrance is already closed; Jinguji decides not to go in at this hour (both rooms, same sentence).",
+  "Rain is falling or has just fallen on this night (0135 'maybe because of the rain').",
+  "Lifeboat label as target is 'Lifeboat' (one line); in prose 'the Shinjuku Lifeboat'.",
+  "Fixed lines keep the same English: 'My pack was empty. Luckily…', 'Just great…', 'Not right now.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘こんな夜遅く入るのはやめておこう’ = better not go in this late at night",
+   "subtext": "same sentence for both rooms; 0116 is a copy"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘切なくなるのは、この情景のせいだけではなさそうだが’ = the ache is not only from this view",
+   "subtext": "he is also thinking of Youko and Aiko; do not name them"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘当たり前ではあるが’ = of course, that's natural",
+   "subtext": "dry self-explanation about the closed entrance"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘俺に必要な情報は書かれていない’ = nothing I need is written there",
+   "subtext": "0146 adds a self-mocking 'obviously'"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘気のせいか’ = my imagination, probably",
+   "subtext": "he thought he saw or heard something at the entrance; leave it vague"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

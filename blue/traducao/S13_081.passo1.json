@@ -1,0 +1,44 @@
+{
+ "summary": "Night at Yabunaka's door: silent hallway, nameplate, intercom, mail slot, meter and frosted window; nobody home; he recalls it is about time for the punching-bag session to begin.",
+ "tone_profile": "Dry, quiet stakeout.",
+ "beats": [
+  {
+   "start_line_id": "S13_081_0000",
+   "end_line_id": "S13_081_0097",
+   "mood": "arrival, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_081_0098",
+   "end_line_id": "S13_081_0121",
+   "mood": "silent stakeout, impatience",
+   "pacing_hint": "flat"
+  }
+ ],
+ "invariants": [
+  "Yabunaka's room shows no light, so he is probably out.",
+  "Opening another person's door uninvited is morally wrong (0091); the earlier daytime branch calls it a crime.",
+  "Takashina's 殴られ屋 (paid punching-bag service) is about to start."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_081_0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ささやきのように」",
+   "subtext": "The meter's faint whir is like a whisper; atmospheric simile."
+  },
+  {
+   "line_id": "S13_081_0110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「殴られ屋」",
+   "subtext": "A street business where people pay to punch the man (Takashina); keep the same English as in other blocks (punching-bag service)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

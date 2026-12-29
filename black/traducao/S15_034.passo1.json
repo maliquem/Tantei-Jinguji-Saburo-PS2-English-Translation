@@ -1,0 +1,128 @@
+{
+ "summary": "Outside Wang's apartment building, Shinjuku Center Park, room 2404, as the showdown begins. He declines cigarettes, phone and card: nothing should soften his resolve. He goes in, hears voices and then a gunshot.",
+ "tone_profile": "Tight, grim, resolved. Fewer jokes than usual: the smoking joke turns into a vow. Items reflect his mood: fatalistic about the card ('doesn't matter now').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "resolved",
+   "pacing_hint": "short, almost a vow"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0022",
+   "mood": "controlled, fatalistic",
+   "pacing_hint": "item texts, brief"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0033",
+   "mood": "tense",
+   "pacing_hint": "going in; gunshot"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0045",
+   "mood": "uneasy",
+   "pacing_hint": "empty, silent surroundings"
+  }
+ ],
+ "invariants": [
+  "He has already had his 'last cigarette' and will smoke again only after everything is settled (0002). Do not make it comedic.",
+  "The apartment is room 2404 of Shinjuku Center Park (0026); the gunshot at 0029 is real and unexplained.",
+  "Wang's room is not known from outside (0044-0045); Li is not in sight (0035)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "落ち着きたくない = I don't want to settle/relax (with a cigarette); その時 = the decisive moment",
+   "subtext": "Declining a cigarette because he wants to stay sharp."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一服 = a smoke; 決着 = settlement, the end of it",
+   "subtext": "A vow: the next cigarette comes after it is over."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No one he wants to speak to."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "決心が鈍る = my resolve might blunt",
+   "subtext": "A friendly call could weaken him."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A wish to use the card again; shaded by fatalism."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どうでもいいか = it doesn't matter",
+   "subtext": "Resigned but not defeated."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The apartment number: 2404."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Voices behind the door, indistinct."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gunshot: 'A gunshot…?!' as a sudden shock; ends the scene."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不気味 = eerie",
+   "subtext": "The building feels eerie because of his own state, he suspects."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

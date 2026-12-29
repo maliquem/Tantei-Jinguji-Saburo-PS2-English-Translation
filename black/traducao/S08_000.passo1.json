@@ -1,0 +1,94 @@
+{
+ "summary": "Outside the office at the next stage of the case. Stock smoking asides, items, move menu (Bar Kasumi, etc.), save prompt, remarks on the office building. He wants to verify at Ninomiya hospital the story 'that woman' told, and has a bad feeling.",
+ "tone_profile": "Dry first-person noir, uneasy: a worried edge under the stock lines. Menu texts neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "uneasy, wry",
+   "pacing_hint": "smoking asides vary by story state; short boxes"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0033",
+   "mood": "functional",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0042",
+   "mood": "hesitant",
+   "pacing_hint": "self-argument about going to Bar Kasumi"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0061",
+   "mood": "observational",
+   "pacing_hint": "remarks on the office building"
+  }
+ ],
+ "invariants": [
+  "あの女 is an unnamed woman (the informant): keep it as 'that woman', no name or hint.",
+  "He wants to confirm her story at Ninomiya General Hospital (二宮病院, short form) and has a bad feeling (0004-0005).",
+  "Going to Bar Kasumi now is 'not wise' (0038): the player is warned first.",
+  "Stock phrases stay identical wherever they recur (empty pack, I lit a cigarette, Not right now, Save your investigation up to here?).",
+  "Button words (Look / Don't Look, Yes / No, Cancel, Go Out, Go In, Go Elsewhere) are locked glossary terms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "裏付けを取る = get corroboration",
+   "subtext": "'that woman' = unnamed informant, not Mitsuki or anyone named"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "urgency: he should get to the hospital"
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought, self-scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is this the time for that?'"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "going to the hospital matters more now"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought, rueful",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "not wise, but he gives in: avoid 'it can't be helped'; he will only look in briefly"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "それが賢明というものだ",
+   "subtext": "the wise choice: he decides to hold off"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

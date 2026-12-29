@@ -1,0 +1,85 @@
+{
+ "summary": "Hazuki's room, early in the case. Inside her notebook (also found in her school bag) he reads the schedule page, a diary with six dated entries, and the address page of classmates, then looks in the bag. Closing lines (End / Continue) are stock text reused across the room.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "curious, quiet",
+   "pacing_hint": "short prompt"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0028",
+   "mood": "light, teenage voice quoted by a tired adult",
+   "pacing_hint": "date box, then entry box"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0062",
+   "mood": "functional, repeated stock",
+   "pacing_hint": "menu and stock lines"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0130",
+   "mood": "wry, sober",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Diary (Hazuki's own words, 16-year-old): 1/10 first-time personal import of a new Rich Flower product; 1/13 with Natsuki at Manga Castle in Shinjuku, finished all volumes of 'V'; 1/15 after school with everyone to Karako, bought orange-scented shampoo; 1/18 got the new Rich Flower item, blueberry scent, will wear it to school secretly; 1/23 saw 'Silver Love' in Shinjuku with Aya, hated the heroine, did not follow the plot, waste of money and time; 1/28 Karako had new stock, wants a lot but waits for next month's allowance. Nothing is written after that.",
+  "Karako is also the name on the label of the new soap on the dressing table (0010); the ticket stub in the coat pocket matches the 1/23 entry (0015).",
+  "Address page: only school friends; one of them may know where Hazuki is, but the client's condition is that her running away must not be found out, so he prefers to investigate outside her friends (0046-0048).",
+  "The closing lines say he relocks the desk drawer with the key he borrowed earlier and puts it back (0025).",
+  "Shared closing/menu lines (0019-0028) must read the same wherever they recur; button words are glossary-locked (End, Continue, Hold Off, Schedule Page, Address Page)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Hazuki (writing)",
+   "addressee": null,
+   "register_level": "casual teen diary",
+   "register_shift": "none",
+   "idiom_or_pun": "Rich Flower is a brand name (scented goods); 個人輸入 = importing it herself from abroad, her first time",
+   "subtext": "pride: she feels cool getting something not yet sold in Japan"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Hazuki (writing)",
+   "addressee": null,
+   "register_level": "casual teen diary",
+   "register_shift": "none",
+   "idiom_or_pun": "『Ｖ』 is a title in quotes (a manga she read all of)",
+   "subtext": "happy, binge-reading"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "石鹸 = a bar of soap; its label bears the name Karako, so Karako sells such goods",
+   "subtext": "he links diary and room"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Hazuki (writing)",
+   "addressee": null,
+   "register_level": "very casual, blunt teen",
+   "register_shift": "none",
+   "idiom_or_pun": "ムカついた = got annoyed, ticked off",
+   "subtext": "she dismissed the film harshly; slangy but not crude"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "拝借 = borrowed (the key was taken without asking)",
+   "subtext": "he is searching a minor's room without her knowing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,54 @@
+{
+ "summary": "Sushi puzzle step 1: analysis of photos 1 and 2 (25 s apart). Belt has 16 plates and takes 80 s per lap, so a plate advances 1 slot per 5 s: 5 slots in 25 s. Kumano marks two plate positions (1 and 2), traces back, finds toro and anago were taken, and deduces 2 was taken by Sachi and 1 by Sara.",
+ "tone_profile": "Lecture-like, methodical, old-man speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "methodical",
+   "pacing_hint": "step-by-step arithmetic and logic"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0014",
+   "mood": "test",
+   "pacing_hint": "Dummy"
+  }
+ ],
+ "invariants": [
+  "Interval between photo 1 and 2 is 25 s; one lap 80 s; 16 plates, so 5 s per slot and 5 slots.",
+  "The plates taken were toro and conger eel (anago), both orange.",
+  "Position 1 passes in front of Sachi and Sara; position 2 passes only in front of Sachi.",
+  "Only Sachi and Sara gained empty plates; each took one orange plate; Sachi took only one orange plate, so Sachi took 2 and Sara took 1."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'今回取られた場所' = the places where plates were taken this time (between two photos); number them 1 and 2."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plates blink in the game's diagram; keep 'blinking'."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'幸と佐良' = Sachi and Sara; Kumano uses surnames only, the reading differs from the intro's full names."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

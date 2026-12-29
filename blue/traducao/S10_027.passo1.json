@@ -1,0 +1,110 @@
+{
+ "summary": "Lobby of Seihokudai General Hospital. Jinguji hopes Eddie recovers and visits often. He does not smoke in a hospital but his hand still moves to the pack. He cannot use his cell phone here. Menus include Go Out. Looks at Surroundings, Electronic Board, Reception and Examination Room are dry notes on waiting patients, busy nurses, the number board, and the internal medicine ward.",
+ "tone_profile": "Quiet, patient and a little tired. Dry observations about hospital routine, sympathy for the staff, no melodrama about Eddie.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "hopeful, quiet",
+   "pacing_hint": "arrival; short heartfelt lines"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0065",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking reflexes, shared mood boxes"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0089",
+   "mood": "neutral",
+   "pacing_hint": "prompts and menus"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0118",
+   "mood": "observant, sympathetic",
+   "pacing_hint": "look boxes in any order, short observations about waiting rooms"
+  }
+ ],
+ "invariants": [
+  "Jinguji does not smoke inside the hospital; his hand moves to the pack by reflex and he stops (0055-0063).",
+  "He should not use a cell phone in a hospital (0082).",
+  "Eddie is the patient; Jinguji hopes for his recovery (0001)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain, sincere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wants Eddie to recover as soon as possible"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "足繁く通う = go often",
+   "subtext": "his frequent visits show his feelings"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "風当たりが強い = the wind blows hard against them",
+   "subtext": "smokers are not welcome anywhere"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "条件反射 = a conditioned reflex",
+   "subtext": "he did not forget it is a hospital; his right hand did it on its own"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "千客万来 = a flood of customers (a business phrase)",
+   "subtext": "he notes using it would be tasteless for a hospital"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "ファーストフードのドライブスルー = a fast-food drive-through",
+   "subtext": "the number board feels like ordering food"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "聞きなれた製薬会社の名前 = names of drug companies he has heard before",
+   "subtext": "company reps are being paged at the counter; keep it as a light aside"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "sympathetic",
+   "register_shift": null,
+   "idiom_or_pun": "骨が折れる = a tough job",
+   "subtext": "he pities the staff"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

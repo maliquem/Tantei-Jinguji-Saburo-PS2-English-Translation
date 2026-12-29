@@ -1,0 +1,72 @@
+{
+ "summary": "Lottery booth: the young clerk (Kisae, early-2000s gal slang) recognizes him as 'the mister from the other day' (the million-yen winner). He can ask questions, ask about the Lifeboat, or ask nothing; she is flippant, thinks the Lifeboat is a religion, jokes about her jealous boyfriend and gives few useful facts. He is tempted to buy a ticket to test his luck.",
+ "tone_profile": "Comic. Clerk: breezy, teenage, slangy, 'like', 'totally', trailing 'to' (~) endings; Jinguji: patient, dry, slightly baffled by her slang.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0270",
+   "mood": "light, slangy",
+   "pacing_hint": "quick back and forth with menu branches"
+  },
+  {
+   "start_line_id": "0271",
+   "end_line_id": "0378",
+   "mood": "breezy, comic",
+   "pacing_hint": "topic menus: lottery, Lifeboat, anything unusual"
+  }
+ ],
+ "invariants": [
+  "She remembers him: 'the mister from the other day' (the million-yen winner).",
+  "She does not know the Lifeboat; she thinks it is some religion and has never 'been on it'.",
+  "Her boyfriend checks her cell phone and gets angry, so no giving out her email.",
+  "Jinguji does not ask for contact info; he only asks questions."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0197",
+   "resolved_subject": "Kisae (clerk)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang, rude-casual",
+   "register_shift": null,
+   "idiom_or_pun": "「じゃあ、何しにきたんだっての」: indignant 'then why did you even come'",
+   "subtext": "Annoyed because he backed out; same sulky tone in 0198."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "「モロあたし狙い」: 'totally targeting me' (assuming he is hitting on her)",
+   "subtext": "She teases or is wary; he shrugs it off (0267 'Good grief…', 0268 mister)."
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "「宗教」: she hears 'Lifeboat' and thinks religion / cult",
+   "subtext": "Misunderstands what the Lifeboat is; she waves him off."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "「聞いた事も、乗った事もない」: never heard of it, never ridden it; she takes 'boat' literally (alternate branch to 0357)",
+   "subtext": "Keep the dumb 'never been on it' joke."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kisae",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's not that kind of thing' = he denies it is religious."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

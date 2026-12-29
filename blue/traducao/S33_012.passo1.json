@@ -1,0 +1,106 @@
+{
+ "summary": "Kumano and the officer go over the evidence: a surveillance camera that takes still photos at random times (7 shots in about 2 min 30 s), printed in pairs, with timestamps; the belt, plates and prices; customers' testimony that each took only the plate in front; nobody had anything but sushi, not even tea. Kumano notes the belt loop is 1 min 20 s and few plates are circulating.",
+ "tone_profile": "Procedural, with Kumano's bluster and mutters about food.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "procedural",
+   "pacing_hint": "evidence briefing"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0020",
+   "mood": "noticing",
+   "pacing_hint": "timestamp, belt, plates"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0030",
+   "mood": "procedural, comic",
+   "pacing_hint": "other leads; tea motto; Kumano's slip"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0033",
+   "mood": "test",
+   "pacing_hint": "Dummy"
+  }
+ ],
+ "invariants": [
+  "Camera takes stills at random timing; 7 photos between customers entering and the victim collapsing (about 2 min 30 s).",
+  "The shop is narrow; one can reach the opposite side's plates.",
+  "All customers took only the plate in front of them; staff and customers agree.",
+  "Timestamp numbers on photos give the shooting time; one lap of the belt is 1 min 20 s (Kumano infers from times).",
+  "Six kinds: orange plates 150 yen: fatty tuna (toro), salmon roe (ikura), conger eel (anago); blue plates 100 yen: egg (tamago), cucumber roll (kappa), salmon.",
+  "Poison is believed added in a camera blind spot, in a very short time.",
+  "Customers ate nothing but sushi after entering; no tea (shop motto: lower prices instead of serving tea).",
+  "Kumano's mutter about expecting all-you-can-eat; he covers with 'just talking to myself'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Still photos rather than video; Kumano is puzzled (???)"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narrow shop: across-the-belt reach."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He derives 1 min 20 s per lap from the photo numbers."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Few plates on the belt: only leftovers."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あがり = sushi-shop tea",
+   "subtext": "Tea usually free; this shop charges not for it by lowering prices."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mutters about expecting all-you-can-eat sushi; 間違え is a typo for 間違い/間違え."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "old-man, ワシ",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

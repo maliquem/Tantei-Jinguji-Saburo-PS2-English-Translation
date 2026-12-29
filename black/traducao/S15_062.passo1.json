@@ -1,0 +1,27 @@
+{
+ "summary": "Stakeout at a shuttered shop front: cigarette lines plus a one-line observation about the closed shutter.",
+ "tone_profile": "Dry first-person noir, past tense, one short thought per box; Jinguji staking out a door, no jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0039",
+   "mood": "flat, evening-empty",
+   "pacing_hint": "very short boxes"
+  }
+ ],
+ "invariants": [
+  "The shutter is down because business hours are over (0039); do not imply the shop is out of business or abandoned."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "シャッターが閉じられる = shop closed for the day",
+   "subtext": "General truth stated as a dry maxim, so present tense is acceptable: 'A closed shutter means business hours are over.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

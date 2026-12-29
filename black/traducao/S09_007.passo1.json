@@ -1,0 +1,95 @@
+{
+ "summary": "Inside the Meiji-gumi office Jinguji runs into Assistant Inspector Kobayashi, who chases him away: he is there on police business, will report later and invites him to the station once the official announcement is done. Smoking and a cardboard-box look-around follow.",
+ "tone_profile": "Kobayashi gruff, loud, 'ore-sama'; Jinguji restrained, a bit deflated.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "surprise meeting",
+   "pacing_hint": "sharp"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0016",
+   "mood": "Kobayashi stonewalls and sends him home",
+   "pacing_hint": "gruff"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0058",
+   "mood": "smoking lines and box description",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "The man inside was Kobayashi, not a gang member (0002): 淀橋署の名物警部補 = the famous (colorful) Assistant Inspector of Yodobashi Station.",
+  "He says he is there for work, can't discuss it now (0011) and will brief Jinguji later, after the official announcement (0015).",
+  "Jinguji obeys: 'Alright. See you, Kobayashi.' and says he'll count on it (0016)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "おめえ = rude 'you'",
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "respectful but casual",
+   "register_shift": "none",
+   "idiom_or_pun": "小林さん: address; renders as 'Inspector Kobayashi' or 'Kobayashi' per guide",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "話がややこしくなりかねねぇ = 'things could get complicated'",
+   "subtext": "He wants him out of the way."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "loud",
+   "register_shift": "none",
+   "idiom_or_pun": "俺様 = 'yours truly', swagger; 茶飲み話 = idle tea chat",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "お前と一緒にすんじゃねえ = 'don't lump me in with you'",
+   "subtext": "Jab at Jinguji's idle detective work."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "resigned",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, magnanimous",
+   "register_shift": "none",
+   "idiom_or_pun": "公式発表 = official press release/announcement",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

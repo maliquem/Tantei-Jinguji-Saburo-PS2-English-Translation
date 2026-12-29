@@ -1,0 +1,217 @@
+{
+ "summary": "Bar Kasumi in daytime/morning. Entry, greetings (Kasumi 'Mr. Jinguji', Manami 'Jinguji'), orders (Camus, coffee, sake), Kasumi's gentle worry about drinking by day, repeat orders and his habit of ordering, targets (the bar, shelf, Kasumi, Manami, jukebox), Manami's complaint about the rainy weather (wants sun and blue sky), and the first sip of Camus. Mostly prepared lines; visible new boxes are descriptions of Kasumi and Manami and the dialogues.",
+ "tone_profile": "Warm, familiar, unhurried; Kasumi polite and gentle; Manami quick, teasing, childlike; Jinguji dry and fond.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "warm, familiar",
+   "pacing_hint": "arrival and greetings"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0539",
+   "mood": "relaxed",
+   "pacing_hint": "menus and targets; bar atmosphere and Kasumi's profile"
+  },
+  {
+   "start_line_id": "0540",
+   "end_line_id": "0613",
+   "mood": "gentle, concerned",
+   "pacing_hint": "ordering drinks; Kasumi's worry about daytime drinking"
+  },
+  {
+   "start_line_id": "0614",
+   "end_line_id": "0627",
+   "mood": "bright, comic",
+   "pacing_hint": "Manami's profile and her complaint about the weather"
+  },
+  {
+   "start_line_id": "0628",
+   "end_line_id": "0737",
+   "mood": "mellow",
+   "pacing_hint": "jukebox, Camus, coffee"
+  }
+ ],
+ "invariants": [
+  "The bar was inherited by Kasumi and Manami from their parents (0384).",
+  "Kasumi is the owner in everything but name; Manami is her younger sister and hostess (0535, 0614).",
+  "Jinguji's usual drink is Camus (cognac); coffee and sake are the other orders (0543, 0546, 0551).",
+  "Kasumi calls him 'Mr. Jinguji'; Manami calls him 'Jinguji'; he calls them 'Kasumi' and 'Manami' (bare).",
+  "Jinguji's joke order of sake makes Kasumi worry something happened (0552-0553)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening-hour variant: he comes outside opening hours (0016 apologizes for coming outside hours)."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『時間外』 = outside business hours",
+   "subtext": "Apologizing for dropping in early/late."
+  },
+  {
+   "line_id": "0382",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『いつも気が付いたら俺はここに来ている』 = every time I notice I've ended up here."
+  },
+  {
+   "line_id": "0536",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi went through much hardship (their parents died) but shows only a gentle face; strength and generosity."
+  },
+  {
+   "line_id": "0544",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "『お昼から』 = from midday on",
+   "subtext": "Drinking from midday is bad for the body; she says it tactfully ('I don't think it's good for you')."
+  },
+  {
+   "line_id": "0552",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, startled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sake is out of character, so she thinks something happened."
+  },
+  {
+   "line_id": "0554",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, mock scolding",
+   "register_shift": null,
+   "idiom_or_pun": "『神宮寺さんったら』 = oh, Mr. Jinguji (affectionate)",
+   "subtext": "Light reproach, not anger."
+  },
+  {
+   "line_id": "0556",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "『朝から』 = since morning",
+   "subtext": "A variant for a morning visit (other boxes say daytime)."
+  },
+  {
+   "line_id": "0595",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『また頼んでしまった』 = I ordered again",
+   "subtext": "Embarrassed about another round."
+  },
+  {
+   "line_id": "0596",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, kind",
+   "register_shift": null,
+   "idiom_or_pun": "『疲れているんですよ』",
+   "subtext": "She excuses him: you're tired."
+  },
+  {
+   "line_id": "0599",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『癖になっている』 = it's become a habit",
+   "subtext": "Self-aware about reflexive ordering."
+  },
+  {
+   "line_id": "0616",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『元気付けられる』 = cheered up",
+   "subtext": "Manami's brightness often lifts him."
+  },
+  {
+   "line_id": "0619",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『時には苦労する』 = at times she's a handful",
+   "subtext": "A mild joke about Manami's chatter."
+  },
+  {
+   "line_id": "0622",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, whining",
+   "register_shift": null,
+   "idiom_or_pun": "『こんな天気ヤダ』 = I hate this weather",
+   "subtext": "Wants sun and blue sky; rainy season; Manami trails her words (sing-song)."
+  },
+  {
+   "line_id": "0623",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『まるで、子供だな』",
+   "subtext": "Affectionate: like a child."
+  },
+  {
+   "line_id": "0625",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami (then Jinguji)",
+   "register_level": "polite to him, scolding to her",
+   "register_shift": "shift between sister and guest",
+   "idiom_or_pun": "『だらしない』",
+   "subtext": "She scolds her sister's sloppiness, then apologizes to him."
+  },
+  {
+   "line_id": "0626",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He enjoys seeing Manami like this now and then; 'Manami' bare."
+  },
+  {
+   "line_id": "0706",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『口で包み込んだ』 = wrapped it in his mouth",
+   "subtext": "Savoring the first sip of Camus (cognac)."
+  },
+  {
+   "line_id": "0710",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『その一言しか思い浮かばない』 = only that one word",
+   "subtext": "The word is 'good'/'delicious' (うまい); keep the understatement."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

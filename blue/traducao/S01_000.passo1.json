@@ -1,0 +1,150 @@
+{
+ "summary": "June 3, rainy season. Jinguji sits alone in the cluttered, smoky agency with no clients; the answering machine plays two absurd messages; he smokes, looks over the room, and ignores a ringing phone until the machine takes a wiretap request. Youko's empty desk (fired four months ago) is the one soft spot. Menu text covers the inventory, notebook, cell phone and save prompt.",
+ "tone_profile": "Dry, tired, self-mocking first-person noir; idle and lonely; no real plot yet. Short sentences, understatement.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, bored",
+   "pacing_hint": "fast: title card then two voicemails and a sigh"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0080",
+   "mood": "idle, smoke-hazed",
+   "pacing_hint": "slow, repetitive branches; each is 1-3 boxes"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0100",
+   "mood": "neutral",
+   "pacing_hint": "menu text: inventory, notebook, cell phone, save prompt"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0126",
+   "mood": "gloomy, cluttered",
+   "pacing_hint": "slow: room, table, window"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0153",
+   "mood": "irritated then wistful",
+   "pacing_hint": "phone rings and the machine answers; desk memory of Youko"
+  }
+ ],
+ "invariants": [
+  "Date card 6月3日 / 神宮寺探偵事務所 (two lines, colour marks and {xfe03} stay).",
+  "Machine messages are dated June 3, 7:27 a.m. and 11:43 a.m.; both callers are absurd (a man wants Jinguji to find out whether his coworkers like him; a woman wants an address to stalk a man).",
+  "The ringing phone is on the table, not on Youko's desk (0153); in 0129-0134 and 0109-0110 it is silent or about to go to the machine.",
+  "Third message (0137-0138): a man wants someone wiretapped, offers money, leaves a number. Jinguji says nothing (0139).",
+  "Youko Misono sat at the assistant's desk and was let go four months ago for an unnamed reason ('とある事情'). Nothing on the desk has been touched since (dust). Do not name the reason.",
+  "The agency is on the 6th floor; the cabinet is stuffed with Marlboro spares; the ceiling and walls are yellowed with smoke.",
+  "Items: memo from Imaizumi with Gamou's haunts (Kabukicho shops); matchbook of Jazz Club Django (Gamou dropped it); SO-WHAT's business card with address and phone; memo from Tsutsumi with Sawaguchi's home address near the Defense Agency, Ichigaya.",
+  "The rain: Jinguji has met no one since it started; forecast said sunny today and was wrong.",
+  "Cat appears only in a branch (0026-0028): a cat at the door, 'first visitor in a long time'. 0031: Takei is a major-league ballplayer nicknamed a samurai who crossed the ocean.",
+  "No choices change story here; save prompt is the standard fixed phrase."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "male caller",
+   "addressee": "Jinguji (via machine)",
+   "register_level": "timid, informal-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks to be investigated himself: does his company like or dislike him. Comic."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "female caller",
+   "addressee": null,
+   "register_level": "rude, slangy",
+   "register_shift": null,
+   "idiom_or_pun": "ストーカーしてやんの = I'm going to stalk him (the verb is slangy)",
+   "subtext": "Openly asks a detective to help her stalk a man."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry, mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Since when did we turn from a detective agency into a counseling hotline."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is surprised a cat climbed all the way to the 6th floor into such a smoky office."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "海を渡ったサムライ = the 'samurai who crossed the sea' (press nickname for the ballplayer Takei)",
+   "subtext": "Passing TV-news thought; no story link."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot remember when he last cleaned: a month, or two, if memory serves."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only the liquor bottle changes: its level drops steadily every day (a hint of drinking alone)."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "９０％は…ここから持ち込まれる = 90% of trouble comes through here (the phone)",
+   "subtext": "Hyperbole, a joke against himself and his work."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Fired' (解雇) is the word used; reason stays vague. Decided: say 'let her go'."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Four months since; he should hire an assistant, 'or business suffers... it already has'."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "casual",
+   "idiom_or_pun": null,
+   "subtext": "He cannot afford to be picky, but he still has a right to choose his clients."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

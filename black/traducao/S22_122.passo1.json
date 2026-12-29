@@ -1,0 +1,29 @@
+{
+ "summary": "The safe opens: a bag with several drugs; unassailable proof Abe embezzled drugs. He can keep looking for proof of diversion or leave with the bag.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "triumphant, then measured",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Black bag holds several kinds of drugs, solid proof Abe embezzled medicine (0001, 0005-0006).",
+  "Proof of diverting the drugs to outsiders is not yet enough (0005-0006).",
+  "End line: he takes the black bag out of the safe and leaves Abe's room for the director's office (0010)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "横流し = diverting (reselling) to outsiders; 横領 = embezzlement",
+   "subtext": "two different crimes: embezzlement is proven, diversion is not"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

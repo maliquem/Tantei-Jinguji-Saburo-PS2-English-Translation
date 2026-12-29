@@ -1,0 +1,81 @@
+{
+ "summary": "The office (main room), morning of June 20. Day card, waking up without a hangover, the cat asleep, plenty of cigarette stock, the usual morning plan boxes. Items, menus, and the 'think' command listing which of the five he has not yet met (Saiga, Yabunaka, Emiko) and why Takashina is next. Targets: the room, the table, the cat and others.",
+ "tone_profile": "Homey, tired, wry; the cat gives soft comedy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "fresh, resolute",
+   "pacing_hint": "day card + waking"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0017",
+   "mood": "soft, wry",
+   "pacing_hint": "cat, cigarette stock"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0116",
+   "mood": "resolute",
+   "pacing_hint": "thoughts about the five; items and menus"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0135",
+   "mood": "planning",
+   "pacing_hint": "who to see; map menu"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0165",
+   "mood": "lazy, humorous",
+   "pacing_hint": "targets: room, table, cat"
+  }
+ ],
+ "invariants": [
+  "0000 is a day card plus narration in one box: lines 'June 20' and 'Jinguji Detective Agency' each with its own colour tags; fixed codes {a2} {xfe03} stay. The date is a literal date here, not a variable.",
+  "Names from the account list of those he has approached: Chau and Takashina directly yesterday; Saiga, Yabunaka and Emiko not yet (0117-0119). 美恵子 is a typo for Emiko.",
+  "He wants alibis for the 17th and motives (0119); he expects little from them (0120) and decides Takashina is the surest (0121); 0122: payback for yesterday's mockery.",
+  "The cat belongs to the office; it sleeps on 'there' (0164, quoted word, ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "酒を引きずっていない = no hangover (not dragging the booze)",
+   "subtext": "Opening day-card formatting: card, then two narration lines."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "火がくすぶり続けている = 'a fire still smouldering'",
+   "subtext": "Same image as the fire Chau lit (S12_079/0079)."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'They don't look like the type who talk meekly': the three remaining are unlikely to cooperate."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Takashina",
+   "register_level": "narration, ironic",
+   "register_shift": null,
+   "idiom_or_pun": "礼も返さなくては = 'return the favour' (pay him back)",
+   "subtext": "Sarcastic thanks for being mocked yesterday."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

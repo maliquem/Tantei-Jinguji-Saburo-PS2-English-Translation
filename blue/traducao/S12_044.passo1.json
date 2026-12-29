@@ -1,0 +1,81 @@
+{
+ "summary": "Outside Asou's apartment in the Nishi-Shinjuku residential area, evening. The building is plastered in notices. Jinguji arrives (or leaves, irritated), the usual recap and plan boxes, move menu, save prompt. Descriptions of the quiet neighborhood between the main roads, the red-brick-look building with one lit second-floor window, the damp entrance, and the notices.",
+ "tone_profile": "Gloomy, damp, quiet narration; slight sarcasm about the notices and about who has to peel them off.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "irritated",
+   "pacing_hint": "arrival at (or exit from) the notice-covered building"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes, no vending machines nearby"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0102",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes; remark about the evening chill"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0170",
+   "mood": "neutral",
+   "pacing_hint": "move menu, save prompt"
+  },
+  {
+   "start_line_id": "0171",
+   "end_line_id": "0194",
+   "mood": "gloomy",
+   "pacing_hint": "descriptions: area, building, entrance, notices"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "The area sits between three main roads: Koshu Kaido, Yamate Dori and Ome Kaido (real places: use the usual English spelling).",
+  "The building has one lit window upstairs, so it is not abandoned (0178); the entrance is dim and damp.",
+  "Notices ranging from direct blame to roundabout warnings; he finds them absurd and funny, though not funny for Asou (0191-0192)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "甲州街道、山手通り、青梅街道 = Koshu Kaido, Yamate Dori, Ome Kaido (real Tokyo roads)",
+   "subtext": null
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the source has a typo (みる事がでる for the usual 'can see'); read it as 'I could see a light'"
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "the entrance",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "鍾乳洞 = limestone cave (simile for a damp dark mouth)",
+   "subtext": null
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "あれを剥がすのは誰の役目なのだろう = whose job is it to peel those off?",
+   "subtext": "dry joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

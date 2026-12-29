@@ -1,0 +1,344 @@
+{
+ "summary": "Visiting room of the detention house: Kuki behind glass, a week after his arrest, more frantic at each visit. Jinguji presses him on two topics. The Pale Horse: Kuki first claims a tip-off from an ordinary citizen; Jinguji reasons it is a lie (the police learned of the group only from the decoded MO); cornered, Kuki admits the group tried to recruit him, says he refused, then that he passed seized guns to them. Aiko: first 'I just took her money like the others'; pressed, he reveals she is about to marry, that he threatened her after digging into her fiancé, and that he enjoys breaking someone who keeps rebuilding. Jinguji leaves without a word.",
+ "tone_profile": "Tense and ugly. Kuki: barking contempt, then cornered and evasive, finally gloating and laughing. Jinguji: cold, controlled, uses leverage, few words. Narration: plain disgust.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "hostile",
+   "pacing_hint": "greeting variants by visit count: impatient, angry, shaken, silent"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0077",
+   "mood": "dry",
+   "pacing_hint": "no-smoking lines, menus; 0023-0024, 0038, 0052-0053 his resolve at each stage"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0101",
+   "mood": "pressure, revelation",
+   "pacing_hint": "Question choice: Kuki confesses recruitment and the guns; short exchanges, one beat per box"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0111",
+   "mood": "analytical",
+   "pacing_hint": "Jinguji's reasoning that the tip-off is a lie; continuous"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0182",
+   "mood": "cold interrogation",
+   "pacing_hint": "first version of the Kuki target: Pale Horse and Aiko"
+  },
+  {
+   "start_line_id": "0183",
+   "end_line_id": "0240",
+   "mood": "disgust",
+   "pacing_hint": "later version: Aiko's marriage and Kuki's motive; slow, let the gloating land"
+  }
+ ],
+ "invariants": [
+  "Kuki has been held about a week (0140).",
+  "Indictment is near (0147, 0163 起訴); in 0096 Jinguji says the trial (裁判) is near: keep each word.",
+  "Kuki's first story: a tip-off from an ordinary citizen. Jinguji's reason to disbelieve it: the police learned of the Pale Horse only from the decoded MO (0104-0105).",
+  "Kuki was invited to join; the Pale Horse recruits powerful, influential people in every field, not only yakuza; he says he refused (0086-0091).",
+  "Kuki passed seized guns (チャカ; smuggled goods among them) to the Pale Horse (0097-0099, 0174, 0211).",
+  "Jinguji's leverage: no more investigating unless Kuki answers (0164).",
+  "Kuki took money from Aiko like from the others (0178); she is getting married (news to Jinguji, 0224); Kuki threatened her after investigating her fiancé (0226); his motive is not money but the pleasure of breaking someone who rebuilds (0228-0235).",
+  "Jinguji's hypothesis (0217-0219): the people he suspects protect Aiko as one; the incident may have been staged for her sake. Keep it a hypothesis; name no one.",
+  "Jinguji does not believe the tip-off story; Kuki's guns confession is what he wanted."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ようやく来たか: first visit; Kuki, now his client, is impatient and still bossy."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "舌打ち = clicked his tongue in irritation."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一言うめいたきり: he only groaned that one word and went silent (later, beaten state)."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "これも仕事だ、仕方がない",
+   "subtext": "Not 'it can't be helped': 'it's part of the job'."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "cold, commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "聞かせてもらおう: 'Let's hear it… the truth.'"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "subdued",
+   "register_shift": "Kuki's bluster drops",
+   "idiom_or_pun": null,
+   "subtext": "俺もメンバーに誘われた: he was invited to join too."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "the Pale Horse",
+   "addressee": "Jinguji",
+   "register_level": "subdued",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quote continues into 0089 (open in each box, close at the end of 0089)."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Kuki",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "まさか、あんた: 'Don't tell me you…' (joined them)."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Kuki",
+   "addressee": "Kuki",
+   "register_level": "pressing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "黙り込んでいる時間などない: Jinguji uses the coming trial as pressure."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "blurted",
+   "register_shift": null,
+   "idiom_or_pun": "チャカ = piece (slang for gun)",
+   "subtext": "Stutter then blurt; in 0098 Jinguji answers with the plain word for 'gun'."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "押収品を流してやった: he funneled seized evidence (guns) to them; 密輸品 = smuggled goods."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "踏んでいる = reckons",
+   "subtext": "Kuki thinks a lie that flimsy will fool Jinguji all the way."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "生半可な事では = half measures won't do",
+   "subtext": "Breaking the lie will take real pressure."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "何とかしろ、探偵: bare 'detective' barked as an order, not polite 'Detective'."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "屁でもない = means nothing to me",
+   "subtext": "Bravado: Jinguji's glare doesn't scare him."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice 'About the Pale Horse' (no period)."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continues 0163's quote; a threat to drop the case."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "一般市民 = an ordinary citizen; the lie."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "dismissive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "他の連中 = the others he extorted (the Lifeboat clients); Kuki minimizes."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Kuki",
+   "addressee": "Kuki",
+   "register_level": "pressing",
+   "register_shift": null,
+   "idiom_or_pun": "ユスり取って = squeezing money out of (blackmail)",
+   "subtext": "Was it only money?"
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "the suspects (unnamed)",
+   "addressee": "Kuki",
+   "register_level": "measured",
+   "register_shift": null,
+   "idiom_or_pun": "我が身を挺して = putting themselves on the line",
+   "subtext": "俺が犯人と目星をつけている連中 = the people I've pegged for it; quote runs to 0219."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": null,
+   "addressee": "Kuki",
+   "register_level": "pressing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "時間が: 'Time's…' (running out); reminder of the indictment."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "vulgar, reluctant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの女 = 'that woman' (contempt); だから、多分: implies that is probably why they came after him; leave it implicit."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "初耳だ = first I'd heard of it",
+   "subtext": "Jinguji did not know about the marriage."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "smug",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Completes Jinguji's 0225: '…threatened her, of course'; he dug up everything on her fiancé."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "gloating",
+   "register_shift": "from reluctant to relishing",
+   "idiom_or_pun": null,
+   "subtext": "Inverted: the ones who won't give up are more fun."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "gloating",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "元に戻っちまう = most slide back to their old ways; she rebuilt her life every time it was wrecked."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Kuki",
+   "addressee": "Kuki",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji finishes the thought: and each time you blackmailed her and broke it again."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "gloating",
+   "register_shift": null,
+   "idiom_or_pun": "ご期待に応えて = by popular demand (mock showman)",
+   "subtext": "Sneering flourish: as if wrecking her wedding is what she had coming."
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "gloating",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It's not the money; he can't explain it himself; ends in laughter."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General truth (present tense allowed): some crooks just crave control and power."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "反吐が出る = makes me sick",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-opus"
+}

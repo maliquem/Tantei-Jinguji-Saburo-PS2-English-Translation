@@ -1,0 +1,551 @@
+{
+ "summary": "Inside Alto Music with Fuyuki, the young jazz clerk and Eddie fan. Smoking refused, shared recap thoughts (= S08_015). Jinguji shows Fuyuki items: card, matchbook of the jazz club, the tape (Fuyuki wants to dub it), SO-WHAT's office, Eddie's sheet music, Jazz Report, the bootleg (Fuyuki goes wild), an idol record, a flexi disc, the study LP, watches, lighters, whisky. Fuyuki chats freely; about 'Featuring Taka' he knows nothing. Jazz Q&A: Fuyuki quizzes him (bebop pianist: Monk; Kind of Blue: Miles Davis; birthplace of jazz: New Orleans) and gives a keychain prize. Descriptions: the CD and LP shelves, jazz corner, posters (a baby chasing a dollar bill; a band whose vocalist killed himself), Fuyuki.",
+ "tone_profile": "Fuyuki: eager, young, slangy, hyper about Eddie, casual with the customer. Jinguji: dry, patient, self-mocking about age and drink. Light and comic, with a worried note about Eddie.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0073",
+   "mood": "bright",
+   "pacing_hint": "Entry, no smoking, shared recap thoughts"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0204",
+   "mood": "chatty, comic",
+   "pacing_hint": "Item reactions one by one; short exchanges"
+  },
+  {
+   "start_line_id": "0205",
+   "end_line_id": "0239",
+   "mood": "neutral",
+   "pacing_hint": "Menus, descriptions, the shop"
+  },
+  {
+   "start_line_id": "0240",
+   "end_line_id": "0267",
+   "mood": "anxious, then light",
+   "pacing_hint": "Asking Fuyuki about 'Featuring Taka'; he brushes off jazz lessons"
+  },
+  {
+   "start_line_id": "0268",
+   "end_line_id": "0380",
+   "mood": "playful",
+   "pacing_hint": "The jazz quiz and prize"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. Fuyuki (俺, ため口) calls Jinguji お客さん ('mister'), sometimes 探偵さん ('Detective'); casual and slangy ('totally', 'for sure').",
+  "Quiz answers: Q1 bebop founder, legendary pianist = Thelonious Monk; Q2 'Kind of Blue' maker = Miles Davis; Q3 birthplace of jazz = New Orleans. Wrong options: Miles Davis, Sarah Vaughan, Stan Getz (Q1/Q2), Texas, California (Q3). Prize: a keychain. Option labels must match the answers in every branch.",
+  "Boxes 0016-0057 are the shared recap thoughts (= S08_015/0022-0061).",
+  "The record is borrowed (借り物, 0125): keep as written.",
+  "'Satin Doll's 店長' (0100) = the owner of Satin Doll (Tokiwa), a jazz bar.",
+  "The watch lines (0149-0168) are for different watches: ~20 years old, young and rugged, classic analog hand-wound (手巻き), flashy, and an odd-designed one.",
+  "Posters in 0228-0233: do not name the album or band; a baby chasing a dollar bill on a fishhook underwater, and a band whose vocalist killed himself ~10 years ago.",
+  "Fuyuki calls Sawaguchi 澤口先生: keep the glossary's bare 'Sawaguchi'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "polite shop greeting"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「俺はこういう者なんだ」 = 'this is who I am' (hands over the card)",
+   "register_level": "casual"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, slangy",
+   "subtext": "「探偵さんか まさか俺の事調べてるわけじゃないよね？」: nervous joke."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「あせったー」 = 'phew, I got worried' (drawn-out slang)",
+   "subtext": "First time he has met a detective."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "Jinguji already gave a card; Fuyuki notices he looks tired."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「その店」 = 'that place'",
+   "subtext": "The jazz club on the item (the Django matchbook); the club is not named here."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "Goes two or three times a month for live jazz."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「この間聴かせてくれた奴」 = the one you played me the other day",
+   "subtext": "The tape; Jinguji came earlier."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ダビング」 = dubbing a copy",
+   "subtext": "Wants a copy of the tape."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「俺の一存」 = my decision alone",
+   "subtext": "It belongs to the client."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「硬い事言わないでさ」 = don't be so stiff",
+   "subtext": "Begging."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ＳＯ―ＷＨＡＴの事務所」 = SO-WHAT's office",
+   "subtext": "The item shows the band's office; excited fan."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ヤベー」 = slang 'wow' (awe); 「待ち伏せ」 = lie in wait",
+   "subtext": "Joke about ambushing them for autographs."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「ストーカーみたいな真似」 = stalker-like behavior"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「サテンドールの店長」 = the owner/master of Satin Doll",
+   "subtext": "He borrowed the sheet music from him."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「マジヤベェ！　スゲェ！　欲しいよぉぉぉ！」 = awe slang",
+   "subtext": "Hyper fanboy."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ジャズリポート」 = Jazz Report",
+   "subtext": "A monthly he buys; not described further."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「澤口先生」 = Sawaguchi, with fan irony",
+   "subtext": "Suggests showing him the magazine; 「相手してくれるかも」 = he might give you the time of day."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "No use showing it when Sawaguchi is in a bad mood."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "He recognizes the tune Jinguji described."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「マスターテープ」 = master tape",
+   "subtext": "Complains the sound quality is bad."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「一度通して聴いた事がある」 = having heard it through once",
+   "subtext": "Without that you can't tell from this alone."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「伝説のアルバム」 = legendary album",
+   "subtext": "He has never seen one."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「一生のお願い」 = the favor of a lifetime",
+   "subtext": "Begs to be sold it."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「出世払い」 = pay later when I've made it",
+   "subtext": "He has no money."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「借り物」 = borrowed",
+   "subtext": "Keep 'borrowed' as written."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「松口登美枝」 = Tomie Matsuguchi (idol; reading uncertain)",
+   "subtext": "An idol record."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「リバイバル」 = revival",
+   "subtext": "CDs came out again recently."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ソノシート」 = flexi disc (thin vinyl record bundled with magazines)"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「甘いな」 = you're wrong / naive",
+   "subtext": "Many people still own record players."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "subtext": "He bought the album at an acquaintance's antique shop to study jazz."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「古典」 = a classic",
+   "subtext": "Old but a solid choice."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "subtext": "'The age of LPs is over.'"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "subtext": "A watch about twenty years old."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "subtext": "A young-looking watch on a middle-aged man (おじさん)."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「手巻き」 = hand-wound",
+   "subtext": "An analog classic."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「成金趣味」 = nouveau-riche taste",
+   "subtext": "Brutal honesty."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "'Wow, what a design...' diplomatic; Jinguji regrets buying it."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「ノベルティ」 = promotional giveaway",
+   "subtext": "A promo lighter."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「レプリカ」 = replica; 「本物」 = genuine",
+   "subtext": "Suspects it is valuable."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "'Are you rich or something?'"
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「渋さ」 = tasteful, mature cool",
+   "subtext": "Jinguji fears it looks old."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「発泡酒」 = cheap beer-like drink",
+   "subtext": "He usually drinks that or shochu."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "subtext": "Whisky is also made in India and France."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「体壊すよ」 = you'll ruin your health",
+   "subtext": "Jinguji drinks it daily."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「貰い物」 = a gift",
+   "subtext": "Embarrassed."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「１９４０年物のスコッチ」 = 1940 Scotch; 「ビンテージボトル」 = vintage bottle"
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "A lottery win is the only way to afford it (a wry echo of Jinguji's own win)."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "Does not use the phone here."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "subtext": "Many CDs and LPs; each section has a specialist clerk."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「赤ん妨」 = typo for 赤ん坊 (baby)",
+   "subtext": "A baby chasing a dollar bill on a hook underwater; do not name the album."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "subtext": "He only knows the band because it was everywhere then; not named."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Jinguji",
+   "subtext": "At its peak the vocalist killed himself; big news."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Jinguji",
+   "subtext": "Fuyuki looks anxious: he cares about Eddie."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "subtext": "He does not know Eddie's music, but sees Eddie's stature through the people around him."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「フューチャリング・タカ」 = 'featuring Taka'",
+   "subtext": "A name on the bootleg."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「とある筋」 = a certain source",
+   "subtext": "Vague on purpose."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Jinguji",
+   "subtext": "He had hoped for a lead; draws a blank."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「店員のそれからマニアのものに」 = from a clerk's face to a fanatic's",
+   "subtext": "Fuyuki's interest in the record changes his expression."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "He decides to wrap up."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "subtext": "He deflects: if Eddie recovers you'll hear him live."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "idiom_or_pun": "「にわかファン」 = latecomer fan",
+   "subtext": "Self-description."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ジャズの道を開拓していってよ」 = carve out your own path into jazz",
+   "subtext": "He considers Jinguji knows enough; polite brush-off."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "Still needs study; the second line explains that learning alone helps."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "He has heard enough of Jinguji's questions 'almost every day'."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「とんでもない」 = not at all"
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Jinguji",
+   "subtext": "A keychain given as thanks."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "subtext": "Today he asks the questions."
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ビバップの創始者の一人」 = one of the founders of bebop",
+   "subtext": "Answer: Thelonious Monk (pianist)."
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "A thought: 'Who...?' before the choices."
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「違う・・・残念」 = 'Nope, too bad'"
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「さすが！！　大当たり！」 = 'Impressive! Bingo!'"
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "Relief: 'Good... I got it right...'"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「賞品」 = prize"
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "『ＫＩＮＤ　ＯＦ　ＢＬＵＥ』 = Kind of Blue",
+   "subtext": "Answer: Miles Davis."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「もちのろん」 = playful slang for 'of course'",
+   "subtext": "Jinguji does not get it (0315-0316): he works it out as 'of course'. Need a playful English equivalent that Jinguji can puzzle over."
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "idiom_or_pun": "「もち・・・の・・・ろん？」 = puzzled repeat of the slang",
+   "subtext": "Same joke as 0314."
+  },
+  {
+   "line_id": "0342",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "idiom_or_pun": "「ジャズの発祥の地」 = the birthplace of jazz",
+   "subtext": "Answer: New Orleans."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

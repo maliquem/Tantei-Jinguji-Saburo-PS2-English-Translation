@@ -1,0 +1,82 @@
+{
+ "summary": "Shinjuku Station, South Exit, a day of the search. Opening lines on the crowd and on continuing the hunt for the runaway; he reflects on how the area changed since Times Square opened; no sign of Hazuki. Remarks on the station and the giant screen.",
+ "tone_profile": "Dry, reflective noir.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, determined",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0045",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0053",
+   "mood": "reflective",
+   "pacing_hint": "the crowd, the city's change"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0063",
+   "mood": "observant",
+   "pacing_hint": "station and screen"
+  }
+ ],
+ "invariants": [
+  "Searching for the runaway Hazuki continues; he hopes to meet the director's expectations today (0004-0010).",
+  "The South Exit has been a shopping spot since Times Square opened (0048-0049)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "家出人 = runaway",
+   "subtext": "Hazuki."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "網を張る = cast a net",
+   "subtext": "More nets means more chances of a catch."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "History blends into daily life in the crowd; general truth, present allowed."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No matter how the city changes, he will keep living as he does; reflective, not grand."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject is Hazuki: the ready English 'No sign of it' should say 'her'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

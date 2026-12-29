@@ -1,0 +1,128 @@
+{
+ "summary": "Jinguji stands outside the Iwabe-gumi building (IK Building, Kabukicho) planning how to get Youko out; checks items, looks at the building and the one next door, and decides to jump in from the neighbor's roof. Case 1 variant: Harumi Pier, same resolve.",
+ "tone_profile": "Tense, terse first-person noir; short broken sentences; fear for Youko held down by cold calculation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "dread, self-control",
+   "pacing_hint": "short, many ellipses"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0035",
+   "mood": "item flavor, wary",
+   "pacing_hint": "one line per item"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0053",
+   "mood": "planning, grim",
+   "pacing_hint": "reasoning in steps, trailing off"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0064",
+   "mood": "decision",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0084",
+   "mood": "observation",
+   "pacing_hint": "scene-setting, one object per box"
+  }
+ ],
+ "invariants": [
+  "Iwabe-gumi building = six floors, about 30 years old, an old multi-tenant building bought whole; first floor is a parking lot.",
+  "Lights are on only on floors 2, 3 and 5; Jinguji assumes armed men wait on 2 and may guard the entrance; he guesses 5 and 6 are the blind spot.",
+  "Iwabe-gumi know he is coming. He plans to find Youko first, then escape using the evidence as leverage (bluffing if needed).",
+  "The only plan chosen: jump from the roof of the building next door to come in from above.",
+  "Jinguji cannot smoke here (no traces left); nothing he does must leave traces.",
+  "The next building has lights only on the 3rd floor and an easy, open entrance with many tenants."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji, thinking",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここに洋子が: Youko is held inside this building; keep it as his belief, not a certainty."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Case 1 is the Harumi Pier version: he believes Youko is there. Same fear, different place."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji, to Youko (absent)",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お前だけは: she is the one person he cannot lose; affection he never says aloud."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Iwabe-gumi men (the ones who would hurt Youko)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He rejects the idea of offering a trade up front: they would keep hurting her until he handed over the proof."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの男 = Li, the killer. Do not name him; keep 'that man'."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その時はその時: we'll deal with it when it comes",
+   "subtext": "Resigned to risk; he will cross that bridge later."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "後はどうなろうと構わん: he does not care what happens to himself afterward."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "組事務所 here is the whole building, not an office room."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "意表をつくとすれば: if he wants to catch them off guard."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

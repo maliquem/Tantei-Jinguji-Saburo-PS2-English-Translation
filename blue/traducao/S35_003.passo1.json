@@ -1,0 +1,138 @@
+{
+ "summary": "Deduction board, Eddie's record. Jinguji recaps what he learned: the record's subtitle word, who Taka (Eddie's partner) was, and what 'Blue' means in the song title. Right answers: subtitle word ないしは ('or'); Asahina's late brother; Eddie's granddaughter's name (Aiko). Wrong answers get a short 'think again' reply.",
+ "tone_profile": "Jinguji's dry inner monologue, short sentences, hesitant on wrong answers ('Hm, that's not it'), firm on the right ones ('Right. ...'). Past tense not needed in menu-like replies; present for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "Calm, taking stock",
+   "pacing_hint": "Fixed opener shared by the whole S35 deduction series"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0020",
+   "mood": "Puzzled, then settled",
+   "pacing_hint": "Question, four 'or'-words as choices, wrong replies end with the fixed 'think it over again' line"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0045",
+   "mood": "Reasoning",
+   "pacing_hint": "Who played with Eddie: three wrong names rejected one by one, then the brother"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0065",
+   "mood": "Quietly certain",
+   "pacing_hint": "Meaning of Blue; ends on Aiko"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0067",
+   "mood": "Technical",
+   "pacing_hint": "Dummy board text"
+  }
+ ],
+ "invariants": [
+  "The record Toba had (Toba organized The Pale Horse and is tied to Gamou's murder) is 'Blue Over the Blue'; Jinguji half-remembers it had a subtitle.",
+  "Correct subtitle word = ないしは ('or'); the other three choices (もしくは, 正しくは, あるいは) are wrong and must stay distinguishable from it and from each other.",
+  "The record lists 'featuring Taka': Taka is a given name, not Ren Asahina (Ren denied the record himself). Not Tsutsumi (a radio director who never played with pros), not Sawaguchi (too young).",
+  "Correct partner = Asahina's elder brother, who picked the fight with Eddie on stage; he is dead, so no more details can be had.",
+  "Correct meaning of Blue = the name of Eddie's granddaughter (Aiko); rejected: the blue of the sky, feeling down, 'the blue that outshines the indigo'.",
+  "Wrong 'feeling down' answer is rejected because that usage supposedly did not exist back then (see cjk_notes 0055).",
+  "Do not reveal anything beyond what Jinguji knows: Aiko's family secrets stay vague."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『蒼ざめた馬』 = The Pale Horse (travado). 'Toba's record' is the one Toba gave him.",
+   "subtext": "Toba organized The Pale Horse and is tied to Gamou's murder: only recap what is said, no new claim."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (choice menu)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Four near-synonyms of 'or': ないしは / もしくは / 正しくは / あるいは. Correct = ないしは (0017). 正しくは is more 'correctly / strictly speaking'.",
+   "subtext": "Pass 2 must pick four short English lead-ins that read as subtitle openers ('Or...') yet stay distinct; the correct one must fit 0018 ('or something else') and 0019 (it matches what the record sounded like). Wrong-answer replies 0008, 0011, 0014 quote the chosen word."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Branch label on the sheet says ないしは, but the text is the reply to もしくは (2nd choice).",
+   "subtext": "Reply is about もしくは, not ないしは."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そう = 'Right.' (confirms the correct choice).",
+   "subtext": "Same 'Right. ...' opener on every correct-answer box in this group."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ren Asahina could plausibly have played with Eddie; the reason against is his own denial (0028) and the name Taka vs Ren (0030)."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "エディに喧嘩を売った = 'picked a fight with Eddie' (on stage, a live show).",
+   "subtext": "Someone (Asahina) said only his brother could go that far; the brother is dead."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji (choice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "藍より青し (Xunzi): blue comes from indigo yet is bluer than it; the pupil outdoes the master. Term travado: 'the blue that outshines the indigo'.",
+   "subtext": "Choice limit ~32 chars: shorten without losing the saying. 0058-0059 explain it, so the English proverb form must match."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブルーになる = 'feeling blue'. The Japanese says young people use it, and that phrase did not exist back then.",
+   "subtext": "In English 'feeling blue' is old, so the claim fails. Pass 2 must adapt (e.g. he doubts a song title would carry that sense, or it is a modern youth usage in Japanese); decision for Opus/her."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "青、蒼、藍: three kanji for blue/azure/indigo; the 藍 in 藍子 is indigo.",
+   "subtext": "Per her decision: say in a few words that the 藍 of Aiko's name means indigo, then conclude it must be Aiko."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = dummy text.",
+   "subtext": "Translate 'Dummy'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

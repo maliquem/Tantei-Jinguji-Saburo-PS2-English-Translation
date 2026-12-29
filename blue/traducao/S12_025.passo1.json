@@ -1,0 +1,59 @@
+{
+ "summary": "Entrance of Central Park (Nishi-Shinjuku): first dry weather in a while but threatening clouds. Free-roam thoughts, no-cigarette-machine boxes, map choices (West Exit, Asou's house, Japanese-language school, cancel), save menu; observation boxes for surroundings, the plaza (homeless people returning), the sky, and the high-rises.",
+ "tone_profile": "Soft, damp-weather city noir; the park's relief and the sullen sky; calm, a bit melancholic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "calm, cloudy",
+   "pacing_hint": "entering the park, no cigarettes"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0191",
+   "mood": "neutral",
+   "pacing_hint": "map choices, save"
+  },
+  {
+   "start_line_id": "0192",
+   "end_line_id": "0209",
+   "mood": "mild melancholy",
+   "pacing_hint": "surroundings, plaza, sky, buildings"
+  }
+ ],
+ "invariants": [
+  "The park is Shinjuku Central Park; first time the rain has stopped in a while (久しぶりに雨が上がった).",
+  "Map choice 'Asou's House' = 麻生恵美子宅; 'Japanese-language school' is the one Chau attends.",
+  "Homeless people in the plaza sheltered underground during the rain and will vanish again if it rains."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji (map label)",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "麻生恵美子宅 = Asou's House (fixed map label)."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "周の通っている日本語学校 = the Japanese-language school Chau attends."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "梅雨が明けなくては = the rainy season must end first",
+   "subtext": "People only truly return when the rainy season is over."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,80 @@
+{
+ "summary": "Jinguji, in an unexplained outfit, congratulates the player on finding the password and invites them to try a past case he solved. The case starts with a phone call that wakes him with a hangover; Youko is not in the office; a panicked caller demands he come to a junior high school at once.",
+ "tone_profile": "Jinguji talking straight to the player, wry and a little theatrical; then past-tense case flashback in his dry hungover voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "playful host",
+   "pacing_hint": "direct address, short sentences, a joke about his outfit"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0021",
+   "mood": "hungover, irritated",
+   "pacing_hint": "phone rings, grumbling, a clipped call"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0024",
+   "mood": "dummy",
+   "pacing_hint": "dummy"
+  }
+ ],
+ "invariants": [
+  "Jinguji speaks to the player ('you') in 0000-0007; the case is one 'I solved in the past' (bonus case).",
+  "The outfit has no meaning: 'No special reason. Don't worry about it.' Do not say what it is.",
+  "The case begins with a single phone call very early in the morning; Jinguji has a hangover (二日酔い); Youko is not there.",
+  "The caller is nameless (？？？) and demands he come to ○○ junior high school; the school name is hidden (placeholder).",
+  "0015 is narration with no speaker quotes (starts with ！？ after the label).",
+  "0008 and 0019 are sound effects (ring, hang-up click); no speaker."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "casual host",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'探偵としての基本' = detective basics (the player passed the password test)."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "この格好 = this getup/outfit",
+   "subtext": "A gag on his strange look; no explanation."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "mutter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko isn't there to pick up, so he has to answer; '仕方がない' needs natural English, not 'It can't be helped.'"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'二日酔いに響く' = it hurts my hangover."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'とりあえず' here means: it sounds like a job, so I'll go see; avoid 'For now'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

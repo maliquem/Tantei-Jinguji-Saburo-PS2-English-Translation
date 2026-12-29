@@ -1,0 +1,74 @@
+{
+ "summary": "Entrance-area search: Door (reused), Calendar, Coat Hanger, Light Switch for the first floor.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "dry",
+   "pacing_hint": "reused entrance door box and 'Move' joke"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0009",
+   "mood": "plain, appreciative",
+   "pacing_hint": "calendar; this month's page is flipped"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0013",
+   "mood": "plain",
+   "pacing_hint": "coat hanger, handy in this season (winter)"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0017",
+   "mood": "plain",
+   "pacing_hint": "switch for first-floor lights"
+  }
+ ],
+ "invariants": [
+  "The calendar was bought by Youko; this month's page is turned (0007).",
+  "The coat hanger matches the one in the study (0011); handy for jackets this time of year, i.e. winter (0012).",
+  "The switch controls the first-floor lights (0015, 0017); the office has a first floor and a second floor."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『移動』 = Move button (see S22_029).",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'今の季節' = this time of year, i.e. cold season; fits late January.",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "めくられている = the current month's page is already turned over.",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild joke: boring switch is what a switch should be."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

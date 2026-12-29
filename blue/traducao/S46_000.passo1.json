@@ -1,0 +1,127 @@
+{
+ "summary": "Bar Kasumi: Kasumi (polite) explains and plays Indian Poker with Jinguji: coins, bets, call/raise/drop, streak bonus, rules and terms. S46_001 is the same with Manami (casual).",
+ "tone_profile": "Kasumi: gentle, polite hostess (です/ます, わ), unhurried; Manami: casual, sing-song, teasing, with slips into です/ます in the rules.",
+ "invariants": [
+  "Indian Poker: each player holds one card to their own forehead so only the opponent sees it; the higher number wins, order A > K > Q ... with 2 the weakest.",
+  "A tie goes to the dealer (親), i.e. the host (Kasumi or Manami).",
+  "Wagered coins from both sides all go to the winner; dropping (ドロップ) loses the coins already bet; the dealer starts by giving the player 10 coins.",
+  "Call = bet the same number of coins as the opponent; raise = bet more; drop = fold (give up the hand). 0017 'raise by {v} coins': keep {v} once.",
+  "Winning streak: payout is multiplied by the streak count (2 wins = 2x, 3 wins = 3x); a loss, a drop or leaving mid-game resets it to 0; it is capped at 5 wins and stays fixed.",
+  "When the bar runs out of coins, the game ends and the player must trade coins for a bottle (ボトル) and come back.",
+  "Kasumi calls him 'Mr. Jinguji'; Manami says 'Jinguji' (no Mr.); he calls them Kasumi and Manami.",
+  "Cases 7 to 9 react to the size of his bet: big, bold, small. Several boxes lack a closing 」 in the original: the speech continues in the next box."
+ ],
+ "model_used": "claude-sonnet",
+ "beats": [
+  {
+   "start_line_id": "S46_000/0000",
+   "end_line_id": "S46_000/0009",
+   "mood": "friendly start",
+   "pacing_hint": "setup"
+  },
+  {
+   "start_line_id": "S46_000/0010",
+   "end_line_id": "S46_000/0028",
+   "mood": "playful tension",
+   "pacing_hint": "bets, results, end"
+  },
+  {
+   "start_line_id": "S46_000/0029",
+   "end_line_id": "S46_000/0056",
+   "mood": "didactic",
+   "pacing_hint": "rules and terms"
+  }
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "flustered, stammering (あ、あら・・・ な、何枚)",
+   "idiom_or_pun": null,
+   "subtext": "she is rattled by his play"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reacts to a big bet: 勝負に出られましたね = you are going for it"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "polite female ending ですのね",
+   "register_shift": null,
+   "idiom_or_pun": "強気 = bullish, confident bet",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reacts to a small bet: 'is that all?'"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she raises; the number of coins goes in {v}"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she drops (folds) reluctantly"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "降りる = fold",
+   "subtext": "surprised that Jinguji folds"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "the rule 'streak doubles' is explained as multiplied by the streak count (倍), not literally doubled",
+   "idiom_or_pun": null,
+   "subtext": "see 0035 example"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "“ポーカー” in quotes = the word poker, i.e. bluffing",
+   "subtext": "expressions may not show true feelings; it is poker after all"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same rule as 0036 with the subject moved; 0036 also says leaving mid-game resets"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "summary": "Profile spoken by Jinguji for each suspect. Kuroda: Akai's girlfriend until a week ago, soccer-club manager, in Tochigi at a ski resort on the day, photographed at the tree by a passerby. Shirakawa: Akai's girlfriend until a week ago (met at a group date), on a date with a guy she met in Shibuya, photo taken by him; only his name, Suzuki.",
+ "tone_profile": "Plain briefing voice, clear and neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "neutral, informative",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0016",
+   "mood": "neutral, informative",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0019",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Both women were Akai's girlfriends until a week ago and did not know he was two-timing until then.",
+  "Kuroda: soccer-club manager, ski trip in Tochigi on the day, photo in front of the tree at the time of the crime, taken by a passerby, no lead on that person.",
+  "Shirakawa: met Akai at a group date, date in Shibuya with a man who picked her up, photo with the street scene and tree taken by that man, only lead is the name Suzuki.",
+  "Dummy lines 0017-0019."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuroda",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "マネージャー = team manager",
+   "subtext": "Her link to Akai probably came through the club."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kuroda",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "二股を掛ける = two-time",
+   "subtext": "Hearsay: 'seems she didn't know until a week ago'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

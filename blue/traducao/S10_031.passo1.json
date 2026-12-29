@@ -1,0 +1,59 @@
+{
+ "summary": "Yasukuni Street (Shinjuku, near a cinema). Arrival lines (day traffic vs evening jam), cigarette-buying lines (ready), repeated self-talk copied from S10_029, look-around descriptions (Surroundings, Street, Cinema), movement choices (Somewhere Else, In Front of Alta, Cancel) and the save prompt.",
+ "tone_profile": "Jinguji's dry, observational narration; the movie-theater lines are gently nostalgic and slightly grumpy about modern habits.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0054",
+   "mood": "neutral",
+   "pacing_hint": "arrival, cigarettes, shared self-talk"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0117",
+   "mood": "neutral",
+   "pacing_hint": "smoking and menu lines, mostly ready"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0141",
+   "mood": "light, wry",
+   "pacing_hint": "short cinema and street descriptions"
+  }
+ ],
+ "invariants": [
+  "Place names match the map labels: Yasukuni Street, In Front of Alta.",
+  "The boxes 0002 and 0000-0001 depend on the time of day: early in the day the street still flows; Yasukuni is one of Shinjuku's most jammed roads from evening to late night.",
+  "Self-talk lines (0015-0053) mean the same as S10_029/0044-0082."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This hour is the better part' = it only gets worse from evening on, among the worst jams in Shinjuku."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I decided to go in front of Alta' = movement line after the choice; target label is In Front of Alta."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Popcorn is a must at the movies; 'this theater has it but many do not anymore, a lamentable state of affairs'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

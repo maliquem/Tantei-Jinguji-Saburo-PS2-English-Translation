@@ -1,0 +1,52 @@
+{
+ "summary": "Second-floor elevator hall. Stock lines; choices to go to the hallway, nurses' station, lounge or downstairs; remarks on the elevator, an old movie set in an elevator, wheelchair controls, and the button.",
+ "tone_profile": "Dry, quiet, a little idle.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "neutral, wry",
+   "pacing_hint": "menus and stock lines"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0048",
+   "mood": "idle, observant",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "He will not smoke in the hospital (0001).",
+  "The elevator serves floors 1 to 5 (0038)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: the name on the card never changes; it would be a shock if it did."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A movie set in an elevator, seen years ago at a revival screening; do not name a film."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Notes wheelchair controls on the elevator panel."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

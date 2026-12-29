@@ -1,0 +1,66 @@
+{
+ "summary": "Evening, South Exit Vision (the big monitor square by Shinjuku Station South Exit). Same free-roam pattern: rain and lights, smoking variants with the same Gamou/Imaizumi reminders (copies of S02_017), map menu, targets (surroundings, monitor, station, buildings).",
+ "tone_profile": "Quiet, observant rainy-night narration; neon, umbrellas, a city that keeps playing its screen for nobody.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "atmospheric",
+   "pacing_hint": "wet street lit by the monitor"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0087",
+   "mood": "dry",
+   "pacing_hint": "cigarette variants and job reminders (copies)"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0152",
+   "mood": "calm",
+   "pacing_hint": "ambient smoking, menu: go to Shinjuku Station South Exit, save"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0182",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, monitor, station, buildings"
+  }
+ ],
+ "invariants": [
+  "Place name 南口ビジョン前 = In Front of South Exit Vision (map label); the screen is the big monitor.",
+  "Rain, umbrellas, evening/night; rain makes looking for people harder but suits those who hide (0157-0158).",
+  "Many boxes are copies of S02_017: keep identical English.",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only a few rare professions (his own among them) can feel real silence here: ironic, he is alone in a crowd."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He remembers the first image on this monitor and the crowd stopping to look; nostalgic tone."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The monitor repeats its fixed program whether anyone watches or not: a quiet image of indifference."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,149 @@
+{
+ "summary": "Free-roam hospital lobby (Seihokudai General Hospital) and the hub of reflection lines for the whole Eddie/Lifeboat/Kuki stretch. Jinguji meets the SO-WHAT trio: Eddie woke once, asked to cancel the song search and refused to see Aiko, then fell back into a coma. The band keeps the job. Huge set of short thought boxes (smoking ban, what to do next, Kuki's arrest, Kuma absent, Pale Horse) plus menu text.",
+ "tone_profile": "Dry, tired first-person noir; short thoughts that trail off. The band is subdued and stubborn, Jinguji quietly moved.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0054",
+   "mood": "restless",
+   "pacing_hint": "short thought boxes after each outing; each branch stands alone"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0100",
+   "mood": "wary, weary",
+   "pacing_hint": "reflections on Kuki's arrest, Kuma, the Lifeboat list, ending the day"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0189",
+   "mood": "hushed",
+   "pacing_hint": "descriptions of the waiting room, people sit and wait"
+  },
+  {
+   "start_line_id": "0190",
+   "end_line_id": "0245",
+   "mood": "heavy, stubborn",
+   "pacing_hint": "short spoken lines; pauses; the band refuses to cancel"
+  }
+ ],
+ "invariants": [
+  "Eddie woke once and fell back into the coma. In the talk branches he asked the band to cancel the song search and refused to meet Aiko; the band does NOT cancel. The client is SO-WHAT, not Eddie (0195).",
+  "Jinguji is asked to tell Aiko (granddaughter) that Eddie woke up once; he agrees.",
+  "The attack by the Lifeboat five happened 一昨日 (the day before yesterday) in these boxes.",
+  "Kuki is under arrest for the murder of Genda; Hasegawa (court-appointed lawyer) lets Jinguji in. Kuki's extortion list holds Lifeboat names.",
+  "Jinguji cannot smoke in the hospital. 相棒 in 0100 is the stray cat waiting at the office.",
+  "Aiko is Eddie's granddaughter in Jinguji's mind (0040) but nothing says she admits it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0190",
+   "resolved_subject": "Eddie woke earlier and has gone under again; Jinguji arrived too late",
+   "addressee": "Jinguji",
+   "register_level": "polite-casual, old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "遅かったよ means 'you're too late' (Eddie is unconscious again), not 'you were slow'. Shiohama says 探偵さん = Detective."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "SO-WHAT",
+   "addressee": "Jinguji",
+   "register_level": "plain, firm",
+   "register_shift": null,
+   "idiom_or_pun": "キャンセルせん = cancel the commission",
+   "subtext": "They refuse to call off the song search even though Eddie asked them to."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ジャズって奴",
+   "subtext": "He sees the band's loyalty as 'jazz': wordless understanding. 0200 calls himself a latecomer fan."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "藍子ちゃん = Aiko (affectionate, no suffix in English)",
+   "subtext": "Asking him to tell Aiko that Eddie woke once."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Kirino and the band",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "話したよ = we told Eddie (when he woke) that we hired you; 0219-0224: Eddie asked to cancel, scolded them and said Aiko would not want to see them."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits Eddie has a point about Aiko but does not agree to give up; the trailing しかし is doubt."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "plain, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "不様 = pathetic sight. 0065: the world might be better off with him locked up (irony, not a wish)."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "the press",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "格好のネタ",
+   "subtext": "ネタ = ready-made story/fodder for the media, not a joke."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Yodobashi Station",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The second time' = second police scandal there; 0077 says the same happened a few years ago."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "unnamed woman (most likely Miyoshi, forensics)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 is never named. With Kuma out, the only informed woman at the station in this stretch is Miyoshi; keep 'her' or 'someone' neutral, not a name."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "unnamed person whose usual bluster is gone (likely Gouzou)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "豪快さ",
+   "subtext": "Not named; keep it as 'usual swagger/bluster is gone'."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "相棒",
+   "subtext": "相棒 = the stray cat (buddy), waiting with beer and a bed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

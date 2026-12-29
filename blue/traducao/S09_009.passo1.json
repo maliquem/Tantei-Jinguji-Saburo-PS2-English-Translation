@@ -1,0 +1,83 @@
+{
+ "summary": "Bar Kasumi, a free-roam social scene. Kasumi (polite, gentle) and Manami (casual, teasing) greet him. A quiz: Kasumi is trying to recall a Russian writer who said 'knowledge is a means, not an end'; the correct answer is Tolstoy (Marx, Nietzsche and Dostoevsky are wrong; Kasumi's reply to wrong guesses is a polite 'doesn't ring a bell'). Manami asks who Tolstoy is, Jinguji tells her to look it up, she calls him mean. Drink orders, jukebox, darts and Indian poker sections are mostly already translated. Narration describes the sisters.",
+ "tone_profile": "Warm, bantering, slightly nostalgic. Kasumi gracious and unhurried (soft 'ですわ' register); Manami bright and sing-song; Jinguji relaxed, a little teasing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0377",
+   "mood": "convivial, relaxed",
+   "pacing_hint": "greetings, drinks, games; mostly prepared"
+  },
+  {
+   "start_line_id": "0378",
+   "end_line_id": "0538",
+   "mood": "intimate, appreciative",
+   "pacing_hint": "target descriptions of bar, shelf, Kasumi"
+  },
+  {
+   "start_line_id": "0539",
+   "end_line_id": "0568",
+   "mood": "light puzzle",
+   "pacing_hint": "short exchange, choice, quick resolution"
+  },
+  {
+   "start_line_id": "0569",
+   "end_line_id": "0732",
+   "mood": "cozy",
+   "pacing_hint": "orders, Manami, jukebox, closing time"
+  }
+ ],
+ "invariants": [
+  "Quiz: the quote is 'knowledge is a means, not an end'; the Russian writer is Tolstoy. Choices: Marx, Nietzsche, Dostoevsky, Tolstoy. Only Tolstoy is right.",
+  "Wrong guess: Kasumi says it does not ring a bell and Jinguji thinks he was wrong; if no choice is made she is left thinking and he could not help.",
+  "Kasumi is the older sister and the bar's real owner; Manami is the younger sister and works there as a hostess."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0538",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "長女 = eldest daughter",
+   "subtext": "Her calm is partly temperament, partly duty as the eldest; do not state the parents' death."
+  },
+  {
+   "line_id": "0551",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, genteel",
+   "register_shift": null,
+   "idiom_or_pun": "「ピンと来ない」 = doesn't ring a bell; ですわ ending = soft, refined",
+   "subtext": "Same line for all three wrong answers; gentle, no scolding."
+  },
+  {
+   "line_id": "0545",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A Russian writer' is the only hint; keep the name hidden until the choices."
+  },
+  {
+   "line_id": "0621",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "blunt, casual",
+   "register_shift": "teasing",
+   "idiom_or_pun": null,
+   "subtext": "He says he never expected an answer from her; Manami scolds him (0622) and he apologizes (0623)."
+  },
+  {
+   "line_id": "0625",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Look it up yourself'; Manami: 'Mean!' (いじわる)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

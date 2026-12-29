@@ -1,0 +1,122 @@
+{
+ "summary": "Inside Yodobashi Police Station, at the reception hall. Jinguji hurries in, impatient. Tired, noisy mood because of the press; the arrest of a serving career officer (Kuki) while Gamou's killer is free. Menu to leave or go to Forensics (Miyoshi). Descriptions of the counter, notices (a security-camera still, wanted-type posters) and the mascot poster.",
+ "tone_profile": "Tense and subdued; dry, slightly ironic; sympathy for the officers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "impatient",
+   "pacing_hint": "arrival; he returns to the desk with an effort not to rush"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0114",
+   "mood": "flat, wry",
+   "pacing_hint": "pack variants (no machine nearby, not a place to smoke calmly), ready boxes, menu"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0139",
+   "mood": "weary, observational",
+   "pacing_hint": "press fatigue, counter, notices, poster"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). A serving Superintendent (Kuki) has been arrested for murder (Genda), while Gamou's killer is still free.",
+  "Jinguji goes to Forensics to see Miyoshi 'for new information on Genda's murder' (S13_029/0000).",
+  "Menu labels: 外へ出る (go out) and 鑑識課 (Forensics)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "noisy reception hall"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「焦る気持ちを抑えつつ」 = suppressing his impatience",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the memo is from Tsutsumi; the address is near the Defense Agency in Ichigaya"
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「足早に立ち去った」 = left quickly",
+   "subtext": null
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Miyoshi's Forensics'; Miyoshi is a forensics officer"
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "police",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the arrest of a serving career officer while Gamou's killer is still free"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「かわいそうな気」 = feels sorry",
+   "subtext": "sympathy for the officers; irony that it is for Kuki's sake"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma's efforts' not denied: Kuma works to reduce crime"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the notice shows a surveillance-camera image"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「人相書き」 = a sketched likeness/composite of a suspect's face",
+   "subtext": "irony in a high-tech age"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

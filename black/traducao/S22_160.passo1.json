@@ -1,0 +1,29 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. He realizes the area is a closet; floor cushions with matching indigo covers, kept for guests; a big cardboard box of random junk.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "dry, watchful",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "It is a closet (押入れ) in the Japanese room.",
+  "The cushions have matching indigo covers and are brought out only when people visit the Japanese room.",
+  "The cardboard box holds a desk lamp, an extension cord, a noren curtain: junk."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "座布団 = floor cushion",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

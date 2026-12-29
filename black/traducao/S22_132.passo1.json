@@ -1,0 +1,35 @@
+{
+ "summary": "Inside Abe's bag: a wallet, driver's license (Susumu Abe, birthday April 10), a glasses case and a key which he borrows (it will turn out to be the safe key).",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "careful, then curious",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0058",
+   "mood": "stock",
+   "pacing_hint": "repeat"
+  }
+ ],
+ "invariants": [
+  "License: Abe Susumu, birthday 4/10 (0001); the bag is Abe's (0002).",
+  "A key is in the bag; he takes it with him (0005-0007); the later text calls it the safe key (0008).",
+  "Otherwise only a wallet and glasses case (0003, 0007-0008)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "借りておく = borrow it",
+   "subtext": "he is taking it without permission; wry euphemism"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

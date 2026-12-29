@@ -1,0 +1,70 @@
+{
+ "summary": "File of Inspector Sanzou Kumano: 56, born Nov 25, blood type O; 30 years at Yodobashi; stubborn, responsible, kind craftsman-cop; cheerful joker whose jokes often fall flat; met Jinguji 7 years ago and drops by his office; wants no crime in Shinjuku; never drinks on his beat; worries about his daughter's marriage and annoys subordinates with matchmaking.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Affectionate; jokes about Kumano's own failed jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "header",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0008",
+   "mood": "warm, comic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0012",
+   "mood": "comic",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Name: Sanzou Kumano. Occupation: Inspector, Yodobashi Police Station, Shinjuku, Metropolitan Police Department.",
+  "Age 56; Nov 25; type O. Thirty years at Yodobashi.",
+  "Met Jinguji 7 years ago through a case (0005); fond of him ever since (0006).",
+  "Wife and one daughter (0009); he brings marriage-interview offers with subordinates and is disliked for it.",
+  "0004: the jokes flop and he does not care; punchline 'He is stubborn.' Keep the deadpan short ending."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "職人気質 = craftsman's temperament",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不発に終わる = fizzle; 頑固なのである = punchline",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "管轄では = on his own beat",
+   "subtext": "he does drink elsewhere: do not say he never drinks at all"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見合い話 = omiai (arranged meeting)",
+   "subtext": "the subordinates dislike it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

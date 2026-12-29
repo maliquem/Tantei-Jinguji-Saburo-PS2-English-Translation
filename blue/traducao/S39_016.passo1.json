@@ -1,0 +1,70 @@
+{
+ "summary": "Files of two hitmen: Junji Onitsuka (est. 43, May 22, A; hitman and cleaner) and Kenzou Watarai (est. 32, Jun 6, B; hitman): Onitsuka a fastidious clean-freak pro who tidies the murder scene and has never been arrested; Watarai a good-looking young associate of a Tokyo gang, in debt to loan sharks, soft-hearted, who chants 'I'll kill him' before jobs.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Deadpan dark humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "deadpan, wry",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0015",
+   "mood": "wry",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0018",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Onitsuka: 'hitman and cleaner'. Watarai: hitman. Ages are 'estimated' (推定): est. 43 and est. 32.",
+  "Onitsuka: May 22; A. Watarai: Jun 6; B.",
+  "Onitsuka: always completes a commissioned kill; once tried the yakuza path but it did not suit him; fastidious and germ-averse; cleans murder scenes until they shine like a cleaning firm; never arrested or detained and proud of it (0006); gargles and washes hands three times a day, never catches colds; no fixed address but cleans every place he stays.",
+  "Watarai: associate (準構成員) of an unnamed Tokyo organization; owes money to loan sharks; did his first killing for that; now kills for money; soft when he learns the target's circumstances, so before work he chants 「アイツ、ブッコロス！！」 (a raw 'I'm gonna kill him!') (0013-0014); good looks, popular with women, flashy life; arrest is a matter of time (0015).",
+  "These files give no link to any case in the game: tie them to no plot."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "掃除屋 = cleaner (underworld term for a scene or body cleaner)",
+   "subtext": "plays on literal cleaning and the mob meaning"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Onitsuka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "性に合わなかった = did not suit him",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Watarai",
+   "addressee": null,
+   "register_level": "rough, shouted",
+   "register_shift": null,
+   "idiom_or_pun": "ブッコロス = ぶっ殺す (slang: I'll kill him)",
+   "subtext": "repeated twice as a quoted chant"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the ellipsis hints at a comic fate"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

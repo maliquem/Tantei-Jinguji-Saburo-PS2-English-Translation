@@ -1,0 +1,126 @@
+{
+ "summary": "Imaizumi's private room in the Meiji-gumi office. Imaizumi (senior underboss, 34, uses アタシ) comments on Jinguji's items: card, memo, new shop, a sensitive item he warns him off, Gouzou's phone, netsuke (Gouzou collects them), lighters, whiskies. Targets: room, desk (sticky note JPMF), ornament, Imaizumi. Menu: cell phone, notebook, go outside.",
+ "tone_profile": "Formal, courteous yakuza courtesy; low-key menace and loyalty; Jinguji respectful, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0046",
+   "mood": "formal, composed",
+   "pacing_hint": "short courtesies"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0164",
+   "mood": "item banter, a few tense moments (0067-0077, 0087-0091)",
+   "pacing_hint": "0071-0077 serious, no jokes"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0214",
+   "mood": "observational; faint unease about Imaizumi",
+   "pacing_hint": "0208-0209 is a suppressed hunch"
+  }
+ ],
+ "invariants": [
+  "Imaizumi (今泉直久, 34): senior underboss (筆頭若頭) of the Kanto Meiji-gumi, trusted by Gouzou, tipped as next boss; calls Jinguji 'Mr. Jinguji'; Gouzou is 'the old man' (おやっさん).",
+  "The memo of Gamou's haunts was written by Imaizumi. He believes he has covered all of Gamou's places; the new shop is unknown to him.",
+  "Imaizumi warns Jinguji twice (0067-0077, 0087-0091) not to dig deeper into 'that matter' (items unnamed). He explains yakuza custom: 'if the boss says white, even a black crow is white'; without code and customs yakuza are mere punks. Do not reveal what the matter is.",
+  "Gouzou collects netsuke and wants to go abroad to buy back ones that left Japan; Gouzou also insisted on the youthful cell phone ('Are you saying it doesn't suit me?').",
+  "JPMF = sticky note letters on the desk (0195). Copy in ASCII.",
+  "Jinguji tells Imaizumi he has gone over Gamou's usual haunts and will visit the police next.",
+  "The Scotch was a gift from Bar Kasumi; 1940 cask."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "サマになってる",
+   "subtext": "Compliment: you look the part when smoking; Jinguji brushes it off."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懐刀",
+   "subtext": "'Right-hand man' / confidant of Gouzou."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous but hard",
+   "register_shift": "softens to あんた (you) as he loses patience",
+   "idiom_or_pun": "親が白と言えば、黒い烏も白",
+   "subtext": "Idiom: whatever the boss says is true even if black is white; absolute obedience."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "仁義としきたり",
+   "subtext": "'Code of honor and customs'; yakuza ritual propriety."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "江戸派 / 玉光斎 / 升雲斎",
+   "subtext": "Netsuke school and two possible carvers; readings are not given in the text (Gyokkousai / Shounsai are best guesses)."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "ウニコール = 一角鯨の角",
+   "subtext": "Narwhal tusk, not ivory; best netsuke material. 京もの = Kyoto work."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You could switch from yakuza to antique dealer'; Imaizumi: 'don't joke'."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gag: the lighter is older than both of them but younger than Gouzou."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: it's odd to dress up for a cigarette meant to relax."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi looks sterner than usual 'and more than that…' then he waves it off as imagination. Keep the cut-off; do not say what he sensed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,67 @@
+{
+ "summary": "Visit to Bar Kasumi in the daytime. Kasumi and Manami greet him, he asks for cigarettes or a drink, look-around descriptions of Kasumi, Manami, the jukebox, the dart machine, and small talk. Daytime and a hangover mood: Kasumi gently reminds him it is still afternoon.",
+ "tone_profile": "Warm, easy, a little melancholy; Kasumi calm and polite, Manami teasing and sing-song.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "warm",
+   "pacing_hint": "greetings"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0550",
+   "mood": "relaxed",
+   "pacing_hint": "drink choices and hidden shared text"
+  },
+  {
+   "start_line_id": "0551",
+   "end_line_id": "0719",
+   "mood": "friendly",
+   "pacing_hint": "menu chat, jukebox, darts, coffee"
+  }
+ ],
+ "invariants": [
+  "Kasumi: 'Mr. Jinguji'; Manami: 'Jinguji' (decided).",
+  "Jinguji asks for 'the usual' (Camus cognac in the ready lines)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「度々、すまないな」 = 'sorry for dropping by so often/again'."
+  },
+  {
+   "line_id": "0539",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "apologizes for small talk (0541)",
+   "idiom_or_pun": null,
+   "subtext": "'It won't clear up, will it…' = rainy-season weather talk, a little down."
+  },
+  {
+   "line_id": "0550",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'With weather like this, my mood sinks'; not about the weather itself."
+  },
+  {
+   "line_id": "0597",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'When sis is down, I have to be cheerful or it would be rude to you': she cheers him up on purpose."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

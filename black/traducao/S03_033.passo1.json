@@ -1,0 +1,75 @@
+{
+ "summary": "Ninomiya admits he was terrified; Hazuki's voice breaks in and she appears, having left the intercom open so she heard everything from upstairs. She persuades him to tell the police all, promises to help; father and daughter reconcile while Jinguji watches. Menu/target lines repeat the previous scene.",
+ "tone_profile": "Emotional, warm, ends with quiet relief. Hazuki comforting and decisive; Ninomiya broken, grateful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "confession",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0024",
+   "mood": "reunion, resolve",
+   "pacing_hint": "Hazuki leads, short sentences"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0026",
+   "mood": "relief",
+   "pacing_hint": "two quiet narration boxes"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0075",
+   "mood": "observation",
+   "pacing_hint": "as before"
+  }
+ ],
+ "invariants": [
+  "Hazuki pressed the intercom (内線) button while pretending to phone and heard everything on the second floor.",
+  "She urges him to tell the police everything even at the cost of the hospital's reputation, promising to cooperate.",
+  "Jinguji sides with her (answers 'Yeah').",
+  "The running-away case is resolved; the hospital and Abe plot not yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First heard as an offstage voice (葉月の声), then appears in the next line"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Hazuki",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "電話かけるフリ = pretending to make a call; 内線のボタン = the house's internal line, left open"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Hazuki",
+   "addressee": "Ninomiya",
+   "register_level": "casual teen",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She argues the hospital can rebuild from scratch"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The runaway case is closed; the bigger case is not"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

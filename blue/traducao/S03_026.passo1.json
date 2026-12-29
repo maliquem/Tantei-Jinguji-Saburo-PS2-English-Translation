@@ -1,0 +1,190 @@
+{
+ "summary": "Inside the antique shop Garandou in Kabukicho. The elderly manager (店長, Kankichi Hanada, sunglasses, old-fashioned speech with お主, じゃ, おる) greets Jinguji. Conditional exchanges: Jinguji gives his card (the manager remembers him through the Eiji Hosokawa case), and the manager's responses to every item he tries to sell: electronics (not bought), Eddie's bootleg record (sells better at a specialist), wallet (needs to be empty), flexi disc, record, bag, watch, netsuke, lighter, keychain (not handled, give it to someone who wants it), cord and used 100-yen lighter (garbage), a woman's platinum ring (needs proof of purchase), whisky. Also a condition line where the manager praises Jinguji for collecting so many items and gives the password MISY. Targets: surroundings, antiques (many swords), the manager, the record rack, a display case (netsuke, price tag with a very long number).",
+ "tone_profile": "Warm, folksy, grandfatherly shopkeeper dialogue; Jinguji courteous and short; dry noir narration when alone.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "nostalgic",
+   "pacing_hint": "short; manager's greeting"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0078",
+   "mood": "idle",
+   "pacing_hint": "cigarette denial variants"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0105",
+   "mood": "warm, reunion",
+   "pacing_hint": "card and old-case chat, then sale rules"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0282",
+   "mood": "business-like, folksy",
+   "pacing_hint": "buy-back exchanges; repeats of identical lines for the same item group"
+  },
+  {
+   "start_line_id": "0283",
+   "end_line_id": "0299",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0300",
+   "end_line_id": "0342",
+   "mood": "curious",
+   "pacing_hint": "target descriptions; 0339-0340 comic"
+  }
+ ],
+ "invariants": [
+  "The manager is a man of age, wears sunglasses, speaks in old-fashioned register; he is the owner (Kankichi Hanada) who knew Jinguji through the Eiji Hosokawa case (細川英二の一件). Eiji still visits with his son.",
+  "Pricing rule: he buys at half the original price, at his own asking price; Jinguji can take it elsewhere.",
+  "Stolen goods (盗品) are never bought and would be reported to police; the platinum ring needs proof of purchase (no appraisal paper, shop unknown).",
+  "The record in 0098-0105 is the rare Eddie bootleg (the same item type); the manager says a specialist shop pays more. Wallet: only if empty.",
+  "The keychain is not an item the shop handles; the manager suggests giving it to someone who wants it, which may lead to something good (hint toward Chou).",
+  "Cord and used 100-yen lighter are junk; he would want to be paid to take them.",
+  "The password is MISY (0324): copy the four letters, do not explain or translate; the manager says 'work out what it means yourself'.",
+  "The manager's speech to Jinguji: friendly, uses お主 in a joking-surprised way once (0085)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "folksy, casual",
+   "register_shift": null,
+   "idiom_or_pun": "はいよ = 'sure thing'",
+   "subtext": "Speaker is an old shopkeeper; the same 店長 label is used by other managers elsewhere."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "friendly, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Um... a detective...?' He half remembers him."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "店長",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "細川英二さんの一件 = 'the Eiji Hosokawa business'",
+   "subtext": "An earlier case that links Jinguji and the manager."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "archaic, surprised",
+   "register_shift": null,
+   "idiom_or_pun": "お主 = 'you' (archaic, jokey)",
+   "subtext": "He suddenly recognizes Jinguji."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": "懇意 = on good terms",
+   "subtext": "Eiji still comes with his son."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "店長",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "幻の一枚 = a legendary, near-mythical copy",
+   "subtext": "Bootleg pressing; few made; collector's piece."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "stern",
+   "register_shift": null,
+   "idiom_or_pun": "突き出す = turn in to the police",
+   "subtext": "Firm on stolen goods."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "folksy, firm",
+   "register_shift": null,
+   "idiom_or_pun": "私の言い値 = my asking price",
+   "subtext": "He sets the price; half of what he pays elsewhere."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint, not a promise: someone who personally wants a keychain may reward you."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "gruff, humorous",
+   "register_shift": null,
+   "idiom_or_pun": "私が金を貰いたいくらいじゃわい = 'I should be the one paid'",
+   "subtext": "Trash line."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": "鑑定書 = appraisal certificate",
+   "subtext": "The ring is platinum but unverifiable; ask for proof of purchase."
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He remembers the shop in Nakano and wonders if this is a branch."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sunglasses make him look scary, but he is clearly a good man."
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "folksy, impressed",
+   "register_shift": null,
+   "idiom_or_pun": "揃える = to gather a full set",
+   "subtext": "Triggered when Jinguji has gathered his gear (持ち物); he rewards the effort with a password."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, comic",
+   "register_shift": "shock",
+   "idiom_or_pun": "一、十、百、千、万、十万、百万 = counting digits aloud",
+   "subtext": "The price tag has seven digits (millions); keep the counting-digits joke without giving a number."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

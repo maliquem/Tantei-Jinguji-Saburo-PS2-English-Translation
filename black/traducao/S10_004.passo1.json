@@ -1,0 +1,27 @@
+{
+ "summary": "Bridge line after the office: time to go down. Plus two dummy test boxes.",
+ "tone_profile": "Neutral, one line.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "flat",
+   "pacing_hint": "one line"
+  }
+ ],
+ "invariants": [
+  "Boxes 0001-0003 are the original's test text 'Dummy' (ダミー); translate 'Dummy'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "下 = down (the next scene is Bar Kasumi)",
+   "subtext": "text says only 'down'; keep it neutral, do not name the bar if unsure"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

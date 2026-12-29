@@ -1,0 +1,226 @@
+{
+ "summary": "Shinjuku West Exit rotary under threatening clouds, rain stopped. Arrival, smoking lines (noise, indifference of the city), menus, targets: station building, rotary, highway buses.",
+ "tone_profile": "Detached urban noir, cynical but gentle; a loner's quiet pride in the city's indifference.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "wary",
+   "pacing_hint": "arrival under strange clouds"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0078",
+   "mood": "idle",
+   "pacing_hint": "shared filler"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0090",
+   "mood": "detached",
+   "pacing_hint": "smoking lines: noise, comparison with working people, the city's unwritten rule"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0146",
+   "mood": "neutral",
+   "pacing_hint": "menus, map lines"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0150",
+   "mood": "dry",
+   "pacing_hint": "target Surroundings: happy din, clouds, homeless men to return"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0156",
+   "mood": "observant",
+   "pacing_hint": "target Station Building: people swallowed and spat out"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0162",
+   "mood": "dry",
+   "pacing_hint": "target Rotary: traffic never changes"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0168",
+   "mood": "calm",
+   "pacing_hint": "target Highway Buses: long trips, tour bus"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Clouds threaten, rain stopped; people returned to street level from the underpasses (0153).",
+  "Map: 0139 Shinjuku Central Park, 0141 Yodobashi Police Station; 'I headed for…' lines; no reluctance here.",
+  "0088-0090: indifference between strangers is the city's unwritten rule; stepping outside it gets you read as meddling or a pitch; he likes that and chose the city because of it.",
+  "0081: カタギ here means ordinary hard-working people (glossary: 'civilian'): check the fit in pass 2.",
+  "0163 target label 高速バス (highway buses); 0168 says 急行バス (express buses): same buses, keep wording consistent."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怪しげな雲行き",
+   "subtext": "怪しい雲行き = threatening weather and also an ominous turn of things; keep the double hint without a pun."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ジッポを弾く固い金属音",
+   "subtext": "The click of the Zippo lid, drowned out by traffic."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カタギの人間",
+   "subtext": "Ordinary, respectable working people; glossary fixes カタギ = civilian."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "奏でるオーケストラ",
+   "subtext": "People and colorful cars as an orchestra he listens to while smoking."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "よっぽどの暇人のようだ",
+   "subtext": "He looks like a layabout beside the hurried; ようだ = how he must seem."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "暇というわけでは決してない",
+   "subtext": "'I'm certainly not idle': defensive aside, dots trail."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "互いに無関心である事",
+   "subtext": "The city's unwritten rule: mutual indifference."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お節介か、あるいは何かの勧誘か",
+   "subtext": "Stepping outside the rule is read as meddling or a sales pitch."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今のところ / 住みかと定めた",
+   "subtext": "He has no wish to complain; he chose the city as his den because of that indifference. 住みか = lair."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "喧躁 / うれしそうに聞こえる",
+   "subtext": "喧躁 is a typo for 喧騒; the din sounds happy today, personification."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雨よりずっとマシ",
+   "subtext": "This weather beats rain by far."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "爽快感はないな",
+   "subtext": "The station building looks less refreshing under clouds than in sun."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地下道を利用していた人々が地上に出てきた",
+   "subtext": "The crowd only looks bigger because people left the underpasses."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "生きている街の証",
+   "subtext": "Flow of people is the proof of a living city."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雨の日はタクシーを利用する人が多くなる",
+   "subtext": "On rainy days taxis get more users: the only change."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一番効率が悪いのは車",
+   "subtext": "Cars are the least efficient way to get around town, yet many use them."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "様々な乗客の思いを乗せて・・・",
+   "subtext": "Carrying the feelings of many passengers; trailing, a little poetic."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "急行バス",
+   "subtext": "Express buses leave from here; same buses as 高速バス."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,42 @@
+{
+ "summary": "Hazuki's desk contents: Paper Bags (large ones from clothes shopping; some from brands even he knows; vinyl bags from a fancy-goods shop).",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "dry, observant",
+   "pacing_hint": "paper bags: clothes shopping"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0015",
+   "mood": "dry, observant",
+   "pacing_hint": "reprise of the same boxes"
+  }
+ ],
+ "invariants": [
+  "Large shopping bags from clothing purchases, stored away (0001); a few from women's clothing brands he recognizes, and vinyl bags from what looks like a fancy-goods shop (0002-0003)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺でも知っている = 'even I know', wry; no brand named.",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ファンシーショップ = fancy-goods shop (cute character goods).",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

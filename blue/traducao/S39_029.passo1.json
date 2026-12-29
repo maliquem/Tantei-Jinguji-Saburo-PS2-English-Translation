@@ -1,0 +1,144 @@
+{
+ "summary": "Series introduction menu, first set: pick a game to read its summary. Games 1 to 4 (the 'first era'): Shinjuku Central Park Murder Case (April 1987), Yokohama Port Serial Murders (February 1988), Dangerous Duo (December 1988), As Time Goes By (September 1990). Menu items for later eras.",
+ "tone_profile": "Back-cover blurb prose: short, teaser-like sentences, rhetorical questions, ellipses at the end. Slightly dramatic but not purple.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "inviting",
+   "pacing_hint": "Heading, intro, prompt."
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "classic mystery teaser",
+   "pacing_hint": "Title and date, then 5-6 blurb lines; ends with a slogan."
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0019",
+   "mood": "tense, cosmopolitan",
+   "pacing_hint": "Same pattern."
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0028",
+   "mood": "dread then resolve",
+   "pacing_hint": "Same pattern; last two lines are a poetic couplet about Youko's tears and Jinguji's anger."
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0039",
+   "mood": "quiet, wistful",
+   "pacing_hint": "Same pattern; reflective closing lines."
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0042",
+   "mood": "neutral",
+   "pacing_hint": "Menu entries."
+  }
+ ],
+ "invariants": [
+  "Titles (keep consistent across S39_029-031): 探偵神宮寺三郎 新宿中央公園殺人事件 (Shinjuku Central Park Murder Case), 横浜港連続殺人事件 (Yokohama Port Serial Murders), 危険な二人 (Dangerous Duo), 時の過ぎゆくままに (As Time Goes By), 未完のルポ, 夢の終わりに, 灯火が消えぬ間に, Innocent Black (kept in English). Each title box has the leading blank line and the date line with ―; keep the shape.",
+  "Dates: April 1987; February 1988; December 1988; September 1990.",
+  "Game 1: Shinjuku Central Park; Momoko, popular hostess of the bar East in Kabukicho, found strangled; despite rain there were no footprints at the scene; strange witness accounts; suspects emerge and a new disappearance; the corpse-disguise trick and the real culprit's whereabouts; first game of the series.",
+  "Game 2: Yokohama; Eva, a staff member of the consulate of the Republic of Baraka, disappears; diplomatic immunity blocks the police; private detective Saburo Jinguji is hired; Eva's colleague found drowned two days earlier; the consul's car seen in front of Eva's home; who Jinguji finally reaches is left open.",
+  "Game 3: nightmare foretells the case; Youko's old friend Kyouko's husband enters a bike race; Jinguji and Youko go to Suzuka; the husband has an accident, but under the helmet is a stranger who had replaced him; Kyouko is found murdered; Youko's tears and Jinguji's quiet anger. Do not reveal more.",
+  "Game 4: midsummer sun, Shinjuku Central Park; a stray dog stirs Jinguji's memory; a search for a stolen painting draws him into a family's complicated relationships; a lost boy with fragile transparent eyes brought by Youko; once the boy reunites with his mother and regains strength everything returns to where it was; the small boy never becomes a memory in Jinguji's heart; time quietly passes.",
+  "The closing slogan boxes (0010, 0019, 0028, 0039) stay as a series-number line plus the title; 'シリーズ第１弾' etc. = 'Series entry No. 1'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "game title box",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "Leading spaces and blank line: title is centered; date line starts with ―",
+   "subtext": "Layout: title, empty line, date. Keep the empty line (use \\n)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Momoko",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "絞殺死体 = a strangled body; バー・イースト = the bar East",
+   "subtext": "'East' is the bar's name, kept in English."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the investigation",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "翻弄される = be tossed about; 新たな失踪事件 = a new disappearance case",
+   "subtext": "Generic teaser."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "the Yokohama police",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "外交官特権の壁 = the wall of diplomatic immunity",
+   "subtext": "Why a private detective is needed."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "複雑に絡みあった糸 = tangled threads",
+   "subtext": "Culprit unnamed; keep vague."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "game 3",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "へルメット = ヘルメット (ヘ/へ mix-up, helmet)",
+   "subtext": "Typo: translate as 'helmet'."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Youko / Jinguji",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "涙が頬を伝う時、怒りが静かに燃える = when tears run down her cheek, his anger quietly burns",
+   "subtext": "Parallel structure; keep the rhythm."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening image of the sun, then the park of the first game; the last lines 0037-0038 are reflective and wistful."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "ふと見かけた一匹の犬 = a dog he happened to notice",
+   "subtext": "A dog triggers a memory; relevant to the quiz in S39_032 (the dog in game 4)."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "menu",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "「第２期」「第３期」 = 'Second Era', 'Third Era' (the series is grouped in eras)",
+   "subtext": "Menu items; reused in S39_030/031 as ⇒ links."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

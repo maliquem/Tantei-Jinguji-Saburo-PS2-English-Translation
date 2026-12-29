@@ -1,0 +1,270 @@
+{
+ "summary": "Outside Takashina's apartment (Naitou-sou, ground floor), daytime: he is drunk and Jinguji calls him out. Takashina refuses to talk, challenges Jinguji to land a punch on him (calling him a boxing amateur), and goes inside. Item reactions: business card refused; Lifeboat brochure angers him; liquor items make him sweat (alcohol dependence), 'give it to me/take it away'. Question menu: About Takashina (night before last), About Aiko (he slips), About Genda, About Kuki (money transfers). Map and target boxes: building, stairs, surroundings.",
+ "tone_profile": "Gritty, dry noir narration; Takashina: gruff, defensive, stammering and swearing; Jinguji: calm, probing, a little wry, polite 'さん' with him but informal verbs.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "tense, observant",
+   "pacing_hint": "arrival and smoking thoughts"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0115",
+   "mood": "hostile, comic-pathetic",
+   "pacing_hint": "item reactions: card, brochure, liquor"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0157",
+   "mood": "neutral",
+   "pacing_hint": "menus: notebook, phone, move, save"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0184",
+   "mood": "gloomy, atmospheric",
+   "pacing_hint": "target boxes then the first call-out"
+  },
+  {
+   "start_line_id": "0185",
+   "end_line_id": "0212",
+   "mood": "confrontational, dry",
+   "pacing_hint": "challenge, punch dare, he goes in"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0250",
+   "mood": "probing, tense",
+   "pacing_hint": "question menu with stammering denials"
+  }
+ ],
+ "invariants": [
+  "Takashina: 50, ex-pro boxer, ex-'champion' (元全日本のチャンプ), now punching-bag service; he was one of the five who attacked Jinguji; he is an alcoholic.",
+  "He said: 'If you want to hear it from me, land a punch on me.' Jinguji takes it as a chance to move his rusty muscles; he chooses to face him head-on.",
+  "Jinguji boxed in college, so Takashina's 'no boxing experience' is wrong, and Jinguji notes the ex-champ misjudges people.",
+  "Takashina lives on the first floor of Naitou-sou; the building is about 40 years old (築40年).",
+  "Jinguji knows Takashina and the others sent money to Kuki's bank account (口座) and tells him; Takashina asks how a detective knows.",
+  "Takashina says he, and 'all the others', will say nothing; he panics when Aiko's name/suspicion comes up (妙な疑い) but reveals nothing.",
+  "Question labels 'X の事' = 'About X' (About Takashina, About Aiko, About Genda, About Kuki)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji about Takashina",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "真っ昼間から、酒か = drinking in broad daylight; Jinguji admits he is no one to talk."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Takashina's parting line, quoted by Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『そんなに俺から話を聞きたきゃ』 = if you're so keen to hear it from me; the dare to land a punch on him."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "鈍った筋肉 = rusty (dulled) muscles",
+   "subtext": "He accepts the dare with a wry eagerness."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why give a card to the man who attacked you? Takashina is confused/embarrassed by the courtesy."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "blunt, informal",
+   "register_shift": null,
+   "idiom_or_pun": "建前だけか = is it only for show / only the official line",
+   "subtext": "He accuses the Lifeboat mission (rehabilitating ex-offenders) of being hollow if its clients attack people; 建前 = official line only."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "他の皆も一緒だ = the others (the other four) are the same: confirms a shared silence."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "panicked, rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The liquor item Jinguji holds out; in 0094 he offers it in exchange for talk. Alcohol withdrawal: sweating and trembling."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji (prompt)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choices Use / Don't Use, same as the cell phone menus elsewhere."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Talking to Takashina matters more than the phone."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has just met Takashina; after that attitude, Takashina won't open the door."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rents in Shinjuku soar even for dumps; about double country rents."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He shouts to reach the drunk man's ears."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recognizes Jinguji with alarm ('You!'), since they met at the attack."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "まだ何も聞いていない = I haven't asked anything yet",
+   "subtext": "Takashina's panicked 'I don't know' gives him away."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "ド素人 = total amateur",
+   "subtext": "He assumes Jinguji has no boxing experience, which is false (see 0211)."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "dry, needling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He mocks the punching-bag job: you take punches from customers, don't you? Takashina answers he wouldn't take them if sober."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ド素人 = total amateur",
+   "subtext": "Irony: Jinguji did box, so the so-called champ has a poor eye for people."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shocked by the mention of the night before last."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "知らない？自分の事なのに？ = you don't know? It's about yourself."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough, defensive",
+   "register_shift": null,
+   "idiom_or_pun": "妙な疑い = some strange suspicion",
+   "subtext": "He slips that Aiko might be suspected of something; he reveals nothing else (see 0232)."
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "同じライフボートのメンバー = Genda was a fellow Lifeboat member (client); knowing him would not be strange."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "plain, pressing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "金を振り込んでいた = you used to wire money to him (Kuki), via the bank account; Jinguji hints he knows the relationship."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "たかだか探偵 = a mere detective",
+   "subtext": "Contemptuous and alarmed."
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "plain, bargaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An offer of exchange: answer honestly and he will answer Takashina's question (how he knows)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

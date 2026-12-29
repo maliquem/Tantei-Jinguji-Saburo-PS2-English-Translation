@@ -1,0 +1,87 @@
+{
+ "summary": "Dark and tense: Jinguji calls for Enami and Aizawa, finds the light switch dead and the breaker thrown by someone, and thinks 'that guy?'. With the Maglite on, he searches six spots (directions) and finds nobody. Item taps say 'not the time'.",
+ "tone_profile": "Urgent, clipped, short shouted lines in the dark; narration terse and uneasy. Menu and item texts plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "alarmed, rising dread",
+   "pacing_hint": "shouts and silences; each narration box a short beat"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0031",
+   "mood": "terse, impatient",
+   "pacing_hint": "one line per item tap; stock texts"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0042",
+   "mood": "searching, worried",
+   "pacing_hint": "one or two short boxes per spot"
+  }
+ ],
+ "invariants": [
+  "Enami and Aizawa were left looking after Jinguji; he finds neither (0033-0041). Say nothing about what happened to them.",
+  "The breaker was switched off by someone (0008, passive); the 'あいつ' of 0009 is not named, keep it 'that guy' / 'him' with a question mark.",
+  "He is using the Maglite now (0022); stock item texts for the stun gun and matchbook are unchanged.",
+  "Aizawa calls and answers do not exist in this block: 0000-0004 are Jinguji shouting with no reply."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami",
+   "register_level": "rough, commanding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shouting into the dark; Enami's name only, no honorific."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami and Aizawa",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "いるんだったら、返事をしろ",
+   "subtext": "'If you're there, answer me.'"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "someone (unstated)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブレーカーが下ろされている",
+   "subtext": "Passive: the breaker was lowered by hand, not tripped. Do not name who."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "the hitman (unnamed)",
+   "addressee": null,
+   "register_level": "rough thought",
+   "register_shift": null,
+   "idiom_or_pun": "あいつ",
+   "subtext": "'That guy…?': he suspects the killer; keep it unnamed and a question."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not the time for that' is the reply to any item tap while searching."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm using it right now': the Maglite is already lit."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

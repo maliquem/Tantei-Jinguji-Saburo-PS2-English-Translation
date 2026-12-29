@@ -1,0 +1,306 @@
+{
+ "summary": "End of day at the office. Jinguji tells Youko he photographed the man (Kishi), and Kishi stormed off after a phone call; Yokoyama has been married off on paper without knowing. He lays out how the gang marries victims without their knowledge. Youko asks to leave early and lets slip that she once tried to go through marriage procedures in America; Jinguji is stunned.",
+ "tone_profile": "Quiet, tired, with a thread of private worry about Youko; the explanation of the scheme is clear and flat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "tired, wry",
+   "pacing_hint": "short boxes, then Youko leaves in some versions"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0073",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0094",
+   "mood": "gentle, then businesslike",
+   "pacing_hint": "report back and small barbs"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0124",
+   "mood": "serious then startled",
+   "pacing_hint": "long explanation, then a shock"
+  }
+ ],
+ "invariants": [
+  "Day is February 10: Kinoshita was killed the night of the 8th (news says early morning of the 9th, Imaizumi says 'the night before last'). The Kishi meeting is at 6 p.m.",
+  "Kishi is the man photographed; right after, a call came to Kishi's cell phone and he left angry (0089). Do not say who called.",
+  "Jinguji's day ends with comparing notes with Touko Himuro; he may show her the photos (0012, 0015).",
+  "Some of the photos are of Kasumi and Manami; Youko noticed (0083). Jinguji wishes he had deleted them (0087).",
+  "Yokoyama was married on paper without his knowledge (0093). Jinguji does not know whether Takehiko's marriage was done the same way (0100).",
+  "Marriage registration can be filed by a stranger; a cheap seal is enough; the documents can be obtained without ID if age and sex match; municipalities now vary (0103-0107). Yokoyama himself went to get his documents, so nothing could expose it (0108-0109).",
+  "Insurance enrollment not yet checked but likely done (0111).",
+  "Youko will be an hour late tomorrow to check at the Land Transport Bureau the plate of the car driven by Mitsuki Kitagawa's boyfriend (0122).",
+  "Youko's marriage slip (0115) stays ambiguous; do not state whether she married.",
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks how it went"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the last item for the day: exchange reports with Touko Himuro"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, uneasy",
+   "register_shift": null,
+   "idiom_or_pun": "彼ら = the culprit group",
+   "subtext": "her unease grows as she learns more"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "broken thought, do not complete it"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの恋人だった男 = the man who was her lover, past tense",
+   "subtext": "he wonders about Youko and an old flame; keep it as a question"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual boss",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks for printouts"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "two prints"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, sharp",
+   "register_shift": "cool, amused",
+   "idiom_or_pun": "かすみさん達 = Kasumi and her sister",
+   "subtext": "gentle dig: he was not as busy as he said"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, pointed",
+   "register_shift": null,
+   "idiom_or_pun": "てっきり = I'd assumed",
+   "subtext": "dry reproach"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "embarrassed, comic"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Kishi",
+   "addressee": "(phone)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "携帯に電話がかかって来て = a call came to his cell phone",
+   "subtext": "the caller is not named"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "フフ = Hee hee",
+   "subtext": "she approves; confirmation of identity"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual boss",
+   "register_shift": null,
+   "idiom_or_pun": "身に覚えがない = no recollection of it",
+   "subtext": null
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "first time the pattern is clear"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "妻役 = a woman cast as the wife",
+   "subtext": null
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wife in Takehiko's case seemed to have acted knowingly"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he allows that Mitsuki's account may be partly true"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "三文判 = cheap seal",
+   "subtext": "a practical detail"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "municipalities differ now"
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yokoyama fetched them himself, so no one else's trace"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'no way it would come to light' refers to the scheme"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "comparing with the US"
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, careless",
+   "register_shift": null,
+   "idiom_or_pun": "結婚の手続きをしようとした = tried to go through marriage procedures",
+   "subtext": "she says more than she meant; box ends open"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "blank",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "stunned, one syllable"
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "realizes and covers"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, in a hurry",
+   "register_shift": null,
+   "idiom_or_pun": "約束 = an appointment",
+   "subtext": "says no more"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, businesslike",
+   "register_shift": null,
+   "idiom_or_pun": "交際相手 = the man she was seeing",
+   "subtext": "she is covering"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "seeking his OK"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "distracted; says yes to cover his reaction"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

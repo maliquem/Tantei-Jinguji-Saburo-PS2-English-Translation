@@ -1,0 +1,233 @@
+{
+ "summary": "Central Park south side, near Ren's spot. Jinguji hears (or no longer hears) Ren's sax. His phone rings: Miyoshi asks him to come to Yodobashi first thing tomorrow, because the university hospital's results are due and a tumor was found in Genda's body. Look-around boxes (surroundings, walkway, streetlight, building).",
+ "tone_profile": "Heavy rain, heavy heart. Miyoshi is polite, a little hushed; Jinguji is curt and puzzled. Look boxes are lonely and contemplative.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "heavy, expectant",
+   "pacing_hint": "entry variants, separate branches"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0177",
+   "mood": "reflective / interrupted",
+   "pacing_hint": "smoking and item boxes; some only while the phone rings"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0198",
+   "mood": "tense, puzzled",
+   "pacing_hint": "Miyoshi's call, two variants (first call; second after she forgot earlier)"
+  },
+  {
+   "start_line_id": "0199",
+   "end_line_id": "0221",
+   "mood": "neutral",
+   "pacing_hint": "phone/move/save menus"
+  },
+  {
+   "start_line_id": "0222",
+   "end_line_id": "0248",
+   "mood": "lonely, wistful",
+   "pacing_hint": "look-around boxes"
+  }
+ ],
+ "invariants": [
+  "Miyoshi: results arrive tomorrow from 大学病院 = a university hospital (not said to be Seihokudai); come first thing in the morning.",
+  "A tumor (腫殤 = 腫瘍, typo) was found in Genda's body; nothing else is said. No cancer, no prognosis, no suicide.",
+  "Ren plays near here (under the footbridge); the sax is heard only in some states."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの雨をいつも以上に重く = the usual rain felt heavier than usual",
+   "subtext": "Mood, not weather report."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "the sound (of a sax)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes Ren by the tone."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No sax now, but Ren is probably still where he was earlier."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji's cell phone",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone rings (Miyoshi)."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Phone first; the cigarette can wait."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "それより = more to the point (the phone is ringing)",
+   "subtext": null
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "明日朝一番 = first thing tomorrow morning",
+   "subtext": null
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "the test results",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "大学病院 = a university hospital",
+   "subtext": null
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Genda's body",
+   "addressee": "Jinguji",
+   "register_level": "polite, police slang",
+   "register_shift": null,
+   "idiom_or_pun": "ホトケ = the body (cop slang); 腫殤 = 腫瘍 (typo): tumor",
+   "subtext": "でも: she adds the surprising part."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Genuine puzzlement; no conclusion."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "うっかりしてました = it slipped my mind",
+   "subtext": "She forgot to tell him when they spoke earlier, so she calls back."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No name here: he already knows which test."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Still business here; no need to leave."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji; Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "せっかく = now that he's right here",
+   "subtext": null
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He just talked with Ren; better give him some time."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answer the ringing phone before moving."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "this place",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: is it only me that finds it strange?"
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "the walkway",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "光が戻れば = once the light (sunshine) returns",
+   "subtext": null
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "the walkway (personified)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It just quietly lets time pass until then."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Having it all to himself feels like a luxury, and lonely too."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "the streetlight",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continues 0241: as if it knows it exists only for that moment."
+  }
+ ],
+ "model_used": "claude-opus"
+}

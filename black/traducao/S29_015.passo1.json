@@ -1,0 +1,69 @@
+{
+ "summary": "Profiles of Nitta Auto Repair's owner Kazuharu Nitta and employee Seiji Endou.",
+ "tone_profile": "Plain, homely, kindly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "plain, kindly",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0016",
+   "mood": "plain, wry",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0018",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Nitta: 55, Jun 7, blood A; at 35 renamed the repair shop he inherited as Nitta Auto Repair; rough looks, taciturn and curt, seen as manly but timid inside; wife died two years ago; one daughter, already a mother, with whom he has communicated poorly since; his treasure is the New Year card with his grandchild's photo that she sent.",
+  "Endou: 46, Jul 7, blood O; joined Nitta ten years ago when his previous garage went bankrupt; comfortable with colleagues; hopes to work there until retirement but, given the owner's age, hopes a good successor appears; single, no luck with women, unbothered."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Nitta",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Occupation 社長 = president/owner of Nitta Auto Repair",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Nitta",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "先代 = the previous owner (probably his father; the text does not say)",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Nitta",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "年賀状 = New Year card",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Endou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "跡継ぎ = successor",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

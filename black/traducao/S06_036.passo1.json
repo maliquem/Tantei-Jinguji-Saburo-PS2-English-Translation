@@ -1,0 +1,41 @@
+{
+ "summary": "Central Park at night, at the entrance. Stock text only: the opening description, smoking asides, item and menu text, the map and the surrounding signs. The movement lines (go to the south, west or north side, Shinjuku Station West Exit, Yodobashi Police Station) are short statements of where he heads.",
+ "tone_profile": "Dry noir narration, short, quiet, a little cold; the park at night is empty and eerie rather than frightening.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0034",
+   "mood": "cold, quiet",
+   "pacing_hint": "stock smoking asides and item text, one or two short boxes each"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0049",
+   "mood": "neutral, functional",
+   "pacing_hint": "destination menu, one line each"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0057",
+   "mood": "eerie, observant",
+   "pacing_hint": "targets: Surroundings and Map; two or three short boxes each"
+  }
+ ],
+ "invariants": [
+  "Time of day: night; the park is almost empty (0000, 0051-0052).",
+  "The signs read 'Rest Plaza' (憩いの広場, right) and 'Promenade' (遊歩道, left) (0053).",
+  "Destination names match the choices: Park, South Side; Park, West Side; Park, North Side; Shinjuku Station West (target text 'West Exit'); Yodobashi Police Station."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "～行ってみる事にした: a plain statement of where he goes.",
+   "subtext": "Not a deliberated decision; avoid 'I decided to'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

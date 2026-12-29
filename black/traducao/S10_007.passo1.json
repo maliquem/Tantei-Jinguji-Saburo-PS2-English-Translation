@@ -1,0 +1,277 @@
+{
+ "summary": "Inside the Meiji-gumi office. A young man snarls at Jinguji until he hears the name, then turns deferential and introduces himself as Enami. Variants cover smoking, the cell phone, camera and card, plus targets (shrine, cardboard boxes with MGKB, Enami).",
+ "tone_profile": "Enami: aggressive then eager and polite, young-yakuza slang ('-っす'); Jinguji: calm, amused, casual.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "tense then eased",
+   "pacing_hint": "aggressive bark then sudden politeness"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0056",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text and reactions"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0075",
+   "mood": "observant",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0111",
+   "mood": "amused, loosening",
+   "pacing_hint": "a quick scene: misunderstanding cleared, small talk"
+  }
+ ],
+ "invariants": [
+  "Day is February 10: Kinoshita was killed the night of the 8th (news says early morning of the 9th, Imaizumi says 'the night before last'). The Kishi meeting is at 6 p.m.",
+  "The unnamed '男' at first is Enami; he names himself in 0091. Same man, so keep him consistent.",
+  "Enami has been in the gang ten years but only just arrived at this office (0090); looks mid-twenties (0097).",
+  "Enami calls Jinguji 'Mr. Jinguji' and knows him as the boss's friend (組長の友人); Jinguji says friend is too strong, 'an acquaintance' (0084).",
+  "Where 今泉の兄貴 and 組長 appear together (0088, 0106), use 'Mr. Imaizumi' and 'the boss' (Gouzou).",
+  "The password MGKB on a cardboard box (0072-0073): copy letters exactly, keep {c2}...{c0}, never explain it.",
+  "Police are not at the office today (0102-0103).",
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Enami (unnamed)",
+   "addressee": "Jinguji",
+   "register_level": "rough, yakuza bark",
+   "register_shift": null,
+   "idiom_or_pun": "テメェ = you bastard",
+   "subtext": "tense"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential young yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "どうぞ = here, take it",
+   "subtext": "hands him a whole pack"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": "怒鳴る = yell",
+   "subtext": "apology for yelling earlier"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "fetches an ashtray"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "amused by how friendly he got so suddenly"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": "へビースモーカー = heavy smoker (へ is a typo for ヘ)",
+   "subtext": "flattering"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Enami (unnamed)",
+   "addressee": "Jinguji",
+   "register_level": "rough, yakuza bark",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "before he knows who Jinguji is"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "changes his mind, not wanting Enami to hear"
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Enami (unnamed)",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cuts off the call attempt"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential, casual-young",
+   "register_shift": null,
+   "idiom_or_pun": "っすよ = casual-polite ending",
+   "subtext": "genuinely admiring, a bit envious"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Enami (unnamed)",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "スパイ = spy",
+   "subtext": "suspicion"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = Imaizumi (glossary: boss)",
+   "subtext": "boss's room is the other way, use 'the boss' if no Gouzou in the line"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "留守を任されている = left to mind the place",
+   "subtext": "a watchman, not a rank"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "{c2}ＭＧＫＢ{c0}",
+   "subtext": "a password; keep the marks"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he needs to clear up the misunderstanding"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ズカズカ = barging in",
+   "subtext": null
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "shocked",
+   "register_shift": null,
+   "idiom_or_pun": "呼び捨て = calling him by bare name, no title",
+   "subtext": "shock at the lack of respect for the underboss"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "suddenly deferential",
+   "register_shift": "from rough to servile",
+   "idiom_or_pun": "組長のご友人 = the boss's friend",
+   "subtext": "Enami now trembles"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami",
+   "register_level": "casual, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'friend' is too much, acquaintance"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "pleading",
+   "register_shift": null,
+   "idiom_or_pun": "今泉の兄貴 = Imaizumi (Enami's superior)",
+   "subtext": "begs not to be reported"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ten years in the gang, just transferred here; box continues in 0091"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami",
+   "register_level": "casual, alert",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks if police are around"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": "ご安心下さい = please rest assured",
+   "subtext": "hesitates before answering"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "surprised: Jinguji is not as rumored"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual-young",
+   "register_shift": "slips into a looser tone",
+   "idiom_or_pun": "カタギっぽい = looks like a civilian",
+   "subtext": "said half to himself"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wry: what had he heard about me"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

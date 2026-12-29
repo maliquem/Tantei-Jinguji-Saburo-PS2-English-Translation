@@ -1,0 +1,218 @@
+{
+ "summary": "Inside the Satin Doll, a small jazz bar run by Tokiwa (52, calm, polite, warm; calls Jinguji 'Detective'). Opening: Tokiwa greets him, smoking/cigarette purchase lines, then item-by-item talk: Jinguji's card (Tokiwa already has it), the Django matchbook, Eddie's tape, SO-WHAT's contact card, Eddie's score (Tokiwa lent it; return after everything is done), Jazz Report, Eddie's tape and album, whiskies (Japanese, Canadian, American, Irish, the 1940 vintage Scotch). Then target boxes (surroundings, poster JzMN, counter, Tokiwa) and topics: About the Live, About Eddie, About the Recording, About the Score.",
+ "tone_profile": "Courteous, warm, unhurried. Tokiwa: soft, polite, old-fashioned; Jinguji: polite with Tokiwa (he's a client's contact), earnest; narration dry and appreciative.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "welcoming",
+   "pacing_hint": "greeting, buying cigarettes, permission to smoke"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0165",
+   "mood": "warm, respectful",
+   "pacing_hint": "items: card, matchbook, tape, SO-WHAT card, score, magazine, album"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0185",
+   "mood": "chatty, expert",
+   "pacing_hint": "whisky chat"
+  },
+  {
+   "start_line_id": "0196",
+   "end_line_id": "0222",
+   "mood": "cozy",
+   "pacing_hint": "bar atmosphere"
+  },
+  {
+   "start_line_id": "0223",
+   "end_line_id": "0248",
+   "mood": "gentle",
+   "pacing_hint": "topic menu answers"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; Tokiwa (Michitaka Tokiwa) is the owner/master of Satin Doll; Jinguji speaks to him politely; Tokiwa says 'Detective'.",
+  "Tokiwa lent Eddie's handwritten score; Jinguji will return it after the investigation, Tokiwa says no hurry (0139, 0144-0145).",
+  "Tokiwa's father is dead and had known Eddie; Eddie hasn't visited since his father died (0238).",
+  "The poster title ＪｚＭＮ is copied letter by letter (JzMN) with its colour marks and never explained.",
+  "Whisky facts are the game's: Irish whiskey doesn't use peat; American whiskey is often corn-based; the vintage bottle is a gift Jinguji is afraid to open.",
+  "The bar is too small for bands: only a piano fits (0125-0126); live shows are rare (0235)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あ・・・この間の・・・' = 'oh, you're the one from the other day' (recognises him, trails off), then the welcome."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, hearty",
+   "register_shift": null,
+   "idiom_or_pun": "「どうぞ、どうぞ」 = go right ahead",
+   "subtext": "Answers Jinguji's 'excuse me' (0012) before smoking."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'探偵さん' = Detective; he points out he already has the card, Jinguji apologizes (0121)."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「ジャンゴのブックマッチ」 = Django matchbook",
+   "subtext": "'ですな' sounds old-fashioned; just plain polite."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「一杯一杯」 = filled to capacity",
+   "subtext": "He means the room is full with one piano."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He explains he came on SO-WHAT's commission; Tokiwa trusts that (0133)."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'全て終わり次第' = as soon as everything is over; the score is Tokiwa's."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reply to 'it helped'; 0144 no hurry in returning it."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「バックナンバー」 = back issue",
+   "subtext": "Jazz Report is an old issue; 0148 Tokiwa used to subscribe monthly."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'探偵という仕事は大変' = detective work sounds tough (sympathy)."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, moved",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes Eddie's song despite the poor sound."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, chatty",
+   "register_shift": null,
+   "idiom_or_pun": "「ピート」 = peat",
+   "subtext": "Irish whiskey is traditionally made without peat (0180)."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite, joking",
+   "register_shift": null,
+   "idiom_or_pun": "「あける勇気がわかない」 = can't summon the courage to open it",
+   "subtext": null
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「ＪｚＭＮ」 = password text, copy letter by letter",
+   "subtext": "A poster with a strange title on the ceiling; 0210 'unusual title'."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「カミュ」 = Camus cognac",
+   "subtext": "His beloved brand."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「好々爺」 = kindly old gentleman",
+   "subtext": "Tokiwa is described as such although 'early old age' (初老), age 52."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Topic menu labels: ライブの事 / エディの事 / 録音の事 / 楽譜の事 = About the Live / About Eddie / About the Recording / About the Score (decided pattern 'About X')."
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answers whether there was only one live show here: the bar is small and rarely hosts live music."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「父が死んでからは」 = since my father died",
+   "subtext": "'父' is Tokiwa's own father (the bar's earlier master, a friend of Eddie); Eddie hasn't come since."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

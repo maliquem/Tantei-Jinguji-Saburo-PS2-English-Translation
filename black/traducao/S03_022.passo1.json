@@ -1,0 +1,471 @@
+{
+ "summary": "Lounge (the only smoking room) after Jinguji brings Nanami here. Smoking/transition lines track his plan. Main content is a questioning menu with Nanami about Abe: greedy (demands gifts and entertainment), divorced and dating Head Nurse Takagi, a womanizer, the night of Jan 15 when Abe refused to treat a patient and shouted at Nanami for entering his office, the open and empty safe, the fallen desk calendar, nothing unusual on Jan 26. He concludes he must sneak into the Vice Director's Office tonight.",
+ "tone_profile": "Interview scene: Jinguji calm, probing, reassuring; Nanami hesitant, then indignant about Abe. Narration is dry and analytic, ending in resolve.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0117",
+   "mood": "wry, planning",
+   "pacing_hint": "short smoking lines; some are real thinking about Fumie's tip and Takehiko's chart"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0141",
+   "mood": "neutral UI",
+   "pacing_hint": "item/menu blurbs"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0198",
+   "mood": "confiding, indignant",
+   "pacing_hint": "Nanami's speech runs on over several boxes; Jinguji's short prompts"
+  },
+  {
+   "start_line_id": "0199",
+   "end_line_id": "0284",
+   "mood": "investigative",
+   "pacing_hint": "clue-gathering; each topic self-contained"
+  },
+  {
+   "start_line_id": "0285",
+   "end_line_id": "0295",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0296",
+   "end_line_id": "0304",
+   "mood": "resolved",
+   "pacing_hint": "analytical narration ending in tonight's plan"
+  },
+  {
+   "start_line_id": "0305",
+   "end_line_id": "0331",
+   "mood": "quiet",
+   "pacing_hint": "target descriptions"
+  },
+  {
+   "start_line_id": "0332",
+   "end_line_id": "0355",
+   "mood": "soft, thankful",
+   "pacing_hint": "short polite exchange; J explains the other cause of the runaway"
+  },
+  {
+   "start_line_id": "0356",
+   "end_line_id": "0379",
+   "mood": "probing",
+   "pacing_hint": "wheeled bag clue; J deduces"
+  }
+ ],
+ "invariants": [
+  "Abe is vice director; Nanami calls him 'Dr. Abe' and refers to the Director as 'the Director' (院長先生).",
+  "Abe: greedy, extracts gifts from patients, forces entertainment from sales reps; divorced, single, dating Head Nurse Takagi; chases young nurses; slick at first impression.",
+  "Jan 15: Abe on night duty (宿直), Nanami on night shift (夜勤); around midnight a patient in room 206 felt unwell; Abe refused to treat; Nanami was scolded and said terrible things to. She told Hazuki about the scolding but not that he refused treatment.",
+  "Nanami once entered the Vice Director's Office; the safe (installed about a year ago at Abe's insistence) was open and empty; it is normally closed.",
+  "Abe has the room cleaned about once a week via Head Nurse Takagi, and Nanami cleans it; the day before the scolding she had cleaned and nothing special was there.",
+  "A desk calendar (monthly flip type, rectangular, about 15 cm, likely from a bank) normally on the desk lay on the floor in front of the safe; it had writing on it that Nanami did not read.",
+  "Jan 26: Nanami was on night shift; Abe was on duty; nothing worth mentioning happened (Director Ninomiya gave a similar answer).",
+  "Jinguji tells Nanami an abridged version: Hazuki followed Abe at night into the hospital and got caught. He does not mention drugs or the planned break-in.",
+  "Nanami saw Abe leave once after night duty with only a second bag (apples); at other times he brings a large wheeled bag that looks heavy leaving. Conclusion: the safe is only certain on duty nights.",
+  "Plan: sneak into the Vice Director's Office tonight and expose what is in the safe."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cigarettes in his pocket, and he is mid-interview anyway."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The one person who knows Abe well and whom he can approach easily is Nanami."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Decides not to light up while she is giving him information, though the lounge allows it."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Director Ninomiya",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hope he's in his room.' The prepared translation says 'they'; check that it reads as the Director."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One reason only: the nurse he suspects told Fumie. Not named here."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Nanami as the most likely source."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only the Ninomiyas (father and daughter) and Nanami know he is a detective."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Fumie",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『看護婦』という条件: Fumie said a nurse told her; the Ninomiyas are not nurses."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassures her nobody is listening and he will tell no one."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Abe",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "付け届け = gifts or cash given to a doctor for better treatment; 接待 = wining and dining",
+   "subtext": "Abe pushes sales reps (営業) and patients."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Patients could refuse, but anyone wants their operation to succeed; Abe exploits that."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "世渡り上手 = good at getting through life / smooth operator",
+   "subtext": null
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バツイチ = divorced once",
+   "subtext": null
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprised he knows about Takagi; suspects Hazuki told him."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Abe",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "セクハラまがい = something close to sexual harassment",
+   "subtext": null
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takagi is involved in the case only through dating Abe; she may merely be used. Keep 'the case' vague."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That story' = the night she entered Abe's room and was scolded."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "宿直 (doctor on night duty) vs 夜勤 (nurse's night shift): keep the two terms distinct",
+   "subtext": "Date: Jan 15."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "206号 = room 206; the patient was fine, luckily."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She can accept Abe's insults but not his refusal to treat a patient."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She did not tell Hazuki that he refused treatment because it would have become a big deal."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Abe's room' = Vice Director's Office."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "たっての希望 = at his urgent insistence",
+   "subtext": null
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plaquinha is empty but the line is Nanami's continuing speech; keep as her quote."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Abe",
+   "addressee": "Takagi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abe tells Head Nurse Takagi to have the room cleaned; Takagi sends Nanami."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Logic: someone who has a messy room tidied by others would not rage over mere entry; there must have been something he did not want seen."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hypothesis only; Nanami saw nothing."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Desk calendar fallen in front of the safe: the first real clue."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Writing on the calendar; she did not read it. Do not guess content."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jan 26 matters for another strand; keep the reason unstated."
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "搬入 = bringing in (goods, equipment, etc.); keep neutral, no 'body'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Director Ninomiya gave a similar 'nothing special' answer about Jan 26."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Considers that Abe might have taken that duty on a whim; not important."
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Best proof would be catching him carrying drugs home, but the timing is unknown."
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From Abe's point of view the safe makes the stash 'safe'; word echo intended but not a pun."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "強引な手段 = a rather forcible method (breaking in)."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite, stammering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thanks her for 'yesterday'; likely her help with Hazuki's case."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大目玉を食らう = get a severe dressing-down",
+   "subtext": null
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tells her an abridged version."
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The runaway case is 'officially' over (一応), but he is uneasy about unexplained anger."
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "セカンドバッグ = small clutch-style handbag",
+   "subtext": null
+  },
+  {
+   "line_id": "0368",
+   "resolved_subject": "nurses",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "せこい = stingy / petty",
+   "subtext": null
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Large wheeled bag (pull-along type) that looked heavy when he left."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

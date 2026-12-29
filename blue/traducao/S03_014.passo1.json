@@ -1,0 +1,80 @@
+{
+ "summary": "North side of the park, Chou's spot. Chou (長さん, homeless, 61, forgets Jinguji's name) is met. Jinguji gives a card, shows netsuke (Chou knows craft), and may give a keychain; if he gives enough keychains Chou reveals GOAI. Targets: surroundings, ground, Metropolitan Government Building, stairs (letter K on a scrap), Chou.",
+ "tone_profile": "Warm, slow, gently comic; Chou's drawn-out dialect; Jinguji kind and patient.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0099",
+   "mood": "habitual",
+   "pacing_hint": "smoking boxes"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0293",
+   "mood": "gentle banter with Chou",
+   "pacing_hint": "keychain scenes reuse one dialogue; Chou's lines stretch with ぉ/ぁ"
+  },
+  {
+   "start_line_id": "0294",
+   "end_line_id": "0371",
+   "mood": "quiet, damp",
+   "pacing_hint": "targets 2-3 boxes; Chou profile 0348-0353"
+  }
+ ],
+ "invariants": [
+  "長さん = Chou (Takahiro Nagaoka, 61): homeless, kind, forgetful (does not remember Jinguji's name: 'おめぇ、誰だぁ？'), collects keychains. He calls Jinguji 'kid' (兄ちゃん). Jinguji calls him 'Chou'.",
+  "Chou says 'I don't have that one' for each new keychain; he accepts, then (if he has received others: 'こんなにたくさん') tells a tip: {c2}ＧＯＡＩ{c0}, 'remember it'. Keep GOAI as ASCII capitals inside the marks.",
+  "Netsuke he names: 見ザル (see-no-evil monkey of Nikko Toshogu), crab, monkey trainer, dragon (openwork, ink inlay). He praises each as well made.",
+  "The keychains shown: figure (人), meat, sparkly object, eyeball, bullet, dog plush, car (each time Chou guesses what it is, hesitantly).",
+  "K = the letter on a scrap of paper found by the stairs (0343). {c2}Ｋ{c0}.",
+  "Chou helped Jinguji on past cases; Jinguji values these street ties."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0132",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": "大事にしんさい",
+   "subtext": "Regional imperative: 'take good care of it'."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual, slow",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot recall Jinguji's name; Jinguji supplies it, Chou says 'right, right'."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stuttering 'に、肉の…': he mistakes the keychain for meat; same for 'め、目玉', 'て、鉄砲の弾', 'い、犬', 'く、車' (each begins with a hesitation)."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ＧＯＡＩ",
+   "subtext": "A code word given as thanks; do not explain it."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ｋ",
+   "subtext": "Cipher letter at the north side; completes the letters T, M, Y, K."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

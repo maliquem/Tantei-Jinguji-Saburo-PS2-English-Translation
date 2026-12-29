@@ -1,0 +1,221 @@
+{
+ "summary": "Kumano's cipher quiz, part 1 (date and time). Jinguji says he has solved the cipher; Kumano questions him step by step: month, day (range first, then the day), hour, minute (68 minute boxes are ready-made menus), then asks him to confirm. After that Kumano asks which of the four cipher strings is the date/time, how it should be viewed, and what it represents. Wrong picks get Youko's dry jabs; the right path is: the string SO:E LI/z, viewed upside down, as numbers. Wrong final confirmation sends him back to the start.",
+ "tone_profile": "Comic quiz-show banter. Kumano: bluff, fatherly, old-fashioned 'washi' voice, sheepish when proven right. Jinguji: overconfident, then flustered. Youko: polite, warm, but drily exasperated when he blunders.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "confident, teasing",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0156",
+   "mood": "procedural quiz questions",
+   "pacing_hint": "brisk; menus"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0181",
+   "mood": "comic reactions to wrong readings",
+   "pacing_hint": "short punchy exchanges"
+  },
+  {
+   "start_line_id": "0182",
+   "end_line_id": "0226",
+   "mood": "quiz, then satisfied; wrong answers get mockery",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0227",
+   "end_line_id": "0229",
+   "mood": "test filler",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "The date/time cipher is the string SO:E LI/z (full-width in the original; S23_050 hint writes it with a zero: S0:E LI/z, a typo, same string). In the English text keep the glossary form SO:E LI/z, letter by letter, in every line that quotes it.",
+  "Correct reading (derived from the hints, not stated outright): turn it upside down, read the letters as look-alike digits (S=5, O=0, E=3, L=7, I=1, z=2). Result 2/17 3:05: month 2, day 17, 3 o'clock, 5 minutes. The '/' separates month and day, the ':' separates hour and minute. Treat this answer as derived: check it against the answer data if the tool offers it.",
+  "The cipher image is divided by lines into segments; the date/time part is the alphabet-and-symbol part on top, the place cipher is the part below. Youko says (0170) it can be split where the lines are drawn. The wrong options mix pieces from several segments, they are not real readings.",
+  "Of the four options in the 'which cipher is the date' question only SO:E LI/z is correct; the 'not a date' option (0159) is the place cipher (see S23_047) and is shown here shortened, without its last two pieces: probably a cut-off in the original, keep it consistent with the English place cipher.",
+  "Orientation question: As It Is and Sideways are wrong; Upside Down is correct (no reply box follows it, play continues straight to the next question). 'What does it represent': Numbers is correct; Alphabet is explicitly excluded by Kumano ('no answer of alphabet'), English Words and Japanese Words and Others are wrong.",
+  "Quiz order for the date: month, then which range of days, then the day (ranges 1-9, 10-19, 20-29, 30-31), then hour 1-12 (AM/PM is ignored by rule, said earlier), then minutes in ranges of ten, then confirmation 'Yeah' / 'Nope!'. A 'Nope!' sends the player back to choose from the beginning.",
+  "{v} is a number inserted by the game (month, day, hour, minute). Per the series rule {v}月{v}日 is {v}/{v}; for a lone {v}月 or {v}日 or {v}時 write something that works with a bare number.",
+  "Stakes of the whole quiz: the loser treats the other side to a meal (see S23_050 and S23_051). Jinguji answers for the group; Youko only watches and comments.",
+  "Reactions never reveal the correct answer ahead of time: Kumano only says 'I see…' to picks that are followed by further questions."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, friends",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma; わかったぞ = I've figured it out (the cipher)",
+   "subtext": "Cocky opening of a bet."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji and Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お任せします = leaving the answering to him",
+   "subtext": "She has solved it too but defers to her boss."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "指定の日時 = the date and time the cipher specifies; ズバリ = straight out, point-blank",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "どの期間 = which stretch of days (1-9 etc.), not 'period' in a time sense",
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "午前や午後の事は考えなくていい = ignore AM/PM",
+   "subtext": "Hour is on a 12-hour dial."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, grumbling",
+   "register_shift": null,
+   "idiom_or_pun": "何じゃ = 'What, wrong?'; 選び直しとくれ = pick again",
+   "subtext": "He asks him to redo the whole date/time."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "別に日時は表しとらん = it doesn't stand for any date or time at all",
+   "subtext": null
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "politeness hides sarcasm",
+   "idiom_or_pun": null,
+   "subtext": "She is amazed (and dry) that he could read a date out of that; 'how did you even...?'"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, baffled",
+   "register_shift": null,
+   "idiom_or_pun": "妙な読み方 = an odd way of reading it; 素直に = plainly, without overthinking",
+   "subtext": "The wrong options are nonsense mixes of pieces."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "線が引いてあるところで分けて = split it at the drawn lines",
+   "subtext": "Points out the dividing lines in the cipher picture."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "はあ… = sigh",
+   "subtext": "Gentle jab: she'd have done better answering herself."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "どうやって見ればいい = in what way (orientation) should it be viewed",
+   "subtext": null
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, dismayed",
+   "register_shift": null,
+   "idiom_or_pun": "ここまで来ておいて、外すなんて = after getting this far, to miss it",
+   "subtext": "He had the right string and then fumbled."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "表しているもの = what it stands for / what it is made to be read as",
+   "subtext": "'Alphabet' is ruled out because it is the obvious surface answer."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, irritated",
+   "register_shift": null,
+   "idiom_or_pun": "おちょくる = to tease, make fun of",
+   "subtext": "He thinks Jinguji picked 'Alphabet' on purpose to mock him."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Explains: letters used does not mean the answer is English."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "見立てる = liken one thing to another (treat letters as the digits they resemble)",
+   "subtext": "He brags it is a beginner's cipher and starts to explain his method."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "疑り深い = suspicious, doubting",
+   "subtext": "'Others' is a real but wrong option; he says the answer is among the listed ones."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "フッフッフ = Heh heh heh (male laugh, series rule)",
+   "subtext": "Gloating."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

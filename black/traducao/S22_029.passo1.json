@@ -1,0 +1,71 @@
+{
+ "summary": "Work-area search: Partition (twice), Sofa, Table, Bookshelf, Chair, Door (entrance). Includes a fourth-wall joke about telling the player to choose 'Move'.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0015",
+   "mood": "plain, reused",
+   "pacing_hint": "partition and sofa texts"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0019",
+   "mood": "plain",
+   "pacing_hint": "table; one new box about Youko cleaning"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0027",
+   "mood": "dry",
+   "pacing_hint": "bookshelf: all work reference books; earthquake joke"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0033",
+   "mood": "dry, self-aware",
+   "pacing_hint": "entrance door; the 'Move' joke"
+  }
+ ],
+ "invariants": [
+  "The entrance door is the agency's door, extra sturdy; he does not want it kicked in (0029-0031).",
+  "Reference books on the bookshelf were overflow from the study (0021-0022).",
+  "Menu name 'Move' (移動) is the game button; the line says choose 'Move' after going back to the investigation to go outside (0032)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0032",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『移動』 = the game's own menu button; the English must use the same word as the button (Move).",
+   "subtext": "Meta-joke; the next line (0033) mocks his own speaking to 'someone'."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji, to the player/reader",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fourth-wall wink, dry; keep it deadpan."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "生き埋めになる = buried alive (under falling books); dark humor, keep it dry.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

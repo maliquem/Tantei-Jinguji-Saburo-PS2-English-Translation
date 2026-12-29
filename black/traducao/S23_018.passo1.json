@@ -1,0 +1,69 @@
+{
+ "summary": "Kumano's reaction to the player's quiz result. Branch 0: the player failed; he scolds them to listen better and try again. Branch 1: success, then he starts reciting the solution: Anno used the victim's weakness for women, lied that the women's changing room had peepholes; he avoided the workers, started peeping at the men's room by mistake; she turned on the melting switch and undressed slowly for 30+ minutes until the snow fell.",
+ "tone_profile": "Kumano: pompous, chuckling, a teacher scolding warmly; proud when the player succeeds.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "scolding, grumbling",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0018",
+   "mood": "proud, expansive",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0021",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Culprit: Anno (employee, key holder). She lied to the victim that the women's changing room had a peephole.",
+  "The victim, a womanizer, avoided the workers by taking the back snow path, and began peeping at the men's room unknowingly.",
+  "Anno went in with her key, switched on the snow-melting system, stripped slowly; the snow fell after more than 30 minutes.",
+  "Dummy lines 0019-0021."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "立派な社会人 = a proper adult",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "booming",
+   "register_shift": null,
+   "idiom_or_pun": "フォッフォッフォ = his chuckle",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "工事魔多し = pun on 好事魔多し ('good things bring trouble'), here 'construction' 工事",
+   "subtext": "Plays on the construction work that turned the victim away."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "embarrassed",
+   "register_shift": null,
+   "idiom_or_pun": "うをっほん = throat clearing",
+   "subtext": "Embarrassed by his own pun."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

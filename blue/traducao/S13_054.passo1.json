@@ -1,0 +1,44 @@
+{
+ "summary": "Inside the antique shop Garandou (manager Kankichi Hanada, old and folksy). Jinguji steps in; hub of examine/talk options, mostly prepared. New visible lines: the antiques target (brand-name bags are not antiques; swords next to handbags) and a shop-atmosphere line.",
+ "tone_profile": "Light, amused observation of an eclectic shop; dry jokes, no suspense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "easygoing",
+   "pacing_hint": "entrance, manager's greeting"
+  },
+  {
+   "start_line_id": "0298",
+   "end_line_id": "0338",
+   "mood": "amused, curious",
+   "pacing_hint": "short observations per target"
+  }
+ ],
+ "invariants": [
+  "The manager is the old shopkeeper of Garandou; greeting is casual and folksy, not formal shop-assistant speech.",
+  "Target label 'Antiques' (prepared) must match its answers.",
+  "Hidden prepared boxes include talk about Eiji Hosokawa, the Sawaguchi/Tsutsumi leads, the matchbook and the password MISY; do not contradict the glossary spellings."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0302",
+   "resolved_subject": "narrator (Jinguji)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry quip: a branded handbag would not count as an antique, so what is it doing among the antiques."
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Just browsing the display is fun; no clue-hunting here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,172 @@
+{
+ "summary": "Bar Kasumi in the epilogue, in the daytime. Manami bursts out that the killer has been caught; Kasumi and Manami had helped the police with the sketch. Manami wishes something like that would happen again; Jinguji buys a round and the three toast. The rest is the usual bar hub (ready): smoking, items shown to the sisters, whisky coins and bottles, jukebox, drinking branches. New boxes: Manami teasing that he is idle when idle and fishing for a date, and three narrations of drinking.",
+ "tone_profile": "Light, warm, relieved. Manami bubbly and teasing, Kasumi gentle and modest, Jinguji dry and indulgent. Comic relief after the end of the case.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "cheerful, relieved",
+   "pacing_hint": "quick banter in sequence, ends on the toast"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0539",
+   "mood": "relaxed",
+   "pacing_hint": "bar hub, ready"
+  },
+  {
+   "start_line_id": "0540",
+   "end_line_id": "0544",
+   "mood": "teasing, flirty",
+   "pacing_hint": "Manami's talk branches; 0542-0543 one speech"
+  },
+  {
+   "start_line_id": "0545",
+   "end_line_id": "0622",
+   "mood": "relaxed",
+   "pacing_hint": "jukebox and drinks, ready"
+  },
+  {
+   "start_line_id": "0623",
+   "end_line_id": "0644",
+   "mood": "mellow, slightly tipsy",
+   "pacing_hint": "three drink branches; only the openers are new"
+  }
+ ],
+ "invariants": [
+  "The killer (あの殺し屋, Toba's killer) has been caught (0005). The text gives no gender: keep it neutral ('that hitman' is the glossary term; 'that killer' also works).",
+  "Kasumi and Manami helped make the police sketch (似顔絵) of the killer (0006).",
+  "Jinguji treats the sisters: they order what they like (0011).",
+  "三人 (0013) = Jinguji, Kasumi and Manami toasting together.",
+  "0623-0624: drinking in the daytime (昼間から)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "you (Jinguji) heard",
+   "addressee": "Jinguji",
+   "register_level": "very casual, excited",
+   "register_shift": null,
+   "idiom_or_pun": "ねえねえ = hey, hey",
+   "subtext": "Manami can't wait to tell him."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "the hitman",
+   "addressee": "Jinguji",
+   "register_level": "casual, hearsay (んですって)",
+   "register_shift": null,
+   "idiom_or_pun": "んですって = I heard / they say",
+   "subtext": "Toba's killer; she heard the news, she didn't see the arrest."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "you two (Kasumi and Manami) helped",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "二人の手柄 = the credit goes to you two",
+   "subtext": "He gives them the credit; 'I hear you helped' is hearsay too."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "we (Kasumi and Manami)",
+   "addressee": "Jinguji",
+   "register_level": "polite, modest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi doubts they were any real help."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "something like that (an incident)",
+   "addressee": "nobody in particular",
+   "register_level": "casual, dreamy",
+   "register_shift": null,
+   "idiom_or_pun": "起こらないかなぁ = I wish it would happen",
+   "subtext": "Manami, the would-be detective, enjoyed the thrill; tactless on purpose, comic."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おいおい = hey now",
+   "subtext": "Mild reproach for 0008."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": "Manami",
+   "register_level": "polite, mildly scolding",
+   "register_shift": null,
+   "idiom_or_pun": "まなみったら = oh, Manami / Manami, honestly",
+   "subtext": "Older sister's soft scolding."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "you two (order)",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "とにかく乾杯だ = a toast, anyway",
+   "subtext": "He treats them."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "shout",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label 三人 = the three of them; trailing full-width spaces are padding."
+  },
+  {
+   "line_id": "0542",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "暇な時は暇なのにね = and when you're free, you're really free",
+   "subtext": "Answers his 'Fairly' (0541): she teases that he is usually idle. Speech continues in 0543."
+  },
+  {
+   "line_id": "0543",
+   "resolved_subject": "I (Manami) was thinking you'd take me",
+   "addressee": "Jinguji",
+   "register_level": "casual, flirty",
+   "register_shift": null,
+   "idiom_or_pun": "連れてってもらおう = get you to take me out",
+   "subtext": "Playful date bait, not a serious confession."
+  },
+  {
+   "line_id": "0623",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "流し込んだ = poured it down / knocked it back",
+   "subtext": "Quick first drink; the ready 0624 follows."
+  },
+  {
+   "line_id": "0630",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Savoring slowly; contrast with 0623."
+  },
+  {
+   "line_id": "0637",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "この空間に浸りながら = soaking up the place",
+   "subtext": "Third glass; ready 0639 says three."
+  }
+ ],
+ "model_used": "claude-opus"
+}

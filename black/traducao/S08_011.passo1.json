@@ -1,0 +1,107 @@
+{
+ "summary": "Morning at the office; Jinguji is in a good mood. A woman arrives to consult him: he recognizes her from the hospital, wonders if it is a coincidence, and lets Youko show her in.",
+ "tone_profile": "Light, domestic at first; then a cold, wary undercurrent. The woman is composed, polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "light, cozy",
+   "pacing_hint": "morning banter and smoking"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0090",
+   "mood": "routine, then tense",
+   "pacing_hint": "menus; intercom; recognition"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0104",
+   "mood": "wary",
+   "pacing_hint": "short lines; he stares, covers it up"
+  }
+ ],
+ "invariants": [
+  "The workload has just been cleared and Youko tells him to rest today (0004, 0020).",
+  "Yesterday's atmosphere was tense; today is calmer (0017).",
+  "A female visitor says she has a consultation; Youko announces her by intercom (0066-0070).",
+  "Jinguji recognizes her from the hospital (0074).",
+  "The woman says she has just given him her card; he says nothing about having seen her (0053).",
+  "Smoking and empty-pack lines are small, wry and keep the series wording; the 'I lit a cigarette' family stays identical wherever it recurs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "affectionate teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "雪でも降らないといいですけど = a mild joke that his waking early is so rare it might snow."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "珍しくは余計だよ: 'the word rare is unnecessary'."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks whether she turning up here is mere coincidence."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She notices him reaching for something and asks if he is in a hurry."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says she has just been given his card; he evidently offers it a second time."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Youko (over intercom)",
+   "addressee": "the visitor and Jinguji",
+   "register_level": "polite office voice",
+   "register_shift": null,
+   "idiom_or_pun": "洋子の声 = Youko speaking through the intercom, still Youko.",
+   "subtext": null
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": "私の顔に何かついてます？ = do I have something on my face?",
+   "subtext": "She notices him staring."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks what he is looking at so intently, again about staring."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,331 @@
+{
+ "summary": "Inside Karako. Jinguji talks to the part-timer Ichikawa, working different cover stories depending on earlier choices. Variants: Ichikawa was told by the owner that a habitual shoplifter is being tracked, and bristles at the photo of Hazuki; or told of a rich heir searching for a girl, and is crushed when he sees her; or was told nothing, and refuses to help without the owner's word. Plus stock text and shop descriptions.",
+ "tone_profile": "Dry noir; Ichikawa shy, then hostile or heartbroken; Jinguji awkward and polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "wry, neutral",
+   "pacing_hint": "stock smoking, items, menus"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0046",
+   "mood": "observant, mildly embarrassed",
+   "pacing_hint": "shop description, one box each"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0050",
+   "mood": "polite, wary",
+   "pacing_hint": "first greeting"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0064",
+   "mood": "tense, hostile",
+   "pacing_hint": "Ichikawa defends Hazuki, throws him out"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0080",
+   "mood": "quiet, sad",
+   "pacing_hint": "Ichikawa heartbroken, agrees to call"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0100",
+   "mood": "dry, irritated",
+   "pacing_hint": "owner never briefed him, stonewalling"
+  }
+ ],
+ "invariants": [
+  "Ichikawa has a crush on Hazuki; he recognizes her photo (0024, 0058-0059, 0072-0073).",
+  "In one version the owner told Ichikawa a habitual shoplifter was being investigated (0052); in another, that a rich heir is searching for a girl (0066). Keep each version's wording.",
+  "Ichikawa agrees to call Jinguji if Hazuki comes in; Jinguji gives him his number (0074-0077).",
+  "In the stonewall version the owner did not fail to pass word: the owner told him NOT to cooperate (0097-0098).",
+  "Jinguji says he spoke to the owner yesterday and got approval (0089)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls the name from the owner; unsure but fairly sure."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "お姫様 = princess",
+   "subtext": "Plays along with the fairy-tale idea of a rich heir seeking a girl."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Ichikawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shock of recognition: the face in the photo."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First meeting: he is not sure the boy is the part-timer."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening of a polite approach."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Private confirmation of the name (probably the name tag), written as a quoted line."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": "polite with 私 and casual endings (～けど)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As you've probably heard from the owner...'"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, helpful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": "polite with a dry edge",
+   "register_shift": null,
+   "idiom_or_pun": "常習の万引き犯 = habitual shoplifter; ですって = hearsay ('I hear')",
+   "subtext": "The owner's cover story; he doubts it."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wishes he knew the thief's face: he is inviting the photo."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": "hostile, blunt (あんた)",
+   "register_shift": "polite turns rude",
+   "idiom_or_pun": null,
+   "subtext": "He recognizes Hazuki and turns on Jinguji."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かぎ回る = to sniff around",
+   "subtext": "Accusing; 彼女 = Hazuki."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He defends her: 'she's not the kind to shoplift'; this shows he knows and cares for her."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "＊神宮寺、店の外で = a script direction left in the box ('Jinguji, outside the shop'): not speech; do not voice it as dialogue."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気がある = has a crush on",
+   "subtext": "Realizes the clerk loves Hazuki, and that he can't come back."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お金持ちの御曹司 = rich young master/heir",
+   "subtext": "Hearsay (ですって) from the owner; he finds the idea romantic, pointedly wistful."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Ichikawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "＊市川悲しみ = script direction left in the box ('Ichikawa, sad'): not speech."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Heartbroken: he realizes the princess is Hazuki."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hiding his feelings."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見覚えがある = recognizes",
+   "subtext": "Gently confirming."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quiet, dispirited agreement."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puzzled by the clerk's reaction."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has heard nothing about this visit."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "偽善者 = hypocrite",
+   "subtext": "Muttered aloud by mistake about the owner; Ichikawa overhears (0085)."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Covering the slip."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yesterday' he talked to the owner and got consent."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can't contact the owner; the owner always calls him."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "来ていいただけますか is a typo for 来ていただけますか."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The owner told the boy not to cooperate; the shop gains nothing from helping, so the owner won't bother. Refer to the owner without a pronoun unless needed (glossary lists Sanae Yuuki)."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない / あきらめるか",
+   "subtext": "Gives up on this shop; say it naturally, not 'it can't be helped'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,124 @@
+{
+ "summary": "Outside Jinguji's office building on June 25. Wrong-place nags, the street and building targets, the vending machine. Its smoking branch holds the shared progress thoughts of the whole Genda inquiry (0017-0047), reused by '=' in every S18 block: Miyoshi's autopsy news, Forensics, Genda's apartment, the landlord, the scene, a phone check with Miyoshi, a call to the one who planned it, the final talk.",
+ "tone_profile": "Dry, wet, quietly urgent; each progress line is a short reminder to himself.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "self-reproach, then resolve",
+   "pacing_hint": "wrong place / going out in rain"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0047",
+   "mood": "focused",
+   "pacing_hint": "eleven separate stages, never read in sequence"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0143",
+   "mood": "dry",
+   "pacing_hint": "smoking, street, building, vending machine; mostly ready"
+  }
+ ],
+ "invariants": [
+  "Stage order: Miyoshi mentioned autopsy results (tumor) → see her at Yodobashi Forensics → Genda's apartment in Nishi-Shinjuku → the landlord → the scene (search) → think it over after leaving the room → phone Miyoshi to confirm → phone the member who planned it → just talk with them.",
+  "0021 腫殤 = tumor (typo for 腫瘍).",
+  "0032: Kuki is the one giving him directions (his client); Jinguji resents it but will not drop the case.",
+  "0044-0045: he will call 'the member who came up with this plan'; identity and gender stay hidden.",
+  "0047 彼ら = them (the group), unnamed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong-place nag: he scolds himself for coming back to the office."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "検死結果 that Miyoshi mentioned; he has not heard the details yet."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Genda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "腫殤 is a typo for the word for tumor: 'a tumor'. Jinguji has heard only that much."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "九鬼の証言 = Kuki's statement; a bare list of what doesn't fit."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "不自然な状況 = the setup feels wrong; a hunch that the scene still holds clues."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "九鬼の指示で動く: taking orders from Kuki rankles."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この大家 = the landlord right here (Nishiwaki), seen at Genda's apartment."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この計画を考えた、あのメンバー: 'the member who thought up this plan'; plan = a staged scheme; no name, no gender."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼ら = them (the group he will confront); no smoke needed, only talk."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The empty street suits him (privacy for the office)."
+  }
+ ],
+ "model_used": "claude-opus"
+}

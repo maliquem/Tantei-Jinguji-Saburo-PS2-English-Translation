@@ -1,0 +1,52 @@
+{
+ "summary": "Youko's reactions when the player answers the quiz wrong. Case 1 is a first hint, the rest are retry reactions that point to clues: the time stated, the mail on the cell phone, the number at the end.",
+ "tone_profile": "Annoyed, determined; stubborn pride. Short exclamations then a hint.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "frustrated, hinting",
+   "pacing_hint": "short; the 'time is specified' hint"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0008",
+   "mood": "stubborn retries",
+   "pacing_hint": "alternate reactions, each a separate retry line"
+  }
+ ],
+ "invariants": [
+  "Hints to preserve: the time was specified deliberately (0002); the message came by mail to the cell phone (0004); the number written at the end may mean something (0008).",
+  "Lines 0003-0008 are alternate wrong-answer reactions; each stands alone and may appear in any order."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "casual female",
+   "register_shift": null,
+   "idiom_or_pun": "むきー = shriek of frustration",
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭から煙がでちゃう = 'my head's smoking'",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint: the cipher arrived by mail on a cell phone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,34 @@
+{
+ "summary": "Outside Yodobashi Police Station. Stock text only: the building looming over the street, smoking asides, item and menu text, and the police crest. Every box is already translated.",
+ "tone_profile": "Dry, quiet noir narration; the station is silent and imposing, the humor is small.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0058",
+   "mood": "quiet, wry",
+   "pacing_hint": "stock asides, menus, one or two short boxes each"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0061",
+   "mood": "imposing, dry",
+   "pacing_hint": "targets: two or three short boxes each"
+  }
+ ],
+ "invariants": [
+  "The station is Yodobashi Police Station. The cherry-blossom crest is the police emblem (0059).",
+  "Uniformed officers and plainclothes detectives mingle inside (0061)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0060",
+   "resolved_subject": "the crest",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "鬼刑事: a demon of a detective, a hard-nosed cop.",
+   "subtext": "The crest is more intimidating than any tough detective."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

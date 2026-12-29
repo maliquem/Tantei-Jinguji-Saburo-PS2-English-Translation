@@ -1,0 +1,436 @@
+{
+ "summary": "Bar Kasumi. Kasumi and Manami greet Jinguji; he orders Camus. Bar talk, items and targets answered by the sisters, a cocktail mini-game (pick a base spirit and one ingredient and Kasumi makes a named cocktail, with repeat variants), Manami's fortune cards, the jukebox clue (JQBX) and a Kummel / Silver Bullet cocktail from a mysterious customer who knew Jinguji.",
+ "tone_profile": "Warm, relaxed, flirtatious banter; Kasumi gentle and polite, Manami teasing and quick; light jokes with some innuendo; trivia lines about cocktail history; a faint sinister note in the Silver Bullet story.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "comfort, regulars' welcome",
+   "pacing_hint": "relaxed, intro narration then short exchanges"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0055",
+   "mood": "teasing, helpful",
+   "pacing_hint": "quick, comic"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0129",
+   "mood": "gentle, warm, romantic hints",
+   "pacing_hint": "unhurried"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0411",
+   "mood": "cocktail tasting with small talk and trivia",
+   "pacing_hint": "each drink a short self-contained vignette; repeat variants brief"
+  },
+  {
+   "start_line_id": "0412",
+   "end_line_id": "0418",
+   "mood": "kind encouragement",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0420",
+   "end_line_id": "0501",
+   "mood": "playful fortune telling, sisterly teasing",
+   "pacing_hint": "bouncy"
+  },
+  {
+   "start_line_id": "0502",
+   "end_line_id": "0519",
+   "mood": "puzzled curiosity",
+   "pacing_hint": "short, with a pause at 0511"
+  },
+  {
+   "start_line_id": "0521",
+   "end_line_id": "0553",
+   "mood": "enigmatic, a chill under the humor",
+   "pacing_hint": "slow build, last line wry"
+  }
+ ],
+ "invariants": [
+  "The sisters Kasumi and Manami Amanuma run the bar they inherited from their parents, who died in a traffic accident; Kasumi is the actual owner, quiet and looks older than her age; Manami is cheerful and talkative.",
+  "Kasumi knows his brand: Marlboro. He drinks Camus. His phone has no signal in the bar (圏外).",
+  "Kasumi and Manami offer to watch for Hazuki; the client's secrecy about her runaway stays.",
+  "Cocktail map (base + ingredient): Gin+Orange = Wedding Bell (orange juice, cherry brandy, Dubonnet); Gin+Lemon = Fallen Angel (lemon juice, green mint, Angostura bitters); Gin+Syrup = Gimlet (sugar syrup, lime juice); Gin+Fresh Cream = White Rose (anisette, egg white). Whiskey+Orange = Barbonella (orange curacao, dry vermouth, grenadine); +Lemon = John Collins (lemon juice, sugar, soda); +Syrup = New York (grenadine, sugar syrup, lime juice); +Fresh Cream = Irish Coffee (hot coffee, sugar). Brandy+Orange = Olympic (orange juice, orange curacao); +Lemon = Between the Sheets (lemon juice, white rum, white curacao); +Syrup = Jack Rose (grenadine, lime juice); +Fresh Cream = Alexander (creme de cacao, nutmeg). Rum+Orange = Planter's (orange juice, lemon juice); +Lemon = XYZ (lemon juice, white curacao); +Syrup = Daiquiri (sugar syrup, lime juice); +Fresh Cream = Platinum Blonde (white curacao). The repeat variants (caso 1) must use the same drink names and list only the remaining ingredients.",
+  "The password EXDB (Kasumi, S01_009/0122 and 0124) and JQBX (jukebox wall, 0513 and 0514) are four ASCII capitals in color marks; copy letter by letter, never explain.",
+  "Fortune cards: four colors; every card gives the same outcomes: 3 stars = so-so, 1 star = rather bad, 4 stars = rather good, 5 stars = very good with the tip to look around the shop. Star symbols must be rendered with glyphs the English font has.",
+  "New York (0243-0250): Jinguji used to live there ('over there'), where this cocktail was pushed on him; he tells Kasumi he will tell her about it someday.",
+  "Silver Bullet: a customer who knew Jinguji asked them to serve it to him; Kasumi and Manami do not know the man; the customer said it suited Jinguji because he looked possessed by something, mentioned the 'Silver case' and the Violent Crimes Unit, with no explanation; do not identify him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "カミュ = Camus cognac",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only when it comes to you: a gentle hint of personal feeling."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teases that he has a taste for young girls (carrying a schoolgirl's photo). 0045 Jinguji: stop it, it is work."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "なまじ…じゃない = it is not for nothing that we keep a detective as a regular",
+   "subtext": "Cheerful pledge of help."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A girl her age would not come into the bar, so they will watch the streets."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, light",
+   "register_shift": null,
+   "idiom_or_pun": "あら、怖い = oh, scary (playful)",
+   "subtext": "He will test her taste and knowledge."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "EXDB, in color marks {c2}...{c0}",
+   "subtext": "A word she learned from a customer; she thinks it sounds lucky. Keep vague."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wedding Bell is used for toasts and proposals: she teases him to use it if someone proposes."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No such plan; dry deflection."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "堕天使 = fallen angel",
+   "subtext": "Legend as told in the line: an angel fell from heaven tempted by the drink (0160 Kasumi: from how delicious it was)."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "名探偵 = great detective; マーロウ (0176) = Philip Marlowe (the Gimlet)",
+   "subtext": "He sees through the reference; she insists it suits him."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "バーボン = bourbon (the Whiskey choice is bourbon-based)",
+   "subtext": "Keep bourbon in dialogue; Barbonella is the drink."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "John Collins vs Tom Collins (gin version)",
+   "subtext": "The John Collins one is named after the inventor himself; Kasumi (0230) says he was a London bartender in the late 19th century."
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "そちら = 'over there' = New York (ご当地カクテル, a local cocktail)",
+   "subtext": "Backstory hint: he lived there; keep it light and vague."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Does not want to talk about it yet."
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "月桂樹の花のような色彩 = a color like laurel blossoms",
+   "subtext": null
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "Between the Sheets = a nightcap with a bedroom-sounding name",
+   "subtext": "He goes silent at the name; Kasumi, innocent, only sees a nightcap. His warning (0298) hints at a risk of 'misunderstanding'; keep it mild."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jack Rose = the most popular cocktail based on apple brandy."
+  },
+  {
+   "line_id": "0330",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Origin story as the text tells it: made for the wedding of Edward VII and Queen Alexandra. Keep as written."
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is a summer drink and this is winter."
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "XYZ = last letters of the alphabet: the closing-time drink, 'nothing after this'",
+   "subtext": "0364-0368: bartenders hand it to customers who overstay; 0368 後はないって = 'that there's nothing after it?'."
+  },
+  {
+   "line_id": "0384",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Daiquiri = named after a mine in Cuba; miners made it to beat the heat (as told)."
+  },
+  {
+   "line_id": "0398",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "銀髪 vs 白髪 = silver hair vs plain white hair (platinum blonde)",
+   "subtext": "Jokes that it looks white, not silver; Kasumi: silver is hard to make, gold is possible."
+  },
+  {
+   "line_id": "0403",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, shy",
+   "register_shift": null,
+   "idiom_or_pun": "お上手 = flatterer",
+   "subtext": "Embarrassed by his praise (0405)."
+  },
+  {
+   "line_id": "0408",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "プラチナプロンド = typo for プラチナブロンド",
+   "subtext": "Same drink as 0396."
+  },
+  {
+   "line_id": "0424",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers a free fortune for tomorrow."
+  },
+  {
+   "line_id": "0428",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "mock sales patter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Free of charge, as thanks for his custom."
+  },
+  {
+   "line_id": "0447",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint to look around the shop (leads to the hidden words)."
+  },
+  {
+   "line_id": "0488",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "神のみぞ知る = only God knows",
+   "subtext": null
+  },
+  {
+   "line_id": "0496",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "サボリ = skipping work",
+   "subtext": "He answers it is a breather (0498); she is not sure but the bar benefits."
+  },
+  {
+   "line_id": "0511",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Cut-off sentence: ＣＤチェ・・・ then a silent pause",
+   "subtext": "He notices carved letters and stops mid-word."
+  },
+  {
+   "line_id": "0513",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "JQBX in color marks",
+   "subtext": "Wonders if someone scrawled it as a prank; keep the letters bare."
+  },
+  {
+   "line_id": "0528",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "シルバー・ブリット = Silver Bullet",
+   "subtext": "He names the cocktail the moment he sees it."
+  },
+  {
+   "line_id": "0531",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The customer told her to serve Jinguji the drink; she does not say who he was."
+  },
+  {
+   "line_id": "0532",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おねえちゃん = sis (to Kasumi in 0548)",
+   "subtext": "The customer was odd, 'in a different way from Jinguji'."
+  },
+  {
+   "line_id": "0534",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "姫ういきょう = caraway (glossary: to be confirmed)",
+   "subtext": "Kummel is a caraway liqueur."
+  },
+  {
+   "line_id": "0540",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "casual with sister",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Folk belief as told in the text: caraway's aphrodisiac power was thought to cure mental disorders from sexual frustration; Manami reacts with 'ew, naughty'. Keep as written."
+  },
+  {
+   "line_id": "0543",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "musing",
+   "register_shift": null,
+   "idiom_or_pun": "銀の銃弾 = silver bullet: said to ward off evil (魔除け)",
+   "subtext": null
+  },
+  {
+   "line_id": "0546",
+   "resolved_subject": "the customer (reported by Kasumi)",
+   "addressee": "Kasumi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "取りつかれている = possessed/haunted by something",
+   "subtext": "He looks haunted; Jinguji's reply (0547) accepts it with a faint smile."
+  },
+  {
+   "line_id": "0550",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "凶犯課 = Violent Crimes Unit",
+   "subtext": "She did not understand the customer's remark; just passing it on. Do not link it to the stabber."
+  },
+  {
+   "line_id": "0553",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: at least I will try not to die, said over a cocktail meant to ward off evil."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

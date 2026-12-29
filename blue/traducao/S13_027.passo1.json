@@ -1,0 +1,132 @@
+{
+ "summary": "Outside and at the entrance of Yodobashi Police Station, which became famous because an active career officer (Kuki) was arrested for Genda's murder. The press that crowded here two nights ago has gone but may return. Pack variants (smoking not banned but uncomfortable), menu (Go Inside, Central Park, West Exit, Emiko Asou's house, Japanese-language school), and target descriptions: surroundings, station, entrance, the riot shield.",
+ "tone_profile": "Subdued, wary; the station under siege by press; dry inner commentary; concern for Kuma and Kobayashi.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "relieved, tense",
+   "pacing_hint": "arrival at the famous station; after leaving he sighs"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0130",
+   "mood": "flat, wry",
+   "pacing_hint": "pack/smoke variants, duplicated thoughts, ready boxes, menu"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0156",
+   "mood": "grave, observational",
+   "pacing_hint": "press gone but waiting; the station on guard; the shield"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Kuki (an active Superintendent, career officer) has been arrested for killing Genda; the station is under press scrutiny.",
+  "Two murders in a week: Gamou's is unsolved; Genda's suspect is Kuki. The press that was here 'two nights ago' (一昨夜 / おととい) is hidden now.",
+  "Genda is called 源田; his murder is the 'incident' the press is waiting on news about (0148).",
+  "Kuma's and Kobayashi's feelings are complicated; 'especially Kuma…' is left open (0144)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Yodobashi Police Station",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「現役キャリア」 = an active career-track officer (Kuki)",
+   "subtext": "the arrest of a serving elite officer made it famous"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "after leaving he exhales in mild relief"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no vending machine nearby"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he walks through the automatic door"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the school is the one Chau attends (周の通う日本語学校)"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "the press",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「なりを潜めて」 = lie low (the text has the variant 'ナリを潜める')",
+   "subtext": "two nights ago the press crowd was here"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Yodobashi Police Station",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「不夜城」 = the city that never sleeps (Kabukicho)",
+   "subtext": "two murders in one week shake even the police for Kabukicho"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「体面」 = face / reputation",
+   "subtext": "a career officer as a suspect hurts the force more"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "police",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「身内に甘い」 = lenient with their own",
+   "subtext": "even so they must be careful"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Kuma (Kumano) and Kobayashi",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'especially Kuma…' trailing: he's worried about Kuma most"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "compared with the day of the Genda killing, things are calmer"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

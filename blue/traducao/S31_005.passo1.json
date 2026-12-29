@@ -1,0 +1,451 @@
+{
+ "summary": "Phone menu (Jinguji's cell), the day before Imaizumi's birthday. Picking a contact starts a call: his empty office, Yodobashi Station (Kumano, or Kuki by mistake), the Meiji-gumi (Mizuno asks for help choosing Imaizumi's birthday present: sake, plush bear or necktie), Bar Kasumi (Kasumi or Manami, by time of day), Django, the SO-WHAT office (where the band is, and the hospital-name quiz), and Seihokudai General Hospital (Shimizu, Ishigami or nobody). Last four boxes are contact-list names.",
+ "tone_profile": "Dry, tired, self-mocking first-person narration. Calls are short and casual with friends; polite with the hospital and the band office. Mizuno's present gag is comic. The Kuki call is a short tense beat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, idle",
+   "pacing_hint": "one thought per box; prompt, choices, then self-mockery"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0016",
+   "mood": "hollow, a little sad",
+   "pacing_hint": "very short; silent dots then a sigh"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0054",
+   "mood": "wary, then close-call",
+   "pacing_hint": "calls are brisk; Kuki's shouting is clipped; Jinguji says nothing"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0136",
+   "mood": "comic, awkward",
+   "pacing_hint": "Mizuno rambles in dialect; Jinguji dry and resigned; ends with relief or guilt"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0249",
+   "mood": "warm, easy",
+   "pacing_hint": "short exchanges, friendly; Manami teasing"
+  },
+  {
+   "start_line_id": "0250",
+   "end_line_id": "0268",
+   "mood": "routine, flat",
+   "pacing_hint": "ringing then a short answer; no live show"
+  },
+  {
+   "start_line_id": "0269",
+   "end_line_id": "0325",
+   "mood": "courteous, practical",
+   "pacing_hint": "business-like call; small comedy in the hospital-name quiz"
+  },
+  {
+   "start_line_id": "0326",
+   "end_line_id": "0393",
+   "mood": "polite, subdued",
+   "pacing_hint": "receptionist formal; Shimizu gentle and worried"
+  },
+  {
+   "start_line_id": "0394",
+   "end_line_id": "0397",
+   "mood": "neutral",
+   "pacing_hint": "contact names only"
+  }
+ ],
+ "invariants": [
+  "Timeline: this scene is the day BEFORE Imaizumi's birthday (0067 'tomorrow is Imaizumi's birthday'); S31_006 is the birthday itself ('today'). The choice made here (sake / plush / necktie / refuse to help) must match what S31_006 says.",
+  "Present list is exactly three items: sake, plush toy, necktie (0080). The plush is a BEAR plush (0091); Jinguji had meant it as a joke (0092) and sees too late the plush was already on Mizuno's list (0093).",
+  "The necktie idea: Mizuno wants a tie with 'KING' written on it, 'the king of presents' (0102-0106). Wording must connect with S31_006 0158-0162, where the tie says 'King' and is 'custom-made'.",
+  "Sake branch: Imaizumi drinks sake (0083); Mizuno worries it is too obvious (0085).",
+  "Mizuno invites Jinguji to the Meiji-gumi office tomorrow as thanks (0109); Jinguji declines nervously and does not want to go at all (0112-0113).",
+  "If Jinguji refuses to help (0118-0122) Mizuno is disappointed and Jinguji feels bad; S31_006 0176-0188 follows up on this.",
+  "Mizuno's morning mail (0061): in one branch Jinguji has read it (0062), in the other not yet (0066). Both then reach the same choice (0071).",
+  "Kumano asks Jinguji not to phone the station much, because Kuki might answer and cause trouble (0028-0030). In the other branch Jinguji calls anyway and Kuki answers (0039).",
+  "Kuki never learns who the caller is; Jinguji stays silent (0041, 0044, 0047, 0050-0051). Kuki threatens a call trace (0049) and calls the caller a parasite (0046).",
+  "Kumano does not know what Jinguji is investigating (0026); he apologizes for 'yesterday' (0023, the Kuki incident).",
+  "Kasumi's 'Are you all right?' and Jinguji's 'the police did come' (0146-0147): police visited the bar after Gamou's death. Jinguji says he himself is fine (0149).",
+  "Django: SO-WHAT has no gigs booked there for a while (0261-0262, 0267).",
+  "Hospital quiz (0289-0298): the right answer is Seihokudai General Hospital, in Ichigaya; the two wrong choices are Nansaidai and Higashiyama. Each echo line repeats the choice's own name exactly; Shiohama corrects wrong answers.",
+  "Band is rehearsing at the studio White Road near Shinjuku South Exit (0312, 0325).",
+  "Shiohama has arranged with the nurse in charge that Jinguji may visit any time (0300).",
+  "Hospital calls: Shimizu is Eddie's nurse (0365), Ishigami is the attending physician (0342, 0347). Shimizu asks about the song (0371) and says nothing has changed with Eddie (0369).",
+  "Contact-list names (0394-0397): Lifeboat, Daijirou Hasegawa, Naoki Aoyama, Kazuo Sai."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is calling his own office, which nobody answers now that Youko is gone; a quiet jab at his loneliness."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = Good grief",
+   "subtext": "Self-directed sigh."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Kumano (the narrator recognizes him next line)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label is just 'male voice'; 0021 reveals it is Kuma."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, friends",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": "Nickname; bear pun not used here."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned cop talk (のう)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yesterday' refers to Kuki's interference at the station; Kumano apologizes."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Box 0025 is a cut-off sentence that continues in 0026."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji understands the reason: Kuki might pick up the phone."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Kuki (male voice until 0040)",
+   "addressee": "unknown caller",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "貴様",
+   "subtext": "Hostile 'you'; Kuki does not know it is Jinguji."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Kuki",
+   "addressee": "caller",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "いたずら電話",
+   "subtext": "Treats the silence as a prank call to the police."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Kuki",
+   "addressee": "caller",
+   "register_level": "insult",
+   "register_shift": null,
+   "idiom_or_pun": "ダニ = parasite (decided)",
+   "subtext": null
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Kuki",
+   "addressee": "caller",
+   "register_level": "threat",
+   "register_shift": null,
+   "idiom_or_pun": "ブタ箱 = the lockup (bible)",
+   "subtext": null
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Kuki",
+   "addressee": "caller",
+   "register_level": "threat",
+   "register_shift": null,
+   "idiom_or_pun": "逆探知 = trace the call",
+   "subtext": null
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "deferential yakuza, dialect (ちょる, ッス)",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = Boss",
+   "subtext": "Calls Jinguji 'Mr. Jinguji'; refers to Imaizumi as Boss."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tomorrow is Imaizumi's birthday."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "りすとあっぷ (hiragana loanword)",
+   "subtext": "Mizuno is proud of using a fashionable word; the comedy is that he writes it in hiragana as if unsure."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji restates the job to be sure: choose the present from the list."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さすがの兄貴も文句なし",
+   "subtext": "'Even the Boss, who is hard to please, can't complain.'"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had suggested the plush as a joke and had not expected a bear."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Mizuno",
+   "addressee": "himself/Jinguji",
+   "register_level": "muttering, dialect",
+   "register_shift": null,
+   "idiom_or_pun": "プレゼントのキング / キング",
+   "subtext": "'King of presents' links to the word KING printed on the tie (0106). Keep the same English word in all three boxes."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mizuno decides on a tie with KING written on it."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Invitation to the Meiji-gumi office; Jinguji hears it as a threat to his peace."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Startled."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やはり警察が来たようだな",
+   "subtext": "Police visited the bar; 'it seems' is his deduction, not a rumor."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She jokes that she should have said something funny to answer his small talk."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "朝は",
+   "subtext": "Refers to something earlier that day (phone call or visit); keep it as vague as the original."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり",
+   "subtext": "'As expected, you're bored too.' Jinguji picks the same word up in 0188; keep one repeated word so his complaint works."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "polite-casual",
+   "register_shift": "she slides into です/ます while coaxing him",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He came by the bar that day and is now phoning later."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "常連 = regular",
+   "subtext": null
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle 'don't push yourself to come'."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Jinguji",
+   "addressee": "office woman",
+   "register_level": "polite (探偵の神宮寺)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Introduces himself with his job; this is the band's office, not the band."
+  },
+  {
+   "line_id": "0279",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "cordial, old-fashioned (ですかな)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'job he was carrying' = the Gamou case, which Jinguji put ahead of Eddie's song."
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "narrator",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "エディ = 江戸 (Edo)",
+   "subtext": "Eddie is the nickname of Masakuni Edo; the English reader sees Eddie / Edo."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "gently corrects",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Correct name given; keep the three hospital names distinct."
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "exasperated, fond",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not even close.'"
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "approving",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks for the nurse in charge of Masakuni Edo; 'Shimizu' is the nurse's name."
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Brushes it off as not urgent."
+  },
+  {
+   "line_id": "0342",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "石神先生",
+   "subtext": "Doctor; 'Dr. Ishigami' is fine (professional title, not -sensei)."
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Embarrassed excuse for calling by mistake."
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "曲 = the song",
+   "subtext": "Eddie's lost song Jinguji is searching for."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

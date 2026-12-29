@@ -1,0 +1,179 @@
+{
+ "summary": "Garandou, the antique and pawn shop in Kabukicho. Jinguji hands its old owner (店長, Kankichi Hanada, folksy old man, 'お主', 'わし') his card or a sale item. The owner doesn't remember him until Hosokawa Eiji's case is mentioned (an old case); then each item gets the same fixed pattern: the owner offers half the purchase price, says a thing is not handled, or calls it junk. No smoking in the shop. Surroundings and antiques descriptions.",
+ "tone_profile": "Warm, dry comic: the owner is old, forgetful, gruff and honest; Jinguji is polite and slightly rueful. Narration afterwards: wry, appraising.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "relaxed",
+   "pacing_hint": "enters; owner's greeting"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0118",
+   "mood": "neutral",
+   "pacing_hint": "cannot smoke in the shop; settled recap and plan boxes"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0148",
+   "mood": "friendly, forgetful",
+   "pacing_hint": "card handed over; owner forgets him; Hosokawa case; electronics not bought; stolen goods warning; wallet"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0322",
+   "mood": "businesslike, repetitive",
+   "pacing_hint": "the same offer line for each item type; rings and lighter/cord are special"
+  },
+  {
+   "start_line_id": "0323",
+   "end_line_id": "0337",
+   "mood": "neutral",
+   "pacing_hint": "notebook, phone, move menu, leaving the shop"
+  },
+  {
+   "start_line_id": "0338",
+   "end_line_id": "0380",
+   "mood": "wry, appraising",
+   "pacing_hint": "descriptions: shabby shop, antiques, price tags"
+  }
+ ],
+ "invariants": [
+  "The owner (店長) speaks like an old man (わし, ～じゃ, お主) and is called 店長 in the labels; the shop is Garandou (ガラン堂).",
+  "Hosokawa Eiji (細川英二) is from an earlier case of Jinguji's; the owner still knows Eiji and his son (0127).",
+  "Policy: half the purchase price (基本的に買値の半額), stolen goods never bought, ring needs proof of purchase (0295-0296), cord and 100-yen lighter are 'junk'.",
+  "Keychains are not handled but someone might want them (0249-0252).",
+  "Jinguji is polite to the old man at first ('Long time no see', 0126) and casual after.",
+  "Some item words vary by branch: record, flexi disc, bag, watch, netsuke, lighter, whisky; each is its own branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0120",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, folksy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he can't place Jinguji"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "お主 = an archaic 'you' used by old men; translate as natural old-man speech, not 'thou'",
+   "subtext": "sudden recognition after Hosokawa Eiji's name"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "the owner",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he jogs the owner's memory with the Eiji Hosokawa case from before"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "機械関係 = machines, electronics",
+   "subtext": "the item is probably his cell phone; 0136 says selling it would hurt his work, so state it as electronics"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "買い取らん事もない = 'I won't say I won't buy it'",
+   "subtext": "a reluctant offer"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "the owner",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "幻の一枚 = a legendary rare disc",
+   "subtext": "海賊版 = bootleg; few pressed"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "私の言い値 = 'the price I name', i.e. his asking price for the deal",
+   "subtext": null
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "買値の半額 = half the price at which it was bought",
+   "subtext": "if you don't like it, go elsewhere"
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "someone might want such a keychain, so giving it away could bring something good"
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "ゴミ = trash",
+   "subtext": "the cord is junk, he'd want to be paid for taking it"
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "プラチナ = platinum",
+   "subtext": "a woman's ring, definitely platinum"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, firm",
+   "register_shift": null,
+   "idiom_or_pun": "鑑定書 = appraisal certificate",
+   "subtext": "no paperwork, no proof of purchase, so it could be stolen"
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ボロい = shabby, run-down",
+   "subtext": null
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "店長の声を背に = with the owner's voice at my back",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

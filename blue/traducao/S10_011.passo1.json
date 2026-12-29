@@ -1,0 +1,82 @@
+{
+ "summary": "South side of Central Park, rain stopped. He comes through the trees or back from under the footbridge (uncomfortable place). Cigarette lines, the story-state thoughts, a destination menu with Park North Side and Under the Bridge. Targets: surroundings (people returning, office workers' chatter), walkway (footbridges from the sub-center, the Metropolitan Government Building across it), streetlight (not lit yet), buildings (towering, same-looking, show off).",
+ "tone_profile": "Reflective, observational noir; mild personification of lamps and towers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "gloomy",
+   "pacing_hint": "arrival in the shade; back from the footbridge"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0113",
+   "mood": "waiting",
+   "pacing_hint": "cigarettes, thoughts and menus"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0121",
+   "mood": "neutral",
+   "pacing_hint": "destination menu"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0148",
+   "mood": "quiet, reflective",
+   "pacing_hint": "targets: surroundings, walkway, streetlight, buildings"
+  }
+ ],
+ "invariants": [
+  "Under the footbridge is where he goes next in the story; coming back, the place felt uncomfortable (0001-0002).",
+  "The Metropolitan Government Building is across the walkway (0132)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『歩道橋下』 = under the footbridge",
+   "subtext": "Place where he met the homeless/Asahina earlier; here only 'uncomfortable'."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『副都心』 = the sub-center (Nishi-Shinjuku)",
+   "subtext": "The footbridges extend from the skyscraper district."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "the streetlight",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "personification",
+   "idiom_or_pun": "『その役目が来るまで』 = until its turn comes",
+   "subtext": "The lamp waits silently to light at night."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『こいつ』 = this fellow (the streetlight)",
+   "subtext": "It's too early for it to assert itself."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『人の作るものは、どれも同じようなものばかり』 = things people build are all alike."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

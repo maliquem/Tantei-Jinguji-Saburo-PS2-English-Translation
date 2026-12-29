@@ -1,0 +1,43 @@
+{
+ "summary": "Inside Garandou, the antique pawn shop run by the old manager Hanada. Narration of the dusty shop and its owner; nearly all other boxes are ready.",
+ "tone_profile": "Nostalgic, warm, dry. The manager is folksy and old.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "nostalgic",
+   "pacing_hint": "arrival and the manager's greeting"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0391",
+   "mood": "dry, cozy",
+   "pacing_hint": "smoking bans, item talks and targets; branches separate"
+  }
+ ],
+ "invariants": [
+  "He cannot smoke inside the shop.",
+  "The manager is a good man despite looking scary (温厚)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "懐かしい雰囲気と匂い: he has been here before; the smell and mood feel familiar"
+  },
+  {
+   "line_id": "0361",
+   "resolved_subject": "the shop manager",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見た目は怖そう: he looks tough but shows a gentle temperament now and then"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

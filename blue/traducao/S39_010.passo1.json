@@ -1,0 +1,70 @@
+{
+ "summary": "Files of Yukihiko Togashi (35, Sep 13, O, internal affairs inspector, Special Division One) and Yasutaka Kuki (42, Dec 23, B, Superintendent, head of Organized Crime Countermeasures): Togashi the secretive, independent realist who loves animals; Kuki the brilliant, proud elite with a bullied youth, judo and kendo ranks, and a violent arrest.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Dry, bureaucratic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "dry, comic end",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0017",
+   "mood": "cold",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0020",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Togashi: Internal Affairs Inspector, Special Division One, Police Affairs Department, Metropolitan Police Department. Kuki's occupation takes two lines: Superintendent, Metropolitan Police Department, Yodobashi Station / head of Organized Crime Countermeasures Division. The second line starts with an empty colored label {c2}　{c0}: keep that pair of marks.",
+  "Togashi 35; Sep 13; O. Kuki 42; Dec 23; B.",
+  "Togashi: works in secret to expose stagnant practices; sometimes goes beyond the law on his own judgment (0004); a realist with no romance, not liked by women, does not mind (0005); loves animals: French bulldog, green iguana, red-eared slider, tropical fish; spends off-hours with animals (0006-0007).",
+  "Kuki: career bureaucrat (キャリア組); brilliant and big as a child, later too self-willed and bullied (0012-0013); studied for the civil service exams; entered Tokyo University straight from a famous prep school; precise, with an excellent record; dan ranks in judo and kendo; once beat a thief caught in the act half to death (0017).",
+  "Nothing here mentions Kuki's arrest or guilt; add none."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夢も希望も堅実なリアリスト is ambiguous: 'a realist with solid hopes and dreams' or 'a hard-nosed realist without dreams or hopes'",
+   "subtext": "the next clause says he lacks romance: keep a steady, unromantic realist"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "trailing ellipsis joke: his free time ends in play with animals",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鼻持ちならない奴 = insufferable; いじめ = bullying",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "半殺し = beat half to death; 現行犯 = caught in the act"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

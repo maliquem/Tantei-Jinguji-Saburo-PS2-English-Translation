@@ -1,0 +1,103 @@
+{
+ "summary": "Jinguji meets Takashina (the punch-bag man, a former boxing champion) in the square in front of Koma Theatre for the agreed boxing match; Jinguji wants answers about where Takashina was the day before yesterday. Before the bout Jinguji smokes a last cigarette, recalls pre-match smokes from his student boxing days and steels himself. Menu answers (items, phone, move) are mostly one-liners. Lifeboat members Chau, Saiga, Asou and Yabunaka and Togashi (internal affairs) are in the crowd. Takashina asks if he knows any technique; if Jinguji says he forgot, Takashina explains hook, straight, jab, uppercut, guard and sway.",
+ "tone_profile": "Gruff, sporty, a little theatrical; Takashina barks and sneers, Jinguji answers dry and calm. Short punchy lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "tense, confrontational",
+   "pacing_hint": "arrival, face-off"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0024",
+   "mood": "focused, nostalgic",
+   "pacing_hint": "last cigarette, quiet before the bell"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0078",
+   "mood": "excited crowd, resolve",
+   "pacing_hint": "target observations, all end on 'concentrate on the match'"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0119",
+   "mood": "wry, combative",
+   "pacing_hint": "dialogue, boxing tutorial"
+  }
+ ],
+ "invariants": [
+  "The match is a deal: if Jinguji gets through the rounds Takashina must talk; Takashina took it seriously ('so you really meant it').",
+  "Takashina did not drink this time and is in earnest.",
+  "Chau, Saiga, Asou (the person later called Emiko by error), Yabunaka and Togashi are all present as spectators.",
+  "Tutorial facts: hook = elbow bent, arcing from the side; straight = a straight line out and back on the same path; jab = short quick straights; uppercut = from below, upward, used close in; guard = block with arm/glove; sway = lean the upper body back to dodge; last one standing wins. Jinguji boxed in college.",
+  "The memo from Imaizumi lists Gamou's haunts and is now meaningless because Gamou is dead (prepared)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough, sneering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So you were serious' after Jinguji's earlier challenge."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Warning that he is not delicate and will not hold back; 'I'm not responsible for what you look like afterward'."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "'you dabbled in boxing as a student'",
+   "subtext": "Mocking; 'amateur' attitude toward Jinguji throughout the block."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A deadpan 'now that you mention it, I forgot' that provokes Takashina; he is half joking."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What a total greenhorn I'm stuck with'. Quote continues in the next box (no closing quote at the end of 0101 and 0102)."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "'amateur-san': the -san makes it more sarcastic",
+   "subtext": "Closes the quote opened across 0103-0113."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes the Lifeboat five (minus the dead man) and Togashi; the irony is that everyone he suspects showed up."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

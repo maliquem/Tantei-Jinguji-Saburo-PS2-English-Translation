@@ -1,0 +1,98 @@
+{
+ "summary": "Central Park entrance at night in misty drizzle. Free-roam box set: empty-pack variants (no vending machine in the park), smoking/plan variants, item descriptions, destination menu (park south/west/north sides, Yodobashi Police Station, Shinjuku Station West Exit, in front of FM building), and descriptions of surroundings, plaza, sky and buildings.",
+ "tone_profile": "Quiet, rainy, lonely noir narration in short dry sentences; the weather is personified (the sky 'in a bad mood'). Jinguji alone.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "damp, subdued",
+   "pacing_hint": "arrival lines"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "rueful",
+   "pacing_hint": "empty pack, no vending machine"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0119",
+   "mood": "dry, reflective",
+   "pacing_hint": "smoking and plan-of-day variants, short"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0154",
+   "mood": "neutral",
+   "pacing_hint": "items, notebook, phone and destination menus"
+  },
+  {
+   "start_line_id": "0155",
+   "end_line_id": "0171",
+   "mood": "atmospheric, lonely",
+   "pacing_hint": "mist, plaza, sky, skyscrapers: 2-3 boxes each"
+  }
+ ],
+ "invariants": [
+  "Night, drizzle and mist; Jinguji has no more cigarettes in the empty-pack variants and there is no vending machine in the park (ashtrays but no machine).",
+  "Destination labels must match the other park/station blocks: Park, South Side / Park, West Side / Park, North Side / Yodobashi Police Station / Shinjuku Station, West Exit / In Front of the FM Building (glossary and map labels).",
+  "Gamou is dead, so Imaizumi's memo is useless."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the weather",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「気分を損ねた天気」 = weather in a sulk (personified)",
+   "subtext": "Recurs in 0165: the sky is 'moody'."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「仕方ない」 = 'Oh well…', never 'It can't be helped'",
+   "subtext": "Gives up on buying cigarettes."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "「願わくは、人の心もそうありたいものだ」",
+   "subtext": "Smoke blends into any scene; he wishes hearts could blend in like that: loneliness."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "the trees",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「魔女の住む森」 = a forest where a witch lives (fairy tale)",
+   "subtext": null
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "the occupants of the blue tarps",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「主」 = the one who lives there",
+   "subtext": "The homeless residents of the plaza are away looking for shelter from the rain."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "the sky",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「秋の空」 = fickle autumn sky (proverbial for changeable moods)",
+   "subtext": "It is June, rainy season: even without being 'autumn', the sky changes its mind quickly."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

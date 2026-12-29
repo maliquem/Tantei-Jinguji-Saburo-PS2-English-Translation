@@ -1,0 +1,79 @@
+{
+ "summary": "On the cruiser: Pegasus, table, speakers, seats, a shelf with drawers, the curtain. Many copies. He must face the table to see what is on it. The curtain hides a clear sliding door that he used to get in; he cannot see outside; if the owner climbs aboard the boat will sway; there is no escape; he decides to wrap up early.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0073",
+   "mood": "suspicious",
+   "pacing_hint": "repeated Pegasus and table beats"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0086",
+   "mood": "wry",
+   "pacing_hint": "'I'm not a thief' beat"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0096",
+   "mood": "tense",
+   "pacing_hint": "curtain, no escape route"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "He came in through the clear sliding door between the deck and the cabin; it is closed now and the curtain is drawn.",
+  "If the owner climbs aboard, the boat will sway: his only warning. There is no way out if found.",
+  "The sky is overcast, so he could not even see a shadow approaching."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speakers, like the stereo, were brought in later."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compares with cars, where luxury means real leather seats."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺は泥棒ではないはずだが = 'I'm not a thief, am I?'",
+   "subtext": "Self-mocking aside."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sliding door behind the curtain separates the cabin from the deck."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あいにくの曇り空 = unfortunately overcast",
+   "subtext": "No shadow to warn him; do not conflict with 'clearing' remarks elsewhere."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,90 @@
+{
+ "summary": "Outside the mahjong parlor Toutensou, in rain and neon, in the same district. Shared hub pattern: cigarette purchase or no money, smoking and brooding over the Gamou job, Kuma and Momoi, then thoughts about Kabukicho's two faces (day and night), the lure of neon like flowers for butterflies. Menus lead to inside Toutensou, King, Pink Angels, In Front of Koma Theatre or Kabukicho. Targets: surroundings, the Toutensou building, its faded sign, the inside (heard from outside).",
+ "tone_profile": "Dry noir narration, atmospheric, nostalgic for old, dying places like the parlor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "faded, melancholy",
+   "pacing_hint": "arrival or leaving the parlor in the rain; cigarette purchase lines"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0087",
+   "mood": "thoughtful",
+   "pacing_hint": "shared state thoughts; independent short boxes"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0099",
+   "mood": "poetic, idle",
+   "pacing_hint": "the district's two faces; neon luring customers; rain and smoke"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0162",
+   "mood": "neutral",
+   "pacing_hint": "menus, save prompts; each destination box is one line"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0187",
+   "mood": "descriptive, nostalgic",
+   "pacing_hint": "targets: quiet back street, old building and sign, no voices from inside"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Location: in front of the mahjong parlor Toutensou (back from the main street, old and quiet).",
+  "Toutensou is old, rusted, with a faded sign, and almost empty of voices: locals only; this fits the manager's fear of Gamou.",
+  "Shared hub lines about Gamou's haunts are identical to S02_040.",
+  "Do not reveal what happens inside; this block is only outside the door."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bars, cabarets, mahjong parlors and game centers only show their true face after night falls; the sentence before says the area looks completely different by day."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二つの顔 = two faces (day and night)",
+   "subtext": "Both the town and the people have two faces."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "華やかなネオンで客を誘い込む = neon lures customers like flowers lure butterflies",
+   "subtext": null
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "サビ here = rust (錆), not a song chorus",
+   "subtext": "The building is rusted in many places from lack of repairs."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Target: the inside as heard from outside: no human voices, strange for this hour."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

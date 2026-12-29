@@ -1,0 +1,64 @@
+{
+ "summary": "In front of Yodobashi Police Station in the rain. Smoking-spot variants (no vending machine here, ashtray by the guardrail, feels odd to smoke in front of a police station), menu (go in, Central Park, Gamou's apartment, West Exit), targets: surroundings, Yodobashi station, entrance, riot shield.",
+ "tone_profile": "Uneasy, dry; police-station pressure and familiarity at once; self-aware about being a smoker.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "weary",
+   "pacing_hint": "arrives in the rain; the rainy season looks long"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0011",
+   "mood": "dry",
+   "pacing_hint": "no cigarettes, no vending machine, can't smoke calmly"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0100",
+   "mood": "wry",
+   "pacing_hint": "job reminders (copies) and smoking in front of the police"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0158",
+   "mood": "calm",
+   "pacing_hint": "menu: go in, other places, save"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0182",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, station, entrance, shield"
+  }
+ ],
+ "invariants": [
+  "Yodobashi Police Station covers Shinjuku Station area (Kabukicho included); Jinguji visits often for information and knows many officers (Kuma and others); otherwise only for license renewal (0166-0170).",
+  "There is an ashtray by the guardrail outside; smoking is allowed but feels guilty.",
+  "The riot shield is duralumin, the kind riot police carry; shootings occur a few times a year (0178-0182).",
+  "Rainy season: 'this year's will be long' (0001).",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: he'd rather not need the police for anything except license renewal."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shield is for a few shooting incidents a year, in a place that is a mild show of force."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

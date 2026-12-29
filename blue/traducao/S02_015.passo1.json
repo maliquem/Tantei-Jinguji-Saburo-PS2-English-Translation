@@ -1,0 +1,327 @@
+{
+ "summary": "The lottery booth by the station exit. A bored young clerk (Kisae Oota, early-2000s gal slang) does her nails; she calls Jinguji 'the million-yen mister' after his win. Jinguji half-recognizes her but cannot place her. Branches: first visit, repeat visits, reactions to items (card, canned coffee, bags, watch, ring), questions (work, lottery, Gamou, what she noticed), the scratch card (200 yen, three matching numbers, top prize 1,000,000 yen), and targets (booth, clerk, lottery tickets).",
+ "tone_profile": "Comic. Kisae: bubbly, bratty gal slang ('totally', 'like', 'for real'), constant boyfriend talk, never mean. Jinguji: dry, resigned, polite, slightly dazed. Narration: wry fatigue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, puzzled",
+   "pacing_hint": "first sight of the clerk; déjà vu; she greets the million-yen mister"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0081",
+   "mood": "routine, dry",
+   "pacing_hint": "cigarette gags; thoughts about luck, the clerk, the lottery"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0140",
+   "mood": "comic, awkward",
+   "pacing_hint": "item reactions: each a short Kisae monologue with Jinguji's deadpan replies"
+  },
+  {
+   "start_line_id": "0141",
+   "end_line_id": "0155",
+   "mood": "idle",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0181",
+   "mood": "observational",
+   "pacing_hint": "target descriptions: booth, clerk"
+  },
+  {
+   "start_line_id": "0182",
+   "end_line_id": "0246",
+   "mood": "comic, increasingly exasperated",
+   "pacing_hint": "Kisae slang; first conversation and repeat visits"
+  },
+  {
+   "start_line_id": "0247",
+   "end_line_id": "0270",
+   "mood": "playful",
+   "pacing_hint": "Q and A menu: work, lottery, Gamou, what she saw"
+  },
+  {
+   "start_line_id": "0271",
+   "end_line_id": "0282",
+   "mood": "wry, tempted",
+   "pacing_hint": "scratch card talk and the prompt to buy one"
+  }
+ ],
+ "invariants": [
+  "Kisae Oota (店員) is the lottery clerk: she says she is 20 (0254), though the file gives 18; keep 20 as written. She calls Jinguji オジサン ('mister') and 'the million-yen mister' (100万円のオジサン); he hates the nickname. She speaks of herself in third person once ('Kisae-wise', 0129).",
+  "Scratch card: 200 yen each, scratch off, three of the same number wins; top prize 1,000,000 yen (0257-0258, 0274). Jinguji won the top prize earlier.",
+  "Jinguji feels he has met Kisae before but cannot place her (0003, 0034, 0170, 0172-0175, 0188 'strong déjà vu'). Do not explain why; keep it vague.",
+  "ＱＵＩｚ (0093) is a password: copy as QUIz exactly (QUI uppercase, z lowercase) with {c2}{c0}; she calls it a charm for bad luck. Do not translate it.",
+  "The boyfriend: カレ / 彼氏 (boyfriend) and プーちゃん ('Pu-chan', slang for jobless: 'my boyfriend's out of work so I have it hard', 0255).",
+  "0176-0181, 0212-0215: she ignores or dismisses him; he gives up politely.",
+  "Items: bag branches are different items (no brand 0097, spring new release 0104, the bag she wanted for her birthday 0112); ring 0131 is the Central Park find."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Million-yen mister': joke on his win"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "あそ = あっそ ('oh, okay')",
+   "subtext": "Flat reaction"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "当たるも八卦、当たらぬも八卦 = fortune telling hits or misses (hit or miss)",
+   "subtext": "Applied to the lottery"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人を食った = cheeky, insolent",
+   "subtext": null
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ナンパ = picking up a girl",
+   "subtext": "She assumes the card is a pick-up line"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ボケちゃった = 'gone senile / spaced out'",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ナンパするつもり = 'trying to hit on me with a canned coffee?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ＱＵＩｚ = code, copy as QUIz",
+   "subtext": "A charm 'for when you are unlucky'; 0096 Jinguji realizes talking to her is what counts as unlucky"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ノーブランド = no-name brand; マジ勘弁 = 'seriously, no way'",
+   "subtext": null
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "シブイ = tasteful in an old-guy way",
+   "subtext": "Teasing: antenna up, or you won't get a girl"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "『金がねえ！』 = quoting the boyfriend's reply",
+   "subtext": "Outraged"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Give it to me and I'll date you behind my boyfriend's back': joking, flirtatious"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "パチもの = a fake, a knockoff",
+   "subtext": null
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "キサエ的には = 'as far as Kisae is concerned' (third person)",
+   "subtext": "First time her name is spoken"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "バツイチ = divorced once",
+   "subtext": null
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ついてる = lucky",
+   "subtext": "Contrasts with 'unlucky' in 0095-0096"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ヤッバー = 'whoa, yikes'",
+   "subtext": null
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "メアドとか、ＮＧ = 'no email addresses'; ケータイチェック = checks my phone",
+   "subtext": null
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "アウトオブ眼中 = mashed-up English 'out of' + 眼中 (field of vision/attention)",
+   "subtext": "0223 Jinguji repeats it in confusion: recreate a mangled English idiom he can echo"
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ソッコー = right away; テル = phoned (telephone)",
+   "subtext": null
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "キモ良かった = 気持ち良かった cut short ('was it good/did it feel good')",
+   "subtext": "0236 Jinguji hears キモ as 'gross'"
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ラッキーメン = 'lucky man'",
+   "subtext": null
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ハッピー配達人 = 'happy delivery person'",
+   "subtext": "Joke: she would be the one handing out the win"
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "じゃっかん、ってゆーか、わりかし = hedging slang",
+   "subtext": null
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "２０ = her age as stated",
+   "subtext": null
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "プーちゃん = jobless boyfriend ('Poo')",
+   "subtext": "She's the breadwinner"
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "枯れたリーマン = washed-up salarymen",
+   "subtext": "Flatters him"
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Gamou? Who?': she repeats the name, doesn't know it"
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "ケンメー = 懸命 (hard-working)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

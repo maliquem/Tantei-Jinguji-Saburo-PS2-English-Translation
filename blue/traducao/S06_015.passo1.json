@@ -1,0 +1,320 @@
+{
+ "summary": "Outside the White Road studio entrance (rain, a new building near the South Exit in a quiet residential area). Branches: first arrival and finding the sign; coming back; leaving after hearing the song. Move menu, filler, targets: surroundings, building, sign, car.",
+ "tone_profile": "Quiet, rainy, reflective; mounting musical longing; self-deprecating about being a suit in a band's world.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wistful, hopeful",
+   "pacing_hint": "finds the sign and goes in; returns by instinct; leaves moved by the song"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0140",
+   "mood": "idle",
+   "pacing_hint": "shared filler (one line each)"
+  },
+  {
+   "start_line_id": "0141",
+   "end_line_id": "0154",
+   "mood": "neutral",
+   "pacing_hint": "report-first refusal, menu, enter/not enter, map lines"
+  },
+  {
+   "start_line_id": "0155",
+   "end_line_id": "0165",
+   "mood": "anticipating",
+   "pacing_hint": "target Surroundings: quiet block, eagerness to show them"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0173",
+   "mood": "dry",
+   "pacing_hint": "target Building: new, rehearsals, jazz in the ears"
+  },
+  {
+   "start_line_id": "0174",
+   "end_line_id": "0180",
+   "mood": "dry",
+   "pacing_hint": "target Sign: reads White Road, stylish"
+  },
+  {
+   "start_line_id": "0181",
+   "end_line_id": "0186",
+   "mood": "wry",
+   "pacing_hint": "target Car: parked, probably the band's"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. It is raining (0004 'rain pouring', 0156, 0170). The studio is in a quiet residential area (0093), a new building, second floor per the glossary.",
+  "0004-0006: coming out after hearing the band play 'Blue Over the Blue': only fragments are known, but it is wonderful; he wants it complete; his chest is warm for the first time in a long while.",
+  "0141 refusal: he should report to the band; no time for detours. 0143 he goes in up the stairs; 0144 no need to go in again.",
+  "Map lines: 0150 'I headed for South Exit Vision'; menu entries 中に入る (Go In), 他の場所へ, 南口ビジョン前, 新宿駅南口.",
+  "ビル target (0166-0173) is this studio building, not the office building of the glossary entry for ビル. 車 target (0181-0186) is a parked car, likely the band's, not J's own car (glossary entry 車).",
+  "0090-0091: J went to university and was once dragged to a friend's band practice: a fact, years back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やっと / 見つける事が出来た",
+   "subtext": "He finally finds the sign after searching; relief."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (his feet)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無意識に足が向いてしまったようだ",
+   "subtext": "'My feet seem to have brought me here by themselves': ようだ = honest surprise at his own behavior."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "曲の余韻に浸りながら / 降りしきる",
+   "subtext": "Lingering in the song's afterglow; the rain falls steadily."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『ブルー、オーバー・ザ・ブルー』",
+   "subtext": "Song title in 『』: 'Blue Over the Blue'. Only fragments are known, yet it is wonderful."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "久々に熱いもの",
+   "subtext": "His chest is warm 'for the first time in a long while': the lonely-detective subtext."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この楽譜を渡して、意見を聞く",
+   "subtext": "Plan: hand over the score and hear their opinion; the score is Eddie's (unnamed here)."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "躇躊",
+   "subtext": "Typo for 躊躇 (hesitate): a man in a suit hesitates to go into a studio."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "付き合わされた",
+   "subtext": "付き合わされた = got dragged along (mildly unwilling) to a friend's practice in his student days."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かげがえのない",
+   "subtext": "Typo for かけがえのない (irreplaceable); every minute in a studio is precious to would-be musicians."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "閑静な住宅地",
+   "subtext": "Quiet residential area; the South Exit din does not reach here."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "寄り道をしている場合ではない",
+   "subtext": "'No time for detours': refusal line when he picks another place; report first."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゆっくりと階段を踏み出した",
+   "subtext": "He steps onto the stairs slowly; the studio is upstairs."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう入る必要はないな",
+   "subtext": "No reason to go in again now."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ジャズの奇跡を見たい",
+   "subtext": "Rhetorical question to himself: he too wants to see the 'jazz miracle'. Keep 'miracle'."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "異質な空間に迷い込んで",
+   "subtext": "Dim rainy empty street: feels like wandering into an alien space."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "テンションが上がってしまう",
+   "subtext": "テンション = excitement (not stress): his spirits rise as he goes in."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "・・・なるほど",
+   "subtext": "He understands: the song will not come together easily."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "胸は高鳴った",
+   "subtext": "His heart beats faster at the thought of showing them."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どうやら、俺も / 楽しみにしているようだ",
+   "subtext": "Realization about himself: he too looks forward to it. ようだ here is true self-observation."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "興味をそそられる仕事",
+   "subtext": "A job rarely this engaging: he finds it personally interesting."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出来て日が浅い",
+   "subtext": "The building is newly built."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "通ってみるか",
+   "subtext": "Maybe he will come back now and then; hope to hear them again."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺の気のせいだろうか？",
+   "subtext": "A question to himself: is the uncanny feeling only his imagination?"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "耳には少なからず、彼らのジャズが残っている",
+   "subtext": "Their jazz still rings in his ears: a lasting effect."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どうやら、ここで / リハーサルしているようだ",
+   "subtext": "Sign reads 'White Road'; he infers they rehearse here."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺の力の源",
+   "subtext": "'Their music is the source of my strength': a heartfelt line, keep the weight."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "こんな俺が言うのもなんだが・・・",
+   "subtext": "'Not that someone like me is one to judge': the sentence trails off."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "これは彼らのだろうか",
+   "subtext": "He wonders whether the car is the band's; the car is not his."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "車を見ていても仕方がない",
+   "subtext": "'No point in staring at the car': 仕方がない = pointless, not 'it can't be helped'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

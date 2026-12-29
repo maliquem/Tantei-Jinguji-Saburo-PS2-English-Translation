@@ -1,0 +1,39 @@
+{
+ "summary": "Greeting from Yamaguchi, president of Work Jam Co.: thanks the player for enjoying the hard-boiled world of Jinguji 9 (KIND OF BLUE), promises to keep aiming to be the only one in mystery adventure games, asks for continued support.",
+ "tone_profile": "Corporate polite (desu/masu), earnest and short; a company president's note to players.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "earnest, formal",
+   "pacing_hint": "Heading, then three short paragraphs, closing heading."
+  }
+ ],
+ "invariants": [
+  "Speaker: Yamaguchi, president of Work Jam Co., Ltd. (株式会社 = Co., Ltd.; （株）in the heading).",
+  "Title: 神宮寺９ = Jinguji 9, with ＫＩＮＤ　ＯＦ　ＢＬＵＥ in parentheses; write KIND OF BLUE in capitals as the original.",
+  "Company aims to be the 'only one' in mystery adventure games (オンリーワン, not 'number one').",
+  "Heading framed by ■ with {c2}."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Yamaguchi",
+   "addressee": "players",
+   "register_level": "polite business",
+   "register_shift": null,
+   "idiom_or_pun": "自信作 = a work we are proud of; 堪能する = to savor fully",
+   "subtext": "Self-promotion in a humble voice."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Work Jam",
+   "addressee": "players",
+   "register_level": "polite business",
+   "register_shift": null,
+   "idiom_or_pun": "オンリーワン = 'the only one' (a Japanese catchphrase from a popular song: not number one but only one)",
+   "subtext": "Aim to be unique rather than first."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

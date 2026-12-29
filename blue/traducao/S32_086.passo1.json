@@ -1,0 +1,87 @@
+{
+ "summary": "Below deck, the bedroom: a giant bed filling the room, a gaudy mirror, a door to a tiny toilet. Jinguji jokes that he would sleep better in his usual chair and that he would shrink the bedroom for a bigger toilet.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "amused",
+   "pacing_hint": "bed, cabin"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0014",
+   "mood": "dry",
+   "pacing_hint": "mirror"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0021",
+   "mood": "wry",
+   "pacing_hint": "toilet"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "The bed is about king size, bigger than most hotels provide.",
+  "The toilet is barely big enough for one adult."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His usual chair = the office chair he naps in."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "高級志向の趣味の悪さ = the bad taste of luxury-seeking",
+   "subtext": "Wood-grain or gold finishes do not change the quality; mild sneer."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mirror: impractical; used to check one's face on waking, or for other uses."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Or some other use...': leave the ambiguity (innuendo)."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence ends on a comma-style 'のだろうが、' and continues into 0021."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would give up part of the bedroom for a bigger toilet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

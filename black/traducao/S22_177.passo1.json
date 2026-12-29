@@ -1,0 +1,44 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Park search, north side: under the bench (something glints), the bench, pay phone, shrubbery, this area. He finds the keychain: a pink dog with glasses and a bat, exactly as Chou described, and decides to take it to Chou.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0058",
+   "mood": "patient, glint teased",
+   "pacing_hint": "search boxes"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0166",
+   "mood": "find and relief",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Chou described the keychain: a pink dog with glasses holding a bat.",
+  "He finds it in the shade of a bench leg and heads to Chou's bench.",
+  "Other finds (gum, a pull tab, a 10-yen coin in the coin return, a fast-food cup, a cigarette butt) are irrelevant junk."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou (indirect)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the keychain is Chou's; 長さん was describing this one"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すごいデザイン = a wild, odd design (wry)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

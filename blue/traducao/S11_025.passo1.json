@@ -1,0 +1,27 @@
+{
+ "summary": "Shinjuku Station West Exit by day in the rain: crowds going underground, the station building, taxi rotary, highway buses. Jinguji muses that his work is carefree. No dialogue.",
+ "tone_profile": "Observational, dry humor, light.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0196",
+   "mood": "idle, wry",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "People use underground passages when it rains (0172)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "Wry remark: trying to avoid rain on a rainy day is odd in itself. ROLE: dry humor.",
+   "subtext": "Not a literal idiom."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

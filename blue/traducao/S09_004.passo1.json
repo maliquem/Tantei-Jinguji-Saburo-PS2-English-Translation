@@ -1,0 +1,101 @@
+{
+ "summary": "Bar Kasumi (Kasumi and Manami). Jinguji enters; greetings; cigarette lines; much of the scene is ready. The unready boxes: Kasumi's 'we're not open yet', narration describing the bar's lighting, Kasumi (elder sister) and Manami (younger sister), their small talk about work and rain, and Jinguji ordering again.",
+ "tone_profile": "Warm, melancholy bar atmosphere; Kasumi polite and soft (desu/masu), Manami casual and sing-song; Jinguji relaxed and dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "relaxed greeting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0377",
+   "mood": "convivial",
+   "pacing_hint": "mostly ready lines"
+  },
+  {
+   "start_line_id": "0378",
+   "end_line_id": "0382",
+   "mood": "appreciative",
+   "pacing_hint": "slow descriptive"
+  },
+  {
+   "start_line_id": "0383",
+   "end_line_id": "0544",
+   "mood": "tender observation",
+   "pacing_hint": "short exchanges with Kasumi"
+  },
+  {
+   "start_line_id": "0545",
+   "end_line_id": "0575",
+   "mood": "gentle concern, mild comic",
+   "pacing_hint": "Kasumi tells him to stop drinking"
+  },
+  {
+   "start_line_id": "0576",
+   "end_line_id": "0589",
+   "mood": "sisterly warmth, rain gloom",
+   "pacing_hint": "short chat with Manami"
+  },
+  {
+   "start_line_id": "0590",
+   "end_line_id": "0694",
+   "mood": "convivial",
+   "pacing_hint": "jukebox and closing lines, mostly ready"
+  }
+ ],
+ "invariants": [
+  "Kasumi Amanuma is the elder sister and the bar's real owner; Manami is the younger sister and a hostess.",
+  "Kasumi uses 'Mr. Jinguji' (polite); Manami says 'Jinguji' and teases 'mister' only when joking.",
+  "Jinguji is drinking in daytime in some branches and Kasumi gently stops him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji (not yet recognized)",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": "「まだ・・・・」: 'not yet (open)'; she apologizes automatically, then recognizes him.",
+   "subtext": "she turns warm at 0015."
+  },
+  {
+   "line_id": "0538",
+   "resolved_subject": "Jinguji, about Kasumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「長女」: eldest daughter (of two), so she had to be the strong one.",
+   "subtext": "their parents are dead; she carries the bar."
+  },
+  {
+   "line_id": "0565",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual apology",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he ordered another drink after being told to stop; Kasumi's laugh is kind, she thinks he is tired."
+  },
+  {
+   "line_id": "0582",
+   "resolved_subject": "Jinguji, about Manami",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she can also be a handful at times."
+  },
+  {
+   "line_id": "0584",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks why she sighed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

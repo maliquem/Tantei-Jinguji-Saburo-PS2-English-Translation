@@ -1,0 +1,62 @@
+{
+ "summary": "At the torii of Hanazono Shrine (facing Meiji Avenue) at night or dusk; description of the shrine, torii and komainu, and the choice to move to the Lifeboat or Yabunaka's house.",
+ "tone_profile": "Calm, reflective; a pause from the case. Light cultural commentary.",
+ "beats": [
+  {
+   "start_line_id": "S13_071_0000",
+   "end_line_id": "S13_071_0123",
+   "mood": "arrival, choices",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_071_0124",
+   "end_line_id": "S13_071_0144",
+   "mood": "serene, reflective",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "The torii faces Meiji Avenue; the Lifeboat is behind the shrine.",
+  "Hanazono Shrine is said to be older than the Edo shogunate; records were lost to the great earthquake and air raids.",
+  "Choices: Somewhere Else, Lifeboat, Yabunaka's House (labels reused in other blocks), Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_071_0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「喧躁」",
+   "subtext": "Misprint for 喧騒 (hubbub); translate as noise/clamor."
+  },
+  {
+   "line_id": "S13_071_0131",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「江戸幕府が開かれるよりも古い」",
+   "subtext": "Older than the founding of the Edo shogunate (early 1600s)."
+  },
+  {
+   "line_id": "S13_071_0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「大震災や空襲」",
+   "subtext": "The Great Kanto Earthquake and the wartime air raids."
+  },
+  {
+   "line_id": "S13_071_0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「赤い色を神聖な色」",
+   "subtext": "Red as a sacred color (torii, temple pillars); he wonders about Chinese influence."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

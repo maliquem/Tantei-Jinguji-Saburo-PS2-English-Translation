@@ -1,0 +1,84 @@
+{
+ "summary": "Day, cloudy after rain. Jinguji stands in front of the Yamaguchi International Japanese Language School in Nishi-Shinjuku, where Chau studies. Branches: arrival (a mail alert), no-smoking and smoking-state variants (same thoughts as S13_032), and target descriptions of the surroundings, the building, the plate and the entrance. Map-menu choices go to Shinjuku Station West Exit or Asou Emiko's home.",
+ "tone_profile": "Dry, observant narration; small social remarks about the school, foreign students and Nishi-Shinjuku. No dialogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "flat",
+   "pacing_hint": "arrival, mail alert, cigarette states; short"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0057",
+   "mood": "focused, rising resolve",
+   "pacing_hint": "inner thoughts repeated from S13_032 (ready by reference)"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0126",
+   "mood": "idle, observant",
+   "pacing_hint": "waiting thoughts about students, building, weather; items, menus, save"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0147",
+   "mood": "observant, a little ironic",
+   "pacing_hint": "targets: surroundings, building, plate, entrance; two or three boxes each"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. School = Yamaguchi International Japanese Language School (山口国際日本語学校), Chau's school, on the west side of Shinjuku near the skyscrapers.",
+  "Map-menu labels must be identical in every scene: 麻生恵美子宅 (Asou Emiko's home; first appears at 0121, copied in later blocks) and 日本語学校 (decided label 'Yamaguchi School').",
+  "Many students are Asian; the narrator thinks they learn Japanese to work in Japan, as Chau did.",
+  "Rain has stopped for the first time in a while (0066) but the sky is still overcast."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he links the students to Chau (who is here to work in Japan)"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「久々に雨が上がった」 = the rain has finally let up",
+   "subtext": "the gray sky still weighs on his mood"
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "menu label",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "「麻生恵美子宅」 = Asou Emiko's home",
+   "subtext": "limit about 20 characters; same English in S13_034, S13_038, S13_041, S13_044"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "the plate (school ad)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「謳い文句」 = sales pitch (employment rate, famous teachers)",
+   "subtext": null
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「外人」 = foreigners (the narrator's plain, old-fashioned word)",
+   "subtext": "even Kabukicho has fewer foreigners than this school"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,286 @@
+{
+ "summary": "Phone menu, part 4 (late case: Jinguji has taken on Kuki's defense; Eddie has woken once and gone back under). Branches: Yodobashi (Miyoshi on the evidence against Kuki; Kobayashi busy with the case), Meiji-gumi (a goon who now recognizes Jinguji), Bar Kasumi, Django, Office SO-WHAT (the band rehearses at White Road, but only from the evening), hospital (Eddie woke up today then lapsed again; Shimizu and Ishigami say waking again is nearly impossible and his condition is very dangerous), Lifeboat (Mika, or Sai who apologizes for the earlier attack and asks if the five had a reason, or the Mika/Sai skit again), Hasegawa (no new information).",
+ "tone_profile": "Dry, tired noir; more sober than earlier parts because the case is serious (Kuki, Eddie dying), with the same light comic relief in the goon, the Lifeboat skit and Sai's quick mood changes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "empty, wry",
+   "pacing_hint": "same opening as S31_007"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0089",
+   "mood": "serious, businesslike",
+   "pacing_hint": "Yodobashi: Miyoshi quietly says the evidence is complete and offers to show it; Kobayashi rushed, then supportive"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0121",
+   "mood": "comic, hostile",
+   "pacing_hint": "Meiji-gumi goon: first call as before, second call he recognizes Jinguji"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0230",
+   "mood": "warm, idle",
+   "pacing_hint": "Bar Kasumi"
+  },
+  {
+   "start_line_id": "0231",
+   "end_line_id": "0268",
+   "mood": "flat, brisk",
+   "pacing_hint": "Django, Office SO-WHAT (rehearsal is in the evening)"
+  },
+  {
+   "start_line_id": "0269",
+   "end_line_id": "0339",
+   "mood": "grave, restrained",
+   "pacing_hint": "Hospital: Eddie woke once and relapsed; the doctor is blunt; Jinguji says he knows"
+  },
+  {
+   "start_line_id": "0340",
+   "end_line_id": "0451",
+   "mood": "tired, comic",
+   "pacing_hint": "Lifeboat: Mika says Aiko is busy; Sai apologizes then bounces back; the Mika/Sai skit; the Mika/Sai in-the-garden interruption"
+  },
+  {
+   "start_line_id": "0452",
+   "end_line_id": "0468",
+   "mood": "flat, polite",
+   "pacing_hint": "Hasegawa: nothing new, mutual report; then bare phone-book labels"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are non-sequential.",
+  "Jinguji accepted Kuki's request (the 依頼). Kobayashi and Miyoshi know this and say so. Miyoshi: the evidence is all in; he can see it at the station whenever he likes.",
+  "Kobayashi branch A: very busy, talking to someone else mid-call, 'a new case' (new, not Kuki's); branch B: busy with Kuki's case; he says he'll help as much as he can. Both stand as written.",
+  "Meiji-gumi: goon is not Mizuno. In the repeat call he recognizes Jinguji from before ('you again') and threatens 'I'll cut you up' (バラす here means kill/dismember, not 'reveal a secret').",
+  "Office SO-WHAT: the band rehearses at White Road, but only from the evening today. Nothing about their location by day.",
+  "Eddie woke once (earlier today in the story) and then slipped back into his usual state. Shimizu: Jinguji already knows; Ishigami: waking again is practically impossible, and the waking itself made his condition much more dangerous.",
+  "Sai apologizes for the Lifeboat five attacking Jinguji ('that was a mess the other day'); says they are not bad people, 'not any more'; Jinguji says he understands and roughly why; Sai says he doesn't really want to know but asks if their actions had a real meaning; Jinguji says yes. Do NOT say what the reason is.",
+  "Mika branch: Aiko is there but busy; Mika offers to pass a message; Jinguji declines.",
+  "Mika/Sai skit repeats S31_009 (fake breakup scene). Mika branch 3: Mika says she's busy; Sai calls out something he found in the garden.",
+  "Hasegawa is Kuki's court-appointed lawyer. Neither has new information; Hasegawa will contact him immediately if anything turns up.",
+  "Last two boxes are phone-book labels: Naoki Aoyama, Kazuo Sai."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The voice sounds different from usual (more subdued); he guesses Miyoshi."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, quiet",
+   "register_shift": "drops her usual bubbly tone",
+   "idiom_or_pun": "九鬼警視の事件 = the Superintendent Kuki case",
+   "subtext": "She is serious: the case is real."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "依頼を受けられたんですか = have you taken the job?",
+   "subtext": "Kuki hired Jinguji (from the detention center)."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "一通り証拠は揃ってます = the evidence is all there",
+   "subtext": "A hint she does not think much of his chances; she is neutral."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Kobayashi",
+   "addressee": "someone else in the room",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hey! …' then 'Not that way!' is shouted at a colleague, not at Jinguji."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yeah, that's right…' is given; confirming he took Kuki's job."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I figured you'd turn it down'; not a reproach."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "unnamed Meiji-gumi member",
+   "addressee": "Jinguji",
+   "register_level": "thuggish",
+   "register_shift": null,
+   "idiom_or_pun": "呼び捨て = bare name, no title",
+   "subtext": "Same gag as S31_008: Jinguji only said 'Imaizumi'."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "unnamed Meiji-gumi member",
+   "addressee": "Jinguji",
+   "register_level": "thuggish",
+   "register_shift": null,
+   "idiom_or_pun": "テメェ、あの時の = you're the one from that time",
+   "subtext": "He recognizes the voice from the earlier call; Jinguji does not recognize him."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "unnamed Meiji-gumi member",
+   "addressee": "Jinguji",
+   "register_level": "thuggish",
+   "register_shift": null,
+   "idiom_or_pun": "また掛けてきたら思ったら (typo for かと思ったら)",
+   "subtext": "'Just when I thought you'd called again…' the sentence is garbled by anger."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "unnamed member",
+   "addressee": "Jinguji",
+   "register_level": "thuggish",
+   "register_shift": null,
+   "idiom_or_pun": "バラす = take apart, kill",
+   "subtext": "Threat to kill and dismember him, not 'reveal'."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "SO-WHAT office woman",
+   "addressee": "Jinguji",
+   "register_level": "business polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yes, but the schedule starts from the evening.'"
+  },
+  {
+   "line_id": "0308",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, excited then sad",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eddie woke today but 'then soon…' he slipped back. Jinguji answers 'I know'; he was told or there."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "奇跡に近い = close to a miracle",
+   "subtext": "Dr. Ishigami says waking even once was nearly a miracle, so waking again is unlikely."
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quiet agreement to her 'please (find the song)'."
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "measured, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's probably the waking up that hit him hard' (the awakening drained him)."
+  },
+  {
+   "line_id": "0346",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "no formality now (Jinguji too)",
+   "idiom_or_pun": null,
+   "subtext": "Aiko is there but busy. In this branch Jinguji speaks casually to Mika."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "この前は散々だったな = that was a mess the other day",
+   "subtext": "He means the assault by the five on Jinguji, and apologizes."
+  },
+  {
+   "line_id": "0361",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's right!' - Sai instantly accepts Jinguji's 'you needn't apologize'; Jinguji thinks he switches moods fast (0362)."
+  },
+  {
+   "line_id": "0366",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I roughly know the reason too.' Stay vague; the reason is not stated."
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd rather not know, but did their actions have a real meaning?' Jinguji says yes."
+  },
+  {
+   "line_id": "0424",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "また遊ぼうや = let's play again",
+   "subtext": "He calls the skit 'playing'."
+  },
+  {
+   "line_id": "0439",
+   "resolved_subject": "Sai (off-line voice)",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai shows Mika something he found while playing in the garden; Jinguji hears and teases that they seem busy; Mika is caught out (げっ)."
+  },
+  {
+   "line_id": "0457",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Neither side has anything new."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

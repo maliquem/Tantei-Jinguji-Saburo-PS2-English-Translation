@@ -1,0 +1,76 @@
+{
+ "summary": "Bonus case: Youko thought the letter ticked like a time bomb, then realises it was her own phone sound. The letter is from the Fantastic Bravos, who challenge Jinguji to a riddle and tell him to come to Hanamaru Park's clock by 3 p.m. Youko vows to beat them herself; Jinguji asks for an ambulance.",
+ "tone_profile": "Comic: Youko panicky then proud; the villain's letter is cocky and taunting; Jinguji barely conscious.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "Comic, then cocky letter, then comic finish",
+   "pacing_hint": "Alarm, reveal, letter, vow"
+  }
+ ],
+ "invariants": [
+  "The ticking was Youko's own phone (私の音), not a bomb.",
+  "Letter signed by the Fantastic Bravos, who regret being fought by Jinguji; they say come to the clock at Hanamaru Park by 3 p.m. and 'two animals will tell you where we are'.",
+  "The Fantastic Bravos are the same 'cheeky group' Youko has met before (またあの小生意気な連中).",
+  "Jinguji is hurt and asks for an ambulance (the letter blow/fall left him injured).",
+  "0010-0013 are the letter text read aloud (no speaker label): taunting male gang voice; 貴様 for 'you'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ticking was her own phone; the original is 'that was my sound', comic."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "the Fantastic Bravos (letter)",
+   "addressee": "Jinguji",
+   "register_level": "cocky, rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Remember us? You'll regret picking a fight with the Fantastic Bravos.'"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "the Fantastic Bravos",
+   "addressee": "Jinguji",
+   "register_level": "insulting (貴様, 鈍い頭)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If you want to catch us, solve our riddle with your dull head.'"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "the Fantastic Bravos",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二匹の動物",
+   "subtext": "'Two animals will tell you where we are': the riddle hook for S33_033-035. Keep 'two animals'."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko knows the gang from before."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dying-quail comic 'ambulance'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

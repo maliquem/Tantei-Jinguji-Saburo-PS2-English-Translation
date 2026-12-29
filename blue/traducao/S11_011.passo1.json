@@ -1,0 +1,28 @@
+{
+ "summary": "Shinjuku Station South Exit area, rainy day: crowds, umbrellas, the lottery booth and the Vision screen. Jinguji buys cigarettes at a vending machine and looks around; no dialogue.",
+ "tone_profile": "Melancholy city description, dry noir, plain words, rain as constant.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0204",
+   "mood": "urban, wistful",
+   "pacing_hint": "long observation, short thoughts at the end"
+  }
+ ],
+ "invariants": [
+  "The lottery booth is on the map as 宝くじ売場; 南口ビジョン前 is 'South Exit Vision'; ホワイトロード is the destination 'White Road' (the building with the SO-WHAT studio): keep these labels as in the lote decisions.",
+  "Cigarette pack is the usual red Marlboro (0020)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0195",
+   "resolved_subject": "the crowd at the lottery booth",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People come with hope; the odds are absurd, yet they believe in miracles (a hint about Jinguji's own win)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

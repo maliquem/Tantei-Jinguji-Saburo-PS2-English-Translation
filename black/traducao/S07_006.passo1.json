@@ -1,0 +1,150 @@
+{
+ "summary": "Back at the office after Fumie leaves. Youko, who heard the conversation, apologizes for what she said yesterday; Jinguji explains his belief: a client who asks for the truth must get the truth, detectives must find it and clients must bear it, and he says Fumie had the will. They make peace and she offers coffee with sweets Fumie brought. Also smoking/menu texts.",
+ "tone_profile": "Warm relief after tension; Jinguji awkward, honest, short sentences; Youko polite, trails off, apologetic, then smiling.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "tense, quiet",
+   "pacing_hint": "unspoken waiting; Youko wants to speak"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0049",
+   "mood": "gentle, functional",
+   "pacing_hint": "menus and descriptions: the air is back to normal, her smile"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0085",
+   "mood": "sincere, softening",
+   "pacing_hint": "the talk: apology, his principle, mutual apology, coffee"
+  }
+ ],
+ "invariants": [
+  "Youko had said something too sharp the day before (口が過ぎた), about not telling the truth to a client; she heard the whole talk with Fumie.",
+  "Jinguji's principle: if the client wants the truth, tell it; detectives have a duty to find the truth, clients a duty to face it; Fumie wanted the truth and had a strong will; he judged it from the moment she hired him.",
+  "Youko now says she is glad they did not lie.",
+  "Fumie brought sweets (お菓子); Youko offers coffee; the case is closed (一件落着)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is waiting for him to speak first."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks him not to use the phone; wants his attention."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Caught off guard."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "わがままを言う = being demanding / selfish",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Youko (addressee)",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He realizes she overheard."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She feared how it would go when he began telling the plain truth to Fumie."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "昨日 = the day before; they argued."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "口が過ぎた = 'I spoke out of turn'",
+   "subtext": null
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks whether he judged that Fumie could take it."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見極める = to size up / read someone",
+   "subtext": null
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "差し出がましい口 = 'it wasn't my place to speak'",
+   "subtext": null
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual-kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits he is bad at saying what he thinks."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一件落着 = 'that's that / case closed'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,61 @@
+{
+ "summary": "Hazuki's room: Closet. If already searched: he decides not to rummage through a girl's closet. Otherwise he asks himself whether to look inside, with Examine / Hold Off.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, practical",
+   "pacing_hint": "shared end-of-search prompt: 'I guess I've checked it all' / 'still some left' / End or Continue"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0012",
+   "mood": "delicate, hesitant",
+   "pacing_hint": "decency vs. duty: look inside or hold off"
+  }
+ ],
+ "invariants": [
+  "If the closet has already been searched, he will not keep poking around a girl's closet even though she is a high-schooler (0009).",
+  "If not searched, the question is 'Shall I look inside?' with choices Examine / Hold Off (0010-0012)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared prompt, same in S22_038-S22_054: variant 0000 'It seems I've checked everything', variant 0001 'there may be more, but the main leads are in'; then 'Shall we end the search?' with End / Continue."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrowed (the desk-drawer key); he locks the drawer again and puts the key back where it was. He had borrowed it earlier in the search, with the family's knowledge.",
+   "subtext": "Do not say he stole it."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "self-talk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Decency, not shame: 'Even if she's in high school, I shouldn't be pawing through a woman's closet for no reason'."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question to himself/the player; choices: Examine, Hold Off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

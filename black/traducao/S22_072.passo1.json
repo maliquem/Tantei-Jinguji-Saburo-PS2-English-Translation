@@ -1,0 +1,57 @@
+{
+ "summary": "Hazuki's photo: he takes in her face and decides he would recognize her; then the end-of-search prompt (or 'still more to check').",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "attentive",
+   "pacing_hint": "'Is this Hazuki Ninomiya? She stands out. I'd know her at once.'"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0011",
+   "mood": "procedural",
+   "pacing_hint": "end-of-search prompt or 'oversights remain'"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0025",
+   "mood": "attentive, procedural",
+   "pacing_hint": "same via the Photo target; second look repeats S22_056"
+  }
+ ],
+ "invariants": [
+  "The photo shows a girl who stands out; he would recognize her on sight (0001). He uses this to identify Hazuki in the field."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the girl in the photo (presumably Hazuki Ninomiya)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A question: 'Is this Hazuki Ninomiya?'; he is not sure yet."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目立つ = striking, conspicuous (a good look or manner); do not say beautiful or pretty.",
+   "subtext": null
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Box 0002 reuses S22_069 0005 ('Well…'). Boxes 0003-0011 are the shared end prompt."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

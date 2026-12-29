@@ -1,0 +1,96 @@
+{
+ "summary": "June 7. The reception room of the agency. Smoking and cigarette lines as elsewhere (spares are not kept here; he must fetch them from the workroom or study). Targets: room, glass table, painting, potted plant. Youko is mentioned through the table and the painting: she wiped the table and bought the picture. Menu to leave the room.",
+ "tone_profile": "Quiet and slightly sad: the one tidy room, the traces of someone who isn't there anymore. Dry self-reproach about neglect; a plant dying from lack of care.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0087",
+   "mood": "flat, routine",
+   "pacing_hint": "no business here; shared smoking lines; this is a guest room"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0138",
+   "mood": "flat",
+   "pacing_hint": "menus: leave, save, move"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0163",
+   "mood": "wistful, rueful",
+   "pacing_hint": "Youko's traces: the table she wiped, the painting she chose, the neglected plant"
+  }
+ ],
+ "invariants": [
+  "No spare cigarettes are kept in the reception room; they are in the workroom and study.",
+  "Youko used to wipe the glass table whenever she noticed it; she (the box says 彼女) bought the painting, to calm clients.",
+  "The plant is withering because Jinguji hasn't watered it.",
+  "The reception room is the only presentable room in the office now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guest room: he hesitates to smoke here but does anyway; mild self-mockery."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "‘今となっては’ = by now / these days: the rest of the office is a mess."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is named only as 洋子君; Jinguji says plain ‘Youko’. She used to wipe the table; the past tense carries the loss."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "‘彼女’ is Youko: the painting was her choice; Jinguji half remembers."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Traces of someone who was here don't fade easily, unless you try to wipe them out; hints he hasn't wiped hers (or can't)."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "‘Calming’ clients: now it calms nothing; faint melancholy."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guilt about the dying plant: ‘my conscience hurts’."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

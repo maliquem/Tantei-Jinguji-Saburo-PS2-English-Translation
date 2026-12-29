@@ -1,0 +1,179 @@
+{
+ "summary": "Inside Nitta Auto Repair, talking to an employee. He recognizes Jinguji from yesterday, bans smoking near oil and gasoline, reacts to Takehiko's photo, says the boss is out on an errand and offers to pass on a message. Stock items and surroundings.",
+ "tone_profile": "Plain, blunt workshop talk from the employee (friendly, casual, rough edges); Jinguji polite and low-key.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "casual, brisk",
+   "pacing_hint": "one or two lines each"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0032",
+   "mood": "functional",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0053",
+   "mood": "observational",
+   "pacing_hint": "remarks on the shop; the employee's smile"
+  }
+ ],
+ "invariants": [
+  "The employee never gives his name (従業員); the owner is Nitta (glossary), addressed by Jinguji as 社長さん.",
+  "Jinguji does not reveal he is a detective (0021).",
+  "Takehiko worked here for one year (0037).",
+  "The boss is out on an errand (0051), unlike the friendly employee (0048).",
+  "Stock phrases stay identical wherever they recur (empty pack, I lit a cigarette, Not right now, Save your investigation up to here?).",
+  "Button words (Look / Don't Look, Yes / No, Cancel, Go Out, Go In, Go Elsewhere) are locked glossary terms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual, working-class",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あんたは昨日の… = 'you're the guy from yesterday'; leave the sentence trailing"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You came again?': mild surprise, not hostile"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks him not to smoke here"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "oil and gasoline around: dangerous"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if you want to smoke, go outside"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reads Jinguji's phone use as an urgent matter"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rude to fiddle with the phone for no reason"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual, surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he recognizes the name Kitagawa; trailing"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "employee",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "leaving"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "some of these tools may have been Takehiko's"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji (observing the employee)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "friendly smile again"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought, wry",
+   "register_shift": null,
+   "idiom_or_pun": "社長とは大違い = quite unlike the boss",
+   "subtext": "contrast with the boss"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji (observing)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the employee looks puzzled that he is back"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "employee",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "社長さん = your boss (Nitta)",
+   "subtext": "the owner; polite address"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ちっと = a bit; out on an errand"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offers to pass on a message"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

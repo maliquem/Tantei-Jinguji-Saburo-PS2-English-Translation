@@ -1,0 +1,110 @@
+{
+ "summary": "In front of the FM station's building (34th floor): going in, return branch, smoking and planning variants, items and move choices, and targets: surroundings, the building plate listing tenants, building, underground parking entrance.",
+ "tone_profile": "Expectant on the first visit, mixed on the return; plain architectural description with a touch of awe at the building's size.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "expectant, mixed",
+   "pacing_hint": "arrival or return"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0082",
+   "mood": "routine",
+   "pacing_hint": "copied lines"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0155",
+   "mood": "neutral",
+   "pacing_hint": "smoking, items, menus, 'Go Inside'"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0178",
+   "mood": "awed",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "TOKYO JAZZ FM is on the 34th floor; the plate lists it.",
+  "The building contains a bank, trading companies and a hospital: practically a town.",
+  "Move choices: Central Park, Yodobashi Police Station, Shinjuku Station West Exit, skyscraper cluster."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「高まる期待を、心のどこかで抑えつつ」: trying to hold his rising hopes down somewhere inside."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「複雑な気持ちを抱えつつ」: returning with mixed feelings; 0003 says he felt at least some progress."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「厳然とそびえ建っていた」 = loomed solidly",
+   "subtext": "The building stood as before, looking down on Nishi-Shinjuku."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ＦＭ局は３４階か」: realizing the station is on the 34th floor."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ＴＯＫＹＯ　ＪＡｚｚ　ＦＭ」: the station's name as written on the plate; keep the established English form (conferir zz)."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「呆れてしまう」 = dumbfounded",
+   "subtext": "He is overwhelmed by the building's scale."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「過言ではない」 = no exaggeration",
+   "subtext": "The building is a town in itself."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「いわゆるコインパーキング」: so-called coin parking exists only away from the station."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

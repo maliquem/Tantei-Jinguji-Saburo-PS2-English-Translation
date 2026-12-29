@@ -1,0 +1,62 @@
+{
+ "summary": "Daytime outside Yabunaka's apartment building near Hanazono Shrine; destinations menu; idle observations on the neighborhood, the apartments, bicycles and a utility pole.",
+ "tone_profile": "Gloomy, dry; neighborhood description; light humor with the utility pole.",
+ "beats": [
+  {
+   "start_line_id": "S13_076_0000",
+   "end_line_id": "S13_076_0127",
+   "mood": "arrival, no result yet",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_076_0128",
+   "end_line_id": "S13_076_0146",
+   "mood": "dreary daytime observation",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "The location is Yabunaka's apartment building, relatively new, near Hanazono Shrine and the Lifeboat office.",
+  "A branch ends with no results ('収穫はなし') before choosing where next.",
+  "Choices: Somewhere Else, Go Inside, Hanazono Shrine, Lifeboat, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_076_0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「俺のような人間には悪い場所ではない」",
+   "subtext": "Quiet spot suits a loner like him."
+  },
+  {
+   "line_id": "S13_076_0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「猫の額ほどの大きさ」",
+   "subtext": "'As big as a cat's forehead': tiny; idiom."
+  },
+  {
+   "line_id": "S13_076_0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ネームバリュー」",
+   "subtext": "The prestige of being near Shinjuku Station."
+  },
+  {
+   "line_id": "S13_076_0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「だからなんだと言われれば、それまでだが」",
+   "subtext": "Self-deprecating: 'so what?' joke about looking at a utility pole."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,210 @@
+{
+ "summary": "Inside the antique shop and pawn shop Garandou (Kabukicho). The old manager Hanada (店長) greets him; no smoking inside (many resisting-the-cigarette variants); a chat about the old Eiji Hosokawa case; item-by-item pawn replies (card, phone, bootleg jazz record, wallet, records, flexi disc, bag, watch, netsuke, lighter, keychain, string, 100-yen lighter, ring, whisky); menus; targets: antiques, manager, record rack, display case; talk with the manager including the password MISY.",
+ "tone_profile": "Warm, folksy antique-shop comedy with an old man's archaic speech (じゃ, おる, お主); Jinguji polite-casual and amused; narration dry and past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "nostalgic",
+   "pacing_hint": "entering; manager's greeting"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0097",
+   "mood": "wry",
+   "pacing_hint": "no smoking in the shop; short variants, each a different excuse"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0124",
+   "mood": "friendly",
+   "pacing_hint": "recognition scene and the card / phone / bootleg record replies"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0301",
+   "mood": "businesslike, comic",
+   "pacing_hint": "per-item appraisal replies; most boxes are copies; a few unique (wallet, keychain, string, 100-yen lighter, ring)"
+  },
+  {
+   "start_line_id": "0302",
+   "end_line_id": "0317",
+   "mood": "neutral",
+   "pacing_hint": "menus; leave: 'thanks, come again'"
+  },
+  {
+   "start_line_id": "0318",
+   "end_line_id": "0333",
+   "mood": "amused",
+   "pacing_hint": "targets: surroundings, antiques, manager"
+  },
+  {
+   "start_line_id": "0334",
+   "end_line_id": "0346",
+   "mood": "playful",
+   "pacing_hint": "manager talk; password branch"
+  },
+  {
+   "start_line_id": "0347",
+   "end_line_id": "0361",
+   "mood": "wry",
+   "pacing_hint": "record rack, display case with a price shock"
+  }
+ ],
+ "invariants": [
+  "Manager = Hanada (old, fat, folksy, 'my' = 私 but archaic endings); he calls Jinguji 'detective' (探偵) and 'お主'; Jinguji is polite but casual.",
+  "Past case: Eiji Hosokawa (細川英二); the manager still deals with Eiji, who sometimes brings his son; Jinguji is glad they are well (0102-0107). Do not add what the case was.",
+  "Shop rules for pawn replies: stolen goods will be handed to the police (0122-0123); items still holding contents are refused (wallet, 0126); he buys at half the purchase price (0131) and at his own price; machines are not bought because value is hard to judge (0111-0113); records are better sold to specialist shops (0120); the platinum ring needs proof of purchase because there is no certificate (0274-0275).",
+  "Keychain reply (0228-0231): he does not deal in them but 'some people want this kind of thing; give them to such a person and something good might happen' = a hint to give the keychains to Chou.",
+  "Password {c2}MISY{c0} (ＭＩＳＹ) in 0343: copy letter by letter in ASCII, keep both color tags; Jinguji asks what it means (0344) and the old man says to work it out himself; no explanation.",
+  "The bootleg jazz record is a ghost disc among collectors (0119): few copies pressed.",
+  "No smoking in the shop; keep ready boxes 'I lit a...' (0013, 0086) as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0099",
+   "resolved_subject": "店長 (Hanada)",
+   "addressee": "Jinguji",
+   "register_level": "old man, folksy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He half recalls the detective, wavering ('uh... detective?')."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Excuse: I'm old, my memory is bad."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "archaic, loud",
+   "register_shift": "dawning recognition",
+   "idiom_or_pun": "お主 = old-fashioned 'you'",
+   "subtext": null
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": "店長",
+   "register_level": "polite",
+   "register_shift": "more polite than 0100",
+   "idiom_or_pun": null,
+   "subtext": "Ready English is the same line spoken by Kasumi; fits here as 'It's been a while.'"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "old man, polite-kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "機械関係 = electronic/mechanical goods; value unclear, price swings."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Selling his phone would hurt his work; concern from the shopkeeper."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": "店長",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "幻の一枚 = the legendary 'phantom' record collectors dream of",
+   "subtext": "This is the bootleg Eddie disc; only the jazz fact, no name."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": "私の言い値 = 'whatever price I name'",
+   "subtext": "Standard reply template for sellable items."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint toward Chou (the keychain collector): 'give them to someone who wants them and you may be glad you did'."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "old man, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's plain garbage; I should be the one getting money (for disposing of it).'"
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No receipt, no certificate: could be stolen; bring proof of purchase."
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "毎度 = thanks, come again."
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "シュール = surreal",
+   "subtext": "Swords and designer bags side by side."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Things yakuza like' = swords; a joke about the district."
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "店長",
+   "addressee": "Jinguji",
+   "register_level": "old man, delighted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Well, you have really gathered quite an inventory'; 持ち物 = his belongings / gear; Jinguji answers it is for work."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": "counting the zeros: ones, tens, hundreds, thousands, ten-thousands... millions",
+   "subtext": "Price over a million yen; he backs off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

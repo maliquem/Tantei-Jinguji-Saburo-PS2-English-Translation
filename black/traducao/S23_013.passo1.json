@@ -1,0 +1,66 @@
+{
+ "summary": "Opening of Kumano's bonus case 2: he is in an open-air bath, forgets his cue, jokes about the cliche setup (snowy hot spring inn, open-air bath, B-grade mystery) and then turns serious: it was a sad case from a hot-spring trip on paid leave to a Shinshu inn.",
+ "tone_profile": "Kumano: bluff, chuckling, 'washi' old-cop swagger, a sheepish apology, then sincere sadness. Funny, with a sad center.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "relaxed, comic",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0008",
+   "mood": "pleased, meta-joking",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0014",
+   "mood": "somber, reflective",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0017",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Kumano narrates (washi voice); the inn is a hot-spring inn in a snowy place; the trip was in Shinshu on rare paid leave.",
+  "Setting jokes are meta (TV-drama conventions: open-air bath, B-grade mystery).",
+  "The case was sad and still hurts him.",
+  "Dummy lines 0015-0017."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "informal",
+   "register_shift": null,
+   "idiom_or_pun": "ふも = his verbal tic / grunt",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks why he is in a hot spring."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "B級ミステリー = B-grade mystery; 視聴者 = viewers",
+   "subtext": "He treats the case as a TV drama."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

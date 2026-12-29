@@ -1,0 +1,91 @@
+{
+ "summary": "Bar Kasumi, early evening visit with both sisters. Hidden boxes cover cocktails and bar objects; the closing boxes reveal a customer who knew Jinguji and left a silver-bullet cocktail and a hint about the Violent Crimes Unit.",
+ "tone_profile": "Warm, polite hostess with Kasumi; Manami cheerful and teasing; Jinguji relaxed on the surface, alert underneath.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "warm",
+   "pacing_hint": "greetings and smoking"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0492",
+   "mood": "routine, playful",
+   "pacing_hint": "menu items, cocktails, jukebox"
+  },
+  {
+   "start_line_id": "0493",
+   "end_line_id": "0517",
+   "mood": "intrigued, guarded",
+   "pacing_hint": "Kasumi passes on a stranger's message; a toast to avoiding death"
+  }
+ ],
+ "invariants": [
+  "Jinguji came earlier than usual and cannot stay: he is meeting someone (Kuma) (0005).",
+  "A regular-ish customer asked Kasumi to stock Kummel and asked her to make Jinguji the Silver Bullet cocktail; the customer knew him (0487-0495).",
+  "The customer's name and gender are never given: use neutral wording (0493-0496).",
+  "Kasumi says the customer told her to try the Violent Crimes Unit for that kind of violent crime, which she did not understand (0514).",
+  "Kummel is a caraway liqueur (姫ういきょう) (0498-0502).",
+  "A silver bullet is said to ward off evil (0507, 0516).",
+  "The code EXDB belongs to the bonus menu: copy letter by letter.",
+  "Smoking and empty-pack lines are small, wry and keep the series wording; the 'I lit a cigarette' family stays identical wherever it recurs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "hostess brightness",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Playful formal service voice, then Kasumi notes she is early."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A gentle line that says she knows his habits only because it is him."
+  },
+  {
+   "line_id": "0493",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そのお客さん is unspecified for gender and identity."
+  },
+  {
+   "line_id": "0496",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi and Jinguji",
+   "register_level": "casual, chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She finds the customer odd 'in a different way than you'."
+  },
+  {
+   "line_id": "0516",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "魔除け = amulet against evil; the bullet joke.",
+   "subtext": null
+  },
+  {
+   "line_id": "0517",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself or the glass",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A self-mocking toast: 'at least try not to die'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,27 @@
+{
+ "summary": "Central Park entrance at night in the rain: darkness, building light, the fickle sky. No dialogue.",
+ "tone_profile": "Night rain, lonely, wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0404",
+   "mood": "dark, wet",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "The sky 'changes its mood' like autumn weather even though it is June (0371)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0371",
+   "resolved_subject": "the sky",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "「秋の空」 = the set image of fickle weather (from 女心と秋の空). MECHANISM: cultural idiom reference. ROLE: color, wry.",
+   "subtext": "Joke: even though it is not autumn, the sky changes its mind that quickly."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

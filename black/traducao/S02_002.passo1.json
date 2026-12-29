@@ -1,0 +1,104 @@
+{
+ "summary": "Feb 1, dawn, in the study (day card: February 1, Jinguji Detective Agency). Jinguji wakes after falling asleep with last night's table still unclean in the main room and wants to tidy up before Youko arrives. Smoking asides, items, menus and look targets, plus a radio-style news scene: the Shinjuku serial stabbing case is stuck, and singer Mika Kunimura (18) has announced a divorce and admitted another man in the picture.",
+ "tone_profile": "Quiet, drowsy, dry first-person narration. News texts are in a flat announcer voice. Short boxes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "drowsy, sheepish",
+   "pacing_hint": "day card, then short waking thoughts"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0031",
+   "mood": "wry, functional",
+   "pacing_hint": "smoking asides, item texts, menus"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0087",
+   "mood": "neutral, functional",
+   "pacing_hint": "menus, choices and look targets, mostly one box each"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0098",
+   "mood": "detached, then mildly surprised",
+   "pacing_hint": "two news items read by an announcer, one dry comment each"
+  }
+ ],
+ "invariants": [
+  "The day card reads February 1 and Jinguji Detective Agency (0000): keep date and place.",
+  "The table in the main room is as it was last night and he wants to clear it before Youko comes (0004, 0010, 0011, 0061).",
+  "News 1: the Shinjuku serial stabbing case in Shinjuku Ward, Tokyo, is not progressing and the Yodobashi Police Station of the Metropolitan Police Department is still looking for witnesses (0090, 0091).",
+  "News 2: singer Mika Kunimura, 18, announced her divorce at a press conference yesterday and talked to a weekly magazine out today; the direct reason is that she fell for someone else (0094, 0095, 0096).",
+  "She was marketed as a pure-image idol, so the affair shocks the press (0096).",
+  "Jinguji feels for Kuma, who is on the stabbing case (0092)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot remember last night properly (trails off)."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual (寝ちまった)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The study is even better for smoking than the main room."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sympathy for Kuma, who works the case."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "announcer",
+   "addressee": null,
+   "register_level": "news announcer",
+   "register_shift": null,
+   "idiom_or_pun": "離婚: she is 18 and already marrying/divorcing; keep as written",
+   "subtext": null
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "announcer",
+   "addressee": null,
+   "register_level": "news announcer",
+   "register_shift": null,
+   "idiom_or_pun": "清純派: 'wholesome-image' singer",
+   "subtext": "The affair (不倫) is the scandal because of her image."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry understatement: an unexpected turn."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

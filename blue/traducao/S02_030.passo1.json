@@ -1,0 +1,87 @@
+{
+ "summary": "West side of the park at night: a payphone glows like a mirage. Shared smoking/job thoughts, then menus and descriptions of the surroundings (a small plaza with benches, usually homeless people but none now), the payphone (kept as an evacuation-site phone), the benches (spiked seats) and the ashtray (a smoker's status).",
+ "tone_profile": "Wet, empty, wistful; a dry smoker's remark.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "eerie",
+   "pacing_hint": "payphone floating in the dark"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0138",
+   "mood": "wry, calm",
+   "pacing_hint": "shared thoughts and smoke images"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0151",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0170",
+   "mood": "atmospheric, dry",
+   "pacing_hint": "places and the smoker's complaint"
+  }
+ ],
+ "invariants": [
+  "The park is designated a wide-area evacuation site (the text has a typo 広域非難区域; read 避難 = evacuation): this is why the payphone stays.",
+  "Benches have bumps on the seat so nobody sleeps on them.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0159",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "広域非難区域",
+   "subtext": "Typo for 広域避難区域: a wide-area evacuation zone. Translate as evacuation; payphones kept for disasters."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Seat bumps were added to stop drunks and others sleeping; so the scene is gone. Plain, no judgement."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『煙たがられる』",
+   "subtext": "Pun: 煙たがる = to shun / treat as a nuisance, literally 'to find smoke annoying'. Smokers are literally 'smoked out' / unwelcome; keep both layers."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "肩身の狭い思い",
+   "subtext": "'feel small': smokers at work are looked down on."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Despite the ashtray, standing here smoking gets him nowhere; he decides to get back to work (not about running out)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

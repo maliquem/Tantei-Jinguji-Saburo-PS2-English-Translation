@@ -1,0 +1,338 @@
+{
+ "summary": "Same phone menu, a later stage: Jinguji already knows that Imaizumi has been kidnapped (0110). Office: Youko's recorded greeting still plays (he never changed it). Yodobashi: receptionist, Kobayashi (greets 'Oiyasa, Yodobashi!', says even his big self is tired) and Miyoshi (also 'tired mode'), which lets Jinguji deduce that Miyoshi started the catchphrase, a pointless deduction he mocks himself for. Meiji-gumi: Mizuno says Imaizumi is out, about to say something, holds back; Jinguji wonders if the gang knows. Bar Kasumi, Django, SO-WHAT office, hospital as before. Lifeboat: Sai plays radio operator and says Aiko is in; or a woman answers whom Jinguji takes for Aiko: it is Mika impersonating Aiko, and three questions from him expose her. Hasegawa: nothing new. Last boxes: contact names.",
+ "tone_profile": "Dry, tired, comic. Kobayashi and Miyoshi use the same phrase; Jinguji's mock-detective logic is a joke at his own expense. Mika's impersonation is light farce. Quiet worry under Mizuno's call.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "wry, hollow",
+   "pacing_hint": "Youko's voice on the machine is the sad beat; keep short"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0090",
+   "mood": "comic",
+   "pacing_hint": "receptionist; Kobayashi's 'tired mode'; Miyoshi's; Jinguji's silly deduction"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0116",
+   "mood": "uneasy, subdued",
+   "pacing_hint": "Mizuno holds something back; Jinguji suspects; very short"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0225",
+   "mood": "warm, easy",
+   "pacing_hint": "same as before"
+  },
+  {
+   "start_line_id": "0226",
+   "end_line_id": "0252",
+   "mood": "routine, flat",
+   "pacing_hint": "no gig; rehearsal"
+  },
+  {
+   "start_line_id": "0253",
+   "end_line_id": "0320",
+   "mood": "polite, subdued",
+   "pacing_hint": "hospital"
+  },
+  {
+   "start_line_id": "0321",
+   "end_line_id": "0332",
+   "mood": "comic",
+   "pacing_hint": "Sai playing radio operator; Aiko is in"
+  },
+  {
+   "start_line_id": "0333",
+   "end_line_id": "0387",
+   "mood": "farcical",
+   "pacing_hint": "fake Aiko; three probing questions; Mika caves"
+  },
+  {
+   "start_line_id": "0388",
+   "end_line_id": "0390",
+   "mood": "neutral",
+   "pacing_hint": "no-call boxes"
+  },
+  {
+   "start_line_id": "0391",
+   "end_line_id": "0405",
+   "mood": "neutral",
+   "pacing_hint": "Hasegawa"
+  },
+  {
+   "start_line_id": "0406",
+   "end_line_id": "0407",
+   "mood": "neutral",
+   "pacing_hint": "contact names only"
+  }
+ ],
+ "invariants": [
+  "Unlabelled boxes are Jinguji's own thoughts or narration; most are short present-tense thoughts about whether to dial (direct thought: present tense is fine) or short past/reaction beats. Each box or branch must stand alone: no 'again' unless the original says it (S31_011/0029 'just called', 0288 'call again').",
+  "Menu structure: phone-contact targets 1 office, 2 Yodobashi Station, 3 Kanto Meiji-gumi, 4 Bar Kasumi, 5 Django, 6 SO-WHAT office, 7 Seihokudai General Hospital, 8 Lifeboat, 9 Hasegawa, 10 Naoki Aoyama, 11 Sai Kazuo. The last one or two boxes of a block are bare contact-list names (not speech). Branches are by time of day and by earlier calls: 'no need to call, I'm already there' boxes are for when he is at that place.",
+  "Jinguji says Imaizumi's name bare (今泉); Mizuno calls Imaizumi 兄貴 = 'Boss' (no 'aniki'). Jinguji addresses Kobayashi as 小林さん = 'Kobayashi', Kumano as 熊さん = 'Kuma', Miyoshi bare, Kasumi and Manami bare, Sai as 崔さん = 'Sai' (polite verbs), Hasegawa and hospital staff politely.",
+  "Youko's recorded voice greets callers as 'Jinguji Detective Agency' and says the office is out; Jinguji has not changed it ('I still hadn't changed it', 0012).",
+  "お疲れモード ('tired mode') is Kobayashi's catchphrase here and Miyoshi uses the identical phrase; Jinguji asks Miyoshi whether she used it on Kobayashi lately, she says yes, and he concludes Kobayashi picked it up from her. Direction: Miyoshi to Kobayashi. Keep the exact same English phrase in both mouths. Kobayashi calls himself 俺様 ('this big shot'). Jinguji is astonished that Kobayashi admits to being tired (0053-0054).",
+  "Jinguji knows Imaizumi was kidnapped (拉致) and wonders if the gang members know or are lying (0110). Mizuno hints at something and stops (0099-0101); at 0112-0114 he evidently asks for something (not shown) and Jinguji promises to call back later. Do not invent the request.",
+  "The woman on the Lifeboat phone is Mika pretending to be Aiko (speaker label '藍子?' with a question mark until she is exposed). Her answers copy Aiko's stiff polite register but are off. At 0377 the fake Aiko gives a wrong answer to 'Who is Eddie?' (a famous American movie actor); the real Aiko would know and has not told Jinguji. Do not reveal Aiko's relationship to Eddie.",
+  "Mika's reason: she answered vaguely hoping to satisfy him, because since Jinguji came, Aiko suddenly lost her spirits (0358). Jinguji tells her not to do it again.",
+  "Sai says Aiko is in today ('びっしり、ぱっつり', a made-up phrase) and Jinguji decides not to correct him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows it is pointless to call his own office."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Youko (recording)",
+   "addressee": "callers",
+   "register_level": "polite, business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answering-machine greeting, 発信音の後 = after the tone; the recording cuts at '…' where the beep would follow."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He still has her voice on the machine: sad, unstated."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Kobayashi",
+   "addressee": "caller",
+   "register_level": "loud, casual",
+   "register_shift": null,
+   "idiom_or_pun": "おいやさ = a made-up festival-style shout of Kobayashi's",
+   "subtext": "Jinguji echoes it as a question (0045); English needs an equally silly shout."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "行き詰ってる = at a dead end",
+   "subtext": "The case he is stuck on is not said."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "loud, boasting",
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = this great me; お疲れモード = tired mode (catchphrase)",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shocked that even Kobayashi is tired (understated comedy)."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No progress yet."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, drowsy",
+   "register_shift": null,
+   "idiom_or_pun": "もう年ですかねぇ = maybe I'm getting old (she is 24, so joking)",
+   "subtext": null
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れモード = tired mode",
+   "subtext": "Same phrase as Kobayashi's."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, pleased with himself",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks whether she used that phrase on Kobayashi lately: i.e. she is the source."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So it's true' (confirms his deduction)."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Why had I been solving such a stupid thing so seriously?'"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "gruff-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts to say something, stops. Subtext of Imaizumi's kidnapping (0110)."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "gruff-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nothing, really' covers whatever he wanted to say."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "拉致 = abduction; do not soften."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "booming",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Playing at being a radio operator: 'Lifeboat here, Lifeboat…'."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "booming",
+   "register_shift": null,
+   "idiom_or_pun": "びっしり、ぱっつり = a made-up rhythmic phrase ('right on the dot')",
+   "subtext": "Aiko is there."
+  },
+  {
+   "line_id": "0330",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He resists the urge to point out the nonsense (the tsukkomi reflex)."
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika (assumed)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses 'Mika?' because the voice sounds familiar; wrong guess (0340)."
+  },
+  {
+   "line_id": "0342",
+   "resolved_subject": "Jinguji",
+   "addressee": "the voice",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second guess: 'Aiko?' (with 'san' in this block)."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Mika posing as Aiko",
+   "addressee": "Jinguji",
+   "register_level": "stiff, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Label 藍子? marks that Jinguji does not yet know the speaker."
+  },
+  {
+   "line_id": "0346",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He begins to suspect it is not Aiko."
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She admits it: 'Correct. As expected of you.'"
+  },
+  {
+   "line_id": "0356",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She answered Aiko's part vaguely to satisfy him."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aiko's spirits dropped suddenly since he visited."
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "Mika drops Aiko's stiff voice for casual じゃん",
+   "idiom_or_pun": null,
+   "subtext": "'You're all momentum, Jinguji.'"
+  },
+  {
+   "line_id": "0377",
+   "resolved_subject": "Mika posing as Aiko",
+   "addressee": "Jinguji",
+   "register_level": "stiff, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong answer on purpose: a famous American movie actor."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,87 @@
+{
+ "summary": "Jinguji reviews the facts: the alibi times seem to fit; but she couldn't have gone to the fourth floor unseen... or could she? A multiple-choice deduction: (1) how she returned to the fourth floor unseen: the service elevator; (2) how she crossed from A to B: the rooftops; (3) the tool: the advertising balloon; (4) when she started inflating it: right after leaving the classroom. Wrong choices get absurd or logical refutations.",
+ "tone_profile": "Jinguji thinking aloud: dry, analytical, with jokes at the silly options ('she can fly... can she?'). Fair-play puzzle first.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "reviewing the evidence",
+   "pacing_hint": "times and distances, ends in a doubt"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0043",
+   "mood": "brainstorming",
+   "pacing_hint": "each option followed by his reaction"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0057",
+   "mood": "narrowing",
+   "pacing_hint": "the balloon idea, then the timing problem"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0071",
+   "mood": "pinning down",
+   "pacing_hint": "when did she start inflating"
+  }
+ ],
+ "invariants": [
+  "Correct choices: the service elevator (0018-0021); crossing by the rooftops (0034-0036); the balloon (0044-0046); starting right after leaving the classroom (0061-0065).",
+  "Wrong choices (need same grammatical shape as the right ones): vanishing magic, moving along the ceiling, climbing the outer wall, secret passage, flying, jumping off the roof; short rope, oxygen cylinder, steel pipe; after returning from the staff room, before leaving the classroom, after opening the safe.",
+  "The gap between roofs is 4 m, there is an iron fence so no run-up (0039-0040); things on the roof: deflated balloon, a short rope, oxygen cylinders, a steel pipe.",
+  "A balloon of that size needs at least 15 minutes (0053), at least 20 minutes (0056) to inflate; cases 0059-0071 explain why only 'after leaving the classroom' fits the timeline.",
+  "Her 90-minute round trip is established by her own statement and the student's testimony (0024).",
+  "Narrative target (0042): 'a junior high school girl' (女子中学生). The target the deduction depends on is 'the Advertising Balloon'.",
+  "0035 repeats 0019 'I see!'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "suspect",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'７時５分に職員室' follows her own claim, not the student's 7:10 (cf. S33_053)."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "suspect",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original has a typo: '移動のでは' for 移動したのでは; translate as 'moved through it to B'."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'おかないとないと' is a typo for 'おかないといけない'."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "酸素を入れ始めた",
+   "subtext": "The original says oxygen, not helium: the empty cylinders were used to inflate; keep 'oxygen'."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rules out jumping off the roof because the whole trip takes only tens of seconds; keep the dry humor."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

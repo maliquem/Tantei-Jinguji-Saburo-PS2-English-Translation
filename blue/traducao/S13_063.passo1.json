@@ -1,0 +1,59 @@
+{
+ "summary": "In front of Alta (the Alta building with the big screen, Shinjuku South Exit area) at an unspecified hour. Move menu includes Yasukuni Street and Saiga's house. Targets: Surroundings (the screen, the crowd, the classic Shinjuku view), Intersection (a crossing as a crossing of lives), Monitor, Building (the Alto Music sign).",
+ "tone_profile": "Urban, wry observation; a hint of melancholy about the crowd; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "neutral",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0122",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0146",
+   "mood": "wry, reflective",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "Place names must match the map labels: In Front of Alta, Yasukuni Street, Saiga's house.",
+  "The building target is the Alto Music store sign opposite Alta; the Alta/Alto echo is kept as in the glossary.",
+  "It is a weekday (prepared 0146)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0139",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The screen itself is less famous than the variety show broadcast from there at midday; do not name a specific show."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain, lyrical",
+   "register_shift": null,
+   "idiom_or_pun": "the intersection as an 'intersection of lives'",
+   "subtext": "Carries into 0132-0133: those who passed through full of hope and came back triumphant, those who left as if fleeing."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry doubt that anyone can find a date in such a crowd; the next box, prepared, answers that somehow they do."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

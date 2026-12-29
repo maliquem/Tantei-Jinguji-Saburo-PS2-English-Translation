@@ -1,0 +1,72 @@
+{
+ "summary": "Night, outside Yabunaka's door, June 19. No smoking here. Musings, map and save menus (Go Inside is locked; Go Out goes back to the street). Targets: surroundings (the daytime punks are gone), door and mailbox, electric meter (barely moving), window (frosted glass, dark).",
+ "tone_profile": "Patient, observational, a little weary; the targets make small dry jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "tense",
+   "pacing_hint": "arrival at the door"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0014",
+   "mood": "flat",
+   "pacing_hint": "no-smoking fillers"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0100",
+   "mood": "pensive",
+   "pacing_hint": "musing branches"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0140",
+   "mood": "flat",
+   "pacing_hint": "smoke remarks, menus"
+  },
+  {
+   "start_line_id": "0141",
+   "end_line_id": "0163",
+   "mood": "watchful, wry",
+   "pacing_hint": "targets: surroundings, door, meter, window"
+  }
+ ],
+ "invariants": [
+  "The door is locked (0134). Jinguji considers looking through the mail slot and decides not to (0149-0150).",
+  "The punks from the daytime are gone; he wonders if they gave up (0143).",
+  "He cannot wait long: Yabunaka may come home eventually since he has little money, but time is short (0151-0152).",
+  "No flyers are stuck in the mail slot (0148): left as an observation, no conclusion."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "チンピラ = punk, small-time thug",
+   "subtext": "Refers to the young men of S12_078."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "the electric meter (personified)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As if quietly waiting for the tenant to come home': keep the small personification."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "磨りガラス = frosted glass",
+   "subtext": "A lit room could be seen through it; now only dark."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

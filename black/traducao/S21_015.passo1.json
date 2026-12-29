@@ -1,0 +1,211 @@
+{
+ "summary": "Phone menu, late-case variant. Mostly the same refusals and Kasumi silent call as S21_014, plus a long call with Reika: she warns him Iwabe-gumi are hunting him and Mitsuki, and Wang sounds too calm; he asks where Li and Wang are and she gives Wang's address.",
+ "tone_profile": "Reika scene: tense, soft-spoken, ominous; Jinguji grave and resolved.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "hollow",
+   "pacing_hint": "prompt, voicemail, refusals, Kasumi silent call"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0031",
+   "mood": "flat",
+   "pacing_hint": "Reika out of range"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0070",
+   "mood": "anxious",
+   "pacing_hint": "Reika reaches him: Iwabe-gumi hunt; Mitsuki already at police; evidence handed in; Wang's strange calm"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0093",
+   "mood": "resolved",
+   "pacing_hint": "he asks where Li and Wang are; she gives the address and a message"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0114",
+   "mood": "neutral",
+   "pacing_hint": "refusals; labels; Mitsuki branches"
+  }
+ ],
+ "invariants": [
+  "Mitsuki has already gone to the police (0052). Jinguji has already given the insurance-murder evidence to the police (0056).",
+  "Yoshii was beaten up and came to the gang office and confessed about Mitsuki and Jinguji (0049-0050); Iwabe is now having both hunted so they do not go to the police.",
+  "Wang (Longjing) called Reika; he said it was probably over; he sounded calm, not rushed. That is why she is afraid (0065-0068).",
+  "Li (Zongyi) keeps Iwabe-gumi's hands off Reika (0040-0041).",
+  "Wang lives at Shinjuku Center Park (a condo near Central Park), room 2404 (0085). Zongyi is usually with Wang (0084).",
+  "Reika's message for both men: 'I never stopped looking.' (0089). Jinguji asks what it means; she says they will understand (0090-0091). Do not explain it.",
+  "0075: Jinguji says he is going to settle it (ケジメ).",
+  "0105: Mitsuki said she would be at Central Park."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0034",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She answers at once, as if she was waiting."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Reika",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "岩辺組の連中 = 'Iwabe-gumi people/guys'",
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself/Reika",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is working out why: Li is protecting her. Keep the trailing 'か'."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls Wang by his given name, Longjing."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You made contact with Yoshii.'"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": "polite, quoting Wang",
+   "register_shift": "reported speech",
+   "idiom_or_pun": null,
+   "subtext": "Yoshii was called on his cell and came in battered; Reika repeats what Wang told her."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Reika",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry: too late for Iwabe to stop her."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wang predicted it and said it was over; she repeats him."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She had braced herself ever since Jinguji first talked with her."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Reika",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He downplays: in this situation it makes sense."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her fear is that Wang was serene and not rattled."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": "Reika",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He takes her worry seriously and decides to go."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Reika",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ケジメをつける = 'settle accounts / finish this properly' (underworld idiom)",
+   "subtext": "Not necessarily violence; stay neutral."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She trusts him not to do the wrong thing."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to go herself but the two men would not want that."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Reika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The message is private and cryptic; keep it exactly as vague."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot tell whether Mitsuki is out or ignoring the phone."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "Mitsuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A quiet 'hang in there'; informal, warm."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

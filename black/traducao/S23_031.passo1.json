@@ -1,0 +1,84 @@
+{
+ "summary": "Jinguji comes to with a sore face. Youko, flustered, claims he was napping and dreamt of her. He half-remembers the arranged photos flying into the air and checks them. If Youko ordered them correctly he decides he was dreaming and asks for coffee; if not, the story moves on (S23_033).",
+ "tone_profile": "Slapstick cover-up comedy: Youko's nervous laughter against Jinguji's groggy puzzlement.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "comic, flustered",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0016",
+   "mood": "relieved, wry",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0018",
+   "mood": "tense",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0021",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Jinguji does not know what hit him; he vaguely feels Youko charged at him and that the photos he had arranged flew into the air; Youko says it was a dream. Never state more than the text does.",
+  "Youko's cover story: he was sleeping peacefully; he must have bumped something while dozing; he dreamed of her.",
+  "If the photos are in the right order, Jinguji concludes he was only half-awake; Youko says the coffee is already on his desk.",
+  "Youko's heartbeat sound is a spoken line, kept as a short sound."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "nervous",
+   "register_shift": null,
+   "idiom_or_pun": "ドキドキドキ = thump, thump, thump",
+   "subtext": "A spoken heartbeat, comic; not narration."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, strained",
+   "register_shift": null,
+   "idiom_or_pun": "オホホホホ = affected high laugh",
+   "subtext": "Her nervous cover; stuttering."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, puzzled",
+   "register_shift": null,
+   "idiom_or_pun": "〜ような気が = I feel like",
+   "subtext": "He stays unsure; he does not accuse her."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, flustered, ladylike (〜ですわ)",
+   "register_shift": null,
+   "idiom_or_pun": "いやですわ = oh, how embarrassing",
+   "subtext": "Comic deflection: dreaming about her."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself, then Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いかんな = I'm slipping",
+   "subtext": "He blames himself for dozing off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

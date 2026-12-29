@@ -1,0 +1,74 @@
+{
+ "summary": "The east side of Hayama Marina (a main street with heavy traffic, buildings, and a polished cruiser with no name). Jinguji tries cigarette business, recaps, then sees the roadside; the cruiser is not the APOCALYPSE. Choice menus to other spots. Includes a placeholder target 'something' at the end.",
+ "tone_profile": "Dry, wry observation of traffic and the changing neighborhood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "dry comic",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0138",
+   "mood": "reflective recap and menus",
+   "pacing_hint": "repeats of thought pairs"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0149",
+   "mood": "neutral menu",
+   "pacing_hint": "flat"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0164",
+   "mood": "wry description",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "The cruiser here is well kept but has no name on it: not the one he wants.",
+  "The place is on a main road with heavy traffic.",
+  "The four marina spots are: entrance, north side, east side, west side; they are chosen from a menu."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「マレーナ」 is a typo for マリーナ (marina).",
+   "subtext": null
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "This box sits under the choice 葉山マリーナ西側 (west side) but the text says 「東側」 (east side): error in the original.",
+   "subtext": "translate by the choice: he heads to the west side."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "栄枯盛衰 = rise and fall (of fortunes).",
+   "subtext": "the buildings embody shops coming and going."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "placeholder text",
+   "register_shift": null,
+   "idiom_or_pun": "「何かだ」 target 何か: dummy test text left in the game.",
+   "subtext": "translate literally: 'Something.' / 'It's something.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

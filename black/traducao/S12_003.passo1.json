@@ -1,0 +1,546 @@
+{
+ "summary": "Reception room. Fumie, in mourning for Touko, has come to Jinguji. They talk gently; Fumie says Touko was kind to her, told her of Takehiko's death and went with her to the hospital, where she stood up for her against Vice Director Abe. Jinguji tells her Touko was a journalist; Fumie wonders if she was used in Touko's reporting. She says she would have helped, and still wants to.",
+ "tone_profile": "Quiet, heavy, dignified. Fumie slow, apologetic, very polite. Jinguji gentle, restrained, formal (watashi).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "heavy, delicate",
+   "pacing_hint": "short opening exchange"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0037",
+   "mood": "functional menu text, then a grieving room",
+   "pacing_hint": "target text, one box at a time"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0052",
+   "mood": "grave, gentle",
+   "pacing_hint": "the main exchange; dots as pauses"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0095",
+   "mood": "grief, honesty, restraint",
+   "pacing_hint": "three topic branches; Fumie speaks in full paragraphs"
+  }
+ ],
+ "invariants": [
+  "Fumie heard of Jinguji from Touko; Touko introduced them (0088). Fumie lied to Jinguji at an earlier meeting and apologizes now (0056); the lie is not specified.",
+  "Order: Touko phoned Fumie the day Fumie met Jinguji, told her Takehiko had died, and offered to go with her to the hospital for a proper explanation from Vice Director Abe (0064-0065). Abe said cruel things to Fumie; Touko got really angry and protected her (0086).",
+  "Fumie did not know Touko was a journalist until the news (0072-0073). Jinguji says he doesn't know the details of Touko's coverage (0075): he is withholding, politely.",
+  "Fumie suspects she was called to the hospital for Touko's reporting; Jinguji's silence (0078) neither confirms nor denies. Keep it silent.",
+  "Fumie says Takehiko bare; Jinguji says Takehiko (no -san). Fumie calls Touko 'Touko' with respect (透子さん) and Jinguji says 'Ms. Himuro' to her.",
+  "Menu 透子との関係 asks how FUMIE knew Touko (0063). The ready English 'Touko and Me' may mislead; flag for review.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she apologizes for her tears or for troubling him; both fit"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, kind",
+   "register_shift": null,
+   "idiom_or_pun": "お話の方 = your story, what you came to say",
+   "subtext": "he lets her take her time"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "declining to smoke because the room is too somber; hedge, not command"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": "存じております = I already know (humble)",
+   "subtext": "she declines his card politely: she already has his contact details"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "heavy air; the room is oppressive"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "ここまでではなかった = it wasn't this bad, even then",
+   "subtext": "the earlier meeting about Takehiko had been lighter than today; trailing"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "her face reflected in the glass table"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a plain observation of sadness"
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "身を微かに震わせる = tremble faintly",
+   "subtext": "controlled grief"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "堪える = bear, hold in",
+   "subtext": "she is straining to hold it together"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his own discomfort at watching her grief"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, formal (私)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "an opening invitation, no pressure"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "stammering, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "keep it small"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "１つずつで構いません = one at a time is fine",
+   "subtext": "he lowers the stakes for her"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "quiet acceptance"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "理解 = understood",
+   "subtext": "he admits she knew Touko better than he did; self-effacing"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, humble",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she waves off the praise"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, sincere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he insists, gently"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": "もし、本当にそうなら = if that's really so",
+   "subtext": "she half-accepts, half-regrets"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "regret; she wanted more time with Touko"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he shares her regret; a rare personal admission from him"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gratitude for being understood"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, sad",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a general sorrow; trailing"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a question to himself; what to ask her"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he mentions what he knows: she heard of him from Touko"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "嘘をつく = tell a lie",
+   "subtext": "a confession; it is about the earlier meeting"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he forgives at once; no scolding"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks if she came because of the news"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": "いてもたってもいられない = couldn't sit still",
+   "subtext": "agitation"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the shock: even a kind person like Touko; keep まさか = who would have thought"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she asks him gently if he knows anything; apologizes for the imposition"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks about her tie to Touko"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the day they met = the day Touko phoned her; Touko told her of Takehiko's death"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": "ちゃんとした説明 = a proper explanation",
+   "subtext": "Touko arranged to take her to the hospital"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, warm",
+   "register_shift": null,
+   "idiom_or_pun": "親身になって = with real sympathy",
+   "subtext": "gratitude"
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, grieving",
+   "register_shift": null,
+   "idiom_or_pun": "殺される = be killed",
+   "subtext": "unanswerable question; she is not accusing anyone"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he tells her what Touko did for a living"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a plain question"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she did not know"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "only that Touko knew Takehiko"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "取材 = reporting, doing coverage",
+   "subtext": "she is putting two and two together"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he keeps what he knows vague to protect her; ambiguous, don't state"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "呼び出す = call out, summon",
+   "subtext": "she wonders if she was used for Touko's reporting; do not state her suspicion more strongly than she does"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she remembers the phone call; kindness"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, warm",
+   "register_shift": null,
+   "idiom_or_pun": "励ます = encourage",
+   "subtext": null
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks a hypothetical; not an accusation"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "取材に協力する = cooperate with the reporting",
+   "subtext": "a hypothetical question"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, sincere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she would have helped"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, warm",
+   "register_shift": null,
+   "idiom_or_pun": "聡明 = bright, wise",
+   "subtext": "her high opinion of Touko"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Touko stood up for her against Abe; keep 'Vice Director Abe'"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, warm",
+   "register_shift": null,
+   "idiom_or_pun": "紹介する = introduce",
+   "subtext": "Touko referred her to Jinguji"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, grateful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "without Touko she might never have learned of Takehiko"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, grateful",
+   "register_shift": null,
+   "idiom_or_pun": "感謝しております = I am truly grateful (humble)",
+   "subtext": null
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she would have helped; short"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she would have done whatever she could"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, grieving",
+   "register_shift": null,
+   "idiom_or_pun": "亡くなられた = passed away (honorific)",
+   "subtext": "she wants to do something for Touko even now"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

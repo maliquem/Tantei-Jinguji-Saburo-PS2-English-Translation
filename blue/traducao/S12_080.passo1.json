@@ -1,0 +1,80 @@
+{
+ "summary": "Night, in front of the Lifeboat building, June 19. Cigarette purchase or shortage, the usual progress-dependent musings, then target descriptions: surroundings, the Lifeboat sign, the entrance, the bulletin board. Someone seems to still be inside (0175). On the third look at the board he senses something and brushes it off (0180-0181).",
+ "tone_profile": "Subdued, humane about the Lifeboat ('such places are needed', 0170), restless about the case. Past tense, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "uneasy",
+   "pacing_hint": "arrival in the dark"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "flat",
+   "pacing_hint": "buying or lacking cigarettes"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0099",
+   "mood": "pensive",
+   "pacing_hint": "musing branches, mostly copies of S12_079"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0161",
+   "mood": "flat",
+   "pacing_hint": "smoke remarks, map and save menus"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0181",
+   "mood": "eerie, sympathetic",
+   "pacing_hint": "targets; the last two boxes (0180-0181) are a flicker of unease"
+  }
+ ],
+ "invariants": [
+  "The posters on the board are ruined by days of rain and cannot be read (0177-0178, 0236 in S12_083).",
+  "0180-0181: he notices something at the board ('Hm?') and decides it was nothing. The original does not say what; do not specify.",
+  "The Lifeboat is a group whose work may never be recognised by the public (0168-0171): sympathetic, not cynical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Floating in the dark': the building as a lifeboat on a dark sea echoes the name; keep the image light, not explained."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'People are far too indifferent and cruel': a general verdict, a humane sigh."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone still inside at night (staff sleep over); do not say who."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "気のせいか = 'my imagination, probably'; keep it unresolved."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

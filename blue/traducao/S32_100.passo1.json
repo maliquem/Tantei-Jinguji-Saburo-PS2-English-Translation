@@ -1,0 +1,31 @@
+{
+ "summary": "Lock, window and TV in Genda's room; locks show no tampering.",
+ "tone_profile": "Jinguji's dry first-person narration in past-tense-free thought: short, musing, concrete.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "Methodical",
+   "pacing_hint": "Medium"
+  }
+ ],
+ "invariants": [
+  "Genda lived alone in a bare, Showa-style one-room apartment; only a small TV/VCR combo is a luxury.",
+  "Everything shown is repeated menu text: the same object gets the same English every time it appears.",
+  "Do not reveal how Genda died or who did it: Jinguji only suspects Kuki and doubts it.",
+  "Officer on the scene: all the room's locks except the door were locked; forensics found no tampering.",
+  "Landlord heard the door, not a window: entry through the window is unlikely."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "大家 = landlord (male, Nishiwaki); heard the door."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

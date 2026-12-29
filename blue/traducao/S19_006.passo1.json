@@ -1,0 +1,310 @@
+{
+ "summary": "The lottery booth at the South Exit: Kisae, the gal clerk, is doing her nails. Jinguji shows her items (business card, canned coffee, bag, watch, ring) and she turns each into a pickup or brand joke; then talk menus (About Work, About the Lottery, About Aiko, Anything Unusual) and buying a ticket. Comic relief in the middle of the Aiko search; in 'About Aiko' she does not know her but sees how serious he is and cheers him on.",
+ "tone_profile": "Comic, bright, slangy (early-2000s gal: 'like', 'totally', 'so', drawn-out endings). Jinguji is dry, embarrassed, polite. Her Aiko answers stay slangy but sincere.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0075",
+   "mood": "idle",
+   "pacing_hint": "arrival and smoking, mostly ready"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0172",
+   "mood": "comic",
+   "pacing_hint": "item branches, each read alone"
+  },
+  {
+   "start_line_id": "0173",
+   "end_line_id": "0237",
+   "mood": "comic, exasperated",
+   "pacing_hint": "talk branches by visit count"
+  },
+  {
+   "start_line_id": "0238",
+   "end_line_id": "0276",
+   "mood": "comic; 0254-0258 softer",
+   "pacing_hint": "topic menu; each topic has caso 0-2 for repeat visits"
+  }
+ ],
+ "invariants": [
+  "The clerk is Kisae Oota (she calls herself 'Kisae' in 0120); 'mister' (オジサン) for Jinguji.",
+  "She remembers him as the lucky million-yen winner.",
+  "She has a boyfriend; she says she is twenty (0245, keep as written).",
+  "She does not know Aiko (0254-0258).",
+  "Jinguji never flirts back: every offer of a date is refused politely (0112, 0121 same English)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "a young salesgirl (Kisae)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "またまたあ = Oh, come on!; 誤魔化さなくても = no need to play innocent",
+   "subtext": "She is sure it is a pickup."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "I",
+   "addressee": "Kisae",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "勘弁してくれ = give me a break",
+   "subtext": null
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "見せびらかす = show off",
+   "subtext": null
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "a bag without a brand",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "カッコワルイ = so uncool",
+   "subtext": "Quote continues into 0093."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "モテない = the girls won't go for you",
+   "subtext": "Closes the speech opened in 0097-0098."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "I (Kisae)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "アンテナバリバリ = my antenna is totally up (picks up 'info antenna' from 0098)",
+   "subtext": "Bragging."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "I (Kisae)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It was her birthday; she asked her boyfriend for that bag."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "her boyfriend",
+   "addressee": "Jinguji",
+   "register_level": "gal slang, quoting him",
+   "register_shift": null,
+   "idiom_or_pun": "『金がねえ！』 = 'I'm broke!' (inner quote: single curly quotes)",
+   "subtext": "Quote continues into 0108."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "you (give it to me)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "デートしてあげる = I'll go on a date with you (as a favour)",
+   "subtext": "Teasing, not crude; quote continues into 0111."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "リッチな時計 = a fancy watch",
+   "subtext": null
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "the watch",
+   "addressee": "Kisae",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一応、本物 = it's the real thing, actually",
+   "subtext": null
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "じゃあ金持ちじゃーん = so you ARE rich!",
+   "subtext": "Quote continues into 0120."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "I",
+   "addressee": "Kisae",
+   "register_level": "polite refusal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same refusal as 0112: use the same English."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "the ring",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The woman's ring Jinguji found in the park."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "she (Kisae)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She will not even turn round; he wonders if she treats customers this way."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "your question",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "新手のナンパ = a new pickup line",
+   "subtext": "Quote continues into 0178."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "I (Kisae)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ヤッバー = Yikes",
+   "subtext": null
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "I",
+   "addressee": "Kisae",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "訪ねたい is a typo: read 'ask'; 二、三 = a couple of",
+   "subtext": null
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "my boyfriend",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ケータイチェック = checks my phone; ヤバヤバで、キレちゃう = he'd totally lose it",
+   "subtext": "Closes the speech from 0196."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quote continues into 0202."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "I (Kisae)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ベリ忙しい = veeery busy (ベリ = very); こう見えても = believe it or not",
+   "subtext": null
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "I (Kisae)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ラヴラヴ進行中 = totally lovey-dovey right now; アウトオブ眼中 = mangled 'out of' + 眼中 (not on my radar)",
+   "subtext": "0214 (ready) answers '…Out of… eyeball?': 0213 must contain a garbled 'out of' + 'eyeball' phrase so the echo works."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "I (Kisae)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ドカ買い = buy a whole pile (of tickets)",
+   "subtext": "She'd have her boyfriend buy them."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ツキまくってる = on a total lucky streak",
+   "subtext": "Quote continues into 0235."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "this job",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "じゃっかん、ってゆーか / わりかし = she starts with the wrong word ('slightly') and corrects to 'pretty'",
+   "subtext": "Render as a fumbled self-correction ('kinda… I mean, pretty good'). Quote continues into 0244."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not know her; quote continues into 0255."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": "softer",
+   "idiom_or_pun": "シリアス顔 = serious face",
+   "subtext": "Even she can see how grave he is."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": "sincere",
+   "idiom_or_pun": "マジ顔 = dead-serious face",
+   "subtext": "She guesses Aiko matters a lot to him; no romance implied beyond her guess."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "I (Kisae)",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": "sincere",
+   "idiom_or_pun": "オーエン = I'm rooting for you",
+   "subtext": "Kind, in her own voice."
+  }
+ ],
+ "model_used": "claude-opus"
+}

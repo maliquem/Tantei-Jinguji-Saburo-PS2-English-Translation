@@ -1,0 +1,104 @@
+{
+ "summary": "Hallway outside Gamou's room on his floor, just before the attack. Jinguji cannot smoke here; menus: notebook, memo, matchbook, SO-WHAT card, Tsutsumi memo, Go Outside; targets Surroundings, Door (left open), Intercom (does he press it?), Passage. The door is open and he senses trouble; he presses on.",
+ "tone_profile": "Dry noir, tense and quiet; a bad feeling gathering; he talks himself into checking despite his instincts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "ominous",
+   "pacing_hint": "arrival; short and sharp"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0116",
+   "mood": "restrained",
+   "pacing_hint": "no smoking here; short dry lines and shared thoughts"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0133",
+   "mood": "neutral",
+   "pacing_hint": "memo and cards; the 0119-0121 lines are already in English; go to the menu"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0175",
+   "mood": "tense",
+   "pacing_hint": "surroundings, door, intercom; short, held-breath pacing"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji; just before he is struck from behind in Gamou's apartment (S04_012 follows).",
+  "He will not smoke here: it could cause trouble (0007, 0009) and is a rule he follows (0107: smoke where smoking is allowed).",
+  "0129: he cannot leave without checking, since something is clearly off.",
+  "0143-0147: the door is open; his hunches are usually right, 'and in the bad direction'; last resort is the intercom.",
+  "0160-0162: tailing rule: do not alert the target; ringing the intercom would blow the surveillance if Gamou is in.",
+  "0171: the delivery bowl that had been left in the hallway the other day is gone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He went up to see Gamou into his room; an obvious anomaly (異変) is there; do not say what."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "ポリシー",
+   "subtext": "His policy: smoke where it is allowed."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "the situation",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "故意に作られたかのようなシチュエーション",
+   "subtext": "As if the situation were staged on purpose: a hint of a trap; keep it only a feeling."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "勘は当たる方だ。しかも、悪い方に",
+   "subtext": "My hunches are usually right, and always the bad ones."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "最後の手段",
+   "subtext": "The last resort is pressing the intercom."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The delivery bowl left outside the other day is gone; he wonders if Gamou had made plans for tonight (0172)."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ブックマッチ",
+   "subtext": "Already translated; Gamou dropped the matchbook of Jazz Club Django."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

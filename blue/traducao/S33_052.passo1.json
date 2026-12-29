@@ -1,0 +1,55 @@
+{
+ "summary": "Jinguji has the principal bring the girl back and tells her her alibi has collapsed; he restates her timeline (7:00 left the room, 7:05 the teachers' room, 7:45 at B, 8:25 back at A, 8:30 the classroom, 8:45 the key returned) and promises to show how the theft fits within the same times.",
+ "tone_profile": "Courtroom confrontation, rising tension; Jinguji calm and confident with 'I' speech to the girl; she is defensive and cold.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "calling her in, tension",
+   "pacing_hint": "short challenges"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0023",
+   "mood": "methodical",
+   "pacing_hint": "the alibi restated step by step"
+  }
+ ],
+ "invariants": [
+  "Restated times: 7:00 leaves classroom; 7:05 teachers' room, takes B key; 7:45 arrives B; 8:25 back at A; 8:30 classroom; 8:45 returns key.",
+  "These times differ from S33_049 (8:30 at A, 8:35 classroom); the original contradicts itself; keep each as written.",
+  "She insists there was no time to steal from the safe.",
+  "Jinguji promises a method that fits the same times.",
+  "Silence line 0011 and 0022 translates the same."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (label says 校長)",
+   "addressee": "principal",
+   "register_level": "polite request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label is wrong: Jinguji asks the principal ('Principal, please call ...') to fetch the girl; translate as Jinguji."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "suspect",
+   "addressee": "Jinguji",
+   "register_level": "scornful",
+   "register_shift": null,
+   "idiom_or_pun": "ハッ = scoffing 'Ha!'",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "suspect",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her silence is the tag ≈ Jinguji '…'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

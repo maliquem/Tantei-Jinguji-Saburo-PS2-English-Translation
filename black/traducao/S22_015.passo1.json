@@ -1,0 +1,66 @@
+{
+ "summary": "Main office room: Youko's desk, houseplant, window, table, frame.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0007",
+   "mood": "warm",
+   "pacing_hint": "Youko's tidy desk"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0012",
+   "mood": "warm",
+   "pacing_hint": "houseplant she bought"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0017",
+   "mood": "warm",
+   "pacing_hint": "window light"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0021",
+   "mood": "neutral",
+   "pacing_hint": "table"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0025",
+   "mood": "reflective",
+   "pacing_hint": "frame"
+  }
+ ],
+ "invariants": [
+  "The plant is called マッサン and the more famous name 幸福の木 (Happiness Tree). Youko waters it daily."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マッサン = a dracaena (massangeana) known as the 'Happiness Tree'/lucky plant; check the English name",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Japanese box ends with a trailing blank; no extra text."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

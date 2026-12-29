@@ -1,0 +1,33 @@
+{
+ "summary": "Yasukuni Street, loud with traffic. Smoking thoughts: the gap between him and hard-working ordinary people; the view through smoke like a mirage; he should return to where he belongs. Targets: the rise and fall of fortunes embodied by the buildings.",
+ "tone_profile": "Wistful, observational, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "noisy street, wistful smoking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0055",
+   "mood": "menus; buildings and traffic descriptions",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Location is Yasukuni Street; sounds of traffic and crowd."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "カタギ",
+   "subtext": "Here カタギ means ordinary law-abiding working people, in contrast to Jinguji the drifting detective, not yakuza outsiders. The glossary has 'civilian'; that fits only if it reads naturally."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

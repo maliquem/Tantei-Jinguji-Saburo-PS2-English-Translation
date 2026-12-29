@@ -1,0 +1,152 @@
+{
+ "summary": "Bar Kasumi after hours: Kasumi (25, owner, polite and gentle) and Manami (22, her cheerful sister) greet and tease Jinguji, who keeps coming outside opening hours. Mostly prepared boxes (214+147+99 hidden); the unique lines: Manami's greeting, his apology for coming so often, 'cramming information into my head', Kasumi's gentle line about a gift, the tungsten-lit atmosphere, narration on Kasumi's hardships as the eldest sister, the omikuji (fortune slip) box (he draws the worst fortune), Manami's support for her sister, and the 'out of business hours is normal now' joke.",
+ "tone_profile": "Warm, cozy, affectionate; Kasumi soft and formal; Manami quick, teasing, sing-song; Jinguji tired and grateful; narration tender and dry.",
+ "beats": [
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0016",
+   "mood": "warm",
+   "pacing_hint": "greeting"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0159",
+   "mood": "gentle",
+   "pacing_hint": "small talk; Kasumi's wistful line about a gift"
+  },
+  {
+   "start_line_id": "0379",
+   "end_line_id": "0382",
+   "mood": "cozy",
+   "pacing_hint": "bar atmosphere"
+  },
+  {
+   "start_line_id": "0534",
+   "end_line_id": "0554",
+   "mood": "tender, then comic",
+   "pacing_hint": "Kasumi's burden; omikuji bit: worst fortune"
+  },
+  {
+   "start_line_id": "0575",
+   "end_line_id": "0599",
+   "mood": "affectionate",
+   "pacing_hint": "Manami's role, 'outside business hours' joke, 'worst fortune in one draw'"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Kasumi calls him 'Mr. Jinguji'; Manami calls him 'Jinguji' (and 'mister' when teasing); he calls them Kasumi and Manami.",
+  "Kasumi is the elder sister and owner (parents dead in a traffic accident); Manami works the bar and supports her.",
+  "The omikuji box (given to Kasumi by a customer): drawing = he gets 大凶 = the worst fortune; not drawing = Manami says too bad, Kasumi tells him not to worry."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, sing-song",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'久しぶりー！' = long time no see (affectionate; he was around recently)."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「度々、すまないな」 = sorry for troubling you again and again",
+   "subtext": null
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'情報を頭に詰め込んでる最中' = busy cramming information into his head; excuse for being quiet."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "「ですわ」 = soft feminine ending",
+   "subtext": "She says she envies the woman who receives gifts from him: mild wistful hint; do not make it overtly romantic."
+  },
+  {
+   "line_id": "0534",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi must have suffered hardship to get this far; her calm hides it."
+  },
+  {
+   "line_id": "0538",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「長女であるゆえ」 = being the eldest daughter",
+   "subtext": "She has had to be the strong one."
+  },
+  {
+   "line_id": "0546",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label with no 「」: a spoken prompt before the choice ('Draw one?'), shown as a question, not a quote."
+  },
+  {
+   "line_id": "0549",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, giggly",
+   "register_shift": null,
+   "idiom_or_pun": "「大凶」 = worst fortune",
+   "subtext": "Lowest omikuji result; she is delighted."
+  },
+  {
+   "line_id": "0551",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「シャレにならん」 = not a joking matter",
+   "subtext": null
+  },
+  {
+   "line_id": "0575",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'また頼んでしまった' = I've asked again (for a drink / for something)."
+  },
+  {
+   "line_id": "0593",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "「営業時間外に来るのが当たり前」 = coming outside business hours is the norm",
+   "subtext": "Teasing; 0595 'you're special'."
+  },
+  {
+   "line_id": "0597",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「さすが」 = 'as expected of you' (sarcastic)",
+   "subtext": "He drew the worst fortune in one try."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,78 @@
+{
+ "summary": "Profiles of Kasumi and Manami Amanuma, sisters who run Bar Kasumi.",
+ "tone_profile": "Gentle, fond profile prose; the sisters' contrast comes through facts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "gentle",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0019",
+   "mood": "bright",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0021",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Kasumi: 25, Mar 28, blood A; female owner/manager of Bar Kasumi in Kabukicho; took over from her father while a university student after their parents died in a traffic accident; one sip of beer makes her drunk and she keeps researching how to get stronger.",
+  "Manami: 22, Oct 11, blood O; junior-college graduate last year; parents died when she was in high school; Kasumi left university to work and paid her school fees; she is grateful but cannot thank her honestly; bright, active, strong drinker."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Occupation says オーナー (owner); 0003 says 店長 (manager); keep both as in the original",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ビールを一口飲んだだけでも酔っ払ってしまう = a single sip of beer is enough",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Kasumi (she left university and worked, paying Manami's tuition)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "grateful but cannot say thanks honestly (素直に)"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＯＬ = office worker; 天職 = true calling",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

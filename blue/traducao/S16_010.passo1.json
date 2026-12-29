@@ -1,0 +1,66 @@
+{
+ "summary": "Jinguji arrives at the glass-fronted designer apartment building (Yoyogi side, near Shibuya) where 14-year-old Aoyama lives, eager for the MO results; he cannot smoke or buy cigarettes nearby. Only look-around boxes and a map menu (Shinjuku South Exit, South Exit Vision, White Road, go inside).",
+ "tone_profile": "Dry, impatient narration; observational asides about architecture and the neighborhood, with self-mockery about being analog.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "impatient",
+   "pacing_hint": "short arrival captions; one per flag state"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0060",
+   "mood": "idle, weary",
+   "pacing_hint": "cigarette-out and shared reflection boxes; independent branches"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0125",
+   "mood": "restless",
+   "pacing_hint": "map choices; he is anxious about the MO but his feet keep moving"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0148",
+   "mood": "idly curious",
+   "pacing_hint": "look-around boxes, independent"
+  }
+ ],
+ "invariants": [
+  "Aoyama (Naoki) is a middle-school boy living alone in a high-rent area; he analyzes the MO for Jinguji in exchange for the Epos 3260BL watch.",
+  "Place labels: 新宿駅南口 = Shinjuku South Exit, 南口ビジョン前 = South Exit Vision, ホワイトロード = White Road.",
+  "マンション = apartment building; オートロック = auto-lock; the entrance is glass.",
+  "No vending machine or cigarette shop nearby."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants the MO results badly yet his feet carry him away anyway; the text gives no reason, so do not invent one."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "中学生の身分 = at the station of a middle-schooler",
+   "subtext": "Expensive area; he marvels that a middle-school kid lives alone here."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "デザイナーズマンション = a so-called 'designer's apartment building'",
+   "subtext": "Wonders whether the exposed-concrete fashion has gone out of style."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

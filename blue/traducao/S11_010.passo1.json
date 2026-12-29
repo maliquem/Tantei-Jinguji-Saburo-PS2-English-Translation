@@ -1,0 +1,79 @@
+{
+ "summary": "Office again (cigarettes, the cabinet of Marlboros), then Hasegawa the lawyer rings the bell: he tells Jinguji that Superintendent Kuki was arrested this morning for murder and wants to hire him. Business-card mix-up gag; cat hides.",
+ "tone_profile": "Dry noir; shock under control. Hasegawa courteous and formal, Jinguji polite with a stranger. Interior thoughts short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0143",
+   "mood": "routine, worried",
+   "pacing_hint": "short; repeats S11_007 reactions"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0183",
+   "mood": "awkward comic",
+   "pacing_hint": "business-card mix-up"
+  },
+  {
+   "start_line_id": "0184",
+   "end_line_id": "0214",
+   "mood": "shock",
+   "pacing_hint": "door opens, lawyer introduces himself, news lands, slow beats"
+  }
+ ],
+ "invariants": [
+  "The visitor is Daijirou Hasegawa (長谷川大二郎), a lawyer about 50, well dressed; court-appointed lawyer (国選弁護人) for Yasutaka Kuki, Superintendent of Shinjuku Yodobashi (0190-0191, 0206).",
+  "Kuki was arrested this morning on suspicion of murder (0206/0208). Hasegawa wants to hire Jinguji (0210); the details later (0212).",
+  "Card gag: Hasegawa has no business cards left (0146), Jinguji hands him one (0144), later Hasegawa says he already got one (0150).",
+  "The door is the only entrance (0182). The cat hides (0175).",
+  "Hasegawa speaks formally ('私', polite); Jinguji 'Mr.' formal with him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Here you are' while giving his card."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "Running gag: both of them forget the card exchange; ROLE: mild comedy",
+   "subtext": "'Oh? Mr. Jinguji, I already have your card.' He says it politely, not accusing."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Joking...' he thinks; the man is not joking. 'That man, a murderer...': 'あの男' = Kuki."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yes: Superintendent Yasutaka Kuki of Shinjuku Yodobashi. Arrested this morning on suspicion of murder.' 警視 = Superintendent."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What's wrong? You keep looking around': Jinguji's fidgeting (flavor, no reveal)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

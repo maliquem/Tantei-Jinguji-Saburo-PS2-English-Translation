@@ -1,0 +1,74 @@
+{
+ "summary": "Square in front of Koma Theatre, daytime, in the rain. Jinguji (narrator, past) smokes or buys cigarettes, looks at the cinemas, signs and the crowd, and chooses the next place (King, Toutensou, Pink Angels, Kabukicho). Many boxes are copies of S02_046/S02_047.",
+ "tone_profile": "Dry, idle observation: a man in the rain noticing details; mild wistfulness about movies.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "damp, weary",
+   "pacing_hint": "arrival and cigarette purchase"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0098",
+   "mood": "reflective",
+   "pacing_hint": "copies of job reflections, then smoke-and-crowd images"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0156",
+   "mood": "neutral",
+   "pacing_hint": "menus and ready boxes"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0179",
+   "mood": "light, wistful",
+   "pacing_hint": "look-at-target flavor text"
+  }
+ ],
+ "invariants": [
+  "Setting: daytime ('昼間から'), still raining. Contrast with S02_050 (same place at night, after Gamou's death).",
+  "The square is the only free place to rest in the area (0162).",
+  "Choice labels: King, Toutensou, Pink Angels, Kabukicho (the last is 歌舞伎町, the district, no extra word)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rain falls steadily; 'in front of Koma Theatre' = the square, not the theatre interior."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "道並み (typo for 街並み)",
+   "subtext": "Shinjuku's streets his body remembers."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ashtray mounted on top of a trash bin."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wistful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would like to watch movies all day."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,43 @@
+{
+ "summary": "Map menu where the hospital has already been visited: going again is possible, but the director's house line says 'enough here'.",
+ "tone_profile": "Plain first-person narration and menu text, short, dry, lightly self-talking; choices are fixed labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral, functional",
+   "pacing_hint": "one line each"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0065",
+   "mood": "neutral, tentative",
+   "pacing_hint": "ask, go, don't go"
+  }
+ ],
+ "invariants": [
+  "Choices Hold Off / Go Somewhere Else are fixed labels (0001, 0003): the question 0000 must lead into them.",
+  "He has already visited Ninomiya General Hospital: the go-line says again (再び, 0057); the don't-go lines use もういい (done) instead of まだいい (not yet)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "再び",
+   "subtext": "再び = 'again' is in the original, so it may stay."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "もういいな",
+   "subtext": "もう = 'already done/had enough' vs まだ in S20_000/0017; not 'not yet'. 'That's enough here. I'll try elsewhere.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,231 @@
+{
+ "summary": "Shinjuku South Exit hub, evening, the first dry spell in days. Jinguji stops near the lottery booth, thinks about the million yen in his pocket, and searches the crowd noise for the sax he heard once. Many smoking lines recap the Eddie case: the Eddie fan with a cruiser in Hayama (Toba), the boat APOCALYPSE, the Pegasus origami, the record, the Imaizumi call, Maeda's story about Asahina. Targets: Shinjuku Station, the road (Koshu Kaido), the lottery booth.",
+ "tone_profile": "Dry, solitary, rain-washed city narration; short sentences; a quiet unease under the crowd noise; no jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "gloomy, detached",
+   "pacing_hint": "dry day after rain; he watches the crowd; the sax he is looking for is nowhere in the noise"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0069",
+   "mood": "thoughtful, uneasy",
+   "pacing_hint": "smoking recap lines: each is a short two-box reflection on the Eddie case; read each branch alone"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0138",
+   "mood": "idle",
+   "pacing_hint": "smoking, reflection on the young crowd, menus"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0181",
+   "mood": "lonely, observant",
+   "pacing_hint": "targets: station crowd, the highway, the lottery booth; each ends by noting the sax is not in this noise"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Recap boxes 0030-0069 are shared with S08_011, S08_012, S08_013 and S08_014 (same English everywhere); each box is a separate branch and must make sense alone.",
+  "The 'Eddie fan' (エディファン) is Toba but is NOT named in 0030-0033; Toba is named only from 0045 on. The boat is APOCALYPSE; the name is read as Book of Revelation and gives Jinguji a premonition, but nothing is said about the pale horse here.",
+  "The record was obtained from Toba; the report goes to the SO-WHAT members, not to Imaizumi.",
+  "Imaizumi's call (S08_012) shows Imaizumi's side already knows Jinguji met Toba; Jinguji infers Imaizumi's men keep watch on Toba.",
+  "He remembers the melody but not where he heard it; the answer (Ren Asahina's sax in Central Park, in the rain) must not be given away in this block.",
+  "The road is Koshu Kaido = National Route 20, running toward Hachioji, parallel to the Chuo Expressway.",
+  "The million yen is the lottery prize he collected earlier; he will use it as a weapon for the investigation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the people leaving Shinjuku Station",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「傘という重荷」 = the burden of an umbrella",
+   "subtext": "wry: people are pleased not to carry umbrellas for once"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「あのサックスの音」 = the sax sound he heard once; the sentence says he came to look for it"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「エディファンの男」 = the man who is an Eddie fan; do not name Toba here"
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "the Eddie fan (owner of the cruiser); the one who said it is not named",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'確か...言っていた' = he recalls being told; keep the source vague"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "the cruiser owner",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「カタギじゃない」 = not a civilian (not a regular citizen outside the underworld)",
+   "subtext": "he suspects underworld ties from the cost of a cruiser"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plain exposition: Hayama is a seaside town in Kanagawa"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「黙示録」 = Book of Revelation (the name APOCALYPSE)",
+   "subtext": "a vague premonition only; do not mention the pale horse"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ペガサス」 are the blue origami Pegasi hanging in the cabin; the next box's 'as I thought' (just as he feared)"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "the SO-WHAT members (implied)",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'報告する' = report to his clients about the record"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he met SO-WHAT at the jazz club where he had caught sight of Toba"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「依頼を受けたようなものだ」 = it was practically why I got the job",
+   "subtext": "Toba being a fan of both SO-WHAT and Eddie is why they all crossed paths"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Imaizumi (his call)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the call from Imaizumi (S08_012) is what he is thinking about, in the past tense"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Imaizumi's men",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「今泉の手のもの」 = Imaizumi's people",
+   "subtext": "his inference: they tail Toba, which is how Imaizumi learned of the meeting"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he recognizes the melody he was just played but cannot place it"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Maeda (past talk)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "refers to Maeda's story about Asahina's past (S08_014); do not repeat its content"
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「朝比奈　漣」 = Ren Asahina (family name written first)",
+   "subtext": "he resolves to take the time to deal with Asahina"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he doubts he heard the sax here: 'あの音色' = that tone"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain exposition",
+   "register_shift": null,
+   "idiom_or_pun": "「甲州街道」 = Koshu Kaido; 国道２０号線 = National Route 20",
+   "subtext": "ordinary place-name; keep official spelling"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "traffic and horns are nothing like the sax"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "the street musicians",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「この天気のせいか」 = maybe because of this changeable weather",
+   "subtext": "no street musicians are playing, so the sax cannot be found here either"
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the crowd sounds both lively and lonely at once"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

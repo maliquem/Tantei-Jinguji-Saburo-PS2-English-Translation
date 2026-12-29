@@ -1,0 +1,68 @@
+{
+ "summary": "Front of Takashina's apartment building at dusk, second variant of S12_017 without Takashina on stage: Jinguji smokes, thinks, checks the building, stairs and surroundings; map choices include go inside (knock), Shinjuku South Exit, South Exit Vision, White Road. No one is around to ask about Takashina.",
+ "tone_profile": "Dry, mildly mocking noir narration about a shabby building; cold chilly evening; lonely.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, patient",
+   "pacing_hint": "arrival and the plan to give Takashina time"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0173",
+   "mood": "neutral",
+   "pacing_hint": "map choices and save"
+  },
+  {
+   "start_line_id": "0174",
+   "end_line_id": "0194",
+   "mood": "gloomy, lonely",
+   "pacing_hint": "building, stairs, surroundings"
+  }
+ ],
+ "invariants": [
+  "Takashina's room is on the first floor; the building is about 40 years old.",
+  "Nobody is nearby to ask about him.",
+  "In June at this hour in the rainy season it gets chilly (ready box)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "こう言ってはなんだが = if I may say so",
+   "subtext": "A cruel remark: it suits the man."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "時間を置く = leave some time",
+   "subtext": "He postpones Takashina and tries elsewhere."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "寿命が来だろう is a typo (verb ending dropped)",
+   "subtext": "The stairs will give out before the building."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If a notable person were around, he could ask about Takashina; there is no one."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

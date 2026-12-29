@@ -1,0 +1,79 @@
+{
+ "summary": "Under the footbridge on the south side of Central Park, in daylight (cloudy, no rain): where Jinguji fled the night of the murder and met the sax player Ren. Smoking asides in an afternoon mood, menus, targets: surroundings, passage (with graffiti TSAX), street lamps, sky.",
+ "tone_profile": "Subdued, wary noir narration in the past tense; the place revives a bad night; daytime makes it look different.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0088",
+   "mood": "uneasy, lazy",
+   "pacing_hint": "arrival; smoking asides in daytime"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0139",
+   "mood": "neutral",
+   "pacing_hint": "ready boxes; inventory memos; menus; one destination (south side)"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0167",
+   "mood": "uneasy",
+   "pacing_hint": "targets: surroundings, passage (graffiti), lamps, sky"
+  }
+ ],
+ "invariants": [
+  "Time: afternoon, overcast, no rain (0080, 0084); do not use night words. The cold wind (0082).",
+  "Ren (漣さん) is not here now (0142), the sax player he met under this footbridge; Jinguji was led here by the sound of the sax (0147). 'Ren' with no honorific.",
+  "{c2}TSAX{c0} (ＴＳＡＸ) is graffiti on the road (0157): copy letter by letter in ASCII with both color tags; the meaning is not explained (0158 only asks).",
+  "He fled as a suspect that night (0150); keep the wry understatement, no details.",
+  "Street lamps are off; they wait for darkness (0162)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'First clear my head' = a cigarette before work."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The man who was here the other day' = Ren Asahina (漣, the sax player)."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sax led him here in the dark during his escape."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": "被疑者 = suspect",
+   "subtext": "Fleeing as a suspect is not an experience he recommends."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Behind the clouds is a clear blue sky; clouds feel hateful: blue motif."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

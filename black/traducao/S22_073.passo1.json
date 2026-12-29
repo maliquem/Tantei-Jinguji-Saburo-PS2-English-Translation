@@ -1,0 +1,156 @@
+{
+ "summary": "Hazuki's rattan Wastebasket: Search the Trash / Move the Wastebasket / Cancel. Torn receipt scraps are pieced together: a burger chain receipt (Burger Burger, Shinjuku South Exit store), then a second receipt from the Shinjuku Smile Mart dated January 29 (a fashion magazine). Repeated many times with the same text.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "quiet, a little excited",
+   "pacing_hint": "wastebasket: 'trash is a treasure trove of privacy'; first scrap"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0018",
+   "mood": "gradually sure, puzzle-solving",
+   "pacing_hint": "scraps fit: W Burger, fries, Burger Burger"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0025",
+   "mood": "satisfied",
+   "pacing_hint": "branch name appears: Shinjuku South Exit store"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0035",
+   "mood": "procedural",
+   "pacing_hint": "end-of-search prompt or 'still oversights'"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0052",
+   "mood": "alert then pleased",
+   "pacing_hint": "a different receipt: Smile Mart Shinjuku, January 29, a fashion magazine"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0060",
+   "mood": "puzzled, patient",
+   "pacing_hint": "nothing left but tissues and a candy box; where are the remaining scraps?"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0263",
+   "mood": "repeats",
+   "pacing_hint": "the same boxes four more times, plus 'Move the Wastebasket?' prompts"
+  }
+ ],
+ "invariants": [
+  "Trash holds two groups of receipts: (a) torn scraps of a Burger Burger receipt: W Burger, fries (0014, 0017); the branch is Shinjuku South Exit (新宿南口店, 0021-0025); (b) a separate Smile Mart (Shinjuku) receipt dated January 29 for one fashion magazine (0038). The Smile Mart receipt is the same shop as the one in the paper bag on the bookshelf (0042). Keep Burger Burger and Smile Mart names identical to the glossary.",
+  "Date 1/29 is the day Hazuki disappeared/left: keep it exact.",
+  "Left in the basket: crumpled tissues and an empty chocolate box; the scraps of the fast-food receipt are not all here, so he suspects the rest of the receipt is elsewhere (0054-0058). The Wastebasket target then asks to move it aside.",
+  "0032 contains a duplicated tail ('…俺は捜索を終了した。、俺は捜索を終了した。'): a typo, translate once."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "籐 = rattan; a woven wastebasket.",
+   "subtext": null
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゴミはプライバシーの宝庫 = 'garbage is a treasure trove of privacy' (a common saying among investigators).",
+   "subtext": "He justifies rummaging in the trash; a little wry."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'・・・・・・・・・' = silent pause while he digs; one ellipsis in English."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ｗバーガー = W Burger, an item name (double burger); keep as a menu item and do not expand.",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『バーガーバーガー』 = Burger Burger (fixed term).",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿南口店 = Shinjuku South Exit store; 南口 is fixed as 'South Exit'.",
+   "subtext": "The shop name is on a different scrap from the branch; he must piece them together."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo in the original: the sentence repeats; translate once, normally."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ファッション誌 = fashion magazine; コンビニだな = 'a convenience store, then.'",
+   "subtext": "Date 1/29: use the same date form as elsewhere (January 29)."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "the paper bag on the bookshelf (S22_052 0016)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cross-reference to the CLOVER paper bag; keep 'the same shop as the receipt in the paper bag'."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is confused why not all scraps are here: if she tore it up and threw it out, it should all be in one basket."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prompt: 'Shall I move the wastebasket?' with Move Aside / Hold Off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

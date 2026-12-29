@@ -1,0 +1,28 @@
+{
+ "summary": "Sushi case: the police officer asks which photo to view; photo 1 to 6 or quit.",
+ "tone_profile": "Neutral menu lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "Neutral",
+   "pacing_hint": "Menu"
+  }
+ ],
+ "invariants": [
+  "Choices 1st to 6th photo and Quit: same English as the other photo menus (prefilled).",
+  "Dummy lines 0008-0010 are test text."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "police officer",
+   "addressee": "the player (via Kumano's case)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

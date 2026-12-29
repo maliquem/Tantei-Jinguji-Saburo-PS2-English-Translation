@@ -1,0 +1,87 @@
+{
+ "summary": "Outside the Kanto Meiji-gumi office. Shared smoking and menu boxes, choices to go in, elsewhere, or back to the agency, and target texts about the quiet street, the office and the building.",
+ "tone_profile": "Dry and watchful, short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "brisk then hushed",
+   "pacing_hint": "one line"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0058",
+   "mood": "wry, functional",
+   "pacing_hint": "shared smoking and menu boxes"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0072",
+   "mood": "observant",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "Day is February 10: Kinoshita was killed the night of the 8th (news says early morning of the 9th, Imaizumi says 'the night before last'). The Kishi meeting is at 6 p.m.",
+  "Yokoyama is Maeda's acquaintance, a former homeless man; Jinguji asked him yesterday to get his family register extract and was told to come back after noon today.",
+  "0000 appears only after his business here is done: he has finished what he came for and heads for the South Exit early.",
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "errands done; leaves a bit early for the 6 p.m. meeting"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "variant of S10_000 0012: here he asks if it is safe to go into the office, not 'Meiji-gumi'"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "因果な商売 = a rotten line of work",
+   "subtext": "ends with ものだ, no 'な'; same thought as S10_000 0019"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所 = his own agency (this choice) not the Meiji-gumi office",
+   "subtext": "he sets off on foot"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察 = the police still around after Kinoshita's murder",
+   "subtext": null
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刑事 = detectives",
+   "subtext": "none in sight"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

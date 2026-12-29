@@ -1,0 +1,131 @@
+{
+ "summary": "Bar Kasumi. Jinguji drinks, chats, and takes two kanji quizzes: Kasumi's reading quiz (所望) and Manami's chain of three (隠蔽, 些末, 昂進). Wrong answers are always the same teasing. Kasumi's quiet cruelty and Manami's cheating with a kanji book are the jokes. Manami ends with a 'charm' that is the password MJLE. Big pun/wordplay block.",
+ "tone_profile": "Warm, teasing banter at the bar. Kasumi polite and calm with a mischievous streak; Manami bubbly. Jinguji tired, good-humored, a little proud.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0566",
+   "mood": "comfortable, flirty",
+   "pacing_hint": "bar talk, quick lines"
+  },
+  {
+   "start_line_id": "0540",
+   "end_line_id": "0564",
+   "mood": "playful dread then relief",
+   "pacing_hint": "Kasumi's reading quiz; short back-and-forth"
+  },
+  {
+   "start_line_id": "0612",
+   "end_line_id": "0683",
+   "mood": "teasing, competitive",
+   "pacing_hint": "Manami's kanji quiz; wrong answers always land the same three-box slap"
+  },
+  {
+   "start_line_id": "0684",
+   "end_line_id": "0788",
+   "mood": "warm, closing",
+   "pacing_hint": "jukebox, drinks, goodbye"
+  }
+ ],
+ "invariants": [
+  "QUIZ A (Kasumi, reading; 0545-0559): 所望 read aloud. Choices in order: しょぼう / しょもう (CORRECT, 2nd) / とこぼう / しょもち. Wrong: Kasumi consoles ('this one is hard'), Jinguji: 'Kasumi can be mean.' Right: Kasumi 'as expected, Mr. Jinguji', Jinguji 'enough now'.",
+  "QUIZ B (Manami, 3 questions, 0618-0653): Q1 reading 隠蔽: いんが / いんとく / いんぺい (CORRECT, 3rd) / いんかん. Q2 reading 些末 (only after Q1 right): そまつ / さまつ (CORRECT, 2nd) / とりまつ / さいまつ. Q3 writing, 'こうしん', meaning 'to become more intense' (0641): 行進 / 更新 / 昂進 (CORRECT, 3rd) / 交信 (all read こうしん).",
+  "Q1 wrong: Manami 'Wrong! You have to study too, Jinguji!' + Kasumi 'don't mind' + Jinguji 'Damn.' Same three boxes after every wrong answer (0623-0625 reused). Q2 right: Manami goes quiet (0639-0640 Jinguji notices she talks less); Q3 right: Manami 'Geez!' (0651), Kasumi praises, Jinguji 'no big deal'.",
+  "Manami studies kanji because she was embarrassed after failing to read one (0616). Jinguji tells the one 'frantically looking at the kanji book' to behave (0562): Manami was cheating on Kasumi's quiz, her answer 0563 'Tch... okay...'.",
+  "Manami 0680: spell is the password {c2}ＭＪＬＥ{c0}: copy letter by letter, plain ASCII. 0682 she does not know what it does.",
+  "The room details (Kasumi 25, Manami 22, the bar inherited from their parents, 100+ bottles) are fixed by ready boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0544",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A bad feeling': he knows what Kasumi is about to do (the quiz). Sets up the gag."
+  },
+  {
+   "line_id": "0545",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "QUIZ A. MECHANISM: writing (a kanji whose reading is commonly misread). ROLE: gag, with Kasumi's mild sadism and Jinguji's pride. 所望 (しょもう) is routinely misread しょぼう. 0546 the word shown alone on its own box.",
+   "subtext": "Pass 2 must keep the same structure: one written word, four readings, correct 2nd, wrong choices that look like common mistakes. Replace with an English word people commonly mispronounce (or a commonly confused word), with the same position."
+  },
+  {
+   "line_id": "0549",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "'Kasumi can be mean too': line depends on the quiz being a mild trap.",
+   "subtext": "Kasumi is gently ruthless; keep the 'also' (も): Manami teases, now Kasumi too."
+  },
+  {
+   "line_id": "0562",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "GAG: Manami was peeking at a kanji book to feed Kasumi's quiz answers or to study",
+   "subtext": "He scolds 'especially the one over there frantically looking at the kanji book! Got it?' and she grumbles 'okay'."
+  },
+  {
+   "line_id": "0613",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She decided to study kanji; 0616 Kasumi: she was embarrassed when she could not read one."
+  },
+  {
+   "line_id": "0621",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "QUIZ B Q1: 隠蔽 (いんぺい, 'cover-up'). MECHANISM: writing (reading). Wrong choices are look-alike readings (因果 いんが, いんとく 隠匿-like, いんかん 印鑑). ROLE: gag.",
+   "subtext": "Correct is 3rd. Wrong ends in the three-box slap 0623-0625."
+  },
+  {
+   "line_id": "0633",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "QUIZ B Q2: 些末 (さまつ, 'trivial'). MECHANISM: writing; the trap そまつ is 粗末 ('shoddy'); とりまつ and さいまつ (歳末, 'year-end') are sound-alike decoys. ROLE: gag.",
+   "subtext": "Correct is 2nd. After it Manami goes quiet (0640)."
+  },
+  {
+   "line_id": "0641",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "QUIZ B Q3: 昂進 read こうしん, 'to become more intense'. MECHANISM: sound (four homophones: 行進 march, 更新 renewal, 昂進 CORRECT, 交信 communication). ROLE: gag/test; the definition (度合いが激しくなる) is the only clue.",
+   "subtext": "In English: spoken definition + four same-sounding written words, correct 3rd (homophones, e.g. sound-alike pairs). 0640 'she has gone quiet' and 0651 'Geez!' must still fit."
+  },
+  {
+   "line_id": "0672",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After he fails: 'Let's study together' / 'Test next week!' Jinguji: 'Good grief.'"
+  },
+  {
+   "line_id": "0678",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おまじない (charm) / 呪う (to curse): Jinguji 'You're cursing me?' MECHANISM: double sense, 呪 is the kanji of both (お呪い, 呪文). ROLE: gag.",
+   "subtext": "Reward was not a present but a 'charm'; his joke needs charm/curse. Then 0680 spell 'MJLE', 0681-0682 'what does it do?' 'No idea!'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

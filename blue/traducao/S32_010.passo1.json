@@ -1,0 +1,53 @@
+{
+ "summary": "Office inventory, reception corner: Youko's old desk (now boxes), phone with answering function, table (garbage), plant, window, map of Shinjuku, a framed souvenir from America, Youko's chair (now the cat's bed).",
+ "tone_profile": "Dry, self-mocking inner narration by Jinguji alone in his messy office; short plain sentences; wistful about Youko and the four empty months.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "Menu: return to the investigation? Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0034",
+   "mood": "dry, wistful",
+   "pacing_hint": "Short object boxes; Youko's absence is the undertone"
+  }
+ ],
+ "invariants": [
+  "The framed item is a souvenir from his time in America.",
+  "The phone has an answering machine; trouble always starts there.",
+  "Youko's chair is used by the cat."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko would be furious if she saw it."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "someone in America",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A keepsake given to him there; he is not the sentimental type."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It uses Youko's chair as its own."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

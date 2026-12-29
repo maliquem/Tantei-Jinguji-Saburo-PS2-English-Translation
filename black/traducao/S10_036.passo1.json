@@ -1,0 +1,56 @@
+{
+ "summary": "Construction site in the evening: the workers have gone, quiet; the building under demolition and the wagon. A plate on the van reads FBRS, which seems unrelated to its number.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense, short sentences; wry about smoking; plain concrete description of place. Quiet, slightly forlorn.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "empty site",
+   "pacing_hint": "one image"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0035",
+   "mood": "smoking, menu",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0047",
+   "mood": "site description",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0050",
+   "mood": "FBRS on the plate",
+   "pacing_hint": "short, curious"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "FBRS (ＦＢＲＳ, with color marks) written on the van's plate: copy as ASCII, never explain; he cannot tell what it means.",
+  "The site is deserted because the workers have already left."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "workers (implied)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今日はもう引き上げてしまった = they have already packed up"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナンバーとは関係なさそう = it doesn't seem to be the plate number",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

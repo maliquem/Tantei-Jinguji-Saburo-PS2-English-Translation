@@ -1,0 +1,34 @@
+{
+ "summary": "Inside the internet cafe, daytime. It is quiet; the site asks for an ID and password and he will type what Touko's mail gave. Non-smoking seat, so no smoking.",
+ "tone_profile": "Quiet, tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "focused, uneasy",
+   "pacing_hint": "short, ellipsis"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0028",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  }
+ ],
+ "invariants": [
+  "The site asks for ID and password, taken from Touko's mail.",
+  "Non-smoking seat: he does not smoke here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "平日の昼間",
+   "subtext": "A weekday daytime in the cafe: quiet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

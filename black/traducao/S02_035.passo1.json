@@ -1,0 +1,23 @@
+{
+ "summary": "Inside Karako, fourth version: stock lines, then shelves, goods and clerk.",
+ "tone_profile": "Dry, plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "neutral, wry",
+   "pacing_hint": "stock lines"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0035",
+   "mood": "observant",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "He will not smoke here (0000)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

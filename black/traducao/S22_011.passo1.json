@@ -1,0 +1,76 @@
+{
+ "summary": "Main office room: door, printer, whiteboard, Youko's desk, table, windows, map, framed memento.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0014",
+   "mood": "wry",
+   "pacing_hint": "door; printer"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0019",
+   "mood": "wry",
+   "pacing_hint": "schedule whiteboard"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0028",
+   "mood": "warm",
+   "pacing_hint": "Youko's desk; table"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0037",
+   "mood": "warm",
+   "pacing_hint": "windows"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0046",
+   "mood": "reflective",
+   "pacing_hint": "map; framed souvenir from his time in the US"
+  }
+ ],
+ "invariants": [
+  "The frame is a memento from his time in the US (0044-0046).",
+  "The table is where he talks to close clients; the reception room is for others."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nothing scheduled besides the current case."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A feeling unchanged since childhood; understated, not sentimental."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is not the sentimental type; the frame doubles as decor."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

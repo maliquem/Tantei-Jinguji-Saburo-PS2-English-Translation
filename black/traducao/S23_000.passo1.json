@@ -1,0 +1,80 @@
+{
+ "summary": "Bonus mystery 1: told by Jinguji to the player (speaker plate 神宮寺, not first-person narration). He greets the player ('君') who dropped in for a break and offers a story from last year when Kumano brought him a case: Akai, captain of K University's soccer club, was stabbed three days earlier in his own apartment; no forced entry, nothing taken, no struggle; the police conclude an acquaintance did it; time of death Sunday Dec 25, 5 p.m.; no witnesses or clues; two people had a motive (both split from Akai a week earlier after learning he two-timed them) and both claim alibis. The last three boxes are dummy.",
+ "tone_profile": "Conversational, easy; Jinguji is casual with the player; Kumano is fatherly and bluff (ワシ), a little sheepish.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "warm, teasing",
+   "pacing_hint": "host patter; one quote runs across 0000-0006"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0021",
+   "mood": "bluff, sheepish, factual",
+   "pacing_hint": "Kumano reports facts one per box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0024",
+   "mood": "n/a",
+   "pacing_hint": "dummy"
+  }
+ ],
+ "invariants": [
+  "Victim: Akai, captain of the K University soccer club, stabbed to death three days earlier (つい3日前).",
+  "Scene: his own apartment; no signs of lock picking, theft or a struggle; the task force concludes it was someone he knew.",
+  "Estimated time of death: Sunday December 25, 5 p.m. No witnesses, no clues at the scene.",
+  "Two people have motives: both broke with Akai about a week before, after finding out he was seeing both; both insist on alibis.",
+  "Jinguji greets the player directly (君); the story is last year's (去年), told in past tense; Kumano calls him Jinguji and he calls Kumano Kuma.",
+  "Boxes 0022-0024 are 'Dummy' (test text)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player (君)",
+   "register_level": "casual, friendly host",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "light fourth-wall frame: the bonus mode is a storytelling session"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "君には残念な事に = 'sorry to disappoint you'",
+   "subtext": "gentle teasing"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, old-fashioned (しもうた)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano always arrives with trouble (事件を手みやげに)"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "二兎追って = chase two hares and lose both",
+   "subtext": "comic: Akai two-timed both women and lost both"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ピッキング = lock picking",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

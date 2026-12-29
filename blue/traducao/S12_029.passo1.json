@@ -1,0 +1,68 @@
+{
+ "summary": "Exterior of Yodobashi Police Station: arriving (or leaving in a hurry), smoking is awkward, free-roam thoughts, map choices (go inside, West Exit, Asou's house, language school), observation boxes on the station, entrance and the cherry-blossom crest.",
+ "tone_profile": "Dry noir; slightly tense and wary respect for the building's authority; wry understatement.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "wary, impatient",
+   "pacing_hint": "arrival/leaving and no smoking"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0180",
+   "mood": "neutral",
+   "pacing_hint": "map choices, save"
+  },
+  {
+   "start_line_id": "0181",
+   "end_line_id": "0194",
+   "mood": "tense, observational",
+   "pacing_hint": "surroundings, station, entrance"
+  }
+ ],
+ "invariants": [
+  "Yodobashi Police Station is the 'guardian of Shinjuku'; Jinguji knows many people there.",
+  "Investigation headquarters (捜査本部) are often set up there; some cases are solved, others buried unsolved.",
+  "The cherry-blossom crest (桜の代紋) is the police emblem on the facade."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "威姿 is a slip for the standard word meaning imposing look",
+   "subtext": "Imposing, stately look of the building."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "焦る気持ちを抑えつつ = suppressing his impatience",
+   "subtext": "Impatient about the Kuki case."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "捜査本部 = investigation headquarters",
+   "subtext": "Set up often because of the location (Kabukicho)."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "桜の代紋 = cherry-blossom crest (police emblem)",
+   "subtext": "The emblem 'looks down' at him silently."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

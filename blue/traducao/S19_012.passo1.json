@@ -1,0 +1,93 @@
+{
+ "summary": "West side of Central Park in heavy rain and mud. Smoking with the shared monologue, move menu, targets: surroundings, payphones, bench, ashtray. No dialogue.",
+ "tone_profile": "Wet, heavy, deserted; small personifications of things waiting for the rain to end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "weary",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0125",
+   "mood": "neutral",
+   "pacing_hint": "smoking (0013-0065 = S19_005), menus"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0145",
+   "mood": "deserted, patient",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "0132-0134 and 0135-0136 are two versions of the same payphone thought: same English allowed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "my trouser hems and shoe soles",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "団子のように固まり = caked into clumps",
+   "subtext": "Physical weariness of the search."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "this place",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dreamlike, but still Shinjuku."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "the homeless people",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ここの主と化している = who had become the masters of this place",
+   "subtext": null
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "two payphones",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "違うタイプ = of different models",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "the bench",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Personified, waiting for people to come back."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "my cigarettes",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Probably soaked in his pocket; no time to care."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "the ashtray",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Personified, waiting for the rainy season to end."
+  }
+ ],
+ "model_used": "claude-opus"
+}

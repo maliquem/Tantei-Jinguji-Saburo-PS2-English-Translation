@@ -1,0 +1,77 @@
+{
+ "summary": "The agency office (workroom) with the stray cat, whom Jinguji calls 相棒 (buddy). The cat is asleep or awake depending on the branch. Cigarette routine, long recap thoughts, room descriptions (window, phone), and a set of cat interactions: watching it, discouraging wall-scratching, petting it, leaving it asleep.",
+ "tone_profile": "Dry, wry, lonely; gentle comedy with the cat; rain in the background.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "gentle comic",
+   "pacing_hint": "short; cat sounds"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0018",
+   "mood": "dry comic",
+   "pacing_hint": "cigarette business"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0062",
+   "mood": "reflective recap",
+   "pacing_hint": "same thought pairs as S09_000"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0144",
+   "mood": "domestic, lived-in",
+   "pacing_hint": "ready lines mostly"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0157",
+   "mood": "wistful",
+   "pacing_hint": "window, phone"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0179",
+   "mood": "affectionate, wry",
+   "pacing_hint": "cat observations, short"
+  }
+ ],
+ "invariants": [
+  "The cat has no name; Jinguji calls it 相棒 (buddy) and こいつ (this guy).",
+  "Jinguji trains the cat not to scratch the walls; he got scratched but it finally understood.",
+  "The cat sometimes cuddles his leg."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": "cat sound",
+   "register_shift": null,
+   "idiom_or_pun": "「すー・・・すー・・・」: sleep breathing.",
+   "subtext": "use 'Zzz… zzz…' as in S09_006."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "相棒 = buddy (leitmotif).",
+   "subtext": "he checks whether the cat has put on weight."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if he does not train it now, it will get out of control later."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

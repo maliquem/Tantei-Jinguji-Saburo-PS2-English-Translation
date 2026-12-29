@@ -1,0 +1,310 @@
+{
+ "summary": "June 21 evening at Gouzou's mansion. Items Jinguji shows get Gouzou's comments (cards, Gamou's notes, MO disk, phone, netsuke, lighters, whisky). Main scene: Gouzou tells him Imaizumi was abducted by The Pale Horse after stealing secret data and handing it over; the kidnappers swap Imaizumi for the MO disk but forbid any gang members; Gouzou hires Jinguji, gives him the MO disk, a phone for the kidnappers' contact, and 100,000 yen.",
+ "tone_profile": "Heavy, formal yakuza gravity; Gouzou rough, drawling, proverbial (わし, お前, 神の字), worried but proud; Jinguji respectful, quiet and alert; antique and whisky banter lightens the tension.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "formal, tense",
+   "pacing_hint": "arrival and greeting, deep voice"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0098",
+   "mood": "careful, restrained",
+   "pacing_hint": "no-smoking lines and shared reflections; always 'first hear Boss Gouzou'"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0203",
+   "mood": "wry, informal",
+   "pacing_hint": "item-by-item exchanges: cards, notes, matchbook, MO, phone, netsuke, lighters, whisky; each 3-6 short turns"
+  },
+  {
+   "start_line_id": "0204",
+   "end_line_id": "0221",
+   "mood": "closing",
+   "pacing_hint": "menu replies, then the fare money and leaving"
+  },
+  {
+   "start_line_id": "0222",
+   "end_line_id": "0251",
+   "mood": "oppressive, respectful",
+   "pacing_hint": "short descriptive boxes of room, desk, scroll, Gouzou himself"
+  },
+  {
+   "start_line_id": "0252",
+   "end_line_id": "0303",
+   "mood": "grave, urgent",
+   "pacing_hint": "short, hard dialogue; ends with the job accepted and the phone handed over"
+  }
+ ],
+ "invariants": [
+  "Imaizumi (Meiji-gumi underboss) was abducted by The Pale Horse right after he delivered secret data to Gouzou; he had been investigating them alone on Gouzou's order and infiltrated their hideout.",
+  "The kidnappers phoned Gouzou and offered to release Imaizumi in exchange for the MO disk, forbidding any gang members to come; hence Gouzou hires Jinguji.",
+  "The MO disk is protected: Gouzou cannot open it.",
+  "Gouzou gives him the MO disk and a phone through which the kidnappers will call, plus 100,000 yen as fare money and offers a fee later; Jinguji says the sum is enough.",
+  "If he refuses, Gouzou orders him to forget everything and stay away; Jinguji asks for time to think.",
+  "Gouzou says reports are not needed: do only what you are told.",
+  "Gouzou's motto is Fuurinkazan (hanging scroll), from Sun Tzu, banner of Takeda Shingen.",
+  "Gouzou says he will look after Gamou's family; Gamou was hot-blooded but not bad.",
+  "Gouzou calls Jinguji 神の字 (Kami) throughout; Jinguji calls him Boss Gouzou.",
+  "Netsuke facts: horn of narwhal (ウニコール) costs more than ivory and was once worth its weight in gold as medicine; carvers named Gyokkousai or Shounsai (Edo school).",
+  "The 1940 whisky is a rare bottle matured to a peak; Gouzou is of the same era; the WWII lighter is the same age as Gouzou."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0099",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘一応、貰っておいてやろう’ = I'll take it, for form's sake",
+   "subtext": "the card is offered with his cell number; Jinguji adds that Gouzou should call the cell if something happens"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "teasing, rough",
+   "register_shift": null,
+   "idiom_or_pun": "‘まだまだ若いのに、物忘れか？’ = forgetful at your age?",
+   "subtext": "he already has Jinguji's card"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": "mutter",
+   "register_shift": null,
+   "idiom_or_pun": "‘どこでどう間違っちまった’ = where did it go wrong",
+   "subtext": "regret for Gamou; 0110 the curse in 0110 is affectionate anger"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "‘この店’ = the shop on the matchbook",
+   "subtext": "he drops it: the answer in 0120 means Gamou's case is over"
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "‘へタ打つ’ = to blow it",
+   "subtext": "warning; the MO was won at the risk of Imaizumi's life"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘そこ’ = that (the cell phone given to him)",
+   "subtext": "see 0301, where he hands over the phone with the word for this thing"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "suspicious, low",
+   "register_shift": null,
+   "idiom_or_pun": "‘仲間’ = one of their gang/allies",
+   "subtext": "suspects for a moment that Jinguji is with the other side; the object is not named in this block; Jinguji says an acquaintance gave it"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "casual, generous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "invites him on an overseas buying trip; his stammer in 0139 is flustered, not eager"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘門前の小僧よ。習わぬ経を読んでる’ = proverb: the boy at the temple gate recites sutras he never learned",
+   "subtext": "dismisses Imaizumi's expertise as parroting"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff, expert",
+   "register_shift": null,
+   "idiom_or_pun": "‘一角鯨の角’ = narwhal horn (ウニコール)",
+   "subtext": "not 'unicorn horn'; carving style of Kyoto"
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "scolding",
+   "register_shift": null,
+   "idiom_or_pun": "‘人様に笑われる’ = be laughed at by others",
+   "subtext": "the lighter looks cheap"
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘キセル’ = traditional long-stemmed pipe",
+   "subtext": "the angled flame would suit his pipe; Jinguji jokes they never imagined a kiseru"
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "‘俺’ used by Gouzou here instead of わし",
+   "subtext": "original quirk; plain 'I'"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": "flattering, polite",
+   "register_shift": null,
+   "idiom_or_pun": "‘老いて益々盛ん’ = growing old yet ever more vigorous",
+   "subtext": "proverb used as compliment"
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "reminiscing",
+   "register_shift": null,
+   "idiom_or_pun": "‘闇市’ = postwar black market; the later 裸一貫 (0192) = starting with nothing",
+   "subtext": "founding myth of the Meiji-gumi; keep as written"
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘もう飲めなくなってる’ = has it gone undrinkable",
+   "subtext": "worries a 1940 whisky has spoiled"
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘車代’ = fare money (token for transport)",
+   "subtext": "100,000 yen called ‘はした金’; modesty form for a generous sum"
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘好きなだけ金額を言え’ = name your price",
+   "subtext": "trust and urgency"
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘組の若頭が拉致された’",
+   "subtext": "‘若頭’ = Imaizumi, underboss"
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "the meaning of the scroll's motto as paraphrased by Jinguji",
+   "subtext": "he quotes the sense from memory (he says 確か, if I remember right); do not put it in Gouzou's mouth"
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘シマ’ = turf; ‘一代にして’ = in a single generation",
+   "subtext": "Gouzou built the Meiji-gumi himself"
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘正面から見る奴’ = someone who looks him straight in the eye",
+   "subtext": "compliment disguised as a grunt"
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": "‘『蒼ざめた馬』がらみ’ = tied to The Pale Horse",
+   "subtext": "he guesses; Gouzou confirms in 0255-0256"
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Gouzou",
+   "addressee": "Imaizumi (absent)",
+   "register_level": "harsh",
+   "register_shift": null,
+   "idiom_or_pun": "‘たわけ者’ = fool",
+   "subtext": "anger born of worry"
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff, tech-clueless",
+   "register_shift": null,
+   "idiom_or_pun": "‘プロテクトとかいうヤツ’ = whatever they call a protection",
+   "subtext": "he does not know computers; 0280-0281 are one speech"
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘一応通じとる’ = you are at least somewhat in the know",
+   "subtext": "why he picks an outsider"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "cold, firm",
+   "register_shift": "harder when refused",
+   "idiom_or_pun": "the order in 0296 = don't stick your nose in",
+   "subtext": "ultimatum in the refuse branch"
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘しちめんどくさい’ = tediously troublesome",
+   "subtext": "no reports, just do as told"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,286 @@
+{
+ "summary": "Shinjuku Central Park entrance, the rain stopped, still overcast, afternoon. Arrival branches, no-cigarette variants, shared musings, menus (park sides, police station, West Exit), targets: surroundings, plaza (homeless men and pigeons), sky, buildings.",
+ "tone_profile": "Gloomy post-rain calm; dry, idle observations; mild self-reproach about loafing and smoking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "idle",
+   "pacing_hint": "arrival and return to the park"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0014",
+   "mood": "tired",
+   "pacing_hint": "no cigarettes and no vending machine in the park"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0081",
+   "mood": "idle",
+   "pacing_hint": "shared filler"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0089",
+   "mood": "dry",
+   "pacing_hint": "smoking lines: clear head, loafing, cold wind, clouds"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0151",
+   "mood": "neutral",
+   "pacing_hint": "menus and map lines"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0157",
+   "mood": "dull",
+   "pacing_hint": "target Surroundings: few people, the sky"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0164",
+   "mood": "gentle",
+   "pacing_hint": "target Plaza: homeless men feeding pigeons"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0169",
+   "mood": "gloomy",
+   "pacing_hint": "target Sky: thick clouds"
+  },
+  {
+   "start_line_id": "0170",
+   "end_line_id": "0173",
+   "mood": "observant",
+   "pacing_hint": "target Buildings: towers against the green"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Early afternoon (0083 '昼下がり'), the rain has stopped for the first time in a while but clouds are thick (0087, 0166-0169).",
+  "Map lines: 0139 south side, 0141 west side, 0143 north side, 0145 Yodobashi Police Station (he goes reluctantly, 気が進まないまま), 0147 West Exit; labels per glossary: Park South Side / West Side / North Side, Yodobashi Police Station, Shinjuku West Exit.",
+  "Homeless people (0159-0164): neutral, a little warm, no mockery; they take cover underground when it rains.",
+  "0163 mail alert is the shared box from S06_012/0154 (marked =).",
+  "0166-0167: clouds seem to block towers 'that try to reach heaven' (a personification that echoes the Tower of Babel mention in S06_020/0157)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "久しぶりに雨の上がった",
+   "subtext": "The rain stopped for the first time in a while; he looks up at the sky on arriving."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "晴れていれば申し分ないんだが",
+   "subtext": "'If only it were sunny': a small wish."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない。 / あきらめるとしよう",
+   "subtext": "仕方ない here is just 'no choice': natural English, not 'It can't be helped'."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "公園の外になら、自販機があったと思うが",
+   "subtext": "He recalls a vending machine outside the park, no firm memory."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方がない。 / この公園の空気を味わう",
+   "subtext": "Gives up smoking and savors the park air instead."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "灰皿はたくさん設置されているのに",
+   "subtext": "Irony: plenty of ashtrays, no cigarette vending machine."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どういう事だ・・・・",
+   "subtext": "'What is going on?': mild irritation."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭を冴えさせておかないとな",
+   "subtext": "He smokes to clear his head before working."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "駄目な人間になったような気がする",
+   "subtext": "Strolling and smoking in the afternoon makes him feel like a loafer; joke against himself."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "風が冷たい",
+   "subtext": "A cold wind today; the big trees look limp."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そうないだろう",
+   "subtext": "Few places in Shinjuku let you smoke this leisurely."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気が進まないまま",
+   "subtext": "He goes to the police station against his will: keep the reluctance."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "若干ではあるが人が集まっている",
+   "subtext": "A few people gather now that the rain is gone."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気にしているのか",
+   "subtext": "He guesses people stay away fearing more rain."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "少なくとも、俺の目にはそう見える",
+   "subtext": "'At least that is how it looks to me': a hedge about his own view."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地下に避難していた",
+   "subtext": "The homeless men had taken shelter underground and are now back."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "のんきに鳩に餌を与えている",
+   "subtext": "'Carefree'; he watches kindly, no mockery."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鳩がいるだけでもだいぶ",
+   "subtext": "Even a few pigeons make the park feel better."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どこかへ姿を隠すのだろう",
+   "subtext": "They will disappear again when it rains."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "依然 / 黒く厚い",
+   "subtext": "The clouds remain black and thick."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "天に届かんとするビルを阻んでいる",
+   "subtext": "Clouds seem to stop towers that try to reach heaven; personification."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まだ晴れる気はないらしい",
+   "subtext": "Personification: the sky has no intention of clearing yet."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "東京広しといえど",
+   "subtext": "'Wide as Tokyo is': only here has so many tall towers."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "対照的に無機質に見えてしまう",
+   "subtext": "With the green all around, the towers look lifeless by contrast."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

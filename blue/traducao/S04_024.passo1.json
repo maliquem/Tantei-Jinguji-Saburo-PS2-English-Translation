@@ -1,0 +1,257 @@
+{
+ "summary": "Pink Angels, the hostess club behind the Koma Theatre. Manager Momoi, beaten by Gamou, greets Jinguji as 'sir' with servile unease; Gamou has not come today. Jinguji buys Marlboros over the counter, smokes, then shows items: card (refused), Gamou photo, matchbook, wallet, canned coffee (Momoi hates black coffee), brand bags, gold watch, lighter, ring, and bottles; Momoi gives club small talk about prices, watered drinks and the bubble era. Same shared thought pools. Targets: surroundings, interior, Momoi, shelf.",
+ "tone_profile": "Slangy, fawning, easygoing talk from Momoi (-ッス), dry banter from Jinguji; mild pity for the club staff.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0107",
+   "mood": "wary, dry",
+   "pacing_hint": "Momoi's welcome, cigarette purchase, shared pools; 男 and 桃井 variants are the same man"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0177",
+   "mood": "light, comic",
+   "pacing_hint": "item reactions: each is a short exchange where Momoi chats up and Jinguji deflects"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0193",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0194",
+   "end_line_id": "0229",
+   "mood": "wry, sympathetic",
+   "pacing_hint": "targets: noise from the back, interior, Momoi, the shelf of bottles"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Each branch stands alone.",
+  "Momoi (Masaharu, 29, manager) was hit by Gamou: swollen cheek, bruise. Gamou is not here today, and Momoi is telling the truth (0221).",
+  "男 (0010, 0021-0022, 0029-0030) is Momoi before Jinguji has been 'introduced' to the player: it is the same man. Use 'the man' or 'he', not a name, where the label is 男.",
+  "Jinguji decides not to give Momoi his card: Momoi is the sort who twists things when he knows who you are (0108).",
+  "Momoi is a sweet tooth and cannot drink black coffee (0127).",
+  "Jinguji's slight threat 'if you know too much you won't survive in this town' (0214) makes Momoi back off; Jinguji wonders if he was too harsh."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "casual, slangy (-ッス), servile",
+   "register_shift": null,
+   "idiom_or_pun": "旦那; 蒲生のおっさん",
+   "subtext": "旦那 = 'sir' as a bar greeting (the glossary says sir); 蒲生のおっさん = 'old Gamou' (pejorative)."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'After a jazz club, he wouldn't come here.' Implies Gamou went to Django earlier."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "silent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji asks 'A pack of Marlboros, please.' The man silently takes money and hands it over."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Momoi fears the police and Gamou and bends to customers: 'a poor sap'."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "身分を偽る",
+   "subtext": "Better to bluff with this type than show who he is."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "tense",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sees Gamou's photo, startled; asks if Jinguji really does not know Gamou; asks not to be shown the photo, it only makes him angry."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shown the Django matchbook he doesn't know it and asks if it's a hostess club (キャバクラ)."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "salesy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wallet: 'nice wallet, must be full; come play at our place.' Sales pitch."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "sheepish",
+   "register_shift": null,
+   "idiom_or_pun": "甘党",
+   "subtext": "A big sweet tooth; cannot drink black coffee. Jinguji: 'you don't look it.'"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "質屋に入れる",
+   "subtext": "Girls given brand bags by customers mostly pawn them."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "夢を買う所",
+   "subtext": "'Our place is where you buy dreams; they're happy with it.'"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating about a gold watch: tasteless? Momoi: gold is a night man's status; Jinguji notes it is exactly bad taste."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "wistful",
+   "register_shift": null,
+   "idiom_or_pun": "雇われ",
+   "subtext": "He is just a hired manager; dreams of his own club and such a lighter."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "隅に置けない",
+   "subtext": "A woman's ring: 'you're not to be underestimated, sir.' Jinguji: 'I just found it.' 0154: 'touting me is pointless, isn't it?'"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bottle prices: cheaper per bottle means more orders and more profit."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "薄くして",
+   "subtext": "Customers get the strong stuff; the girls' drinks are watered down heavily."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "casual, rueful",
+   "register_shift": null,
+   "idiom_or_pun": "バブルの頃",
+   "subtext": "In the bubble years several bottles a day; now less than one a month."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leaves with Momoi's cold stare on his back."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Interior is calm; the garish exterior should tone down 'though it's none of my business'."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, dry",
+   "register_shift": null,
+   "idiom_or_pun": "しつこい",
+   "subtext": "Momoi calls him persistent; Jinguji takes persistence as part of the job and treats it as a compliment."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "cool, menacing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Know too much and you won't last in this town.' Momoi: 'Of course.'"
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "cowed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A flat, scared 'Yes...' (the ≈ Kasumi line is polite and calm; Momoi is not)."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile",
+   "register_shift": null,
+   "idiom_or_pun": "来ていませんです、ハイ",
+   "subtext": "'No, he hasn't come in today, sir, yes.' Broken polite, rushing."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, dry",
+   "register_shift": null,
+   "idiom_or_pun": "ドンペリ",
+   "subtext": "Dom Perignon (é is allowed in the font): ordering it has become a ritual in such clubs."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

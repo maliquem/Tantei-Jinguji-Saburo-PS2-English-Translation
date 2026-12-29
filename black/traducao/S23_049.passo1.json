@@ -1,0 +1,17 @@
+{
+ "summary": "Street photo set: pick the spot (Building, Car, Sign, Poster, Go Back). Same neutral replies.",
+ "tone_profile": "Neutral quiz host.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "neutral quiz",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Each pick gets the shared neutral 'I see…'; Go Back restarts at the photo choice. Wrong-photo branch."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

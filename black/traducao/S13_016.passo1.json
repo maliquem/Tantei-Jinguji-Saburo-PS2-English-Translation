@@ -1,0 +1,76 @@
+{
+ "summary": "Jinguji on the dark top floor of the Iwabe-gumi building, looking for Youko. Nobody about; a plain right door and a left door that may be the boss's office. Mostly reusable item, menu and surroundings texts.",
+ "tone_profile": "Tense, hushed first-person noir; short sentences, urgency; menu texts neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "wary, quiet",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0029",
+   "mood": "urgent, neutral",
+   "pacing_hint": "self-rebuke and item texts, one to three boxes each"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0046",
+   "mood": "cautious",
+   "pacing_hint": "reasoning then menu"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0057",
+   "mood": "hushed, observant",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "Setting: top floor of the Iwabe-gumi office building; lights are off on the floor and in the hallway, so he judges nobody is there (0000-0002, 0030-0032).",
+  "He is searching for Youko, who has been taken; every smoking/phone/notebook refusal is because there is no time or he must not be heard (0004-0006, 0015).",
+  "He does not use the Maglite here: lighting up in the open would reveal him to any gang member who shows up (0021-0023).",
+  "Left door: possibly the boss's office (0036, 0053); right door: plain, nothing heard inside (0056-0057). Entering the left door blind is dangerous before he has been there (0035-0037).",
+  "Stun gun, Maglite and Night Hag matches are items he already holds; the matchbook came from Iwabe's desk. Stock lines recur across the game and must stay identical: pack empty, I lit a cigarette, Not right now, the save prompt, button words (Look/Don't Look, Call/Don't Call, Cancel, Yes/No)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji, to himself",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "悠長に吸っている場合か？ = rhetorical: 'Is this any time to be smoking away?'",
+   "subtext": "self-scolding; Youko is in danger"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "he won't risk his voice carrying; 下手に声を出す = make a careless sound, not just 'speak'"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "組員 = Iwabe-gumi members (not Meiji-gumi)",
+   "subtext": "can't give away his presence in an open space"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "the left door may be the boss's (組長) room; at 0037 he goes anyway after having been warned"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

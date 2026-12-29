@@ -1,0 +1,264 @@
+{
+ "summary": "Same phone menu, a stage when Naoki can be called (the MO disk is being decoded). Office: Youko's recorded greeting. Yodobashi: Kobayashi, Miyoshi; Kobayashi is annoyed that Jinguji doesn't need anything because he wants to collect favours for free drinks, and adds a plus-one anyway. Meiji-gumi: Mizuno; Jinguji already knows about Imaizumi and tells Mizuno to leave it to him. Bar, Django, SO-WHAT office, hospital as before. Lifeboat: Mika impersonates Aiko again; Jinguji picks one of three reactions (get angry, laugh, say nothing) and Mika keeps pretending the scene is a comic setup. Hasegawa: nothing new. Naoki: decoding in progress, come tomorrow.",
+ "tone_profile": "Dry, tired, comic. Kobayashi's favour-counting gag, then a quiet serious beat with Mizuno and a boyish quick call with Naoki. The Mika/Aiko gag is a running joke ('rule of three').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "wry, hollow",
+   "pacing_hint": "Youko's voice on the machine"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0087",
+   "mood": "comic, resigned",
+   "pacing_hint": "Kobayashi short; Miyoshi sleepy; Kobayashi's favour gag"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0100",
+   "mood": "quiet, resolved",
+   "pacing_hint": "Mizuno: short, subdued; Jinguji gives his word"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0157",
+   "mood": "warm, easy",
+   "pacing_hint": "same as before"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0184",
+   "mood": "routine, flat",
+   "pacing_hint": "no gig; rehearsal"
+  },
+  {
+   "start_line_id": "0185",
+   "end_line_id": "0250",
+   "mood": "polite, subdued",
+   "pacing_hint": "hospital"
+  },
+  {
+   "start_line_id": "0251",
+   "end_line_id": "0349",
+   "mood": "farcical",
+   "pacing_hint": "fake Aiko; three possible reactions; setup gag"
+  },
+  {
+   "start_line_id": "0350",
+   "end_line_id": "0364",
+   "mood": "neutral",
+   "pacing_hint": "Hasegawa"
+  },
+  {
+   "start_line_id": "0365",
+   "end_line_id": "0375",
+   "mood": "brisk",
+   "pacing_hint": "Naoki short; names"
+  }
+ ],
+ "invariants": [
+  "Unlabelled boxes are Jinguji's own thoughts or narration; most are short present-tense thoughts about whether to dial (direct thought: present tense is fine) or short past/reaction beats. Each box or branch must stand alone: no 'again' unless the original says it (S31_011/0029 'just called', 0288 'call again').",
+  "Menu structure: phone-contact targets 1 office, 2 Yodobashi Station, 3 Kanto Meiji-gumi, 4 Bar Kasumi, 5 Django, 6 SO-WHAT office, 7 Seihokudai General Hospital, 8 Lifeboat, 9 Hasegawa, 10 Naoki Aoyama, 11 Sai Kazuo. The last one or two boxes of a block are bare contact-list names (not speech). Branches are by time of day and by earlier calls: 'no need to call, I'm already there' boxes are for when he is at that place.",
+  "Jinguji says Imaizumi's name bare (今泉); Mizuno calls Imaizumi 兄貴 = 'Boss' (no 'aniki'). Jinguji addresses Kobayashi as 小林さん = 'Kobayashi', Kumano as 熊さん = 'Kuma', Miyoshi bare, Kasumi and Manami bare, Sai as 崔さん = 'Sai' (polite verbs), Hasegawa and hospital staff politely.",
+  "Naoki Aoyama is now a callable contact: he is decoding the MO disk for Jinguji (paid with a watch), asks Jinguji to come tomorrow, and says he can't do it right now. He is 14; casual, cocky, calls himself ボク. Jinguji asks 'どうだ?' and accepts.",
+  "Mizuno: Jinguji knows what happened to Imaizumi; Mizuno knows too; Jinguji tells him to leave Imaizumi to him (0094-0097). Do not state what happened.",
+  "Kobayashi's gag: Jinguji owes more and more favours; each wasted minute of Kobayashi's time counts as '+1'; he is nearing a one-month all-you-can-drink course. Jinguji needs nothing today, Kobayashi is annoyed (0073 'Tch'). Keep numbers: one month.",
+  "Mika/Aiko gag: Mika pretends to be Aiko (label 藍子?) until exposed (via choice of anger, laughter or silence). Jinguji has warned her before ('I told you last time', 0322). 前フリ = a setup for a repeat gag: his warning 'this is not a setup' makes Mika disappointed (0326: 'Oh, it isn't?') because she hoped to repeat it, and the narrator notes she meant to do it again (0327). 'A gag you can use up to three times' (0332).",
+  "Silent choice: after Jinguji says nothing, fake Aiko says 'Mr. Jinguji…' and then confesses she is Mika. Jinguji's reply 'You know what this means?' and her meek 'yes' (0343-0344).",
+  "Jinguji guesses 'Mika?' first (0256, wrong) then 'Aiko' (0260); then exposes her with the choices 'You're Mika!', 'Your measurements!' or 'Who is Eddie?' (0267-0304), as in S31_013.",
+  "Naoki branch 0373: Jinguji doesn't want to call twice. 0374: he is at Aoyama's house, no need."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0031",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, loud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Another thing to look up?': expects Jinguji to ask for a favour."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if Kuma is not there (he'd rather talk to Kuma if possible), 'as usual he isn't' (0033)."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sorry to bother Kobayashi every time."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is it OK if I come over now?'"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "ちぃっ = tsk (he is disappointed)",
+   "subtext": null
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "貸しを作る = put someone in one's debt",
+   "subtext": "Wanted to stack favours for free drinks."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "たちが悪い = nasty (affectionately)",
+   "subtext": null
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "loud, boasting",
+   "register_shift": null,
+   "idiom_or_pun": "俺様の貴重な時間 = my precious time; プラス１ = plus one (favour)",
+   "subtext": null
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "loud",
+   "register_shift": null,
+   "idiom_or_pun": "カカカ = his laugh; １ヶ月飲み放題コース = one-month all-you-can-drink course",
+   "subtext": null
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I know (about the Boss)': he already knows Imaizumi's situation."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mizuno",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Leave Imaizumi to me.'"
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Jinguji",
+   "addressee": "the voice",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bare 'Aiko' in this block."
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Correct. As expected of you, Jinguji.'"
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence then 'it's Mika, isn't it?'"
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "stern, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I told you last time.'"
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "stern",
+   "register_shift": null,
+   "idiom_or_pun": "前フリ = setup (the comic convention that 'don't do X' means 'do X')",
+   "subtext": "Pun on the setup convention."
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "disappointed, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wanted to be told to repeat it."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "bright",
+   "register_shift": null,
+   "idiom_or_pun": "３回までは使えるネタ = a gag you can use up to three times",
+   "subtext": null
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "weary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You know what comes next, don't you?' — keep it incomplete."
+  },
+  {
+   "line_id": "0370",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual, cocky, boyish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not ready; he's working on it; come tomorrow."
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Jinguji",
+   "addressee": "Naoki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Oh right. I'm counting on you.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

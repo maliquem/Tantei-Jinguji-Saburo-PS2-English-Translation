@@ -1,0 +1,112 @@
+{
+ "summary": "Outside Jinguji's own office building on the same day (after the Meiji-gumi visit). Short inner thoughts, the cigarette and money gag (he may not have 100 yen for even a can of coffee), the usual repeated thoughts (auto-filled), menu choices of where to go next, and tap-target descriptions: surroundings, office building, neighboring building, vending machine. Rain all day, rainy season just started.",
+ "tone_profile": "Dry, quiet, a little lonely; neon and rain; small self-mocking money joke.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "empty",
+   "pacing_hint": "arrival at his own building"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0095",
+   "mood": "reflective",
+   "pacing_hint": "cigarette beats and repeated thoughts (mostly auto-filled)"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0155",
+   "mood": "neutral",
+   "pacing_hint": "menus, where-to-go prompts, end-the-day question"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0190",
+   "mood": "quiet, wry",
+   "pacing_hint": "target descriptions; broke-for-a-can-of-coffee gag, then a purchase or refusal"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. His office is on the 6th floor; the building is old; the neon of Kabukicho spreads below. A case in his office some months ago caused trouble for the building's owner, who did not evict him: gratitude.",
+  "He may be broke: not even 100 yen for a canned coffee; he thinks of looking for money in the office. If he has money he buys black canned coffee. If he already holds a can he does not buy another.",
+  "Bar Kasumi: if he just came from there, he refuses to go again (it would only bother them).",
+  "Menu text: 'Go back inside' (中に入る) leads either to returning to the office or to asking whether to end today's investigation (終える / まだ続ける). 'Other places' (他の場所へ) opens the map.",
+  "It rained all day; the rainy season has just begun and he wants it over."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the office building (personified)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Light from the entertainment district makes the building look more deserted by contrast."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He looks at the offices while smoking and feels his presence in Shinjuku; 0090: the building is becoming 'vintage'."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Based in such a place, some trouble is to be expected."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "menu label",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Place label for the Meiji-gumi office; already given in English elsewhere; use the same wording."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "不夜城 = city that never sleeps (Shinjuku's nickname)",
+   "subtext": "'Even in Kabukicho, this stretch looks like it sleeps all day': irony about the nickname."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'An incident in my office a few months ago' is the earlier case; no details."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "不干渉 = mind your own business is the rule of Kabukicho",
+   "subtext": "Neighbors do not interfere with each other."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "あろう事か = of all things",
+   "subtext": "He has not even 100 yen on him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

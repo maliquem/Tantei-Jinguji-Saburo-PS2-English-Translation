@@ -1,0 +1,50 @@
+{
+ "summary": "Outside the Meiji-gumi office, Feb 15: he checks the Iwabe-gumi has not found him, looks at the office and building. He does not go in so as not to burden Imaizumi's men; police are at his own office, so he cannot go back.",
+ "tone_profile": "Quiet, dry, watchful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wary",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0059",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0072",
+   "mood": "observing",
+   "pacing_hint": "dry"
+  }
+ ],
+ "invariants": [
+  "He avoids the Meiji-gumi office: they are in a bad state and he does not want to burden Imaizumi and the others.",
+  "He cannot return to his agency: police there.",
+  "No Iwabe-gumi men around; they have not tracked him down yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "迷惑を掛ける",
+   "subtext": "'Cause trouble' for Imaizumi and the others; no formal apology tone."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: he has never seen a gang office that gave itself away so easily."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "Mixed leftover block: a rehab-room arrival line, choice labels, a CD shop jazz corner (many CDs, a clerk) and a pile of shared smoking/reflection boxes. Some target names look like placeholders.",
+ "tone_profile": "Plain narration; reuse of S11_045 reflections.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0999",
+   "mood": "neutral",
+   "pacing_hint": "short menu and observation boxes"
+  }
+ ],
+ "invariants": [
+  "Reflection and cigarette boxes are the same as in S11_045; keep them identical.",
+  "0148 (alvo) 何か and 0149 何かだ / 0152 店員だ look like placeholder text in the original: translate plainly ('Something' / 'It's something.' / 'The clerk.'), no extra story."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "何かだ",
+   "subtext": "Unfinished placeholder in the original; do not invent content."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

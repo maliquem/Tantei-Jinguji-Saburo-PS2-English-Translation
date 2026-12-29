@@ -1,0 +1,111 @@
+{
+ "summary": "White Road, the rehearsal studio of SO-WHAT. Jinguji arrives (ignoring Lawyer Hasegawa's message) or steps out of the studio into the rain; he has no cigarettes and nowhere to buy them. Same thought branches as S17_005, then the move menu (somewhere else, go inside, south exit, South Exit Vision) and targets: surroundings, building, sign, car.",
+ "tone_profile": "Dry, quiet noir observation. The street around the studio feels calm against the rush at the station. Light self-mockery about his own neglected car.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "restless, searching",
+   "pacing_hint": "arrival; short"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0112",
+   "mood": "brooding, resigned",
+   "pacing_hint": "empty pack, no vending machine; then the case thoughts as in S17_005"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0178",
+   "mood": "routine",
+   "pacing_hint": "menu, save prompt"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0202",
+   "mood": "calm, observational",
+   "pacing_hint": "targets: surroundings, building, sign, car; ends with a small joke about his own car"
+  }
+ ],
+ "invariants": [
+  "Jinguji ignored Lawyer Hasegawa's message (0000); do not say what the message was.",
+  "White Road: the studio is on the second floor; the ground floor is parking; the sign is yellow and guitar-shaped (0189-0196).",
+  "He has no cigarettes and there is no vending machine nearby here (0005-0015).",
+  "He has talked enough with SO-WHAT; the choice 'Go Inside' answers differently then (0170)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`長谷川弁護士` = Lawyer Hasegawa (narrator's form; he is Kuki's court-appointed lawyer)",
+   "subtext": "`伝言を無視して` he deliberately skipped the message."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`スタジオから出た瞬間` the moment he stepped out of the studio the rain hit his ears."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`充分話を聞いた` he has asked the band enough; refusal to go in again."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People near the station hurried more than usual, yet here time flows slowly."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`看板` the yellow sign looks blurred from afar in the rain."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`ＳＯ―ＷＨＡＴの演奏が自然と頭の中を流れていく` the band's playing starts in his head whenever he sees the sign."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`ギターの形で` the sign is shaped like a guitar and the name is written on it."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`俺の車はしばらく整備してなかった` his own car has not been serviced in a while: self-mockery."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,123 @@
+{
+ "summary": "Bonus mystery, set-up: Jinguji, Youko and Kumano drink together. Kumano says his big case is over: they arrested a member of the Fantastic Bravos phantom-thief gang. Youko reacts with odd hostility. Kumano turns the case into a quiz with the bar tab as the stake: a coded memo seized from the captured thief names a meeting place and time.",
+ "tone_profile": "Convivial bar banter: Kumano bluster and chuckles, Jinguji dry, Youko oddly fierce then covering.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "convivial, comic",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0027",
+   "mood": "playful",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0046",
+   "mood": "explanatory, fatherly",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0049",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Kumano's work is done; he captured one member of the Fantastic Bravos, a mysterious phantom-thief gang that has been in the news.",
+  "The captured member was on his way to a designated place to meet another member; the members have never seen one another; they work deep underground.",
+  "Police plan: pose as the other member and get information out of him before arresting him; therefore the place had to be found at all costs.",
+  "The memo was taken from the captured man; it is written in a cipher; the captured man refused to say how to read it; Kumano's team decoded it and the operation succeeded.",
+  "Stake: the loser pays the bill here (if Jinguji and Youko cannot answer, Kumano wins).",
+  "Youko has some 'history' (因縁) with the Fantastic Bravos but no grudge; do not explain it.",
+  "Name locked: Fantastic Bravos."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji / Youko",
+   "register_level": "old-fashioned, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "〜のぉ = old man's drawn-out ending",
+   "subtext": "Pleasure at drinking together."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "polite, then sharp",
+   "register_shift": "politeness slips on 奴ら",
+   "idiom_or_pun": "小生意気 = cheeky, saucy; 奴ら = those guys",
+   "subtext": "Out-of-character hostility toward the gang; comic."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": "因縁 = a connection, a score to settle",
+   "subtext": "Keep vague; she covers at 0009."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano",
+   "register_level": "gushing, forced",
+   "register_shift": null,
+   "idiom_or_pun": "熊野さん = Kumano (term list) vs 'Inspector Kumano' (address table)",
+   "subtext": "Over-the-top praise; keep one form for all her lines."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "concerned, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is puzzled by her behavior."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "イマイチ面白味に欠ける = lacks a bit of interest",
+   "subtext": "He wants a game."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "勘定をどっちが持つか = who covers the bill",
+   "subtext": "Loser pays."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "地に潜って = lie low, keep underground",
+   "subtext": "Habit of the gang."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "あれは解くのに本当に苦労した = that was a real struggle to solve",
+   "subtext": "Proud; the operation did succeed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

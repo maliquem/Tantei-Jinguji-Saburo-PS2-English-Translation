@@ -1,0 +1,88 @@
+{
+ "summary": "On the cruiser: CDs (jazz; a jacket with a Black man), a Bible with Revelation added at the back, jazz records of all ages. The Bible matches the one in Gamou's apartment: black book cover, worn in places, but thicker; it has a Revelation section appended. He connects the Bible, the Pegasus origami and the boat's name.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "curious",
+   "pacing_hint": "CDs"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0022",
+   "mood": "tense, intrigued",
+   "pacing_hint": "Bible discovery"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0037",
+   "mood": "idle",
+   "pacing_hint": "records"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "The Bible is the same edition as the one in Gamou's apartment (black cover, worn), but seems thicker because Revelation is appended 'as a special inclusion at the back' (巻末特別収録).",
+  "Revelation = 黙示録 (the boat's name is Apocalypse). Do not state chapter and verse (6:8) here.",
+  "Records range from worn old ones to new ones, mixed in no order; the boat is like a jazz archive."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recognizes the Bible by its look from Gamou's room."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "巻末特別収録 = special content included at the back",
+   "subtext": "A normal Bible would not carry it."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Revelation, the motif of the boat's name."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worn spots; matches Gamou's copy."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence continues into 0025: 'from worn, curled-corner ones to new sharp-cornered ones, in random order'."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "資料館 = archive / museum",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

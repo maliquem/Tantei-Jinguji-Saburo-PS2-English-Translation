@@ -1,0 +1,230 @@
+{
+ "summary": "Hospital lobby. Jinguji heads for the Director's Office via the 2nd-floor elevator when an elderly woman, nervous and red-eyed, asks for him by name: Fumie Kitagawa, a nurse supposedly told her he was a detective. He asks her to keep it quiet and seats her. She wants him to investigate her son Takehiko Kitagawa (45), who died about a week ago after being brought here late on January 26 with acute respiratory failure: found collapsed in a park near the hospital, not breathing, autopsy found nothing abnormal, body released fast. She was not told; his wife, a 'Mitsuki Kitagawa' she never heard of, signed for the body; on the phone the wife was cold and said never to call again. The doctor who explained, Vice Director Susumu Abe, was later called untrustworthy. Takehiko was missing for about two years. Jinguji takes the death first, then the two years. She has his contact already.",
+ "tone_profile": "Quiet, humane noir. Fumie: slow, apologetic, dignified, trailing off; Jinguji: courteous and gentle with a client, private worries in short narration. Smoking asides become 'no smoking in the hospital' variants of the S03_018 plans.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0100",
+   "mood": "restrained, planning",
+   "pacing_hint": "lobby announcements, then no-smoking asides; the old woman approaches (0002-0008)"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0135",
+   "mood": "neutral, functional",
+   "pacing_hint": "item and menu text; item uses are blocked while Fumie waits"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0247",
+   "mood": "grave, sympathetic",
+   "pacing_hint": "interview topics; Fumie's speech runs over many boxes with long pauses, Jinguji short and gentle"
+  },
+  {
+   "start_line_id": "0248",
+   "end_line_id": "0282",
+   "mood": "functional, curious",
+   "pacing_hint": "menus, targets, tense wonder at who the old woman is"
+  },
+  {
+   "start_line_id": "0283",
+   "end_line_id": "0324",
+   "mood": "uneasy, then moved",
+   "pacing_hint": "first meeting dialogue; his alarm about the leak, then her bows and his turn to the chart"
+  }
+ ],
+ "invariants": [
+  "Takehiko Kitagawa, 45, died about a week ago; brought here late on January 26 (Abe's night-duty day); found collapsed in a park near the hospital, not breathing when found; acute respiratory failure; judicial autopsy found nothing abnormal, body returned immediately.",
+  "Fumie did not know her son was married until she saw the body-release documents today; wife's name on them is Mitsuki Kitagawa; Fumie phoned the number, was hung up on, told not to call again.",
+  "Fumie learned of the death late and was never contacted; Takehiko was missing about two years with no contact; she cannot grasp he is dead.",
+  "The doctor who explained to her was Vice Director Susumu Abe (confirmed by Jinguji); someone later told her Abe is not trustworthy.",
+  "Jinguji agrees to both jobs: the death first, the two years afterward.",
+  "A nurse told Fumie he was a detective (Jinguji guesses Nanami); Fumie has told no one else and promises silence.",
+  "Fumie already has his contact details (0124) and gives hers on a notebook page (0317); he promises to call her as soon as he can.",
+  "Fumie says her son's whole life was healthy; sudden respiratory failure does not convince her.",
+  "He thinks the chart is the place to start (0324)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "old woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label 老婆 (old woman) until her name is known, then 文枝."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "old woman",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Elderly stranger, tense."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "old woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Short polite 'What is it?'."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hospitals are no-smoking; he considers it anyway."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It is rude to smoke while someone is talking to him and the lobby is non-smoking."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "常識に欠ける = lacking common sense",
+   "subtext": "Dry remark on lighting up in front of a grieving woman."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No call needed; he just turned the phone off in a hospital."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puzzled: she already knows how to reach him, yet claimed a nurse only told her his job."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite, halting",
+   "register_shift": null,
+   "idiom_or_pun": "死に目に会えなかった = was not at his deathbed",
+   "subtext": "Her grief is about not seeing him die."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ようなんですが = 'apparently', hearsay",
+   "subtext": "She only knows what she was told."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先ほど = earlier today; the explaining doctor was Abe (named in 0164). The warning about his reliability came afterward (0158)."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "匂うな = something smells off",
+   "subtext": "January 26 was Abe's night-duty day; he does not yet say why that matters."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "嫁 = daughter-in-law / the wife",
+   "subtext": "She uses 嫁 for Takehiko's wife; stay neutral and respectful-distant."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She learned of the wife only on coming to this hospital today."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "the wife (via Fumie)",
+   "addressee": "Fumie",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『二度とかけてくるな』 is the wife's own quoted line."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sets order of priority; the death first."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He suspects Nanami Sugihara."
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = first, before committing",
+   "subtext": "Not 'for now'; he wants to hear her out before deciding."
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とにかく = in any case",
+   "subtext": "His current job comes first, but he cannot ignore her."
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite, grateful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As I heard' = the nurse's report of him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,301 @@
+{
+ "summary": "Phone menu on the day of the stakeout at Mitsuki's apartment. Youko is on watch (answering machine at the office), later reports there is no sign of the man yet; Jinguji met Yokoyama and later visits the Meiji-gumi office where underboss Imaizumi stays silent about the dead gang member. Kumano has asked the Fire Department to keep the caller's recording. Touko is busy and will talk later; Manami scolds him; Kasumi is too busy to talk; calling SV Staff is judged dangerous. Aoba Life is left to Touko.",
+ "tone_profile": "Serious working tone. Youko dutiful and gently teasing; Kumano warm and supportive; Kobayashi gruff; Miyoshi dry; Touko brisk, confident; Manami scolding; narration clipped.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral, menu",
+   "pacing_hint": "one box each"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0030",
+   "mood": "dutiful",
+   "pacing_hint": "office answering machine; Youko on watch"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0082",
+   "mood": "warm, tense",
+   "pacing_hint": "Youko on stakeout; short exchanges"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0134",
+   "mood": "serious, supportive",
+   "pacing_hint": "Kumano, Kobayashi, Miyoshi; the Meiji-gumi visit"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0182",
+   "mood": "brisk, knowing",
+   "pacing_hint": "labels; Touko calls"
+  },
+  {
+   "start_line_id": "0183",
+   "end_line_id": "0282",
+   "mood": "scolding, rushed",
+   "pacing_hint": "Manami and Kasumi; labels and refusals"
+  }
+ ],
+ "invariants": [
+  "Youko is on a stakeout (張り込み) outside Mitsuki Kitagawa's apartment and is waiting for a man to appear (0063).",
+  "0039-0040: stakeouts in residential areas are hard; a woman draws less suspicion than he would.",
+  "0050: Jinguji has just met Yokoyama, whom he told Youko about yesterday.",
+  "0076-0079: she has returned to the office and he is coming back later; Youko will hear the results then.",
+  "0095: Kumano has asked the Fire Department (消防署) to keep a recording of the caller who reported an incident; the incident is not named here.",
+  "0098-0099: with the recording, only the culprit is missing; that is the hard part.",
+  "0112-0114: Jinguji visited the Meiji-gumi office and spoke with underboss Imaizumi; Imaizumi will not speak about the gang member who was killed; Kobayashi will try another way.",
+  "0143-0146: Touko is 'starting' his investigation; she is busy and will hear the Yokoyama report later.",
+  "0177-0179: Touko and Jinguji agree to meet at yesterday's place.",
+  "0278: SV Staff is dangerous given what they are; calling carelessly is a bad idea.",
+  "0282: the Aoba Life inquiry belongs to Touko."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: Youko is on a stakeout and not at the office."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "北川美月のアパート = Mitsuki Kitagawa's apartment",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Careful encouragement."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "言い訳がききやすい = 'easier to give an excuse'",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "横山 = Yokoyama (a man he mentioned to her yesterday)",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to hear it but not while on watch."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "男 = 'the man'",
+   "subtext": "She is waiting for a specific man; keep him unnamed."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: Youko said she has an appointment today; he doesn't want to bother her."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちょうどいい = 'good timing'",
+   "subtext": null
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "通報者の音声を取っておく = keep the recording of the caller's voice",
+   "subtext": null
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犯人を見つけ出す = finding the culprit",
+   "subtext": null
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: no one at the station."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = boastful 'I'",
+   "subtext": null
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "若頭の今泉 = underboss Imaizumi",
+   "subtext": null
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Imaizumi (reported)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "口を割る = 'to talk / spill'",
+   "subtext": null
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ハナから = 'from the start'",
+   "subtext": null
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, wry",
+   "register_shift": null,
+   "idiom_or_pun": "電話番 = 'answering-phone duty'",
+   "subtext": null
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一の優秀な鑑識官 = 'the best forensics officer'",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is only just starting."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She cuts him off; busy."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日のところ = 'yesterday's place' (Woody)",
+   "subtext": null
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is mid-service and can't talk."
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "相手の正体を考えれば = 'considering who they are'",
+   "subtext": "SV Staff's nature is dangerous; do not specify."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: he left this to Touko; no need to interfere."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

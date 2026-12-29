@@ -1,0 +1,522 @@
+{
+ "summary": "Ninomiya shows Jinguji Hazuki's room. After the search, Jinguji reports what he found: she took the phone charger cord and many hangers are empty, so she meant to stay away for a long time. He also borrows her photo and datebook, has the classmate roster checked, asks Ninomiya to update her bankbook twice daily (her cash card is missing), gets contact details, a hospital pass (cover story: pharmaceutical salesman), and learns of Nanami Sugihara, a nurse Hazuki adores.",
+ "tone_profile": "Same polite client register. Jinguji explains his reasoning step by step; Ninomiya reacts with worry and then relief at being useful. Room descriptions are plain, dry, slightly self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "uneasy, wry",
+   "pacing_hint": "short; the father is awkward about his daughter's room"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0061",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one box each"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0076",
+   "mood": "observant, dry",
+   "pacing_hint": "one or two short boxes per target"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0106",
+   "mood": "tense, then reassuring",
+   "pacing_hint": "Jinguji explains in measured steps, Ninomiya in short anxious bursts"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0135",
+   "mood": "practical",
+   "pacing_hint": "brisk business, a ten-minute gap"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0171",
+   "mood": "practical, procedural",
+   "pacing_hint": "Jinguji gives instructions, Ninomiya agrees"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0192",
+   "mood": "earnest",
+   "pacing_hint": "Ninomiya describes Nanami with warmth"
+  }
+ ],
+ "invariants": [
+  "Ninomiya has hardly ever entered Hazuki's room (0001).",
+  "Jinguji argues Hazuki means to stay away long: she took her phone charger cord (0084), and there are many empty hangers, so she took clothes, though he does not know how many she owned (0086-0087).",
+  "Her cash card is not in the room, so she took it (0140). Bankbook is in her desk drawer; updating it shows the branch number and date of withdrawals (0141-0142).",
+  "Ninomiya will update the bankbook, about twice a day (morning and afternoon) at the branch near the hospital (0144-0145). Jinguji does not do it himself, to avoid suspicion (0146).",
+  "Ninomiya's own phone is only for hospital emergencies; Jinguji reaches him at home, and the hospital via extension (0151-0155).",
+  "Ninomiya gives Jinguji the hospital visitor pass; Jinguji must pose as a pharmaceutical company salesman, not a detective (0158-0164).",
+  "Hazuki's number was told orally and written in Jinguji's notebook (0171).",
+  "The classmate roster check: everyone in the address page is a high school classmate, so he cannot casually ask them (0129-0131). Ninomiya also has parents' names (0133).",
+  "Nanami Sugihara: 19 (three years older than Hazuki), lives in the nurses' dormitory on the grounds; nurse on the 2nd floor cardiovascular surgery nurses' station; studies at a vocational school at night for a registered nurse licence; Ninomiya confided in her only (0174-0186). Others must not notice (0187).",
+  "Jinguji has borrowed Hazuki's photo and schedule book from the room (0107-0116)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Distance between father and daughter: he rarely sets foot in her room"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "年頃の女の子ですから、多少は… = she's a girl of that age, so a little...",
+   "subtext": "Unfinished: please be considerate of her privacy and don't make a mess"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "panicked",
+   "register_shift": null,
+   "idiom_or_pun": "肺ガンになってしまいます = she'll get lung cancer",
+   "subtext": "Overreaction; recalls his lecture in the other scene"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なるか… = 'As if she would...'",
+   "subtext": "He thinks it but does not say it"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not want to annoy the client"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: the name on the card is the same boring name"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "うちの病院 = my hospital",
+   "subtext": null
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とことん = thoroughly",
+   "subtext": "He will go through the room completely"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he will start his investigation, which also closes the scene"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "表 = the street outside",
+   "subtext": "He will go out with him then return to the hospital"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A faint sweet scent: do not name it"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A wry remark that a girl's room is not his usual territory"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is large for the bed; self-mocking"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "受験用の本 = exam prep books",
+   "subtext": "Fashion magazines and study guides: a regular student"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, serious",
+   "register_shift": null,
+   "idiom_or_pun": "本気 = serious about it",
+   "subtext": "She means to be gone for a long time"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject: Hazuki"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "充電器のコード = phone charger cord",
+   "subtext": "The first clue, and the one Jinguji leads with in one branch"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "まず１つです = that's the first point",
+   "subtext": "Hangers: clothes were taken. 'That's one' leads on to the caveat"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, careful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits the hangers prove little because he does not know how many she owned"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "数日は持ちますからね: a phone battery lasts a few days"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "calming",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "What he describes is her state of mind when she left, not now"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "calming",
+   "register_shift": null,
+   "idiom_or_pun": "連れ戻しに行く = go bring her back",
+   "subtext": "Assurance"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "スケジュール帳 = the datebook found in her room",
+   "subtext": null
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "アドレスページ = the address page of the datebook",
+   "subtext": null
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "eager",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He offers to check himself because it is faster"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "階段を駆け下りて = ran down the stairs",
+   "subtext": "The room is upstairs"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "breathless",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = for now / at least",
+   "subtext": "He has checked the roster: all are high school classmates"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The roster has little more than parents' names"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = for now",
+   "subtext": "He declines for now"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, direct",
+   "register_shift": null,
+   "idiom_or_pun": "記帳 = update the bankbook",
+   "subtext": "He wants it done as soon as possible"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "キャッシュカード = cash card",
+   "subtext": "Reasoning: the card is missing, so she took it"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "店番号 = branch number",
+   "subtext": null
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "暗証番号 = bank PIN",
+   "subtext": "He asks whether Ninomiya knows Hazuki's PIN"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "聞いています = I have been told it",
+   "subtext": "He knows the PIN and has a branch near the hospital"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "余計な嫌疑 = needless suspicion",
+   "subtext": "Carrying someone else's bankbook could look like theft or fraud"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "先生 = Dr. Ninomiya",
+   "subtext": "He addresses Ninomiya as doctor"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has a cell phone but it is for hospital emergencies only"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "内線 = hospital extension line",
+   "subtext": "Home phone rings through to the hospital"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He gives him a hospital pass"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Secrecy: the hospital staff must not know Jinguji is a detective"
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "製薬会社の営業マン = a pharmaceutical company sales rep",
+   "subtext": "He will pass Jinguji off as a drug company salesman; play along"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks for Hazuki's cell number"
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "慕っている = looks up to",
+   "subtext": "Hazuki adores this nurse"
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "姉妹のように = like sisters",
+   "subtext": "Age gap of three years"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "（すぎはら　ななみ）is a reading gloss",
+   "subtext": "Do not translate the gloss"
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "regretful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject: Ninomiya; he asked Nanami at once whether Hazuki had gone to her"
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "奈々美君 = Nanami (used by a superior to a younger woman)",
+   "subtext": "Nanami is looking for leads on her own"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "循環外科 = Cardiovascular Surgery",
+   "subtext": null
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "正看護婦 = registered nurse",
+   "subtext": "She works days and studies at a vocational school at night"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Secrecy again: other staff must not notice"
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will tell Nanami about Jinguji in advance"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

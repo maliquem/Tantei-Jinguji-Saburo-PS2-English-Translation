@@ -1,0 +1,155 @@
+{
+ "summary": "Hanazono Shrine. Evening meeting with Aiko at the agreed hour. Jinguji apologizes for suspecting her group of Genda's murder without looking at the people involved; he says he still thinks they are involved somehow. She is furious at the talk of 'hearts'. He asks her not to push herself so hard, telling her Eddie is apologizing to her by humming the song. She tells him not to talk as if he knew and leaves in tears. Other boxes are shrine target descriptions and menu boxes.",
+ "tone_profile": "Cold, tense, rain at night. Aiko is formal and clipped, cracking only at the end. Jinguji is sincere and plain; he addresses her as 'you' (君) with courtesy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm, then expectant",
+   "pacing_hint": "arrival; two variants"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0017",
+   "mood": "stiff, apologetic",
+   "pacing_hint": "the apology; speech spans boxes (open quote in each, close in the last)"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0029",
+   "mood": "angry, defensive",
+   "pacing_hint": "Aiko lashes out; Jinguji's reply about the work of reading hearts"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0035",
+   "mood": "painful, softening",
+   "pacing_hint": "the plea about Eddie; Aiko runs; about to cry"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0237",
+   "mood": "quiet, idle",
+   "pacing_hint": "smoking, items, menus, shrine targets; branches separate"
+  }
+ ],
+ "invariants": [
+  "Jinguji apologizes for having treated the group as Genda-murder suspects on the facts alone.",
+  "He still believes they are involved in the case in some form; the suspicion is not cleared.",
+  "Aiko knows he has learned about her and Superintendent Kuki; he understands why she hates Kuki.",
+  "Jinguji says Eddie is apologizing to her by humming 'Blue Over the Blue'.",
+  "Aiko works with people's hearts (counseling work); Jinguji points out the contradiction.",
+  "The komainu carries the marked code COLC (a password-style code in colour marks)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "待たせましたか: courteous to a cold younger woman"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "九鬼警視と私の事: she refers to what Kuki held over her; the substance is not said here"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "gentle, casual",
+   "register_shift": "shifts from 敬語 to 君/plain",
+   "idiom_or_pun": null,
+   "subtext": "君が奴を憎む気持ち: 奴 = Kuki"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あなたに同情される筋合いはありません: you have no right to pity me"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "sincere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "勝手に源田殺しの容疑者として疑っていた: he suspected them on his own; 源田殺し = the killing of Genda"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "sincere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "事実関係しかロクに見ていなかった: he looked only at facts, not at the people; so suspecting them was wrong"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "sincere",
+   "register_shift": "self-correction",
+   "idiom_or_pun": null,
+   "subtext": "人間性・・・いや、心と言った方がいいか: he swaps 'humanity' for the plainer 'heart'"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "pointed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "人の心を見る仕事をしている君: she works in counseling at the Lifeboat; he turns her own job against her"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "嫌味を言ったつもりじゃない: he did not mean it as a dig"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Eddie (in the coma)",
+   "addressee": "Aiko",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "口ずさむ事で、君に詫びている: Jinguji reads the humming as Eddie's apology to Aiko; his interpretation, not a fact"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "dropping politeness",
+   "register_shift": "polite speech breaks; 言わないで is a plea, not an order",
+   "idiom_or_pun": null,
+   "subtext": "知った風な事、言わないで: don't talk as if you knew"
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "narration, password code",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "{c2}ＣＯＬＣ{c0}: full-width code in color marks; copy as ASCII COLC, keep the marks, do not explain"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "He cannot leave yet: no proof of diverting drugs. Many paintings hang in the room; he doubts Abe has lofty taste; later he realizes they were hints for the safe code.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "impatient, dry",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "He will not leave the room until he finds proof of drug diversion (0006).",
+  "The paintings turn out to be hints for the safe's PIN (0021, past-looking comment after solving it)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "高尚な趣味 = refined taste",
+   "subtext": "sarcastic about Abe"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

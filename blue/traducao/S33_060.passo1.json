@@ -1,0 +1,120 @@
+{
+ "summary": "The detective explains why the editors cannot identify one another (steam, linen cloths over their heads): the only things they could see on one another were the colors of the towels around their waists and necklaces. He hands over a memo of the testimony. Jinguji quickly reasons that the culprit is the only one who could be alone with the victim; the detective, flustered, claims he knew. The quiz begins.",
+ "tone_profile": "Dry, sarcastic Jinguji; hurried, defensive detective; Youko teasing. Fair-play puzzle set-up: facts must be exact.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "Explanation, then Jinguji's dry jab",
+   "pacing_hint": "The detective's lines are explanatory; the jab ends in 'Leave me alone!'"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0016",
+   "mood": "Jinguji's deduction, the detective's bluff, the quiz begins",
+   "pacing_hint": "Quick exchanges"
+  }
+ ],
+ "invariants": [
+  "The sauna was full of steam and all four editors wore a cloth (麻布) over the head, so nobody could see anyone's face (0000). This is why the employee found the body first (0001).",
+  "What the four could verify about each other: only the color of the towel tied at the waist and the necklace (0003).",
+  "The testimonies are summarized in a memo the detective hands over (0004); the memo is an image (not in the text).",
+  "Jinguji's logic: among the four, exactly one person had time alone with the victim; that person is the culprit (0008-0009).",
+  "The detective claims he knew; he prepared the memo in advance and snaps 'Leave me alone!' (0005-0006, 0012).",
+  "Youko calls the detective's bluff (0011, 0013). Names stay neutral in gender.",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the detective",
+   "addressee": null,
+   "register_level": "polite, explanatory",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'麻布' is a cloth worn on the head here (sauna wrap); check not a towel: the waist towel is a separate item (0003)."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "the detective",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji works out why the employee found the body first."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the detective",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "タオル = towel tied around the waist; ネックレス = necklace."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the detective",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's awkward to explain by mouth' so he hands over a note."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "the detective",
+   "register_level": "casual, needling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sarcasm: 'You're very efficient. Did you prepare it beforehand?'"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "the detective",
+   "addressee": "Jinguji",
+   "register_level": "stung",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cuts him off, embarrassed: 'Leave me alone!' (he did prepare it)."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "the detective",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence: he had not worked it out."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "the detective",
+   "addressee": "Youko",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He repeats Jinguji's conclusion as if his own."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "the detective",
+   "addressee": "Youko",
+   "register_level": "irritated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うるさい女の人 = 'noisy woman', a petulant aside about Youko; then he starts the quiz."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hang in there, Boss.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,128 @@
+{
+ "summary": "Jinguji stands outside the manga cafe Manga Castle and decides whether to go in. Stock smoking lines, a few succeed-or-fail reactions (he may have caused a fuss with the female clerk before), and remarks about the buildings and sign near the entrance. No story information beyond where the cafe is.",
+ "tone_profile": "Dry, self-mocking noir narration, short. Quiet worry about messing up. Neutral descriptions of the street.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "wry, determined",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0049",
+   "mood": "wry, reflective",
+   "pacing_hint": "smoking lines then reaction to success or failure"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0070",
+   "mood": "functional",
+   "pacing_hint": "menu and choices"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0087",
+   "mood": "observant, mildly bored",
+   "pacing_hint": "two or three boxes per target"
+  }
+ ],
+ "invariants": [
+  "Manga Castle is on the second floor of the building; the first floor is a pharmacy; a mahjong parlor is on the fifth floor (0001, 0079-0081).",
+  "The female clerk caused a fuss on an earlier visit, so he avoids going back (0052). On the other branch he already won the clerk's cooperation (0053).",
+  "Hazuki Ninomiya is not in sight on the street (0074-0075)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quoted shop name 『まんがキャッスル』 = Manga Castle."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A repeat visit after an earlier attempt; the tone is cautious hope."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず成功した",
+   "subtext": "'It worked, for now' but the next line says he feels mixed about it. Avoid a stock 'For now' opener per METODO."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mixed feelings: success came in a way that bothers him."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Was rushing and acting carelessly my mistake?'"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "the female clerk (女店員)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "騒がれると厄介 = it's trouble if she makes a fuss",
+   "subtext": "Clerk is female here; she raised a scene before. Do not name her."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かっ歩 = swaggering about",
+   "subtext": "People ranging from salarymen to students walk the street."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prefilled 'No sign of it.' refers to Hazuki; 'her' fits better (for Pass 2/3 to check)."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prefilled; kept as is."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "縁のない = no connection",
+   "subtext": "He normally has no use for such a place; wry dismissal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

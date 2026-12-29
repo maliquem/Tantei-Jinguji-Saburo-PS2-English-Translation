@@ -1,0 +1,245 @@
+{
+ "summary": "Kumano arrives with bourbon he swiped from the station. Friendly jabs about drinking, smoking and wives. Jinguji and Kumano discuss the serial stabbings (latest victim a part-timer found in Kabukicho, needle-like weapon about 6 mm through the nape into the brainstem, no leads). Then a hysteria/terrorist joke, then Kumano delicately alludes to Jinguji and Youko's complicated situation.",
+ "tone_profile": "Warm, bantering between old friends; Kumano's old-fashioned bluster with a sheepish end; Jinguji dry and self-mocking; serious and unsensational during the case talk; soft silence on the Youko topic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "cosy banter, shared laugh",
+   "pacing_hint": "quick jabs, punchlines at ends"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0044",
+   "mood": "smoking comedy",
+   "pacing_hint": "short, deadpan"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0121",
+   "mood": "serious case talk",
+   "pacing_hint": "measured, facts one by one"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0142",
+   "mood": "joking, then pensive",
+   "pacing_hint": "joke, beat of silence, quiet admission"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0153",
+   "mood": "delicate, unspoken concern",
+   "pacing_hint": "halting, long ellipses"
+  }
+ ],
+ "invariants": [
+  "Kumano is an Inspector of Yodobashi Station; he and Jinguji are each other's closest friend; Kumano normally drinks sake and brought bourbon pinched from the station.",
+  "Kumano is currently cutting back on cigarettes; Jinguji is not.",
+  "Client's wish: the police are not to be told about the Hazuki job, so Jinguji will not show Kumano the photo (0068).",
+  "Case facts (as spoken): the body was found the day before yesterday on a Kabukicho street; weapon is a needle-like object about 6 mm in diameter, driven into the back of the neck; victim is a part-timer (freeter); no link yet to earlier victims; no witnesses, fingerprints or physical evidence; the single hole hit the brainstem exactly; Kumano thinks the killer is a professional.",
+  "Jinguji lives in the building and Youko has worked beside him for years; their relationship has a 'complicated situation' that nobody names.",
+  "Kumano is married; his wife has fits of hysteria (Jinguji's terrorist joke: terrorists have a reason)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If you blame your age for drinking, your wife can't be happy. Kumano's retort in 0005 mirrors the structure (blaming work for smoking, Youko)."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "日本酒党 = a sake drinker by habit",
+   "subtext": "He deduces the bourbon was a gift."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "かっぱらう = to swipe",
+   "subtext": "Taken from the station; jokingly a bent cop (不良警部 in 0016)."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "Boast as a joke; 0020 asks if he should laugh and 0021 ヒザを打つ = slap your knee (laugh out loud)",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "バカバカ = lots / baka-baka (sounds like calling someone stupid)",
+   "subtext": "He objects that saying it twice sounds like another meaning (idiot)."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "wry formal",
+   "register_shift": null,
+   "idiom_or_pun": "ご忠告、痛み入る = thank you for the advice (ironic politeness)",
+   "subtext": null
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Habit = what people call a disease (addiction)."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "mock-stiff",
+   "register_shift": null,
+   "idiom_or_pun": "あー、ごほっ = throat-clearing",
+   "subtext": "Cell phone in front of a guest is rude. 0055 Jinguji pretends not to see a 'guest' (Kumano is a friend)."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "親しき仲にも礼儀あり = even close friends owe each other courtesy",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "携帯魔人 = a cell-phone fiend",
+   "subtext": null
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not really get 'fiend' but agrees not to use it."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "芳醇 (ほうじゅん) = rich, mellow bouquet",
+   "subtext": null
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano mixes bourbon with hot water; Jinguji adds ice, so is no judge."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "weary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A new killing has been added to a case that was already stuck."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "weary",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日 = the day before yesterday",
+   "subtext": "Kept as written; the original dates disagree elsewhere."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "weary",
+   "register_shift": null,
+   "idiom_or_pun": "仏さん = the deceased (victims)",
+   "subtext": "No link yet between this victim and the earlier ones."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No better spot to kill instantly, but hitting it must be very hard."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Complains that Jinguji turned the subject to his wife."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "Joke: difference between a hysterical woman and a terrorist: the terrorist has a reason",
+   "subtext": "Punchline at 0132; keep the setup form so it works."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko often feels unreadable to him even after years together."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "君達はアレか = 'you two are... that', unfinished",
+   "subtext": "Alludes to a complicated history between Jinguji and Youko; never named. Keep it vague."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeats Kumano's words: the unnamed complication."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

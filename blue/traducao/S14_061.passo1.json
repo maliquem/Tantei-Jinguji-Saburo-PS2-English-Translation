@@ -1,0 +1,53 @@
+{
+ "summary": "In front of the Tokyo Detention House at night, free-roam block. Arrival, cigarette boxes (no money for a pack), Look Around targets: detention house, sky, wall. Trivia: the largest prison in the country by area, used for undertrial detainees only after the war; named Kosuge Detention House until Showa 45 (1970).",
+ "tone_profile": "Gloomy, dry; short musings on darkness, clouds, walls; slight gallows humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "gloomy",
+   "pacing_hint": "arrival; pack empty, can't buy"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0144",
+   "mood": "heavy, introspective",
+   "pacing_hint": "look-at boxes; 2-3 per target; cloudy night sky and the wall"
+  }
+ ],
+ "invariants": [
+  "Night. White walls against the dark, clouds, rain may return (0136 'looks like it'll rain again').",
+  "Official name: Tokyo Detention House; the old name in the original is 小萱 by mistake for 小菅 (Kosuge); the ready line already writes 'Kosuge Detention House' and 'Showa 45 (1970)'.",
+  "Wall boxes repeat S14_059/0211-0216 (ready lines); keep the same English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0126",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘闇そのものに姿を変えてしまっている’ = has turned into the darkness itself",
+   "subtext": "contrasts with 0125 'white against the night'"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘俺達をあざけ笑っているようにも感じる’ = feels as if it were laughing at us",
+   "subtext": "'us' = Jinguji and the people shut in or out; clouds and darkness 'playing together' like friends"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘気が滅入ってくる’ = it gets me down",
+   "subtext": "the black sky depresses him"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "Outside the Kanto Meiji-gumi office building. Chill air, rain, a bad-tempered click of the tongue. Smoking: if broke he cannot buy a pack; otherwise buys Marlboros from a vending machine. Musings on Gouzou, the Meiji-gumi men who died in a case some months back because of him (Aizawa and Enami). Targets: surroundings, office building, door, road. Menu: Other Places / Go In / Jinguji Agency.",
+ "tone_profile": "Sober, a little grim; guilt and respect; rain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0059",
+   "mood": "irritated, habitual",
+   "pacing_hint": "short; the vending-machine boxes depend on whether he has money"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0075",
+   "mood": "sober, guilty, respectful",
+   "pacing_hint": "0063-0065 slow down"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0153",
+   "mood": "quiet, observational",
+   "pacing_hint": "target descriptions, two boxes"
+  }
+ ],
+ "invariants": [
+  "In an earlier case some Meiji-gumi men died 'because of me' (俺のせいで): Aizawa and Enami. He will never forget their names. Gouzou hid his grief.",
+  "The building is one of the Kanto Meiji-gumi's offices; the door glass is expensive bulletproof glass.",
+  "Meiji-gumi forbids guns and drugs (stated in S03_006 0171).",
+  "Vending machine pack = red Marlboro package (0012)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小さく舌打ち",
+   "subtext": "He clicks his tongue at the rain, not at anyone."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels responsible for the deaths of Meiji-gumi members in a case 'a few months ago'. Names Aizawa, Enami follow as an unfinished list."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カタギの仕事",
+   "subtext": "A detective is never respectable work for a civilian; 'カタギ' = civilian (legit) job."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "泣く子も黙る",
+   "subtext": "Stock phrase: even a crying child falls silent; the Meiji-gumi is feared."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,51 @@
+{
+ "summary": "Second-floor hallway of the hospital: empty and silent. Smoking asides are no-smoking variants of the hub plans (ask Ninomiya for the requested materials, question Nanami, scout the 5th floor, check who leaked his job to Fumie, call her). Menus offer the elevator, nurses' station and lounge. Targets: surroundings, a spotless floor with NNMY scratched in it, and the hallway.",
+ "tone_profile": "Dry, quiet, hospital hush; small wry notes about smoking bans.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0096",
+   "mood": "restrained, planning",
+   "pacing_hint": "no-smoking asides carrying plan notes"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0125",
+   "mood": "neutral, functional",
+   "pacing_hint": "item and menu text"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0137",
+   "mood": "quiet, mildly amused",
+   "pacing_hint": "target remarks; the floor graffiti is a small joke"
+  }
+ ],
+ "invariants": [
+  "The elevator is at the end of the hallway; Cardiovascular Surgery's nurses' station is on this floor; the lounge is the only place one may smoke.",
+  "Hospital rooms and examination rooms line the hallway.",
+  "The floor graffiti reads NNMY (marked {c2}); copy letter by letter in ASCII, never explain it.",
+  "Ninomiya has given permission for the sneak-in once the plan is cleared (0053)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Password code, not text to translate; keep the {c2}{c0} marks."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないな = 'honestly' (exasperated), not 'it can't be helped'",
+   "subtext": "Mock disapproval of the vandal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

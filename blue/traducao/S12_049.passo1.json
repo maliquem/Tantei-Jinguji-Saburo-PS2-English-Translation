@@ -1,0 +1,57 @@
+{
+ "summary": "Kabukicho in daytime under a murky sky, crowds and signs. Jinguji arrives, or returns from Garandou, buys cigarettes, usual recap and plan boxes, move menu (Koma Theatre, Chau's home, Garandou, King), save prompt. Descriptions of the crammed shops, the signs and a note about an old shop that once stood in Nakano.",
+ "tone_profile": "Dry, tired observer of the street; mild contempt for the endless signs, wry about how fast shops change.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "familiar, tired",
+   "pacing_hint": "arrival or return to Kabukicho"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "light",
+   "pacing_hint": "buying cigarettes (settled)"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0177",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes; menu; save prompt"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0208",
+   "mood": "wry",
+   "pacing_hint": "descriptions: crowded shops, endless signs, a shop that doesn't fit the street"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "The move menu includes Chau's apartment (周耀明宅; box 0164 says Chau's apartment building), the Koma Theatre front, Garandou and King.",
+  "The Garandou mention: an identical shop once stood in Nakano (0208); the Garandou owner's story is in S12_050.",
+  "Shops open and close all the time in Kabukicho; nobody notices (0190-0193)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0206",
+   "resolved_subject": "Garandou, the old shop in Kabukicho",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "浮いている = stands out, doesn't fit in",
+   "subtext": "its oddness may attract customers"
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the same shop once stood in Nakano; he wonders what became of that one"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

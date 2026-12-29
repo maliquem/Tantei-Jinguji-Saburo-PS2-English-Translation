@@ -1,0 +1,94 @@
+{
+ "summary": "Entrance hall of Chau's apartment building, by day. He cannot get past the auto-lock door, remembers Chau's room (403), and rings the intercom: 403 no answer; 402 a hysterical woman who doesn't know; 405 a man who knows Chau slightly, thanks him for recommending a good place, and guesses Chau is at the Japanese school in the West Exit, the 'WS Building'. Jinguji decides to go there.",
+ "tone_profile": "Dry narration, quick procedural boxes. Short intercom exchanges with strangers; the 405 man is casual and chatty; the 402 woman shrill.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0029",
+   "mood": "hesitant",
+   "pacing_hint": "he cannot proceed; cannot smoke; will Chau be in and talk?"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0067",
+   "mood": "neutral",
+   "pacing_hint": "settled boxes, notebook, save prompt"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0084",
+   "mood": "observant",
+   "pacing_hint": "descriptions: nobody about, back hall, auto-door, intercom"
+  },
+  {
+   "start_line_id": "0085",
+   "end_line_id": "0112",
+   "mood": "procedural, then brisk",
+   "pacing_hint": "intercom attempts and the tip from 405"
+  }
+ ],
+ "invariants": [
+  "Chau's room is 403 (0085); neighbors 402 and 405 answer; 403 does not.",
+  "Neighbor in 405 says: Chau is probably at the Japanese-language school at that hour, in the West Exit; he guesses the building is called the 'WS Building' (ＷＳビルだったかな, unsure). Keep 'WS' as stated.",
+  "The 405 man thanks Chau for recommending a nice place; Chau's guide work shows.",
+  "Residents are mostly hostesses working in Shinjuku, so few come by in the daytime (0071).",
+  "Settled phrases for no smoking."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the auto-lock keeps him out"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ホステス = hostesses working in Shinjuku",
+   "subtext": "they sleep by day, which is why nobody passes"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "厄介な障害 = a real nuisance of an obstacle",
+   "subtext": "dry: security is a headache for a detective"
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": "the woman in 402 (intercom)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks where Chau, the neighbor, has gone; she cuts him off in 0099"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "the man in 405",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he and Chau keep missing each other; he wants to thank him for recommending a good place (tout referral)"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "the man in 405",
+   "addressee": "Jinguji",
+   "register_level": "casual, unsure",
+   "register_shift": null,
+   "idiom_or_pun": "ＷＳビルだったかな = 'was it the WS Building?'",
+   "subtext": "he is not certain of the name, but it is where Chau goes at this hour"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

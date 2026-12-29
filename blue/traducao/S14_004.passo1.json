@@ -1,0 +1,109 @@
+{
+ "summary": "Jinguji visits Bar Kasumi again at an off-hours daytime; Kasumi and Manami greet him. He nearly orders his usual drink at noon, then says coffee; Manami plays a prediction game ('you're free, aren't you?'); atmosphere lines on the shelf, interior and jukebox; Kasumi's coffee is praised.",
+ "tone_profile": "Warm, relaxed, lightly comic; Kasumi gentle and polite, Manami teasing and quick; narration fond and dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "warm, apologetic",
+   "pacing_hint": "short greeting exchanges; he apologizes for coming outside hours"
+  },
+  {
+   "start_line_id": "0378",
+   "end_line_id": "0391",
+   "mood": "comfortable, appreciative",
+   "pacing_hint": "short descriptive musings per target"
+  },
+  {
+   "start_line_id": "0539",
+   "end_line_id": "0551",
+   "mood": "comic embarrassment",
+   "pacing_hint": "tight dialogue: the usual drink misunderstood as alcohol in the morning, coffee instead"
+  },
+  {
+   "start_line_id": "0590",
+   "end_line_id": "0605",
+   "mood": "playful, teasing",
+   "pacing_hint": "Manami's rapid banter around two menu replies, same follow-up"
+  },
+  {
+   "start_line_id": "0722",
+   "end_line_id": "0725",
+   "mood": "gentle, a little shy",
+   "pacing_hint": "short compliment exchange"
+  }
+ ],
+ "invariants": [
+  "Kasumi calls him 'Mr. Jinguji'; Manami says 'Jinguji' (ready line already so).",
+  "The usual drink he orders (いつもの) is alcohol; here Kasumi assumes that, he corrects to coffee.",
+  "Kasumi's coffee is good; he says so and she brushes it off as flattery.",
+  "Manami's game: she predicted he would be free; if he is free she wins, if busy she loses; she insists she meant nothing else.",
+  "The bar is a keepsake from their parents (died in an accident)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "‘また時間外’ = outside opening hours again",
+   "subtext": "he has dropped in off-hours more than once"
+  },
+  {
+   "line_id": "0541",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘いつもの’ = his usual",
+   "subtext": "sets up the joke: she hears alcohol (0542), he means coffee (0543)"
+  },
+  {
+   "line_id": "0542",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, surprised",
+   "register_shift": null,
+   "idiom_or_pun": "‘朝から’ = from the morning",
+   "subtext": "gentle disapproval, not scolding"
+  },
+  {
+   "line_id": "0544",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "‘早とちり’ = jumping to a conclusion",
+   "subtext": "apology for the misunderstanding"
+  },
+  {
+   "line_id": "0545",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he almost asked for drink in the daytime without noticing"
+  },
+  {
+   "line_id": "0598",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "‘予想は当たっているか’ = whether her prediction is right",
+   "subtext": "she predicted he was free; the branch decides if she wins (0595) or loses (0602); no hidden meaning"
+  },
+  {
+   "line_id": "0596",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "‘やれやれ’ is a series phrase: Good grief…",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

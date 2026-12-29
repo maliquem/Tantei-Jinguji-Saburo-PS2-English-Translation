@@ -1,0 +1,105 @@
+{
+ "summary": "In front of Yodobashi Police Station. Shared smoking/recap boxes plus descriptions of a tense station: press still waiting after a superintendent (Kuki) was arrested for murder, two killings in a week, Kuma and Kobayashi in a bind.",
+ "tone_profile": "Dry, uneasy; Jinguji mixes wry asides with sober reading of the situation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "uneasy",
+   "pacing_hint": "arrival; mixed feelings on return"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0143",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps, menus"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0157",
+   "mood": "tense, observant",
+   "pacing_hint": "descriptions of press, station, entrance"
+  }
+ ],
+ "invariants": [
+  "Kuki, a serving Superintendent (career officer), has been arrested on suspicion of murder (Genda); Gamou's killer is also still at large: two murders in a week.",
+  "The press has eased off but is waiting nearby for an announcement.",
+  "Kuma and Kobayashi are in a complicated position, especially Kuma; the reason is not given.",
+  "Smoking is awkward outside a police station."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "にらみを利かせている = keeping watch over",
+   "subtext": "The station keeps its usual stern watch over the area."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mixed feelings on coming back (Kuki's arrest, Kuma, the case)."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leads into ready 0146 ('Then again, with an unsolved murder...'): the building feels wrapped in something unlike the damp air outside."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "the press",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence from 0147: although the press assault has calmed, they must be waiting nearby for an announcement."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "体面 = face, reputation",
+   "subtext": "'That damage' (そちら) = the arrest of the station's own career officer, which may hurt more than the unsolved murders."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off on 'especially Kuma'; do not supply the reason."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The day of the Genda killing' is the reference point for how calm it looks."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even someone who only comes here now and then would notice the change."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

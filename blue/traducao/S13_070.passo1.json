@@ -1,0 +1,62 @@
+{
+ "summary": "At Saiga's door (night): knocking gets no answer, the electric meter spins hard although Saiga seems out, and the neighbor option. Jinguji keeps remembering his Takashina appointment.",
+ "tone_profile": "Dry, impatient; detective deduction from small details.",
+ "beats": [
+  {
+   "start_line_id": "S13_070_0000",
+   "end_line_id": "S13_070_0095",
+   "mood": "damp heat, smoking ban, choices",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_070_0096",
+   "end_line_id": "S13_070_0127",
+   "mood": "stakeout, no answer, move on",
+   "pacing_hint": "flat"
+  }
+ ],
+ "invariants": [
+  "No answer at Saiga's door at night; Jinguji decides Takashina comes first.",
+  "The electric meter runs fast although the room seems empty; what device uses the power is unknown.",
+  "Neighbor lights are on and sounds come from inside."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_070_0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「雑音」",
+   "subtext": "Noise from each floor; the walls are thin."
+  },
+  {
+   "line_id": "S13_070_0110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「まあいい、今は高品と会う事を優先に考えよう」",
+   "subtext": "Priority is tonight's meeting with Takashina."
+  },
+  {
+   "line_id": "S13_070_0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「在宅していないのにこれだけ大量の電気を消費する家電」",
+   "subtext": "He assumes nobody is home: so what appliance burns this much power?"
+  },
+  {
+   "line_id": "S13_070_0120",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: nobody leaves a microwave or air conditioner on when going out."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,103 @@
+{
+ "summary": "In front of Seihokudai General Hospital in Ichigaya, where Eddie lies. Arrival lines for the first visit and for coming back (met or not met Eddie), smoking asides, memos, a menu with thinking-out-loud planning (no clues; ask jazz people; learn basics at a specialist CD shop near a station; bring the tape recorder from the office study to play SO-WHAT's tape), targets: surroundings, hospital, blood donation bus.",
+ "tone_profile": "Anxious, determined noir narration in the past tense; worry for Eddie; wry about his own bad health.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "anxious",
+   "pacing_hint": "arrival lines; variants: first visit, return after seeing Eddie, return without seeing him"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0127",
+   "mood": "reflective",
+   "pacing_hint": "smoking asides about the hospital; copies and ready boxes"
+  },
+  {
+   "start_line_id": "0128",
+   "end_line_id": "0161",
+   "mood": "determined",
+   "pacing_hint": "memos; the planning monologue; do-I-go-in branches; menus"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0192",
+   "mood": "wry, observant",
+   "pacing_hint": "targets: surroundings, hospital, blood donation bus"
+  }
+ ],
+ "invariants": [
+  "Hospital name: Seihokudai General Hospital (西北大総合病院, Ichigaya); Seihoku University is a huge university (0089).",
+  "Variants on return: he comes out hurried and rueful after meeting Eddie (0004-0005, urgency), or comes out without having seen Eddie and wonders how to (0006-0007).",
+  "Plan (0141-0147): hardly any lead, so approach jazz people; he needs basic jazz knowledge first, from a specialist CD shop near a station; then get the tape recorder from the study in the office so the SO-WHAT tape can be played to people.",
+  "He does not say Eddie's condition or how long he has; the lines only wonder how Eddie is (0002, 0172).",
+  "Choices: 'Go In' (0150-0153) and 'Cancel' (0157); if no need to enter: 'I do not need to go in; I have something to do for Eddie' (0154-0156)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "担当医 = the doctor in charge of Eddie (Dr. Ishigami), unnamed here."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A habit: a smoke before the no-smoking stretch inside a hospital, or the first one after it; hospitals trigger the urge either way."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": "白い巨塔 = the white giant tower; also the title of a famous novel and TV drama about hospital power struggles",
+   "subtext": "He looks up at the hospital as at a white tower; the allusion may be kept lightly."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Try every jazz person' is the plain approach."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Concern for Eddie and duty: he has something to do for Eddie."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": "たらい回し = being bounced from hospital to hospital",
+   "subtext": "He hopes never to be passed around when he needs a bed."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bad lifestyle; a checkup on the way back is a joke he half means."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

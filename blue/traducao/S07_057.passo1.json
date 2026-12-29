@@ -1,0 +1,57 @@
+{
+ "summary": "Night in front of Alta: still crowded. Smoking in front of the giant monitor (feeling out of step with time), then look-at lines on umbrellas like a theme park, headlights in rain, honking, and the monitor's endless images.",
+ "tone_profile": "Lonely city night; slightly dreamy then punctured by noise; dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "restless",
+   "pacing_hint": "night crowd"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0082",
+   "mood": "dazed, solitary",
+   "pacing_hint": "smoke rising against the huge screen"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0159",
+   "mood": "wry",
+   "pacing_hint": "umbrellas, headlights, horns, monitor"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; night, rain; no case facts."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels briefly stranded outside of time."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sympathy for people who must go out in the muggy rain; 0145 'that includes me'."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'へッドライト' has a mixed へ/ヘ typo; just headlights."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

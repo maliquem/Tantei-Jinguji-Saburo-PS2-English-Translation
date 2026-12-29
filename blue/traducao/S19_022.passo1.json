@@ -1,0 +1,42 @@
+{
+ "summary": "Outside Seihokudai General Hospital, where Eddie lies in a coma. Arrival and leaving lines; smoking with the shared monologue; move menu: once he knows about Bird, there is no time to report at the hospital; targets (mostly ready).",
+ "tone_profile": "Grey, restrained; Eddie's presence felt but unseen.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0122",
+   "mood": "neutral, urgent",
+   "pacing_hint": "arrival, smoking (0014-0066 = S19_005), menus"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0155",
+   "mood": "observational",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "Eddie is a patient at Seihokudai General Hospital (in Ichigaya), still in a coma."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "雨の住人に戻った = became a citizen of the rain again",
+   "subtext": "Same image as S19_014/0005."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "報告 = reporting (on the search, at Eddie's bedside)",
+   "subtext": "Bird comes first."
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,27 @@
+{
+ "summary": "Bonus case: Youko arrives at Ueno Station and spots something.",
+ "tone_profile": "Short cliffhanger beat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "Curious",
+   "pacing_hint": "Very short"
+  }
+ ],
+ "invariants": [
+  "End of the FB letter case chain at Ueno Station; the final catch of the FB by Youko happens in a later block."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Oh? What's that...': she notices the culprit or a clue."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

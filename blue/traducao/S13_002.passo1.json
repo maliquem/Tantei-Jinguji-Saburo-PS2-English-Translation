@@ -1,0 +1,47 @@
+{
+ "summary": "The study, June 20. The faint smell of tobacco, spare cigarettes, the usual morning branches, items, menus. When the office phone rings, any room points him to the phone (0125). Targets: desk (his own organised mess), file shelf (records of past jobs, mostly handwritten), newspapers (kept for clipping).",
+ "tone_profile": "Cosy, self-mocking, sleepy; tidy-ish confessions about his habits.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "calm",
+   "pacing_hint": "door; smell of tobacco"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0008",
+   "mood": "flat",
+   "pacing_hint": "taking a spare pack"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0108",
+   "mood": "resolute",
+   "pacing_hint": "thought branches, smoke, items, menus (copies)"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0146",
+   "mood": "cosy, wry",
+   "pacing_hint": "wander prompt, targets: desk, file shelf, newspapers"
+  }
+ ],
+ "invariants": [
+  "When the office phone is ringing, boxes say he should go answer it (0125, 0132, 0139, 0146); the cell phone is not the one ringing (0107-0108).",
+  "Spare cigarettes are stored in the study and the workroom (0003-0006); the reception room has none.",
+  "Kuma scowls at the clutter (0130, ready): Kuma = Kumano."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration, joking",
+   "register_shift": null,
+   "idiom_or_pun": "新聞勧誘を高確率で追い払える = 'good at shooing off newspaper salesmen'",
+   "subtext": "Mock-serious 'practical use' gag. Mechanism: none (dry joke). Role: GAG."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,33 @@
+{
+ "summary": "Blue bag and video rental bag: a blue bag marked 'Enjoy' (video-rental store). A Western movie video and a member card inside; Meidaimae branch; Hazuki was a member.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "plain",
+   "pacing_hint": "blue bag marked Enjoy"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0020",
+   "mood": "plain, attentive",
+   "pacing_hint": "rental bag: one Western film and a member card"
+  }
+ ],
+ "invariants": [
+  "The blue bag is printed 'Enjoy' (0000); the rental bag holds one Western-film video and a membership card for 'Enjoy' video and DVD rental, Meidaimae store; Hazuki was a member (0010-0011). Same wording as S22_046."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋画 = foreign (Western) film as opposed to Japanese cinema.",
+   "subtext": "Keep it as 'Western film' or 'foreign film'; no title given."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,23 @@
+{
+ "summary": "In front of Alta in Shinjuku; the crowd, the smoking beats and the big Alta screen showing news and weather are mostly translated.",
+ "tone_profile": "Plain, observant urban description.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "busy",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0088",
+   "mood": "idle",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The Alta screen is a Shinjuku landmark; at weekday lunch a small crowd gathers under it."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,75 @@
+{
+ "summary": "Sushi case, solving menu: Kumano asks if the player sees what the culprit did, lets them review six photos, then asks how the poison was put in, what the culprit did next, which plate the victim ate it from, and who the culprit is.",
+ "tone_profile": "Quiz menu; Kumano's short questions, neutral and clear. Choices are fair-play puzzle options.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "Brisk, quiz-like",
+   "pacing_hint": "Short prompts; choices are menu items"
+  }
+ ],
+ "invariants": [
+  "Suspects (choices): Sachi (victim's name shown as a suspect option too), Sara, Uchida, Hiyoko, the manager, the part-timer; the right culprit is Uchida (revealed in S33_019).",
+  "Photo choices 1st to 6th (枚目 = photo number) must read the same in every block of the case.",
+  "Choice 'the victim ate it from plate no. N' counts the victim's own plates (1st to 5th).",
+  "0036-0038 are test text 'Dummy' (ダミー): translate 'Dummy'; 0037 is prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "the player (and the police officer)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do you see what the culprit did from here?' Not rhetorical: it opens the deduction quiz."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offer to look at the photos again; leads to the photo picker."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一度皿を手元に取って入れた",
+   "subtext": "Culprit took the plate off the belt, poisoned it, and put it back. Keep the four 'how' options distinct."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Option: put it straight into Sachi's mouth. Obviously a joke option; keep it literal."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Option 幸　薄男 (Usuo Sachi) is the victim himself: a deliberate decoy."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Hiyoko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hiyoko's sex is never stated: neutral."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

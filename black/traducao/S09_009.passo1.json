@@ -1,0 +1,78 @@
+{
+ "summary": "At night outside the office building. He must get to Yasukuni Street to meet Touko Himuro on time. He can pop into Bar Kasumi, but warns himself against being late; he can go to the Meiji-gumi office. Look-arounds describe the district at night.",
+ "tone_profile": "Dry, a little restless; night atmosphere.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "night outside; smoking and hurrying",
+   "pacing_hint": "dry"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0053",
+   "mood": "notebook, going back in, bar and office menus",
+   "pacing_hint": "routine"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0065",
+   "mood": "night descriptions of the area",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "He has a meeting with Touko Himuro on Yasukuni Street (靖国通り) and does not want to be late (0015, 0041, 0046).",
+  "He was at Bar Kasumi earlier (0047): going again would only be a nuisance.",
+  "If he goes to the bar anyway: 'just a short look in' (0043); if he holds off: 'the wise call' (0045).",
+  "Chinese restaurant nearby stays open late (0064, ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry, grumbling",
+   "register_shift": "none",
+   "idiom_or_pun": "わざわざバーにする = 'go out of the way to choose a bar'",
+   "subtext": "Subject hidden (who picked the bar for the report). Keep it unspecified; the line complains about the choice of a bar as a place for a report."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "仕方ないな = resigned give-in",
+   "subtext": "Not 'It can't be helped': say what an American would, e.g. 'Oh, all right.'"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "The sensible choice; mild self-mockery."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "うらぶれた = seedy, run-down",
+   "subtext": null
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "不夜城 = the city that never sleeps (Kabukicho/Shinjuku nightlife)",
+   "subtext": "The lights of the nightlife district don't reach here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

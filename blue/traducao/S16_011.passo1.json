@@ -1,0 +1,91 @@
+{
+ "summary": "Aoyama's building: look-around boxes, intercom exchanges and the glass door. If Jinguji has the Epos 3260BL, Naoki opens the door; if not, Naoki refuses entry ('a contract is a contract'); if Jinguji buzzes with no business, Naoki says he is busy.",
+ "tone_profile": "Dry narration with self-deprecating jokes about his messy office; Naoki is cocky, childlike and businesslike, Jinguji patient and a little cornered.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "tense, then wry",
+   "pacing_hint": "short caption boxes by flag: MO contents, the watch, Aoyama's help"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0103",
+   "mood": "idle, weary",
+   "pacing_hint": "smoking refusals, shared reflections, menus; independent branches"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0124",
+   "mood": "observational",
+   "pacing_hint": "look-around boxes, independent"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0164",
+   "mood": "brisk, mildly comic",
+   "pacing_hint": "intercom exchanges; Naoki quick, Jinguji short answers"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0176",
+   "mood": "observational",
+   "pacing_hint": "glass door boxes and unlock states"
+  }
+ ],
+ "invariants": [
+  "The deal: Naoki decodes the MO and in return Jinguji must bring the Epos 3260BL watch. 'A contract is a contract.'",
+  "Without the watch Naoki will not let him in (0139) and Jinguji agrees to go get it (0140).",
+  "With the watch (0149) Naoki unlocks; 0152 says the door is already open.",
+  "Naoki says the MO is decoded (0130).",
+  "The intercom voice labeled 若い男の声 is Naoki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, rueful",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = 'Good grief'",
+   "subtext": "He forgot the key item (the watch), or rather underestimated Aoyama."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mockery: the mail slot would be big enough for his office, which gets almost nothing but thin flyers."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Naoki (intercom)",
+   "register_level": "casual-brusque",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He introduces himself bluntly: 'It's Jinguji, the detective.'"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual, cocky",
+   "register_shift": "scolds the adult",
+   "idiom_or_pun": "契約は契約 = a deal's a deal",
+   "subtext": "Appeals to Jinguji being an adult who keeps promises. Note he says Jinguji here but Detective elsewhere."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sentence continues into 0171: even if the whole place is not transparent, he doubts people who dislike living so exposed would move in."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

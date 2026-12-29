@@ -1,0 +1,66 @@
+{
+ "summary": "Smile Mart (convenience store) approach screen, seen from outside, plus a few boxes about the interior. Stock smoking lines and menus; variants for first arrival and for returning after the approach succeeded or failed; short observation boxes.",
+ "tone_profile": "Dry first-person noir, short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "observant, neutral",
+   "pacing_hint": "entry or return line"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0026",
+   "mood": "wry, reflective",
+   "pacing_hint": "stock smoking lines plus outcome of the approach"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0053",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0082",
+   "mood": "observant, dry",
+   "pacing_hint": "one or two boxes per target"
+  }
+ ],
+ "invariants": [
+  "The store is Smile Mart, where Kisae and Kanazawa work.",
+  "Outcome branches: 0017-0018 = the approach succeeded and he only has to wait for the call; 0022-0024 = it failed and other places must be handled better.",
+  "0056 = Jinguji avoids the manga cafe because that girl will scream again; 0057 = the manga cafe clerk already agreed.",
+  "0078 = Hazuki Ninomiya seems to favor the shop and goes there fairly often."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = first thing, a glance around",
+   "subtext": "no sign of Hazuki"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とにかく = whatever happened",
+   "subtext": "stock line"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの女店員 = Yukari",
+   "subtext": "he fears she will scream again"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

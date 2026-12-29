@@ -1,0 +1,94 @@
+{
+ "summary": "Work-area search: Door (study), Refrigerator, Sink, Door (toilet/washroom), Youko's Desk, Table. Domestic, slightly self-mocking about his fridge and the study door.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0007",
+   "mood": "plain, wry",
+   "pacing_hint": "door to the study; rueful about missing Youko's calls"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0012",
+   "mood": "self-mocking",
+   "pacing_hint": "fridge is nearly empty; he eats out"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0018",
+   "mood": "neutral",
+   "pacing_hint": "sink clean; Youko tidies"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0022",
+   "mood": "neutral",
+   "pacing_hint": "toilet door; no need to go in"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0027",
+   "mood": "mildly envious",
+   "pacing_hint": "Youko's desk is tidy, his is not"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0031",
+   "mood": "plain",
+   "pacing_hint": "meeting table; close clients are met here"
+  }
+ ],
+ "invariants": [
+  "Door leads to the study; so soundproof that he often does not hear Youko call, which has annoyed her several times (0005-0006).",
+  "Fridge: beer, snacks, ice in the freezer; he eats most meals out (0010-0011).",
+  "The sink and gas range are clean; Youko cleans diligently (0014-0018).",
+  "Close clients are talked to at the meeting table, not in the reception room (0030).",
+  "Youko's desk holds the computer and paperwork; it is tidier than his own (0024-0026)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's displeasure is mild and affectionate; no anger."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ツマミ系 = snack foods that go with drinks (nibbles), not 'knobs'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Good or bad, hard to say': the kitchen is clean because it is hardly used."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もっぱら = almost always (habit)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

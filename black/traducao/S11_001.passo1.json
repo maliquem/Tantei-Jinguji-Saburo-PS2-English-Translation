@@ -1,0 +1,98 @@
+{
+ "summary": "Office, February 11. Youko greets Jinguji and fetches cigarettes if asked. She reports the plate check at the Land Transport Bureau: the car belongs to Makoto Yoshii of Yotsuya 3-chome. He is about to take the photos to Imaizumi at the Meiji-gumi gang office. Talk with Youko about Meiji-gumi men among the stabbing victims. Menu and target boxes.",
+ "tone_profile": "Warm, light, dry; Youko polite and slightly worried. Jinguji tired and a bit distracted.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "routine",
+   "pacing_hint": "short greeting exchange"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0079",
+   "mood": "wry",
+   "pacing_hint": "smoking asides; menu"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0100",
+   "mood": "quiet, thoughtful",
+   "pacing_hint": "tidy exchange; unfinished feelings"
+  }
+ ],
+ "invariants": [
+  "0080-0084: Youko got the car owner at the Land Transport Bureau: Makoto Yoshii, address Yotsuya 3-chome, Shinjuku Ward. Jinguji notes the owner may not be the man himself; she says it is likely.",
+  "0086: he is going to the Meiji-gumi gang office to have Imaizumi check the photos.",
+  "0088-0090: Jinguji starts to say something to Youko and drops it ('never mind'); she senses it. Do not say what it was.",
+  "0094: Youko is shocked that Meiji-gumi men are among the victims of the serial stabbing case.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0082",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "（よしい　まこと） = kana reading, can be dropped in English",
+   "subtext": "reports her finding"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの男 = the man in the photos",
+   "subtext": null
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = 'Youko'",
+   "subtext": "begins to speak and stops"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "身の引き締まる思い = feeling braced for what's coming",
+   "subtext": null
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今泉さん = 'Mr. Imaizumi' (she is polite)"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "surprised and uneasy that a Meiji-gumi man ended up a victim"
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'just for the moment', mild; avoid the 'For now' habit",
+   "subtext": "no real task for her"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

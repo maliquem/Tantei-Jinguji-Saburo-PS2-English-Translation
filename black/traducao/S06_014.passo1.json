@@ -1,0 +1,36 @@
+{
+ "summary": "South Exit at dusk or night: crowds, a giant screen, Jinguji lingering after the case wraps up. Mostly translated; the smoke line about the job ending remains.",
+ "tone_profile": "Lonely, reflective noir narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0057",
+   "mood": "lonely, quiet",
+   "pacing_hint": "short boxes, night lights"
+  }
+ ],
+ "invariants": [
+  "The job (Abe case) has reached a stopping point; he should go back to the office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "仕事に区切りはついた = the job has reached a stopping point",
+   "subtext": "he lingers although nothing keeps him"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "巨大スクリーン = the giant screen; it is night here (夜闇)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

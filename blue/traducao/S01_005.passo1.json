@@ -1,0 +1,90 @@
+{
+ "summary": "At Bar Kasumi, Jinguji and Kasumi sip a fine aged whisky. Kasumi, weak with drink, is persuaded (or not) to have another; the choice changes small talk. She ends up tipsy; they promise to drink again. He leaves lightly drunk after finishing the bottle. Last boxes are dummy text.",
+ "tone_profile": "Warm, quiet, intimate; polite and gentle on Kasumi's side; Jinguji relaxed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "mellow",
+   "pacing_hint": "tasting the whisky; Kasumi declines a refill"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0044",
+   "mood": "gentle, tipsy",
+   "pacing_hint": "two branches: offer or hold off; she drinks one more and gets dizzy"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0048",
+   "mood": "wry",
+   "pacing_hint": "narration: he finishes the bottle; dummy text"
+  }
+ ],
+ "invariants": [
+  "Kasumi speaks politely (desu/masu), calls him 神宮寺さん ('Mr. Jinguji' in English); he calls her かすみ.",
+  "The whisky is vintage (年代もの); Kasumi finds it elegant.",
+  "Kasumi is weak with drink (0026: 'you aren't strong with alcohol, are you?'); she gets dizzy and apologizes (0038-0039); he says it's his fault for pressing her (0040).",
+  "In the 'offer' branch he refills her glass and asks how she has been lately; she thanks him ('thanks to you I'm getting by') and asks him to keep helping.",
+  "0045: he keeps drinking until the whole bottle is gone and leaves Bar Kasumi pleasantly tipsy.",
+  "0046-0048 are test text: translate 'Dummy'. 0009 'どうする？' is a prompt for the choice, labeled with Kasumi's name.",
+  "Choice 「やめておく」 here is fixed from S01_001/0123."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "polite, effusive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gushing over the whisky: 'I can't put it into words.' Gentle humor."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "hesitant",
+   "idiom_or_pun": null,
+   "subtext": "She trails off: she wants to say something but stops."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "game prompt",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prompt line for the choice; the speaker label Kasumi is only a plaque."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual-warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Changing the subject: how have you been lately."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "breathless",
+   "idiom_or_pun": null,
+   "subtext": "She starts to say something to him ('Mr. Jinguji... I...') while dizzy; do not add a confession."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says she got drunk 'it seems' and apologizes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

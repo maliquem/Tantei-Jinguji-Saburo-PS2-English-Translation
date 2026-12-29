@@ -1,0 +1,53 @@
+{
+ "summary": "Jinguji Detective Agency, June 23. Day card, then his resolve: Gouzou's job is over but not The Pale Horse. The stray cat; the same thought sets as S16_000; menus; he heads out to hear the MO analysis.",
+ "tone_profile": "Lonely office noir with the cat as company; quiet determination.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "resolve",
+   "pacing_hint": "day card + two lines"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0160",
+   "mood": "quiet",
+   "pacing_hint": "look and thought boxes"
+  }
+ ],
+ "invariants": [
+  "0000 is a day card plus narration in one box: '{a2}{c2}June 23{c0}\\n{a2}{c2}Jinguji Detective Agency{c0}\\n' then the narration; keep {a2} {c2} {c0} {xfe03} once each, no leading spaces.",
+  "Gouzou's job is done for now; things with The Pale Horse are not (0000-0001).",
+  "He wants the MO analysis as soon as possible (0115-0116); 0117 = not yet time to move."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "淀んだ空 = the murky, stagnant sky",
+   "subtext": "He confirms he still has fight in him."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says 'I'm off' to the cat; the cat answers 0121."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "the cat in the office",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He's lived with it so long that the cat now looks like a normal part of the office."
+  }
+ ],
+ "model_used": "claude-opus"
+}

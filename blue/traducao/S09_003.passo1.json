@@ -1,0 +1,47 @@
+{
+ "summary": "The reception room of the agency. He has no spares here; he will go to the study or workroom. Same recap thoughts, then room details: the glass table, the painting that Youko bought, the dying plant. A guest room he does not like to fill with smoke.",
+ "tone_profile": "Dry, wistful about Youko (never named in the unready boxes), guilty about the plant.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "dry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0052",
+   "mood": "reflective recap",
+   "pacing_hint": "same thought pairs as S09_000"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0115",
+   "mood": "quiet",
+   "pacing_hint": "mostly ready lines"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0133",
+   "mood": "wistful, guilty",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "No spare cigarettes are kept in this room.",
+  "The painting was bought by 'her' (Youko, who left four months ago); she bought it to calm clients; it is now a keepsake with mixed feelings.",
+  "The plant is withering from neglect."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji, about the painting",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'her' is Youko; 'good and bad' = fond memories and the pain of her absence; do not state why she left."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

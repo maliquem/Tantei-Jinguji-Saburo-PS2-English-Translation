@@ -1,0 +1,78 @@
+{
+ "summary": "Files of Katsuomi Toba (30, Jul 7, B, underboss of Bousou Kuroshio-kai) and Masaru Gamou (45, Nov 8, B, deputy underboss of Kanto Meiji-gumi): Toba the seaside fighter who loves music and sports, built his own audio set, was scolded by his boss, and fumbles in love; Gamou the former rising star arrested 7 years ago, now sulking under his junior Imaizumi, always angry, and fat even on prison food.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Gamou's entry is sarcastic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "calm, comic end",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0018",
+   "mood": "sour, comic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0021",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Toba: underboss, Bousou Kuroshio-kai. Gamou: deputy underboss (若頭補佐), Kanto Meiji-gumi.",
+  "Toba 30; Jul 7; B. Gamou 45; Nov 8; B.",
+  "Toba: born in a seaside town in Chiba; never beat an opponent by violence alone; liked art, especially music, and sports; built his own audio set since store-bought ones did not satisfy him; neglected his real work and was reprimanded by his boss; looks like a manly bachelor but panics before the woman he likes.",
+  "Gamou: aide to underboss Imaizumi; once ambitious and promising; 7 years ago got into trouble and was arrested (0015); served a real sentence (実刑); after release placed beside his junior Imaizumi, full of complaints (0016); always in a bad mood and lashes out (0017); gains weight easily, got fat even on prison food (0018)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Toba",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恋愛ベタ = bad at romance",
+   "subtext": "男らしく独身を貫いている = seems a manly bachelor by principle"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi is the younger man he now answers to"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "これからという = just as his career was about to take off"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Gamou",
+   "addressee": "Imaizumi, his junior (後輩)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不満たらたら = bursting with grievances",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "刑務所のくさい飯 = stinking prison grub",
+   "subtext": "comic"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

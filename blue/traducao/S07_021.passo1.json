@@ -1,0 +1,103 @@
+{
+ "summary": "West side of Central Park, in front of the pay phones and benches, rainy. Same smoking and item/menu boxes, then targets: pay phones, benches (personified), ashtrays.",
+ "tone_profile": "Melancholy and fanciful: Jinguji personifies benches and phones; dry notes about smokers and non-smokers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "lonely",
+   "pacing_hint": "two openers"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0148",
+   "mood": "routine",
+   "pacing_hint": "copied lines and menus"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0169",
+   "mood": "wistful",
+   "pacing_hint": "target descriptions, 1-3 boxes each"
+  }
+ ],
+ "invariants": [
+  "Two different pay phones stand side by side; Jinguji hardly uses pay phones since he got a cell phone.",
+  "Move choices: Park Entrance, Park South Side, Park North Side."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "poetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「寄り添い合っているようにも見える」: the benches look like they are huddling together against the cold rain."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「憩いの場」: a resting place that is normally full of people."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "fanciful",
+   "register_shift": null,
+   "idiom_or_pun": "「おとぎ話に出てくるような不幸な兄弟」 = unhappy brothers from a fairy tale",
+   "subtext": "The twin phones look like siblings."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「携帯電話を持ち始めてからと言うもの」: ever since he started carrying a cell phone."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「この街では人に対してもそんなところがある」: the city treats people the same way, passing by without a glance."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「擬人化」 = personifying",
+   "subtext": "In a deserted place he tends to give human traits to things."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「オフィスから追いだされた喫煙家」 = smokers thrown out of the office",
+   "subtext": "Smokers who gather at the ashtray in good weather."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「禁煙家」 = a non-smoker",
+   "subtext": "To a non-smoker, an unused ashtray is just an obstacle."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,33 @@
+{
+ "summary": "At the South Exit of Shinjuku Station, under the giant outdoor monitor (South Exit Vision) on a dry day. Cigarette variants, shared plan thoughts, items, look-around of the street and the vending machine.",
+ "tone_profile": "Dry, observational city mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0101",
+   "mood": "wry",
+   "pacing_hint": "arrival and shared thoughts"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0199",
+   "mood": "idle",
+   "pacing_hint": "items and look-around"
+  }
+ ],
+ "invariants": [
+  "On the South Exit street, a giant monitor looks down on passers-by (0000)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'On a day when no umbrellas are needed, this monitor has its best chance to get noticed': dry joke that nobody looks up in the rain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

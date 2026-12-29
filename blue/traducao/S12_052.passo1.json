@@ -1,0 +1,76 @@
+{
+ "summary": "Outside Chau's apartment building (Kabukicho area), by day. Jinguji comes, or comes back, hoping Chau is in; leaves with 'Good grief' or decides on the school in the West Exit. Settled smoking boxes; descriptions of the colorful pavement, the apartment, entrance and parking lot. Key impression: the building is too nice for a young foreign worker.",
+ "tone_profile": "Dry, suspicious narration; the thought of Chau's high income sits in the background.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "hopeful, then letdown",
+   "pacing_hint": "arrival or departure; West Exit school idea"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0032",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes or smoking; thoughts about Chau being in or out; auto-lock and security"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0100",
+   "mood": "neutral",
+   "pacing_hint": "menu and save prompt (settled)"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0116",
+   "mood": "suspicious",
+   "pacing_hint": "descriptions: few people, expensive-looking building, parking lot"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "In 0005 he decides to try the Japanese-language school in the West Exit (learned in S12_053); that line is only reached after he spoke to the neighbors.",
+  "The building has auto-lock and a security system (0024); it is hard to enter without the intercom.",
+  "Chau lives here (apartment 403, learned in S12_053) and seems to earn enough for it (0025, 0107).",
+  "Chau's job as a guide is a hint he earns well; do not say how."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he left after hearing from the 405 resident that Chau is likely at the school in the West Exit"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "オートロック = auto-lock entrance",
+   "subtext": "so Chau could afford a pricey building"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不釣合い = out of proportion, not matching",
+   "subtext": "a young man working in Japan from abroad would not normally live in such a building: Chau's income is suspicious"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "staring at the entrance could make him look like a suspicious person"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

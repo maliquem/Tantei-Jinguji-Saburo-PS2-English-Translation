@@ -1,0 +1,157 @@
+{
+ "summary": "Character files, page 5: the stray cat, Masaki Takei (pro baseball slugger recently moved to a famed US major-league team), Kisae Oota (18, lottery seller at Shinjuku Station), Kankichi Hanada (64, owner of Garandou antique-turned-pawn shop). Same menu.",
+ "tone_profile": "Plain, light reference prose; the cat entry is affectionate and whimsical; Kisae's entry is mildly mocking of a carefree youth.",
+ "beats": [
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0007",
+   "mood": "cozy, whimsical",
+   "pacing_hint": "Cat profile; ends on a sleeping-in-the-sun image trailing off."
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0012",
+   "mood": "bright, short",
+   "pacing_hint": "Quick sketch of a likable star."
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0020",
+   "mood": "light, teasing",
+   "pacing_hint": "Lifestyle paragraph by paragraph; last box tells why she quit the previous job."
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0026",
+   "mood": "dry, matter-of-fact",
+   "pacing_hint": "Shop history; ends with the shop effectively a pawnshop."
+  }
+ ],
+ "invariants": [
+  "Cat: name 猫 (ねこ), occupation male cat, 3 years old, born December 12, blood type AB (note: cats have only A, B, AB); stray tomcat that wandered into the Jinguji office; born and raised in Shinjuku; whimsical and bold; came in to wait out one night of rain, liked the place, and has stayed every day since; handles turf fights with other strays; guards the office while Jinguji is out.",
+  "Takei: Masaki Takei, 28, born October 10, blood type O, pro baseball player; sincere and without guile, kind to kids, always does fan service; spectacular home-run slugger; this season just moved from a Japanese team to a famed major-league team.",
+  "Kisae Oota: 18, born September 29, blood type B; part-timer at the lottery booth at Shinjuku Station South Exit; parents and a sister four years younger; quit a job as an office lady soon after high school (did not suit her, and was too busy for clubbing); lives with parents, part-times and pours money into clubs; follows fashion and hair in magazines; quit a convenience store job about four months ago because the manager scolded her. 'ＯＬ' = office lady (company clerk).",
+  "Hanada: Kankichi Hanada, 64, born August 7, blood type B, manager (owner) of Garandou; used to run a shop in Nakano and moved to Kabukicho a few months ago; originally only antiques and art, after moving he handles other goods too; now almost entirely a pawnshop and no longer deals in antiques or art.",
+  "Kisae's file says 18; the narration elsewhere says 20 (original contradiction, keep as is)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Cat",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "（猫の血液型はＡ、Ｂ、ＡＢの三種） = parenthetical aside: cats have three blood types A, B, AB",
+   "subtext": "A tiny joke on giving an animal a blood type."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Cat",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "新宿っ子 = a Shinjuku native (Edokko-style 'Shinjuku kid'); 生粋 = born and bred",
+   "subtext": "Proud local."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Cat",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "闘入 = typo for 闖入 (barged in) or 乱入; translate as the intended 'barged in/wandered in'",
+   "subtext": "He came to wait out one night of rain and stayed."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Cat",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "縄張り争いもなんのその = turf wars are nothing to him",
+   "subtext": "Ends with the cat guarding the office when Jinguji is out."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Cat",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "たまに顔を出す陽光 = the sunshine that occasionally shows its face",
+   "subtext": "Closing image of a cat dozing in a sunbeam; trailing ・・・ is a sleepy fade."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Takei",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "和製大砲 = Japan-made big gun (slugger); メジャーリーグの名門チーム = famed major league team",
+   "subtext": "No real team named; do not name one."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kisae",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "宝くじ販売員 = lottery seller",
+   "subtext": "Her given name reads きさえ; family name Oota."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Kisae",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "フリーター = a part-timer living on odd jobs",
+   "subtext": "No quotes needed; the word is just the stat."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Kisae",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "クラブ通い = going to dance clubs (nightclubs), not hostess clubs",
+   "subtext": "She quit the OL job partly because she was too busy to go clubbing."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kisae",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "金を注ぎ込む = pour money into",
+   "subtext": "Wry: 'a fulfilling life, as far as she's concerned'."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kisae",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "店長から怒られるという理由で = for the reason that the manager scolded her",
+   "subtext": "She quit a convenience store job four months ago because of a scolding."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Hanada",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "「ガラン堂」店長 = manager of Garandou",
+   "subtext": "Occupation shown in 「」."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Garandou",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "質屋 = pawnshop",
+   "subtext": "The shop has become a pawnshop in all but name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,56 @@
+{
+ "summary": "Shinjuku Central Park entrance under heavy overcast. No rain for several days but the rainy season has not been declared over; the crowd expects clear skies. Jinguji cannot buy cigarettes in the park. Map menu to Park South/West/North Side, Yodobashi Station, Shinjuku West Exit. Look-around boxes on weather, plaza, sky, buildings.",
+ "tone_profile": "Dry, weather-weary narration with personified clouds and buildings; mild humor, no plot.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "gloomy",
+   "pacing_hint": "short arrival caption"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0056",
+   "mood": "idle",
+   "pacing_hint": "no-cigarette boxes and the shared reflections; independent branches"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0125",
+   "mood": "neutral",
+   "pacing_hint": "map choices"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0146",
+   "mood": "wistful, wry",
+   "pacing_hint": "look-around boxes about weather and buildings"
+  }
+ ],
+ "invariants": [
+  "It has not rained for several days but the sky stays overcast; the end of the rainy season (梅雨明け) has not been declared.",
+  "No vending machine in the park; ashtrays are plentiful.",
+  "Map labels: Park South Side, Park West Side, Park North Side, Yodobashi Station, Shinjuku West Exit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": "性格が曲がっている = has a twisted personality",
+   "subtext": "He personifies this year's rainy season as sulky and perverse."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji (addressing the cloud)",
+   "addressee": "the cloud",
+   "register_level": "narration, muttered wish",
+   "register_shift": null,
+   "idiom_or_pun": "アイツ = 'that guy' (the cloud)",
+   "subtext": "He wishes someone would drive the stubborn cloud away; the cloud is the 'guy'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

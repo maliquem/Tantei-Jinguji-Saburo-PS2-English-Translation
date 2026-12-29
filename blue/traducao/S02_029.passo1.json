@@ -1,0 +1,69 @@
+{
+ "summary": "Southern passage of the park, empty and lit by street lamps. Same smoking/Imaizumi/Gamou thoughts as the entrance (shared boxes), then menus (return to entrance, west side, north side) and descriptions of the surroundings, the passage to the Metropolitan Government Building, the lamps and the skyscrapers of the sub-center.",
+ "tone_profile": "Wet, empty, melancholy; plain descriptive.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "quiet",
+   "pacing_hint": "empty pack variants"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0138",
+   "mood": "wry, calm",
+   "pacing_hint": "shared thoughts and smoke images"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0151",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0168",
+   "mood": "atmospheric",
+   "pacing_hint": "surroundings, passage, lamps, towers"
+  }
+ ],
+ "invariants": [
+  "Place: south passage of the park; the sub-center (副都心) is Shinjuku's high-rise business district.",
+  "'Park Entrance', 'Park, West Side', 'Park, North Side' are map choices; same English as in S02_028/S02_030/S02_031.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0153",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Usually young people skateboard here; now nobody."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "副都心",
+   "subtext": "'the sub-center': Shinjuku's skyscraper district, plain, seen beyond the passage to the Metropolitan Government Building (都庁) entrance."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Across the road is the 'Shinjuku sub-center': towers, one of Japan's leading business districts."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

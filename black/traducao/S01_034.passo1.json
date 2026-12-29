@@ -1,0 +1,77 @@
+{
+ "summary": "Jinguji stands in the second floor elevator hall of Ninomiya General Hospital. He can go to the hallway, the nurses' station, the lounge or back down to the first floor. Mostly stock smoking asides, item texts, and idle remarks about the elevator and its buttons.",
+ "tone_profile": "Dry first-person noir; quiet, a little bored. Menu and item texts neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "quiet, wry",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0041",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one box each"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0056",
+   "mood": "bored, observant",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "The scene is the second floor in front of the elevators in Ninomiya General Hospital (0000).",
+  "Choices: Hallway, Nurses' Station, Lounge (the only room where smoking is allowed), go down to the first floor (0030-0037).",
+  "The elevator runs from the 1st to the 5th floor (0046)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not smoke in a hospital; common sense, stated wryly"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人としてのマナー = manners as a person",
+   "subtext": "Wry exaggeration"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The nurses' station here is the one Ninomiya named, where he may find Nanami"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "エレベーターを舞台にした映画 = a film set in an elevator",
+   "subtext": "Do not name a film"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リバイバル上映 = a revival screening",
+   "subtext": "He saw it years later in a repertory theatre"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

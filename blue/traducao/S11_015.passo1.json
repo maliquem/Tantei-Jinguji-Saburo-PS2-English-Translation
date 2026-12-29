@@ -1,0 +1,37 @@
+{
+ "summary": "Inside the SO-WHAT studio with the band gone: quiet, lights, speakers, the deck where the tape plays, instruments. Jinguji feels the emptiness and the band's liveliness.",
+ "tone_profile": "Soft, wistful noir; sound and silence.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0162",
+   "mood": "empty, tender",
+   "pacing_hint": "slow; sound details"
+  }
+ ],
+ "invariants": [
+  "The studio is soundproofed (0136); the speakers play the tape from the deck (0146-0147).",
+  "The band is not there (0000)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the studio",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "祭りの後のような静けさ: 'quiet like after a festival' (set image: lonely stillness once the crowd has gone). MECHANISM: simile. ROLE: color.",
+   "subtext": "Contrast with the band's usual noise."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "the band",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Honestly, they're full of energy' (about the old men, affectionate and wry)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

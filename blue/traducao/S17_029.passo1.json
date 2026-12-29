@@ -1,0 +1,87 @@
+{
+ "summary": "Lifeboat conference room with Mika. She is off-hand and teasing. Jinguji asks about Aiko: she is off work today, seemed low lately; Mika scolds him for prying into Aiko's address, then admits she does not know it, and suggests the Director might.",
+ "tone_profile": "Bright, teasing and informal on Mika's side; Jinguji polite and a little dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "light",
+   "pacing_hint": "Mika present or room empty; separate branches"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0229",
+   "mood": "dry, idle",
+   "pacing_hint": "smoking ban, item talks, menus and targets; branches separate"
+  },
+  {
+   "start_line_id": "0230",
+   "end_line_id": "0259",
+   "mood": "teasing, a little worried",
+   "pacing_hint": "Mika talks; speech continues across boxes (open quote in each, close in the last)"
+  }
+ ],
+ "invariants": [
+  "Aiko is off today and has seemed low and distracted at work.",
+  "Mika does not know where Aiko lives; she refused first as a matter of manners, then admitted ignorance.",
+  "Mika calls Sai 'Director' (所長) and suggests asking him.",
+  "Jinguji says he has no particular business at first, then asks about Aiko."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0149",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "やっぱり聴いた事ないと思う: she does not think she has heard what he showed her (scat or playing)"
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "せっかく藍子を知る人間がいる: since someone who knows Aiko is right here"
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここは暇つぶしの場所じゃない: mock scolding; she then says she was joking"
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, mixed polite",
+   "register_shift": "ダメですよ then casual",
+   "idiom_or_pun": null,
+   "subtext": "女の子のプライベートを探るなんて: 'prying into a girl's private life'"
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "・・・って、そもそも知らないんだけど: comic turn after her refusal; she never knew it at all"
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Sai (the Director)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "所長なら知ってるかな: opens the next scene, the office"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

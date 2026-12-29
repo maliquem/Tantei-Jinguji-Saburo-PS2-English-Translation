@@ -1,0 +1,191 @@
+{
+ "summary": "On February 6, his birthday, Jinguji drops in on Bar Kasumi. Kasumi and Manami greet him with a birthday message (the code KRNC). He shows Takehiko's photo, nobody knows the man; then comes the bar's long menu: Kasumi's cocktail practice (each with a short exchange), a password (EXDB), and Manami's love-advice chats.",
+ "tone_profile": "Warm, light, teasing. Kasumi gentle and a little shy; Manami cheeky and sing-song. Jinguji dry, a bit self-mocking. Many small repeatable exchanges.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "warm, teasing",
+   "pacing_hint": "quick; surprise birthday greeting"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0063",
+   "mood": "wry, comic",
+   "pacing_hint": "short; smoking, items, photo misunderstanding"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0087",
+   "mood": "calm, cosy",
+   "pacing_hint": "short narration about the bar"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0414",
+   "mood": "gentle, playful",
+   "pacing_hint": "cocktail practice loops; each drink is its own mini-scene"
+  },
+  {
+   "start_line_id": "0415",
+   "end_line_id": "0620",
+   "mood": "chatty, light",
+   "pacing_hint": "Manami's advice sessions; jukebox change"
+  }
+ ],
+ "invariants": [
+  "The date is Jinguji's birthday (February 6); the sisters congratulate him. The birthday message is the code KRNC (colored in the text).",
+  "The bar belongs to the sisters, inherited from their parents. Kasumi is the effective owner; she is studying cocktails as a hobby and drinks little.",
+  "Free drinks are offered as practice. Drink names (Wedding Bell, Fallen Angel, Gimlet, White Rose, Bourbonella, John Collins, New York, Irish Coffee, Olympic, Jack Rose, Alexander, Planter's, XYZ, Daiquiri, Platinum Blonde, Between the Sheets) and ingredient menus use the fixed glossary.",
+  "Bar passwords: EXDB, JQBX, TJCT are copied letter by letter.",
+  "Neither sister recognises the man in Takehiko's photo.",
+  "Manami's advice requests are about a customer, not herself."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual, ironic",
+   "register_shift": null,
+   "idiom_or_pun": "営業時間を無視して来る客 = a customer who ignores business hours",
+   "subtext": "He came outside opening hours and jokes about the warm reception."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Today is special': it is his birthday."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jokes that a present would earn a happier face; Manami: 'ゲンキン' = mercenary."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The colored code word stands in for a present."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "そういう趣味 = 'is that your thing?'",
+   "subtext": "She jokes he fancies men (the photo is of a 45-year-old man); Kasumi, shy, reacts to the same joke."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You two sisters and your funny ideas.'"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks whether he is searching for the man."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts the cocktail-practice thread: she studies cocktails but only as a hobby."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She likes making cocktails but cannot drink much herself."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ウエディング・ベル line hints at proposing to someone",
+   "subtext": null
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "Gimlet / Marlowe = Philip Marlowe, 'The Long Goodbye'",
+   "subtext": "He teases that she named it after Marlowe."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "Tom Collins hoax joke about a name that keeps being called",
+   "subtext": "Light trivia about John Collins and Tom Collins."
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She remembers he used to live in New York."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "XYZ = last cocktail of the alphabet, meaning 'there is nothing after this'",
+   "subtext": "Closing-time joke: a bartender serves XYZ to a customer who has stayed too long without ordering."
+  },
+  {
+   "line_id": "0420",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says she has a consultation; he assumes it is her problem and she denies it (0423)."
+  },
+  {
+   "line_id": "0429",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks him as an older man to advise about a customer's love life."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

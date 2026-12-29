@@ -1,0 +1,62 @@
+{
+ "summary": "Profile of the hitman Li (Li Zongyi), and the end buttons.",
+ "tone_profile": "Spare, grave; the profile is as plain as the character.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "spare, grave",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0010",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Li: 25, Mar 16, blood A; a hitman from Kowloon; first-rate, especially with concealed weapons; during military service his childhood friend Wang lost a leg shielding him; he feels in debt to Wang and has sworn to do anything for him; the killing is because of that vow, not by choice; since Wang's accident he has not cut his hair, wishing for everything to return to how it was."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Li Zongyi; kana リ ソーイー",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Name: Li (surname first; given name Zongyi per the series decision)",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Li",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "暗器 = concealed/hidden weapons",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Wang lost the leg shielding Li",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "負い目 = a sense of owing him",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Li",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "願を掛ける = make a vow, here not cutting his hair until it is answered",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,363 @@
+{
+ "summary": "Imaizumi's private room. Imaizumi greets Jinguji and goes through item reactions (card, memo, shop, Gouzou's phone, netsuke, lighters, whiskies), then the core briefing: Gamou (Imaizumi's senior, out of prison last month after 7 years for murder) must be investigated for who he meets and where; Imaizumi wants proof before atonement (expulsion). Jinguji asks about the job, takes the photo and the memo with Gamou's haunts, and may take an advance of 100,000 yen. Target descriptions follow.",
+ "tone_profile": "Courteous yakuza register for Imaizumi (polite desu/masu, a rough edge only when the code of honor is at stake); Jinguji casual and straight; cool, controlled; hint of unspoken tension behind Imaizumi's face.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "formal",
+   "pacing_hint": "greeting, no spare cigarettes"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0117",
+   "mood": "reflective",
+   "pacing_hint": "repeated thoughts (auto-filled), smoking beats"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0241",
+   "mood": "relaxed, chatty",
+   "pacing_hint": "item-by-item small talk; Imaizumi shows expert taste in netsuke and whisky; one stern warning in the middle (0144-0154)"
+  },
+  {
+   "start_line_id": "0242",
+   "end_line_id": "0275",
+   "mood": "neutral",
+   "pacing_hint": "menus, advance payment, leaving"
+  },
+  {
+   "start_line_id": "0276",
+   "end_line_id": "0298",
+   "mood": "restrained, uneasy",
+   "pacing_hint": "room and desk descriptions; Imaizumi's face tighter than usual"
+  },
+  {
+   "start_line_id": "0299",
+   "end_line_id": "0367",
+   "mood": "serious, brisk",
+   "pacing_hint": "the briefing about Gamou in short exchanges; Imaizumi hides his feelings; Jinguji reluctant"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Imaizumi uses 'I' (アタシ, an old yakuza pronoun; not a gender cue), polite to Jinguji, calls him 'Mr. Jinguji'; Jinguji says 'Imaizumi' and speaks casually.",
+  "The job: investigate Gamou: when, where and with whom he meets. Imaizumi wants it as his personal job, not the gang's (Meiji-gumi); Gouzou knows and approves.",
+  "Gamou: Imaizumi's deputy now (補佐), but Imaizumi's senior (先輩) in the gang's history; out of prison since last month after 7 years, for murder (Jinguji asks '殺し、か？' and Imaizumi confirms 'Yes...').",
+  "Imaizumi suspects Gamou is acting up; if true there must be atonement (ケジメ); he wants proof. The expected result: Gamou returns his badge, an expulsion notice goes around, and that's all (no killing). Jinguji asks twice for assurance; Imaizumi offers a written pledge.",
+  "Jinguji's estimate: three days; reports go directly to Imaizumi. Advance payment: 100,000 yen; if he refuses it, Imaizumi says he must take it for once; Jinguji says he can settle after finishing.",
+  "Gamou's list (memo): Gamou's apartment (Nishi-Shinjuku New Heights, Nishi-Shinjuku 6-chome); game cafe King (Sakura Street); mahjong parlor Toutensou (Ward Office Street); hostess club Pink Angels (behind Koma Theatre); Pink Angels is Gamou's oldest connection.",
+  "Imaizumi has never heard of the shop Jinguji shows (0138-0143) although he believes he covered every place Gamou goes.",
+  "Imaizumi warns Jinguji in one branch not to dig deeper into some matter; 'if the boss says white, a black crow is white'; the matter itself is not named in the box. Do not reveal what it is.",
+  "Jinguji lived in America when he was a green young worker (0225-0228): fact stated in this branch.",
+  "Gouzou collects netsuke, drinks everything (not only sake), and young-style phone was bought by Mizuno on Imaizumi's orders; Gouzou took offense at being called too old for it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inviting him in; nod of greeting."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "買い置き = spare packs kept in stock",
+   "subtext": "No spare cigarettes in this room (apologizing)."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "懐刀 = right-hand man / trusted confidant (lit. concealed dagger)",
+   "subtext": "Likely next boss; most gang members know he has what it takes."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You mean for me? I already have your card.'"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Would that alone hinder your investigation?' The thing he means is not named in the box (probably the single photo/info he has handed over). Keep it vague: 'that'."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Do you know this place?' The place is the shop on the item (probably the matchbook); Imaizumi says he never heard of it."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous, then hard",
+   "register_shift": "drops from polite to blunt: 'あんた' (you) and 'You don't get it'",
+   "idiom_or_pun": "親が白と言えば、黒い烏も白 = if the boss says white, even a black crow is white",
+   "subtext": "Blind obedience to the boss, which Jinguji does not accept; stated as the yakuza code of honor (仁義としきたり)."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "粗野にできない = cannot be taken lightly; ヤクザもチンピラも一緒 = otherwise yakuza and thugs would be the same",
+   "subtext": "He asks Jinguji to drop it; end of discussion (0154)."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You think it is too young for the old man?'; Gouzou said 'You saying it doesn't suit me?!' and scolded Imaizumi in turn; light comedy about authority."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reaction to an item Jinguji got from 'an acquaintance'; he warns him one last time not to get involved (絶対深入りだけはしないで). The item is not named in the box."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "江戸派 = Edo school of netsuke; 玉光斎 / 升雲斎 = carver names (Gyokkousai / Shounsai; readings unconfirmed)",
+   "subtext": "He knows because he accompanies Gouzou to antique shops."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ウニコール = narwhal tusk (一角鯨); NOT ivory; 京もの = made in Kyoto",
+   "subtext": "Top-grade material and a masterpiece; Jinguji jokes he could switch from yakuza to antique dealer."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, tactful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Better not buy things that make people doubt your taste': a polite way to say the lighter's color is ugly."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ブラッククラックル = black crackle finish (paint wears away to bare metal)",
+   "subtext": "'Older than you and me, but younger than Gouzou': joke at the old man's expense."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "百円ライター = 100-yen disposable lighter",
+   "subtext": "0214: Jinguji notes the irony of looking good while smoking to relax."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ペーペー = greenhorn",
+   "subtext": "Jinguji lived in America as a rookie (job just learned, poor, busy) and drank cheap booze at a neighborhood bar as a nightcap."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ピート = peat (this Irish whiskey is not peated, so it tastes lighter)",
+   "subtext": "Whisky small talk."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Scotch cask-filled in 1940; given by Bar Kasumi; Imaizumi warns it's very valuable."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You should accept for once' (たまには): Jinguji usually refuses advances. 0267 is cut off mid-sentence."
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji senses something beyond the stern look, then dismisses it as imagination. Hint only; do not say what."
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual, assured",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You can't leave this place, and you can't hand my job to anyone else, right?': he guesses why Imaizumi needs him (an outsider)."
+  },
+  {
+   "line_id": "0316",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants it recorded as his personal job; 0318-0320: Gouzou knows. Do not say more."
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "しけたツラ = glum face; 気合い = fighting spirit",
+   "subtext": "Tired, deflecting."
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He repeats the name 'Gamou' with the reading in kana: the name is new to him."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "補佐 = deputy (the full title is 若頭補佐, deputy underboss)",
+   "subtext": "'He is my deputy now.' Use 'deputy' / 'deputy underboss'."
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, humble",
+   "register_shift": null,
+   "idiom_or_pun": "身内の調査 = investigating one's own family",
+   "subtext": "Embarrassing for the gang; yakuza cannot play detective."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, bitter",
+   "register_shift": null,
+   "idiom_or_pun": "金バッジ = gold lapel pin (rank symbol for those who come out of prison with status)",
+   "subtext": "'It's no longer an age where you come out and get a gold badge; Gamou doesn't get that.' 先輩 = Imaizumi's senior in the gang. 0344 Jinguji: 'So he's behind the times.'"
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "バカを始めた = started doing something stupid",
+   "subtext": "He completes Imaizumi's unfinished sentence."
+  },
+  {
+   "line_id": "0349",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, grave",
+   "register_shift": null,
+   "idiom_or_pun": "ケジメ = atonement / settling accounts",
+   "subtext": "If true, punishment is required; he needs confirmation."
+  },
+  {
+   "line_id": "0353",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "海に浮かぶ = end up floating in the sea (killed)",
+   "subtext": "He fears being the cause of a death."
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "バッジを戻させ、破門状が回る = return the badge, an expulsion notice is circulated",
+   "subtext": "Promise it ends there."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "一昔前の = a decade-old style",
+   "subtext": "Gamou looks like an old-style yakuza."
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "memo",
+   "addressee": null,
+   "register_level": "written note",
+   "register_shift": null,
+   "idiom_or_pun": "・ and ／ separators",
+   "subtext": "Format: name・address/area. Keep the structure and the real places."
+  },
+  {
+   "line_id": "0366",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pink Angels (behind the Koma Theatre) is where Gamou has the longest link."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

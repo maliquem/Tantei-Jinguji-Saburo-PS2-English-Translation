@@ -1,0 +1,55 @@
+{
+ "summary": "Free-roam: Kabukicho in the rain. Opening (first / return visit), cigarette variants (same as S03_022), map choices (Pink Angels, King, Toutensou, Koma Theatre, Garandou, other place), targets: surroundings, shops (their number), signboards, and the antique shop Garandou: he notices it, reads the name, and remembers that the same shop used to be in Nakano.",
+ "tone_profile": "Rainy noir, observational, a touch wry; the discovery of Garandou is mild curiosity.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "noisy, restless",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0072",
+   "mood": "idle",
+   "pacing_hint": "variants"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0131",
+   "mood": "neutral",
+   "pacing_hint": "menu and choices"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0159",
+   "mood": "observational, curious",
+   "pacing_hint": "target descriptions; Garandou at 0153-0159"
+  }
+ ],
+ "invariants": [
+  "Garandou (ガラン堂) is an antique shop; the same shop once stood in Nakano (0159), so Jinguji knows it from an earlier time.",
+  "0150: 'I'm not here to study signboards' = a joke about looking like a tourist (0151-0152)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes the shop; keep the surprise brief."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'There was a shop with the same name in Nakano; how is that one now?' He wonders if this is a branch (see S03_026 0300)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

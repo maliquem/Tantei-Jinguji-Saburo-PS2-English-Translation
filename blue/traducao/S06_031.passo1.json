@@ -1,0 +1,66 @@
+{
+ "summary": "Kabukicho, in the city's crowds (day variant, the rain has stopped for once; or back again under a sky about to cry). Smoking asides on the crowd, ready boxes, memos, menus (Koma Theatre front, Garandou), targets: surroundings, shops, signboards, the antique shop Garandou (first sight of it, with the Nakano memory).",
+ "tone_profile": "Dry noir people-watching, past tense, short sentences; weary affection for the city.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0121",
+   "mood": "wry",
+   "pacing_hint": "arrival; smoking asides on the crowd"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0144",
+   "mood": "neutral",
+   "pacing_hint": "inventory memos and menus with two destinations"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0166",
+   "mood": "weary, observant",
+   "pacing_hint": "targets: surroundings, shops, signboards"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0173",
+   "mood": "curious",
+   "pacing_hint": "Garandou: first glimpse, then identification"
+  }
+ ],
+ "invariants": [
+  "Destinations: In Front of Koma Theatre and Garandou (ガラン堂); names must match their own blocks.",
+  "Garandou is an antique shop (骨董屋); the same shop used to be in Nakano; he wonders about that one now (0173).",
+  "Shops open and close constantly and nobody notices (0155-0156).",
+  "The first lines are weather-specific: rain has stopped for the first time in a while (0000) or the sky is about to cry (0001)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "喧躁 is a typo for 喧騒 (din, bustle)",
+   "subtext": "Translate as 'noise and bustle'."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Drawn by the name' = the name Kabukicho itself attracts people."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That shop...' = he recognizes Garandou before reading the sign (0169)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

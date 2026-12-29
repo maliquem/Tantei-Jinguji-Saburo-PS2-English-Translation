@@ -1,0 +1,378 @@
+{
+ "summary": "Shinjuku Station South Exit in the rain, during the climax search for Aiko. Arrival line, smoking menu, then the shared smoking monologue (0013-0065), whose box depends on the story state: (a) before Sai's call, Jinguji sums up the outcome of the Kuki affair and wants to see Aiko again about Eddie's song; (b) after Sai's urgent call, he does not yet know why and should head to the Lifeboat; (c) once Aiko is missing (she left a note), his fear for her, the plan to get Kuma and the five to help, and the hope that 'he' (Ren, unnamed) knows the place in the note; (d) once he knows, the order to hurry to Studio Bird in Ichigaya. Then move/save menus and targets: surroundings, station, lottery booth, overpass.",
+ "tone_profile": "Rainy, grey, restrained. The monologue is worried and self-reproachful, short thoughts that trail off; the fear of suicide stays in euphemism. Ambient targets are dry, observational city notes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "grey, crowded",
+   "pacing_hint": "arrival; smoking branches mostly ready"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0019",
+   "mood": "quiet relief, unfinished business",
+   "pacing_hint": "state (a), one continuous reflection, read in sequence"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0029",
+   "mood": "uneasy, urgent",
+   "pacing_hint": "states (b): separate branches; he does not know yet what happened"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0060",
+   "mood": "anxious, tender, fearful",
+   "pacing_hint": "state (c): each caso is its own short branch; build dread without naming suicide"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0065",
+   "mood": "urgent, self-reproach",
+   "pacing_hint": "state (d): he knows where she is; any detour is self-reproach"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0129",
+   "mood": "neutral",
+   "pacing_hint": "smoking, move and save menus, mostly ready"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0160",
+   "mood": "observational, gloomy",
+   "pacing_hint": "targets; 0157-0158 one sentence across two boxes"
+  }
+ ],
+ "invariants": [
+  "Kuki was cleared of Genda's murder (wrongful charge proven), but his gun trafficking, extortion and intimidation came to light (0014).",
+  "Togashi is the Metropolitan Police internal affairs inspector who had been secretly investigating Kuki (0015).",
+  "Before Sai's call (0013-0019), Jinguji does not know Aiko is missing; he needs her help with Eddie's song.",
+  "After Sai's call (0020-0029), Jinguji still does not know why Sai sounded so desperate: no box in this range may mention Aiko's disappearance.",
+  "Aiko left a note; the quoted phrase in 0050 comes from it and must match S19_018/0249 and Sai's reading in S19_032.",
+  "The five who risked becoming criminals to protect Aiko (0042): Chau, Takashina, Saiga, Asou, Yabunaka, in that order.",
+  "'He' in 0049-0050 is Ren Asahina but stays unnamed here; 'he' in 0058 is another unnamed man: keep both as 'he'.",
+  "SO-WHAT's members have never met Aiko in person (0054).",
+  "The studio is Studio Bird in Ichigaya (0061); 『バード』 alone = Bird.",
+  "Never say outright that Aiko may kill herself: 最悪の結果, 短絡的な行動, 手遅れ stay euphemisms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "傘の花が咲き乱れる = umbrellas like flowers in riotous bloom",
+   "subtext": "Colour against grey rain; keep the image, one clause."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "the Kuki affair (his arrest for Genda's murder)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一応の決着 = settled, more or less",
+   "subtext": "Not a full closure: the Pale Horse and Eddie's song are still open."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration, official vocabulary",
+   "register_shift": null,
+   "idiom_or_pun": "冤罪が証明された = he was proven innocent of it; 横流し = passing seized guns on illegally; 逆に = in turn, ironically",
+   "subtext": "Irony: clearing him of the murder exposed his real crimes."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "内偵 = a covert internal investigation (not a spy)",
+   "subtext": "First '富樫・・・・' is a thought trailing off before the full title."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "日の目を見る事はない = will never walk in the light again (career and standing finished)",
+   "subtext": "Do not turn it into life in prison or death."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Aiko and her group",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "呪縛 = the hold the past had on them (Kuki's blackmail, their records)",
+   "subtext": "Dramatic irony: Jinguji thinks they are free; the next state shows Aiko is not."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "エディの曲探し = the hunt for Eddie's song",
+   "subtext": "SO-WHAT's job; Aiko is needed because the song belongs to her father and grandfather."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Sai's voice on the phone",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "逼迫 = desperate, strained",
+   "subtext": "He does not know the reason yet; no hint of Aiko."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wandered to the wrong place; self-reproach, not mystery."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "中に入ろう = go inside (the Lifeboat)",
+   "subtext": "State text shown at the Lifeboat door; shown here only because the monologue is shared."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "話に集中しよう = focus on what I'm being told",
+   "subtext": "Someone at the Lifeboat is explaining what happened."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "気を張って生きてきた = had always lived braced, holding herself taut",
+   "subtext": "Prepares the 'taut thread' image of 0047."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分自身を傷つけ = hurt herself",
+   "subtext": "Vague on purpose (gang years, the accident): do not specify self-harm."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Aiko (passive: targeted by Kuki)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "執拗に執拗に = relentlessly, again and again (doubled for weight)",
+   "subtext": null
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "what her friends did to save her",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仲間 = her friends (the Lifeboat group)",
+   "subtext": "Their scheme against Kuki ended up hurting her; stay as general as the original."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "最悪の結果 = the worst",
+   "subtext": "Euphemism for her death; keep it unspoken."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日、昨日 = the day before yesterday and yesterday",
+   "subtext": "The confession days; she must have been badly shaken."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "短絡的な行動に走らなければいいが = I hoped she wouldn't do anything rash",
+   "subtext": "Euphemism for suicide; keep the euphemism."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "熊さんの言葉に甘えて = take Kuma up on his offer",
+   "subtext": "Kuma offered help earlier at the office."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "the five",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "犯罪者になる事を覚悟で = ready to become criminals themselves",
+   "subtext": "They were already ex-convicts: this means risking new crimes for her."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "絶えて is a typo: read 'endured'",
+   "subtext": null
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Aiko's nerves",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "張り詰めた糸が / もろくも切れて = the taut thread snapping",
+   "subtext": "Keep the metaphor."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "he = Ren Asahina (unnamed)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep 'he'; the player should make the connection."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "he (Ren)",
+   "addressee": null,
+   "register_level": "narration with a quotation",
+   "register_shift": "quotes Aiko's note",
+   "idiom_or_pun": "『かつて、祖父と父が向かい合った場所』 = 'the place where my grandfather and my father once faced each other' (her own words, first person)",
+   "subtext": "向かい合った = faced each other: across the studio making the song, with a shade of confrontation. Not 'met', not 'fought'. Same English in S19_018/0249 and S19_032."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "彼女の話 = what she is telling me",
+   "subtext": "A woman is talking to him at that point (probably Mika at the Lifeboat); keep 'her', do not name."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "SO-WHAT's members",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They know of Aiko only through Jinguji, yet care deeply (S19_009)."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "he (unnamed; likely Chou)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Low hopes for him; keep 'he'."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分の意志にそむく = go against my own will",
+   "subtext": "He knows where to go yet keeps wandering: bitter self-mockery."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分の馬鹿さに悲しくなってくる = sick at my own stupidity",
+   "subtext": null
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "金の無駄遣いと判りつつも = knowing full well it was a waste of money",
+   "subtext": "Wry; he won a million there before."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "the rain (I was reminded)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "梅雨の真っ直中 = the heart of the rainy season",
+   "subtext": "After cloudy days the rain is back."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "the town",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "気力さえ失った = drained even of its will",
+   "subtext": null
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "the crowding at the South Exit",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "乗り入れる路線が増えた = more train lines now run into the station; 拍車がかかった = made it even worse",
+   "subtext": null
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "the overpass users",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "場所が / 場所なだけに = given where it leads",
+   "subtext": "One sentence with 0158: it links the station building to the new shopping area, so more shoppers than working people."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "the overpass",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Built to ease congestion, yet little used."
+  }
+ ],
+ "model_used": "claude-opus"
+}

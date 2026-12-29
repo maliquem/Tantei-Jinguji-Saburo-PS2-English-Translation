@@ -1,0 +1,62 @@
+{
+ "summary": "Shinjuku Station, West Exit, in daylight. Standard lines: empty pack, menus, destinations, look-around texts. He cannot turn himself in to Yodobashi yet but heads that way; he checks he has not been followed.",
+ "tone_profile": "Dry, observant, a little wary. Short notes on the crowd.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0058",
+   "mood": "functional, wary",
+   "pacing_hint": "menu and choice texts, one line per box"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0071",
+   "mood": "observant",
+   "pacing_hint": "two or three short boxes per target"
+  }
+ ],
+ "invariants": [
+  "He is avoiding the police and the Iwabe-gumi at the same time; he cannot turn himself in yet (0053).",
+  "0054 'started walking toward Yodobashi' contrasts with 0053 ('I can't turn myself in now, but…'): keep the 'but'.",
+  "Boxes 0001-0049 and 0050-0051 are already translated; 0060 and 0062 are fixed phrases."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出頭 = presenting oneself to the police; 行かない = can't, in this case 'it's not the moment'",
+   "subtext": "The 'が…' leaves a hanging contrast with his action in 0054. Do not say why he cannot."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Walking toward the station, not necessarily into it."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "視線を感じる = feel eyes on me",
+   "subtext": "He checks for a tail in the crowd."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'at least, for the moment'",
+   "subtext": "Already translated; avoid 'For now' in new lines."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

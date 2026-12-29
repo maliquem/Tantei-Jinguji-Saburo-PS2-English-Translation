@@ -1,0 +1,54 @@
+{
+ "summary": "North side of Central Park at night, rain stopped. Jinguji finds no cigarettes, thinks things over, then descriptions of the small plaza, the ground, the Metropolitan Government Building in the dark, and the wide stairs. Ends with a tired joke about age.",
+ "tone_profile": "Quiet, tired, slightly wry narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "gloomy",
+   "pacing_hint": "dusk; damp path to the north side"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes in the park"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0101",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0165",
+   "mood": "neutral",
+   "pacing_hint": "smoking variants, move menu, save prompt"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0191",
+   "mood": "atmospheric, tired",
+   "pacing_hint": "descriptions: the crossroads-like spot, ground with no puddles, the Government Building, the stairs"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "都庁 = the Tokyo Metropolitan Government Building (alvo label 'Gov't Building'); in the dark it is a dim wall.",
+  "No puddles tonight because the rain has stopped.",
+  "0191 is a self-deprecating joke about his age (he is 32)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "もう、年かな = 'maybe I'm just getting old'",
+   "subtext": "a tired joke; he is 32"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

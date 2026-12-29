@@ -1,0 +1,103 @@
+{
+ "summary": "Inside White Road, with SO-WHAT. He wants to hear them play; no smoking in the studio; talks with Shiohama (jazz platitude), Hidari (the song will work miracles), Kirino (reads his worry; Eddie could have answered it); targets: Kirino, Hidari, tape deck (listen to 'Blue Over the Blue' on tape); leaves.",
+ "tone_profile": "Warm, slow, old men's banter; dry and polite Jinguji; gentle jazz talk with a note of sorrow about Eddie.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "calm",
+   "pacing_hint": "arrival; no smoking"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0077",
+   "mood": "considerate",
+   "pacing_hint": "he skips a cigarette out of consideration"
+  },
+  {
+   "start_line_id": "0211",
+   "end_line_id": "0232",
+   "mood": "friendly",
+   "pacing_hint": "menu; Shiohama's remark and Hidari's tease"
+  },
+  {
+   "start_line_id": "0233",
+   "end_line_id": "0259",
+   "mood": "mellow",
+   "pacing_hint": "Kirino, Hidari, tape deck"
+  }
+ ],
+ "invariants": [
+  "They call him 'Detective'; Shiohama and Hidari call each other Shio and Hidari; Hidari calls Shiohama 'Shio'.",
+  "Kirino is a man, an old man with a solid build and a sharp face; he calls Jinguji 'you' (あんた) and says Eddie might have been able to answer what is troubling him.",
+  "SO-WHAT's motto: jazz (this song) works miracles (ready). The song Eddie hums is unfinished: Hidari wants to play it complete.",
+  "Tape deck: they recorded the song for him; he can play 'Blue Over the Blue' here whenever he likes. Menu: Listen / Stop the Song / Hold Off.",
+  "No smoking inside the studio (fixed lines)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘ＳＯ―ＷＨＡＴの演奏が聴きたい気分に駆られながら’ = feeling a pull to hear SO-WHAT play",
+   "subtext": "he wants calm and music; SO-WHAT = the band name (ASCII, with a hyphen)"
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "cordial, old man",
+   "register_shift": null,
+   "idiom_or_pun": "‘聴けば一発で落ち着きを取り戻せる’ = one listen and you're calm again",
+   "subtext": "he notices Jinguji is tense"
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘塩さんまた突拍子のない事を’ = Shio, there you go again with something out of left field",
+   "subtext": "'Life is like jazz' came out of nowhere; Hidari covers for him"
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "gruff, plain",
+   "register_shift": null,
+   "idiom_or_pun": "‘エディだったら答えてやれたかもしれんな’ = Eddie might have been able to answer",
+   "subtext": "Eddie as wise elder; Jinguji replies with respect"
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘あんたのお役に立てなくて’ = for not being of use to you",
+   "subtext": "polite regret in a rough voice"
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘エディが口ずさんでいる、あの曲’ = that song Eddie hums",
+   "subtext": "the incomplete song; Hidari wants to play the whole thing"
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘ここではＳＯ―ＷＨＡＴの配慮で’ = thanks to SO-WHAT's thoughtfulness here",
+   "subtext": "they let him hear the tape any time"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

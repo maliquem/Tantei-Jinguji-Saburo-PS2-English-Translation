@@ -1,0 +1,76 @@
+{
+ "summary": "The study next to the main room. Entering, Jinguji notices a faint tobacco smell and takes a pack from a desk drawer; the same Gamou-case thought branches as S02_009 repeat after cigarettes. Menus (notebook, cell phone, leave, save) and targets (Room, Desk, File Shelf, Newspapers) show a messy but beloved room where he feels most at ease.",
+ "tone_profile": "Dry, comfortable and self-deprecating; the one room where he relaxes. Short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "settling in",
+   "pacing_hint": "two or three short lines; pack gag"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0083",
+   "mood": "routine, dry",
+   "pacing_hint": "echo branches (=) copy S02_009; do not retranslate differently"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0143",
+   "mood": "cozy, idle",
+   "pacing_hint": "each smoking box is one or two sentences; menus are one phrase"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0167",
+   "mood": "affectionate, wry",
+   "pacing_hint": "target descriptions: room, desk, files, newspapers"
+  }
+ ],
+ "invariants": [
+  "Boxes marked '=' repeat S02_009 lines word for word; they must read the same in every block. Cigarette-state lines (empty pack / lit cigarette / vending machine) are variants of one recurring gag: vary the wording but keep the beats.",
+  "The study is the room he likes best (0147-0149); faint smell of ink; the desk is old wooden furniture he is attached to (0151-0152).",
+  "Kuma frowns whenever he sees the desk and tells him to tidy it (0154).",
+  "Files: past case records, mostly handwritten by Jinguji (0157-0160), a treasure for the agency.",
+  "0165-0166: newspapers have other uses besides reading; the best is driving off newspaper subscription salesmen (dry joke, do not explain how)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The pack comes from a drawer here (a cabinet in S02_009); stash of Marlboros"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He values having a place to relax: unspoken contrast with the rest of the office"
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アナログな上に手抜き = analog and sloppy on top of it",
+   "subtext": "Self-mocking about his handwritten files"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新聞勧誘 = newspaper subscription canvassing",
+   "subtext": "Keep the joke implied"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

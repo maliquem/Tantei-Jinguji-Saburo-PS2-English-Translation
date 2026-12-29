@@ -1,0 +1,126 @@
+{
+ "summary": "Night outside Seihokudai General Hospital, Eddie job. Visiting hours are over, so this is only a stop: Jinguji buys or smokes a cigarette (or cannot, with no money), muses about the hospital, and picks a destination (go elsewhere, go in is refused). Includes flavor text for targets: surroundings, hospital, entrance, blood-donation bus, plus the shared smoking boxes.",
+ "tone_profile": "Dry, lonely, rain-soaked noir narration; short thoughts; no dialogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "tired, practical",
+   "pacing_hint": "night, visiting hours over; pack empty and, in one branch, no money"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0012",
+   "mood": "dry",
+   "pacing_hint": "buying a pack of Marlboro at a vending machine"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0089",
+   "mood": "idle, reflective",
+   "pacing_hint": "lighting up, shared reflections; a few boxes about the big hospital and the white tower"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0141",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts, item descriptions, refusals, save prompt"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0167",
+   "mood": "melancholy, rainy night",
+   "pacing_hint": "targets: surroundings, hospital, entrance, blood bus; short 2-3 box musings"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). It is night and raining (0145). Visiting is not possible at this hour (0001, 0137).",
+  "Hospital = Seihokudai General Hospital; the hospital handles night outpatients and emergencies (0151, 0156-0157).",
+  "The red package (0012) is his usual Marlboro.",
+  "In the broke branch (0003) he cannot afford a pack at all."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Had not even the money to buy cigarettes': he is broke, a gag about his finances."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの赤いパッケージ = the usual red pack",
+   "subtext": "Marlboro red; the brand is not named in this box."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "マンモス大学 = a mammoth (huge enrollment) university",
+   "subtext": "Seihokudai is one of Japan's biggest universities; the hospital belongs to it."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Habit joke: lighting up outside a hospital is either stocking up before a smoke-free stretch or the first smoke after one."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "白い巨塔 = 'The White Tower' (the Yamazaki Toyoko novel and TV drama about a university hospital)",
+   "subtext": "Literal tall white building and a nod to the title; do not explain the reference."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu choices: 'Go Elsewhere' / 'Go Inside'. Choosing to go in is refused (0137)."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No visits at this hour; he tries elsewhere."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rain: poor visibility and slick roads; the hospital stays awake for accidents."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks he might donate blood himself one day."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

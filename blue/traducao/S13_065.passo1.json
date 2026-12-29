@@ -1,0 +1,78 @@
+{
+ "summary": "In front of Saiga's apartment building (second-floor unit 201, 10-year-old building, rent estimated at 80-90 thousand yen). Opening: he arrives; sighs about where this lead goes. Menu: Go Inside (to Saiga's room), In Front of Alta, Yasukuni Street. Targets: Surroundings, Entrance, Room 201 (laundry hanging), Water Tank. After a visit he notes Saiga acted strange and that his account of the 17th was probably a lie.",
+ "tone_profile": "Tired, wry stakeout narration; small domestic details; mild self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "weary",
+   "pacing_hint": "arrival, short"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0070",
+   "mood": "suspicious",
+   "pacing_hint": "smoke and observe"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0149",
+   "mood": "gloomy, humid",
+   "pacing_hint": "menu then targets"
+  }
+ ],
+ "invariants": [
+  "0061-0062 only appear after he has already spoken with Saiga: Saiga's explanation of the 17th is judged an improvised lie.",
+  "The building is called an apartment building (アパート) in 0064 and a mansion-type building elsewhere; use 'apartment building' / 'apartment' in both and keep Saiga in unit 201.",
+  "Age of the building here is 10 years; do not harmonize it with the 20 years stated elsewhere (kept as written).",
+  "Still overcast; he hopes the rain holds off 'until tonight'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "'does this road lead anywhere?'",
+   "subtext": "Doubt that the lead is going somewhere. Not 'it can't be helped': 0002 is 'no use complaining'."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Saiga",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The 17th' is the date Saiga gave him; Jinguji is certain it was a made-up lie."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Estimates monthly rent at about 80,000 to 90,000 yen and thinks that is fairly high."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if he had a dryer he'd barely use it; a small joke about his own habits."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tokyo tap water has a bad reputation, so the moss on the tank is a worse sign; he wishes they'd take more care."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

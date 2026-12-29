@@ -1,0 +1,41 @@
+{
+ "summary": "Next to the Alta building. Shared smoking/recap/menu boxes and descriptions: the Alta screen, the Alto Music sign, the crowd.",
+ "tone_profile": "Dry, urban; Jinguji comments lightly on Shinjuku landmarks.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral",
+   "pacing_hint": "arrival and cigarette machine"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0149",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps, menus"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0159",
+   "mood": "dry, light",
+   "pacing_hint": "targets: monitor and building"
+  }
+ ],
+ "invariants": [
+  "The Alta screen is called Shinjuku's landmark and probably Japan's most famous monitor.",
+  "The music shop sign is Alto Music, on the same building (Alta/Alto gag from elsewhere; keep both spellings distinct).",
+  "A crowd gathers under the screen around weekday noon."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A modest crowd collects below at weekday noon."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

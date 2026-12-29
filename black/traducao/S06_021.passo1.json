@@ -1,0 +1,121 @@
+{
+ "summary": "Jinguji goes into the shop floor and meets Nitta, the boss, a stern man in his 50s or 60s. Jinguji gives his name and says he is there on behalf of Takehiko's mother to ask about Takehiko. The boss will not talk: he is working, tells him to go, and claims he hardly knew Takehiko. Jinguji gets nothing and leaves. Most other boxes are stock menus and item texts, with the boss shutting down each attempt (phone, photo).",
+ "tone_profile": "Tense, curt. Nitta is gruff, rude, defensive and cuts every sentence short. Jinguji stays polite and a little stiff. Narration dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "guarded, stiffening",
+   "pacing_hint": "short exchanges; Nitta's answers get colder"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0034",
+   "mood": "wary",
+   "pacing_hint": "smoking and item boxes, each blocked by the boss's presence"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0042",
+   "mood": "neutral",
+   "pacing_hint": "exit and save menus"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0062",
+   "mood": "observant, uneasy",
+   "pacing_hint": "targets: surroundings, car, tool shelf, the boss's glare"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0074",
+   "mood": "hostile",
+   "pacing_hint": "back-and-forth, Nitta's lines get shorter and louder"
+  }
+ ],
+ "invariants": [
+  "The man who first speaks (0001, 0003) is Nitta himself; the label turns from 'man' to 'boss' once he confirms it at 0005. Same person.",
+  "Jinguji gives his name, 'Jinguji' (0006), and says he came as the mother's representative (0008). He does NOT show his business card or reveal he is a detective (0028).",
+  "Nitta says he hardly knows anything about Kitagawa (0070). This conflicts with the employee's account in S06_020 (the boss favored Takehiko). Keep both as written; he is evasive or lying, and the text does not say why.",
+  "Nitta calls Takehiko by surname only, 'Kitagawa', no title. Jinguji says 'Mr. Kitagawa' (北川さん) and 'Takehiko'.",
+  "Takehiko worked here for one year (0047).",
+  "No smoking in the shop because of oil and gasoline (0013); Jinguji does not light up.",
+  "The boss will not take the phone (0023), the photo (0034) or the talk (0064-0073).",
+  "Locked glossary words: Look / Don't Look, Go Out, Cancel, Yes / No. Stock line: Not right now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "the man (Nitta)",
+   "addressee": "Jinguji",
+   "register_level": "gruff, casual",
+   "register_shift": null,
+   "idiom_or_pun": "間に合ってる (we have enough already; a brush-off to salesmen)",
+   "subtext": "'I'm Nitta... are you a salesman? We're all set here.' First assumption: Jinguji is selling something."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nitta",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Please excuse me, but you're the boss here, aren't you?' It pins down who Nitta is."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Nitta",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "代理 (on someone's behalf)",
+   "subtext": "He repeats the word with suspicion: what business could a stranger have on the mother's behalf?"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Nitta",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If you want to make a call, get out of here right now.' He is not asking."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Nitta",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Showing me photos is a nuisance; put it away.' Slightly more bitter than the other refusals; do not explain why."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": "まいったな",
+   "subtext": "Plain frustration, 'this is a mess', not a stock gag."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Nitta",
+   "addressee": "Jinguji",
+   "register_level": "gruff, vulgar",
+   "register_shift": null,
+   "idiom_or_pun": "ろくすっぽ知らねえ (hardly know anything)",
+   "subtext": "'I hardly know anything about Kitagawa; go tell his mother that.' It is a lie or at least an evasion; do not resolve it."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Nitta",
+   "addressee": "Jinguji",
+   "register_level": "shouting, rough",
+   "register_shift": "loses his temper",
+   "idiom_or_pun": "しつけえ (persistent, annoying)",
+   "subtext": "Final cutoff; keep it short and loud."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

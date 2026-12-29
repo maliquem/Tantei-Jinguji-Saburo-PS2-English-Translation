@@ -1,0 +1,80 @@
+{
+ "summary": "Back in the office at night. The cat greets him (or scolds him for noise); he says 'I'm home' and thinks of tomorrow's contact. Cigarette routine, recap, then choices to go out, and descriptions of the room, table, window blinds, phone and the cat: loneliness, comfort of the cat.",
+ "tone_profile": "Dry, lonely, tender with the cat; rain and neon behind the blinds.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "homecoming, warm comic",
+   "pacing_hint": "short; cat sounds"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0024",
+   "mood": "dry comic",
+   "pacing_hint": "cigarette routine"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0069",
+   "mood": "reflective recap",
+   "pacing_hint": "same thought pairs as S09_000"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0136",
+   "mood": "domestic",
+   "pacing_hint": "ready lines and menus"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0170",
+   "mood": "lonely, wistful",
+   "pacing_hint": "slow descriptive pairs"
+  }
+ ],
+ "invariants": [
+  "Jinguji hopes for a contact tomorrow (from Kuma, through Karasuhama).",
+  "The cat is his only company; he feels attached and is moved by it.",
+  "Table, window and phone are targets with repeated phrasing; the phone light is off."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "casual, to the cat",
+   "register_shift": null,
+   "idiom_or_pun": "「食事にするか」",
+   "subtext": "he is feeding the cat (and himself); keep it to a single meal for both, not a decision to eat out."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he waits for a call/message from Kuma; stay vague on who."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the cat is asleep and ignores him: 'cold fish'."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the cat comforts him, and that makes him a little sad about himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

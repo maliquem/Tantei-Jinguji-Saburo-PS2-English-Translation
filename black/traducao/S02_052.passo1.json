@@ -1,0 +1,30 @@
+{
+ "summary": "Menu texts and smoking one-liners while Jinguji keeps watch over Hazuki on the street; most boxes are already translated.",
+ "tone_profile": "Dry noir narration; very short boxes; nothing here changes the plot.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0041",
+   "mood": "quiet, wry",
+   "pacing_hint": "smoking one-liners, then target texts"
+  }
+ ],
+ "invariants": [
+  "Jinguji is the narrator in the past tense.",
+  "'Smoking' lines stay short and different from each other.",
+  "The counter box '１回目' means the first cigarette of the scene; keep as a counter.",
+  "0036-0041: 葉月 as a target is 'Hazuki' (君 is how Jinguji thinks of her); 烏浜 = Karasuhama."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "(self)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Target description; 君 is his own mental tag for Hazuki, no real address."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

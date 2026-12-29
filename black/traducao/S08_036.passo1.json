@@ -1,0 +1,25 @@
+{
+ "summary": "Second-floor hallway of the hospital. Almost all lines are repeats of S08_035 (smoking filler, menu text). The only new content: a short line leading to the Nurses' Station.",
+ "tone_profile": "Dry, brief narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "quiet, impatient",
+   "pacing_hint": "one-liners"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0054",
+   "mood": "neutral",
+   "pacing_hint": "menu text and short descriptions"
+  }
+ ],
+ "invariants": [
+  "Smoking is not allowed in the hospital; the lounge is the only place to smoke.",
+  "The elevator is at the end of the hallway; patient rooms and examination rooms line it.",
+  "Boxes marked = repeat earlier boxes and must stay identical."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

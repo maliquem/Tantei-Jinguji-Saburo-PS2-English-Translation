@@ -1,0 +1,402 @@
+{
+ "summary": "The lottery booth at the Shinjuku South Exit. The clerk (Kisae, an early-2000s gal) is doing her nails; she recognizes J as 'the million-yen mister'. Branches: first sight, showing J's items to her (she hits on nobody, treats everything as a pickup), small talk and questions (work, lottery, SO-WHAT, jazz, things noticed), and the lottery target (scratch tickets, 200 yen each, top prize 1,000,000).",
+ "tone_profile": "Comedy. Kisae: breathless gyaru slang, elongated vowels, loan words, self-centered, never mean. J: patient, dry, baffled by her slang; asides in his head carry the humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "idle, then comic",
+   "pacing_hint": "peek at the booth; she shouts his nickname; his plea"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0081",
+   "mood": "wry",
+   "pacing_hint": "no cigarettes here; musings about luck; shared smoking filler"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0137",
+   "mood": "comic",
+   "pacing_hint": "each item: she misreads it as a pickup or as a chance to cadge it; J deflects"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0152",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0178",
+   "mood": "dry",
+   "pacing_hint": "booth and clerk targets; the déjà vu gag"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0289",
+   "mood": "comic, frustrating",
+   "pacing_hint": "talk-to attempts; she accuses him of hitting on her; exits"
+  },
+  {
+   "start_line_id": "0290",
+   "end_line_id": "0370",
+   "mood": "comic, chatty",
+   "pacing_hint": "she rattles on; J answers with deadpan asides"
+  },
+  {
+   "start_line_id": "0371",
+   "end_line_id": "0382",
+   "mood": "tempted",
+   "pacing_hint": "lottery tickets description and the 'buy one?' prompt"
+  }
+ ],
+ "invariants": [
+  "The clerk (店員) is Kisae Oota: her name appears once, in her own mouth, in the third person (0126 'キサエ的には' = 'as for Kisae'). Early-2000s gal slang; she is 'about 20' by her own word (0318, 0348); the profile says 18: keep her speech. Never crude.",
+  "She calls J オジサン = 'mister', and 'the million-yen mister' (００万円のオジサン). He asks her to stop (0009, 0291). Treat 'mister' as playful, not insulting.",
+  "She believes every friendly move is a pickup (ナンパ) and keeps saying she has a boyfriend (カレ/カレシ), an unemployed one (プーちゃん) who checks her phone and is jealous. J never hits on her.",
+  "Scratch tickets: 200 yen each, top prize 1,000,000 yen; you win by revealing three matching numbers (0322-0323, 0374).",
+  "Things J asks about: 仕事の事 (work), 宝くじの事 (lottery), ＳＯ―ＷＨＡＴの事, ジャズの事, 気が付いた事 (anything she noticed). She knows nothing: SO-WHAT = she hears 'What?' and says she doesn't speak English; jazz = 'that stuff Black people play, sooo cool-serious'; she likes 'new music' (J-pop genre, 0361); she notices only that rain lowers sales and that the booth is small and hot.",
+  "Her jokes depend on slang J cannot parse: アウトオブ眼中 (0230), ばり (0269), キモ良かった (0294: 'did it feel good?' short for 気持ち). His puzzled echo ('…out of what?', '…ばり?', '…キモ?') must work in English: she uses a weird slang term, he repeats it blankly.",
+  "0323-0324: she says even a grown-up could do it; J's aside corrects 'you mean a child'. It is a comic slip; keep it.",
+  "0334-0337: she says the booth is 'アリ but ナシ' (kinda yes, kinda no); J: 'that made no sense'; then 'in short, it's a no'. Pass 2 must find English slang that is equally half-meaning.",
+  "The booth is closed in the evening (see S06_013). Map choice 新宿駅南口 = Shinjuku South Exit (0147).",
+  "Item boxes shown to her: business card; canned coffee (she thinks it is a pickup gift; J: wrong person, wrong item); a handbag (variants; she wants it, says it is 'so cute'; 'no brand' = embarrassing to carry; 'this spring's new one?'; her boyfriend 'has no money'); expensive watch (is it fake? 'Kisae-wise totally OK' to date); ring ('is that a wedding ring? divorced? is it for me?' 'sell it and take me for yakiniku'; J: it's found property, selling is wrong)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どこかで見たような",
+   "subtext": "He feels he has seen her somewhere; likely a nod to the earlier game, not a clue. Keep vague."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the clerk (Kisae)",
+   "addressee": "Jinguji",
+   "register_level": "casual, loud",
+   "register_shift": null,
+   "idiom_or_pun": "１００万円のオジサーン",
+   "subtext": "Elongated shout, 'Mi-ster!' style; 'Oh my gosh, million-yen mister, you came back?!'"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "あそ",
+   "subtext": "'Oh. Okay.' (あっそ), a flat, uninterested reply."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "当たるも八卦、当たらぬも八卦",
+   "subtext": "Proverb: fortune-telling may hit or miss. Lottery tickets give more hope than fortune-telling."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神のみぞ知る",
+   "subtext": "'God only knows' how long the luck lasts."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ボケちゃった",
+   "subtext": "'Did you go senile?': teasing him for forgetting he already gave her a card; J: 'maybe'."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ノーブランド / マジ勘弁",
+   "subtext": "'No-brand?? seriously, no way.' 'マジ勘弁' = give me a break."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "シブイ",
+   "subtext": "Here 'shibui' = dull / out of the loop, not 'cool'. 'You'd better put up your information antenna or you won't get any dates.'"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "アンテナバリバリ",
+   "subtext": "'My antenna is at full power'; she knows all the big brands."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "the clerk (quoting her boyfriend)",
+   "addressee": null,
+   "register_level": "rough, mimicking",
+   "register_shift": null,
+   "idiom_or_pun": "『金がねえ！』",
+   "subtext": "She mimics the boyfriend's gruff voice; the quote opens in 0113 and her reply continues in 0114."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "パチもの",
+   "subtext": "A knock-off / fake."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "キサエ的には",
+   "subtext": "Refers to herself by name: 'Kisae-wise, totally OK'. Keep the third-person self-reference."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "バツイチ",
+   "subtext": "'Divorced once'. J replies he has never been married."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "焼肉",
+   "subtext": "Yakiniku (grilled meat dinner) as the thing to spend money on; keep 'yakiniku' or 'barbecue'."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "新手のナンパ / ヤッバー",
+   "subtext": "'A new-style pickup?' 'Yikes.' 0185: J has strong déjà vu (she said it before)."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're the guy from the other day' = she recognizes him only now."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "こわ〜、ひく〜",
+   "subtext": "'Creepy, I'm so grossed out' (ひく = recoil)."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "アウトオブ眼中",
+   "subtext": "Half English, half Japanese: 'out of my field of vision / not even on my radar'. J repeats it, baffled."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ベリ忙しい",
+   "subtext": "ベリ = very, as written; she has no work in sight (she's doing her nails), so 'very busy' is irony. J: 'oh, busy, is she'."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "モロあたし狙い",
+   "subtext": "'You're totally after me.'"
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ばりこわ〜",
+   "subtext": "'Super scary'; ばり is an intensifier J doesn't recognize (0270 '…ばり?')."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "キモ良かった",
+   "subtext": "Short for 気持ち良かった ('did it feel good?') but sounds like 'kimo' (gross). J: '…キモ?'"
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ラッキーメン",
+   "subtext": "'Lucky man', a loan phrase."
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ゴルチェのバッグ",
+   "subtext": "A Gaultier bag; fashion brand name."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ハッピー配達人",
+   "subtext": "'The happiness courier': if he wins again she'd be the one who delivers the luck."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ゲロゲロ",
+   "subtext": "'Totally gross/awful' (about the job); J: '…what kind of feeling is that?'"
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "じゃっかん、わりかし、ベリイージー、マニー",
+   "subtext": "A string of filler and loan words: 'kinda, pretty, very easy, money'. Speech spans 0315-0317."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "プーちゃん",
+   "subtext": "'Puu-chan' = her jobless boyfriend (プー = unemployed). J's aside: 'I'm in trouble too.'"
+  },
+  {
+   "line_id": "0323",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "大人でもできる",
+   "subtext": "'Even a grown-up can do it'; J (0324) corrects: it should be 'even a child'."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "当たっちゃって",
+   "subtext": "She says she 'hit' the mark (當たる = to win/hit), a lottery-clerk's wordplay: 'did I nail it? you're speechless?'"
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "アリ / ナシ",
+   "subtext": "'Acceptable' vs 'not acceptable'; J: no idea; 0337: 'in short it's a no.'"
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ケンメー",
+   "subtext": "懸命 'working with all I've got', mispronounced; she only watches her tickets."
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ＳＯ―ＷＨＡＴ / ホワァ〜ット / エイゴわかんな〜い",
+   "subtext": "She hears 'WHAT' and mocks English: 'SO-WHAT? Whaaat? I don't get English.' Keep SO-WHAT in Latin letters as the band name."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "聞いた事も、食べた事もない",
+   "subtext": "'Never heard of it, never eaten it' - she treats it like a food."
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "the clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "シッブーい",
+   "subtext": "Drawn-out 渋い (shibui): 'mature, cool-boring'; lukewarm opinion of jazz."
+  },
+  {
+   "line_id": "0373",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Knowing himself, he wouldn't even check a draw-type ticket; the scratch type pays out on the spot."
+  },
+  {
+   "line_id": "0382",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Let's try my luck and buy one': the prompt that opens the ticket purchase."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

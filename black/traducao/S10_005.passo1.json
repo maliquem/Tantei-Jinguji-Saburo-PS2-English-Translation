@@ -1,0 +1,165 @@
+{
+ "summary": "Daytime visit to Bar Kasumi, outside opening hours. Kasumi greets him and Manami teases about the keep bottle; mostly ready boxes after that (drinks, music, camera, card). Jinguji takes photos of the two sisters with the digital camera.",
+ "tone_profile": "Warm banter, quick and sing-song from Manami, polite and gentle from Kasumi, Jinguji dry and a little sheepish.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "playful",
+   "pacing_hint": "quick back-and-forth"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0033",
+   "mood": "neutral",
+   "pacing_hint": "smoking and drink menu"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0049",
+   "mood": "light",
+   "pacing_hint": "camera and card"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0607",
+   "mood": "relaxed bar talk, mostly ready",
+   "pacing_hint": "as the ready boxes"
+  }
+ ],
+ "invariants": [
+  "Jinguji comes outside business hours and apologizes (0001); Manami is the 'noisy one' (0002-0003).",
+  "Kasumi says 'Mr. Jinguji'; Manami says 'Jinguji'; Jinguji says 'Kasumi' and 'Manami'; Manami calls Kasumi 'sis'.",
+  "Photos of Kasumi and Manami get taken here; Youko later finds them in the printout (S10_010).",
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "box ends without a closing quote; it continues in 0002"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "騒がしいの = the noisy one",
+   "subtext": "teasing, he is hunting Manami"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, huffy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mock offense"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "フッ = a short amused breath, a quiet 'Heh'",
+   "subtext": "soothing, amused"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, threatening in jest",
+   "register_shift": null,
+   "idiom_or_pun": "キープボトル = his bottle kept at the bar",
+   "subtext": "empty threat, play-acting"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "１ビン = a whole bottle",
+   "subtext": "deadpan"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, indignant",
+   "register_shift": null,
+   "idiom_or_pun": "意地汚い = greedy and low about food or drink",
+   "subtext": "she insists she would not"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, airy",
+   "register_shift": null,
+   "idiom_or_pun": "水で薄める = water it down",
+   "subtext": "she lets slip that she has dealt with it before; comic"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "口を慎む = watch my mouth",
+   "subtext": "deadpan, a little scared of her"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "assumes he will take their picture"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "だって = 'he says so', not 'but'",
+   "subtext": "pulling Kasumi into the shot"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thanks him, then asks if it came out"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is looking for an excuse to shoot again"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "obliging, a little shy"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

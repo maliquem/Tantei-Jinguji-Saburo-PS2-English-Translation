@@ -1,0 +1,189 @@
+{
+ "summary": "Lifeboat office with Sai. Jinguji's visits: Sai greets him differently depending on how many times he has come. Card and brochure gags; Jinguji offers (and refuses to share) a bottle of whisky, Sai angles for a sip; Jinguji questions him until Sai admits Aiko has acted oddly and the five skipped sessions for two days without notice, against Aiko's habit of dragging them in; Sai adds a sentimental aside about Aiko and Genda. In the ask menu Sai refuses to talk about Aiko or the five ('しかしも、かかしもないって'), and the end scene has Mika scolding him about the snacks and Sai escaping.",
+ "tone_profile": "Sai: rough, jokey, booming ('Wahaha'), friendly; softens to quiet when sentimental. Jinguji: polite with Sai, dry. Narration: dry, past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "friendly, shifting",
+   "pacing_hint": "greeting variants by number of visits; narration describes Sai's manner"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0185",
+   "mood": "comic",
+   "pacing_hint": "card, brochure and whisky bargaining; fast back-and-forth, Sai drools"
+  },
+  {
+   "start_line_id": "0194",
+   "end_line_id": "0237",
+   "mood": "serious then wistful",
+   "pacing_hint": "info on Aiko and the five; sentimental aside about Aiko and Genda, then 'keep it from her'"
+  },
+  {
+   "start_line_id": "0238",
+   "end_line_id": "0285",
+   "mood": "neutral",
+   "pacing_hint": "exits and target descriptions (office clutter, window, desk, bookshelf, Sai)"
+  },
+  {
+   "start_line_id": "0286",
+   "end_line_id": "0323",
+   "mood": "evasive, comic",
+   "pacing_hint": "small talk then Sai refuses topics; the 'but/scarecrow' retort lands in 0311"
+  },
+  {
+   "start_line_id": "0324",
+   "end_line_id": "0343",
+   "mood": "farce",
+   "pacing_hint": "Mika scolds Sai; Jinguji gets caught; Sai stages an escape with a fake 'mystery creature'"
+  }
+ ],
+ "invariants": [
+  "Aiko told Sai not to tell Jinguji anything about her, and to say nothing about the five without permission; Sai got scolded for telling Chau's past earlier.",
+  "Sai admits (when pressed, and gives the information in return for a drink/whisky bribe) the five missed two days at once without notice, which has never happened; Aiko would normally drag them in by force; this time she did nothing.",
+  "Sai: Aiko and Genda were like real father and daughter; Genda helped her when she was new, and partly because of him the five trust her; 'don't imagine anything odd' (0229). Do not add that they were related.",
+  "Sai will not say what reason; he does not know the cause (0200). Aiko did not answer his questions.",
+  "Sai asked Jinguji to keep it secret; Jinguji agrees ('Yes…').",
+  "Snack gag: Jinguji told Mika (or Sai assumes he did) about Sai eating the guest sweets, so Sai says 'you spilled yesterday's thing' in 0333; Sai denies everything to Mika.",
+  "He calls the whisky a gift item: 'high-class', 'king of whisky', Jinguji lacks the courage to open it; Sai keeps asking for a taste, Jinguji refuses (Mika forbade him to give Sai drink)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0166",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "jovial polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai drinks in secret because Mika would be angry; comic confession."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "jovial polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'American!' - the bottle is American whisky (bourbon/Tennessee); he is delighted, the label is the joke, not a clue."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "エチルやメチル = ethyl and methyl alcohol (industrial/rubbing and wood alcohol); technical wordplay, not a pun.",
+   "subtext": "'Anything with alcohol, short of the industrial kind' - comic hyperbole (graça); Jinguji's silent '…' in 0175 is his reaction. In English use 'wood alcohol / rubbing alcohol' or 'methyl' as a natural list, not a chemistry lecture."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "折り紙付き = guaranteed (idiom: 'comes with a certificate'); literally 'with origami paper'.",
+   "subtext": "Pure idiom here, no clue. But origami is a series leitmotif (blue Pegasus origami of the Pale Horse): avoid the literal word 'origami' so the line does not read as a hint; use 'guaranteed' or 'can't be beat'."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ウィスキーの王様 = 'the king of whiskies' (a prestige brand, unnamed); Jinguji repeats 'king?' (0182) and is not fooled."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has the courage problem of 'too good to open'; Sai offers to open it (0184), he declines."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Something must have happened' - Sai sees no other explanation for Aiko; he does not know what. 藍子君 (Aiko-kun) is his friendly-boss form: 'Aiko'."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "妙な事は想像するなよ = 'don't get funny ideas' (no romance); keep ambiguity about family: 'like a real father and daughter', not 'were'."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "白い目で見られている = looked at coldly (social stigma); 'big-hearted' (easygoing) 'if you want to be kind'."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "Setup of the pun in 0311: 'しかし' (shikashi) = 'but, however'.",
+   "subtext": "Jinguji's pushback; the English must be the bare word 'But…' so Sai's rhyming reply can hook onto it."
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, booming",
+   "register_shift": null,
+   "idiom_or_pun": "PUN / rhyme play. Mechanism: sound. しかし 'but, however' echoed by かかし 'scarecrow' (kakashi), in the stock 'X も Y もない' ('no X, no Y') brush-off, like a nonsense rhyme chant. Role: GRAÇA with a function: a flat, cheerful refusal that ends the topic (Aiko's request that he say nothing). Not a clue.",
+   "subtext": "Sai rhymes with Jinguji's 'But…' to block him; the meaning is 'no buts about it, I'm not telling you anything about Aiko'. English: keep the rhyme/echo on 'but' (e.g. 'No buts, no coconuts' or 'No ifs, ands, or buts' with a silly twist); keep his booming, jokey tone and the final firm refusal. Do not explain the scarecrow."
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "箝口令 = gag order; he was forbidden from speaking about the five after talking about Chau's past. Laughs it off."
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No, no, no, I'm weak to beauties and to Aiko': mock-flirt."
+  },
+  {
+   "line_id": "0335",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "墓穴を掘った = dug his own grave (idiom): he gave himself away.",
+   "subtext": "Sai accuses him of having told; Mika hears and cottons on."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Sai",
+   "addressee": "Mika",
+   "register_level": "casual panic",
+   "register_shift": null,
+   "idiom_or_pun": "Stock distraction gag: 'look, a mystery creature at the window!'",
+   "subtext": "Silly slapstick; Mika falls for it for one beat (0340 'Eh?') and Sai bolts. Keep it deliberately lame."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

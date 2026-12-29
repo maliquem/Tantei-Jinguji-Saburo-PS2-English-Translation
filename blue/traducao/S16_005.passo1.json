@@ -1,0 +1,53 @@
+{
+ "summary": "Shinjuku Station South Exit, June 23. He finds himself there while thinking of The Pale Horse's aim. Shared thought sets, menus, look boxes about the station, Koshu Kaido and the crowds.",
+ "tone_profile": "Restless, observant city noir; humid, overcast.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "distracted",
+   "pacing_hint": "two arrival variants"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0156",
+   "mood": "observant",
+   "pacing_hint": "independent boxes"
+  }
+ ],
+ "invariants": [
+  "Thought sets 0015-0055 are copies of S16_000/0015-0055.",
+  "Shinjuku began as a post town on the Koshu Kaido (0130); 中央高速 = Chuo Expressway (0136); サザンテラス = Southern Terrace (0154).",
+  "Map label 0116 'South Exit Vision' (ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Japanese is in the present ('立っている'); write past. He wanted the MO results but somehow ended up at the South Exit gates."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "passersby",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Faces look gloomy partly because of the dull rainy-season weather."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "the congestion",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He half hopes the current widening work will fix the crush at the crosswalk."
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,54 @@
+{
+ "summary": "Jinguji outside Seihokudai General Hospital (where Eddie lies in a coma) before going in, evening, dry weather. Opening lines: he came though it won't help Eddie; the rain has held off, he asks it to hold a few more hours. Targets: Surroundings (wide road for ambulances, hospital sits between towers), Hospital, Entrance, Blood Bus. Light reflections on illness and mortality.",
+ "tone_profile": "Quiet, reflective, slightly worried; plain observations that turn into small personal thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "uneasy, drawn there",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0153",
+   "mood": "reflective",
+   "pacing_hint": "three observations per target"
+  }
+ ],
+ "invariants": [
+  "The hospital is Seihokudai General Hospital, Eddie's hospital, in Ichigaya.",
+  "It has not rained yet; Jinguji wants the rain to hold off a few more hours.",
+  "Blood Bus = donation bus; Jinguji is thinking of donating himself, 'next time' (prepared).",
+  "Consistent 'I' narration; thoughts about his own health are present-tense in the prepared boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows being here does not help Eddie; he came without a reason. It is a hint of guilt/helplessness, not a plan."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "the sky",
+   "register_level": "casual, a plea",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rainy season: 'hold out just a few more hours'. A small silent prayer."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He might at least be of use to someone who is not a client, for once."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

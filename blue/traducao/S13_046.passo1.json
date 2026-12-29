@@ -1,0 +1,55 @@
+{
+ "summary": "Night, under the footbridge in Shinjuku Central Park, the place where he met Ren. Arrival; no-cigarette and smoking states; thoughts; items; menu (back to the south side); targets: surroundings (the night recalls that night), walkway (no Ren), streetlight (too bright, like a cornered culprit), sky (clouds that will cry again).",
+ "tone_profile": "Oppressive, introspective, a little self-deprecating.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "brooding",
+   "pacing_hint": "arrival; no cigarettes in the park"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0097",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0117",
+   "mood": "neutral",
+   "pacing_hint": "items, menu, save prompt"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0142",
+   "mood": "oppressed, wary",
+   "pacing_hint": "targets: surroundings, walkway, streetlight, sky"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. 0000 'あの日' = the night he met Ren here; Ren is not here tonight (0125).",
+  "Rain looks about to return (0141-0142)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「それは違った意味でだが」 = 'though in a different sense'",
+   "subtext": "he wants to see Ren but does not want to be in this place; ambiguous, keep it open"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「追い詰められた犯人」 = a cornered culprit",
+   "subtext": "the light makes him feel hunted; 0134-0135 ready: he tends to see the worst"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

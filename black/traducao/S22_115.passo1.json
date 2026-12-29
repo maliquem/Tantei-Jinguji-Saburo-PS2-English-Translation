@@ -1,0 +1,51 @@
+{
+ "summary": "Plaque of the Munch painting reading 'The Scream, Munch' marked '4', then Jinguji's wordplay deduction: the artists' names split into syllables read as digits.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "puzzled",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0015",
+   "mood": "excited, deductive",
+   "pacing_hint": "step by step"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0022",
+   "mood": "plain",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Plaque numbers: Klee 1, Millet 2, Goya 3, Munch 4 (0001, 0011).",
+  "Reading wordplay: ク・レー = 9・0, ミ・レー = 3・0, ゴ・ヤ = 5・8, ムン・ク = 6・9 (0009), each syllable read as a digit (goroawase).",
+  "Calendar 4213 orders the paintings Munch, Millet, Klee, Goya (0015), giving the PIN 69 30 90 58 (S22_121).",
+  "Plaque holds a paper with title and artist (0017); marked by marker in some boxes, red pencil in others: keep as written."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "deductive",
+   "register_shift": "none",
+   "idiom_or_pun": "Syllables read as digits: ク=9 (ku), レー=0 (rei), ミ=3 (mi), ゴ=5 (go), ヤ=8 (ya), ムン=6 (mu), ク=9 (ku)",
+   "subtext": "cannot be translated literally; passada 2 must preserve the logic or rebuild it"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "deductive",
+   "register_shift": "none",
+   "idiom_or_pun": "The dots split each name into two syllables: ク・レー, ミ・レー, ゴ・ヤ, ムン・ク",
+   "subtext": "hint that each part is a number"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

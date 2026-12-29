@@ -1,0 +1,170 @@
+{
+ "summary": "Outside the White Road studio building at night or when leaving: arrival with excitement, no cigarettes and no vending machine nearby, smoking and memory variants, the same item and menu boxes, 'Go Inside' / station / vision choices, and descriptions of the surroundings, building, signboard and car.",
+ "tone_profile": "Quiet, rainy, anticipatory. Jinguji is a little excited about playing the band the new find; dry notes about not being a studio type.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "eager",
+   "pacing_hint": "three arrival/departure openers"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0080",
+   "mood": "routine",
+   "pacing_hint": "no-cigarette variants and copied planning lines"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0086",
+   "mood": "nostalgic",
+   "pacing_hint": "short musings"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0148",
+   "mood": "neutral",
+   "pacing_hint": "items, menus, moves"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0173",
+   "mood": "calm",
+   "pacing_hint": "targets: surroundings, building, sign, car"
+  }
+ ],
+ "invariants": [
+  "The cigarette pack is empty and no vending machine is nearby (0003-0013): he cannot smoke here.",
+  "White Road building is new, in a quiet residential area near the South Exit.",
+  "Place names in the move menu match the map labels."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「高まる思いを抑えきる事が出来なくなり」: could not hold back his rising excitement and ran up the stairs 「一気に」 in one go."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「雨を恨みながら」 = resenting the rain",
+   "subtext": "He comes back out into the rain."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「あきらめるしかあるまい」 = literary 'there's nothing for it but to give up'",
+   "subtext": "Nowhere nearby sells cigarettes."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「躇躊」 = typo for 躊躇 (hesitate)",
+   "subtext": "A man in a suit hesitates to walk into a sound studio."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "nostalgic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「大学時代」: a friend dragged him to band practice in his college days, years ago."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "「かげがえのない」 = typo for かけがえのない (irreplaceable)",
+   "subtext": "For those aiming at music every minute in the studio may be precious."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「もう、入る必要はないだろう」: no need to go in again (branch after he has already been)."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「あのリズムが蘇り」: the rhythm of the band's playing comes back to him here; strangely he gets worked up."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「気が乗らない」: he does not feel like going to busy places like Kabukicho afterwards."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「道理で」 = no wonder",
+   "subtext": "The building is recent, so he did not know of it."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「テンション」 = excitement (loanword)",
+   "subtext": "He gets excited without noticing at the thought of going in."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「彼らのジャズが残っている」: their jazz still rings in his ears; he half hears it."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "「こんな俺が言うのもなんだが」 = coming from the likes of me",
+   "subtext": "The sign is stylish; he is not a stylish man."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「これが彼らの車と決まったわけではない」: the car is not known to be the band's."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

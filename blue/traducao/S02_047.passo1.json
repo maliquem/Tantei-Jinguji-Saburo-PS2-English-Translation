@@ -1,0 +1,110 @@
+{
+ "summary": "Kabukicho street (Ichibangai), outside Garandou by day or at night, free-roam block. Jinguji (narrator, past tense) buys or smokes a cigarette, reflects on neon and crowds, chooses the next destination (Pink Angels, King, Toutensou, In Front of Koma Theatre, Garandou), and looks at the crowd, shops, signs and the antique shop. Many lines are copies of S02_046.",
+ "tone_profile": "Dry, observational, slightly lonely noir narration. Short sentences, concrete details, neon and smoke imagery without melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "weary",
+   "pacing_hint": "short arrival lines and cigarette purchase"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0088",
+   "mood": "reflective, wry",
+   "pacing_hint": "copies of S02_046 job reflections"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0162",
+   "mood": "atmospheric",
+   "pacing_hint": "neon and smoke images; menus; ready boxes"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0188",
+   "mood": "dry observation",
+   "pacing_hint": "look-at-target flavor text"
+  }
+ ],
+ "invariants": [
+  "Map labels follow the lote decisions: King, Toutensou, Koma Theatre, Pink Angels, Garandou (spoken names stay full). 'Elsewhere' choice = 他の場所へ.",
+  "Jinguji's pack: empty -> buys the usual Marlboro (red pack) at a vending machine; or has no money (0004).",
+  "0002: this variant is reached after leaving Garandou; Ichibangai is still as crowded as ever."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It is night in Kabukicho: this is the city's true face; the liveliest hour starts now.'"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The one I smoked earlier must have been the last.'"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの赤いパッケージ = his usual red pack",
+   "subtext": "Marlboro red; brand is explicit in 0011."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "アイデンティティー",
+   "subtext": "'Night is the identity of this town and nobody can deny it.'"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "the lights and noise",
+   "addressee": null,
+   "register_level": "figurative",
+   "register_shift": null,
+   "idiom_or_pun": "二重奏 = duet",
+   "subtext": "Light and sound deny that it is night at all; a contradiction used on purpose."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry joke",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "So bright it can't be called night."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thugs, yakuza, salarymen, blonde women, student groups: no unity, which is exactly Kabukicho."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Garandou once stood in Nakano; he wonders what became of that one."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

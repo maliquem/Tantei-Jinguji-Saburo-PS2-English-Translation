@@ -1,0 +1,39 @@
+{
+ "summary": "Study: next building, window.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0007",
+   "mood": "wry",
+   "pacing_hint": "neighboring building; napping clerk"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0011",
+   "mood": "warm",
+   "pacing_hint": "freshly cleaned window; thanks to Youko"
+  }
+ ],
+ "invariants": [
+  "The neighbor is another tenant building; Youko may have cleaned the window."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits he is no better, wandering around the room."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

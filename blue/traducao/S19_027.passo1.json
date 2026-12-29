@@ -1,0 +1,55 @@
+{
+ "summary": "Yasukuni Street in the rain, during the search: cars flowing between buildings, Shinjuku as an island in a river of cars; smoking with the shared monologue (= S19_023); run toward the station and the Alta Building; targets on shops that come and go, a movie theater (mostly ready).",
+ "tone_profile": "Grey, observational, hurried.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "observational",
+   "pacing_hint": "opening image"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0124",
+   "mood": "urgent",
+   "pacing_hint": "smoking, monologue, menus"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0148",
+   "mood": "wry, nostalgic",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Shinjuku",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "車の川で囲まれた、小島 = a little island ringed by a river of cars",
+   "subtext": "Past tense: it looked that way to him."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ran along Yasukuni Street toward the station, toward the Alta Building."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "new shops",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "人の記憶に残らないほどの速さ = faster than anyone can remember them",
+   "subtext": "Continues 0139."
+  }
+ ],
+ "model_used": "claude-opus"
+}

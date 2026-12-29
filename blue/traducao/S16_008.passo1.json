@@ -1,0 +1,53 @@
+{
+ "summary": "Outside White Road, SO-WHAT's rehearsal studio near the South Exit. He came here almost without meaning to; on a return visit he feels a little lighter after seeing the old men. Shared thought sets, look boxes (building, sign, a parked car).",
+ "tone_profile": "Calm, slightly warm; a quiet corner of Shinjuku tied to the jazzmen.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "absent-minded / relieved",
+   "pacing_hint": "two arrival variants"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0142",
+   "mood": "calm",
+   "pacing_hint": "independent boxes"
+  }
+ ],
+ "invariants": [
+  "Thought sets 0016-0056 are copies of S16_000/0015-0055.",
+  "The studio is on the 2nd floor; ground floor is parking (0132-0134).",
+  "0112: he runs up the stairs to the studio."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Had I come here without thinking?': his feet brought him here."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (after meeting SO-WHAT)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "肩の荷が下りた = a weight off my shoulders",
+   "subtext": "彼ら = the SO-WHAT men; only a little relief, much still to do (0003)."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "the parked car's owner (unknown)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders if it belongs to studio staff; no answer."
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,864 @@
+{
+ "summary": "Chau in front of King on Sakura Street, at night. Jinguji offers a business card (refused), a pamphlet and liquor (mocked), then pays the guide fee so Chau talks on his break. Chau tells him Takashina is done for the day, then Jinguji questions him: the night before last (Chau worked elsewhere, no proof), Aiko (Chau flares up and threatens), the murder (Chau slips by naming the charge and 'that man' already arrested), Kuki (hatred; Kuki extorted him), Genda (a fellow victim, supposedly unknown to Chau) and Aiko's caseload. Ends with Jinguji mocked and fired up.",
+ "tone_profile": "Tense, cat-and-mouse. Chau: broken Japanese when playing dumb or teasing; near-fluent and cold when angry or serious; mocking 'Detective' tone. Jinguji: dry, patient, self-mocking in narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "tense, quiet",
+   "pacing_hint": "arrival and pack"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0105",
+   "mood": "reflective",
+   "pacing_hint": "plan thoughts"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0145",
+   "mood": "idle",
+   "pacing_hint": "smoking boxes"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0179",
+   "mood": "hostile",
+   "pacing_hint": "business card, pamphlet and bottles: Chau rebuffs"
+  },
+  {
+   "start_line_id": "0180",
+   "end_line_id": "0206",
+   "mood": "neutral",
+   "pacing_hint": "item notes and menus"
+  },
+  {
+   "start_line_id": "0207",
+   "end_line_id": "0232",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, game cafe, signs, passersby, Chau"
+  },
+  {
+   "start_line_id": "0233",
+   "end_line_id": "0268",
+   "mood": "mocking, then resolute",
+   "pacing_hint": "paying the guide fee; Takashina; Chau's laugh"
+  },
+  {
+   "start_line_id": "0269",
+   "end_line_id": "0298",
+   "mood": "probing",
+   "pacing_hint": "night before last, Aiko, the murder"
+  },
+  {
+   "start_line_id": "0299",
+   "end_line_id": "0342",
+   "mood": "bitter",
+   "pacing_hint": "Kuki, Genda, Aiko's caseload"
+  }
+ ],
+ "invariants": [
+  "Chau's Japanese: broken (no particles, noun + 'no good', 'OK') when teasing or dodging; fluent and cutting when angry; never write an accent.",
+  "Chau bluntly admits being the attacker ('I the one who hit you') and later threatens: next time it will be 'worse than a bat'; the five were arrested in the act after the attack.",
+  "Chau volunteers 'murder charge' and 'that man already arrested' before Jinguji named either; Jinguji says he never mentioned the content of the charge.",
+  "Kuki extorted Chau, who got involved with mafia people to raise the money; his face was burned as a result (burn scars under his hair); Kuki still dangles his past before the ordinary people Chau associates with, so Chau pays for silence.",
+  "Chau says Genda was Kuki's victim too and that he did not know Genda was a Lifeboat client; he says Aiko is not involved. Do not hint whether he lies.",
+  "Guide fee: 2000 yen. Chau worked somewhere else the night before last (client privacy, no proof). Takashina is 'done for today'; he never lies, keeps promises, and would hospitalize anyone if serious.",
+  "Aiko is the only subject that rattles Chau; he calls her 'Aiko' (no honorific)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "襲撃 = the attack on him by the Lifeboat clients; 容態変化 = Eddie's condition changed; 逮捕 = Kuki arrested",
+   "subtext": "Three recent events, listed as a recap. Eddie's change is unspecified (worse)."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "殺したとされる = is said/alleged to have killed",
+   "subtext": "Kuki's guilt is not established; keep it 'alleged'. Genda was tied to the Lifeboat."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "因縁 = a fated or hidden connection (more than coincidence)",
+   "subtext": "He half-suspects the Genda/Lifeboat link is not chance."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "聞き込み = canvassing, questioning people",
+   "subtext": "Plain statement: the only way forward is to go ask around."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "エディの曲探し = the search for Eddie's song (the SO-WHAT men's request)",
+   "subtext": "He ranks the Kuki case above the song for now."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "落としやすい相手 = the one easiest to crack (to get to give in or talk)",
+   "subtext": "Interrogation tactic: pick the weakest person and press hard."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "セオリー = the textbook method",
+   "subtext": "Dry remark that this is standard questioning practice."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "襲われ = was attacked (by the Lifeboat five); 玄関 = the entrance of the police station",
+   "subtext": "Time reference: when he went to the police after the attack, the five and Kuki met at the entrance."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "尋常じゃなかった = was not normal, was off",
+   "subtext": "Whose face: the people at that meeting (the five and Kuki); keep it as 'their expressions'. He infers something is going on."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "情報提供者 = the informant, the person he is questioning right now",
+   "subtext": "手はあるまい = literary 'there's nothing else to do'. He will squeeze whoever is in front of him."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "藍子の態度 = Aiko's attitude/behavior",
+   "subtext": "She seemed deeply troubled, brooding and strung tight."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "所長の崔 = Sai, the director",
+   "subtext": "Sai is the best source but hard to get talking."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "一筋縄では行きそうにない = not going to be straightforward; 突破口 = a way in",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "口を緩める = loosen his lips, start talking",
+   "subtext": "Needs a trigger (きっかけ) to get Sai to open up."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ヒントめいた事 = something like a hint",
+   "subtext": "Mika said something about handling Sai (the hint is not repeated in this box)."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド = Chau the tout/guide; 殴られ屋 = Takashina's paid-punching-bag job",
+   "subtext": "The Kabukicho people he can ask."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "歌舞伎町の番人 = Kabukicho's watchman (nickname for the Yodobashi police)",
+   "subtext": null
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ドタバタ = in an uproar, hectic",
+   "subtext": "Yodobashi station is chaotic over Kuki's arrest; he would rather phone than go in person (0053)."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "つるんでいる = hanging together; 一人でいる時を狙って = catching them when alone",
+   "subtext": "Plan: question the five one at a time."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "住所 = home addresses",
+   "subtext": "He now has the five clients' addresses."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "そして・・・・ = trailing off (the unnamed fourth person)",
+   "subtext": "The Lifeboat people he lists end with an unspoken name: Youko (see the next boxes)."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "馴染みの人物 = a familiar person",
+   "subtext": "Youko, the person he doesn't name aloud; she is also tied to the Lifeboat."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko",
+   "subtext": "Mika told him where Youko can be found; he can't recall where."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日の夜 = the night before last",
+   "subtext": "Takashina skipped the punching-bag job and Chau skipped guiding that night (info from Maeda)."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "コマの前 = in front of the Koma (Theatre)",
+   "subtext": "Places where Takashina does the punching-bag job: in front of Koma, Hanazono Shrine, Central Park."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "記憶は大丈夫だろうか = whether his memory holds up",
+   "subtext": "Chou's memory is poor; Jinguji worries about relying on him."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド料 = guide fee (a commission the shop pays the tout)",
+   "subtext": "Chau steers passers-by to the shop for pay, so he should be near it."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "沸き立つ感じ = a stirring, surge of feeling",
+   "subtext": "Chau's attitude has fired him up after a long time."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ぐっすりと = soundly",
+   "subtext": "Plans to sleep properly (no drinking) to be ready for tomorrow."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "火を付けてくれた = lit a fire in me",
+   "subtext": "Chau's provocative laugh motivates him."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "所長の崔 = Sai, the director",
+   "subtext": "Sai is the best source but hard to get talking."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "口を緩める = loosen his lips, start talking",
+   "subtext": "Needs a trigger (きっかけ) to get Sai to open up."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "側面から = from the side, indirectly",
+   "subtext": "Approach Sai via people who know him."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "彼女 = she (a woman at the Lifeboat who knows Sai well)",
+   "subtext": "The box does not name her (Mika or Youko); keep 'she'."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ほどほどに = in moderation",
+   "subtext": "Plan: go easy on cigarettes and listen carefully to what is said about Sai."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "日本語学校 = Chau's Japanese-language school",
+   "subtext": "He can catch Chau in front of the school after class."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "優しくなった = became kinder",
+   "subtext": "Chau said he had recently become kind to the homeless."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ホームレス = homeless acquaintances besides Maeda",
+   "subtext": "He means Chou."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken Japanese",
+   "register_shift": null,
+   "idiom_or_pun": "名刺なんてくれる = why give me a business card",
+   "subtext": "Hostile and flat."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "あなた殴った犯人 = the culprit who hit you",
+   "subtext": "Flatly admits the attack: short plain English, no particles."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, irritated",
+   "register_shift": "Switches from broken to fluent when annoyed",
+   "idiom_or_pun": "しつこいね = you're persistent",
+   "subtext": "Keep short plain English but looser, fuller sentences when he drops the act (0151, 0154-0160)."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "polite-fluent, sarcastic",
+   "register_shift": "Fluent here",
+   "idiom_or_pun": "馬鹿にしてるんですか = are you making fun of me?",
+   "subtext": "The Lifeboat pamphlet shown as an item."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "活動から外れてる = off the Lifeboat's mission",
+   "subtext": "お前達 = Chau and the other four; he accuses them of acting against their own mission."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "blunt, provoking",
+   "register_shift": null,
+   "idiom_or_pun": "建前だけか = is it just a front?",
+   "subtext": "Whether rehabilitating ex-offenders is only the public face."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, cold",
+   "register_shift": null,
+   "idiom_or_pun": "訴える = bring charges, sue",
+   "subtext": "He dares Jinguji to press charges."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "飲みながら尋問 = questioning over drinks",
+   "subtext": "Jinguji brought liquor as a peace offering; Chau mocks it. Two bottles: 0170 good liquor, 0175 more expensive."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "貰い物 = a gift (received from someone)",
+   "subtext": "No giver named."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "懐柔 = win over, soften up",
+   "subtext": "He reads the bottle as a bribe."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "悲しい目 = sad eyes",
+   "subtext": "He can't tell what the look means."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "火傷の跡 = burn scars",
+   "subtext": "Hidden by Chau's hair; links to 0313 (his face was burned)."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken Japanese",
+   "register_shift": null,
+   "idiom_or_pun": "仕事の邪魔、ダメよ = bothering work, no good",
+   "subtext": "Typical broken pattern; 探偵さん = 'Detective'."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド料 = guide fee",
+   "subtext": "He offers to pay for Chau's time."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド、しなくて = no guiding?",
+   "subtext": "As a tout he assumes the customer wants a tour; Jinguji says he only wants answers (0238)."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken, mocking",
+   "register_shift": "Near-fluent when he decides to talk",
+   "idiom_or_pun": "挑発には乗らない = you don't rise to provocation",
+   "subtext": "Refers to his earlier provocation; ＯＫ = he calls a break and agrees to talk."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": "ミス犯した = made a mistake",
+   "subtext": "The mistake is the attack on Jinguji; 欲はかかない = won't get greedy. Don't specify what he regrets."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "殴り屋 = 'puncher' (means the punching-bag job)",
+   "subtext": "Tells him Takashina is finished for the day, so Jinguji can't find him tonight."
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken-fluent, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "パンチ当てる = land a punch",
+   "subtext": "Jinguji, he says, couldn't land one on Takashina anyway."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent",
+   "register_shift": null,
+   "idiom_or_pun": "約束も絶対守る = always keeps his promises",
+   "subtext": "Takashina is honest; if he makes a deal he keeps it."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, warning",
+   "register_shift": null,
+   "idiom_or_pun": "本気のパンチ受けたら = take his serious punch",
+   "subtext": "Warning: it would mean the hospital at once."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れ様でした = thanks for your hard work (sarcastic send-off)",
+   "subtext": "Smirking goodbye."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken, cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド代 = guide charge (2000 yen)",
+   "subtext": "He bills the fee after all; paid in 0259."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "サービスしといてあげる = I'll let you have it free this time",
+   "subtext": "Branch where Jinguji doesn't pay."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "嘲笑されていた = was being laughed at",
+   "subtext": "Sets up the resolve in 0266-0268."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "wry hyperbole",
+   "register_shift": null,
+   "idiom_or_pun": "何万年ぶり = 'for the first time in tens of thousands of years'",
+   "subtext": "Comic exaggeration: he resolves to sleep without drinking."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worked the night before last, 'but not here'; keeps the place secret."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": "お客様のプライバシー = customers' privacy",
+   "subtext": "A deflection; he can't or won't prove it (0276)."
+  },
+  {
+   "line_id": "0279",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "probing",
+   "register_shift": null,
+   "idiom_or_pun": "事件以後 = since the incident",
+   "subtext": "Aiko has been acting strangely since Genda's death; he asks if she is involved."
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, shocked",
+   "register_shift": null,
+   "idiom_or_pun": "何ですって = what did you say?!",
+   "subtext": "Aiko is the one subject that makes him lose his composure."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, hot",
+   "register_shift": null,
+   "idiom_or_pun": "根拠 = grounds, basis",
+   "subtext": "Defends Aiko."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "flat, conceding",
+   "register_shift": null,
+   "idiom_or_pun": "根拠なんて別にない = I have no grounds, really",
+   "subtext": "He backs off verbally; not a retraction of suspicion."
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, threatening",
+   "register_shift": null,
+   "idiom_or_pun": "バットどころじゃすまない = it won't stop at a bat",
+   "subtext": "The earlier attack used a bat; next time would be worse."
+  },
+  {
+   "line_id": "0288",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "dry, jabbing",
+   "register_shift": null,
+   "idiom_or_pun": "現行犯逮捕 = arrest in the act",
+   "subtext": "The attackers were caught on the spot; he says Chau hasn't learned."
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken-fluent",
+   "register_shift": null,
+   "idiom_or_pun": "そんな名前が出てくる = that name comes up",
+   "subtext": "Second-visit variant of the denial."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "不利を承知で = knowing it's against you",
+   "subtext": "A question: 'You know that works against you?' The trigger is in the hidden branch context."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, defensive",
+   "register_shift": null,
+   "idiom_or_pun": "殺人容疑 = murder suspicion",
+   "subtext": "あの男 = Kuki, already arrested: the slip Jinguji catches in 0294-0296."
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "容疑の中身 = the content of the charge",
+   "subtext": "He never said it was murder."
+  },
+  {
+   "line_id": "0297",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "fluent, smiling",
+   "register_shift": null,
+   "idiom_or_pun": "とぼける = play dumb",
+   "subtext": "Both are pretending; a waste of time."
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "flat, formal",
+   "register_shift": null,
+   "idiom_or_pun": "ハイ = yes (flat, clipped)",
+   "subtext": "Answers about Kuki in single words (0302, 0304, 0306)."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "polite, hot",
+   "register_shift": null,
+   "idiom_or_pun": "殺してやりたいくらい = enough to want to kill him",
+   "subtext": "Hyperbole of hatred, not a confession."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken-fluent",
+   "register_shift": null,
+   "idiom_or_pun": "ユスられた = got extorted (passive)",
+   "subtext": "He got involved with mafia people to raise the money Kuki extorted."
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chau",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "顔を焼かれた = had his face burned",
+   "subtext": "Result of the mafia dealings; explains the scars."
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken-fluent",
+   "register_shift": null,
+   "idiom_or_pun": "カタギの付き合い = associating with straight (non-criminal) people",
+   "subtext": "Kuki dangles Chau's past in front of them; so Chau pays for silence (0316, 0317)."
+  },
+  {
+   "line_id": "0323",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": "私達だけじゃない = we're not the only ones",
+   "subtext": "Kuki extorted others too; 0324 says other names are on Kuki's account."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": "テレビでやってた = it was on TV",
+   "subtext": "He claims to know of Genda only from the news."
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken, emphatic",
+   "register_shift": null,
+   "idiom_or_pun": "仲間 = fellow (victim)",
+   "subtext": "Rhetorical: why kill a fellow victim? He'd kill Kuki instead; not a threat."
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "doubtful",
+   "register_shift": null,
+   "idiom_or_pun": "俺の考えには無理がある = my theory is a stretch",
+   "subtext": "His suspicion of the five looks shaky."
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": "同じカウンセリング受けなければ = unless you attend the same counseling",
+   "subtext": "Denies having met Genda; do not signal whether he lies."
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Chau",
+   "addressee": "Jinguji",
+   "register_level": "broken",
+   "register_shift": null,
+   "idiom_or_pun": "私達だけを担当してる = (she) handles not only us",
+   "subtext": "Aiko has other clients too; a deflection."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,337 @@
+{
+ "summary": "Feb 7, the agency. Jinguji and Youko are awkward with each other after yesterday's quarrel. He phones Fumie Kitagawa (asks for Takehiko's old workplace number, his section, Hiiragi's name and section, and a family register extract), then phones Urakawa Trading and corners Yukio Hiiragi, a nervous ex-colleague, into meeting him at the cafe BLACK at 12:30. Also smoking lines, item/menu texts, room/desk/window/Youko/phone descriptions, and Youko's short talks.",
+ "tone_profile": "Dry noir with a quiet ache between Jinguji and Youko (unsaid, polite); phone calls are brisk and formal, Jinguji deliberately polite and a little pushy with Hiiragi, Hiiragi increasingly flustered.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "strained, tender",
+   "pacing_hint": "Youko's unfinished sentences; short; silence boxes carry weight"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0060",
+   "mood": "wry, businesslike",
+   "pacing_hint": "smoking branches and decisions: phone first, then go"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0123",
+   "mood": "quiet, uneasy",
+   "pacing_hint": "menus and descriptions; Youko hesitates and swallows what she wants to say"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0163",
+   "mood": "polite, warm",
+   "pacing_hint": "phone with Fumie: step-by-step requests, formal and gentle"
+  },
+  {
+   "start_line_id": "0164",
+   "end_line_id": "0229",
+   "mood": "tense, sly",
+   "pacing_hint": "phone with Hiiragi: Jinguji keeps politely pressing; Hiiragi stammers, then gives in"
+  }
+ ],
+ "invariants": [
+  "Date is Feb 7 (card at 0000).",
+  "Takehiko's former employer is Urakawa Trading; his section on the old business card was 産業プロジェクト課 (Industrial Projects Section), which no longer exists; it existed until 2 years ago. Hiiragi now works in the Marketing Division (マーケティング事業部). Only one Hiiragi at the company.",
+  "Hiiragi Yukio: 行 as in 行動 (action), 雄 as in 雌雄 (male/female); same old section as Takehiko.",
+  "Jinguji asks Fumie to get Takehiko's family register extract (戸籍抄本); she has not checked the register since he vanished; it will show things like when he married.",
+  "Hiiragi agrees to meet at 12:30 at the cafe BLACK near Shinjuku South Exit; Jinguji never says what he wants to tell him; he threatens only to go to the former boss.",
+  "Hiiragi says Takehiko quit the company and that he does not want to hear anything; he looks guilty (Jinguji's read, not a stated fact).",
+  "Jinguji tells Youko the investigation is over (調査終了) in the branch after the case is wrapped up; Youko is shaken.",
+  "Mitsuki Kitagawa: Jinguji realizes it was her; do not explain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is hurt and distant after yesterday's quarrel; she cannot say it outright."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの事 = yesterday's quarrel, never named."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bed-head teasing, falsely cheerful."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつもの事ですけど = 'but that's nothing new'",
+   "subtext": "Gentle scolding that he always sleeps in the study."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "耳が痛い = 'that stings / fair point'",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'first off', not 'for now' or 'anyway'",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual-kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君 = Youko; he asks her to call Mrs. Kitagawa to close the job."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He breaks off her name and cannot speak; keep the cut-off."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "意地が悪い = 'a bit nasty / mean of me'",
+   "subtext": "He knows he is leaning on Hiiragi."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is asking indirectly what the call was about; she did not catch the full conversation."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Where he has been: she is really asking how he is."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それはわかっていますけど = 'I know that, but...'; trails off."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She almost says something and backs off."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "the phone",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大人しくしている = 'behaving itself'; humor about the phone",
+   "subtext": null
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No reason to pick up the receiver when it is not ringing."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Fumie",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is reading out the phone number; 03... elided."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Fumie",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "産業プロジェクト課 = section name; use one fixed English form everywhere ('Industrial Projects Section')",
+   "subtext": null
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "She explains how to write the given name in kanji: 行 of 行動, 雄 of 雌雄. In English the kanji can't be shown, so render the meaning of the name explanation naturally (e.g. 'Yuki as in action, o as in male').",
+   "subtext": null
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is hinting the register will show a marriage; keep it vague."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Operator",
+   "addressee": "Jinguji",
+   "register_level": "corporate polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Operator",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he is working from an old card; tells her the section existed until two years ago."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = 'Good grief'; ガチガチ = stiff, rigid",
+   "subtext": null
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "polite, wary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": "very polite",
+   "register_shift": "polite wording but persistent",
+   "idiom_or_pun": null,
+   "subtext": "Offers lunch to talk; Hiiragi is avoiding."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offer to drive him home is polite pressure; he will not be shaken off."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仲が良ろしかった = typo for 仲が良かった ('were on good terms'); polite form",
+   "subtext": "Pointed: Takehiko and Hiiragi were close, so why the cold reaction?"
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "curt, defensive",
+   "idiom_or_pun": null,
+   "subtext": "Cold on the surface; hides guilt (unstated)."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bluff: asks for Takehiko's former boss to put pressure on Hiiragi."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "掛かった! = 'Got him! / He took the bait!'",
+   "subtext": "The bluff worked."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Veiled threat: tell the boss, and the boss tells Hiiragi."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "部長 = department head ('the director' would clash with hospital directors; use 'department head')",
+   "subtext": null
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＢＬＡＣＫ（ブラック） = cafe BLACK, the reading is given for clarity; write BLACK once",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

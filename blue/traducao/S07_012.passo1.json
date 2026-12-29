@@ -1,0 +1,77 @@
+{
+ "summary": "South Exit Vision: the giant screen above Shinjuku Station's south exit, in the rain. Vending-machine lines for cigarettes, items, map choices (south exit, White Road), and look-around targets: surroundings, monitor, station, buildings.",
+ "tone_profile": "Quiet, observational; one brief unsettling thought about a familiar face in the crowd.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0083",
+   "mood": "screen and crowd",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0141",
+   "mood": "idle and items, menus",
+   "pacing_hint": "two-line patterns"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0170",
+   "mood": "surroundings and screen targets",
+   "pacing_hint": "descriptive"
+  }
+ ],
+ "invariants": [
+  "He thinks he glimpsed a familiar face under an umbrella (0147-0149) and brushes it off: do not say whose.",
+  "Next stop is White Road at the south exit.",
+  "The station has hundreds of thousands of daily users (数十万人), as the text says."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "巨大なモニター = the giant screen overlooking the crowd",
+   "subtext": null
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "知った顔 = a familiar face",
+   "subtext": "foreshadowing; leave unspecified"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "職業病 = occupational hazard",
+   "subtext": null
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "数十万人 = hundreds of thousands (tens of ten-thousands)",
+   "subtext": "do not write 'tens of thousands'"
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どれだけの確率 = what odds",
+   "subtext": "odds of meeting an acquaintance here, tied to the face above"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

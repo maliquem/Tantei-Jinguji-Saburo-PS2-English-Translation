@@ -1,0 +1,34 @@
+{
+ "summary": "Jinguji alone in the study (the shared office rooms): smoking beats, notebook and object descriptions already done; he reminds himself he cannot linger because of the meeting on Yasukuni Street.",
+ "tone_profile": "Dry, restless narration; short sentences; small domestic details.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "idle, mildly annoyed",
+   "pacing_hint": "slow, then a nudge to leave"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0053",
+   "mood": "wry",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Marlboros are kept in the desk drawer in the study; spares are in the cabinet in the main room (S09_012 says none are kept in the reception room).",
+  "Jinguji is on the way to meet 'that woman' (Touko) on Yasukuni Street; he cannot linger."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refusing to dawdle because of the appointment."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,150 @@
+{
+ "summary": "Night in the office after the first long talk. Hazuki, in Jinguji's shirt borrowed from Youko, opens up about her fear of facing her father. Jinguji gently tells her she is the only one who can stop him from making a mistake, and she decides to talk to him. They say good night. Smoking and menu texts are stock.",
+ "tone_profile": "Quiet, tender, understated. Jinguji speaks softly and shifts from 君 to お前 and 'Hazuki'. Hazuki is subdued, no teasing. Narration short, melancholy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "gently comic",
+   "pacing_hint": "one joke about the shirt, then she goes quiet"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0045",
+   "mood": "functional, subdued",
+   "pacing_hint": "same stock texts, Hazuki quieter than in the earlier scene"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0057",
+   "mood": "reflective",
+   "pacing_hint": "short narrations about the room at night"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0101",
+   "mood": "vulnerable, then resolved",
+   "pacing_hint": "slow, long pauses, lines get shorter once she decides"
+  }
+ ],
+ "invariants": [
+  "Hazuki is wearing Jinguji's shirt, lent by Youko, because she did not bring pajamas (0001).",
+  "Hazuki thinks she and her father are on good terms; she trusts him but no longer understands him (0062, 0077).",
+  "Hazuki has no mother (0066).",
+  "Jinguji tells her: if Dr. Ninomiya is making a mistake, she is the one person who can stop him. She decides to talk to her father and stop him (0080-0092).",
+  "Jinguji says he is sure her father cherishes her most; there is no doubt about it (0073).",
+  "The photo is from a trip to Europe with her father; he cleared his busy schedule to take her (0031-0032).",
+  "They end with 'Good night'; tomorrow is an early day (0098)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shirt is Jinguji's own; he recognizes it with mild surprise."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "セクシー",
+   "subtext": "Teasing a man; he waves it off with フッ."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Hazuki (silent)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent pause; also used as a stock prefilled line for Jinguji elsewhere, so keep it a bare ellipsis."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "quiet, serious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not even now.' The smoke is unbearable at this moment; he yields at once."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "hesitant, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As an outsider I shouldn't say this' signals he is about to comfort her."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": "Calls her 葉月 here by name, not 君.",
+   "idiom_or_pun": null,
+   "subtext": "Two names: 二宮先生 (Dr. Ninomiya) for the father, 葉月 for her."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": "Uses お前 (you) with warmth, no longer 君.",
+   "idiom_or_pun": null,
+   "subtext": "The shift from 君 to お前 shows closeness, not roughness."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "力ずくでも = even by force",
+   "subtext": "Encourages her to hold him back even forcibly; meant as emphasis, not violence."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She frames it as not letting her father do something wrong; 引き留める = hold him back."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "Drops to a quiet 神宮寺さん before thanking him.",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Tomorrow will be an early day' is plain, not a hint of a plan."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Night view of Shinjuku; the city noise does not reach the room."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

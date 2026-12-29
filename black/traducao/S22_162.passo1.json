@@ -1,0 +1,28 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. He finds the cupboard key the earlier intruder hid and takes it.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "sudden find, wry",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The key is the cupboard key the intruder hid; Jinguji picks it up.",
+  "Box 0005 differs slightly from 0001 in the Japanese (行って vs 行く) but means the same."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ありがたく使わせてもらう = I'll gladly make use of it",
+   "subtext": "dry humor: the gang's own key helps him"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

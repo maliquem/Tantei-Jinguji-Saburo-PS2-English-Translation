@@ -1,0 +1,58 @@
+{
+ "summary": "Table cans (empty beer cans; cans, bottles and ashtray lined up as a picture of how he has been living), table lamp (decor), Youko's desk (it fell into this state soon after she left and has stayed that way; he put things on it because it looked lonely, and knows that is just soothing himself), door, map, whiteboard.",
+ "tone_profile": "Dry, self-mocking first-person inventory of the messy office; wry and lonely, never sentimental out loud. Short plain statements about objects; habits and thoughts in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "melancholy",
+   "pacing_hint": "menu, with a more personal beat at the desk"
+  }
+ ],
+ "invariants": [
+  "Office = Jinguji's own detective office (agency, 6th floor, also his home). Youko is his former assistant, gone for months; he calls her Youko (洋子君). Where the text says only 'she' or 'the woman who used to be my assistant', keep her unnamed.",
+  "He drinks mostly beer these days (cans, bottles, snacks) and rarely cleans; rubbish piles up with nobody to take it out. Keep the self-mocking admission, no moralizing.",
+  "Same object = same English name in every box and every block (targets are shared across S32_021-039).",
+  "The desk was Youko's; she is not named in 0021-0025. She left some months ago, and the desk fell into this state shortly after.",
+  "He admits to himself that putting things on the desk is a way to soothe his own feelings."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "調査 = the case he is working on; 戻る = stop poking at the furniture and get back to it. Pause prompt copied in every block; same English everywhere."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Youko (unnamed, 彼女)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He doesn't say her name; the loss is felt in the object."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mockery: nothing to be proud of."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His own excuse; he knows the real reason is emotional."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,44 @@
+{
+ "summary": "The director's office at night, with Jinguji sneaking around in the hospital. Cabinet (medical books and files), golf trophies (the owner also displays photos of his own swing), a heavy clock. The End line has him take the black bag from the safe in Abe's room and go to the director's office.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "tense, brisk",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0029",
+   "mood": "dry, mocking",
+   "pacing_hint": "two or three boxes per object"
+  }
+ ],
+ "invariants": [
+  "The black bag taken from Abe's safe is the proof he carries out (0003).",
+  "Irrelevant objects: he says there is no time to look at unrelated spots in detail (0007).",
+  "Golf trophies include second place and photos of the owner's own swing; he reads it as pride (0012-0013)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "he leaves Abe's room for the director's office; the original places this line in the director's-office block, keep as written"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "the room's owner (unnamed)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "ご自慢 = proud boast",
+   "subtext": "do not name the owner; keep neutral"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

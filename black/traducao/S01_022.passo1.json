@@ -1,0 +1,89 @@
+{
+ "summary": "Inside Karako, a boutique-like general store. A woman is closing the register, probably the manager or owner. Menu and item texts, remarks on the display and the goods, then he decides to walk up to the register.",
+ "tone_profile": "Dry, mildly embarrassed noir: a man out of place in a women's shop; short sentences, understated humour.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "observational",
+   "pacing_hint": "one box"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0031",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0048",
+   "mood": "wry, self-conscious",
+   "pacing_hint": "two or three short boxes per target"
+  }
+ ],
+ "invariants": [
+  "There is one clerk, a woman closing out the register; he takes her for the manager or the owner (0000, 0045).",
+  "She is glaring at him as he takes out the phone (0010).",
+  "He cannot use the phone because of her stare (0010-0011).",
+  "The shop is clearly aimed at women (0035).",
+  "Youko would like these things (0043).",
+  "The official business card of the Jinguji Detective Agency (0014)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "レジ締め: closing out the cash register",
+   "subtext": "the clues are the register closing and her air of authority"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "我が: my own, a little proud",
+   "subtext": "the 'my very own' tone is ironic"
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "気恥ずかしい: self-conscious embarrassment, light"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "プレゼント用: for a gift",
+   "subtext": "he would need to say it is a present or he would look odd"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "洋子あたり: someone like Youko",
+   "subtext": "the assistant, mentioned fondly"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she has the manner of a manager; he does not yet know it is the owner"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

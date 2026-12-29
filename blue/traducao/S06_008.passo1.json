@@ -1,0 +1,109 @@
+{
+ "summary": "The reception room (応接室), the only presentable room left in the office. No spares here, so J must go fetch one; shared musings; room-specific smoking lines; item/map/save UI; targets: room, glass table, a painting that someone ('she') bought, a dying houseplant.",
+ "tone_profile": "Dry, wistful. The painting and the plant carry quiet loneliness about Youko, never named. Short sentences, trailing dots.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "flat",
+   "pacing_hint": "no stock here, go next door"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0078",
+   "mood": "idle",
+   "pacing_hint": "shared musings; two reception-room smoking lines at the end"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0109",
+   "mood": "wry",
+   "pacing_hint": "mostly pre-translated"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0129",
+   "mood": "neutral",
+   "pacing_hint": "item and menu text"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0154",
+   "mood": "wistful, dry",
+   "pacing_hint": "painting and plant boxes carry the feeling, restrained"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. 'Work room' (仕事場) = the main office room; 'study' = 書斎; spares are kept only in those two (0002, 0004, 0006).",
+  "Reception room is for clients: he feels reluctant to smoke here (0074-0077). 0125: 'I left the reception room'.",
+  "The painting (0144-0148): 'she' (彼女) bought it to calm clients. 彼女 is Youko; DO NOT name her. 'Traces of someone having been here don't vanish easily, unless you try to erase them' is a loaded line about her absence; keep it plain, no extra explanation.",
+  "The plant is dying from neglect (no water or fertilizer); 0153: it can't live without help, which makes him feel wistful; 0154: he'll water it later, if he doesn't forget.",
+  "Glass table shows cup rings and fingerprints; the ashtray is clean because he rarely stays long here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pack is empty and there are no spares in this room."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guest room: hesitates to stink it up, then lights up anyway: self-mocking."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "'she' = Youko (unnamed)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彼女",
+   "subtext": "Keep 'she' / 'her'; the reader knows who. Youko left four months ago."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人がいた痕跡なんていうのは そう簡単に消えないもんだな。それを消し去ろうとでもしない限り",
+   "subtext": "He has not tried to erase her traces; understated pain."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今となっては落ち着くどころか",
+   "subtext": "Trails off: the painting meant to calm clients now does the opposite for him."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい意味でもあれば、嫌な意味でも",
+   "subtext": "A keepsake in both the good sense and the bad."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The plant is a mirror of his own dependence; keep it literal, no moral."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

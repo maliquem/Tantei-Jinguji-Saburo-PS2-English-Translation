@@ -1,0 +1,48 @@
+{
+ "summary": "Bonus case, the clue: each of the 12 animal statues around the clock carries one kanji. Targets: bear 上, bird 宿, tiger 渋, cat 野, elephant 池, snake 東, horse 巣, crocodile 谷, monkey 京, rabbit 袋, dog 新, pig 鴨. Youko reads each aloud.",
+ "tone_profile": "Youko's flat, matter-of-fact readings of each statue; the puzzle data.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "Methodical",
+   "pacing_hint": "Identical pattern per statue"
+  }
+ ],
+ "invariants": [
+  "Statue-to-character map (exactly): bear 上, bird 宿, tiger 渋, cat 野, elephant 池, snake 東, horse 巣, crocodile 谷, monkey 京, rabbit 袋, dog 新, pig 鴨.",
+  "Place pairs hidden in the characters: 上野 (bear+cat), 新宿 (dog+bird), 渋谷 (tiger+crocodile), 池袋 (elephant+rabbit), 巣鴨 (horse+pig), 東京 (snake+monkey).",
+  "Each statue line is 'a <animal> statue; it says X': the same sentence frame each time.",
+  "The kanji are written Japanese place-name characters; per decision 2026-12-18 the riddle is recreated in English with the same logic and answer (Ueno): the statues' written symbols must be redesigned in pass 2 (Opus), consistently with S33_034/035/038."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The animals' = the statues; first hint that the twelve statues are the animals the letter meant."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊のオブジェ「上」",
+   "subtext": "Bear says 上 (up/upper). Half of 上野. Recreate with equal logic in English."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "猫のオブジェ「野」",
+   "subtext": "Cat says 野 (field). Second half of 上野 (Ueno)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

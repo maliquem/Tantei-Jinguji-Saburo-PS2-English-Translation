@@ -1,0 +1,174 @@
+{
+ "summary": "At the South Exit Youko meets Jinguji by chance after shopping and asks if he likes dogs. If he says yes, she gives him a dog-pattern tie as a birthday present with a card holding the password ＲＤＥＶ; if no, she backs off and leaves.",
+ "tone_profile": "Shy, warm, a little flustered Youko; Jinguji dry and embarrassed; then plain scenery lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "awkward, curious",
+   "pacing_hint": "Youko hesitant; Jinguji puzzled"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0041",
+   "mood": "tender, gently comic",
+   "pacing_hint": "present, then the card; short narration"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0049",
+   "mood": "deflated, polite",
+   "pacing_hint": "quick exit"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0157",
+   "mood": "neutral city narration",
+   "pacing_hint": "one image per box"
+  }
+ ],
+ "invariants": [
+  "The password on the card is ＲＤＥＶ written as RDEV: copy it letter by letter, never explain it; it is inside {c2}...{c0} marks, keep them once each.",
+  "The card also says 'Happy Birthday' (Ｈａｐｐｙ　Ｂｉｒｔｈｄａｙ).",
+  "The present is a tie with a dog pattern. Youko chose it because of a story he once told her about dogs; he now says he can call himself a dog-liker.",
+  "In the 'dislike' branch there is no present and Youko leaves without explaining; Jinguji is left wondering."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "surprised to see her"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, to assistant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'you said you'd go to the South Exit'"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "買い物 = shopping; he does not yet know it was for him"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, shy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks if he likes dogs; reason hidden until she gives the tie"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そうだな・・・ = well...",
+   "subtext": "hesitation before the choice"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "結構駄目だった = was quite bad with them",
+   "subtext": "he used to dislike dogs"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "バースデープレゼント = birthday present",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それに・・・ trails off into the reason in 0030"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "以前していただいたお話 = a story he told her earlier (not given here); she infers he really loves dogs"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, embarrassed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'that story, you still remember?'"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he would rather she forget it"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "card text in full-width letters; the password is highlighted"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "嫌いと言ってもいい = might even say I dislike them",
+   "subtext": "honest answer; she is let down"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, covering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "hides disappointment ('I only wanted to ask')"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he does not grasp why she asked"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

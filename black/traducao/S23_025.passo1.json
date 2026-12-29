@@ -1,0 +1,125 @@
+{
+ "summary": "Youko sorts twelve surveillance photos (A to L) by time using Jinguji's terse report. This block: her setup and the report (0000-0009), then the shared menu for photo A (husband sprinkling water) and photo B (old woman strolling). Menu options: view photo, see other photos, read the report, set order 1st-12th, clear order, check order, finish.",
+ "tone_profile": "Light office comedy: Youko, brisk and a little exasperated, talks to herself; the report is deadpan and childish; the menu lines are functional.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "wry, practical",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0104",
+   "mood": "functional, mildly playful",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0105",
+   "end_line_id": "0200",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0201",
+   "end_line_id": "0203",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Narrator of S23_023-030 is Youko: unlabeled quoted lines are her own voice; unquoted report lines are Jinguji's written report.",
+  "Report (Jinguji's): date August 5, scorching heat; investigation 4:00 AM to 8:00 PM; the client's husband had apparently been staying at his mistress's house since the day before.",
+  "Report log: 5:00 AM morning paper delivered; 10:15 AM he comes out to sprinkle water in front of the house (the cooler air feels nice); 10:20 AM back inside, not seen again; 2:00 PM sun is harsh; 5:00 PM a brief evening shower, quickly over, road dried fast; evening paper never delivered; 8:00 PM investigation ends; just a very hot day.",
+  "The twelve photos are labeled A to L (letters in plain ASCII); the player must arrange them in time order. The correct order is not revealed here.",
+  "Photo A: the client's husband sprinkling water on the road; he seems to splash a dog on purpose; the road is wet (because of the sprinkling); a newspaper is in the mailbox.",
+  "Photo B: an old woman strolling in front of the house (a neighbor?); newspaper in the mailbox; morning glory in bloom.",
+  "The check-the-order lines (0079-0102) must stay parallel across branches: A and B not set / A set, B not / A not, B set / both set, and the same for C-D, E-F, G-H, I-J, K-L.",
+  "{v} is a number filled in by the game (1 to 12): write 'number {v}' or a form that works for any numeral; never '{v}th'.",
+  "Menu texts (1st-12th, OK!, Not Yet!, Keep It, Clear It, Clear the Order, Check the Order, Finish, Cancel) are fixed and already filled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual, feminine",
+   "register_shift": null,
+   "idiom_or_pun": "要は = in short",
+   "subtext": "She has taken over the task and restates it to herself."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (as report writer)",
+   "addressee": null,
+   "register_level": "clipped log style, no first person",
+   "register_shift": null,
+   "idiom_or_pun": "〜模様 = apparently",
+   "subtext": "Who finds the water-sprinkling pleasantly cool (0004) is left open; keep the log subjectless and diary-flat."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "exasperated, informal",
+   "register_shift": null,
+   "idiom_or_pun": "子供の観察日記 = a child's observation diary (the school morning-glory growth journal)",
+   "subtext": "Sets up 'summer vacation diary' (0039). She resolves to write the reports herself from now on."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "しょうがない = nothing for it",
+   "subtext": "She will deduce the order from the report plus what the photos show."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "hesitant, trailing",
+   "register_shift": null,
+   "idiom_or_pun": "{v}番目 = number {v}",
+   "subtext": "A guess previously set for this photo's place in the order."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "意地悪な性格 = a spiteful nature",
+   "subtext": "She only guesses at the husband's character from the photo; keep it speculation."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "夏休みの日記 = a summer vacation diary",
+   "subtext": "Callback to 0008."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "stern, self-correcting",
+   "register_shift": null,
+   "idiom_or_pun": "そうよ。駄目よ、こんなんじゃ = Right. This won't do.",
+   "subtext": "Reaction to choosing Not Yet!; not addressed to anyone."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "Continuation of the sentence started in 0079-0082 (no opening 「)",
+   "subtext": "Each pair line (CD, EF, GH, IJ, KL) continues the same spoken summary."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

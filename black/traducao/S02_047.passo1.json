@@ -1,0 +1,58 @@
+{
+ "summary": "A back street in Kabukicho by day. He searches; the district sleeps while the neon is off; faded signs and shops open late.",
+ "tone_profile": "Dry, melancholy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, determined",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0048",
+   "mood": "neutral, quiet",
+   "pacing_hint": "menus and street description"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0056",
+   "mood": "melancholy, observant",
+   "pacing_hint": "signs and shops"
+  }
+ ],
+ "invariants": [
+  "The shops here are not yet open (0055).",
+  "Hazuki is surely not here (0048)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昼夜逆転 = reversed day and night",
+   "subtext": "The district sleeps in the day."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さすがに = 'obviously not': Hazuki wouldn't be in a place like this."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The loud signs now only deepen the loneliness; personification of signs shouting."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

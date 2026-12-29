@@ -1,0 +1,95 @@
+{
+ "summary": "Inside the TOKYO JAZZ FM floor (34th). Smoking is refused (ready lines), shared recap thoughts (= S08_015). Jinguji asks the receptionist for the director Tsutsumi, who is recording for a few more hours; she offers to take a message. Map choice (go out), save prompt, descriptions: floor, reception, back corridor and elevators.",
+ "tone_profile": "Dry, polite with the receptionist, light irony about overworked juniors and receptionists.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0092",
+   "mood": "idle",
+   "pacing_hint": "Arrival, no smoking, shared recap thoughts, map and save"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0111",
+   "mood": "neutral, brisk",
+   "pacing_hint": "Descriptions and the short reception exchange"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. In the reception talk Jinguji is polite (私-register); the receptionist is very polite (keigo).",
+  "Tsutsumi is a 'director' (ディレクター, program director). Jinguji says 堤さん; the receptionist, speaking to an outsider about a colleague, says just 堤.",
+  "Tsutsumi is recording a show and cannot be seen for 'a few more hours'; the receptionist offers to take a message. No message is left here.",
+  "Boxes 0015-0054 are the shared recap thoughts (= S08_015/0022-0061)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "subtext": "「また」: he is coming back to the 34th floor to see Tsutsumi again."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "subtext": "Only the FM station is on this floor; now and then a young man sprints past."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「新人はこき使われる」 = newbies get worked hard",
+   "subtext": "Wry remark, 'everywhere'."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「受付嬢」 = (female) receptionist",
+   "subtext": "Still at her desk at this hour; many visitors."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「仕事柄」 = because of my line of work",
+   "subtext": "A receptionist alone can brighten a place."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite (私-level)",
+   "subtext": "「ディレクターの堤さん」: Mr. Tsutsumi, the director. He asks for him by name."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": "very polite (keigo)",
+   "idiom_or_pun": "「あいにく」 = unfortunately",
+   "subtext": "She uses the bare 「堤」 for her colleague (inside/outside rule); 「あと数時間はお会いできないかと」 = 'I'm afraid you won't be able to see him for a few more hours'."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": "very polite (keigo)",
+   "subtext": "Repeats that he is in the middle of recording."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Receptionist",
+   "addressee": "Jinguji",
+   "register_level": "very polite (keigo)",
+   "idiom_or_pun": "「ご伝言をお預かりいたしましょうか」 = shall I take a message",
+   "subtext": "An offer; no answer from Jinguji here."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "subtext": "The corridor leads to the elevator hall; every visitor passes it. Four elevators."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "subtext": "Few people have the stamina to walk down 34 floors (階段を使って降りる)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

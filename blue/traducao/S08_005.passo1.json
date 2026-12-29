@@ -1,0 +1,42 @@
+{
+ "summary": "Evening, back at the office workroom after the Hayama trip (stuck in Shuto Expressway traffic): mostly prepared boxes. Unique lines: the Kabukicho view looking sleepy in the rain rather than the 'city that never sleeps', the sound of rain, and the thought that moving from the 2nd to the 6th floor may have reduced walk-in clients.",
+ "tone_profile": "Tired, dry, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "weary",
+   "pacing_hint": "return through traffic"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0128",
+   "mood": "grey, reflective",
+   "pacing_hint": "view, rain, the office's old floor"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The office used to be on the 2nd floor and is now on the 6th (moved a year ago)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「不夜城」 = 'the city that never sleeps' (nickname of Shinjuku/Kabukicho)",
+   "subtext": "Wry reversal: it looks like it sleeps all day."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Walk-in clients may have dropped off since the move from the 2nd floor; 'かも知れない' = maybe."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

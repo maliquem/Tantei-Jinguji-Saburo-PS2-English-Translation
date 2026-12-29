@@ -1,0 +1,31 @@
+{
+ "summary": "Entrance side of the office: a shirt hung by the door (handy for going out from the upstairs private room, though he rarely sleeps there; embarrassing if a client sees it), spiral staircase to the 2nd floor (what decided him to rent the place), the entrance door (peephole, sturdy so it can't be kicked in), bookshelf copies, wooden coat hanger (he likes its warmth).",
+ "tone_profile": "Dry, self-mocking first-person inventory of the messy office; wry and lonely, never sentimental out loud. Short plain statements about objects; habits and thoughts in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0087",
+   "mood": "wry",
+   "pacing_hint": "menu, many repeats of the bookshelf lead"
+  }
+ ],
+ "invariants": [
+  "Office = Jinguji's own detective office (agency, 6th floor, also his home). Youko is his former assistant, gone for months; he calls her Youko (洋子君). Where the text says only 'she' or 'the woman who used to be my assistant', keep her unnamed.",
+  "He drinks mostly beer these days (cans, bottles, snacks) and rarely cleans; rubbish piles up with nobody to take it out. Keep the self-mocking admission, no moralizing.",
+  "Same object = same English name in every box and every block (targets are shared across S32_021-039).",
+  "The upstairs room is his private room; he seldom sleeps there.",
+  "The spiral staircase decided him to rent the office; the peephole lets him turn away salesmen at the door."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "調査 = the case he is working on; 戻る = stop poking at the furniture and get back to it. Pause prompt copied in every block; same English everywhere."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

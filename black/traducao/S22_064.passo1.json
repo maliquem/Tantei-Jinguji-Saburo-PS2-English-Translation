@@ -1,0 +1,33 @@
+{
+ "summary": "Hazuki's vanity contents: Pouch (open, full of makeup) and Makeup Tools (brush-like and pen-like things he cannot name, stuffed in untidily).",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "dry",
+   "pacing_hint": "pouch: zip open, tools peeking out"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0017",
+   "mood": "dry, baffled",
+   "pacing_hint": "makeup tools: he has no idea what they are for"
+  }
+ ],
+ "invariants": [
+  "The pouch is unzipped and full of makeup items (0001); the tools are shoved in untidily (0009), unlike the tidy vanity top. Keep 'I don't know what they are for'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "乱雑にしまわれている = stuffed in any which way.",
+   "subtext": "Contrasts with the otherwise tidy vanity (S22_038 0047)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

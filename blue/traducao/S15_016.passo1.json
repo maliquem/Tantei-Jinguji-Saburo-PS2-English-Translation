@@ -1,0 +1,121 @@
+{
+ "summary": "North side of Shinjuku Central Park, where Jinguji usually meets Chou. If Chou is here, Jinguji gives him a card, shows his netsuke (see-no-evil monkey, crab, monkey trainer, dragon) and can give away several keychains; accepting a keychain makes Chou blurt out the password GOAI. Chou forgets Jinguji's name each time. Also park descriptions: haze, ground, Metropolitan Government Building, stairs, Chou himself.",
+ "tone_profile": "Gentle, melancholy comedy with Chou's slow, kindly, forgetful drawl (兄ちゃん = kid); Jinguji patient and warm; park descriptions damp and plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "weary",
+   "pacing_hint": "arrival; Chou present or missed"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0129",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps, item boxes"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0162",
+   "mood": "warm, comic",
+   "pacing_hint": "card and netsuke with Chou, slow back-and-forth"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0323",
+   "mood": "warm, comic",
+   "pacing_hint": "repeating keychain give / don't give blocks, each with the same ending"
+  },
+  {
+   "start_line_id": "0324",
+   "end_line_id": "0342",
+   "mood": "neutral",
+   "pacing_hint": "menus: notebook, phone, move, save"
+  },
+  {
+   "start_line_id": "0343",
+   "end_line_id": "0373",
+   "mood": "gloomy, fond",
+   "pacing_hint": "observation targets and Jinguji's thoughts on Chou"
+  },
+  {
+   "start_line_id": "0374",
+   "end_line_id": "0391",
+   "mood": "warm",
+   "pacing_hint": "short idle greeting with Chou"
+  }
+ ],
+ "invariants": [
+  "Chou (the homeless man, Takahiro Nagaoka) forgets Jinguji's name every time; he calls him 兄ちゃん ('kid') and Jinguji calls him Chou.",
+  "Chou collects keychains; if Jinguji gives him one, he reveals the password {c2}GOAI{c0}; copy the letters exactly, GOAI, with the colour marks.",
+  "Netsuke Jinguji owns: see-no-evil monkey (Nikko Toshogu), crab, monkey trainer, dragon; all are said to be well made.",
+  "Maeda said Chou can be found in Central Park or Kabukicho.",
+  "Chou is not found in some branches; the same area has the Metropolitan Government Building, wet asphalt and puddles after two days without rain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "見慣れた顔 = a familiar face",
+   "subtext": "The familiar face is Chou (unnamed in the box); branch where he is present."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "すれ違い = missed each other",
+   "subtext": "He returned to where he met Chou earlier and they missed each other."
+  },
+  {
+   "line_id": "0344",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence runs into 0345: even under rain clouds, the open sky makes this place brighter than its surroundings."
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda had pointed him here; Chou is not here."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Seeing the tower so clearly no longer feels like anything unusual."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two parallel clauses ('the building draws attention? or the governor who heads it?') leading into the ready 0361 ('either way, the whole country watches')."
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual, kindly",
+   "register_shift": null,
+   "idiom_or_pun": "兄ちゃん = kid",
+   "subtext": "Worried because Jinguji is staring off; 'you'll catch a cold'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

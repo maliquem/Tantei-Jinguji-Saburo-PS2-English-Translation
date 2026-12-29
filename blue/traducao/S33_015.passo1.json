@@ -1,0 +1,45 @@
+{
+ "summary": "Sushi puzzle step 2: photos 2 and 3 (35 s apart = 7 slots). Previous taken plate position moved; other empty slots are new. Three plates: 1 salmon, 2 egg, 3 cucumber roll, all blue. Sara, Uchida and Hiyoko each took one blue plate and Sachi took none, so Hiyoko took 2, Uchida 1, Sara 3.",
+ "tone_profile": "Lecture-like, methodical; Kumano speaks (plate says Jinguji in the header).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "methodical",
+   "pacing_hint": "logic puzzle"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0015",
+   "mood": "test",
+   "pacing_hint": "Dummy"
+  }
+ ],
+ "invariants": [
+  "Interval 35 s = 7 slots.",
+  "Slot 1 passes Uchida and Hiyoko; slot 2 passes Hiyoko and Sachi; slot 3 passes Sachi and Sara.",
+  "Sachi took no plate this time; Sara, Uchida and Hiyoko each took one blue plate.",
+  "Result: Uchida took 1 (salmon), Hiyoko 2 (egg), Sara 3 (cucumber roll)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Header says Jinguji narrates, but the speaker plate is Kumano; translate as Kumano's speech."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'前回' = the previous step, photos 1 to 2."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

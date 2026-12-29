@@ -1,0 +1,143 @@
+{
+ "summary": "Back at the office Jinguji reports to Youko that Takehiko spent his last year as a mechanic and the year before on the street in Central Park, nearly suicidal and saved by a homeless friend, Nobu. Youko is shaken and begs him not to tell Fumie the painful truth; he insists on reporting everything. The scene ends cold and unresolved between them.",
+ "tone_profile": "Subdued, tense, tender. Youko is polite, gentle, then pleads and withdraws. Jinguji is tired, firm and evasive about his own feelings.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "grave, sombre",
+   "pacing_hint": "report: slow, pauses for effect"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0073",
+   "mood": "still, strained",
+   "pacing_hint": "menu and room narration; short"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0127",
+   "mood": "heavy, sad",
+   "pacing_hint": "the argument; ellipses everywhere"
+  }
+ ],
+ "invariants": [
+  "Takehiko worked in an auto repair shop as a mechanic for the last year before his death, through a temp agency; during that year he lived apart from his wife.",
+  "Before that, from leaving Urakawa Trading until the repair shop, he lived on the street in Central Park for a year.",
+  "Nobu (a homeless friend) kept him from giving up; Takehiko had even tried or thought about dying.",
+  "Jinguji says he was forced to resign over a failed project he headed; Jinguji senses something odd and keeps looking. Joined the company out of university: over twenty years.",
+  "Jinguji intends to report all findings to Fumie; Youko argues it should be spared as she only wanted to know if he was happy.",
+  "Youko begins the report tomorrow; she leaves for the night after the quarrel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual with friend",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Acquaintances helped greatly (kept unnamed)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hearsay: they lived apart 'apparently'."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Seems to have tried to die': report, not certain."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if she had been like this before, he used to know what to do; now he is baffled. Hints at his feelings for Youko without saying them."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "辞職を強要 = forced to resign",
+   "subtext": "Contradicts Fumie's 'he resigned' in S06_003; keep both."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Something about the case bothers him; do not say what."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her view of what Fumie wants to know: whether he was happy for two years."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "素行調査 = background check on conduct",
+   "subtext": "He is dead; this is not a cheating-spouse style check."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "おなかを痛めて産んだ = bore with labour pain",
+   "subtext": null
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "差し出がましい = overstepping",
+   "subtext": "Her self-doubt is hurt."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks what he thinks of her; ambiguous: of her remark, or of her. Keep both readings."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She finds him sometimes hard to read; emotional undertone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

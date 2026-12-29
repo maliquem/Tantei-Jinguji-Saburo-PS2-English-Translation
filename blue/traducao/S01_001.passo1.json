@@ -1,0 +1,113 @@
+{
+ "summary": "June 5. Same office, same boredom; two more absurd voicemails (June 4, 8:14 p.m. wants a gun bought; June 5, 9:49 a.m. a mother asks him to question her son). A strange noise comes from the front door and keeps going; Jinguji hears it, checks room, table, window, phone, then opens the door. Most boxes repeat S01_000.",
+ "tone_profile": "Dry, tired noir; mounting curiosity at the end. Same voice as S01_000.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, bored",
+   "pacing_hint": "title card, two voicemails, sigh"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0093",
+   "mood": "idle",
+   "pacing_hint": "repeated smoking branches (see S01_000)"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0123",
+   "mood": "puzzled, uneasy",
+   "pacing_hint": "the unknown noise: he checks the room, the door"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0145",
+   "mood": "gloomy",
+   "pacing_hint": "room, table, window, phone examinations"
+  }
+ ],
+ "invariants": [
+  "Date card 6月5日 / 神宮寺探偵事務所.",
+  "Machine messages: June 4, 8:14 p.m. (a man wants a gun bought, 'I want to try shooting a human; you could be the target'); June 5, 9:49 a.m. (a mother asks him to find out whether her son has done anything to get arrested; she is afraid to ask).",
+  "0097-0099: it has been five days without real work; he is losing track of days; he rarely goes out.",
+  "Noise at the front door (玄関) comes from outside the room; the window and table are ruled out (0119, 0132, 0139-0140).",
+  "0102: 'ン…?' is Jinguji's only spoken line; he then opens the door carefully (0104). The choice 開けてみる / やめておく: refusing leads to 0124 ('I won't get mixed up in strange things').",
+  "Boxes shown as '= S01_000/…' are filled automatically; no need to restate them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "male caller",
+   "addressee": null,
+   "register_level": "casual, creepy",
+   "register_shift": null,
+   "idiom_or_pun": "人間を撃ってみたい; あんたが的になってくれてもいいけど",
+   "subtext": "Half-joking threat to the detective."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "female caller",
+   "addressee": null,
+   "register_level": "polite, anxious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants Jinguji to ask her son whether he has done something that could get him arrested."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "故買屋 = fence (buyer of stolen goods)",
+   "subtext": "We are neither a fence nor a life-advice window."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Well, you couldn't say we aren't one, exactly' — self-mockery about taking odd jobs."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まだ５日と言うべきか、もう５日と言うべきか = only five days, or already five days",
+   "subtext": "Counting the days with no job."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Unhealthy, as ever' (不健全でなによりだ)."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rain gives him endless excuses not to go out."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bad weather, so fewer people; 歓楽街 businesses 'close up shop' (商売あがったり)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,83 @@
+{
+ "summary": "Morning of June 14 in the office workroom (daytime card with the date and agency name, then weather). Mostly prepared boxes (cat asleep and ignoring him, mess, hangover details); the unique lines: the opening day card, 'at least better than yesterday', the cat ignoring his goodbye, a self-mocking description of the office ('smell of cigarettes and booze, a listless detective boss'), and the view over Kabukicho, which has been gloomy for days.",
+ "tone_profile": "Dry, weary, self-mocking; tender envy for the sleeping cat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "gloomy",
+   "pacing_hint": "day card, then weather"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0117",
+   "mood": "wry",
+   "pacing_hint": "the cat ignores him"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0130",
+   "mood": "self-mocking",
+   "pacing_hint": "office description"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0157",
+   "mood": "grey, affectionate",
+   "pacing_hint": "view over Kabukicho; the cat sleeping while he goes out"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Date card = June 14 and the agency name; the card format keeps the control codes {a2}, {c2}, {xfe03}, {c0} and the leading spaces are layout only.",
+  "The rain has almost stopped but the weather is still grim.",
+  "The cat is a stray without a name; Jinguji calls it 'this guy' (こいつ)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「６月１４日」 = June 14",
+   "subtext": "Day card: two lines (date, agency name) then two narration lines; 神宮寺探偵事務所 = Jinguji Detective Agency."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「やれやれ」 = series 'Good grief'",
+   "subtext": "The cat (0116 '…') ignored his 'I'm heading out'; 無視 = being ignored."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「やる気のない探偵所長」 = a motivation-less detective director",
+   "subtext": "Self-mockery: he is the 'listless boss' of the agency."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'もう何日、青空を見ていないんだろう' = how many days since I saw blue sky (rainy season)."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「こいつは眠りにつき、俺は出かける」 = it goes to sleep, I go out",
+   "subtext": "'こいつ' = the cat."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

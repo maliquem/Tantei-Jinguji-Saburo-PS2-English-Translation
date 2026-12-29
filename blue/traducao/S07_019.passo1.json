@@ -1,0 +1,146 @@
+{
+ "summary": "Central Park entrance, around noon, rainy and empty. Cigarette variants (no vending machine in the park), smoking-in-the-park musings, items and menus, then descriptions of the plaza by the 'Niagara Falls', the rain-darkened sky and buildings.",
+ "tone_profile": "Gloomy, melancholy rainy-day narration with small self-jokes; personification of rain and sky.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "quiet",
+   "pacing_hint": "two openers"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0089",
+   "mood": "routine",
+   "pacing_hint": "smoking variants and park musings"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0155",
+   "mood": "neutral",
+   "pacing_hint": "items and the park/map menu"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0177",
+   "mood": "melancholy",
+   "pacing_hint": "targets: surroundings, plaza, sky, buildings"
+  }
+ ],
+ "invariants": [
+  "No vending machine in the park (though ashtrays everywhere); he cannot buy cigarettes inside.",
+  "Move choices: Park South Side, Park West Side, Park North Side, Yodobashi Police Station, Shinjuku Station West Exit, skyscraper cluster.",
+  "It is rainy-season June."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「お昼時」: around noon; 「人影はほとんど見当たらない」: almost no one in sight because of the weather."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「人がいない中央公園もいいもんだな」: an empty Central Park is not bad either."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「仕方ない」 = 'oh well' (not 'can't be helped')",
+   "subtext": "He gives up on a smoke; the park sells no cigarettes."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "puzzled",
+   "register_shift": null,
+   "idiom_or_pun": "「どういう事だ」 = what's going on with that",
+   "subtext": "Plenty of ashtrays in the park (0011) but not one vending machine."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「まずは頭を冴えさせておかないとな」: has to get his head clear first; the smoke rises in thin line."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "「ブラブラ」 = loafing around",
+   "subtext": "He feels like a bum smoking in the park in the afternoon."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「立派な樹々達も、力なく見えてしまう」: even the fine trees look limp on a day like this."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ビニールシートの群」: rows of vinyl-sheet shelters of the homeless around the plaza; nobody is visible."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "poetic",
+   "register_shift": null,
+   "idiom_or_pun": "「一体誰の涙なのか」 = whose tears are they",
+   "subtext": "The sky personified as crying."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「ナイアガラの滝」 = nickname of the park's waterfall feature, in quotation marks",
+   "subtext": "The plaza in front of it; a flea market fills it on holidays."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「梅雨特有の低い雨雲」 = low rain clouds typical of the rainy season",
+   "subtext": "'Rainy season' is a seasonal term here."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「ゴマン」 = loads",
+   "subtext": "Sad stories are a dime a dozen in this world."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,100 @@
+{
+ "summary": "In front of the Alta building and Alta screen in Shinjuku, daytime, Eddie job. Jinguji smokes (or buys a pack), watches the crowd, and can choose to go to Alto Music or Yasukuni Street. Flavor text for the crowd, crossing, the screen, and the buildings (one branch notices the Alto Music sign: 'good place to stop by'). Shared smoking boxes.",
+ "tone_profile": "Dry, observational narration of a busy Shinjuku crossing; a lonely-in-a-crowd note; no dialogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "busy, wry",
+   "pacing_hint": "arrival in the crowd; buying a pack or having none"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0083",
+   "mood": "idle, reflective",
+   "pacing_hint": "shared smoking boxes; smoke rising against the huge monitor"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0137",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts, items, destinations (Alto Music, Yasukuni Street), save prompt"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0173",
+   "mood": "wistful, observational",
+   "pacing_hint": "targets: surroundings, crossing, monitor, buildings; ends on the Alto Music sign"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Location = the Alta building / Alta screen in Shinjuku; it is a weekday; rain has stopped (0139).",
+  "The shop spotted on the signboard is 'Alto Music' (楽器のアルト), which sells CDs, DVDs and LPs (0168); it is a different place from the Alta building."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cigarette smoke rises against the giant monitor; he stares at it for a while."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "空の機嫌 = the sky's mood (personification)",
+   "subtext": "People worry about the weather; some carry umbrellas just in case."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "アルタビジョン = the big screen on the Alta building (a Shinjuku landmark)",
+   "subtext": "Used as a landmark; do not explain beyond a short phrase."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "見下ろすものと見上げるもの = what looks down and what looks up",
+   "subtext": "The monitor looks down on the crowd, which looks up at it; he feels it symbolizes something."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People like groups precisely because they know loneliness: a quiet self-portrait line."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "楽器のアルト = Alto Music",
+   "subtext": "The shop name sounds almost like the building name Alta (one vowel apart); here he only reads the sign."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jokes that signs are meant to stand out, so the big one gets his eye."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,25 @@
+{
+ "summary": "Shinjuku Station West Exit, rotary side. Stock smoking asides (buying a pack at the kiosk), item texts, move menu (Go Elsewhere / Shinjuku Central Park / Yodobashi Police Station), save prompt and idle remarks about the rotary.",
+ "tone_profile": "Dry first-person noir: short sentences, tired, self-mocking about smoking. Menu and item texts neutral and plain; target remarks quiet and observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "wry, restless",
+   "pacing_hint": "one thought per box, very short; smoking asides vary with story state"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0056",
+   "mood": "observational, idle",
+   "pacing_hint": "menu text one line each; target remarks two short boxes"
+  }
+ ],
+ "invariants": [
+  "After the Hiiragi interview the investigation counts as finished: only calling Fumie Kitagawa and handing over the report remains (this stock box reappears in each location).",
+  "Stock phrases stay identical wherever they recur (empty pack, I lit a cigarette, Not right now, Save your investigation up to here?).",
+  "Button words (Look / Don't Look, Yes / No, Cancel, Go Out, Go In, Go Elsewhere) are locked glossary terms."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

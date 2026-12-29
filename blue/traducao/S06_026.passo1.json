@@ -1,0 +1,59 @@
+{
+ "summary": "Central Park, north side (night, drizzle): the open spot by the stairs below the Metropolitan Government Building. Arrival, empty-pack and smoking variants (copies), menus, then targets: surroundings, ground (puddles), the Metropolitan Government Building, stairs.",
+ "tone_profile": "Rainy noir narration, past tense, short sentences; wry self-mockery at the end ('maybe I'm getting old').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0118",
+   "mood": "gloomy",
+   "pacing_hint": "arrival and smoking asides (copies)"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0142",
+   "mood": "neutral",
+   "pacing_hint": "inventory memos (ready) and menus; walk-on for the west side"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0164",
+   "mood": "atmospheric, wry",
+   "pacing_hint": "targets: surroundings, ground, 都庁, stairs"
+  }
+ ],
+ "invariants": [
+  "都庁 = Tokyo Metropolitan Government Building (fixed term); in the rain it looks vague and unreal (0154).",
+  "The stairs target is ready as 'Stairs'.",
+  "Tired, aging joke (0164) stays a light self-mock: he is 32."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puddle reflections make 'two worlds'; keep as a quiet image."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "見る影もない = a shadow of its daytime self",
+   "subtext": null
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Short joke after the tired stair line; keep it dry."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,137 @@
+{
+ "summary": "Inside Maison Honmachi, Asou's building, by day. Jinguji enters the dim entrance, cannot smoke indoors, rings her intercom and, through it, tells her he knows she is home (he heard a sound inside) and that she cannot hide forever; she does not answer. He also studies the notices on her door. Reflections on whether Asou is still committing crimes while attending the Lifeboat, and a trace of sympathy for her.",
+ "tone_profile": "Dry first-person narration; gloomy, damp, quiet. At the door Jinguji speaks curtly and firmly, rough but not abusive. He feels a little sorry for Asou while admitting she may have earned some of it.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "subdued",
+   "pacing_hint": "enters the building; cannot smoke here; short boxes"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0137",
+   "mood": "neutral",
+   "pacing_hint": "settled smoking/planning boxes and menu (mostly reused phrases)"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0150",
+   "mood": "gloomy, uneasy",
+   "pacing_hint": "surroundings and the door: dim, silent, childish notices, dirt from kicks"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0170",
+   "mood": "tense, stubborn",
+   "pacing_hint": "intercom: no answer, a sound inside, Jinguji calls through the door and leaves"
+  },
+  {
+   "start_line_id": "0171",
+   "end_line_id": "0177",
+   "mood": "wry, pitying",
+   "pacing_hint": "the notices: too much, but she may have brought it on herself"
+  }
+ ],
+ "invariants": [
+  "Jinguji speaks (to Asou, through the intercom) only in 0163, 0166, 0168 and 0169; everything else is narration.",
+  "Asou does not answer. In 0158-0162 Jinguji is sure he heard a sound inside, so she is home and hiding; this differs from S12_045 where nothing stirs.",
+  "Asou likely thinks he is a debt collector (0165).",
+  "0147: he doubts, but does not state, that she is still committing crimes; Asou is a repeat pickpocket and a Lifeboat client.",
+  "No smoking inside the building; the branches 0001-0013 and 0100-0101 are settled phrases.",
+  "Jinguji uses her surname with さん in 0163 but the full name, bare, in 0166."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0147",
+   "resolved_subject": "Asou",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wonders whether she still commits crimes despite the Lifeboat, and does not want to think so"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "居留守 = pretending to be out, versus truly out",
+   "subtext": "years of door knocking let him tell the two apart"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "待ち伏せ = lying in wait / stakeout",
+   "subtext": "he rejects a stakeout as a waste of time"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "there was a sound from inside; so she is in and pretending to be out"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asou, through the door",
+   "register_level": "curt, commanding, plain form",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is certain she is home"
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Asou",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he guesses she takes him for a collector and stays silent for that reason"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asou",
+   "register_level": "firm, identifies himself",
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺だ = the series phrase 'Jinguji.', here as self-introduction",
+   "subtext": "full name first so she knows it is not a collector"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asou",
+   "register_level": "stern but not threatening",
+   "register_shift": null,
+   "idiom_or_pun": "閉じこもって = shutting herself in; わかっているとは思うが = 'I'm sure you know this, but'",
+   "subtext": "a warning that hiding will not last; the 'again' of 0168 is a promise to return"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "the notices on the door",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "子供のいたずらのように幼稚 = as childish as a kid's prank",
+   "subtext": "he wonders if only he finds them childish"
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Asou",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "自業自得 = you reap what you sow",
+   "subtext": "she may have earned it, yet he feels a little sympathy"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

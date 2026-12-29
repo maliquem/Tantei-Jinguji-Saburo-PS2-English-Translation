@@ -1,0 +1,72 @@
+{
+ "summary": "South side of Shinjuku Central Park in rain. Same variant structure (empty pack, job reminders as copies, idle smoking), menu to park entrance/west/north, targets: surroundings, passage to the Metropolitan Government Building, streetlamp, buildings.",
+ "tone_profile": "Damp, subdued, lonely; dry observations about the Tocho and the skyline.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "atmospheric",
+   "pacing_hint": "muddy sidewalk, south side"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0011",
+   "mood": "dry",
+   "pacing_hint": "no cigarettes"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0096",
+   "mood": "wry",
+   "pacing_hint": "job reminders (copies) and idle smoking"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0152",
+   "mood": "calm",
+   "pacing_hint": "menu to entrance/west/north, save"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0174",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, passage, streetlamp, buildings"
+  }
+ ],
+ "invariants": [
+  "Tocho (Metropolitan Government Building) is across the passage; the streetlamp is off (sensor says no light needed) even though it is dark (0167-0170).",
+  "Nishi-Shinjuku sub-center is a high-rise area developed since the late Showa 40s (1965-1975) (0174).",
+  "Many boxes are copies; keep identical English.",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Tocho looks like it is flaunting its presence over the other buildings although it is just an administrative building."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "竣工からはや１０年あまり = a little over ten years since completion",
+   "subtext": "The Tocho opened around 1991; the narrator says 'over ten years'."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "昭和４０年後半 = latter half of the Showa 40s (about 1970s)",
+   "subtext": "Written without 代: means the second half of the Showa 40s (1970-74), not 'after Showa 40'. Say 'since the early seventies' or keep it vague."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

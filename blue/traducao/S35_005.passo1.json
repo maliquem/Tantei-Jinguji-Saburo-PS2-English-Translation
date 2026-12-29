@@ -1,0 +1,202 @@
+{
+ "summary": "Opening: a quoted recap of Aiko's past as Jinguji has pieced it together (anger at a jazz request, an accident, leaving for America, why she hates Eddie and jazz). Then deduction board: the song her friend asked for (jazz), why she left her gang (an acquaintance died), cause of death (a traffic accident), where she went (America), the city (New York).",
+ "tone_profile": "Recap in report style, hearsay-flavored (という, らしい) and speculative; board replies in Jinguji's dry monologue, with 'Hm? ...' for near-misses and 'Right. ...' for correct answers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "Reflective, resolved",
+   "pacing_hint": "Quoted recap; ends with the decision to investigate her the slow way"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0028",
+   "mood": "Probing",
+   "pacing_hint": "Song choice; why would she deny her own home"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0071",
+   "mood": "Thoughtful",
+   "pacing_hint": "Why she left the gang, and cause of the death"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0109",
+   "mood": "Wry, then warm",
+   "pacing_hint": "Country and city; New York is where he met Youko"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0111",
+   "mood": "Technical",
+   "pacing_hint": "Dummy board text"
+  }
+ ],
+ "invariants": [
+  "Aiko showed strong anger when a friend only picked a jazz tune; the correct answer is jazz (not blues, rock, soul). In her home jazz was always part of daily life, so denying it means denying her home.",
+  "She left the group of friends because an acquaintance died (the right choice), not a pal, parent or boyfriend. The dead man had only been bothering her (ちょっかい); she was more shocked than if she had been hurt herself.",
+  "Cause of death = traffic accident: a couple on a motorcycle crashed after a fight. NOT Aiko, NOT Toyama, NOT murder-suicide (that is only a rumor). Aiko did nothing, but felt guilty and left the group.",
+  "Aiko went to the USA (English-speaking, looser English), and lived in New York (not Seattle, Chicago, Las Vegas).",
+  "She told Toyama's gang it is easy to be with them but staying comfortable would ruin her (hearsay).",
+  "Jinguji and Youko met in New York.",
+  "Aiko did not serve long in prison, so the accident cannot be a homicide she committed (0056-0059).",
+  "Her reasons for hating Eddie and jazz are NOT explained: keep it a question."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Aiko (she)",
+   "addressee": null,
+   "register_level": "Report/notes style, in 「」",
+   "register_shift": null,
+   "idiom_or_pun": "友人がジャズを選曲しただけで = just because a friend chose a jazz tune (song selection).",
+   "subtext": "0000-0006 is one quoted passage (quote opens in every box, closes at 0006); 0007-0008 is a second one. They look like Jinguji's written notes/recap, not a character speaking; the original has the quotes, so pass 2/3 decide whether to keep curly quotes. Historical present (旅立ってしまう) gets English past."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It was not her responsibility': the accident (0002) was not her fault; do not blame her."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As if apologizing to something' is Jinguji's impression."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "How to get info on 'Blue Over the Blue' from a woman who hates jazz; 0008: no choice but to investigate her the slow, steady way (avoid 'it seems')."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (choice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ソウル here = soul music (glossary wrongly says Seoul).",
+   "subtext": "Choices: Blues, Jazz, Rock, Soul."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating: he is no music expert but can tell this one is clearly wrong."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji (choice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仲間 (pal, one of her crowd) vs 知り合い (acquaintance): the right answer is the acquaintance.",
+   "subtext": "Keep the two distinct in English ('A pal died' vs 'Someone she knew died'); 0047 says the dead man had only been pestering her."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "the dead acquaintance (man)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちょっかいを出してきただけ = only bothered/hit on her.",
+   "subtext": "'She was shocked more than if she herself had been hurt': guilt, a change of heart (0049)."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (choice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無理心中 = forced murder-suicide (here: the rumor).",
+   "subtext": "Choices: Aiko / Toyama / Traffic accident / Murder-suicide."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If Aiko did it' -> explains prison, but time served does not add up (0057-0059: a murder would not release her so soon)."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "a couple on a motorcycle",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hearsay (らしい). Do not say whether the dead man was one of the couple unless the Japanese does."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やんちゃを辞めた = stopped her wild, delinquent ways.",
+   "subtext": "0071: the accident was the turning point (きっかけ)."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もうちょっとくだけた英語を喋る国 = a country where people speak looser, more casual English (hints at the USA vs the UK).",
+   "subtext": "Reply to the UK choice; do not just say 'English-speaking'."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Aiko",
+   "addressee": "Toyama and the gang",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "楽なままだと駄目になる = if she stays comfortable she'll go to pieces.",
+   "subtext": "Hearsay (らしい). 0089: not pushed to the edge, rather she steeled herself (覚悟)."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Al Capone = real name, keep.",
+   "subtext": "Chicago rejected: it might suit counseling, but memory says otherwise."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko (his usual term for her).",
+   "subtext": "He and Youko met in New York. 0108: until recently one of the world's most crime-ridden cities; crime dropped sharply after countermeasures (らしい)."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = dummy text.",
+   "subtext": "Translate 'Dummy'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

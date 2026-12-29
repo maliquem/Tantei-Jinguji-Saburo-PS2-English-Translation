@@ -1,0 +1,105 @@
+{
+ "summary": "Kabukicho back alley, Feb 15. Opening: he has just fled the Night Hag (the hostess Reika took him in; he hopes she is not being grilled), calms down, gets Touko's mail (a dead woman sends a link with ID and password), plans the internet cafe, ignores Kuma's call. Later he looks for Night Hag again and the street is wrong.",
+ "tone_profile": "Tense, tired, then stunned; short, clipped thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "winded, relieved, worried",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0043",
+   "mood": "routine",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0067",
+   "mood": "menu, shock",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0081",
+   "mood": "reflective, then guilty",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0098",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0116",
+   "mood": "searching",
+   "pacing_hint": "dry"
+  }
+ ],
+ "invariants": [
+  "Touko is dead (died Feb 11). Her mail has a URL, ID tohko, password will. Do not explain how she can mail.",
+  "He does not know the exact address of Night Hag (the matchbook says only Kabukicho).",
+  "He does not answer Kuma's call, to avoid involving him; he does not use his phone: call records and the police.",
+  "Night Hag matches: taken from Iwabe's desk."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "麗華といったな",
+   "subtext": "'Her name was Reika, wasn't it.' She is the hostess who helped him; he fears she is being questioned about him."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Touko (mail)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＵＲＬ",
+   "subtext": "Mail text in full-width characters: write 'http://www.workjam.com/tohko', ID 'tohko', password 'will' in plain ASCII. One mail across two boxes: quote opens at 0048, closes at 0049."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "死んだはずじゃ",
+   "subtext": "'She should be dead' (unfinished). No explanation."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'After hearing the talk' refers to what he has just heard (not in this scene). Keep 'I've learned a lot about Wang'."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "喉元に喰らいつく",
+   "subtext": "Idiom: go for the throat. No point unless he gets to the throat (the top of the group)."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「ナイトハグ」…「ＮＩＧＨＴ　ＨＡＧ」",
+   "subtext": "Japanese separates katakana and Roman letters. English: no sign of the words Night Hag anywhere, in any lettering."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

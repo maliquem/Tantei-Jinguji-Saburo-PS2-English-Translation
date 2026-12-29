@@ -1,0 +1,25 @@
+{
+ "summary": "Menu for the Innocent Black promotion movie (Play / Finish); the rest is dummy placeholder text.",
+ "tone_profile": "Menu labels; no voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "menu",
+   "pacing_hint": "title card then two buttons"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "n/a",
+   "pacing_hint": "placeholder"
+  }
+ ],
+ "invariants": [
+  "Title is the English-letter Innocent Black (written full-width); keep Innocent Black",
+  "0003-0005 are the original's test text ダミー: translate as Dummy",
+  "Button labels carry leading/trailing full-width spaces; English needs no padding"
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

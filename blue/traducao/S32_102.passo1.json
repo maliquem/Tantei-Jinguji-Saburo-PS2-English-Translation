@@ -1,0 +1,51 @@
+{
+ "summary": "Calendar stuck on June, white outline of the body, sake bottle, phone book, books, colour box and phone.",
+ "tone_profile": "Jinguji's dry first-person narration in past-tense-free thought: short, musing, concrete.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0089",
+   "mood": "Heavy, reflective",
+   "pacing_hint": "Slow, with sudden dark asides"
+  }
+ ],
+ "invariants": [
+  "Genda lived alone in a bare, Showa-style one-room apartment; only a small TV/VCR combo is a luxury.",
+  "Everything shown is repeated menu text: the same object gets the same English every time it appears.",
+  "Do not reveal how Genda died or who did it: Jinguji only suspects Kuki and doubts it.",
+  "Calendar is stopped on June; nobody will turn the page.",
+  "White chalk outline marks where Genda's body lay.",
+  "Genda was very health-conscious, so an empty sake bottle is odd.",
+  "The calendar and the scar behind it must be connected; Jinguji has not solved it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "空けない is the original's typo for 明けない: the rainy season never ends."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Genda's death is not a typical lonely death of the elderly; Jinguji doubts Kuki did it."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "酒は百薬の長 (sake is the best medicine)",
+   "subtext": "Jinguji quotes the saying and brushes it off; he drinks every night himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

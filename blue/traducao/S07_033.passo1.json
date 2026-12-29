@@ -1,0 +1,64 @@
+{
+ "summary": "Shinjuku Station West Exit. In the empty-pack variants Jinguji buys a pack from a vending machine (or lacks the money). Smoking among the commuters, then surroundings: crowds, station building, taxi rotary, highway bus stop. Destinations: Central Park, Yodobashi Police Station, FM building.",
+ "tone_profile": "Dry urban solitude: indifference as the city's unwritten rule, which he chose.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "wry",
+   "pacing_hint": "arrival, buying a pack (money or no money)"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0122",
+   "mood": "dry, reflective",
+   "pacing_hint": "smoking in the crowd, plan variants"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0151",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0167",
+   "mood": "observant",
+   "pacing_hint": "crowds, station building, rotary, bus stop"
+  }
+ ],
+ "invariants": [
+  "Same English for shared boxes (marked ⇒ or =).",
+  "ホームレス = homeless; カタギ = civilian."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「カタギ」 = civilian (not yakuza)",
+   "subtext": "Here it means ordinary, hard-working people, in contrast to himself."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "「お節介」 = meddling",
+   "subtext": "The city's rule: do not care about strangers; breaking it looks like meddling or a sales pitch."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He chose Shinjuku as home precisely because of that indifference."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

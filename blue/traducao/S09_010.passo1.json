@@ -1,0 +1,52 @@
+{
+ "summary": "Shinjuku Station area as a travel hub: rainy crowds, a cigarette machine, thoughts about the Lifeboat and Karasuhama (shared recap boxes), and choices of where to go next (Somewhere Else, Lottery Booth, South Exit Vision, White Road). Target descriptions: station, road, lottery booth (he once won a million), surroundings.",
+ "tone_profile": "Observational, rainy, wry. Crowd imagery, short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0067",
+   "mood": "weary city mood",
+   "pacing_hint": "arrival then smoking and case thoughts"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0164",
+   "mood": "idle, observational",
+   "pacing_hint": "short nav menus and target descriptions"
+  }
+ ],
+ "invariants": [
+  "He won 1,000,000 yen at this lottery booth earlier.",
+  "Destination choices: Somewhere Else, Lottery Booth, South Exit Vision, White Road, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Head toward the lottery booth; short transition."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Head to South Exit Vision (giant screen); map label, not 'near'."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Watching faces in the crowd until reality feels unreal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

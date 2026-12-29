@@ -1,0 +1,637 @@
+{
+ "summary": "Jinguji questions Momoi (29, hired manager of the Pink Angels cabaret club, beaten by Gamou) outside the shop, looking for information on Gamou. The block is a mood machine: caso 0 = Momoi hostile, 1 = irritated or dismissive, 2 = servile after Jinguji gains leverage, 3 = cowed and pleading. Verbs: smoke (タバコ吸う), ask (聞く: Gamou, the shop, Momoi, protection money), flatter (ほめる), threaten (脅す), calm (なだめる), items (持ち物: business card, pay 100/1,000/10,000/100,000 yen), look (見る), leave (移動). Wrong moves make Momoi throw Jinguji out of the shop; right moves make him cringe, pay up or talk. 'se' boxes (0047-0059 and copies) = Momoi's patience runs out, per mood. Many boxes are copies.",
+ "tone_profile": "Comic street banter. Momoi is slangy, petty and cowardly: rough 'you/idiot' when hostile, fawning 'sir' (っス) when afraid. Jinguji is dry and self-mocking in narration ('I should have known better'), short and flat in speech. Past tense in narration; self-reproach lines can be present-tense thought.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "tense",
+   "pacing_hint": "Opening framing and mood-based replies, short."
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0060",
+   "mood": "comic",
+   "pacing_hint": "Smoking: lighting up at the wrong moment angers him, at the right moment he lights it for Jinguji."
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0176",
+   "mood": "tense",
+   "pacing_hint": "Gamou questions: bruises, money paid, bluffing about being police or detective."
+  },
+  {
+   "start_line_id": "0177",
+   "end_line_id": "0350",
+   "mood": "comic",
+   "pacing_hint": "Shop, Momoi himself and protection money: boasting, bribe offers, pleading."
+  },
+  {
+   "start_line_id": "0351",
+   "end_line_id": "0441",
+   "mood": "comic",
+   "pacing_hint": "Flattery: hair, face (sore spot), position, suit."
+  },
+  {
+   "start_line_id": "0442",
+   "end_line_id": "0520",
+   "mood": "comic",
+   "pacing_hint": "Praising the shop, the girls and himself."
+  },
+  {
+   "start_line_id": "0521",
+   "end_line_id": "0567",
+   "mood": "tense",
+   "pacing_hint": "Threats: backfire when he is hostile, work when he is scared."
+  },
+  {
+   "start_line_id": "0568",
+   "end_line_id": "0631",
+   "mood": "light",
+   "pacing_hint": "Calming him; face bruise."
+  },
+  {
+   "start_line_id": "0632",
+   "end_line_id": "0813",
+   "mood": "comic",
+   "pacing_hint": "Business card and money gifts, 100 to 100,000 yen."
+  },
+  {
+   "start_line_id": "0814",
+   "end_line_id": "0866",
+   "mood": "neutral",
+   "pacing_hint": "Looking around."
+  },
+  {
+   "start_line_id": "0867",
+   "end_line_id": "0883",
+   "mood": "neutral",
+   "pacing_hint": "Leaving the shop."
+  }
+ ],
+ "invariants": [
+  "Momoi is Masaharu Momoi, hired manager ('top man') of a cabaret club; he calls Jinguji 'sir' (旦那) when servile and 'you' (あんた/アンタ/てめえ) when hostile; he also calls Gamou 旦那 (Mr. Gamou).",
+  "Momoi paid Gamou protection money (みかじめ); Gamou kept it as pocket money. He also pays other groups besides the Kanto Meiji-gumi (0330). Do not let him confess more than the box says.",
+  "Momoi's face is bruised (Gamou beat him); he claims he fell down the stairs (0066). The face is a sore spot: mentioning it in the wrong mood makes him explode.",
+  "Mood scale: caso 0 hostile, 1 irritated, 2 servile, 3 cowed. Replies to the same action change with it: keep the register gap between the hostile and servile versions.",
+  "Jinguji bluffs: at 0120-0129 he claims to be police after earlier denying it; at 0126-0128 he plays dumb about having denied it. At 0132 he says he is a detective investigating Gamou. In 0640 he cannot hand over a card after claiming to be police.",
+  "Jinguji refuses a bribe (賄賂) at 0305/0319 but takes it in the other branch (0299, 0314), which is a mistake that lowers the mood.",
+  "Money amounts exactly: 100 yen, 1,000 yen, 10,000 yen, 100,000 yen. 'Hold Off' is the leave-cancel choice (0883). Momoi's 1-hour price: 10,000 yen, then 9,000 yen (0190, 0195).",
+  "Suit: 400,000 yen, a gift from a woman; the watch is a gift from a woman too (a customer had left it behind).",
+  "Sanae is the girl assigned to Momoi (0453), plumpish.",
+  "Lines 0073 and 0139 carry Momoi's name tag but are narration: translate as narration.",
+  "Copies marked = must keep the same English as their source box."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Also from this man' = Jinguji has already tried other sources on Gamou."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough, slangy",
+   "register_shift": "hostile (caso 0-1) vs servile 'sir' lines (0004-0007)",
+   "idiom_or_pun": null,
+   "subtext": "Momoi uses 'I' (俺) and rough forms; the ッス forms in 0004-0007 are the servile mood, not a different person."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile slang",
+   "register_shift": null,
+   "idiom_or_pun": "みかじめみたいなもんスよ = 'it's just protection money, you know, standard stuff'",
+   "subtext": "He downplays the payments as routine, trying to buy Jinguji off."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ずいぶん悠長なこった = 'how nice and relaxed you are' (sarcasm) while blocking his work."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Box ends without a closing bracket: the speech continues in 0021."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Momoi offers a light with his cheap 100-yen lighter; the narration 'not bad to borrow a light' is Jinguji's wry approval."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji (silent)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "・・・・ is the standard silent line",
+   "subtext": "Momoi reads silence as pressure in 0043-0045; keep the silence line as is (the group already has a ready box)."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あんたのせいで客が寄ってこねえよ' = you're scaring customers off; he physically throws Jinguji out (0050)."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その傷 = Momoi's facial bruise and gauze; Jinguji guesses Gamou did it."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "階段ですっ転んだ = the classic 'fell down the stairs' excuse",
+   "subtext": "Narration 0067 mocks it as a worn-out excuse."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "insult",
+   "register_shift": null,
+   "idiom_or_pun": "ボケ = 'idiot/moron' here (a mild insult), not a literal 'senile'",
+   "subtext": "The term list says 'senile' but that is a different joke; 0084, 0872 use it as a plain insult."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "おっさん = 'old guy'",
+   "subtext": "0076: Jinguji notes Momoi just said おっさん, proving he knows Gamou; keep the slip visible."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "alarmed",
+   "register_shift": null,
+   "idiom_or_pun": "警察 = the cops",
+   "subtext": "He jumps to the conclusion that Jinguji is police because Jinguji knows about the payments."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'探偵だっていうのは ハッタリだったのか' = so the detective story was a bluff; it refers to the earlier line where Jinguji said he was a detective (0132 branch)."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "刑事でもあるまいし = 'it's not like you're a cop'",
+   "subtext": "He is unimpressed; this is why Jinguji tries claiming to be police."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "calm bluff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Before, I said I wasn't police' (an earlier denial) 'but actually I am'."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ask our owner' (うちのオーナー): he dodges, giving a smile that does not reach his eyes. The owner is not named here."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "コレで何とか = 'let this settle it' (offering a 10,000-yen note, a bribe)."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile",
+   "register_shift": null,
+   "idiom_or_pun": "旦那も所詮は人の子 = 'even you are only human'",
+   "subtext": "He gloats that Jinguji took the bribe."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "pushy sales",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'play here, it's quicker' = he wants Jinguji to become a paying customer and stop wasting time."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "sales pitch",
+   "register_shift": null,
+   "idiom_or_pun": "ポッキリ = 'flat fee, nothing extra'",
+   "subtext": "Jinguji's narration 0192 doubts it is cheap for that quality."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "boasting",
+   "register_shift": null,
+   "idiom_or_pun": "風営法もバッチリ = 'perfectly within the Entertainment Business Law'; 届出済 = officially registered",
+   "subtext": null
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "defensive",
+   "register_shift": null,
+   "idiom_or_pun": "ボッタクリ = rip-off/overcharging bar",
+   "subtext": "Jinguji implied or asked about overcharging; Momoi protests too much."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "バックがないとやっていけない = 'we can't operate without backing': he admits they need a yakuza backer."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "客引き = street tout; Momoi denies he touts, saying the place fills up on its own."
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "boasting",
+   "register_shift": null,
+   "idiom_or_pun": "こっち系の女 = women in this line of work",
+   "subtext": null
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "boasting",
+   "register_shift": null,
+   "idiom_or_pun": "貢ぎ物 = tribute/gift from a woman",
+   "subtext": "He brags the watch was left by a customer and given to him."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile slang",
+   "register_shift": null,
+   "idiom_or_pun": "ヒモ = kept man/pimp-like",
+   "subtext": "He says he only looks like a gigolo; the work is harder than the girls'."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": "みかじめ = protection money paid to the yakuza for 'protecting' the shop",
+   "subtext": null
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Protection money is illegal too, strictly speaking' = he hints Momoi is breaking the law."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "fawning",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't play dumb, just tell me how much' = offering a bribe; 0295 'So that's it.'"
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "賄賂は受け取らない主義 = 'I make it a rule not to take bribes'",
+   "subtext": null
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "pressing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who pays whom? The shop owner, or you personally?'"
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "feigned ignorance",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What was that about again?' = pretending to forget, so Momoi's earlier bribe buys nothing; 0325 Momoi cries foul ('unfair')."
+  },
+  {
+   "line_id": "0330",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "pressing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You pay someone other than the Kanto Meiji-gumi too, don't you?' (a guess)."
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The money Momoi pays Gamou goes into Gamou's own pocket (not the organization)."
+  },
+  {
+   "line_id": "0356",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "boasting",
+   "register_shift": null,
+   "idiom_or_pun": "トム・クルーズ風 = Tom Cruise-style hair",
+   "subtext": "Keep 'Tom' as the nickname joke in 0357."
+  },
+  {
+   "line_id": "0367",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hears praise of his face as mockery because the face is bruised."
+  },
+  {
+   "line_id": "0396",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "modest, proud",
+   "register_shift": null,
+   "idiom_or_pun": "雇われマネージャー = hired manager; トップ = top of the shop",
+   "subtext": null
+  },
+  {
+   "line_id": "0453",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "leering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さなえちゃん = a girl of the shop whom Momoi manages; 'a bit plump, that's the good part'."
+  },
+  {
+   "line_id": "0461",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "servile",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks Jinguji's praise is a threat to get the shop in trouble; 0462 Jinguji did not mean it."
+  },
+  {
+   "line_id": "0483",
+   "resolved_subject": "Narration",
+   "addressee": "Momoi",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spitting on the floor = contempt; the boasting backfires."
+  },
+  {
+   "line_id": "0489",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": "ナルシスト = narcissist",
+   "subtext": null
+  },
+  {
+   "line_id": "0527",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "threatening",
+   "register_shift": null,
+   "idiom_or_pun": "パクられる = to get arrested",
+   "subtext": null
+  },
+  {
+   "line_id": "0530",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "defiant",
+   "register_shift": null,
+   "idiom_or_pun": "黙秘 = invoking the right to silence",
+   "subtext": "He mimics a suspect's right to remain silent."
+  },
+  {
+   "line_id": "0541",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "menacing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'And your family?' = a veiled threat; Momoi catches it in 0542 and laughs nervously."
+  },
+  {
+   "line_id": "0546",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "義理立て = loyal to a man out of duty",
+   "subtext": "'Staying silent, out of loyalty to that man' = Gamou; the threat in 0548 is that Momoi will lose his place in town."
+  },
+  {
+   "line_id": "0570",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "mild",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Have a cigarette' = a calming gesture; Momoi snaps."
+  },
+  {
+   "line_id": "0611",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "commiserating",
+   "register_shift": null,
+   "idiom_or_pun": "犬も歩けば棒に当たる = 'even a dog runs into a stick when it walks' (you get hit sometimes when you move around)",
+   "subtext": "0613 眩いた is a typo for 呟いた (muttered)."
+  },
+  {
+   "line_id": "0633",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hands over his business card; 0636 'tantei jimusho' shows Momoi reading it."
+  },
+  {
+   "line_id": "0659",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "furious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "100 yen is an insult: 'Are you making fun of me?'"
+  },
+  {
+   "line_id": "0671",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "募金のつもりか = 'is this a donation?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0687",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "sulky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not a kid's allowance' (it is only 1,000 yen)."
+  },
+  {
+   "line_id": "0731",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "smooth",
+   "register_shift": null,
+   "idiom_or_pun": "心付け = a tip/gratuity",
+   "subtext": null
+  },
+  {
+   "line_id": "0744",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "jokey",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Take what's free: my grandma's last words' = a joke, not a real will."
+  },
+  {
+   "line_id": "0779",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "情報料 = information fee",
+   "subtext": null
+  },
+  {
+   "line_id": "0781",
+   "resolved_subject": "Narration",
+   "addressee": "—",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He's giving me his time, but only his time' = Jinguji notes it buys no information; keep the dry dig."
+  },
+  {
+   "line_id": "0786",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ready box: 'Kind of…' (まあな) for 'Is that right?'; a lazy answer, not a boast."
+  },
+  {
+   "line_id": "0840",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'高級マスクメロン' = premium muskmelons from Shizuoka: boxes by the alley; Momoi boasts of direct-from-farm fruit."
+  },
+  {
+   "line_id": "0876",
+   "resolved_subject": "Narration",
+   "addressee": "—",
+   "register_level": "neutral",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "首をひねる = tilting his head in confusion."
+  },
+  {
+   "line_id": "0883",
+   "resolved_subject": "—",
+   "addressee": "—",
+   "register_level": "neutral",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ready: Hold Off (the choice not to leave)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

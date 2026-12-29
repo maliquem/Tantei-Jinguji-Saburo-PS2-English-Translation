@@ -1,0 +1,175 @@
+{
+ "summary": "Morning at the office (about 10 a.m.). Kumano phones: no damage report was ever filed at the local station, so no formal investigation of the stabbing-and-insurance matter is possible without evidence or a witness; the diverting-drugs case will be pursued. Jinguji asks him to find the body record of Takehiko Kitagawa (died Jan 26, brought to Ninomiya General Hospital in Meidaimae). Youko is given the job of tailing Mitsuki. Office texts: smoking, items, desk, window, Youko. A knock: yesterday's woman.",
+ "tone_profile": "Phone call between old friends, Kumano fatherly and stiff, Jinguji sleepy and wry. The rest is dry first person; Youko warm and polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "brisk, friendly",
+   "pacing_hint": "phone call in short boxes"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0063",
+   "mood": "restless",
+   "pacing_hint": "office smoking asides and the interruption"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0112",
+   "mood": "functional",
+   "pacing_hint": "items, call result, menu text"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0163",
+   "mood": "idle",
+   "pacing_hint": "target remarks, each cut short by the knock"
+  },
+  {
+   "start_line_id": "0164",
+   "end_line_id": "0182",
+   "mood": "focused",
+   "pacing_hint": "briefing Youko; her tight expression as she leaves"
+  }
+ ],
+ "invariants": [
+  "Kumano's results: no damage report was filed at the competent station about 'that matter'; formal investigation is hard without evidence or a witness; the diverting-drugs matter will be investigated including that possibility; Kumano will check other stations' reports too.",
+  "Jinguji asks for the body-condition record of 'Takehiko Kitagawa', who died on January 26 and was taken to Ninomiya General Hospital in Meidaimae as a corpse; Kumano will ask the competent station.",
+  "The phone call takes place the morning after Jinguji reported to Kumano; he overslept: it is already 10 o'clock.",
+  "Jinguji will go after the culprit himself and collect enough evidence to move the police.",
+  "Youko is sent to look into Mitsuki Kitagawa, wife of Takehiko: her daily routine and simple relationships only, no deep digging, no risks.",
+  "The woman at the door is 'yesterday's woman': the informant, unnamed. Do not call her Mitsuki.",
+  "The call with Kishi (cell phone) established: Kishi panicked at Takehiko Kitagawa's name, got him the job, and Yokoyama (formerly homeless) is almost certainly the next target; unsure the Meiji-gumi is really involved.",
+  "Boxes marked ≈ borrow Youko's stock lines; Kumano calls Jinguji 'Jinguji', Jinguji calls him 'Kuma'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "stern, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "君 = 'you', reproachful; 人の事を待たせすぎだよ = you keep people waiting too long."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "善処する = 'I'll do my best / see what I can do', a politician's non-promise",
+   "subtext": "Joke: promises to wake up properly with a bureaucrat's phrase."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, cautious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの件 = the stabbing / insurance matter Jinguji reported yesterday; keep it vague."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その可能性 = the possibility that the diverted drugs were used in crimes."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ワシ = old man's 'I'; no need for special wording."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "affectionate, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "もう年なんだから = 'you're not young any more'",
+   "subtext": "Gentle teasing, not insulting; Kumano bristles in 0015."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さんらしいな = 'that's just like you, Kuma'; the line continues in the next box."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Interrupted thought; the door opens on the woman."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "casual, bold, feminine",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed informant; do not reveal anything beyond 'yesterday's woman'."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ターゲット = the next victim; Yokoyama was formerly homeless."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deliberately cut off by the knock; same for 0135, 0155."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "gentle, resigned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "公の機関 = official bodies like the police; they cannot move on guesswork."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "Not 'it can't be helped': 'That's how it goes' in everyday English."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "gently firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two limits: daily pattern and simple relationships only."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

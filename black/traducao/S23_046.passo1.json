@@ -1,0 +1,38 @@
+{
+ "summary": "Kumano's quiz, spot choice in the playground photo set: Sandbox, Slide, Jungle Gym, Restroom, Seesaw, Swings, or Go Back (which restarts at the photo choice). He answers every pick the same neutral way.",
+ "tone_profile": "Neutral, deliberately non-committal quiz host.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "neutral quiz",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Every pick gets the same noncommittal 'I see…' (Kumano): it must not hint right or wrong.",
+  "Go Back sends the player back to the photo choice (S23_045). This photo set is not the shrine, so it is a wrong-photo branch.",
+  "0002 is a box shared with several scenes (already prepared as ≈ Jinguji 'I see…'): do not change its meaning."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "では、最後だ = 'now, the last one' (last question of this photo)",
+   "subtext": "具体的に指定されていた場所 = the exact spot the cipher specified."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, resigned",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないの = 'oh well' (METODO: never 'It can't be helped')",
+   "subtext": "Humoring him: start over from the photos."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

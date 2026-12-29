@@ -1,0 +1,29 @@
+{
+ "summary": "Park West Side, damp afterwards. Unready: arrival, Surroundings (the park bustle a month ago seems years away), payphones in pairs, benches damp, ashtray. Reminders that anti-smoking trends are growing.",
+ "tone_profile": "Damp, nostalgic, idle.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0147",
+   "mood": "damp, idle",
+   "pacing_hint": "short descriptive pairs"
+  }
+ ],
+ "invariants": [
+  "Place label: Park West Side.",
+  "Rain stopped two days ago; whiteness (mist) is thinning.",
+  "Payphones, benches and an ashtray are the targets."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ほんの１ヶ月前までは = until just a month ago",
+   "subtext": "A month ago the park was lively every day; now it feels like years ago (the rainy season and the case have dragged on)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

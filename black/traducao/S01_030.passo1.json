@@ -1,0 +1,604 @@
+{
+ "summary": "Jinguji meets Director Ninomiya in the living room of Ninomiya's house. Ninomiya, slipped out of the hospital, tells him his 16-year-old daughter Hazuki vanished last night (a runaway, after a quarrel he will not explain). Jinguji asks about the job, Hazuki, school, friends and home; the job is set: find her and keep the school from ever knowing. Includes smoking asides, item texts and idle remarks about the room.",
+ "tone_profile": "Polite, restrained client scene. Ninomiya: formal, overprotective, flustered, evasive when pressed. Jinguji: courteous, dry, short; his narration is wry. Menu and item texts are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "polite, businesslike",
+   "pacing_hint": "short exchanges, time pressure"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0031",
+   "mood": "wry, awkward",
+   "pacing_hint": "short smoking asides; the lecture on lung cancer runs several boxes"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0059",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one box each"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0146",
+   "mood": "anxious, restrained",
+   "pacing_hint": "Ninomiya speaks in long hesitant runs, Jinguji answers briefly"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0212",
+   "mood": "defensive, evasive",
+   "pacing_hint": "Ninomiya gushes about Hazuki, stalls when asked about the quarrel"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0241",
+   "mood": "mildly comic, functional",
+   "pacing_hint": "off-topic questions get deadpan rebuffs"
+  },
+  {
+   "start_line_id": "0242",
+   "end_line_id": "0263",
+   "mood": "observant, dry",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "The scene is Ninomiya's house (living room, sofa); the hospital is right behind it (0005).",
+  "Hazuki Ninomiya, 16, high school girl, vanished last night; Ninomiya has had no contact for more than 12 hours (0089, 0092). It is a runaway after a quarrel (0124, 0139).",
+  "Ninomiya cannot or will not say what the quarrel was about (0141-0142); do not supply a reason.",
+  "Ninomiya has not called the police or the school; he told the school she is out sick (0112, 0173). The job: find Hazuki and keep the school from learning of it (0252).",
+  "Hazuki lost her mother when she was small (0129). Hazuki is also the name of Ninomiya's first love, which he keeps from his late wife's memory (0070).",
+  "Jinguji did not know Ninomiya had a daughter (0066).",
+  "Hazuki has never stayed out without notice before (0128). Only classmates are in her notebook, and he cannot contact them (0055).",
+  "Ninomiya was Jinguji's doctor when Jinguji was hospitalized (0248). Ninomiya has already received Jinguji's card (0045).",
+  "Housekeeper is non-resident (commutes) and is out looking for leads (0223-0225).",
+  "The serial stabbings have so far had only male victims (0081).",
+  "Ninomiya's smoking hints: daily smokers have about 4.5 times the lung cancer risk (0023)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, client",
+   "register_shift": "\"先生\" = doctor",
+   "idiom_or_pun": "先生 used for Ninomiya as a doctor (his former doctor), not 'teacher'",
+   "subtext": "He asks about Ninomiya's work to be polite and to see how much time they have"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has slipped away from his own hospital"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reassures Jinguji; the sentence stops without a close"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "gently peeved",
+   "idiom_or_pun": null,
+   "subtext": "He is mildly annoyed that Jinguji is distracted by cigarettes mid-conversation"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks permission although he is the one visiting"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite, mild",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts a pointed lecture: the 'heavy smoker' remark is the setup for the hint"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "doctor's lecture tone",
+   "register_shift": "courteous, then pointed",
+   "idiom_or_pun": null,
+   "subtext": "Veiled demand that Jinguji stop smoking; 'the risk of those nearby' is aimed at himself"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "doctor's lecture tone",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Passive smoking: he is telling Jinguji not to smoke in front of him"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "pointed",
+   "idiom_or_pun": null,
+   "subtext": "Sarcastic prod: you have stopped already, I see"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, submissive",
+   "register_shift": "ironic",
+   "idiom_or_pun": null,
+   "subtext": "Gives the reason Ninomiya wants to hear; stubbornly polite, with a little irony"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "悪い事は言いません = I'm only telling you for your own good",
+   "subtext": "He is pleased, a touch smug"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He judges that smoking would be a nuisance to the client"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wanted to call someone but drops it as Ninomiya watches"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": "surprised",
+   "idiom_or_pun": null,
+   "subtext": "He did not know Ninomiya had a daughter"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "（はづき）is a reading gloss for the name, not a separate word",
+   "subtext": "Fond, a little bashful"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "confiding",
+   "register_shift": "bashful",
+   "idiom_or_pun": "家内 = my wife, here his late wife",
+   "subtext": "He admits the daughter is named after his first love, a secret from his wife; the wife is dead"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Ninomiya",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A long silence while he gathers himself"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "anxious",
+   "register_shift": null,
+   "idiom_or_pun": "連続殺人 = the serial stabbings in Shinjuku",
+   "subtext": "Fear that Hazuki could be a victim"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": "reassuring but candid",
+   "idiom_or_pun": null,
+   "subtext": "Victims have been men so far, but he admits concern is reasonable"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirming the job in plain terms"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "bursts out",
+   "idiom_or_pun": null,
+   "subtext": "He quotes Jinguji's 'still' (まだ) with outrage"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": "stuttering",
+   "idiom_or_pun": null,
+   "subtext": "Stammering panic; 'this has never happened before'"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes for sounding unfeeling"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "proud of slang",
+   "idiom_or_pun": "チャッキョ = young people's slang for 着信拒否 (blocking calls)",
+   "subtext": "An older man proudly using teen slang; the humor is in how he explains it"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "scolding, old-fashioned",
+   "register_shift": "teasing",
+   "idiom_or_pun": "今日びの若いモン = the young folks of today",
+   "subtext": "Treats Jinguji as behind the times, lightly comic"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: anyone called every five minutes would block the caller"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "そこまでする = go that far",
+   "subtext": "He is reluctant to involve the police"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He agrees it is too soon for police to help"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "ashamed",
+   "register_shift": null,
+   "idiom_or_pun": "家出 = running away from home",
+   "subtext": "Embarrassed admission"
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "vehement",
+   "register_shift": null,
+   "idiom_or_pun": "葉月に限って = Not Hazuki, of all people; 無断外泊 = staying out without telling him",
+   "subtext": "Denial driven by pride"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "溺愛 = doting love",
+   "subtext": "He admits he spoiled her"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "面影を見ていた = saw his late wife's likeness",
+   "subtext": "Subject of 知っていた is Hazuki; she knew her father saw her mother in her"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gently turns the praise around: a good daughter would not run without a reason"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": "feigns forgetting",
+   "idiom_or_pun": null,
+   "subtext": "He is hiding the cause of the quarrel; do not reveal or invent it"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His silence shows he does not buy it"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The non-answer implies she did say she would leave"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "regretful",
+   "register_shift": null,
+   "idiom_or_pun": "高をくくる = to underestimate",
+   "subtext": "He assumed she would just sulk in her room"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": "stammering",
+   "idiom_or_pun": null,
+   "subtext": "A lie or half-truth about the quarrel; keep vague"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "defensive",
+   "register_shift": null,
+   "idiom_or_pun": "うちの葉月に限って = Not our Hazuki",
+   "subtext": "The unfinished sentence shows denial"
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "担任 = homeroom teacher",
+   "subtext": "The school called; he covered by saying she was out sick"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "病欠 = sick leave",
+   "subtext": null
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "停学 = suspension",
+   "subtext": "He fears Hazuki would be suspended for running away"
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "お嬢様学校 = a prestigious girls' school",
+   "subtext": "Pride and fear of the school's strictness"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": "comic outburst",
+   "idiom_or_pun": "恋人おぉ = 'a boyfriend?!' stretched",
+   "subtext": "Comic indignation"
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continued comic denial; he cannot bear the thought"
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His guess: she is at a friend's place because a high schooler cannot stay at a hotel alone"
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "告げ口 = tattling",
+   "subtext": "He fears a friend would report her to school"
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "friendly, casual",
+   "register_shift": "a small-talk probe",
+   "idiom_or_pun": null,
+   "subtext": "An off-topic question, possibly just courtesy to his former doctor"
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "suspicious",
+   "idiom_or_pun": null,
+   "subtext": "He wonders why it matters to the job"
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": "stating 'this house'",
+   "idiom_or_pun": null,
+   "subtext": "この家 = Ninomiya's house; the scene is at his home"
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "通いの家政婦 = a housekeeper who commutes, not live-in",
+   "subtext": null
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The housekeeper is out looking for leads"
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "cool, reproachful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is offended that Jinguji asks about hospital business during a missing-child talk"
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would lose the client's trust with more odd questions"
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A rude joke at the director's expense; the decor suggests someone else's taste (do not say who)"
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お世話になった = Ninomiya cared for him",
+   "subtext": "Ninomiya treated him when he was hospitalized"
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recapping the terms of the job"
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He sets conditions: if it drags on, police or the school's help may be advised"
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "hurried",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is not sure where the album is"
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He puts the room first and the photo later"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

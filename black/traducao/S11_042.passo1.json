@@ -1,0 +1,145 @@
+{
+ "summary": "In an office at Yodobashi Police Station, Kumano questions Jinguji about the night he found Touko. Jinguji answers flatly and says he saw no one. Kumano says the weapon is with Forensics, guesses from the hole at the nape of the neck, and notes that the earlier victims died instantly while she did not.",
+ "tone_profile": "Kumano: fatherly, careful, blunt in his own way; some sadness under the procedure. Jinguji: flat, withdrawn, one-word answers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "grave, restrained",
+   "pacing_hint": "short exchange; long pauses (dots) matter"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0046",
+   "mood": "functional menu and object text",
+   "pacing_hint": "stock lines"
+  }
+ ],
+ "invariants": [
+  "Jinguji says he saw no one near the scene (0003). The original has a leading pause (…ああ). Keep the pause and the flat tone; do not state he is lying, and do not state that he is telling the truth.",
+  "Forensics will have the weapon results tomorrow (0008). Kumano 'roughly guesses' what made the hole in the cervical vertebra but says it is still conjecture (0009-0010).",
+  "Earlier bodies: instant death. Touko: not instant; she must have suffered (0012-0013). Do not add detail.",
+  "Kumano calls him 君; 熊さん in narration = Kuma. 0045-0046 should parallel 'I'd have a word with Youko' style: plain, past tense.",
+  "Smoking is refused as bad manners in a police office (ready line 0015)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, official",
+   "register_shift": null,
+   "idiom_or_pun": "駆けつける = rush to the scene",
+   "subtext": "he is summarizing Jinguji's account; 君 = you, friendly-formal"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a routine question that carries weight: nobody around the scene"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "flat, casual",
+   "register_shift": null,
+   "idiom_or_pun": "leading dots before ああ = a hesitation",
+   "subtext": "possible withholding; the text doesn't say so; keep ambiguity"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "warm, official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wrapping up; sincere thanks"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, official",
+   "register_shift": null,
+   "idiom_or_pun": "鑑識 = Forensics; 明日には = by tomorrow",
+   "subtext": "he shares more than he needs to, because it is Jinguji"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, grave",
+   "register_shift": null,
+   "idiom_or_pun": "頸椎に開けられた穴 = the hole made in the cervical vertebra; おおよその推測 = a rough guess",
+   "subtext": "he knows what kind of weapon, but won't say; the dots are a held breath"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": "憶測 = conjecture",
+   "subtext": "caution"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "grave",
+   "register_shift": null,
+   "idiom_or_pun": "即死 = instant death",
+   "subtext": "turns from facts to feeling"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji (and himself)",
+   "register_level": "sad, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "あれじゃ = with a wound like that; 可哀想に = poor girl / poor thing",
+   "subtext": "subject omitted: Touko; sympathy, not analysis"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a plain description; 無機質 = bare, impersonal"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "steam = hot coffee; one beat"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "choice-confirmation line; keep parallel with 0046"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

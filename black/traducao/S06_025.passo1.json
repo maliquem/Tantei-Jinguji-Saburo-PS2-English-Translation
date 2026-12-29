@@ -1,0 +1,28 @@
+{
+ "summary": "Jinguji at the door of Mitsuki's room. Nobody answers the intercom; no light inside. He decides to use the intercom rather than anything else.",
+ "tone_profile": "Stealthy, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0039",
+   "mood": "tense quiet",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Mitsuki is not home (or does not answer); not a hiding-out case ('居留守ではなさそう').",
+  "He leaves the building quietly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "居留守 = pretending not to be home",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

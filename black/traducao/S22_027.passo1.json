@@ -1,0 +1,55 @@
+{
+ "summary": "Work-area search: Table, Chair, Table Lamp, a framed souvenir from America, Window.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0018",
+   "mood": "plain, domestic",
+   "pacing_hint": "table, chair, lamp"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0022",
+   "mood": "warm, a little sentimental, then deflecting",
+   "pacing_hint": "frame from his time in the US"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0026",
+   "mood": "idle",
+   "pacing_hint": "window repeats earlier text"
+  }
+ ],
+ "invariants": [
+  "The Chair was bought when the agency moved into this office, only a few months ago (0008, 0010).",
+  "The Frame is a keepsake from when he was in America (渡米), given to him by someone; he is not the sentimental type and hung it as decor (0020-0022)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A hint of past: he spent time in America; no more detail. Stay vague about who gave it."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not the type to wallow in memories'; he hung it as interior decoration."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,34 @@
+{
+ "summary": "Map menu adds the Meiji-gumi office as a place to visit, with the usual Shinjuku and Mitsuki/Takehiko targets.",
+ "tone_profile": "Plain first-person narration and menu text, short, dry, lightly self-talking; choices are fixed labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "neutral, functional",
+   "pacing_hint": "one line each"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0077",
+   "mood": "neutral, tentative",
+   "pacing_hint": "ask, go, don't go"
+  }
+ ],
+ "invariants": [
+  "Choices Hold Off / Go Somewhere Else are fixed labels (0001, 0003): the question 0000 must lead into them.",
+  "Meiji-gumi Office is a yakuza office: the game treats it as a normal map target."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain self-question",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "明治組事務所 = Meiji-gumi Office (map target name fixed). 行ってみる = 'go see'; no nervousness to add."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

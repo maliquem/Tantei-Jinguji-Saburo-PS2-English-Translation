@@ -1,0 +1,282 @@
+{
+ "summary": "Investigation hub after Kuki's arrest (rainy season, rain has paused). Jinguji, working alone, is at Maison Honmachi, Asou's apartment, covered in harassment notices. This block holds his thought boxes, which vary with what he has learned (the five Lifeboat clients' addresses, Maeda's tip that Takashina and Chau skipped work the night before last), plus move menus and short descriptions of the surroundings, apartment, entrance and notices. Nothing is resolved here: he decides to question the five one by one, starting with whoever he can catch alone.",
+ "tone_profile": "Dry first-person narration by Jinguji, short tired sentences, self-aware. Mostly planning thoughts: 'who do I press next?' Present-tense thought is fine for direct thought. Slight dark humor about the notices and the landlord. Spots after the confrontation with Chau (0077-0082) carry a spark of renewed drive.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "wary, curious",
+   "pacing_hint": "arrival at the apartment; first sight of the notices"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0015",
+   "mood": "mild annoyance",
+   "pacing_hint": "out of cigarettes, no machine nearby; two short boxes each"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0102",
+   "mood": "brooding, deliberate",
+   "pacing_hint": "lights a cigarette, then one short recap or plan per branch; keep every branch standalone"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0188",
+   "mood": "neutral",
+   "pacing_hint": "smoking variants, move menu, save prompt (settled phrases)"
+  },
+  {
+   "start_line_id": "0189",
+   "end_line_id": "0212",
+   "mood": "gloomy, sympathetic",
+   "pacing_hint": "descriptions: quiet residential area, shabby apartment, damp entrance, nasty notices; two or three boxes each"
+  }
+ ],
+ "invariants": [
+  "Jinguji narrates everywhere; no spoken lines in this block.",
+  "Current facts: Kuki is arrested for killing Genda; Genda was connected to the Lifeboat; Eddie's condition changed; the five Lifeboat clients (Chau, Takashina, Yabunaka, Asou, Saiga) attacked Jinguji earlier.",
+  "Jinguji now has the five addresses (0052) and has learned from Maeda that Takashina and Chau skipped work the night before last (0060).",
+  "The Lifeboat staff are Sai (director), Mika, Aiko and, off to the side, Youko; do not name Youko in 0054 and 0056 (0057 names her).",
+  "Asou's notices come from debt collectors or neighbors; the landlord here is a generic landlord, not Nishiwaki.",
+  "Branches are reached by choice or by state; do not link them with 'again' or 'as I said'.",
+  "Fixed boxes (cigarette lines, 'Where should I head?', save prompt) keep their settled English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "the notices (posted by whoever is hounding Asou)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the notices are all aimed at Asou, so she is the target of a campaign of harassment"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Genda, whom Kuki is said to have killed",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "殺したとされる = 'is said to have killed': an accusation, not a fact",
+   "subtext": "Jinguji does not take the charge for granted"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "因縁 = a fated or karmic tie; the pair is 'coincidence or fate'",
+   "subtext": "he leans toward it being no coincidence"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "落としやすい相手を見付けて = find the one easiest to crack, then press hard; 0029 calls it standard canvassing technique",
+   "subtext": null
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji recalling the day he went to the police after the attack",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the five and Kuki crossed paths at the station entrance; 0032 says their faces were not normal, so something links them"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Aiko, whose attitude toward Jinguji at the Lifeboat bothers him",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "思いつめた = brooding, wound up over something",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Sai, the Lifeboat director",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "一筋縄では行きそうにない = not going to be straightforward",
+   "subtext": null
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Sai, the Lifeboat director",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "口を緩める = loosen his tongue",
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Mika, who earlier hinted at how to handle Sai",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he half-remembers a hint, does not recall it"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド = Chau's work as a tout who steers street traffic to clubs; 殴られ屋 = Takashina's paid punching-bag service",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Yodobashi Police Station",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "歌舞伎町の番人 = Kabukicho's watchman, a figurative name for the station",
+   "subtext": null
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "the police station staff",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ドタバタ = in an uproar; an officer of their own is under arrest",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji, who now holds all five addresses",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "周達 = Chau and the other four (Chau, Takashina, Yabunaka, Asou, Saiga)",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji listing Lifeboat people",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the trailing dots after 藍子、そして hold back the name of a fourth person (Youko); keep it unnamed"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Youko (unnamed here, 'a familiar face')",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "馴染みの人物 = someone he knows well",
+   "subtext": "Youko works at the Lifeboat now; do not name her in this box"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Takashina and Chau",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日の夜 = the night before last",
+   "subtext": "both skipped work the night before last, the night Genda died; he wants their reasons"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Takashina, per Maeda",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "コマの前、花園神社、中央公園 = his three usual spots: in front of the Koma Theatre, Hanazono Shrine, Central Park",
+   "subtext": null
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji thinking of Chou",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he worries about Chou's memory; the cause is not stated, do not add one"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji guessing how Chau earns from the club",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド料 = guide fee: the club pays the tout for bringing customers; おそらく marks it as a guess",
+   "subtext": null
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Chau's provocative laugh",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "火を付けてくれた = set something alight in me; a metaphor, no cigarette pun",
+   "subtext": "the confrontation woke his old drive"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Chau, who recently said he had grown kind to homeless people",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "so Chau knew some homeless person; 0102 points at a homeless acquaintance of Jinguji other than Maeda (Chou, left unnamed)"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "the debt collectors",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "取り立てる奴ら = debt collectors; 嫌がらせ = harassment",
+   "subtext": "a quiet, thinly peopled street makes it easy for them"
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if he lingers he could be mistaken for one of the people who left the notices (間違われる)"
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "the apartment's landlord (generic, not Nishiwaki)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "tenants might leave but nobody would move into such a building; 0200 is another branch saying the building looks full, do not reconcile them"
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Asou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "タチの悪い所から金を借りている = she borrowed from a shady lender; the next box calls the collecting plain harassment",
+   "subtext": null
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "the culprits who stuck the notices up",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "張本人 = the very people responsible",
+   "subtext": "he doubts they feel bad about it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

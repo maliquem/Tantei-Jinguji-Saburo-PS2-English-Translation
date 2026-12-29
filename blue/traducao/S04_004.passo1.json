@@ -1,0 +1,107 @@
+{
+ "summary": "In front of the large video screen at the South Exit (South Exit Vision), night of June 10. Jinguji either follows Gamou from Django or flees here. Contents: cigarette echoes (shared), crowd and neon reflections, memo, phone, a menu to go back to the station South Exit, and targets: surroundings (neon, umbrellas), the monitor (cosmetics ad, no news yet), the station (crowd gives cover), the buildings (closing time).",
+ "tone_profile": "Noir, neon and rain; hunted, wry; a quiet unreal feeling. Short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "pursuing / fleeing",
+   "pacing_hint": "two variants"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0078",
+   "mood": "mixed",
+   "pacing_hint": "cigarette echoes shared; alternatives"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0103",
+   "mood": "reflective",
+   "pacing_hint": "crowd and faces, then the unreal feeling"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0165",
+   "mood": "weary",
+   "pacing_hint": "same smoke boxes"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0192",
+   "mood": "cautious",
+   "pacing_hint": "memo, phone, menu"
+  },
+  {
+   "start_line_id": "0193",
+   "end_line_id": "0237",
+   "mood": "watchful",
+   "pacing_hint": "targets in 2-3 boxes; ends on leaving"
+  }
+ ],
+ "invariants": [
+  "0000: tailing phase, Jinguji followed Gamou out of Jazz Club Django to this spot; 0002 is the fugitive alternative. Do not blend.",
+  "Gamou lives without trains (taxi/car), so he is unlikely to come to the station (0200, 0218).",
+  "'My time stopped from the moment I saw Gamou's body' (0205): he saw the body; keep.",
+  "No news of the murder yet; the police may have imposed a news blackout (0211-0212).",
+  "Yodobashi Police Station's tough men will soon follow (0227).",
+  "Gamou's apartment is in West Shinjuku and he took a taxi (0218)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tailing phase after Django; skeptical that Gamou will show."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Neon lights the wet street and the fugitive alike, silent and impartial."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Everything flows as usual but his time stopped at the body."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Famous actress in a cosmetics ad whose eyes seem to follow him; do not name an actress."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "猛者 = tough veterans",
+   "subtext": "The Yodobashi detectives are formidable."
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The buildings, cold to everyone, seem to reject only him today."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

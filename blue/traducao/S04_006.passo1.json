@@ -1,0 +1,180 @@
+{
+ "summary": "Central Park, south side, plus the shared park menu (move targets, notebook, phone, save) and the look-at targets Surroundings, Passage, Streetlight, Buildings. Two states by case: before the murder Jinguji is tailing Gamou (stray-dog recap of the job, Django matchbook, the SO-WHAT old men and the Eddie song job, the man Gamou left with); after the murder he is a fugitive in the rain (sirens, framed, no cigarettes or smokes to steady himself, hiding from police). Ren's sax is heard in the south side (first meeting is in S04_014).",
+ "tone_profile": "Dry, tired first-person noir narration by Jinguji; short sentences, self-mocking; rain and night; tension and paranoia once he is a fugitive.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "uneasy, curious",
+   "pacing_hint": "short arrival lines; the sax and Ren (pulls his attention)"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0022",
+   "mood": "wry",
+   "pacing_hint": "empty pack gags; one or two short lines each, no explaining"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0085",
+   "mood": "reflective, weary",
+   "pacing_hint": "recap of the tailing job and the Eddie job as passing thoughts; each pair of boxes is one thought"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0169",
+   "mood": "tense, hunted",
+   "pacing_hint": "smoking lines then fugitive reflections, many repeat variants; keep each short and varied"
+  },
+  {
+   "start_line_id": "0170",
+   "end_line_id": "0218",
+   "mood": "neutral",
+   "pacing_hint": "menu, notebook, phone refusal, destination choices; plain"
+  },
+  {
+   "start_line_id": "0219",
+   "end_line_id": "0286",
+   "mood": "hunted, moody",
+   "pacing_hint": "look-at targets: park, passage, streetlight, buildings; atmosphere in the rain, police closing in"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are not read in sequence; caso 0 = tailing Gamou before the murder, caso 1 = fugitive after it.",
+  "In the tailing state he does not yet know Gamou will die; in the fugitive state he knows Gamou is dead and he is framed (ハメられた), police sirens come from Gamou's apartment.",
+  "Cigarettes: the pack is empty / there are no vending machines in the park; the fixed cigarette lines (⇒) are already translated and must be echoed in tone.",
+  "0213 Ren is gone: his sax is not heard any more. Jinguji and Ren already spoke under the footbridge (S04_014), so 漣さん = Ren.",
+  "0183: he will not call anyone, he is a hunted man and will not involve others.",
+  "Gamou's phone number was never given by Imaizumi (see S04_007).",
+  "Kuma (熊さん) is not named in this block; Kuki is not named either."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pre-murder: sceptical he will find Gamou in a place like this; Gamou has no reason to be here."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "漣さん",
+   "subtext": "Ren, the sax player he met under the footbridge; Jinguji uses 'Ren' (no Mr.)."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Gamou, as the stray dog",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "野良犬 (stray dog), 飼い主 (owner)",
+   "subtext": "Metaphor: Gamou barks and fakes bravado like a stray dog that seems to be looking for his master; implies the Meiji-gumi (Imaizumi) is the master, but not stated."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ゴロをまく / たかる",
+   "subtext": "Gamou picks fights over nothing and shakes people down for small money, the same course every day."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji, about Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "几帳面と言うか単純と言うか",
+   "subtext": "Careful or simple-minded, take your pick: his routine is easy to tail."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "奇跡を見てみたい",
+   "subtext": "He too wants to see the miracle the old men hope for (Eddie's song found, Eddie reached); do not explain."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man at Django (who left with Gamou) only made contact with him, since Gamou went straight home; Jinguji may tail that man later."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "煙草の力にすがりたかった",
+   "subtext": "He wanted to lean on cigarettes to calm down, but has none."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "固定電話",
+   "subtext": "Even if a landline is out of the question (traceable, in a police-watched place), there are other means such as the cell phone."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "この事件に関係ある明治組",
+   "subtext": "The Meiji-gumi is tied to this case, so he cannot ask them for help."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shinjuku has countless hiding places for criminals but no place where a fugitive can feel at ease."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji, lured by the sax",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ギリシャ神話に出てくる妖怪の声に魅了された船乗り",
+   "subtext": "The Sirens of Greek myth luring sailors; the word used is 妖怪 (monster), so render as sirens/enchantress-like creature, not yokai."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Jinguji's shadow",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His own shadow, cast by the streetlight, follows him as if leading the police to him."
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "副都心",
+   "subtext": "The Nishi-Shinjuku skyscraper district; here the buildings feel like obstacles and watchtowers."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

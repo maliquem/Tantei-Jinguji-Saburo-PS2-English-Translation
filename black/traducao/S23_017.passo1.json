@@ -1,0 +1,62 @@
+{
+ "summary": "Second investigation menu: the construction site, the walkway (closed), the passage (shoveled yesterday), footprints (the workers' own, toward the inn), the women's roof (snow still on it), the men's changing room (shabby, locked), the women's changing room (refurbished a year ago after peeping complaints, locked), the outdoor kerosene tank (inspected that day), the men's roof.",
+ "tone_profile": "Deadpan investigator, Kumano grumbling; procedural and comic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0038",
+   "mood": "deadpan, informative",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0050",
+   "mood": "deadpan, informative",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Changing rooms were closed for 3 days and locked; the doors were locked that day.",
+  "The 4 workers' footprints go toward the inn entrance, not toward the changing rooms or scene; workers say they were together.",
+  "Women's roof has snow: its melting switch was off; men's roof snow fell naturally per the investigator.",
+  "Staff shoveled the passage yesterday.",
+  "A kerosene-tank contractor came to inspect that day, seen by the workers.",
+  "Women's room exterior refurbished 1 year ago after complaints of peeping through knotholes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A stray opening quote mark starts the last sentence in the original: ignore it."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": "sarcastic",
+   "idiom_or_pun": null,
+   "subtext": "Jab: Kumano's favorite place."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The inn is not in Tokyo: 'you Tokyo people may not know'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

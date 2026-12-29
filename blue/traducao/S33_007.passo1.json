@@ -1,0 +1,119 @@
+{
+ "summary": "Deduction quiz ('Yamakawa's method'). Jinguji asks: where was Yamakawa at time of death (answer: at an employee's home), then which items made the device (multi-select), then why the bowl, pot, mixer body, which mixer part, what the cord held, and what held the cord. Each wrong answer gets a rebuke and a restart. Final answers: ice in the bowl, pot knocks the cutting board, mixer body's cord fixed the pot, the cord held to the ice; ice melts and releases it.",
+ "tone_profile": "Strict teacher-detective; dry, slightly mocking on wrong answers ('Are you joking?'), warm on right ones ('Splendid'). Addresses the player as 'you' (君).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "brisk, firm",
+   "pacing_hint": "Opening questions and the alibi answer"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0036",
+   "mood": "tense, quiz",
+   "pacing_hint": "Multi-select for devices; reject if over- or under-selected"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0061",
+   "mood": "approving then probing",
+   "pacing_hint": "Bowl and pot questions"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0107",
+   "mood": "probing",
+   "pacing_hint": "Mixer body, part, cord; many wrong-answer lines"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0130",
+   "mood": "closing in",
+   "pacing_hint": "What held the cord; resolution"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0133",
+   "mood": "test",
+   "pacing_hint": "Dummy"
+  }
+ ],
+ "invariants": [
+  "Death time estimate is 4 a.m.; Yamakawa was at an employee's home (alibi), so he was not there.",
+  "Yamakawa may not have intended to kill; death by a can's corner is pure accident; the can fall is deliberate setup.",
+  "Manager's testimony: Yamakawa alone in kitchen before the incident.",
+  "Correct item set for the trick (inferred from the recap in S33_008): Bowl (ボール), Cutting board (まな板), shelf Pot (棚の鍋), Mixer body (ミキサー本体). Wrong: Washtub, Hose, Mixer part, Outlet, Juicer (these are camouflage/unused). 0033 'too many' and 0035 'missing' are the two failure messages.",
+  "Bowl was for ice (not hot water; cold water implies ice), ice melted in the heat with the AC broken.",
+  "Pot knocked over the cutting board (not weight, not boiling).",
+  "Mixer body: used to fix something (not mix, not hit, not short-circuit, not shake the shelf; plug was not in the outlet). The cord part (not handle, not mixer part) fixed the pot.",
+  "The cord itself was fixed by the ice; when the ice melted it released the cord, the pot fell, the board fell, the can fell.",
+  "Wrong choices to the 'what held the cord' question: mixer body, cutting board, pot, can, shelf; correct: ice."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question trails off into the choices: 'Yamakawa at the estimated time of death...'"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "turns cold",
+   "idiom_or_pun": null,
+   "subtext": "Accuses the player of not listening; harsher than 0007."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "惜しい = so close",
+   "subtext": "Over-selection: right idea, extra items chosen."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'なにをだ' is a flat retort: 'Boil what?'"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lines 0073-0080 have 「 but no speaker (—); still Jinguji."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choices in this block have trailing full-width spaces for width; ignore them, same translation as the other labels."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "speechless",
+   "idiom_or_pun": null,
+   "subtext": "Dots only; the idea (the pot fixing its own cord) is nonsense."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

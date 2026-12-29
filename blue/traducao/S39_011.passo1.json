@@ -1,0 +1,69 @@
+{
+ "summary": "File of Ren Asahina: 65, born May 17, blood type AB; a neat, jazz-savvy homeless man; grew up uninterested in music, met light music in college; he and his brother both loved the sax; briefly worked in a trading company; played sax for a living; after his brother left he lived free, married an ideal woman, divorced without children; likes the natural hot-spring bathhouse near Shinjuku Central Park.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "header",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0008",
+   "mood": "gentle, wistful",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0011",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Name: Ren Asahina. Occupation: homeless.",
+  "Age 65; May 17; AB.",
+  "He and his brother both loved the sax and were among the best players at college (0005); the brothers parted; he lived as a free single; later married, then divorced with no children (0007-0008). The file does not say the brother died.",
+  "A bathhouse (銭湯) with a natural hot spring near Shinjuku Central Park, rare in central Tokyo (0008)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "身綺麗 = neat and clean; ジャズ通 = jazz buff",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "高度経済成長 = the high-growth economy",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Ren",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "理想の女性 = an ideal woman",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "現在に至る = and that is how things stand today"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

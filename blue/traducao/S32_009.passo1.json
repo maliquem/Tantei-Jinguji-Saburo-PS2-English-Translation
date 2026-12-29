@@ -1,0 +1,52 @@
+{
+ "summary": "Office inventory, kitchen corner: small fridge (beer and snacks, ice), trash, sink full of dishes, dish rack (Youko used to clean it), door to restroom, trash bags, water heater, coffee set (Youko used to make coffee), empty cans.",
+ "tone_profile": "Dry, self-mocking inner narration by Jinguji alone in his messy office; short plain sentences; wistful about Youko and the four empty months.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "Menu: return to the investigation? Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0044",
+   "mood": "dry, self-deprecating",
+   "pacing_hint": "Many short object boxes; the mess is a running joke"
+  }
+ ],
+ "invariants": [
+  "Fridge holds only beer, snacks and ice; he eats most meals out.",
+  "Youko used to clean the dish rack and make his coffee."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He misses the collection day; self-blame."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Youko, in memory",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She used to clean it; now nobody does."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "a visitor, hypothetically",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looks like trash dumped, not stored."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

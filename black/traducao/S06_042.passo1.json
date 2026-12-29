@@ -1,0 +1,244 @@
+{
+ "summary": "A bench in Shinjuku Central Park. Chou, the park's friendly, forgetful old homeless man, remembers Jinguji only after a fuss. Jinguji tries to speak to a scarred man on the bench (Nobu), who bolts. Chou explains that Nobu hates strangers because a gang of dyed-hair drunks beat him badly. Chou offers to introduce Jinguji to Nobu if he finds Chou's lost keychain (a pink dog with glasses holding a bat). Also smoking asides, item and menu text, and targets.",
+ "tone_profile": "Plain, warm, no pity in the wording. Chou: slangy, drawn-out, kindly, calls Jinguji 'kid' (兄ちゃん), forgets names. Jinguji: gentle, dry, patient with him. Narration is observant and tender, never pitying.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0062",
+   "mood": "wry, then sober",
+   "pacing_hint": "smoking asides keyed to investigation state; 0047-0061 turn to Hiiragi and the staffing agency"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0084",
+   "mood": "warm, comic",
+   "pacing_hint": "Chou's remarks on smoking; a soggy found cigarette; short exchanges"
+  },
+  {
+   "start_line_id": "0085",
+   "end_line_id": "0144",
+   "mood": "neutral, functional",
+   "pacing_hint": "item and menu texts, Chou's reactions to items"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0168",
+   "mood": "observant, quiet",
+   "pacing_hint": "targets: two or three short boxes each"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0186",
+   "mood": "startled, then warm",
+   "pacing_hint": "Nobu runs off; Chou appears; Jinguji wonders if Chou will remember him"
+  },
+  {
+   "start_line_id": "0187",
+   "end_line_id": "0239",
+   "mood": "warm, comic, then grave",
+   "pacing_hint": "Chou's slow, drawn-out talk; the story of Nobu's scar; the keychain bargain; the walk to Nobu"
+  }
+ ],
+ "invariants": [
+  "The man on the bench has a scar on his forehead matching what Jinguji had heard (0168); he is Nobu. Chou calls him Nobu (0197).",
+  "Nobu flees when approached (0174). Chou: he hates people, though not his own kind (0200); his head scar came from several people with brightly dyed hair, said to be drunks (0202-0207). Keep 'said to be' vague.",
+  "Chou forgets names easily (0191) and recognizes Jinguji by his spiky hair (0192). He has bad eyes (0217), which explains why he cannot read the business card (0114).",
+  "The lost item: a keychain of a pink dog wearing glasses and holding a bat, Chou's favorite (0221, 0226); lost somewhere in the park, he has not left it today (0219). Chou collects badges and keychains (0186).",
+  "The deal: Jinguji finds the keychain, Chou introduces him to Nobu (0212-0225, 0233-0238).",
+  "Chou's name reading is given in kana: ちょう → Chou (0179). Before that he is just an old man (老人).",
+  "Smoking-aside facts follow the same state-gating as S06_034: Hiiragi seems to hold the reason Takehiko disappeared (0056-0057); a staffing agency found Takehiko a job and a home without a referral fee (0060); his wife Mitsuki signed the lease (0061).",
+  "Items: Notebook, Cell Phone, Jinguji's Card, Year-End Gift, Takehiko's Photo, Key Chain (Chou's lost item; the choice is 'Start'; 'Hold Off')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0063",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou is gently scolding: do not light up in front of someone without a greeting first. He calls Jinguji 'kid' (兄ちゃん)."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Want mine, then?' The cigarette turns out to be a found one (0069)."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprised: Chou doesn't smoke, so where did he get cigarettes? Jinguji calls him Chou (長さん)."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Ah...' = 'I see.' (He sees why.) Not a hesitation."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "the cigarette",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "しけってる: soggy, damp.",
+   "subtext": "He takes it anyway out of politeness (0073)."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "おっ死ぬ: a rough 'croak'.",
+   "subtext": "Affectionate warning about lung cancer."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou does not know what a cell phone is (ケータイ), then grumbles about young people using them in public; the world of the early 2000s."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No, nothing': he was about to answer the phone-manners remark."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Can't read the small print; his eyes are bad."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He half-recognizes the face but cannot say where from. Keep it that vague."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nobu",
+   "register_level": "polite to a stranger",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off mid-sentence as the man runs away; the ellipsis stays."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Nobu",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "脱兎のごとく: like a startled hare.",
+   "subtext": "Jinguji is baffled by how fast the man ran off."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ヒゲ: moustache or beard; the text does not say.",
+   "subtext": "Recognizable by hat, whiskers and keychain."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou forgets names; he mutters the name aloud until it clicks (0192-0193). Jinguji's flat reply at 0194 is deadpan."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "おっ立った髪の毛: spiky, standing-up hair.",
+   "subtext": "He recognizes him by his hair."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "a group of people with dyed hair",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou does not know who they were; it is hearsay. 0206: 'apparently drunks'."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "the attackers",
+   "addressee": "Jinguji",
+   "register_level": "slangy, bitter",
+   "register_shift": null,
+   "idiom_or_pun": "いたぶる: torment.",
+   "subtext": "They think they can torment people like us all they want. Quiet bitterness, no pity."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Nobu",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No wonder he's like that': explains his distrust of strangers."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou offers to go with him and introduce him to Nobu; the keychain is the price (0214)."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The inherited line is Jinguji's 'Really?'; it is Chou's voice here, so the voice changes."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou has already forgotten the promise; 0236 he remembers with a laugh."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

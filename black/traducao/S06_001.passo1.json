@@ -1,0 +1,172 @@
+{
+ "summary": "February 6 (Jinguji's 32nd birthday), early morning at the agency. Hazuki, in her school uniform, drops by; she teases about Youko liking him and his birthday, then reveals the real reason: Abe disappeared the night before, after the police released him, slipping a police watch. She is scared. Youko arrives mid-scene and reassures her; Hazuki leaves for school, driven by someone arranged by her father.",
+ "tone_profile": "Starts light and cheeky (Hazuki teasing, birthday jokes, smoking nagging), turns serious without warning when Abe's disappearance comes out; Youko warm, protective; Jinguji short, gruff, caring.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "morning surprise, cigarette bickering",
+   "pacing_hint": "quick, teasing"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0061",
+   "mood": "menu and item text",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0098",
+   "mood": "birthday teasing, Youko jokes, awkward cheer",
+   "pacing_hint": "playful, brisk"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0108",
+   "mood": "Hazuki hesitates, hiding something",
+   "pacing_hint": "halting, trailing off"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0130",
+   "mood": "shock, fear, reassurance, a quiet goodbye",
+   "pacing_hint": "slower, serious, short lines"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0148",
+   "mood": "Youko's quiet concern, small talk",
+   "pacing_hint": "gentle"
+  }
+ ],
+ "invariants": [
+  "Date is February 6; it is Jinguji's birthday, he is turning 32; Hazuki is 16 ('twice my age').",
+  "Abe disappeared 'late last night', after being released by the police; the Ninomiya family was told this morning. A police guard was watching him and he slipped away.",
+  "Hazuki came to the office by car arranged by her father; she then goes on to school.",
+  "Hazuki's visit started as 'dropping by' before school; she says she heard Jinguji's birthday from Youko.",
+  "Youko normally starts work at 9; today she arrived early 'by chance'.",
+  "Hazuki thinks Youko likes Jinguji (woman's intuition); Jinguji does not confirm or deny. Hazuki starts to say 'But Jinguji…' and is cut off by Youko's arrival.",
+  "Hazuki invites him to meet at Alta in Shinjuku after school (birthday present).",
+  "Jinguji does not smoke when Hazuki is serious; the news puts cigarettes out of his mind: 'Abe has run away'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "day card",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Day card (see Decisions list in method): one English line per Japanese line, colored, no leading spaces."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Youko",
+   "addressee": "Hazuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji: 'Obviously.' Answering Hazuki's question whether Youko ever stays overnight."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "casual, probing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hazuki asks what he really thinks of Youko; abrupt, teasing."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "女のカン",
+   "subtext": "She is deliberately making a grown-up claim."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "オジサン",
+   "subtext": "Calls him 'old man/mister' to tease, not an insult."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "イジケてる、あたしの２倍",
+   "subtext": "He is sulking because he is twice her age (32 vs 16)."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offer to buy him a birthday present, a cover for the real reason."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "trails off",
+   "idiom_or_pun": null,
+   "subtext": "Hazuki's hesitation shows she hasn't come out with the real news. Keep her halting."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Abe",
+   "addressee": "Jinguji",
+   "register_level": "casual, shaken",
+   "register_shift": "from teasing to serious",
+   "idiom_or_pun": "失踪したらしい",
+   "subtext": "'Apparently disappeared' (hearsay): she wasn't there; it came through her family."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Abe",
+   "addressee": "Hazuki",
+   "register_level": "polite, soothing",
+   "register_shift": null,
+   "idiom_or_pun": "あの人",
+   "subtext": "'That man' = Abe; Youko can't be sure he is a threat, only that he can't reach them easily."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Hazuki",
+   "addressee": "Youko",
+   "register_level": "casual, subdued",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The echo is another speaker's 'Yeah…'; here a young, frightened girl."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Hazuki's father",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "人に頼んでくれて",
+   "subtext": "He asked someone (a driver / acquaintance) to bring her."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She waves and leaves."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

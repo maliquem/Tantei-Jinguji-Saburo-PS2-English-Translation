@@ -1,0 +1,166 @@
+{
+ "summary": "Kumano's deduction quiz. He sets up: the victim's cigarette butts under the snow showed it was murder, using the snow. The player answers step by step: crime not accident, the victim smoked (and stood still, not walking), walked crouched on the back path to avoid being seen, so reasons are a limited set; cause suffocation by snow; method: snow-melting system, switch in the locked men's changing room, bait: a naked woman inside; culprit Anno (22, staff, has the key). Wrong choices are mocked with the same patience.",
+ "tone_profile": "Teacher-like TV-detective banter: Kumano bluff, scolding, funny, pleased when right.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "self-congratulating, then playing host",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0074",
+   "mood": "scolding, nudging",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0135",
+   "mood": "teaching, quick",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0268",
+   "mood": "teasing, scolding, then pleased",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0269",
+   "end_line_id": "0288",
+   "mood": "neutral, procedural",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Cigarette butts from under the snow prove it was murder; the victim smoked several, so he stayed in place a long time (not caught while walking).",
+  "Victim took the back path crouching to avoid being seen: hedge a bit over 1 m, workers never saw him. So he did not want to be seen.",
+  "Reasons to come: bathe, walk, meet someone, peep, search for something; only peeping fits (a trap to keep him still).",
+  "Cause of death: suffocation under snow. Method: snow-melting system switch of the men's changing room, which was locked; only staff Anno or Kuwashima had keys.",
+  "Bait: the culprit stripped in the men's changing room so the victim peeped and stayed.",
+  "Culprit: Kaori Anno (22). Iizuka (55) has no key; Kuwashima (shown as 44 here, 42 elsewhere) cannot play the woman; the Quartet always together; Hanateshigawara is the investigator (a joke answer).",
+  "The victim was a womanizer; he wore sandals and a yukata (normal).",
+  "Only the correct 'Anno' path ends with approval; options: 'The Culprit Smoked' is wrong, 'The Victim Smoked' is right."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "灰色の脳細胞 = 'little grey cells' (Poirot)",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "sheepish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admits only circumstantial evidence and that the culprit's confession helped."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "結果オーライ = all's well that ends well",
+   "subtext": null
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "exasperated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Accuses the player of picking wrong on purpose."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "comic",
+   "register_shift": null,
+   "idiom_or_pun": "ペッチャンコ = squashed flat",
+   "subtext": "Self-interrupting: the victim was not run over."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "comic",
+   "register_shift": null,
+   "idiom_or_pun": "ブクブクブク = bubble sounds",
+   "subtext": null
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Instinct of a man': the trap used the victim's weakness."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "ストライクゾーン = strike zone (a man's taste in women)",
+   "subtext": "A joke about a 55-year-old woman as bait."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "ピチピチギャル = a lively young woman",
+   "subtext": null
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "comic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Interrupts himself: imagines Kuwashima stripping."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "アホかね = 'Are you daft?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "渋みの走る = rugged, dignified",
+   "subtext": "Age 44 vs 42 in S23_020: keep as written."
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "deflated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He gives up because the player named the investigator."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

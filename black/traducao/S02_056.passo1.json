@@ -1,0 +1,93 @@
+{
+ "summary": "Hazuki, caught again, talks with Jinguji outside: he makes it clear he will not promise not to take her home. She asks for a card, then asks to go to his office. Ends with Jinguji remembering he called Youko over and phoning her before they walk to the office.",
+ "tone_profile": "Same sparring as S02_051; lighter and quicker, a few lines reworded versions of the same exchange.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wry relief",
+   "pacing_hint": "she relaxes, he stays firm; smoking aside"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0043",
+   "mood": "dry",
+   "pacing_hint": "item texts and her reactions"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0105",
+   "mood": "sparring",
+   "pacing_hint": "argument about running away and the deal"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0108",
+   "mood": "brisk",
+   "pacing_hint": "wrap-up on a practical note"
+  }
+ ],
+ "invariants": [
+  "Jinguji will not promise he won't take her home; depends on her reason.",
+  "He asks 'What was your reason?' and offers to hear her out.",
+  "He calls Youko by phone before heading to the office with Hazuki; he had earlier called her to the public toilets.",
+  "Hazuki, on seeing the visitor pass, says 'Huh? That's…' (she recognizes her father's hospital)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0035",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She recognizes the visitor pass of her father's hospital and reacts."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "family-respectful",
+   "register_shift": null,
+   "idiom_or_pun": "二宮先生 = Dr. Ninomiya; here he names her father as the doctor/hospital director, not 'your father'",
+   "subtext": "Variant of S02_051/0144; keep it a name-with-title."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それは保証できない = 'I can't guarantee that'",
+   "subtext": "A flat refusal to promise."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "流行らない = not in fashion",
+   "subtext": "'That's out of style these days': she mocks his loyalty."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それでいいわ = 'that's fine', grudging",
+   "subtext": "She accepts his terms."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": "(thought)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He realizes Youko may already be coming to the toilets; this is the reason for the call."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

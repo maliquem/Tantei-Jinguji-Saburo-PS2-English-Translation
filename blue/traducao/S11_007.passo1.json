@@ -1,0 +1,89 @@
+{
+ "summary": "Jinguji's office (study, workroom, rooms) in a branching, state-driven block. He fetches cigarettes, then reacts to where the case stands: Eddie woke up, Aiko, the Lifeboat people, Kuki's arrest (Hasegawa, Kuki in custody, Yodobashi, the press, Kuma). Mostly one-line mood reactions, no jokes.",
+ "tone_profile": "Dry first-person noir narration, past tense. Tired, wry, plain words. Pure interior thought, no dialogue except a two-line exchange with Hasegawa.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "quiet routine",
+   "pacing_hint": "short, flat; cigarette ritual"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0094",
+   "mood": "worried, resolved",
+   "pacing_hint": "short thought pairs; mood varies with which clue he just got"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0195",
+   "mood": "idle description of the room",
+   "pacing_hint": "slow, mundane, light self-mockery"
+  }
+ ],
+ "invariants": [
+  "Eddie regained consciousness once (0013-0018); he refused the song search and Jinguji will continue anyway (0029-0030): keep each variant as its own state, no cross-reference between branches.",
+  "The Pale Horse = 『蒼ざめた馬』 (0047), one of three things he does not understand: the attack two days ago, Eddie and Aiko, the Pale Horse.",
+  "Kuki is under arrest for murder (Hasegawa, court-appointed lawyer, 0049-0059); Kuki is the one jailed (0058-0061, 0086).",
+  "Kuma is not in at Yodobashi; the 'she' Jinguji will visit instead is Miyoshi (0067-0069).",
+  "Genda is dead and tied to Lifeboat members through Kuki's blackmail list (0080-0084).",
+  "The attack happened 'the day before yesterday' (一昨日)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Three unknowns in a list; 『蒼ざめた馬』 is the title/organization: The Pale Horse."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji asks leave before doing something in front of the guest (a polite 'Excuse me'); 0050 Hasegawa invites him: 'Please, don't hold back.' Do not specify the action."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What a sorry sight' about Kuki jailed; 0059 irony: society might be better off with him kept inside."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "the press",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "格好のネタ: ネタ = material/story, cynical journalism slang, no pun",
+   "subtext": "Police scandals are prime fodder for the media; 0066 this is the second time for Yodobashi Station."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same thing happened years ago (the earlier case of the series); Kuma's grief for the police he loves."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His usual boisterousness (豪快さ) has gone quiet; Jinguji will question him without holding back."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

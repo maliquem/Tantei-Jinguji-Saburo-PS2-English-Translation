@@ -1,0 +1,44 @@
+{
+ "summary": "Day at the demolition site where Yokoyama works. He is not in sight. Smoking thoughts repeat S11_017. Descriptions of noise, the building being torn down and a wagon.",
+ "tone_profile": "Dry, plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "mild disappointment",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0062",
+   "mood": "neutral, observational",
+   "pacing_hint": "mostly ready"
+  }
+ ],
+ "invariants": [
+  "Yokoyama (construction worker, formerly homeless) is not visible; 今日は当番じゃない = maybe it's not his shift today. Keep it a guess.",
+  "No vending machine nearby: he cannot buy a new pack (ready).",
+  "Noise from demolition drills means nobody can overhear a talk (0054)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "当番 = his turn on duty / his shift",
+   "subtext": "a casual guess; he does not know Yokoyama's schedule"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "よしとする = settle for it, call it good",
+   "subtext": "he finds a bright side in the noise: no one can overhear; keep the shrug of the last box"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

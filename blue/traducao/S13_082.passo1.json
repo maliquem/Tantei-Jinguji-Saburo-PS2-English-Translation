@@ -1,0 +1,54 @@
+{
+ "summary": "Outside the Tokyo Detention House by day: Jinguji goes to see Kuki; he muses on the wall, sky and being close to ending up there himself.",
+ "tone_profile": "Bleak, dry; unease about prison walls.",
+ "beats": [
+  {
+   "start_line_id": "S13_082_0000",
+   "end_line_id": "S13_082_0119",
+   "mood": "arrival, unsolved lead, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_082_0120",
+   "end_line_id": "S13_082_0137",
+   "mood": "cold unease before the walls",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "He goes to the reception to request a visit with Kuki.",
+  "The detention house was a prison in the Meiji era; brick walls remain; it is being rebuilt.",
+  "Jinguji himself could have been locked up here (as the suspect in Gamou's case).",
+  "Rainy season (梅雨) still not declared over."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_082_0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「無駄骨」",
+   "subtext": "A wasted effort."
+  },
+  {
+   "line_id": "S13_082_0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「俺もここへ入れられる可能性があった」",
+   "subtext": "He could have been sent here after his arrest in the Gamou case."
+  },
+  {
+   "line_id": "S13_082_0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「梅雨が明ければ」",
+   "subtext": "When the rainy season ends; weather motif."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

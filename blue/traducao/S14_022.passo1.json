@@ -1,0 +1,19 @@
+{
+ "summary": "Park South Side, dusky daytime. Unready: arrival 0000, 0001, Surroundings, Walkway, Streetlight, Building (0149). Mood: the park is slowly regaining people after the rain.",
+ "tone_profile": "Gray, hushed; personification of lamps and buildings in dry narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0149",
+   "mood": "dim, hushed",
+   "pacing_hint": "short descriptive pairs"
+  }
+ ],
+ "invariants": [
+  "Place label: Park South Side.",
+  "Streetlights are not yet on; the sky is dark with clouds.",
+  "Back visit (0001) says he returned to the south side of Central Park."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

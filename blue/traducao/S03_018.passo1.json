@@ -1,0 +1,93 @@
+{
+ "summary": "Free-roam, day 2 (and later): outside Gamou's apartment building (the マンション). Opening says Jinguji came to watch Gamou but does not expect him to be in; on return, he left the building and Gamou was out, as expected. Smoking variants (buying a pack from a vending machine, 'no money for it' variant), targets: surroundings (Shinjuku skyline: Metropolitan Government Building, Opera City), the building, the entrance, the bike lot (picks up a keychain), map choices (go inside, other place, Yodobashi, Central Park, Shinjuku West Exit).",
+ "tone_profile": "Plain, tired, wry; short noir descriptions; the rain is constant.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "low expectation",
+   "pacing_hint": "short, two boxes max"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0075",
+   "mood": "idle",
+   "pacing_hint": "cigarette and ambience variants"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0132",
+   "mood": "neutral",
+   "pacing_hint": "menu and place choices"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0157",
+   "mood": "observational, a touch uneasy",
+   "pacing_hint": "target descriptions; the keychain pick-up at 0153-0155"
+  }
+ ],
+ "invariants": [
+  "Gamou is not at home; Jinguji is only watching (cf. 0000-0004), not confronting him.",
+  "The keychain he finds (0153-0155) becomes an item (キーホルダー = keychain) that later goes to Chou; keep the plain word 'keychain'.",
+  "Place names in choices: 淀橋署 = Yodobashi Police Station (map label per the lot decisions), 新宿中央公園 = Central Park, 新宿駅西口 = Shinjuku West Exit; 中に入る = go inside; 他の場所へ = go elsewhere.",
+  "Pack-purchase boxes: he buys his usual red-package Marlboro from a vending machine (0013, 0015); no brand claim beyond Marlboro."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has no money for even one pack; this variant is an alternate state, not a contradiction with winning the lottery later."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "都庁 = Tokyo Metropolitan Government Building; オペラシティー = Tokyo Opera City",
+   "subtext": "The skyline reminds him this is still Shinjuku."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "無理もない = 'no wonder'",
+   "subtext": "Gamou is restless (his fresh release from prison). He is not literally sitting still anywhere."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "マンション (apartment building) vs アパート",
+   "subtext": "Slightly old but respectable; too respectable for someone like Gamou."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No mail piling up, so other residents live there too (not only Gamou)."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "万が一にも = not even by a one-in-ten-thousand chance",
+   "subtext": "The scooter definitely is not Gamou's."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

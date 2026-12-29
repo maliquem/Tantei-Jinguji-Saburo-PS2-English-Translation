@@ -1,0 +1,127 @@
+{
+ "summary": "At Sawaguchi's door in the apartment building. He stops outside; smoking refused, shared recap thoughts (= S08_015). Descriptions: the door (mail slot, no newspapers, peephole, lock easy to pick), the intercom, the nameplate (lives alone, burglar marks), the electricity meter (spinning fast: Sawaguchi is probably at home and pretending to be out).",
+ "tone_profile": "Dry, professional detective details with small self-mocking beats; polite about not ringing late.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0092",
+   "mood": "hesitant",
+   "pacing_hint": "Arrival; no smoking; shared recap thoughts; save"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0122",
+   "mood": "observant, practical",
+   "pacing_hint": "Door, intercom, nameplate, meter: tiny inferences"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. The nameplate says 澤口 忠雄 (Tadao Sawaguchi) and only one name: he lives alone.",
+  "Boxes 0015-0054 are the shared recap thoughts (= S08_015/0022-0061).",
+  "He rings and gets no answer, yet the meter suggests Sawaguchi is home (居留守 = pretending to be out)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「郵便受け」 = mail slot",
+   "subtext": "At the lower part of the door."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「一部も新聞が入ってない」 = not a single paper in the slot",
+   "subtext": "So he has not gone away on a long trip."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "subtext": "Unless he never took a newspaper."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ピッキング」 = lock picking",
+   "subtext": "This lock type is weak against it."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「内鍵を含めて２個以上」 = two or more locks, counting the inside lock",
+   "subtext": "Horizontal keyholes are harder to pick than vertical ones."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "Self-chiding."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "subtext": "A plain chime type; if Sawaguchi works with sound he might not hear it."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "subtext": "A handset type: you can talk once the other lifts the receiver."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「さすがに」 = even I",
+   "subtext": "He thinks calling at this hour is rude."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "He will try once more."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "subtext": "Two lines of ellipsis: a silent pause after ringing, no answer."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「澤口　忠雄」 = Tadao Sawaguchi (nameplate)",
+   "subtext": "Only one name, so he lives alone."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「謎の記号」 = mysterious marks",
+   "subtext": "Left by burglar gangs or salesmen to record the state of the house."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "subtext": "Salesmen are harmless; burglars need attention."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「みるよう」 (typo for みよう)",
+   "subtext": "He will check his office nameplate too; he owns nothing worth stealing."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「探偵のイロハ」 = the ABCs of detective work; 「居留守」 = pretending to be out",
+   "subtext": "One way to tell is to read the electricity meter."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "subtext": "Fast spinning means high usage, so Sawaguchi is probably inside."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "subtext": "Says 'probably at home' (多分在宅中)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

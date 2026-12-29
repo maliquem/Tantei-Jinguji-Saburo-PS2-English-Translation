@@ -1,0 +1,59 @@
+{
+ "summary": "Jinguji peeks into the lottery booth: the young salesgirl (Kisae) is doing her nails; she answers in 2000s gal slang, says rainy days slow sales and she doesn't watch her surroundings; he thinks greed is scary and decides to try his luck. Most of the block is already translated.",
+ "tone_profile": "Light comic: gal talk with drawn-out ‘~’, dry narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "casual, curious",
+   "pacing_hint": "brief opening"
+  },
+  {
+   "start_line_id": "0365",
+   "end_line_id": "0369",
+   "mood": "cheerful, careless",
+   "pacing_hint": "chatty, drawn-out vowels"
+  },
+  {
+   "start_line_id": "0380",
+   "end_line_id": "0382",
+   "mood": "wry, tempted",
+   "pacing_hint": "short musing, then decision"
+  }
+ ],
+ "invariants": [
+  "The clerk is Kisae Oota; gal slang of the early 2000s; she is devoted to selling tickets and does not look at her surroundings.",
+  "Business is slow although it is not raining.",
+  "Jinguji does not expect another million but decides to buy a ticket."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0366",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "very casual gal speech",
+   "register_shift": null,
+   "idiom_or_pun": "‘って感じ〜’ = kinda like",
+   "subtext": "she means rain lowers sales; the next line notes it's not raining and still slow"
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal speech",
+   "register_shift": null,
+   "idiom_or_pun": "‘ケンメー’ = 懸命 in slang; ‘モン’ = sentence-final emphatic",
+   "subtext": "claims devotion to selling and not noticing anything else; do not make it a lie"
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "‘欲というのは恐ろしい’ = greed is terrible",
+   "subtext": "self-aware"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

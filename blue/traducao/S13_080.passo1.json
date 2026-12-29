@@ -1,0 +1,62 @@
+{
+ "summary": "Night at Yabunaka's apartment building: the neighborhood is dark and quiet, bikes locked, a utility pole; Jinguji nudges himself to get to Takashina.",
+ "tone_profile": "Lonely, gloomy; wry details.",
+ "beats": [
+  {
+   "start_line_id": "S13_080_0000",
+   "end_line_id": "S13_080_0123",
+   "mood": "arrival, reminder of Takashina, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_080_0124",
+   "end_line_id": "S13_080_0143",
+   "mood": "dim residential night",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "None of the rooms show light; he wonders whether the residents come home at this hour.",
+  "Bikes are locked on the front wheel because of thefts.",
+  "Choices: Hanazono Shrine, Lifeboat, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_080_0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「静けさを装っている」",
+   "subtext": "Feigning calm like the shrine nearby; slight personification."
+  },
+  {
+   "line_id": "S13_080_0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「寄り道も悪くはない」",
+   "subtext": "Detours are fine, but it is time for Takashina."
+  },
+  {
+   "line_id": "S13_080_0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ママチャリ」",
+   "subtext": "Ordinary city bikes (mom bikes)."
+  },
+  {
+   "line_id": "S13_080_0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ＰＨＳ」",
+   "subtext": "PHS (a 2000s mobile network); keep as PHS."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

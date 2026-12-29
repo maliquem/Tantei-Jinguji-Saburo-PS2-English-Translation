@@ -1,0 +1,59 @@
+{
+ "summary": "Under the footbridge on the south side of Shinjuku Central Park, the place Jinguji passed fleeing as a suspect after Gamou's death. Shared smoking/recap boxes and descriptions: the dark walkway, the streetlight, the grey sky; dreary callbacks to that night.",
+ "tone_profile": "Dark, brooding, introspective; Jinguji's gloom matches the sky.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "uneasy",
+   "pacing_hint": "arrival under the footbridge, nobody around"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0137",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps, menus"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0158",
+   "mood": "brooding",
+   "pacing_hint": "descriptions that echo the night of the escape; heavy sky"
+  }
+ ],
+ "invariants": [
+  "This is where Jinguji ran during his flight as a suspect; he followed a saxophone sound at night (callback to meeting the sax player).",
+  "It is daytime now but the place still feels dark; the streetlight is off.",
+  "No one is around in this branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Callback: that night he came here in the dark, guided by the sound of a sax (サックスの音)."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "被疑者 = a suspect",
+   "subtext": "Better never to have the experience of fleeing as a suspect."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Depressing to think of clouds covering the endless sky."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

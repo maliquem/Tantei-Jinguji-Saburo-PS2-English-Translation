@@ -1,0 +1,43 @@
+{
+ "summary": "South side of the park. Solitary walk in the rain. Smoking boxes. Targets: surroundings, walkway, streetlight (letter M scratched on it), buildings.",
+ "tone_profile": "Hushed, contemplative; personifies objects; a small clue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0124",
+   "mood": "habitual, damp",
+   "pacing_hint": "smoking boxes echo S03_011"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0155",
+   "mood": "contemplative",
+   "pacing_hint": "streetlight 0147-0150 clue"
+  }
+ ],
+ "invariants": [
+  "M = the letter on the streetlight at the park's south side (0149), in {c2}…{c0}.",
+  "Passers-by use the underground passage to avoid the rain (0133)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "the streetlight",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Personification: looking at a streetlight by day would be impolite; it shows itself only when lit."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ｍ",
+   "subtext": "Cipher letter; see S03_011 note."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

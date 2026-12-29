@@ -1,0 +1,71 @@
+{
+ "summary": "System messages for the PS2 memory card and the password screen: confirm quit, checking card, corrupted data, choose slot, format, save, load, overwrite, no data.",
+ "tone_profile": "Neutral, standard console system text; short, imperative, no humor.",
+ "beats": [
+  {
+   "start_line_id": "S45_000/0000",
+   "end_line_id": "S45_000/0013",
+   "mood": "procedural",
+   "pacing_hint": "card check and format"
+  },
+  {
+   "start_line_id": "S45_000/0014",
+   "end_line_id": "S45_000/0031",
+   "mood": "procedural",
+   "pacing_hint": "save and load, errors"
+  },
+  {
+   "start_line_id": "S45_000/0032",
+   "end_line_id": "S45_000/0037",
+   "mood": "procedural",
+   "pacing_hint": "data selection and warnings"
+  }
+ ],
+ "invariants": [
+  "Always 'memory card (PS2)' for メモリーカード（ＰＳ２）; do not shorten to just 'memory card' in one box and not in another.",
+  "Slot 1 and slot 2 (メモリーカード差込口１/２); box 0030 says the card is not in slot 1, 0031 not in slot 2.",
+  "A new save needs at least 95 KB of free space (0025, 0029); keep 95 KB.",
+  "Game title in 0004 and 0036: 『探偵　神宮寺三郎　ＫＩＮＤ　ＯＦ　ＢＬＵＥ』 = 'Tantei Jinguji Saburo: Kind of Blue' (use one form everywhere).",
+  "Warnings not to remove the card (0003, 0012, 0017, 0023) keep the same wording each time.",
+  "The choices はい/いいえ with a leading full-width space (0010, 0011) are layout only; 0034/0035 are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "パスワード = the password screen (title-screen password/data), not a login password",
+   "subtext": "'Quit the password screen?'"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the game's own password data (not the PS2 card) is damaged"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "data may have been lost: sterner than 0024 (data may be corrupted)"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks before overwriting existing data"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

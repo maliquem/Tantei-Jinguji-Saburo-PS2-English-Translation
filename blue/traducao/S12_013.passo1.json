@@ -1,0 +1,61 @@
+{
+ "summary": "At the lottery booth: Kisae (the clerk) with gal slang, ignoring him, chatting about her boyfriend, calling him 'the million-yen mister'. Branches of talk and refusals.",
+ "tone_profile": "Comic, bubbly gal slang (early 2000s) against Jinguji's dry replies.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0227",
+   "mood": "comic",
+   "pacing_hint": "banter and snubs"
+  },
+  {
+   "start_line_id": "0228",
+   "end_line_id": "0275",
+   "mood": "light",
+   "pacing_hint": "chatter and the urge to gamble"
+  }
+ ],
+ "invariants": [
+  "The clerk is Kisae; she calls him 'mister' and 'the million-yen mister' (0228).",
+  "Slang uses ベリ = 'veeery'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0219",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "PUN (sound+writing hybrid): 「アウトオブ眼中」 = English 'out of' + 眼中 (field of vision/consideration), a made-up gal phrase for 'not on my radar'. Role: gag, echoed by Jinguji's puzzled repeat in 0220.",
+   "subtext": "The ready English 'out-of-eyeball' keeps the same shape; if rewritten, keep both lines linked (e.g. 'out of sight' mash)."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "Repeats her mashup as a question.",
+   "subtext": "Must echo the exact phrase of 0219."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "Nickname 「１００万円のオジサン」 = 'the million-yen mister' (from the big scratch win).",
+   "subtext": "Jinguji hates the nickname (0229). Keep it consistent."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "drawling slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hmm, nothing special~': she answers without effort: no clue is given on that branch."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

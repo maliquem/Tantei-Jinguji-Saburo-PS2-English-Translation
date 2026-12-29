@@ -1,0 +1,68 @@
+{
+ "summary": "Night at Shimizusou under street lamps; the pavement is worn and graffiti reading THCJ stands out, seemingly meaningless. Thinking of Takehiko's room, Jinguji pictures a man who lived there unaware he was being deceived, even grateful to 'them'.",
+ "tone_profile": "Wistful, cold air, a note of bitterness.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "routine",
+   "pacing_hint": "smoking boxes"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0053",
+   "mood": "observational",
+   "pacing_hint": "examine texts, graffiti"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0058",
+   "mood": "melancholy",
+   "pacing_hint": "Takehiko's room"
+  }
+ ],
+ "invariants": [
+  "The graffiti reads THCJ (0052), a bonus-menu password: write it in ASCII and do not explain it; Jinguji sees no meaning in it.",
+  "Jinguji believes Takehiko did not know he was being deceived and was even grateful to 'them' (0056-0057); keep 'them' vague.",
+  "Smoking boxes: Jinguji has no spare pack and no vending machine nearby; 'I lit a cigarette' is the fixed series line. He is due at a bar on Yasukuni Street to give a report, so he must not linger (0014-0015)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "{c2}ＴＨＣＪ{c0}: four full-width capitals; keep the marks",
+   "subtext": "Write THCJ. 特に意味のない言葉 = a word with no particular meaning."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "落書きに大した意味などそもそもない = graffiti rarely means much",
+   "subtext": null
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "奴らにだまされているとは知らずに = not knowing he was being deceived by 'them'",
+   "subtext": "奴ら is the unnamed group behind it all; do not name it."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "感謝さえしながら = even feeling grateful",
+   "subtext": "Bitter irony."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

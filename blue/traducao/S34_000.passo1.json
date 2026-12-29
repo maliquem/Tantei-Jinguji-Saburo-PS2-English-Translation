@@ -1,0 +1,568 @@
+{
+ "summary": "Jinguji's notebook. UI prompts (mark limit, close the notebook, dates June 2 to July 8), then a log of the whole case in terse notes, from the cancelled jobs and the cat through Gamou's death, Eddie's tune, the Lifeboat, Genda's killing and its solution, to Eddie's death, Toba's death and Imaizumi's call; then 'approach' advice for dealing with Sai, Momoi, Sawaguchi, Toyama, Kuki, Asahina and others.",
+ "tone_profile": "Terse, factual note-taking by a tired man: sentence fragments, question marks for guesses; the tips section is practical and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "Interface prompts",
+   "pacing_hint": "Short UI text"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0040",
+   "mood": "Calendar dates",
+   "pacing_hint": "One label per day, June 2 to July 8"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0070",
+   "mood": "Opening: Gamou's investigation, his death, the arrest",
+   "pacing_hint": "Terse notes, note-taking style"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0112",
+   "mood": "Eddie's tune; Aiko; the Lifeboat; Genda's death",
+   "pacing_hint": "Terse; facts and open questions"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0160",
+   "mood": "Genda's death, the five, Kuki, the Pale Horse; Jinguji's deduction",
+   "pacing_hint": "Terse; deduction written plainly"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0175",
+   "mood": "Finale: Aiko's disappearance, Eddie, Toba",
+   "pacing_hint": "Terse; sparse"
+  },
+  {
+   "start_line_id": "0176",
+   "end_line_id": "0217",
+   "mood": "Approach tips for dealing with people (caderno de abordagem)",
+   "pacing_hint": "Advice in short phrases, third person"
+  }
+ ],
+ "invariants": [
+  "This block is Jinguji's notebook: dated daily entries and a log of events, then 'approach' advice per person. Style: terse notes, no full narration; ＜…＞ lines are headings; ・ marks bullets; leading spaces are indentation.",
+  "Each entry is one case of the notebook for a day or event; its facts must match the scenes: do not add or drop facts.",
+  "Words inside {m}…{/m} are the words the notebook collects: keep all marks once each, around the equivalent English word.",
+  "0000-0003: UI. Marks can only be placed in up to 10 places (0000); 'Close the notebook?' Yes / No (0001-0003).",
+  "0004-0040: date labels June 2 to July 8; the original pads single-digit days with a full-width space for alignment: use plain English dates (June 2 ... July 8) like the day cards.",
+  "Names: Jinguji, Kuma (熊さん, Kumano), Youko, Imaizumi, Gamou, Momoi, Kuki, Yodobashi, Eddie (Masakuni Edo), SO-WHAT, Ren Asahina, Shimizu (Manami Shimizu), Ishigami, Fuyuki, Tokiwa, Tsutsumi, Sawaguchi, Toba, Maeda, Mika, Sai, Aiko Hibino, Toyama (Kouji Toyama), Kobayashi, Karasuhama, Hasegawa, Genda (Teruyoshi Genda), Miyoshi, Togashi, Gouzou Fuurin, Aoyama, Nishiwaki, Mizuno, Chou.",
+  "Chau (周) and 周達 = 'Chau and the others'; the five: Yiu-ming Chau (35, guide), Motoharu Saiga (42, former local civil servant), Teruo Takashina (50, punching-bag service), Kenichi Yabunaka (23, former color gang member), Emiko Asou (28, former jewelry store clerk).",
+  "The Pale Horse = 蒼ざめた馬; Heisei Restoration = 平成維新; Revelation chapter 6 verse 8 = 黙示録第６章第８節; the dying message 『６―８』 = 6-8.",
+  "Song: “Blue Over the Blue” (『ブルー、オーバー・ザ・ブルー』); boat: APOCALYPSE; studio: White Road (South Exit); jazz bars and shops: Satin Doll (Yasukuni Street), Alto Music (Fuyuki), Jazz Club Django (in the matchbook, Shinjuku Gyoen).",
+  "Mystery fairness: the man at Yodobashi station is only 'the man' (男) until 0115 (Togashi) and 0134 (his true role); the woman at Eddie's bedside (0071) is not named; 0158-0159 (Genda's suicide and the six's plan) and 0150 are late revelations: keep each entry as vague as the text until it says it.",
+  "Entries 0172, 0199 and similar continue the previous heading: no ＜＞ header; keep that."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the game (system)",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "マーク = bookmark/mark placed on notebook items; limit 10."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prompt in Jinguji's voice (narrator): 'Should I close the notebook?'"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "依頼人：猫 (client: Cat) as a joke",
+   "subtext": "Joke note: the 'client' is the cat; 居候 = freeloader / lodger; とりあえず置いておく = 'let it stay for now'."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Phone call from Imaizumi: apparently a job.'"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "監視 and 行動の監視 here: watching/surveillance of Gamou's movements; 立ち回り先 = places he usually goes; the memo and photos are given by the client."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ブックマッチ = matchbook, dropped by Gamou (Jazz Club Django)."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma acted odd; 'Is this guy the cause?'"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ダニ (tick) = parasite",
+   "subtext": "ダニ = parasite (Kuki's term for Jinguji); 'the man' who watched him at the reception stays unnamed."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'old men' are SO-WHAT; the job: find Eddie's tune; accepted on condition that Gamou's case comes first."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心中 (joint suicide) used loosely at this point",
+   "subtext": "心中 here = the son and his wife died together; the later truth (a stabbing and a suicide) comes in 0150; 絶縁状態 = estranged."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question marks are open questions: the cause of death 'a gunshot?'; the meaning of 6-8."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新宿は２５年ぶり = first time in Shinjuku in 25 years."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "逮捕 here: Kuma 'caught him there and then'; keep it as 'arrested/taken in' the way the scene does."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Held and questioned by Kuki; released suddenly at night; Kuma explains; a video of the killing was sent."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Men surround him; one holds a Pegasus origami; the question marks are Jinguji's guesses ('the man who met Gamou at Django?', 'recruitment to The Pale Horse?')."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The man who came' = the same unnamed man; he says it has only just begun (始まったばかり)."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ＩＣＵ (full-width) = ICU; 'the woman watching Eddie' is unnamed (Aiko)."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ベース用の楽譜 = sheet music for the (guest) bass: keep as written even though Eddie is a tenor (original contradiction)."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'その際に局のテープを持っていった' = at that time (when Eddie was recorded) he took the station's tape; the previous clause is missing, so the sentence is a bit disconnected: keep it plain; 防衛庁 = Defense Agency."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "少ししか録音できなかった = I was able to record only a little (Jinguji recorded it secretly)."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "エディが演奏するのを嫌がっている？ = it seems Eddie is unwilling to play (the song / on the record); a question left open."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "殺されかけた = nearly killed (by his brother); 放浪の旅 = wandering."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Mika (via Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "３年前刑務所にいた: Aiko was in prison three years ago; Mika does not know the crime."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "とりあえず頼む = 'ask him for now'."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toyama: friends since junior high; Aiko 'hates jazz'; went to the US after the accident three years ago because she knew nobody there."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "元地方公務員 for Saiga (the file says traffic guard; bank): keep as written. Colour gang = street gang with team colors."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko went to New York to help a friend, met Aiko there and asked for counseling."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Told to cancel' with no stated speaker; the client wants to continue; とりあえず = 'for the moment'."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki visited to receive information; he denies; 黙秘 = he stays silent on whether Genda was an informant; 匿名の１１０番通報 = anonymous 110 (emergency) call."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "部屋には受け取るものがあって訪れた = he went to Genda's room because there was something to collect."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt 2 compares the knife's near-vertical angle with the height difference; 即死とはいえ死後硬直後に動かないか is a loose question: 'even if instant, wouldn't the body move before rigor mortis set in?'"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ユスリ / タカリ",
+   "subtext": "ユスリもしくはタカリ = extortion or sponging/mooching; 周達 = Chau and the others."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aiko was Genda's counselor (担当者); the person on duty the day before yesterday is known to Sai."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'推理に無理がある？' = 'Is my reasoning a stretch?'"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "名刺入れ = card case, 牛革 = cowhide; later (0153) the same leather is called Kuki's wallet: keep as written."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "特務１課 = Special Affairs Unit 1; 内部監察官 = internal affairs inspector; 内偵 = secret investigation."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "証拠のビデオを突きつけられる = I was confronted with the video evidence; she gives her alibi (11 p.m. to 2 a.m.)."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi seized the MO at the Pale Horse hideout and was abducted right after giving it to Gouzou; the exchange is MO for Imaizumi."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Description of The Pale Horse (a secret group of underbosses, backed by politics and business); write as notes."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The only one he could squeeze was Aiko'; she plans to marry."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aiko's past: her mother and Eddie had a relationship; Aiko learned at ten; mother stabbed father and killed herself; Aiko did not come home that time; the song was co-written by Eddie and Aiko's father."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腫殤 = 腫瘍",
+   "subtext": "腫殤 is a typo for 腫瘍: tumor."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The leather on the knife handle matches Kuki's wallet, stolen days ago; 'the bank that was hit' filed a hacking report."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The calendar is hung at an odd spot; a scar about 2 cm across, 130 cm from the floor; Genda is about 170-180 cm."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The deduction (late revelation): Genda put the knife to his back against the wall and threw himself at it; the six stole Kuki's wallet and wrapped it round the knife; hacking to create a fictitious account explains the missing passbook."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "罷免 = dismissal; 不起訴 = not prosecuted; 情状酌量 = extenuating circumstances (leniency)."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toba killed on 'X-Day'; 回状 = a circular notice sent through yakuza families that restricts a man's movements; he was cut off and attacked."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "狸 (tanuki: sly person)",
+   "subtext": "Mika on Sai: なかなかの狸 = quite a sly fox; laughing is the time to be careful."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "グウの音も出ない",
+   "subtext": "グウの音も出ない = 'unable to say a word' (corner him completely)."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continues the previous heading: all of Chau's group skipped without notice; Aiko does not drag them in by force this time."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "祖父と父が向かい合った場所 = the place where her grandfather and father faced each other."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Momoi: once he explodes he rages at anyone (見境なく)."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "顔の話 = don't mention Momoi's face; no cause is given."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ジャズニスト = jazz player (typo-like term for ジャズマン)."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "寄付金を積めば相手くらいはしてもらえる = if you pile up donations he might at least talk to you."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Corner him and then pretend to abandon him (見捨てる振り)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

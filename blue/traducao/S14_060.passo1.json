@@ -1,0 +1,147 @@
+{
+ "summary": "Visiting room at the Tokyo Detention House: Kuki behind glass. Jinguji tells him he is now sure Kuki was framed and he knows roughly who did it, but has no proof. Menu 'What should I ask about?': About Aiko (Kuki knew her: he handled her interrogation when she was arrested years ago), About the Extortion (Kuki admits taking money but denies any account; he is believed), and a final question about something odd before the incident (Kuki's wallet and card case, cowhide, were stolen and never found). Jinguji sees the shape of the case and leaves.",
+ "tone_profile": "Hard-boiled interrogation through glass. Kuki: arrogant, gruff, insulting, cracks when pushed. Jinguji: casual, flat, controlled, no politeness. Narration brief and analytical.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "harsh",
+   "pacing_hint": "Kuki mocks Jinguji's battered face, or asks about progress"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0148",
+   "mood": "watchful",
+   "pacing_hint": "look-at boxes on Kuki"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0165",
+   "mood": "serious, tense",
+   "pacing_hint": "Jinguji recalls what he told Kuki; says he was framed; asks for answers"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0184",
+   "mood": "wary",
+   "pacing_hint": "Aiko branch: Kuki starts with a reaction, then plays it down"
+  },
+  {
+   "start_line_id": "0185",
+   "end_line_id": "0215",
+   "mood": "tense, then resolute",
+   "pacing_hint": "extortion branch, then the stolen card case, then he leaves quickly"
+  }
+ ],
+ "invariants": [
+  "Kuki is in detention for the murder of Genda and is Jinguji's client. Jinguji says outright that Kuki was framed, that he knows 'about' who did it, and that he lacks proof.",
+  "Kuki says he did take money but never made any accounts: 'I don't remember making such an account.' Jinguji chooses to believe him as a corrupt cop who is careful not to leave evidence.",
+  "Aiko branch: Jinguji saw Kuki and Aiko meet at Yodobashi Police Station and thought they knew each other. Kuki: long ago when she was arrested he did her a 'favor'; Jinguji concludes Kuki handled her interrogation and extorted her like Genda. The shorter version just says he handled her interrogation.",
+  "Stolen items: a business card case (cowhide, a set with a wallet) taken by a pickpocket in town; Kuki does not remember when; not found. Jinguji reacts to 'cowhide' but does not say why.",
+  "Kuki's insults and tone stay: おまえ / 貴様 = you, no politeness, not softened. Jinguji answers as an equal, no honorifics.",
+  "Do not reveal the suicide of Genda or who framed Kuki.",
+  "Fixed lines keep the same English: 'I couldn't smoke in here…', 'Cancel'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "rough, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "‘ひでえツラだ’ = what a miserable mug",
+   "subtext": "Jinguji's face is marked from the fight with Takashina; Kuki reads it as a drunken brawl and tells him to put his energy into the job"
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘ホトケさんの死の原因はホトケさん自身なのか、あんたなのか’ = was the cause of the body's death the body itself, or you?",
+   "subtext": "ホトケさん = the dead man (Genda); a police-slang gentle 'the body'. 0154 '後者' = the latter (you); the logic is odd (then 0155 says framed), so translate literally and do not explain or mention suicide"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘ハメられた’ = were set up, framed",
+   "subtext": "the case was staged to pin the crime on him"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘ハメた人間も、ほぼ見当がついてる’ = I've also pretty much figured who set you up",
+   "subtext": "the framer is not named; keep it open"
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": "he is rattled",
+   "idiom_or_pun": "‘貴様、どこでその名前を！？’ = you, where did you get that name?",
+   "subtext": "the name Hibino Aiko startles him; he then tries to play it down"
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘少し世話してやった事がある’ = I once 'looked after' her a little",
+   "subtext": "世話してやる is a patronizing, ironic phrase: he handled (and squeezed) her; Jinguji reads it as Kuki's interrogation of her (0181) and as extortion like Genda's (0182)"
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘ユスッてた’ = was squeezing/extorting (ユスリ)",
+   "subtext": "the account list does not cover all his victims"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "rough, flustered",
+   "register_shift": null,
+   "idiom_or_pun": "‘金は受け取っていた’ = I did take money",
+   "subtext": "a corrupt cop's frank admission, yet he denies any account"
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘証拠を残すようなへマはしない’ = he doesn't make the blunder of leaving evidence",
+   "subtext": "he believes Kuki because a corrupt cop would be careful; 0197 quotes ‘悪徳警官’ = corrupt cop"
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘財布とセットになった、牛革製のヤツ’ = the cowhide one, a set with the wallet",
+   "subtext": "Jinguji repeats 'cowhide…?' (0207) because of the knife handle; the link is unspoken here"
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘後は思い切って本人に問いただすだけだ’ = all that's left is to press the person themself",
+   "subtext": "本人 is unspecified: keep gender and identity open"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

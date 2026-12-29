@@ -1,0 +1,229 @@
+{
+ "summary": "Shrine photo set: pick the spot (Offering Box, Pine Tree, Fortune Slips, Flowerpot, Guardian Dogs, Plum Tree, Go Back). Then the final verification quiz: which cipher stands for Waseda, for the shrine, for the flowerpot; what the cipher is made of (Kanji); how it is treated (Taken Apart). Wrong picks get Kumano's gloating and Youko's sigh; the right path ends in Jinguji's full explanation of how the three cipher strings come apart, Youko's admiration, and Kumano's sheepish surrender.",
+ "tone_profile": "Gloating quiz host, then proud detective explaining like a teacher; Youko adoring; Kumano defeated and comic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "neutral quiz",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0131",
+   "mood": "gloating on errors, praise on hits",
+   "pacing_hint": "short repeated reaction blocks"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0161",
+   "mood": "final question, last-step failures",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0182",
+   "mood": "explanation, triumph, comic ending",
+   "pacing_hint": "measured lecture, then quick punchline"
+  },
+  {
+   "start_line_id": "0183",
+   "end_line_id": "0185",
+   "mood": "test filler",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "THE CIPHER (key logic for the English recreation). The place cipher is a vertical column of three words, each a Japanese word broken into its component pieces, listed top to bottom in stroke order and read by writing them side by side (Youko/Kumano hints in S23_051: read vertically, then write horizontally, then compare with map and photo). Original strings: 日十ノ木ノツ旧口十 = 早稲田 (Waseda): 早=日+十, 稲=ノ木 (禾) + ノツ旧 (right half), 田=口+十. ネ申ネ土 = 神社 (shrine): 神=ネ+申, 社=ネ+土. 木直木金木一 = 植木鉢 (flowerpot): 植=木+直, 木, 鉢=金+(木+一=本).",
+  "The answer words are fixed by the choice boxes already in English: Waseda (the place name, S23_052), the shrine (photo upper right), Flowerpot (the spot). An English cipher must hide exactly these three words.",
+  "Correct picks: Waseda = 日十ノ木ノツ旧口十; shrine = ネ申ネ土; flowerpot = 木直木金木一. Wrong decoys: SO:E LI/z (the date string, which Kumano says is the date one: 'are you getting it wrong on purpose?'), 日ネ木 (pieces borrowed from the three words) and 十土一 (also scrambled pieces).",
+  "Cross-references that must survive: the 'shrine' and 'flowerpot' questions refer back to the earlier answers ('the Waseda one you just answered', 'the one you answered as shrine'); Kumano says the wrong pick for X is 'the cipher for' the earlier one when the player repeats it.",
+  "Final questions: what is the cipher made from (Katakana, Hiragana, Kanji, Symbols, Alphabet, Egyptian Hieroglyphs): the answer is Kanji (the 'I see…' reply, no jab). Then how are the characters treated: Taken Apart (correct); Left As Is, Mixed with Other Characters, Cut Vertically / Horizontally / Diagonally, Other are wrong. Left As Is is rejected because the pieces include katakana shapes (e.g. ネ, ノ, ツ, ロ).",
+  "The boxes with ⇒ for these options are prepared from the Japanese cipher (Kanji, Katakana, Alphabet etc.): an English cipher built from Latin letters would clash with them (Alphabet marked wrong; Kanji marked right). The second pass must decide and report any override; do not assume the choice names can stay.",
+  "Jinguji's explanation (0165-0177): Waseda: 早 and 田 are simple, 稲 is hard: split into left and right components (偏 and 旁), then recombine; because earlier-written strokes sit on top, writing the character out by hand helps. Shrine: not complicated; written horizontally it reads ネ申 ネ土 and the shape is already visible. Flowerpot: 植 reads as 木直 side by side; 木 is as is; 鉢: left part (金) as is, right part split into 木 and 一 which form 本.",
+  "Outcome: Jinguji and Youko win; Kumano pays (S23_050). If a wrong answer comes at any point Jinguji loses (S23_051)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "なるほど = 'I see' as neutral acknowledgement",
+   "subtext": "No hint of right/wrong."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, resigned",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないの = 'oh well' (not 'It can't be helped')",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, suspicious",
+   "register_shift": null,
+   "idiom_or_pun": "日付の方 = the date one; わざと = on purpose",
+   "subtext": "He thinks Jinguji is throwing the game."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "不正解は不正解 = wrong is wrong; 君の負け = you lose (the bet)",
+   "subtext": "Ends the game on the first wrong pick in the verification quiz."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "俺とした事が = 'and I of all people...'; self-reproach",
+   "subtext": "Wounded pride."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "せんせぇ… = 'Boss…' drawn out, whiny",
+   "subtext": "Disappointed but affectionate."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, baffled",
+   "register_shift": null,
+   "idiom_or_pun": "そっちの方が不思議じゃ = the stranger thing is how...",
+   "subtext": "Dry mockery of the wrong pick."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "思いっきり不正解 = flat-out wrong",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "『早稲田』と答えた暗号の方 = the one you gave earlier as Waseda",
+   "subtext": "Repeating an earlier answer for a different question."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, approving",
+   "register_shift": null,
+   "idiom_or_pun": "朝飯前 = child's play (lit. before breakfast)",
+   "subtext": null
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Egyptian hieroglyphs: he'd never use something even he can't read."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "カタカナは一体どうなる = what about the katakana (pieces in the cipher)?",
+   "subtext": "A clue: katakana-looking pieces show the characters were broken."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "ツメを誤る (詰め) = botch the final step",
+   "subtext": "He praised the progress, then jabs the last miss."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "ふぉっふぉっふぉ = Kumano's old-man laugh",
+   "subtext": null
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, exasperated",
+   "register_shift": null,
+   "idiom_or_pun": "ぬぁ〜 = yell",
+   "subtext": "'Other' is on the list but not the answer; he loses patience."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "シャッポを脱ぐ = take one's hat off (admit defeat, salute)",
+   "subtext": "He concedes but resents it."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano and Youko",
+   "register_level": "casual, lecturing",
+   "register_shift": null,
+   "idiom_or_pun": "偏 (へん) and 旁 (つくり) = left and right parts of a kanji",
+   "subtext": "Technical terms Japanese-only: the English version must name the parts of its own letters/words."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano and Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "書き順が早い方が上に来ている = the part written first sits on top",
+   "subtext": "Rule of reading order of the cipher pieces."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, friendly threat",
+   "register_shift": null,
+   "idiom_or_pun": "覚悟はできているかい = ready to pay up?",
+   "subtext": "The stake is the meal."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, sheepish",
+   "register_shift": null,
+   "idiom_or_pun": "お手柔らかに = go easy on me",
+   "subtext": "Nervous laughter."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,23 @@
+{
+ "summary": "Shinjuku Station South Exit, a crowded square; smoking beats, notebook text and ads on the big screen are already done.",
+ "tone_profile": "Plain, observant urban description.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "busy",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0091",
+   "mood": "idle",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The screen mostly shows ads (cosmetics, cell phones) because of the location."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

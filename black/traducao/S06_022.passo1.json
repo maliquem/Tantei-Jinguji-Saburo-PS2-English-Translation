@@ -1,0 +1,74 @@
+{
+ "summary": "Jinguji arrives in front of Shimizusou (Takehiko's lodging while he was missing), then a long run of stock boxes: smoking asides, item and menu texts, where-to-go and save prompts. Targets describe the surroundings, the old apartment house and the shuttered room. Ready (already translated) boxes show his thinking: he has Takehiko's old address and workplace, the apartment is a run-down building, Mitsuki turns out to have come to sign the lease for a husband whose birthday and address she supposedly does not know, and his next leads are Maeda (West Exit) and Nobu (Central Park).",
+ "tone_profile": "Dry, quiet and a little weary. Short thoughts, one to three boxes per topic; a hint of unease about investigating a dead man.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "quiet",
+   "pacing_hint": "arrival; a child's voice somewhere off"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0056",
+   "mood": "reflective, wry",
+   "pacing_hint": "smoking asides and next-step thoughts, two or three boxes each (mostly already translated)"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0092",
+   "mood": "neutral, functional",
+   "pacing_hint": "item, call and where-to-go menus; 0067-0069 is a sharper thought"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0100",
+   "mood": "descriptive, a little dismissive",
+   "pacing_hint": "surroundings and the building"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0106",
+   "mood": "pensive",
+   "pacing_hint": "the room: unsure at first, then sure"
+  }
+ ],
+ "invariants": [
+  "Shimizusou is in Okubo 1-chome, room 101 (glossary). It is an old, cheap, run-down apartment house, 20+ years old (0098, 0100).",
+  "Takehiko lived here about one year (0105), while his job at Nitta Auto Repair is the same period (0114 elsewhere).",
+  "Mitsuki came herself to sign the lease for an apartment she says she does not know the address of (0067-0069): this is a strong anomaly, not a contradiction to smooth. Do not state her motive.",
+  "The room's storm shutters are closed (0102, 0104). In the 0102-0103 branch he does not yet know it is Takehiko's room; in 0104-0106 he does. Do not leak the later knowledge into 0102-0103.",
+  "Next leads in the ready boxes: Maeda, who is usually at Shinjuku Station West Exit (0042, 0047), and Nobu at Shinjuku Central Park (0052, 0054).",
+  "0001 and 0002 share the same English ready box."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji, finding the place",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shimizusou… this must be it.' A recognition, not a question."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not yet know whether anyone lives here; keep him uncertain."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not yet sure this is the right room."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

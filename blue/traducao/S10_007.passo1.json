@@ -1,0 +1,58 @@
+{
+ "summary": "In front of the giant screen at the South Exit (Vision). Cigarette variants and the usual story-state thoughts. Targets: surroundings (people glum despite no rain; passers-by of all kinds, each living a different life), monitor (people used to watch it; now they look at cell phones), Shinjuku Station (gate stairs, constant flow of people, reflection that none of them will cross his path again; ready line about the station's size), buildings.",
+ "tone_profile": "Reflective, lonely city-observer noir; melancholic musing on strangers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "gray",
+   "pacing_hint": "umbrellas; capricious weather"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0118",
+   "mood": "waiting",
+   "pacing_hint": "cigarette boxes, story-state thoughts, menu"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0141",
+   "mood": "contemplative",
+   "pacing_hint": "targets: surroundings, monitor, station, buildings"
+  }
+ ],
+ "invariants": [
+  "The station is said to see 'tens of thousands'/'hundreds of thousands' per day here (0135); S10_005/0141 says 4 million; keep each as written.",
+  "He believes almost none of the faces he sees will ever cross his life again (0131-0132)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders how many more years he will keep seeing this view, and whether he will ever meet again the people who are here now."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『時間つぶしの定番』 = the standard way to kill time",
+   "subtext": "Cell phones have replaced the screen as the thing to look at while waiting."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『すれ違うだけ』 = merely passing each other",
+   "subtext": "Many gather but only pass by; it is simply that kind of town."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

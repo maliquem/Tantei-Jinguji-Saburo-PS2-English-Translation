@@ -1,0 +1,125 @@
+{
+ "summary": "Bonus menu: 'About Arrests'. Kuki, speaking from inside the detention house, lectures on the flow from arrest to trial and sentence, with bitter jokes about his own case (indicted without a hearing, fastest detention in history, a near thing with prison food). Choice at the start: Listen / Don't Listen; refusing gets him furious and the page ends. Menu: back to start / quit.",
+ "tone_profile": "Arrogant, barking, contemptuous career cop (Kuki), boastful and 'teaching' like he owns the room; bitter, ranting gallows humor when his own case comes up; ends with a forced laugh.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "arrogant, mock-generous",
+   "pacing_hint": "title card; welcome to 'inside the walls'; he offers to explain; Listen / Don't Listen"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0007",
+   "mood": "furious",
+   "pacing_hint": "refusal branch: insults and throws the player out"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0015",
+   "mood": "lecturing",
+   "pacing_hint": "investigation, arrest warrant, flagrant arrest, referral within 48 hours, prosecution decision"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0021",
+   "mood": "bitter, ranting",
+   "pacing_hint": "two grumbles about being indicted and detained so fast"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0026",
+   "mood": "lecturing, then grim laugh",
+   "pacing_hint": "trial within a month, sentences, near miss with prison; 'one trouble after another'"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0031",
+   "mood": "dismissive",
+   "pacing_hint": "wrap-up, come back when you feel like it, closing card, menu"
+  }
+ ],
+ "invariants": [
+  "Speaker: Kuki (Superintendent, career police), who calls himself 'this Superintendent' (警視たる俺) and speaks to the player with 貴様 and insults (ダニ = parasite in the refusal branch). He is held in the detention house after his arrest; 'inside the walls' = inside the detention house.",
+  "Facts as he states them (keep, even if loosely legal): police investigate, then gather evidence and request an arrest warrant (the original says from the prosecutors); no warrant is needed for an arrest in the act (現行犯), and anyone, not only police, can make that arrest; after an arrest police normally send the case with the suspect to the prosecutors within 48 hours (身柄送検); a papers-only referral (書類送検) is for a suspect who was not arrested; prosecutors examine the suspect and the facts, then decide to indict (put on trial) or not (不起訴); after indictment the state provides a court-appointed lawyer, 'in this case Hasegawa'; the trial is normally within one month of indictment and the defendant stays in the detention house until then; verdict not guilty or guilty; guilty splits into prison sentence (実刑) and suspended sentence (執行猶予): suspended = released, prison sentence = goes to prison.",
+  "In 0015 the original says non-indictment (不起訴) is where the person is 'held without trial' (裁判にかけずに身柄を拘束するか). That is legally backwards (non-indictment means no charges and release). Translate as faithfully as the surrounding text allows and flag for a decision; do not silently fix.",
+  "Kuki's own case: indicted with no chance to argue (問答無用) and put in the detention house faster than anyone ever; he curses the authorities for working so hard only now; 'I almost ate the stinking food (prison food)'; 'one trouble gone, another comes' (the charges still pending); ends with a forced 'Fu... fuhaha!'.",
+  "The speech continues over several boxes: open the quote in each box, close only in the last box of the speech (where 」 appears).",
+  "Keep Kuki's voice: no softening of the insults, no friendliness."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuki",
+   "addressee": "the player",
+   "register_level": "Commanding: 'you made it all the way inside the walls; I will personally tell you'.",
+   "register_shift": null,
+   "idiom_or_pun": "塀の中 = inside the prison walls",
+   "subtext": "He is in detention and treats the visit as an honor to the player."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kuki",
+   "addressee": "the player",
+   "register_level": "Hostile: 貴様 (you, insulting), ダニ (parasite, his stock insult).",
+   "register_shift": "Switches from smug to furious when the player declines.",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現行犯 = caught in the act; anyone may make that arrest.",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "（起訴）/（不起訴） in brackets as the two outcomes; 不起訴 is joined to 'holding the person without trial' in the original, a legal slip.",
+   "subtext": "Flag for pass 2/3."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "問答無用 = no questions asked, no discussion.",
+   "subtext": "Indicted with no hearing; resentful."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "Rant: 'Damn! They only work this fast when it is me. Put that zeal into something else!'",
+   "idiom_or_pun": null,
+   "subtext": "Gallows humor about the system."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "臭い飯 = 'the stinking meal', slang for prison food; 臭い飯を食う = serve time.",
+   "subtext": "He nearly went to prison in this case."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一難去ってまた一難 = out of the frying pan into the fire; bitter joke about the charges he still faces; ends with a forced laugh (フ・・・フハハッ).",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

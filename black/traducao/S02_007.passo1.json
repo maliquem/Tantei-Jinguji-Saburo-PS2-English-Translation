@@ -1,0 +1,105 @@
+{
+ "summary": "Hazuki's first look around the agency, which is also Jinguji's home. She pokes around hunting for embarrassing things, then insists he call her by name instead of 'hey'; he finally says 'Hazuki'. The doorbell rings. Further branches: smoking asides, items and look targets, and a late-night scene where Hazuki cannot sleep and Jinguji tells her to come over.",
+ "tone_profile": "Comic, teasing: Hazuki quick and cheeky, Jinguji deadpan and exasperated. Her jokes about 'naughty' items stay light, not crude.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "comic, teasing",
+   "pacing_hint": "rapid exchanges, Hazuki always ahead; ends on a visitor"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0074",
+   "mood": "wry, functional",
+   "pacing_hint": "smoking asides, items, look targets"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0079",
+   "mood": "quiet, tired",
+   "pacing_hint": "night; short lines"
+  }
+ ],
+ "invariants": [
+  "The agency doubles as Jinguji's home (0001, 0002).",
+  "Jinguji calls Hazuki 'hey' and 'you' until she insists on her name (0011-0014); he finally says 'Hazuki' (0023).",
+  "Hazuki cannot sleep because she has been thinking too much (0078); Jinguji tells her to come over (0079).",
+  "Someone arrives at the end of the opening scene (0026), left unnamed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "やましい事 / 刺激の強いモノ: 'things to be ashamed of' / 'strong stuff'",
+   "subtext": "She is hunting for adult items; keep it a tease."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "Ｈな本: 'dirty books'",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "裏ビデオ: pun: 'hidden behind a video' and 'bootleg adult video'",
+   "subtext": "Needs a pun that works in English."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『おい』とか『こら』: he has called her 'hey' and 'you there'",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "レディー: 'a lady'",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who's a lady?': a deadpan jab at her age."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives in with a sigh."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ: 'Good grief'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

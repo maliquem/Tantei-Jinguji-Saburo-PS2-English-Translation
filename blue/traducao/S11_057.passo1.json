@@ -1,0 +1,78 @@
+{
+ "summary": "Night in front of the Lifeboat: the door is shut but the place runs 24 hours. Sai stands outside in the rain without an umbrella, grim. He says he saw the news about Genda, who was a Lifeboat client; says Genda looked ill and he wished for a better death; says he does not know Kuki.",
+ "tone_profile": "Sombre, rainy night; Sai uncharacteristically low and quiet, Jinguji gentle and careful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0108",
+   "mood": "uneasy",
+   "pacing_hint": "arrival; Sai standing in the rain"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0203",
+   "mood": "eerie",
+   "pacing_hint": "descriptions of the building at night"
+  },
+  {
+   "start_line_id": "0205",
+   "end_line_id": "0252",
+   "mood": "sombre",
+   "pacing_hint": "slow questions; Sai deflects; he walks off into the dark"
+  }
+ ],
+ "invariants": [
+  "Genda (源田) was a Lifeboat client (相談者) who stopped coming; Sai knew he was ill and going to a hospital, nothing more.",
+  "Sai learned of the death from the news; he says he did not counsel Genda and knows little about him.",
+  "Sai thinks Kuki killed Genda (news version) and denies knowing Kuki personally.",
+  "Jinguji now sees only the five on the account list (周達五人) as linked to Kuki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "２４時間体制",
+   "subtext": "The Lifeboat is staffed around the clock; someone is always inside."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai starts to explain who Genda is, not knowing Jinguji already knows."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji (himself)",
+   "register_level": "casual, bitter",
+   "register_shift": null,
+   "idiom_or_pun": "もっとマシな死に方",
+   "subtext": "'A better way to die' = regret, not a clue; do not suggest suicide or any cause."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "警察の奴",
+   "subtext": "'That cop' = Kuki, as the news says."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "世話になった",
+   "subtext": "'I've been looked after by the police' = dry joke about his arrests."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

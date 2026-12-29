@@ -1,0 +1,53 @@
+{
+ "summary": "Jinguji in front of the Lifeboat at night: silence and darkness; the entrance is closed yet someone seems inside; he thinks he notices something at the bulletin board but it was his imagination.",
+ "tone_profile": "Eerie, quiet, dry.",
+ "beats": [
+  {
+   "start_line_id": "S13_079_0000",
+   "end_line_id": "S13_079_0118",
+   "mood": "arrival, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_079_0119",
+   "end_line_id": "S13_079_0139",
+   "mood": "uneasy night stillness",
+   "pacing_hint": "slow, ends on a doubt"
+  }
+ ],
+ "invariants": [
+  "The Lifeboat is closed to visitors at night, yet he senses someone is still inside.",
+  "At the bulletin board he sees or senses something, then dismisses it as imagination; no detail is given.",
+  "Choices: Hanazono Shrine, Yabunaka's House, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_079_0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「世間に認められる事はあるのだろうか」",
+   "subtext": "Sympathetic doubt about the Lifeboat's acceptance by society."
+  },
+  {
+   "line_id": "S13_079_0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「中には、まだ誰かいるようだな」",
+   "subtext": "Contrasts with 0132 'closed'; different case branches, both fine: door shut but staff still inside."
+  },
+  {
+   "line_id": "S13_079_0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ん？」",
+   "subtext": "He catches something; 0139 'just my imagination' closes it without explanation."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

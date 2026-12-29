@@ -1,0 +1,339 @@
+{
+ "summary": "Shinjuku Station area (South Exit side), daytime, the rain has stopped for the first time in days but the sky is heavy. Two alternate openings: 0000-0001 weather and umbrella-free crowd; 0002-0008 J stops within sight of the lottery booth and thinks of the million yen. Then cigarette branches (no money for a pack / buys the usual red pack), shared smoking and musing filler (= S06_006), crowd-watching lines, item/map/save menus, and targets: Station, Road (Koshu Kaido), Lottery Booth, Surroundings.",
+ "tone_profile": "Dry, observant city-watcher; mild surprise at his luck; people-watching in short flat sentences; self-mocking about money and smoking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "wry, heavy",
+   "pacing_hint": "alternate weather openers; relief tempered by a gloomy wind"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0008",
+   "mood": "quietly pleased, cynical",
+   "pacing_hint": "stops near the lottery booth; the million as a weapon for the case"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0019",
+   "mood": "idle, practical",
+   "pacing_hint": "cigarette purchase variants: no money at all vs buys one pack"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0086",
+   "mood": "idle",
+   "pacing_hint": "shared musing boxes marked = S06_006; same English"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0097",
+   "mood": "observant",
+   "pacing_hint": "smoking and crowd-watching lines unique to this place"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0151",
+   "mood": "neutral",
+   "pacing_hint": "pre-translated filler, item descriptions, notebook/phone/map/save menus"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0176",
+   "mood": "observant, dry",
+   "pacing_hint": "targets: station, Koshu Kaido road, lottery booth, surroundings"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Daytime; the rain has stopped for the first time in days (0000-0001, 0161, 0175) but clouds still hang (0176). 0000-0001 and 0002-0008 are alternate openers, not a sequence.",
+  "Million yen: 0005 'さっき受け取った' is loose. The win belongs to the earlier lottery episode (S02); do not narrate it as happening now. 0006-0008: money settles plenty of things; it is a useful weapon for the investigation ahead; he thought his luck was spent but some is left.",
+  "Money branches (different game states): 0009-0011 empty box, vending machine nearby, but he has no money even for a pack; 0012-0019 he buys one pack of the usual (0017 names Marlboro; 0019 only 'the usual red pack'; do not add the brand there). 0010 clashes with 0005 (million in his pocket) if read in one visit; keep both literal and decide the wording in pass 2.",
+  "0020-0086 are the shared pool from S06_006 (marked =): same English everywhere, location-free ('here' = wherever he stands).",
+  "Map 0143-0148: 他の場所へ; 宝くじ売場 = Lottery Booth (0145 he heads there); 南口ビジョン前 = place label 'South Exit Vision' (0147 he goes down the big stairs to it); やめる = Cancel.",
+  "Targets: 新宿駅; 道路 = Koshu Kaido, National Route 20 from central Tokyo toward Hachioji, parallel to the Chuo Expressway; 宝くじ売場 = the box-type booth by the station exit; 周囲.",
+  "0167: 'まさか100万が当たるとは' looks back on the earlier win; he never expected a million to come up at this booth."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration (the wind and the sky)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雨が上がったにもかかわらず / どんよりとした風",
+   "subtext": "The rain finally stops, yet the air stays heavy: relief with a gloomy undertone, not a cheerful opener."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "the people coming out of Shinjuku Station",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "傘という重荷 / 満足を示しているようだ",
+   "subtext": "J reads satisfaction on strangers' faces; the umbrella is a 'burden' they are glad to drop. ようだ = what he sees, not a hedge."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう誰も、気にする者はいない",
+   "subtext": "'By now nobody notices me in the crowd'. Likely after the fuss when he was paid; the text does not say, so do not narrate it."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "・・・・・ / それにしても驚いた",
+   "subtext": "A beat of disbelief, then 'still, what a shock'. The surprise is the win itself, not the crowd."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さっき受け取った１００万円",
+   "subtext": "'The million I collected', not 'just now': the earlier win, loosely recalled."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "カタが付く / ゴマン",
+   "subtext": "'Plenty of things get settled once there is money': cynical, slangy 'tons of'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "有効な武器",
+   "subtext": "Money as a weapon for the investigation ahead (bribes, expenses); keep the metaphor."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (about his own luck)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無くなったと思っていた / 運は残っていたようだ",
+   "subtext": "The thing he thought was gone is his luck (unstated). ようだ = a realization about himself, not a guess."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "幸い、近くに自販機があるが・・・",
+   "subtext": "'Luckily there is a vending machine, but…': the dots set up 0010."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お金も持ち合わせていなかった",
+   "subtext": "State branch: he cannot even pay for a pack. Conflicts with 0005 (million in his pocket) if both are read in one visit; keep literal."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "まいったな",
+   "subtext": "Mild exasperation ('Great.'/'Damn.'), not やれやれ."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "最後の１本だったようだ",
+   "subtext": "Deduction from the empty box: the one he smoked earlier must have been the last."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつものマルボロ",
+   "subtext": "Brand named here (Marlboro); 'the usual' = habit."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつもの赤いパッケージ",
+   "subtext": "Red pack = his Marlboro, brand not named in this box; keep 'red pack'."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "体が覚えてしまった新宿の道並み",
+   "subtext": "Verbless fragment: his body knows these streets by heart."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "喧躁",
+   "subtext": "Typo in the original for 喧騒 (the noise of the crowd)."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気に入っていた",
+   "subtext": "Habit in the past: he has always liked watching the flow; not a one-off event."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゴミ箱の上に備え付けられた灰皿",
+   "subtext": "Ashtray fixed on top of a trash bin; he taps the ash slowly."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "the smoke",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人波に翻弄されるように",
+   "subtext": "Smoke curls as if tossed about by the crowd: personification."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "行ってみる事にした",
+   "subtext": "Map movement line: use the lote '#map' form ('I headed for…'), not 'I decided to'."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足を伸ばした",
+   "subtext": "'Walked a bit further': down the big stairs to South Exit Vision."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "anyone standing here",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "顔を拝む事ができる",
+   "subtext": "拝む = 'get to see', wry and mock-reverent. Generic 'you can', not a plan of his."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "少数派",
+   "subtext": "Loner's wry note: people who come with no real reason, like him, are a minority."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "別名、甲州街道",
+   "subtext": "Verbless fragment: also called the Koshu Kaido. Keep 'Koshu Kaido' and 'Route 20'."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "久しぶりに上がった雨",
+   "subtext": "The rain letting up for the first time in a while thins traffic a little; still plenty of cars."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "全国各地のナンバープレート",
+   "subtext": "License plates from all over Japan, i.e. visitors from other prefectures."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ボックスタイプの宝くじ売り場",
+   "subtext": "The small box-type booth near the station exit, the one where he won."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夢を叶える、夢の売り場",
+   "subtext": "Repeats 夢: the 'dream booth' that grants ordinary people's dreams; mildly ironic."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "具体的な数字は想像がつかない",
+   "subtext": "He cannot picture the real number of visitors; trailing dots."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やけに急いでいる人が多い",
+   "subtext": "Oddly many people in a hurry; he calls it the usual scene."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怪しい雲",
+   "subtext": "怪しい = ominous, threatening clouds; the reason people carry umbrellas."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

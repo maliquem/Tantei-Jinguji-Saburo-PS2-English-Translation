@@ -1,0 +1,225 @@
+{
+ "summary": "Evening at Shinjuku Station: Jinguji stops near the lottery booth, thinks about the 1,000,000 yen in his pocket and his luck, smokes, and picks the next stop. Branches: items (Gamou memo, matchbook, SO-WHAT card, Sawaguchi's memo, Sawaguchi's magazine article), map menu to South Exit Vision, and target descriptions (station, road, lottery booth, surroundings).",
+ "tone_profile": "Dry, observant, urban noir narration; short sentences, a touch of self-irony. First person past tense, present for thought and general truth.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "weary, quietly pleased",
+   "pacing_hint": "opening monologue about the crowd and the money"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0130",
+   "mood": "routine",
+   "pacing_hint": "cigarette and planning variants (many copies from S07_014)"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0139",
+   "mood": "reflective",
+   "pacing_hint": "item descriptions, including the magazine quote"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0157",
+   "mood": "neutral",
+   "pacing_hint": "menus and move choices"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0184",
+   "mood": "wistful",
+   "pacing_hint": "target descriptions, two to three lines each"
+  }
+ ],
+ "invariants": [
+  "The 1,000,000 yen is the lottery prize (see 0175: he never expected to win one million); do not turn it into client money.",
+  "Gamou is dead, so the memo with his haunts is useless; Imaizumi gave the memo.",
+  "The lottery booth is closed in the evening; South Exit Vision is a map choice.",
+  "Road = Route 20 (Koshu Kaido): toward Hachioji, parallel to the Chuo Expressway."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「宝くじ売り場が遠目に見える場所」: where the booth is visible at a distance."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「さっき受け取った１００万円」: money received a short while ago (the lottery prize, cf. 0175)."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「カタが付く」 = get settled; 「ゴマン」 = loads (slang for tons)",
+   "subtext": "Plenty of things in this world are settled with money."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「運は残っていたようだ」: he thought his luck had run out but there was some left; ようだ = realization, not hedging."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「事件を抱えている時」: when he is on a case; the night air's smell is stronger then."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「そんなのは俺だけだろうがな」: probably only me."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General truth in present tense: the one thing that changes on this street, day or night, is the faces of the people."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「だから俺はこの街に飽きる事がないのかもしれない」: maybe that is why he never tires of the city."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「もうこのメモには何の意味もない」: the memo of Gamou's haunts (given by Imaizumi) is worthless now that Gamou is dead."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「未発表テイクの楽しみ」 = title of Sawaguchi's contribution (『』 = magazine article title); he is the author."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Sawaguchi (written text)",
+   "addressee": null,
+   "register_level": "essay, theatrical",
+   "register_shift": null,
+   "idiom_or_pun": "「即興こそ、ジャズ」 = improvisation is jazz",
+   "subtext": "Quote opens with 『 and stays open: it trails off and the next paragraph (0138) opens a new 『. Claims that if jazz is improvisation, unreleased takes never meant for records are jazz itself."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Sawaguchi (written text)",
+   "addressee": null,
+   "register_level": "essay, theatrical",
+   "register_shift": null,
+   "idiom_or_pun": "「生命と引き換えても」 = even in exchange for their lives",
+   "subtext": "Subject is dropped: for the unreleased takes of the jazz giants one would trade even a parent's or lover's life. Foreshadows Sawaguchi's obsession; keep the exaggeration."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「今はやっていないようだ」: the booth is not open right now."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「南口ビジョン前」 = in front of South Exit Vision; the map label is 'South Exit Vision'."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「拝む事ができる」 = get to see (humble verb used wryly)",
+   "subtext": "Tens of thousands of faces a day from one spot."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「甲州街道」 = Koshu Kaido; 「国道２０号線」 = National Route 20; 「八王子」 = Hachioji."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「ネオンの用だ」 = typo for 様 (like a neon sign)",
+   "subtext": "The wet road reflecting headlights looks like one big neon sign."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「人の会話があまり聞こえてこない」: rain drowns out conversations."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「まさか１００万が当たるとは」: never expected to win one million yen."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「ごく稀な職種の人間」 = people in very rare lines of work",
+   "subtext": "'True silence' only for rare jobs like his; 「含めた」 includes himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

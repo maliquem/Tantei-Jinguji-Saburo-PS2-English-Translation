@@ -1,0 +1,231 @@
+{
+ "summary": "Lifeboat office, where Mika sits. Jinguji gives her a business card (comic exchanges), shows the Lifeboat brochure, his antique-shop bag and a ring he picked up (found, not bought); Mika teases him. Smoking refusals, reflections, map menu, target descriptions (surroundings, window, desk, bookshelf, Mika) and an idle talk where she offers a story from the Director's youth.",
+ "tone_profile": "Warm and bright; Mika casual, teasing, 'Yeees'; Jinguji dry and polite with her.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "friendly",
+   "pacing_hint": "arrival; Mika greets 'Detective'"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0073",
+   "mood": "restrained, wry",
+   "pacing_hint": "no-smoking variants and shared reflections"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0112",
+   "mood": "teasing, easy",
+   "pacing_hint": "quick exchanges: card, music item, brochure, bag, ring"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0129",
+   "mood": "neutral",
+   "pacing_hint": "item/map/save menus"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0157",
+   "mood": "quiet observation",
+   "pacing_hint": "three short looks per target"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0169",
+   "mood": "light, comic",
+   "pacing_hint": "Mika offers a story; Jinguji dodges"
+  }
+ ],
+ "invariants": [
+  "Mika calls him 探偵さん = 'Detective'; casual with him, polite on the job. She calls Sai 'Director'.",
+  "The ring was found by Jinguji, not bought; the bag came from an antique shop and is a woman's bag he did not buy as a present.",
+  "Mika holds a day job elsewhere; the Lifeboat is volunteer work (hidden boxes). Do not add background.",
+  "Mika's comment that she has never heard 'it' (0084): the item he showed her is not named in the box."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん = 'Detective'",
+   "subtext": null
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'私にもくれるんですか？': pleasantly surprised by the gift."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "気がある = to have a crush on",
+   "subtext": "Mika teases that the repeated cards mean he likes her."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "可愛いのね = cute (playful)",
+   "subtext": "Light teasing, not flirtation."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'やっぱり聴いた事ないけど': she still has never listened to whatever he showed (music-related); do not name it."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "更正 is the original's spelling for 更生 (rehabilitation)",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "More than discrimination, the hurt of those who offended makes returning to society hard; the Lifeboat's main work is to care for that."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『いい品はいい』 is a quoted saying",
+   "subtext": "She means: brand doesn't matter, a good thing is a good thing."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'普通に働いていればね': anyone could afford it with a normal job; the Lifeboat is volunteer work."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She notices it is a woman's bag and asks who it is for."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'これは拾った物でね': the ring was found, as in his earlier handing-in at the police."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, curious",
+   "register_shift": null,
+   "idiom_or_pun": "モテそうなのに = 'you look like you'd be popular'",
+   "subtext": "She teases about his love life without meaning more."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "辞する = formal 'take my leave'",
+   "subtext": "'とりあえず' is only a stop-gap; no promise to return."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'グレー一色のモノトーンの世界': gray monotone outside, echoing the rainy season and his mood."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'この世界に色が付くのは いつになるのだろう': a quiet wish for the case to end; both literal and figurative."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あまり人の事を言えたものではないが': his own desk is just as messy."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "裏表がない = no two-facedness (straightforward)",
+   "subtext": null
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ネタ = (story) material",
+   "subtext": "A funny tale she is offering."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, bubbly",
+   "register_shift": null,
+   "idiom_or_pun": "純情編 = 'the innocent-heart chapter'",
+   "subtext": "A story about the Director's youth (as heard from him): 'tears and laughs'. Keep it light."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An excuse to escape a long story."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

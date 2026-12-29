@@ -1,0 +1,113 @@
+{
+ "summary": "Jinguji comes back to the workroom at night. The cat greets him; he mulls the Apocalypse yacht and the day's luck; he feeds the cat and cooks dinner. Cigarette lines, items, menus, then look-around targets: room, table, window, phone, cat.",
+ "tone_profile": "Tired, dry, a little gloomy; tenderness toward the cat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "homecoming",
+   "pacing_hint": "short exchanges with the cat"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0166",
+   "mood": "idle and items",
+   "pacing_hint": "same patterns as other rooms"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0202",
+   "mood": "night in the office",
+   "pacing_hint": "descriptive and wry"
+  }
+ ],
+ "invariants": [
+  "The yacht Apocalypse gives him a bad feeling about tomorrow (0013-0014); nothing explicit about the Pale Horse.",
+  "He treats the cat's mews as requests: he reads 'cat food' from them.",
+  "The reception room and study doors are reachable from here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "cat",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "悪かったな = 'sorry about that'",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "このままならない天気 = this uncooperative weather",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アポカリプス = Apocalypse (the yacht)",
+   "subtext": "a bad feeling that links to the pale horse; leave it implicit"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まさかとは思うが = 'I doubt it, but...'",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "cat",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キャットフード = cat food",
+   "subtext": "he reads the cat's mew as a request"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "無視か = 'ignoring me, huh?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "掃除というもの = 'anything like cleaning'",
+   "subtext": null
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "やる気のない探偵所長 = 'a detective-director with no drive'; 所長 = head of the agency (himself)",
+   "subtext": null
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所を６階に据えて = 'putting the office on the 6th floor'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,426 @@
+{
+ "summary": "In the reception room the morning after her first visit, the unnamed woman asks for his opinion on the insurance-murder theory. Jinguji lays out the scheme (homeless men insured and killed with vecuronium bromide stolen by Abe), tests her, deduces she rides a motorbike, and she finally gives her name and card: Touko Himuro, freelance journalist. He agrees to team up; she leaves. Branches cover notebook, phone, card and Q&A menus.",
+ "tone_profile": "Wary, dry two-hander. Touko is teasing, quick, deal-minded and guarded; Jinguji is blunt and suspicious but already half-won. Narration short and dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "guarded greeting",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0071",
+   "mood": "Touko copies the insurer's details from his notebook; she plans to work the insurer",
+   "pacing_hint": "quick, ironic"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0095",
+   "mood": "small item and card business",
+   "pacing_hint": "light"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0165",
+   "mood": "Q&A menu: payout (about 100 million yen), her ties to the victims (all a lie), her offer of a partnership",
+   "pacing_hint": "tense bargaining, she holds back"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0188",
+   "mood": "Jinguji sketches the scheme, then plans his next moves alone",
+   "pacing_hint": "analytical, then musing"
+  },
+  {
+   "start_line_id": "0189",
+   "end_line_id": "0225",
+   "mood": "menus and room descriptions, Touko seated on the sofa",
+   "pacing_hint": "quiet"
+  },
+  {
+   "start_line_id": "0226",
+   "end_line_id": "0265",
+   "mood": "he tests her, explains the method, she hands over her card",
+   "pacing_hint": "testing, then reveal"
+  },
+  {
+   "start_line_id": "0266",
+   "end_line_id": "0336",
+   "mood": "motorbike deduction, her reasons for secrecy, the pact, the staffing-agency lead, her exit",
+   "pacing_hint": "playful, then serious"
+  }
+ ],
+ "invariants": [
+  "The unnamed 女 (until 0262-0264) is Touko Himuro, freelance journalist (フリージャーナリスト). She hands him a card; he tucks it in his notebook (0265). Name her only from 0262 on; before that, 'the woman'.",
+  "She came to him the day before (昨日). Today he no longer uses polite speech with her (0198).",
+  "She told him of FOUR victims (君の言った４人, 0230/0244), each insured for about 100 million yen (１億, 0122/0127). Jinguji: that is the highest amount that does not draw the insurer's suspicion; more means a stricter check (0125).",
+  "Her claim yesterday of knowing the victims was a lie (全部、ウソ, 0130). She is not connected to them (0135). She learned of them through her job (職業柄, 0137), which she will not explain yet.",
+  "The police would not believe 'murder' for deaths ruled natural, and the method was unknown to her (0099-0101).",
+  "Method per Jinguji: vecuronium bromide, a muscle relaxant, stolen from the hospital by Abe, now the arrested former vice director (逮捕された元副院長, 0237). Breathing stops in about 2 minutes without a ventilator; it breaks down in a few hours; it was never detected in the bodies, so he cannot be 100% sure (0239-0244). Keep the 'arrested' as written.",
+  "Scheme outline (0169-0178): insure people with no family, using a fake address and job, name a beneficiary, inject, send by ambulance to Abe, who writes a natural-death certificate. Wording must stay close to the original, these are clues.",
+  "Abe 'was made to steal' the drug (阿部に盗ませた, 0170): the culprits used him.",
+  "She asked for his help; he accepts: 君に協力しよう (0302). She warns it is dangerous.",
+  "Takehiko Kitagawa was approached by a staffing-agency (人材派遣会社) man while homeless and got a job through him (0312). He rented an apartment a year before his death, paid for by 'Mitsuki', his sham wife (偽装結婚, 0318). Beneficiary probably Mitsuki but not confirmed (0322). Youko is checking Mitsuki ('うちのスタッフ', 0320; 0184).",
+  "Insurance clue: Takehiko's insurer and agent are written in the notebook, Aoba Life Insurance, Yoshizawa (あおば生命の吉澤, 0056-0059). Per 0069 the insurer said it would tell no one who is not the beneficiary.",
+  "Kishi (the man Jinguji calls 『岸』) got Takehiko the job (0080); Yokoyama, a former homeless man, is almost certainly the next target (0082).",
+  "Motorbike deduction (0278-0279): scuffed top of the left boot from gear shifting plus faint glove marks on her hands. She said she had no license (0273-0275); the license shows her real name.",
+  "She gives her name only to people she trusts; otherwise she gives none or an alias (0286). Her card has her cell number (0333).",
+  "Smoking: she asks him not to smoke in the room because of the smell on her clothes (0006/0007).",
+  "Jinguji's plan to himself (0180-0188): trust in Touko unsettled; investigate the staffing agency; Mitsuki is with Youko; question the one man who would not talk properly last time (Kishi); find the already-chosen target; ask the homeless contact. Do not name the contact."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "woman (Touko, not yet named)",
+   "addressee": "Jinguji",
+   "register_level": "casual, a little ironic",
+   "register_shift": "none",
+   "idiom_or_pun": "突然、おじゃましちゃって = 'barging in on you like that'",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": "none",
+   "idiom_or_pun": "『意見』 in quotes = the 'opinion' he promised to give; she says she's happy to finally hear it",
+   "subtext": "She came to bargain for his analysis; he is now ready to give it."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "woman (0007: Touko)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "Polite refusal with an edge: the smell would stay on her clothes."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "得意 + 察しがつく",
+   "subtext": "He guesses she will use dubious tricks (pretexting) on the insurer; keep it implied."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, cocky",
+   "register_shift": "none",
+   "idiom_or_pun": "攻略法 = 'strategy / walkthrough' (game term); 正攻法 = by-the-book approach",
+   "subtext": "She hints at social engineering without saying it."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "次の被害者 = Yokoyama; he wants to act before another victim."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "She admits she does not know the method."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "firm",
+   "register_shift": "none",
+   "idiom_or_pun": "取引材料 = 'bargaining chips'",
+   "subtext": "Information trade, she won't give away her cards first."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "woman/Touko",
+   "addressee": "Jinguji",
+   "register_level": "firm",
+   "register_shift": "none",
+   "idiom_or_pun": "ギブアンドテイク = give and take",
+   "subtext": null
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "She teases about the amount; he calls her bluff in 0121."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "She tells him that yesterday's claim of knowing the victims was invented."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "ironic",
+   "register_shift": "none",
+   "idiom_or_pun": "名探偵 = 'great detective', teasing",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": "腹を割る = speak frankly, show one's cards",
+   "subtext": "She wants trust before giving her background."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "woman",
+   "register_level": "blunt",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "A case with no money in it: a deliberate brush-off; she counters with 0151-0152."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "She has already looked into him."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "wary",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "Silence = he is tempted."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "Doubt about trusting her."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "唯一…話そうとしなかった人物 = Kishi, the one man in the last investigation who would not talk to him. Do not name him."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "あいつ = his contact among the Shinjuku homeless; keep unnamed."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "Yesterday he was polite to her; today he is not (敬語を使う気にはなれん)."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "昨日の女 = the woman from yesterday (Touko, still unnamed here)."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "self",
+   "register_level": "dry, ironic",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "Mild irritation at how relaxed she is."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": "woman",
+   "register_level": "blunt, firm",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "Confirms her theory, a concession; she presses for his reasons."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "Payment for her information yesterday."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": "見込み違い = misjudgment",
+   "subtext": "She says it is good she had not misjudged him; he picks up on it and she brushes it off (0247). Keep it ambiguous."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "woman",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": "none",
+   "idiom_or_pun": "スリーサイズ = bust-waist-hip measurements",
+   "subtext": "A flirtatious joke he cuts off."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": "self (reading the card)",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "(ひむろ とうこ) is the reading of the name",
+   "subtext": null
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "firm",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "He is checking for a fake name."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "She says she has no license: a lie to test him."
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "precise",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "左足の甲 = top of the left foot (boot)."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "delighted",
+   "register_shift": "none",
+   "idiom_or_pun": "パートナー = partner (in the case)",
+   "subtext": null
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "She explains she does not give her name to people she can't trust."
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "firm",
+   "register_shift": "none",
+   "idiom_or_pun": "裏社会 = underworld; ツテ = connections",
+   "subtext": null
+  },
+  {
+   "line_id": "0297",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": "奴ら = 'them', the culprits",
+   "subtext": "Keep 'them' vague; organized crime is only a suspicion."
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "わかった here = 'Got it', and then he agrees; keep the pause."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": "「以前、調査していた時に」 = during an earlier investigation",
+   "subtext": null
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": "アパート = apartment house; 偽装結婚 = sham marriage",
+   "subtext": null
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": "うちのスタッフ = Youko (his staff)",
+   "subtext": null
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": "おいとまする = take my leave",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

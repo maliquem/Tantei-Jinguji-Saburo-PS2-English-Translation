@@ -1,0 +1,115 @@
+{
+ "summary": "Developer debug menu left in the game: jump to any scene or checkpoint, play any movie, open the bonus mystery casebook, the room-search and deduction systems, or the jukebox. Pure menu text, no story.",
+ "tone_profile": "Plain menu labels and short prompts, informal and a little jokey (developer voice). Not Jinguji's narration. Keep labels short; scene codes S01-S15 stay as codes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0053",
+   "mood": "functional",
+   "pacing_hint": "one label per box"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0101",
+   "mood": "functional, playful prompts",
+   "pacing_hint": "movie titles as terse labels"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0144",
+   "mood": "functional",
+   "pacing_hint": "prompt, then labels"
+  }
+ ],
+ "invariants": [
+  "Scene codes Ｓ０１–Ｓ１５ become S01–S15; ムービー numbers are plain digits (１〜７ = 1-7, etc.).",
+  "0012-0036: Scene S02 checkpoints record results of day-1 investigations (Karako, Burger, Manga, Convenience Store) as success or failure; keep success/failure wording parallel.",
+  "0016/0018: the Karako 'success' versions are 'first love' (Hazuki is the first love of a tycoon's heir) or 'shoplifting' (Hazuki is a habitual shoplifter).",
+  "0118: the keychain to find in Central Park is a pink dog wearing glasses and holding a bat.",
+  "Movie labels name story events (Abe arrested, Touko's body found, Wang's body, Boss Gouzou slashed, Youko leaves): they are dev labels, keep them short and literal."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "初恋 = first love; the tycoon's heir (御曹司) fell for Hazuki, which is why the Karako owner cooperates."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Karako owner was told Hazuki is a runaway; this is the failure state 'owner not interested'."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Negative of 0034: did not show Kisae the photo."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji and Li",
+   "addressee": "'神・李' = Jinguji and Li (神 abbreviates 神宮寺).",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Movie label: Jinguji and Li in the elevator (ＥＶ)."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子出て行く = Youko walks out (leaves the agency or room); keep it neutral."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "フィクション = a fiction/dream sequence label."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子クビ = Youko fired (a scene where she is dismissed); keep as label."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "神・吉井襲い = Jinguji attacks/ambushes Yoshii or is attacked; ambiguous in the label, stay vague."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Two-part box split by a line break: description of the keychain, then the order to find it.",
+   "subtext": "Jokey developer voice."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

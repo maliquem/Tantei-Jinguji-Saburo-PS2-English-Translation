@@ -1,0 +1,282 @@
+{
+ "summary": "Inside Yodobashi station Kobayashi tells Jinguji that a Meiji-gumi member was killed last night with the serial stabber's mark at the base of the skull. The Meiji-gumi says it knows nothing; Kobayashi suspects they hide something. He asks Jinguji to question them and share what he learns; Jinguji agrees if the information is safe to pass on. Kobayashi is in his third month of quitting smoking and bans cigarettes.",
+ "tone_profile": "Gruff, loud banter from Kobayashi, who barks then laughs; Jinguji dry and wary. Tension at the news of the Meiji-gumi victim, then back to joking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "friendly, curious",
+   "pacing_hint": "greeting and first exchange"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0049",
+   "mood": "comic",
+   "pacing_hint": "smoking denied; Kobayashi quit smoking"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0075",
+   "mood": "comic",
+   "pacing_hint": "phone and card teasing"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0099",
+   "mood": "observational",
+   "pacing_hint": "examine texts"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0125",
+   "mood": "serious, then wry",
+   "pacing_hint": "the Meiji-gumi killing; quid pro quo"
+  }
+ ],
+ "invariants": [
+  "A Meiji-gumi member was killed last night with the same hole at the base of the skull (延髄) as the serial stabbing case (0100-0104).",
+  "The Meiji-gumi insists it has no idea; Kobayashi thinks they hide something but doubts they would stay silent out of fear (0107-0110).",
+  "Kobayashi asks Jinguji to question them and share what he learns; Jinguji will share only information that helps solve the case and is safe to pass on (0112-0118).",
+  "Kobayashi is in month three of quitting and forbids smoking (0046, 0048).",
+  "The official announcement is done (0010), so Kobayashi can talk.",
+  "Jinguji has SV Staff's phone number (0043).",
+  "'The promise' (0074) is something Jinguji owes Kobayashi; the original does not say what."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "もう明治組の方は終わったのかい = 'done with the Meiji-gumi side?' (his questioning)",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "首突っ込まねえ = don't stick your nose in; やべえ = dangerous",
+   "subtext": "Friendly warning."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "野次馬 = a mere onlooker",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decides not to smoke: listening to Kobayashi comes first."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = his boastful 'me'; 禁煙３ヶ月目 = in my third month of quitting",
+   "subtext": "Comic."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants to smoke to calm down after the news about the Meiji-gumi; the first sentence trails off."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji (plaque says 小林)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plaque error: the line is Jinguji's thought (same as 0049); translate as narration, no quotes."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "表に出ろ = 'step outside' (challenge to fight)",
+   "subtext": "Comic fake anger at a phone call during his talk."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ケンカ売ってんのか = 'picking a fight?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "所長 = head; 偉そうな肩書き = a pompous title",
+   "subtext": "Mocks the card."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "別にいいじゃないか = 'what's wrong with it?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "約束、忘れるなよ = 'don't forget the promise'",
+   "subtext": "Presumably what Jinguji promised (0114); the original does not say."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鬼刑事に尋問されている不審者 = a suspicious character grilled by a hard-nosed cop",
+   "subtext": "Self-mocking."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "名物警部補 = a local character of an Assistant Inspector; 刑事 is used loosely",
+   "subtext": "Narration says 'Kobayashi'."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人情家 = soft-hearted",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やられた = got killed; 連中のところの組員 = a member of that outfit (the Meiji-gumi)",
+   "subtext": null
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "例の穴 = 'that hole', the stabber's signature wound; 延髄 = medulla at the nape",
+   "subtext": "Do not explain."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "思い当たる事はねえ = they claim no idea",
+   "subtext": null
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺様の目にはお見通し = 'I see right through it'",
+   "subtext": null
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "怯えて口を閉ざす = clam up in fear",
+   "subtext": "He doubts the Meiji-gumi would stay silent out of fear of a killer."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おめえになら = to you they might talk",
+   "subtext": null
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "殺されないような情報ならな = only if it won't get me killed",
+   "subtext": "Dry joke with an edge."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "命の１つや２つ = 'a life or two'",
+   "subtext": "Crude joking bluster."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺も探偵人生、初めてだよ = 'my first in my detective career too'",
+   "subtext": "Echoes Kobayashi."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "殺人鬼 = a murderer / killer",
+   "subtext": "Do not name or hint at who."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カイロ = a disposable hand warmer; 外回り = legwork outside",
+   "subtext": "Complaint about the cold."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

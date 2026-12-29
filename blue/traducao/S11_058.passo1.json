@@ -1,0 +1,63 @@
+{
+ "summary": "Outside the Tokyo Detention House (nickname Kosuge) in the blue-gray rain after leaving Hasegawa. Jinguji decides to gather data and consult an expert first; the choice to visit Kuki is put off. Descriptions of the prison wall, the river bank and a letter Ｂ on the wall.",
+ "tone_profile": "Gray, rainy noir; dry, observant, with sardonic touches.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "gray, resolute",
+   "pacing_hint": "opening"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0193",
+   "mood": "gloomy, wry",
+   "pacing_hint": "descriptions of the building, wall and rain"
+  }
+ ],
+ "invariants": [
+  "Kuki is held here; Hasegawa says 'your client is inside' (依頼人 = Kuki); Jinguji will see Kuki after gathering information.",
+  "The expert he will visit first is not named (likely forensics).",
+  "The wall shows the letter Ｂ in {c2}; copy as plain B and keep the marks, no explanation.",
+  "The nickname コスゲカンゴク = 'Kosuge Jail'; the source writes 小萱 by mistake, the real place is Kosuge."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "蒼い雨",
+   "subtext": "A blue-tinged rain (蒼), part of the blue motif; a bluish gray rain."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, sardonic",
+   "register_shift": null,
+   "idiom_or_pun": "お世話になる",
+   "subtext": "'Famous crooked politicians stay here' as a sarcastic 'guests'; 由緒正しき = of proud pedigree, ironic."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "inmates",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "お勤めしている",
+   "subtext": "お勤め = serving time, used as slang."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "依頼人はこの中",
+   "subtext": "The client (Kuki) is inside; he asks where Jinguji is heading when he is already at the right place."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

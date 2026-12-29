@@ -1,0 +1,85 @@
+{
+ "summary": "The reception room. Jinguji has no business here; the stash is not kept in this room, so he must fetch cigarettes from the main room or study. After cigarettes, the same Gamou-case thought branches repeat. Menus and targets (Room, Table, Painting, Plant) reveal a neglected guest room: dusty, a painting someone else bought, a dying plant.",
+ "tone_profile": "Dry and a little melancholy: tidy-looking but unused, traces of a person who is no longer around (never named).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "idle",
+   "pacing_hint": "short; where to find the stash"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0081",
+   "mood": "routine, dry",
+   "pacing_hint": "echoes copy S02_009"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0139",
+   "mood": "reluctant, wry",
+   "pacing_hint": "he hesitates to smoke in a guest room, then smokes"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0160",
+   "mood": "wistful",
+   "pacing_hint": "targets: room, table, painting, plant; understated"
+  }
+ ],
+ "invariants": [
+  "Boxes marked '=' repeat S02_009 lines word for word; they must read the same in every block. Cigarette-state lines (empty pack / lit cigarette / vending machine) are variants of one recurring gag: vary the wording but keep the beats.",
+  "No spare cigarettes in this room; they are in the main room or the study (0002, 0004, 0006).",
+  "Painting (0151-0154): 'she' bought it, supposedly to calm clients. 'She' is Youko, unnamed here. Nothing explains why she is gone: keep it a feeling ('traces of a person don't vanish easily').",
+  "Plant (0157-0160): dying from lack of water; Jinguji says sorry; he promises water 'if I remember'.",
+  "The room is the only decent room in the office now (0140): dusty but not messy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels guilty about smoking in the client room, then does it anyway"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Youko, not named. 0152: traces of a presence are hard to erase 'unless you try to'"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "買ったんだったか = 'wasn't it she who bought it?' vague memory"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irony: far from calming now"
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": "the plant",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apology to the plant"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,134 @@
+{
+ "summary": "Plaza in front of the Koma Theatre, Kabukicho, in the rain. Two modes: tailing Gamou (0000) and running as a murder suspect (0001). Smoking and thought pools (empty pack, vending machine, tailing routine, neon night, fugitive thoughts) shared with S04_021; a memo from Imaizumi listing places Gamou goes (Jazz club Django matchbook is another item); the map menu of destinations (King game cafe, Toutensou, Pink Angels, Kabukicho); and looks at the plaza, the cinemas, billboards and passers-by. In the fugitive branches Jinguji knows only one place where he can be.",
+ "tone_profile": "Dry, tired noir narration; neon and rain imagery in the night pools; terse hunted thoughts in the fugitive branches.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0161",
+   "mood": "restless, dry, hunted",
+   "pacing_hint": "arrival lines then shared pools: cigarette purchase, tailing reflections, neon night, flight, hesitation to leave"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0189",
+   "mood": "neutral",
+   "pacing_hint": "memo item, no-phone refusal, destination menu, Save prompt"
+  },
+  {
+   "start_line_id": "0190",
+   "end_line_id": "0239",
+   "mood": "wry, weary",
+   "pacing_hint": "three-box looks at plaza, cinemas, billboards and passers-by; each ends by pushing him to move on"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Boxes are non-sequential; each branch stands alone.",
+  "Case 0 (tailing, before the murder) and case 1 (fugitive, after it) are different states: in case 1 he is a murder suspect (殺人の容疑者, 0212), police are deployed, and he cannot use office, Meiji-gumi or friends.",
+  "Gamou left the jazz club by taxi (0231); he is not at the plaza; a taxi would not stop deep in these alleys.",
+  "Rain: the plaza is emptier than usual (0191); a police box is right next to it (0195, 0235).",
+  "The menu destinations are: King (game cafe on Sakura-dori), Toutensou (mahjong parlor), Pink Angels (hostess club), Kabukicho. They are Gamou's usual places from Imaizumi's memo.",
+  "0214 and 0239: Jinguji concludes there is only one place for him in Kabukicho ('that place'); it is not named: stay vague, do not name any location."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Case 1: he fled against the stream of people heading for the station."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの赤いパッケージ",
+   "subtext": "His usual red pack = Marlboro; fine to say 'red pack' or Marlboro. Money: he has coins in these branches (vs 0003 where he is broke)."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, literary",
+   "register_shift": null,
+   "idiom_or_pun": "アイデンティティー",
+   "subtext": "Night is this town's identity; neon, noise, smoke as a mini-essay. Keep the noir tone, not purple."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The place is so bright it hardly counts as night' (夜とは呼べない)."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Item: a memo Imaizumi gave him with the shops in Kabukicho Gamou frequents."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "追われる身",
+   "subtext": "'Whom would I call? I'm a hunted man; I won't drag anyone in.'"
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "イレギュラー",
+   "subtext": "Gamou's behaviour today was irregular, but a movie theatre still seems out of the question."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, bitter",
+   "register_shift": null,
+   "idiom_or_pun": "拒絶されている",
+   "subtext": "Even a crowded building seems to refuse him now; 'a murder suspect would be the same anywhere.'"
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'After a jazz club, which was already out of character for Gamou, now a movie? Very unlikely.' Tailing branch."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "地に落ちた",
+   "subtext": "A painted movie hero seems to pity him; 'now even a drawing feels sorry for me, I've hit bottom.'"
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "ハッピーエンド",
+   "subtext": "'Today is like a Hollywood movie; will this story end happily?'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

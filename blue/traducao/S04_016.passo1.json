@@ -1,0 +1,139 @@
+{
+ "summary": "Same hub structure at the mahjong parlor Toutensou (back street, manager inside). Shares the cigarette, tailing and fugitive echoes with S04_015 and adds its own neon/day-night descriptions, a choice menu (go in to talk to the manager, other places), and examine boxes (surroundings, the parlor, the sign, the parlor interior). Narrator Jinguji.",
+ "tone_profile": "Dry, damp (rain, back alleys), wary. Fugitive state: afraid the manager will talk to the police. Tailing state: routine.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0078",
+   "mood": "tired, tense",
+   "pacing_hint": "short opener lines plus shared tailing/fugitive echoes"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0163",
+   "mood": "atmospheric, bleak",
+   "pacing_hint": "night/day-faces-of-Kabukicho description, then shared smoking and fugitive loops"
+  },
+  {
+   "start_line_id": "0164",
+   "end_line_id": "0220",
+   "mood": "neutral",
+   "pacing_hint": "menu: memo item, call refusal, destination choices with state-dependent answers"
+  },
+  {
+   "start_line_id": "0221",
+   "end_line_id": "0262",
+   "mood": "wary",
+   "pacing_hint": "examine targets; short boxes, the manager and the police are the worries"
+  }
+ ],
+ "invariants": [
+  "東天荘 = Toutensou, a mahjong parlor on a back street; its manager (店長, Sakata, beaten earlier by Gamou) is nervous. In the fugitive state Jinguji does not go in because the manager would talk (0258).",
+  "Menu 中に入る = going in to talk to the manager; label must be the same in every state (0180/0193/0206).",
+  "The 'どこに、かけるというのか' box (0177): no one to call; he is hunted and will not drag anyone in.",
+  "Neon, rain and smoke imagery (0082, 0088); Kabukicho has two faces, day and night, like its people (0084-0087).",
+  "He used to be the one chasing Gamou; now the police chase him (0262)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fugitive state: he kept to the dim back streets to avoid the bright main road and ended up at Toutensou."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "the people on the street",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "二つの顔",
+   "subtext": "People, like the town, have two faces (day and night); mild observation, no irony."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "the shops",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "花が蝶を誘い込む",
+   "subtext": "Neon lures customers like flowers lure butterflies; keep the image."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who would I even call?' then 'I'm not dragging anyone into this.'"
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": "the manager",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He goes in to question the manager about Gamou (job state)."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If caught inside he would be asked about Gamou; 'Better not go in.'"
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cops in sight, but Kabukicho has several police boxes (派出所) and constant patrols."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "(0232-0234 and 0237: state-dependent) Gamou may not come tonight; keep neutral."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "the sign",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "店長と同じようにくたびれた",
+   "subtext": "The faded sign looks as worn out as the manager; light humor."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "the manager",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If caught inside, the manager would blab to the police; 'say the wrong thing'."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irony: until recently he was the one chasing Gamou; today the police are chasing him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

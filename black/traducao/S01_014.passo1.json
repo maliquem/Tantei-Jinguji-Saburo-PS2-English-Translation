@@ -1,0 +1,164 @@
+{
+ "summary": "Inside Manga Castle. Jinguji tries to ask the clerk (Joujima, the owner) to watch for Hazuki. Joujima is suspicious (not police, man chasing a schoolgirl); Jinguji either offers money (backfires, threatened with police) or backs off politely and pays 480 yen. Also item/target texts in the shop.",
+ "tone_profile": "Narration dry and self-aware; Joujima curt, bored, then hostile; Jinguji polite (私) and a little uneasy. Item/target texts plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "muted",
+   "pacing_hint": "clerk's stock greeting, then Jinguji's reaction"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0049",
+   "mood": "functional",
+   "pacing_hint": "item and menu text"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0083",
+   "mood": "observant",
+   "pacing_hint": "two or three boxes per target"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0112",
+   "mood": "tense, awkward, comic",
+   "pacing_hint": "quick back-and-forth, Joujima blunt"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0139",
+   "mood": "deflated, polite",
+   "pacing_hint": "short exits"
+  }
+ ],
+ "invariants": [
+  "The clerk is Kunihiko Joujima, manager and apparently owner, about 40 by Jinguji's guess (0076). Jinguji learns his name from the nameplate (0074).",
+  "Joujima suspects Jinguji is a stalker or crook (0092-0097); shop rules: no phones, no smoking.",
+  "Offering money (0101-0103) is the failure branch: Joujima threatens to call the police (0108) and Jinguji cannot return when he is on shift (0111-0112).",
+  "Backing down (0113-0123) keeps the door open: Jinguji pays 480 yen and plans to return when someone else is working (0123).",
+  "Hazuki is a regular at Manga Castle (0033-0034).",
+  "Hazuki's runaway must stay secret from classmates (0041)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the clerk (Joujima)",
+   "addressee": "Jinguji",
+   "register_level": "stock customer greeting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ending 」 is missing in the source: the quote continues in 0001."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Joujima",
+   "addressee": "Jinguji (customer)",
+   "register_level": "blunt, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sir, this place is basically no-smoking. Cut it out.'"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Joujima",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": "drops politeness on hearing Jinguji is not police",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Joujima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "面倒はゴメンだよ = 'I don't want trouble'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Joujima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三面記事 = the crime-news page of a newspaper; 'would make a perfect tabloid story'.",
+   "subtext": "Implies Jinguji looks like a man preying on a schoolgirl."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地獄の沙汰も金次第 = 'money talks even in hell'; he decides to try bribing.",
+   "subtext": null
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Joujima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Accuses him of trying to buy him off; asks if he is dangerous."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Joujima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I don't even want your money here; just go home.' It refers to his bill, so the stay is cut short."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Joujima (店員 label)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plaquinha says 店員 but it is Joujima speaking; keep the same voice."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Joujima",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As long as you get it, fine.'"
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": "Joujima",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After retreating he pays the bill; 会計 = the check."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "clerk (Joujima)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is surprised Jinguji is already leaving after just arriving."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The clerk's tone is manual-like, rehearsed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

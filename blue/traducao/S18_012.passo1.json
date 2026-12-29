@@ -1,0 +1,49 @@
+{
+ "summary": "South side of Central Park in the rain: arrival, smoking with shared thoughts, walkway to the Metropolitan Government Building, streetlight and tower targets.",
+ "tone_profile": "Wet, quiet, dryly sardonic about the towers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "wet",
+   "pacing_hint": "arrival branches"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0134",
+   "mood": "dry",
+   "pacing_hint": "smoking and targets"
+  }
+ ],
+ "invariants": [],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Garbled original (歩道を…着いた): 'Along a sidewalk wrapped in rain-mist, I reached the south side of the park.'"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "the streetlights",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Personified: unused until night, they stand among the trees as if waiting."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "the towers",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ろくなものではない = no good",
+   "subtext": "Wry: the one thing they always share is that they're no good."
+  }
+ ],
+ "model_used": "claude-opus"
+}

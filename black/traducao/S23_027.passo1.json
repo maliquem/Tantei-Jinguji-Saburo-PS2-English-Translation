@@ -1,0 +1,60 @@
+{
+ "summary": "Photo E (road wet, many puddles, buckets full, yet the sky is fine) and photo F (heavy rain under a clear sky, a passing shower; the bucket overflows). Same menu logic.",
+ "tone_profile": "Light, functional; mild weather chatter from Youko.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0094",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0190",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0191",
+   "end_line_id": "0193",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Photo E: road wet, many puddles, buckets full of water; the sky is fine.",
+  "Photo F: heavy rain; the sky is clear, so it is a passing shower; the bucket is overflowing.",
+  "Photo F: Youko remarks that a shower is part of summer, but a pain when you get caught in it.",
+  "{v} is a number filled in by the game (1 to 12): write 'number {v}' or a form that works for any numeral; never '{v}th'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "バケツにも水がいっぱい = water in the buckets too",
+   "subtext": "The clue is 'full of water'."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "通り雨 = passing shower",
+   "subtext": "Rain falls though the sky is clear."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "たまったものじゃない = unbearable",
+   "subtext": "Said of getting caught in it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

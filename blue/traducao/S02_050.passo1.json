@@ -1,0 +1,72 @@
+{
+ "summary": "Square in front of Koma Theatre at night, in the rain, after Gamou's death (0129). Same structure as S02_049: cigarettes, scenery, item descriptions (memo from Imaizumi, Django matchbook, SO-WHAT business card, Tsutsumi's memo with Sawaguchi's address), menus and flavor text. Jinguji narrates in past tense.",
+ "tone_profile": "Night noir: rain from the dark, couples, drunks; subdued, slightly melancholy; the item notes carry the weight of the case.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "damp, weary",
+   "pacing_hint": "arrival and cigarette lines"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0127",
+   "mood": "reflective",
+   "pacing_hint": "copies of job reflections; smoke; ready boxes"
+  },
+  {
+   "start_line_id": "0128",
+   "end_line_id": "0132",
+   "mood": "grim, practical",
+   "pacing_hint": "item descriptions"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0154",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0155",
+   "end_line_id": "0183",
+   "mood": "melancholy",
+   "pacing_hint": "look-at-target flavor text"
+  }
+ ],
+ "invariants": [
+  "0129: Gamou is dead by now, so Imaizumi's memo is useless. State only that he is dead; nothing about who killed him.",
+  "0130: the Django matchbook was dropped by Gamou ('if I remembered right').",
+  "0131: SO-WHAT business card with their office address and phone number. 0132: memo from Tsutsumi with Sawaguchi's home address in Ichigaya near the Defense Agency.",
+  "Time of day: night; the square shows lit-up film posters and couples."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "闇から落ちてくる雨 = rain falling out of the dark",
+   "subtext": "He arrives glaring at the rain."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou is dead (死んでしまった), so the memo means nothing now."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rain is thinning the crowd, but it is still big compared with other districts at night."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

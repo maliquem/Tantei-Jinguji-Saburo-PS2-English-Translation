@@ -1,0 +1,47 @@
+{
+ "summary": "Jinguji picks up the room phone to call the police and hears no dial tone. The killer cut the phone's power, which is why its lamp was unlit and why he felt uneasy. He will have to reach the police another way.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense; thoughts in short trailing fragments. Wry, wary, a little self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "deflated, annoyed",
+   "pacing_hint": "slow beat; sigh of ellipses"
+  }
+ ],
+ "invariants": [
+  "No dial tone: the phone had been switched off at the power by the killer (a deduction: 切っておいた).",
+  "The unlit lamp is what he registered without noticing (無意識におかしいと思った).",
+  "He admits he was a little careless; the plan to contact the police another way trails off."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent pause: the ellipses are the sound of holding the receiver."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Resolves the earlier unease (違和感) from S32_065."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "迂闊 = careless; とりあえず = 'in any case' (not 'for now')",
+   "subtext": "Trails off with the plan unstated."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

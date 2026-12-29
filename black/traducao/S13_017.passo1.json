@@ -1,0 +1,60 @@
+{
+ "summary": "A storeroom in the Iwabe-gumi building. Youko is not here. In a cardboard box he finds a working stun gun and takes it. Rest is reusable item and menu texts.",
+ "tone_profile": "Hushed, urgent; dry asides about junk.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "hushed",
+   "pacing_hint": "whispering her name"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0033",
+   "mood": "urgent, neutral",
+   "pacing_hint": "reused stock and menu"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0050",
+   "mood": "wary, wry",
+   "pacing_hint": "short boxes; junk, then the stun gun"
+  }
+ ],
+ "invariants": [
+  "Jinguji whispers Youko's name on entering; the room is a storeroom full of junk (0000-0001).",
+  "Youko is not in this room (0028-0029, 0035-0037).",
+  "He finds a stun gun in the cardboard box; it has batteries and works; he takes it (0041-0044). Later blocks list it as an item he holds.",
+  "Trash bag: Tokyo-metropolis-designated garbage bag (0050)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko (absent)",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "spoken softly, a call into the dark"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "ようだ here is a check of the batteries, not hedging: he tests it and it works"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "the bag may hold things rather than garbage; he concludes it makes no difference",
+   "subtext": "dry"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

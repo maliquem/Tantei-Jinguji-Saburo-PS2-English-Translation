@@ -1,0 +1,364 @@
+{
+ "summary": "Central Park north side, the wet stairs. Chou (the homeless man) lives here: Jinguji gives him a business card, shows netsuke (see-no-evil monkey, crab, monkey trainer, dragon) and decides whether to give him keychains; if he gives enough, Chou tells him the password GOAI. Also the smoking, items and move menus, and target descriptions (ground, Metropolitan Government Building, stairs, Chou).",
+ "tone_profile": "Gentle comic scenes: Chou is slow, kind and forgetful, with drawn-out endings; Jinguji is patient and calls him Chou. Narration is rain-soaked and tender toward Chou.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "quiet",
+   "pacing_hint": "two openers"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0120",
+   "mood": "routine",
+   "pacing_hint": "copied smoking and planning boxes"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0153",
+   "mood": "warm, comic",
+   "pacing_hint": "card and netsuke conversations, 4-6 boxes each"
+  },
+  {
+   "start_line_id": "0154",
+   "end_line_id": "0314",
+   "mood": "warm, comic",
+   "pacing_hint": "keychain giving: 8 item variants, each with the same ending and the GOAI password"
+  },
+  {
+   "start_line_id": "0315",
+   "end_line_id": "0333",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0334",
+   "end_line_id": "0363",
+   "mood": "melancholy",
+   "pacing_hint": "target descriptions"
+  },
+  {
+   "start_line_id": "0364",
+   "end_line_id": "0381",
+   "mood": "warm",
+   "pacing_hint": "greeting Chou"
+  }
+ ],
+ "invariants": [
+  "Chou (長さん) calls Jinguji 兄ちゃん = kid; Jinguji calls him Chou. Chou forgets Jinguji's name and has to be told (「神宮寺」).",
+  "Chou is a homeless man who collects keychains; he declines at first out of politeness, then accepts.",
+  "Password GOAI (ＧＯＡＩ): copy letter by letter, in {c2}{c0} marks, only when Jinguji has already given him many keychains (the 'se' branch).",
+  "Net-suke shown to Chou: Nikko Toshogu see-no-evil monkey, crab, monkey trainer, dragon; Chou admires each: 'well made'.",
+  "Choices: Give / Don't Give; same English in all 8 keychain scenes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0122",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual, drawn-out",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「こりゃあ・・・何だぁ？」: 'what's this?' about the business card; slow speech with long vowels."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「兄ちゃん」 = kid (fixed); 「ありがとうよぉ」."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「前に兄ちゃんがくれただろー？」: he already has one, 'you gave it before, remember?'; Jinguji apologises at 0129."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「根付かぁ」: 'a netsuke?'; netsuke = small carved toggle; see-no-evil monkey (見ザル) is from Nikko Toshogu (0134)."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「よくできとる」 = well made (dialect とる)",
+   "subtext": "He admires each netsuke."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「そりゃ、なんだぁ」: he does not recognise the monkey trainer; Jinguji names it at 0144 as the 猿回し netsuke."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「透かし彫り」 = openwork carving; 「墨入れ」 = ink-filled lines",
+   "subtext": "Chou notices the craftsmanship of the dragon netsuke."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual, dialect",
+   "register_shift": null,
+   "idiom_or_pun": "「大事にしんさい」 = 'take good care of it' (しんさい = しなさい in dialect)",
+   "subtext": "Said gently."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Chou",
+   "addressee": "himself, Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「人か」: a keychain in the shape of a person."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「持ってない奴だよぉ」: 'I don't have that one' (he is a collector)."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「もし、よかったらあげてもいいが」: offers the keychain tentatively."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「なんか悪いよぉ」: 'feels wrong to take it', polite refusal."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ええとぉ・・・ええとぉ」: stalls, trying to recall Jinguji's name."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「神宮寺はいい奴だなぁ」: now he uses the surname Jinguji told him; quote left open into 0165."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「持っていても仕方ない」: 仕方ない = it'd be of no use to me",
+   "subtext": "Not 'can't be helped'."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「わりぃ」 = sorry (for taking so many)",
+   "subtext": "Only in the 'se' branch, when he has already received several."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「{c2}ＧＯＡＩ{c0}だ」: the password GOAI, letter by letter, keep the marks; 「ちゃんと覚えておいてくれよな」 = make sure to remember it."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「これはあげられないんだ」: refuses to give it."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「しょうがねえよな」 = 'oh well' (not 'can't be helped')",
+   "subtext": "Takes the refusal gracefully."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "stutter on the first syllable",
+   "idiom_or_pun": "「に、肉」 = M-meat (stutter)",
+   "subtext": "A meat-shaped keychain: 'I never ate meat like this'."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「シャレてる」 = stylish",
+   "subtext": "A glittery keychain: 'I don't know what it is but it's pretty'."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "stutter",
+   "idiom_or_pun": "「め、目玉」 = e-eyeball",
+   "subtext": "Unsure what it is; guesses an eyeball."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "stutter",
+   "idiom_or_pun": "「て、鉄砲の弾」 = b-bullet",
+   "subtext": "A bullet keychain: 'cool'."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "stutter",
+   "idiom_or_pun": "「い、犬」 = d-dog",
+   "subtext": "A dog plush keychain: 'so cute'."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "stutter",
+   "idiom_or_pun": "「く、車」 = c-car",
+   "subtext": "A car keychain: 'the color is pretty'."
+  },
+  {
+   "line_id": "0336",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「シャツと肌を張り付け」: wet shirt sticking to skin, clammy discomfort."
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "poetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「そこに映った世界は夢の世界のように歪んだものだ」: the world reflected in puddles is warped like a dream."
+  },
+  {
+   "line_id": "0356",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「身体が重たく感じる」: his body feels heavy for other reasons than wet shoes (low spirits)."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "fond",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「なかなか俺の事を覚えてくれないところは困るが」: troublesome that Chou can't remember him, but he is a good-natured old man."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「かつて俺がたずさわった事件で、何度か協力してもらった」: Chou helped on past cases (the series' earlier case)."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「生きがい」 = reason for living",
+   "subtext": "「らしい」: his impression that collecting keychains is Chou's purpose in life."
+  },
+  {
+   "line_id": "0362",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ホームレスを軽蔑する人も多いが」: many look down on homeless people, but such contacts matter to a detective."
+  },
+  {
+   "line_id": "0365",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual, rough",
+   "register_shift": null,
+   "idiom_or_pun": "「おめぇ、誰だぁ」 = who are you",
+   "subtext": "Does not recognise Jinguji; at 0367 he says 'Jinguji the detective' once he is told."
+  },
+  {
+   "line_id": "0374",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ホントによぉ、風邪ひくぞぉ」: 'you'll catch a cold for real'; kid again (兄ちゃん)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

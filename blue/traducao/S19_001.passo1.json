@@ -1,0 +1,628 @@
+{
+ "summary": "Day card June 27, Jinguji's office. Kumano reports: Kuki dismissed from the force and arrested; Aiko and the others will probably not be indicted. Long ready section of Kumano reacting to items (card, Django matchbook, the June 17 video and Youko's counseling, Gouzou's phone, the Lifeboat brochure, netsuke, lighters, whiskies). Kumano target (old friend, a cop first), talk about the group's release and their thanks, Kuki's wounds and how police must heal them. The phone: Sai, frantic, asks him to come at once; Jinguji goes pale and sends Kuma off. Cat talk: Kuma guesses at loneliness; 'pets take after their owners'.",
+ "tone_profile": "Warm, low-key banter between old friends after the storm, with undercurrents (Youko, loneliness); Kumano fatherly with ワシ, sheepish endings; then a sudden chill with Sai's call. Past tense narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "relief",
+   "pacing_hint": "day card; short report"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0116",
+   "mood": "neutral",
+   "pacing_hint": "cat, smoking, stage thoughts"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0212",
+   "mood": "warm banter",
+   "pacing_hint": "item talk, light; 0129-0134 quiet and careful"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0259",
+   "mood": "neutral / reflective",
+   "pacing_hint": "menus, room, Kumano description"
+  },
+  {
+   "start_line_id": "0260",
+   "end_line_id": "0277",
+   "mood": "warm, reflective",
+   "pacing_hint": "release and thanks; wounds; Kuma catches himself"
+  },
+  {
+   "start_line_id": "0278",
+   "end_line_id": "0297",
+   "mood": "sudden alarm",
+   "pacing_hint": "phone: short, breathless; then unease"
+  },
+  {
+   "start_line_id": "0298",
+   "end_line_id": "0311",
+   "mood": "wry, tender",
+   "pacing_hint": "cat banter with a sad undertone"
+  }
+ ],
+ "invariants": [
+  "Day card: {a2}{c2}{xfe03}June 27{c0} / {a2}{c2}{xfe03}Jinguji Detective Agency{c0}, one English line per Japanese line, no leading spaces, all marks kept once. (S19_033 elsewhere says June 26: keep each as written.)",
+  "Kuki was dismissed from the police (罷免) and arrested.",
+  "不起訴 = prosecutors decide not to bring the case to trial ('won't be indicted / charged'), not 'acquitted'; 情状酌量 = extenuating circumstances taken into account.",
+  "The video was definitely shot on June 17.",
+  "Kumano won't ask why Youko is receiving counseling; Jinguji puts it off ('some other time'). The reason stays unsaid.",
+  "Aiko and the others have just been released; they cooperated; they said they were grateful to Jinguji.",
+  "Sai's call: frantic, asks Jinguji to come to the Lifeboat right away; reason not said on the phone.",
+  "The cat came on June 5: 'over half a month' is right."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "罷免 = dismissed/removed from the force, then arrested (for the guns, extortion, threats)."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "日比野藍子や他の連中 = full name in front of a cop: 'Aiko Hibino and the rest of them?'"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the prosecutors (implied)",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "多分、不起訴 = they probably won't be charged (prosecution declines); good chance the circumstances will count in their favor."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quiet relief: 'Good. Then that's good…'"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After Sai's call: better to see Sai in person."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どうかしていた = 'I must not be myself.'"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He went there (Jazz Club Django) for the investigation, not as a regular."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "the bar",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A place with good drinks?' Kuma hopes for an outing; 0128 answers."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": "careful, gentle",
+   "idiom_or_pun": null,
+   "subtext": "カウンセリングを受けている = Youko is the one RECEIVING counseling (from Aiko, as a client). The ready English 'doing counseling' can read as her giving it: pass 2/3 should consider 'why Youko is in counseling'. Kumano tactfully won't ask why."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He deflects, apologetic: 'Sorry, Kuma. About that… some other time.' Don't imply he knows the reason."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "the case",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Oh? A dangerous case?' Concern behind the casual tone."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Uneasy acceptance; he doesn't press."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "the phone",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's Boss Gouzou's cell phone.'"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "the Lifeboat",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A volunteer group that does group counseling for ex-offenders."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "society (世間), not Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He believes in them himself, but the world won't: 'it just can't trust them'."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "the netsuke",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "見ザル = see-no-evil monkey",
+   "subtext": "Kuma recognizes the see-no-evil monkey."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "言わザル = speak-no-evil monkey; 聴かザル = hear-no-evil monkey",
+   "subtext": "He'd like the other two of the three monkeys as well."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "the netsuke",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "猿回し = monkey trainer (netsuke)",
+   "subtext": "0165: Kuma thinks its face looks like someone he knows; 0166 Jinguji teases."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "the netsuke",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Its expression is just great."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "the netsuke",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "相当するんだろう = 'This must be worth a lot?' (見ただけで高い物 = you can tell it's pricey)."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wasn't into netsuke; he just got captivated by this one."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "the item",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An embarrassing item never named (0171-0175); Kuma assumes the worst. Don't name it in English either."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "the lighter",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "反射避けの塗装 = anti-glare paint on the metal: a wartime lighter, not dirt."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "the lighter",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A designer piece?'"
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Embarrassed: 'Cut it out, Kuma. I'm not a kid anymore…'"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Just thinking how good times have gotten…' (sets up 'you sound like an old man')."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He came to like it drinking at Jinguji's place; now drinks it at home alone too (a small lonely note)."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He's never had anything this fine."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Kumano and Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shall we go, Jinguji?' They leave together (Kuma goes down with him, 0276)."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inspector Sanzou Kumano, Criminal Investigations, Yodobashi Police Station; an old friend."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki had forbidden Kumano contact with Jinguji; finally they can spend time like this again."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Before being my friend he is a cop, part of a huge organization."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今回のような事 = something like this time (being kept apart, or on opposite sides) could happen again."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": "清濁併せ呑んだ = having taken the clean with the dirty, accept the good with the bad",
+   "subtext": "He knows the force's dirt and is still proud to be a cop, strict on duty. Admiring."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Aiko and the others",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "釈放 = released (from questioning/custody)."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "the group",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Just now; they all cooperated, so the questioning ended quickly."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If they're back, maybe he'll go see them later."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "the group",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "During questioning his name came up from them several times (出てきとった = Kumano's dialect)."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "the group",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: 'Bad-mouthing me?'"
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "the group",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They said they were grateful to him."
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "本音なら = if they really meant it, he'd be glad."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "素直じゃない = you can't just take it straight; take it as sincere."
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": "grave",
+   "idiom_or_pun": null,
+   "subtext": "The wounds Kuki gave them won't heal easily; 0270: Kumano says he'll never forgive the man."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "cops like Kumano",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": "earnest",
+   "idiom_or_pun": null,
+   "subtext": "If officers like Kuma keep at it, the wounds will heal someday."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "the police",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wounds the police inflicted must be healed by police officers: the only way."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": "sheepish",
+   "idiom_or_pun": null,
+   "subtext": "おっと = he catches himself getting solemn/preachy. Sheepish 'Whoops…'"
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not going yet?' then offers to walk down with him (0276)."
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Sai (not yet identified)",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "panicked",
+   "idiom_or_pun": null,
+   "subtext": "Nameplate 声 = Voice. 'D-Detective, is that you?!'"
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is polite (です) with Sai."
+  },
+  {
+   "line_id": "0288",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sorry for not even giving his name."
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "panicked",
+   "idiom_or_pun": null,
+   "subtext": "Come here right now; he'll be waiting. He hangs up without saying why."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Something urgent enough to panic like that… a bad feeling."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "顔が少し青い = 'You look a little pale.'"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has to go out; apologizes for cutting the visit short."
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "退散する = to clear out",
+   "subtext": "'All right, I'll make myself scarce.'"
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Since when do you keep a cat?'"
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "the cat",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "成り行き上 = it just happened; over half a month now."
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Are you taking proper care of it?'"
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll leave that to your imagination.'"
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Breaks off: what's come over him, keeping a pet… 0305: then Kuma realizes (loneliness since Youko left) and stops himself. Never say Youko."
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Denies it a little too fast: 'It's nothing like that. Just how things worked out.'"
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "the cat",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "無愛想 = unfriendly, standoffish (sets up 0309)."
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "the cat / Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "ペットは飼い主に似る = pets take after their owners",
+   "subtext": "A jab: Jinguji is just as standoffish. Hence his silence (0310)."
+  }
+ ],
+ "model_used": "claude-opus"
+}

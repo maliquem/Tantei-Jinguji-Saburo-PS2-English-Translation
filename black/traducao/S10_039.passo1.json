@@ -1,0 +1,29 @@
+{
+ "summary": "Jinguji at the pay phone and bench at night: cold night air, smoking lines, short descriptions.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense, short sentences; wry about smoking; plain concrete description of place. Night, cold, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "arrival, chill",
+   "pacing_hint": "one image"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0048",
+   "mood": "smoking, menu, description",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0053",
+   "mood": "closing description",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

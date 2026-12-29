@@ -1,0 +1,75 @@
+{
+ "summary": "Hanazono Shrine (Shinjuku). Arrival lines, cigarette-denial lines (no vending machine near; ready), shared self-talk copied from S10_029, shrine-specific smoking lines (gray sky, no worshippers, cicadas in summer, a man he met here long ago, quiet), movement choices (Somewhere Else, Lifeboat, Cancel), save prompt, and look-around descriptions (Surroundings, Shrine, Torii, Komainu).",
+ "tone_profile": "Jinguji's quiet, contemplative narration; the shrine is his refuge in Shinjuku. Calm, a little melancholy, with small asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "calm",
+   "pacing_hint": "arrival and cigarette denial"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0065",
+   "mood": "reflective",
+   "pacing_hint": "shared self-talk, then shrine moods in two boxes each"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0118",
+   "mood": "neutral",
+   "pacing_hint": "menu and movement lines"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0141",
+   "mood": "quiet, wry",
+   "pacing_hint": "short descriptions of the grounds, torii and komainu"
+  }
+ ],
+ "invariants": [
+  "The shrine is Hanazono Shrine; the Lifeboat building is right behind it (movement 0114).",
+  "Inari Kiou Shrine and Kumano Shrine are named only as other Shinjuku shrines (0128); 'Kumano Shrine' is just a place here, not about Inspector Kumano.",
+  "0061 refers to an unnamed man he once met here; keep him unnamed and vague.",
+  "It is the rainy season: thick clouds, no worshippers, no cicadas yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A man Jinguji once met at this shrine; unnamed, tied to his past; 0062-0063 say he keeps dwelling on the past."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「酉の市」",
+   "subtext": "Tori-no-Ichi, the November fair: stalls line the approach and Kabukicho's bustle seems to spill into the shrine. Keep the name, add 'fair' or 'festival' once."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「喧躁」",
+   "subtext": "Typo in the original for 喧騒 (din of the street); translate as the noise across the street."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「阿吽」",
+   "subtext": "Komainu pair: one mouth closed, one open (a-un). The original adds the reading in parentheses; explain a-un briefly in English, no furigana."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

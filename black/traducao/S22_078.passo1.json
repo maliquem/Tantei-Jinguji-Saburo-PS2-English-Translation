@@ -1,0 +1,39 @@
+{
+ "summary": "Video rental membership card: a card in the bag's pocket reading 'Enjoy' video & DVD rental, Meidaimae store; then the end-of-search prompt or 'oversights remain'.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "plain",
+   "pacing_hint": "card in the bag pocket"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0024",
+   "mood": "procedural",
+   "pacing_hint": "end-of-search prompt or oversights remain (twice)"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0026",
+   "mood": "plain",
+   "pacing_hint": "Video Card target"
+  }
+ ],
+ "invariants": [
+  "The card is the rental video and DVD membership card of 'Enjoy', Meidaimae store (0001, 0026); Hazuki was a member."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "レンタルビデオ＆ＤＶＤ 'Enjoy' 明大前店 = 'Enjoy' Video & DVD Rental, Meidaimae store; ＆ is available.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

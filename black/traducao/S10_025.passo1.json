@@ -1,0 +1,95 @@
+{
+ "summary": "Yasukuni Street at night. Before the bar, Touko scolds him for being five minutes late, notices something is off and says she will interrogate him later. After the bar: he offers to see her home, she refuses, says she is used to going home alone, then envies him because his person is alive, apologizes, and leaves.",
+ "tone_profile": "Touko: casual, fast, ironic, then abruptly vulnerable under the alcohol. Jinguji: terse and quiet. Melancholy beat, restrained.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "meeting, light teasing",
+   "pacing_hint": "quick, brisk"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0019",
+   "mood": "parting, drunk and raw, then silence",
+   "pacing_hint": "slow, lots of silence"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0075",
+   "mood": "street and smoking description",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "Touko calls him 神宮寺さん/あなた (Jinguji / you), never his given name; she says あたし for herself.",
+  "She says he is lucky because the other person is alive (her own dead lover, revealed later in the bar scene); do not name him here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, bossy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mock scolding"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she senses something is bothering him; he deflects"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "問い詰める = to grill/press for the answer",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "refuses his offer, not that drunk"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "quietly lonely; used to going home alone"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "相手が生きていて… = 'while the one you care about is alive'",
+   "subtext": "she envies him; her own lover is dead; unspecified, trails off"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "embarrassed at her own candor"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

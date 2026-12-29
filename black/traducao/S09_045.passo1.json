@@ -1,0 +1,192 @@
+{
+ "summary": "Jinguji arrives at Nitta Auto Repair and meets the employee who spoke to him before. The employee liked the late Takehiko Kitagawa and gossips about customers: many are yakuza who have come for about a year and the boss cannot turn them away. Jinguji asks for the boss, whom he means to press: he was the only one who refused to talk last time.",
+ "tone_profile": "Relaxed, chatty employee; Jinguji courteous, probing, a little sly. Garage noise.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "friendly",
+   "pacing_hint": "reunion at the gate"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0100",
+   "mood": "wry",
+   "pacing_hint": "smoking and menus"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0130",
+   "mood": "neutral",
+   "pacing_hint": "travel menu and examine texts"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0153",
+   "mood": "probing",
+   "pacing_hint": "employee chats, then leaves"
+  }
+ ],
+ "invariants": [
+  "The employee spoke to Jinguji last time; the boss (Nitta) was the only one who flatly refused to talk then (0036).",
+  "Yakuza customers have come regularly for about a year; the boss dislikes it but cannot refuse them (0145-0147).",
+  "'Kitagawa' is Takehiko Kitagawa, the dead man; his coworkers liked him.",
+  "Jinguji says he will see the boss; the employee leaves in the opposite direction (0152-0153)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "employee (男の声)",
+   "addressee": "Jinguji",
+   "register_level": "casual, rough",
+   "register_shift": null,
+   "idiom_or_pun": "あんたはこの前の・・・ = 'you're the one from before'",
+   "subtext": "Voice before face; 0002 identifies him."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "employee",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お話を聞かせていただいて = thanks for talking to me",
+   "subtext": "Thanks for the last visit."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "北川の話 = about Kitagawa (Takehiko)",
+   "subtext": "Surname without Mr."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "employee",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "社長さん = the boss / owner (Nitta)",
+   "subtext": null
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "叩けば、それなりにホコリが出そう = 'knock and dust comes out'",
+   "subtext": "Idiom: Nitta must be hiding things."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何としてでも = at all costs",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう充分に話を聞いた = enough has been heard from the boss",
+   "subtext": "Return-visit branch: no need to push him further."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気安い = easygoing, informal",
+   "subtext": null
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "以前の調査 = the previous investigation",
+   "subtext": null
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腕はいいし、面倒見もいい = skilled and looks after people",
+   "subtext": "The owner is gruff but decent."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "employee",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "嫌な客 = difficult customers",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "金払わねえ奴 = deadbeats",
+   "subtext": null
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "社長が応対 = the boss handles them",
+   "subtext": null
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ここ１年くらい前から = since about a year ago",
+   "subtext": "Keep 'about a year', same as in S09_046."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "相手が相手だから = given who they are",
+   "subtext": "The yakuza; no gang named."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "employee",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大した意味はない = nothing special",
+   "subtext": "He covers his interest."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "employee",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "用事があるんで = 'got errands myself'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

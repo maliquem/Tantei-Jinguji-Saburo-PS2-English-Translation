@@ -1,0 +1,76 @@
+{
+ "summary": "Jinguji reaches Mitsuki's building in the daytime before talking to her. Choices to go in, go to Nitta or Shimizusou; descriptions of the apartment house and her room.",
+ "tone_profile": "Cautious, observant, flat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "arrival",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0063",
+   "mood": "smoke and menu lines",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0080",
+   "mood": "looking around; hope and wariness",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Mitsuki Kitagawa lives in this building. Jinguji worries she may have reported his visit to Yoshii and the Iwabe-gumi and that gang members may be watching her.",
+  "She has not been placed under watch yet as far as he can tell; no police either."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "女ってヤツは…",
+   "subtext": "Wry grumble about women; target unspecified."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "He declines to go straight in: scouting first."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Mitsuki",
+   "addressee": "N",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'I hoped she was in.' Pre-filled English for this box says 'he': Mitsuki is a woman."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Wondering if she's reporting him to Yoshii or deciding to cooperate."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "人事は尽くして天命を待つ",
+   "subtext": "'I've done all I can; the rest is up to fate.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

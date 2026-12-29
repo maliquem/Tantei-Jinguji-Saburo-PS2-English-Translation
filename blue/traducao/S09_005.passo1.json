@@ -1,0 +1,62 @@
+{
+ "summary": "The street in front of the office building at night, in the rain. Cigarette routine, recap thoughts, then surroundings: empty streets despite 'the city that never sleeps', the office building's age and sixth-floor location, the dark neighboring building. Vending machine for a can of coffee.",
+ "tone_profile": "Dry, lonely, rainy noir; quiet melancholy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "lonely, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0057",
+   "mood": "reflective recap",
+   "pacing_hint": "same thought pairs as S09_000"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0123",
+   "mood": "routine",
+   "pacing_hint": "ready lines mostly"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0143",
+   "mood": "quiet, melancholy",
+   "pacing_hint": "descriptive pairs"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0159",
+   "mood": "dry comic",
+   "pacing_hint": "vending machine, ready"
+  }
+ ],
+ "invariants": [
+  "The office is on the sixth floor of the building.",
+  "In Kabukicho neighbors keep out of each other's business.",
+  "Jinguji hardly knows what the other tenants do."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0138",
+   "resolved_subject": "the neighboring building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「空いている」: vacant; the sentence is clumsy: 'most of it is empty'.",
+   "subtext": "target ビル = the building next door, not his own."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": "不夜城 = 'the city that never sleeps' (Shinjuku's nickname) turned upside down.",
+   "subtext": "so quiet it hardly seems Shinjuku."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

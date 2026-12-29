@@ -1,0 +1,72 @@
+{
+ "summary": "South side of Central Park at night, after the rain. Jinguji walks the promenade, finds no cigarettes, and has the usual recap and plan thoughts. Descriptions: humid night air, walkways and streetlights, buildings seen through the park.",
+ "tone_profile": "Same quiet, damp, moody narration as the other park blocks; slightly warmer because the rain has stopped and the park is lively.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "gloomy, then easier",
+   "pacing_hint": "night falls; rain has stopped; escaping from under the footbridge"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes in the park"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0102",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0167",
+   "mood": "neutral",
+   "pacing_hint": "smoking variants, move menu, save prompt"
+  },
+  {
+   "start_line_id": "0168",
+   "end_line_id": "0192",
+   "mood": "atmospheric",
+   "pacing_hint": "descriptions: night air, walkway, streetlight, building; two or three boxes each"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "Rain has stopped; the air is still very humid.",
+  "The park's south side is where Chau was met in an earlier scene; the underpass beneath the footbridge is a separate place (歩道橋下).",
+  "Move menu labels follow the decided park labels: Park South Side, Park West Side, Park North Side, Under the Bridge."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "闇のベール = veil of darkness",
+   "subtext": "the veil thins because the rain has let up"
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不夜城新宿 = 'Shinjuku, the city that never sleeps'",
+   "subtext": "dark corners feel out of place in the city that never sleeps"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the walkway looks eerie, yet his feet do not refuse it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

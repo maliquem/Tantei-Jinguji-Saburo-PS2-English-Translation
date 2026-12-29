@@ -1,0 +1,85 @@
+{
+ "summary": "Rotary in front of the West Exit of Shinjuku Station. Pack variants (with a vending machine nearby, one version with no money), thoughts, menu (Central Park, Yodobashi Station, Emiko Asou's house, the Japanese-language school) and descriptions: surroundings (crowd, camera shops), station building, traffic circle, highway buses.",
+ "tone_profile": "Restless, flat; urban hum after the rain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "restless",
+   "pacing_hint": "arrival; he feels uneasy and came again"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0130",
+   "mood": "flat, wry",
+   "pacing_hint": "pack variants, duplicates, ready boxes, menu"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0152",
+   "mood": "observational",
+   "pacing_hint": "crowds, station building, traffic circle, buses"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He came to the west exit for new information (0000).",
+  "The menu offers 淀橋署 = Yodobashi Police Station (label in the map 'Yodobashi Station' shown ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ロータリー」 = traffic circle",
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "uneasy; he came to the west exit again"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he walks toward the police station"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "people seem slow; maybe he is the one walking faster because he is wound up"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「老舗のカメラ店」 = long-established camera shop",
+   "subtext": "the shops are adding branches, hence the crowds"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Shinjuku Station",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「有機的に結びついた」 = organically linked",
+   "subtext": "the station is a huge commercial city"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

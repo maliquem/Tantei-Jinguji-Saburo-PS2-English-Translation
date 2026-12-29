@@ -1,0 +1,269 @@
+{
+ "summary": "In front of Yodobashi Police Station, where J was held as a suspect the day before. He is reluctant to go in (Kuki). Arrival, no-cigarette variants, smoking lines, menus (Central Park, West Exit), targets: surroundings, the station, entrance with its cherry-blossom crest, shield.",
+ "tone_profile": "Wary, sour, dry; small guilt about smoking in front of cops; awe at the crest.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "reluctant",
+   "pacing_hint": "arrives for lack of a better idea; no smokes here"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0077",
+   "mood": "idle",
+   "pacing_hint": "shared filler"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0088",
+   "mood": "sour",
+   "pacing_hint": "smoking in front of the station: guilt"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0146",
+   "mood": "neutral",
+   "pacing_hint": "menus, map lines"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0152",
+   "mood": "tense",
+   "pacing_hint": "target Surroundings: tight air, pressure"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0159",
+   "mood": "wary",
+   "pacing_hint": "target Yodobashi Police Station"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0165",
+   "mood": "sour",
+   "pacing_hint": "target Entrance: cherry-blossom crest, yesterday"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0171",
+   "mood": "grim",
+   "pacing_hint": "target Shield: riot shield"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Yesterday he was held here as a suspect in Gamou's death (0163-0164); he does not want to go in (0000, 0137, 0150, 0156). Kuki is named at 0137 without title.",
+  "Targets: Surroundings, Yodobashi Police Station (淀橋署 = glossary), Entrance (the crest 桜の代紋 = cherry-blossom crest), Shield. No password or letters appear in the shield boxes (the SHYD in the glossary belongs elsewhere).",
+  "Map lines: 0139 Shinjuku Central Park, 0141 Shinjuku West Exit; 'I headed for…'; 0137 refusal when he picks 中に入る."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あまり来たくもなかったが / とりあえず",
+   "subtext": "He did not want to come; とりあえず = 'at least', 'just'. Not 'For now/Anyway'."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "考えものだ",
+   "subtext": "Smoking openly here is questionable."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警官がゾロゾロ出入りする場所",
+   "subtext": "Cops stream in and out; he cannot relax."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "肩身の狭い喫煙者の定め",
+   "subtext": "'The fate of a smoker with no room to stand': 肩身が狭い = feeling small."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "節度というものを考えるべきだな",
+   "subtext": "He ought to show some restraint."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "行動を起こす事にしよう",
+   "subtext": "'Time to get moving' after the last smoke."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "だが・・・",
+   "subtext": "'But…': a pause before the real feeling."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "威圧感のせいか",
+   "subtext": "The intimidating weight of the building makes even the usual cigarette taste off."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "九鬼の事を考えると",
+   "subtext": "'When I think of Kuki': refuses to enter; Kuki is the hostile superintendent. Name only."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "馴染みのある場所とはいえ",
+   "subtext": "He knows the place, yet the tight air is felt."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一般人",
+   "subtext": "Ordinary citizens do not come near unless they have to."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日の事もある事だし",
+   "subtext": "'After yesterday': he was held here; unspoken details."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "知人が多くできた",
+   "subtext": "Thanks to many acquaintances (police contacts) he comes for information."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捜査本部",
+   "subtext": "Investigation headquarters often set up here."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "闇に葬り去られてしまった",
+   "subtext": "Some cases were buried unsolved (闇に葬る)."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "桜の代紋",
+   "subtext": "Cherry-blossom crest; 代紋 = emblem, with a yakuza-like ring; glossary term."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どんな鬼刑事にも勝る迫力",
+   "subtext": "More imposing than any demon detective."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "被疑者として入る",
+   "subtext": "He went in as a suspect (被疑者); do not say what for."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "入り乱れながら走り回っている",
+   "subtext": "Uniformed cops and plain-clothes detectives hurry about in confusion."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ジュラルミン製の防護盾",
+   "subtext": "A duralumin riot shield (機動隊 = riot police)."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "発砲事件",
+   "subtext": "Gun incidents that happen a few times a year; his guess at the use."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ある種の威嚇",
+   "subtext": "A kind of intimidation, whether it is needed or not."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "願わくば / 祈るだけだ",
+   "subtext": "He only hopes the shield never sees action."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

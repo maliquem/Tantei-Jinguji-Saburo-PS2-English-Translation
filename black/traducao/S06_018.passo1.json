@@ -1,0 +1,80 @@
+{
+ "summary": "Outside Mitsuki's building, Sun Royal Okubo: quiet residential street, a neat apartment house aimed at single women; the move menu lists Nitta Auto Repair and Takehiko's Apartment (Shimizusou). Most boxes translated.",
+ "tone_profile": "Quiet observational narration, slight wariness as he checks her window.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0090",
+   "mood": "neutral, scouting",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0105",
+   "mood": "watchful",
+   "pacing_hint": "one observation per box; curtains closed or open depending on the branch"
+  }
+ ],
+ "invariants": [
+  "Mitsuki's building is Sun Royal Okubo, address confirmed; she is listed as 北川美月.",
+  "New Nitta Auto Repair and Takehiko's Apartment destinations come from Takehiko's records (the places he worked and lived).",
+  "Curtains: some closed (people out); at first it is unclear which room is hers (0102), later it is hers with curtains closed (0105)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "names Mitsuki; 0001 is the same line without her name (branch)"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "という = 'the place where he reportedly worked'",
+   "subtext": "hearsay from Konishi"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shimizusou = where Takehiko reportedly lived"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『サンロイヤル大久保』 is in quotes as a building name; address checked"
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "独身女性向け = geared to single women"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'this one?' he does not know which door is hers"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

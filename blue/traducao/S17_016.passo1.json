@@ -1,0 +1,83 @@
+{
+ "summary": "Forensics room. Jinguji avoids smoking in front of Miyoshi, checks on progress (none), finds her half-asleep from overwork, and asks for her read on Kuki. Her advice: Kuki trusts things and actions, not words; bluff-abandoning him or hard evidence works. PC target boxes describe the lab gear.",
+ "tone_profile": "Light and comic: Miyoshi is bright, odd, boastful about her skill and slips from fun into 'effective'. Jinguji is gentle with her exhaustion.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wry",
+   "pacing_hint": "arrival and the thought about Miyoshi's anti-smoking lectures"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0198",
+   "mood": "light, sleepy, comic",
+   "pacing_hint": "item talks and small talk; Miyoshi dozes off at 0191-0198; branches are separate"
+  },
+  {
+   "start_line_id": "0199",
+   "end_line_id": "0214",
+   "mood": "playful, conspiratorial",
+   "pacing_hint": "hint talk 'About Kuki'; speech continues across boxes (open quote in each, close in the last)"
+  },
+  {
+   "start_line_id": "0215",
+   "end_line_id": "0219",
+   "mood": "neutral",
+   "pacing_hint": "PC target boxes, three separate branches"
+  }
+ ],
+ "invariants": [
+  "Miyoshi is exhausted from the case and press load; she falls asleep mid-talk.",
+  "Hint about Kuki: words do not move him (he assumes anything can be said), objects and actions do; hard evidence is best.",
+  "Miyoshi calls Jinguji 'Mr. Jinguji' and Kuki 'Superintendent Kuki'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0178",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ええ、それはもう: 'Oh, you bet it is'; she agrees, tired"
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "wakes up with a slurred 'ふにゃ'",
+   "idiom_or_pun": null,
+   "subtext": "half-asleep; a soft sleepy noise, not a word"
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, boastful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she profiles Kuki from the data about him, not from personal contact"
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "self-correction mid-sentence",
+   "idiom_or_pun": null,
+   "subtext": "楽しい・・・いえ、効くかもしれません: she says 'fun', then fixes it to 'might work'; keep the slip"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, eager",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "参戦: she offers to join the fight against Kuki with relish"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

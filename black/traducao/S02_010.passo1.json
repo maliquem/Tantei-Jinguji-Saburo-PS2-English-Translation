@@ -1,0 +1,350 @@
+{
+ "summary": "Hazuki's story is analyzed as a deduction. Jinguji must decide which room Abe entered and what he was doing. Choose the Prep Room, Records Room or Pharmacy; wrong answers are innocent explanations that Hazuki shoots down, and the right one is Pharmacy and stealing drugs to divert them. Afterwards Jinguji reasons that organ trafficking is unlikely, and either agrees to take Hazuki's job (find proof against Abe) or says he will take her home and call her father. Stock smoking, item and menu texts are shared with the first scene.",
+ "tone_profile": "Wry deduction comedy: Jinguji offers deliberately gullible explanations and Hazuki scolds him; then dry, sober reasoning. Menu and item texts neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0044",
+   "mood": "wry, functional",
+   "pacing_hint": "stock texts, one short box each"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0232",
+   "mood": "playful, sparring",
+   "pacing_hint": "each wrong answer: Jinguji's confident claim, her incredulous reply, a gentle retry; right answer is brisk and serious"
+  },
+  {
+   "start_line_id": "0233",
+   "end_line_id": "0263",
+   "mood": "neutral",
+   "pacing_hint": "menu, save prompt, target texts, and a debug line"
+  },
+  {
+   "start_line_id": "0264",
+   "end_line_id": "0333",
+   "mood": "thoughtful, then decisive",
+   "pacing_hint": "Jinguji reasons aloud, asks calm questions in order, then Hazuki's request or his decision to send her home"
+  }
+ ],
+ "invariants": [
+  "Answer of the deduction: Abe went to the Prep Room's connecting Pharmacy and was stealing drugs to divert them (横流し), not using them, tidying them, or anything in the Records Room (0176-0180).",
+  "The Prep Room is only a passage: it connects to the Records Room and the Pharmacy (0178, 0294). Records Room: books, surgery videotapes, preserved organs. Pharmacy: surgical drugs, injections, IV fluids, oral medicine for inpatients, none for outpatients.",
+  "The right option uses the same words as the scene (Pharmacy / Stealing Drugs). Wrong options keep the same grammatical shape.",
+  "Hazuki on Abe: refuses dull work, never does nursing tasks himself, careless about presentations, health obsessed, no smoking or drinking (0059, 0078, 0097, 0119, 0219).",
+  "Jinguji does not believe the director (Ninomiya) would divert drugs; Hazuki chooses to trust her father (0183-0187).",
+  "The organ theory fails: removed organs would be useless by the time he came at night (0272-0277). The extraction surgery was in the day (taken from S02_011: noon).",
+  "Hazuki's request: find proof that Abe diverts drugs. Jinguji agrees he is interested in it (0319-0327).",
+  "Alternative ending: Jinguji tells her to prepare to go home, he will take her and phone Dr. Ninomiya first (0330-0333).",
+  "0256 and 0262: debug text, 'if MES shows here, it is a bug'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もちろん、臓器密売以外の事を・・・",
+   "subtext": "'If Hazuki's account is all true, Abe likely committed a crime, of course something other than organ trafficking.' The trailing ellipsis hints at his doubt about organs."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "confident",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening of every wrong answer: 'It's only a guess, but I know what Abe was doing.' Repeats across options."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "へボ探偵 = lousy/third-rate detective",
+   "subtext": "'Think again, or I'll call you a lousy detective for life.' Threat, comic."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second wrong try: she suspects he is playing Abe's deeds down so she will drop it ('you want me to back off')."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I really did think so... maybe I should think again.' He is sincere in his wrong claims."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "mock-earnest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Praises Abe sincerely; the humor is that it is far too nice."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joking: 'managing preserved organs alone at night, what a frightening thing to do'."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "度胸試し = test of courage",
+   "subtext": "He suggests Abe was testing his nerve with the specimens."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe he was pickling other things too'; dark joke on the specimens."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "あなた、バカ？",
+   "subtext": "Strongest insult in the scene; she is exasperated."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She realizes Abe's business was not the Prep Room but the Pharmacy behind it."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "横流し",
+   "subtext": "Selling hospital drugs on the side to outsiders; keep 'diverting drugs' for the term."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wonders if her father is in on it; quietly fearful."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says he can't imagine the Director doing it, but leaves room: he may know (0185)."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Of course I was joking.' A cover for a failed guess."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I got scolded...' in plain narration."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "icy, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What should I call you from now on? Lousy detective or good-for-nothing?'"
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong answer: Abe using drugs from stress; 'poor man' is sincere pity, not mockery."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abe is a health nut: no tobacco, no alcohol. Irony: Jinguji is a smoker."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Persisting on the wrong answer: 'using drugs in the Pharmacy'."
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She calls both Abe and her father the worst, because she believes both are in organ trafficking."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He questions the claim, not Hazuki's honesty (0270)."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "explaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Organ transplants are time-critical; success rate drops over time."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The removal surgery was in the daytime (昼), and Abe came for the organ at night."
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hedged: 多分 (probably). He leaves the real motive open."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Cardiovascular Surgery' on the second floor, where Abe works."
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He now has a rough idea of what Abe was after, without saying it."
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's enough: I have a rough idea.'"
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "polite request",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says she will somehow pay the fee later; she asks as a client."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探偵の血がうずく = the detective's blood stirs",
+   "subtext": "Appeals to his detective pride; he says it's not about that but he is interested."
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": "insulting",
+   "register_shift": null,
+   "idiom_or_pun": "ゲスドクター",
+   "subtext": "'That rotten doctor'; she will catch him by the tail."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Jinguji (narrating)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This is quite a strange turn from a runaway case.'"
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants to call Ninomiya so he can hear his daughter's voice; Hazuki objects in 0333."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Developer debug message; translate literally as test text (MES in capitals)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

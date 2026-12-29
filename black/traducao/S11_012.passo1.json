@@ -1,0 +1,54 @@
+{
+ "summary": "Jinguji in the reception room, restless after Touko's mail: smoking asides and menu texts, the glass table and the sofa.",
+ "tone_profile": "Edgy, short sentences, absentminded.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "restless",
+   "pacing_hint": "short self-questions"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0059",
+   "mood": "functional",
+   "pacing_hint": "menu text; stock, then wry furniture details"
+  }
+ ],
+ "invariants": [
+  "0000: he wonders what the point of coming here is.",
+  "0050-0054: the glass table is spotless because Youko keeps it clean; the ashtray is empty because he rarely dares use it.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今はそんな事すら = even the empty pack seems not to matter now"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭が下がる = I take my hat off to her",
+   "subtext": null
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same wording as S11_003/0057 (= box)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

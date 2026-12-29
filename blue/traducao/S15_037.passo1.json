@@ -1,0 +1,102 @@
+{
+ "summary": "Subway riddle, step 2, at Ichigaya. The phone rings as he arrives; the voice gives the next station, but bad reception drops the first part: Jinguji only hears '…chou (町) Station'. The voice refuses to repeat ('I only say it once, no exceptions'). Jinguji narrows the candidates to Ogawamachi, Hamachou, Monzen-nakachou, Ueno-okachimachi; the right one is Monzen-nakachou. Wrong stations: the voice mocks him and sends him back to Ichigaya.",
+ "tone_profile": "Tense, sardonic. The voice taunts ('this isn't a school trip'); Jinguji answers short. Narration reasons step by step.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "tense",
+   "pacing_hint": "two arrival variants: slow by JR (0000-0014) or fast by Toei (0015-0028)"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0092",
+   "mood": "puzzling",
+   "pacing_hint": "reasoning, then station menu; each wrong station is a full loop back to Ichigaya"
+  }
+ ],
+ "invariants": [
+  "RIDDLE MECHANISM (sound): the voice's clue 0009/0023 is cut by bad reception; only the ending '…町（ちょう）駅' survives, with the reading ちょう = 'cho' given. Jinguji also felt the name was fairly long (0029).",
+  "Candidates (0032), all written with 町: 小川町 Ogawamachi (read machi), 浜町 Hamacho (cho, short), 門前仲町 Monzen-nakacho (cho, long), 上野御徒町 Ueno-okachimachi (machi, long). Answer: Monzen-nakacho = the only one that ends in 'cho' AND is long.",
+  "English recreation (her decision 2026-12-18: same logic, same answer): the clue works through romaji, no new riddle needed. Voice: '…cho Station.' 0029: a station ending in 'cho'; the name had sounded long. 0032: the stations ending in the word for 'town' (read 'cho' or 'machi') come down to Ogawamachi, Hamacho, Monzen-nakacho, Ueno-okachimachi. Use the official sign spellings (Ogawamachi, Hamacho, Monzen-nakacho, Ueno-okachimachi) in choices and narration; the readings in parentheses (0039, 0055, 0071, 0078) need no English equivalent beyond the name.",
+  "Role in the scene: a clue/obstacle, not a joke. Wrong answers cost time and earn mockery; the right answer leads to S15_038.",
+  "The refrain 0011 'I only say it once. No exceptions.' must be worded so S15_038/0009-0010 can echo it ('No exceptions… right.').",
+  "Wrong-station loop (0047-0051, repeated): the voice says even he could not catch it, that was fatal; go back fast, time won't wait. Jinguji returns to Ichigaya.",
+  "Choices: 0034 地下鉄マップを見る ('Check Subway Map'), 0036 移動する ('Move'), 0041 行く 'Go', 0052 やっぱりやめる 'Never Mind'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (arrived slowly by JR)",
+   "addressee": "Jinguji",
+   "register_level": "mocking, angry",
+   "register_shift": null,
+   "idiom_or_pun": "修学旅行じゃない = this isn't a school field trip",
+   "subtext": "Scolds him for dawdling."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "the voice",
+   "addressee": "Jinguji",
+   "register_level": "menacing",
+   "register_shift": null,
+   "idiom_or_pun": "次があると思うのか = you think there'll be a next time?",
+   "subtext": "Double edge: a threat (you may not get another chance) and a tease; Jinguji answers literally that he expects to be dragged around more."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "the voice",
+   "addressee": "Jinguji",
+   "register_level": "cool",
+   "register_shift": null,
+   "idiom_or_pun": "町（ちょう）: the dots are the part lost to static; only 'cho' is heard",
+   "subtext": "Render the lost part as an ellipsis before '-cho Station' so the player hears only the ending."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "the voice",
+   "register_level": "terse",
+   "register_shift": null,
+   "idiom_or_pun": "電波が悪い = bad signal",
+   "subtext": "He blames the cell reception; the voice refuses to repeat."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration (reasoning)",
+   "register_shift": null,
+   "idiom_or_pun": "『町』 = town; read machi or cho",
+   "subtext": "Two clues: ends in 'cho' and a fairly long name. English must keep both, using the romaji ending."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration (reasoning)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The four are the stations with 町 in reach; two read 'machi', which the player must rule out by sound. English: say these end in the word for 'town', read 'cho' or 'machi'."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji (failed to catch it)",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "さすがのお前でも = even someone like you",
+   "subtext": "Sarcastic: not catching the name was a fatal mistake."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "指示されたであろう = the place I assumed I'd been told",
+   "subtext": "Uncertain: 'the station I took to be the one he meant'."
+  }
+ ],
+ "model_used": "claude-opus"
+}

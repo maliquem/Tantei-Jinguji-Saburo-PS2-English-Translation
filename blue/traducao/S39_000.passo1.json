@@ -1,0 +1,69 @@
+{
+ "summary": "Character file of Saburo Jinguji: 32, born Feb 6, blood type AB; third son of the Jinguji Konzern head; boxed in college; trained as a detective's assistant in New York; opened the agency in Kabukicho; had to let Youko go after the serial stabbing case; softhearted with victims, cold to real villains; a smoker who will never quit.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Sly closing joke about smoking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "formal header",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0008",
+   "mood": "background",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0012",
+   "mood": "wry",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0015",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Name: Saburo Jinguji (her decision). Occupation: Director, Jinguji Detective Agency.",
+  "Age 32; birthday Feb 6; blood type AB.",
+  "Father: Haruhiko Jinguji, head (総帥) of the international Jinguji Konzern; Jinguji is the third son.",
+  "Boxed in college; refused to follow his father and went to America alone; worked as a detective's assistant in New York; opened the agency in Shinjuku Kabukicho.",
+  "Youko, 'former assistant' (元助手, in quotes), solved many cases with him; in the Shinjuku serial stabbing case their feelings for each other missed each other, so he reluctantly decided to let her go (0007-0008). No reason beyond that.",
+  "0012: the word 'quit smoking' (two characters, 禁煙) will never appear in his dictionary; '(と思われる)' is a mock-serious aside.",
+  "Menu: 最初に戻る (back to the first file) and 終わる (quit the viewer); 0013 = title supplied."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji and Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "気持ちがすれ違い = their feelings passed each other by",
+   "subtext": "mutual care gone wrong; the real reason is never given"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "やむなく = reluctantly; add no reason"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "辞書に禁煙の２文字が現れる事はない = the word is missing from his dictionary",
+   "subtext": "narrator's parenthetical joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

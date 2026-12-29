@@ -1,0 +1,91 @@
+{
+ "summary": "Index of the bonus menu: each case is one entry label; most are character profile pages, then password, series intro, links, president's greeting, promo movie, staff comments, jukebox, Silver case message, radio drama and the Excellent Diet Belt.",
+ "tone_profile": "Short menu labels; plain nouns, no sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "menu",
+   "pacing_hint": "character profiles, one pair per entry"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0033",
+   "mood": "menu",
+   "pacing_hint": "extras"
+  }
+ ],
+ "invariants": [
+  "Entries 0000-0022 start with 人物紹介 = Profile; pairs of names are separated by a middle dot in Japanese",
+  "0025 is the same as 0024 (Series Introduction)",
+  "0030 jukebox is the same as the existing Jukebox target (≈)",
+  "Names must match their S29 and character-profile spellings; the entries must stay near the 1-line menu limit (~30 chars)",
+  "Entries tie to other scenes: 0026 = Related Links (S29_026), 0027 = Message from the Work Jam President (S29_027), 0028 = Promotion Movie (S29_028 'prez. movie for the launch event'), 0029 = A Word from the Staff (S29_029), 0031 = Message from Tokio (S29_031), 0032 = Radio Drama 'Elevator' (S29_032), 0033 = Excellent Diet Belt (S29_033)"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kitagawa's mother (Fumie) and Takehiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "北川母 = Mrs. Kitagawa, mother of Takehiko; avoid revealing nothing extra",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Hiiragi and the landlady of Takehiko's apartment",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "武彦アパート大家 = Landlady of Takehiko's Apartment (the landlady, Yoshie Shimizu)",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Nitta and the Nitta Auto Repair employee Endou (遠藤)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "従業員 = employee; name 遠藤 appears only here",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Touko Himuro and Iwabe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＶＳ = versus; their profile page is a face-off",
+   "subtext": null
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Kishi and Hara",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "原 = Hara, a Meiji-gumi/Iwabe-gumi subordinate named in the glossary",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "the bonus-menu password explanation",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'About Passwords': the page explains the four-letter codes; do not translate the codes themselves"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "a promotion movie shown at a presentation event",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "発表会用ムービー = movie made for the announcement/launch event",
+   "subtext": "different from the 'Promotion Movie' in S29_028; use a distinct English label"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

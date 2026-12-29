@@ -1,0 +1,28 @@
+{
+ "summary": "Hanazono Shrine at night in the rain: dark, silent, strange; torii and komainu by lamplight.",
+ "tone_profile": "Quiet, uneasy, contemplative narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0189",
+   "mood": "eerie, calm",
+   "pacing_hint": "short observation boxes by target"
+  }
+ ],
+ "invariants": [
+  "It is night; the same shrine as S11_051 with the same names (torii, komainu).",
+  "Silence feels both calming and uneasy; no events happen here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "不安な気持ち",
+   "subtext": "The unease is almost like peace: a paradox, keep both."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

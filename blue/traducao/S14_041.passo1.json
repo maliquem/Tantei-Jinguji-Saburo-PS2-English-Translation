@@ -1,0 +1,27 @@
+{
+ "summary": "Front of Koma Theatre, day. Unready: arrival, a few lines on people resting. Mostly ready.",
+ "tone_profile": "Lively, easy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0148",
+   "mood": "easy",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Place: In Front of Koma Theatre."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0147",
+   "resolved_subject": "people in the plaza",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "休みを取っている = taking a rest/day off",
+   "subtext": "Here it means people are taking a break in the plaza, not a formal holiday."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,83 @@
+{
+ "summary": "Kumano's ending to case 2: the victim was pinned in place and the snow fell; Anno heard it, dressed, switched off the system, finished her work and locked up; the noise of construction hid the sound. Kumano's presence and the victim's cigarettes broke her perfect crime. Her father lost his company to the victim ten years ago and killed himself; she met the victim again by chance (he did not remember her as a child) and planned revenge. Reward: the letter C, which comes 2nd.",
+ "tone_profile": "Boastful chuckles that turn quiet and grave at Anno's motive, then a cheerful bonus.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "triumphant",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0009",
+   "mood": "boastful",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0015",
+   "mood": "somber",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0019",
+   "mood": "upbeat",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0022",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Anno heard the snow fall, dressed, turned off the melting system, finished work, locked the room, returned to the inn.",
+  "Workers did not hear because of construction noise.",
+  "Two things broke the crime: the victim smoked there and Kumano happened to be there.",
+  "Anno's father: his company was taken over by the victim 10 years ago and he killed himself over it; she was in elementary school; the victim did not remember her.",
+  "Reward: the letter {c2}C{c0}, 2nd place (bonus password). Keep ASCII.",
+  "Dummy lines 0020-0022."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "theatrical",
+   "register_shift": null,
+   "idiom_or_pun": "おてんとさん = the sun / heaven watching over us",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "シャッポを脱ぐ = take off one's hat (concede)",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Her' revenge target met again by chance."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "somber",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aftertaste line: no case ends well."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

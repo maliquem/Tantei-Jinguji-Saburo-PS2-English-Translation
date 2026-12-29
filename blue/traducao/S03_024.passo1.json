@@ -1,0 +1,56 @@
+{
+ "summary": "Free-roam: in front of the cabaret club Pink Angels (Gamou's place of extortion), closed by day with the shutter down. Cigarette variants identical to S03_023, map choices (King, Toutensou, Koma Theatre, Kabukicho), targets: surroundings (no one stops here by day), the club, signboards (tasteless), a bicycle (probably an employee's).",
+ "tone_profile": "Dry daytime Kabukicho, short comments.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "busy street",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0069",
+   "mood": "idle",
+   "pacing_hint": "variants"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0128",
+   "mood": "neutral",
+   "pacing_hint": "menu and choices"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0152",
+   "mood": "dry, observational",
+   "pacing_hint": "target descriptions"
+  }
+ ],
+ "invariants": [
+  "Pink Angels is closed in the daytime (shutter down); Jinguji plans to come at night.",
+  "Do not name the club's manager (Momoi) here: he does not appear.",
+  "The bicycle is probably used by employees for errands (買い出し)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ゲーム喫茶のあるキング = 'King, where the game cafe is'",
+   "subtext": "Choice response; the label stays 'King'."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "シャッターが閉まっていると廃れた店のよう",
+   "subtext": "A closed club looks derelict by day but will contradict that at night."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

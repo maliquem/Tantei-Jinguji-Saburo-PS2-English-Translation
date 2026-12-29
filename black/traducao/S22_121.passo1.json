@@ -1,0 +1,52 @@
+{
+ "summary": "The safe puzzle: a double lock (PIN and key). He enters the 8-digit number digit by digit and eventually unlocks it with 6930 9058, Munch, Millet, Klee, Goya; the key from before does not fit this safe. Wrong tries give hints.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "careful, tense",
+   "pacing_hint": "short prompts"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0143",
+   "mood": "mechanical",
+   "pacing_hint": "digit menu; one digit per box"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0187",
+   "mood": "relieved, then stubborn",
+   "pacing_hint": "short reasoning; wrong-answer hints"
+  }
+ ],
+ "invariants": [
+  "PIN is 8 digits (0000); correct entry is 69 30 90 58, which is Munch, Millet, Klee, Goya (0143).",
+  "Wrong tries: 90 30 58 69 = Klee, Millet, Goya, Munch (0171); copying 4213 directly also fails (0181); the hints are the calendar numbers plus the four numbered paintings (0166-0167, 0174-0176).",
+  "Even after the PIN is right, the safe is double-lock and still needs a key; the key from before does not fit (0009, 0149).",
+  "Shared prompt: 'Should I try that key from before?'.",
+  "Digits in the entry display are {v} marks."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji (recalling)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "阿部は暗証番号を頻繁に変える = Abe changes the PIN often, so writes it down",
+   "subtext": "source is Director Ninomiya's account"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "excited",
+   "register_shift": "none",
+   "idiom_or_pun": "つまり = in other words (the digits spell the painters' names)",
+   "subtext": "same wordplay as S22_115"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,213 @@
+{
+ "summary": "Imaizumi tells Jinguji, in his courteous street-wise way, how Iwabe and his men were expelled from the Kanto Meiji-gumi. The disciplinary council had just ended when Iwabe arrived. Gouzou pronounced expulsion. Iwabe answered with a counter-disownment that meant nothing (he was not a boss). Gouzou stopped his men from beating them and warned them off the turf. The rest is room text (Imaizumi's desk, bookshelf) and stock lines.",
+ "tone_profile": "Imaizumi narrates in polite spoken style, friendly and musical, but his anger shows. Gouzou: rough, expansive, an old man with iron authority. Iwabe: cold, clipped, contemptuous.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "tense confrontation",
+   "pacing_hint": "Imaizumi sets the scene; three terse exchanges"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0012",
+   "mood": "indignant, explanatory",
+   "pacing_hint": "Imaizumi explains to an outsider; anger rises, then trails off at 0012"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0018",
+   "mood": "authoritative, restrained",
+   "pacing_hint": "Gouzou's orders in short blasts, one box per command"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0054",
+   "mood": "functional menu text",
+   "pacing_hint": "stock lines and room descriptions"
+  }
+ ],
+ "invariants": [
+  "The narrator of 0000-0018 is Imaizumi, telling Jinguji (polite desu/masu); Jinguji is NOT narrating. 'I/we' in English = Imaizumi (アタシ). Past tense, spoken style, contractions.",
+  "Order of events: the disciplinary council had just finished; Iwabe came too late to affect the verdict; expulsion was already decided (0001-0003).",
+  "Iwabe's counter-disownment (逆絶縁) is empty: he was not a boss (組長でもない). It is only a provocation of Gouzou (0009-0010).",
+  "Gouzou stops his men from beating them to death and lets them walk out; his final warning is about the turf (0014-0017). Do not add a prophecy that he will regret it.",
+  "Terms: 懲罰審議会 = disciplinary council; 破門 = expulsion; 絶縁 = disownment; 逆絶縁 = counter-disownment; シマ = turf; おやっさん = the old man (Imaizumi's narration; to his face, Boss).",
+  "'Gouzou' alone in narration is fine; here Imaizumi says おやっさん, never the name. Gouzou calls Iwabe 岩辺 and the men おめえ(ら).",
+  "Iwabe says ワシ and 貴様: arrogant. Keep him cold and curt; no accent."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Iwabe (奴) and his hand-picked men",
+   "addressee": "Jinguji (listener)",
+   "register_level": "polite spoken narration (desu/masu)",
+   "register_shift": null,
+   "idiom_or_pun": "子飼いの手下 = men he raised himself, loyal followers; ふてぶてしいツラ = a brazen face",
+   "subtext": "contempt colors the description; Imaizumi spits 'the face on him' rather than simply 'looking confident'"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Gouzou",
+   "addressee": "Iwabe",
+   "register_level": "rough, old-school",
+   "register_shift": null,
+   "idiom_or_pun": "懲罰審議会 = disciplinary council; たった今 = just this moment",
+   "subtext": "Gouzou sounds calm and final; おめえ is a boss's contempt, not insult"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Gouzou",
+   "addressee": "Iwabe",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "一足遅かった = a step too late",
+   "subtext": "the verdict is already made; Iwabe has missed his chance to argue"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Gouzou",
+   "addressee": "Iwabe",
+   "register_level": "rough, drawling",
+   "register_shift": null,
+   "idiom_or_pun": "破門 = expulsion (excommunication); ツラ見せる = show your face",
+   "subtext": "ともども = along with the men behind him; the sentence covers all of them"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Iwabe",
+   "addressee": "Gouzou",
+   "register_level": "cold, curt",
+   "register_shift": null,
+   "idiom_or_pun": "上等だ = fine by me / bring it on (defiant)",
+   "subtext": "he takes expulsion as an insult he will turn around, not as a blow"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Iwabe",
+   "addressee": "Gouzou",
+   "register_level": "cold, contemptuous",
+   "register_shift": "ワシ for self; 貴様 and 老いぼれ for Gouzou",
+   "idiom_or_pun": "絶縁 = disownment; 老いぼれ = old fool, old geezer",
+   "subtext": "he formally 'disowns' his own boss: absurd and insulting, so the men bristle; keep it short and spat"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Imaizumi and the men present (アタシら)",
+   "addressee": "Jinguji",
+   "register_level": "polite spoken narration",
+   "register_shift": null,
+   "idiom_or_pun": "いきり立つ = bristle, flare up",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, explanatory",
+   "register_shift": null,
+   "idiom_or_pun": "絶縁 = being cast out of yakuza society",
+   "subtext": "he explains the term to an outsider"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "逆絶縁 = the 'reverse' disownment, counter-disownment",
+   "subtext": "いわゆる = the so-called; he is half apologizing for the jargon, half sneering"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, angry",
+   "register_shift": null,
+   "idiom_or_pun": "組長でもない = not even a boss",
+   "subtext": "the legal point: someone who is not a boss cannot disown his boss; the act has no standing"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "挑発行為 = an act of provocation; おやっさん = the old man (Gouzou)",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, slipping into rough speech",
+   "register_shift": "ありません/です then 言えねえ in the last sentence",
+   "idiom_or_pun": "袋叩き = being ganged up on and beaten; 殺されたって文句は言えねえ = you couldn't complain even if you got killed",
+   "subtext": "his composure cracks: let the last sentence be blunter and more clipped than the rest"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, trailing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he still feels the old man's restraint; trails off, leaving the next box to Gouzou"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Gouzou",
+   "addressee": "his men",
+   "register_level": "rough, commanding",
+   "register_shift": null,
+   "idiom_or_pun": "相手にする = to bother with / to take on",
+   "subtext": "he orders them off: contempt for Iwabe, not pity"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Gouzou",
+   "addressee": "Iwabe and his men",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "処分は変わらねえ = the sentence stands; うち = our house / our organization",
+   "subtext": "the verdict stands; get out and do as you please"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Gouzou",
+   "addressee": "Iwabe and his men",
+   "register_level": "rough, drawling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a beat before the warning; keep the dots"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Gouzou",
+   "addressee": "Iwabe and his men",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "タダじゃおかねぇ = I won't let it slide / you'll pay; シマ = turf",
+   "subtext": "the single condition: leave our turf alone"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Gouzou",
+   "addressee": "Iwabe and his men",
+   "register_level": "rough, closing",
+   "register_shift": null,
+   "idiom_or_pun": "肝に銘じる = to take to heart, engrave in your gut",
+   "subtext": "closing quote; note the 」 ends the quote here"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "closing the anecdote; おやっさん = the old man; this is where the flashback ends"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

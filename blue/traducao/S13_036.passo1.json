@@ -1,0 +1,64 @@
+{
+ "summary": "Night, west side of Shinjuku Central Park. Jinguji arrives keyed up for the bout with Takashina. No-cigarette and smoking states, inner thoughts, items, map menu; targets: surroundings (damp night air), payphone (only lit thing in the dark), bench, ashtray. The ashtray lines tease his own agency ashtray.",
+ "tone_profile": "Dry, melancholy night scenery with a self-mocking joke or two.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "keyed up",
+   "pacing_hint": "arrival, no cigarettes in the park"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0097",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0121",
+   "mood": "neutral",
+   "pacing_hint": "items, menus, save prompt"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0143",
+   "mood": "lonely, wry",
+   "pacing_hint": "targets: surroundings, payphone, bench, ashtray"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. 0000: his feelings are high ('高ぶる') because of the coming match with Takashina; the bout itself has not happened here.",
+  "The park's payphones are mostly open, no-booth types (0131); a payphone is also cited in contrast to a cell phone (term list)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「高品との勝負で高ぶる気持ち」 = the excitement of the coming match with Takashina",
+   "subtext": "he tamps it down"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「外灯を補佐を果たしている」 = typo for 'serves as a supplement to the streetlights'",
+   "subtext": null
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「どこかの探偵事務所の灰皿」 = a certain detective agency's ashtray (his own)",
+   "subtext": "self-mocking: his is always overflowing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,325 @@
+{
+ "summary": "Day 2 of the Gamou case (June 8), free-roam at Yodobashi Police Station. Jinguji comes to the reception desk (Karasuhama greets him), is later released from questioning and returns to the desk. Most boxes are smoking/ambience variants (empty pack, 'can't smoke here', stray thoughts about Kuma, Kuki, Gamou), item reactions (business card, shop card, canned coffee, Tomie Matsuguchi CD, cord, 100-yen lighter, ring shown to Karasuhama; cards and bottles offered to the still-unnamed man = Kuki as a bribe), room/target descriptions, and one story beat: Karasuhama is summoned to the station, a cold senior detective (Kuki, not named yet) barks at him, orders Jinguji out ('Kumano will not see you'), Jinguji talks back and is dragged off.",
+ "tone_profile": "Dry noir narration, past tense, short sentences, self-mocking. Karasuhama is comic (pompous, 'ですぞ'). The unnamed man is curt, insulting, barking. Rainy June, tense police station.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wary, slightly comic",
+   "pacing_hint": "short; Karasuhama greeting, then the return to the desk"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0151",
+   "mood": "idle, reflective",
+   "pacing_hint": "variant ambience boxes, 1-3 boxes each; keep each branch self-contained"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0201",
+   "mood": "light comic banter",
+   "pacing_hint": "quick exchanges, Karasuhama formal and earnest"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0240",
+   "mood": "hostile, sneering",
+   "pacing_hint": "Kuki barks, Jinguji answers with silence or one dry line"
+  },
+  {
+   "start_line_id": "0241",
+   "end_line_id": "0286",
+   "mood": "neutral, uneasy",
+   "pacing_hint": "menu text and descriptions"
+  },
+  {
+   "start_line_id": "0287",
+   "end_line_id": "0348",
+   "mood": "tense, then irritated",
+   "pacing_hint": "building tension; Kuki enters at 0299; Jinguji provokes at 0326"
+  }
+ ],
+ "invariants": [
+  "The man who barks at Karasuhama and Jinguji (speaker 男) is Kuki. His name is NOT said in this block's dialogue; do not name him in the 男 lines or the scene 0299-0333 (the narrator's Kuki lines in the optional smoking/thought boxes already name him).",
+  "Karasuhama speaks pompously and formally to Jinguji ('Mr. Jinguji'); Jinguji answers him casually and once calls him 'Karasuhama' without a title (0165).",
+  "Kuki calls Jinguji 貴様 (rude 'you'), ダニ = parasite, クズ = scum, 貧乏探偵 = broke detective; he uses ブタ箱 = the lockup. Jinguji answers with お前/あんた (rude, but short).",
+  "Kumano is 'Kuma' to Jinguji; the narrator notes Kuma sounded odd on the phone yesterday (0026, 0296) and that Kuki is the likely cause.",
+  "Karasuhama says Kumano is waiting for him at the station (0295) and that the station is going through a purge (粛正, 0292); he is summoned by the man at 0301.",
+  "Karasuhama already has Jinguji's business card (0158); Kuki has been given one before (0207) or not (0208 is Jinguji's sarcasm: 'Did I give you one already?').",
+  "KEIP (0281) is a password: copy the four letters, do not explain.",
+  "Smoking boxes must stay consistent with the fixed phrase 'I lit a cigarette.' and the fixed 'The pack was empty…' and must not use 'For now / For the time being'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": "これはこれは = a ceremonious 'well, well'",
+   "subtext": "Officer greets Jinguji with exaggerated courtesy; sets up his comic voice."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "narrator introducing Karasuhama",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "アルタ前派出所 = the police box in front of Alta (交番)",
+   "subtext": "The reading (からすはま) is given; keep it as plain 'Karasuhama'."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "most likely the stray cat (meows, gets fed), not Gamou",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "いいご身分 = 'must be nice'; 人間様 = ironic 'us humans'",
+   "subtext": "Jinguji envies the cat's easy life; the line before it in the other variants is about Gamou, so do not merge them."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "昨日はヤクザ。今日は刑事 = yesterday yakuza, today cops",
+   "subtext": "Wry: yesterday he sat with the Meiji-gumi, today he is at a police station; 滑稽 = absurd, a little comic."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji about Kuki",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "キャリア = elite fast-track officer; バリバリ = hard-charging",
+   "subtext": "Contrast with Kuma, a street cop who rose through the ranks and has warmth (現場たたき上げ, 人情)."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "警視というかさをたてに = hiding behind / throwing around his rank",
+   "subtext": "Jinguji guesses Kuki is pressuring Kuma; a guess, not a fact."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "烏浜の怯えよう = how scared Karasuhama was; refers to the man (Kuki) at 0301-0317."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "甘える = lean on someone's indulgence",
+   "subtext": "He may be presuming on Kuma and the others; ハタから見れば = 'from the outside'."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "gag: he thinks it is a Kabukicho shop he does not know",
+   "subtext": "The item shown is a shop card or matchbook not named in this block; Jinguji replies it is not in Kabukicho. Keep the item generic ('that shop')."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "粗引きネルドリップ = coarse-ground flannel-drip (ad copy for the canned coffee)",
+   "subtext": "Night patrols made him a canned-coffee expert."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous, excited",
+   "register_shift": "loud outburst",
+   "idiom_or_pun": null,
+   "subtext": "He is a huge fan of the idol Tomie Matsuguchi; Jinguji only bought the CD by chance (0184); 仲間 = fellow fan."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It is not good to pick up just anything' (the cord from Central Park)."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "拾得物 = found property that must be turned in",
+   "subtext": "Jinguji normally uses a Zippo, so a 100-yen lighter is odd. 厳密に言うなよ (0195) = 'don't be so strict about it'."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous warning",
+   "register_shift": null,
+   "idiom_or_pun": "ネコババ = pocketing found property",
+   "subtext": "Jinguji intends to deliver the ring himself; Karasuhama doubts him."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Kuki (男)",
+   "addressee": "Jinguji",
+   "register_level": "rude, contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "ダニ = tick/parasite; 尻を拭く紙 = not even toilet paper",
+   "subtext": "Crude insult; keep the vulgarity level moderate."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant",
+   "register_shift": null,
+   "idiom_or_pun": "貴様",
+   "subtext": "'I'll never need your help, but I'll take it anyway.'"
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": "ブタ箱 = the lockup",
+   "subtext": "He threatens to jail Jinguji."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "startled then bluster",
+   "register_shift": "from shock to rage",
+   "idiom_or_pun": null,
+   "subtext": "Jinguji shows an item Kuki recognizes; the item is not named in this box. Keep 'that' / 'something like that' and do not invent what it is."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "目こぼし = turning a blind eye (as a bribe)",
+   "subtext": "Items 0215-0240 are 'gifts' Kuki reads as bribes; he sneers at their quality."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant",
+   "register_shift": null,
+   "idiom_or_pun": "高級官僚 = senior bureaucrat (self-description)",
+   "subtext": "He would never drink cheap booze like Jinguji does."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "rude, casual",
+   "register_shift": "switches to お前",
+   "idiom_or_pun": null,
+   "subtext": "'Can you even tell the taste, you?' a dry insult; 0231 'To you too, right?' turns Kuki's 貴様には勿体ない back on him."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant",
+   "register_shift": "uses お前",
+   "idiom_or_pun": "貧乏探偵 = broke detective (distinct from ヘボ探偵)",
+   "subtext": "Kuki says he drinks daily what a poor detective cannot afford."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "清廉潔白 = squeaky clean",
+   "subtext": "Cops are supposed to be clean; he is not one himself, but some cops make you wish it were true (Karasuhama)."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous, nervous",
+   "register_shift": "trails off",
+   "idiom_or_pun": "粛正 = purge / clean-up inside the police",
+   "subtext": "He stops himself; it is Kuki's crackdown (hinted, not stated)."
+  },
+  {
+   "line_id": "0308",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "警視補 does not exist (typo for 警部補)",
+   "subtext": "Jinguji guesses the man outranks Karasuhama by a lot; translate as 'at least an Assistant Inspector or above', as intended."
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "貴様呼ばわり = calling someone 貴様",
+   "subtext": "A man who calls a stranger 'you!' and gives orders is trouble; render the rudeness of the address, not the Japanese word."
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows he should leave, but his bad habit is to make enemies by talking back."
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "barking",
+   "register_shift": null,
+   "idiom_or_pun": "ワッパ = handcuffs (cop slang)",
+   "subtext": "'Do I have to cuff you to make you move?'"
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "narrator about Kuki",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ジャッカルの目 = a jackal's eyes",
+   "subtext": "Predatory, cold; sets up 'we'll meet again'."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Time skip summary: he returns to tailing Gamou the same way as yesterday (Gamou taking out his temper on people and extorting money)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

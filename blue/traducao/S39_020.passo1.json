@@ -1,0 +1,115 @@
+{
+ "summary": "Character files, page 1: Naoki Aoyama (14, genius hacker, junior high student) and Kouji Toyama (30, owner and sole employee of Toyama Formwork Industries, former delinquent turned family man). Menu: Back to Start / Quit.",
+ "tone_profile": "Short, plain, friendly reference-book prose in da/dearu form; mildly teasing about Naoki, warm about Toyama. Not noir narration; no first person.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "light, wry",
+   "pacing_hint": "Header, stat card, then short profile boxes; the closing aside (棚に上げて) is a dry punchline."
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0020",
+   "mood": "warm, matter-of-fact",
+   "pacing_hint": "Stat card, then a life story in chronological order, ending on a happy family note."
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0022",
+   "mood": "neutral",
+   "pacing_hint": "Menu items."
+  }
+ ],
+ "invariants": [
+  "Stat card order is fixed: Name / Occupation / Age / Birthday / Blood type. Names in the file are surname-first; English is given-first: Naoki Aoyama, Kouji Toyama.",
+  "Naoki: 14, born February 21, blood type A, junior high student, genius hacker known in the hack/crack scene under several handles, takes hacking jobs, likes older girls.",
+  "Toyama: 30, born November 7, blood type A, president and only employee of Toyama Formwork Industries; only child, parents divorced; juvenile delinquent; married a female biker one year younger because she got pregnant; learned formwork under a master, then went independent with saved money; now has a child and a happy home.",
+  "Both stat-card field labels carry {c2}...{c0}; keep marks once each.",
+  "Naoki's contempt for girls his own age as childish is ironic because he is the same age (the file says so itself)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Naoki Aoyama",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "職業 = junior high school student (not a job); keep the field filled."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Naoki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "Two boxes form one sentence: 'He's not just a shut-in glued to a computer; that's what makes him a genius.' The line break after 'not only' carries the contrast.",
+   "subtext": "引き篭もる = shut-in; the claim is that he also goes out and learns by hands-on contact."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Naoki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "ハック、クラック = hack and crack (two different words in the scene's jargon).",
+   "subtext": "ハッキングの依頼 = jobs/commissions to hack, paid work; he uses different handle names for different clients."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Naoki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "いっぱしの大人を気取る = acts like a full-fledged adult",
+   "subtext": "He has decent income so he plays grown-up; gently mocking."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Naoki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "自分の年齢を棚に上げて = putting his own age on the shelf (ignoring that he is the same age); like 'pot calling the kettle black'",
+   "subtext": "Closing punchline; the trailing ・・・ is a wry beat."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Toyama",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "非行 = juvenile delinquency; only child, parents divorced, so he turned delinquent."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Toyama",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "バリバリのヤンキー = hardcore delinquent; 補導歴 = record of being picked up by police for juvenile offenses; 喧嘩上等 = 'bring it on' fighter",
+   "subtext": "A tough brawler as a youth."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Toyama",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "レディース = girl biker gang member; できちゃった結婚 = shotgun/accidental-pregnancy marriage",
+   "subtext": "Responsibility of fatherhood is what first made him think seriously about the future."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Toyama",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "下積み時代 = apprentice years; 親方 = master craftsman",
+   "subtext": "His master's example gave him the ambition to go independent."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

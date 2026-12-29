@@ -1,0 +1,190 @@
+{
+ "summary": "Phone menu, late part (Jinguji is on the run after the Gamou frame-up; the calls reuse the Innocent Black ending, with Mitsuki, the Iwabe gang, Li and Wang). Targets: the office (Youko's voicemail greeting; he hangs up), Kuma (cannot talk to him yet), Hazuki and Akio Ninomiya (no one to call), Kasumi (he stays silent, then says sorry), Reika (long call: Yoshii confessed to Iwabe; Mitsuki already went to the police; Jinguji asks where Li and Wang are to settle things; she gives Wang's apartment, 2404 Shinjuku Center Park; asks him to tell them she kept searching), Mitsuki (voicemail, he decides to visit or leave her alone), plus bare labels (SV Staff, Fumie Kitagawa, Mikasa House, Aoba Life Insurance).",
+ "tone_profile": "Quiet, heavy, resigned narration; Kasumi trembling with worry; Reika soft, careful, long pauses, afraid; Jinguji gentle but set on a settling of accounts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "bleak",
+   "pacing_hint": "Hang-up menu; he doubts calling the office is worth it"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0015",
+   "mood": "hollow",
+   "pacing_hint": "Voicemail with Youko's voice; refusals for other targets; deleting a number"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0027",
+   "mood": "tense, tender",
+   "pacing_hint": "Kasumi answers, he stays silent, she guesses it is him; he says only sorry"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0031",
+   "mood": "flat",
+   "pacing_hint": "No signal"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0093",
+   "mood": "urgent, uneasy",
+   "pacing_hint": "Reika call: news, Mitsuki, Wang's calm voice, location, her message; she speaks in short pieces with pauses"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0095",
+   "mood": "flat",
+   "pacing_hint": "Refusal and bare label"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0112",
+   "mood": "wary, then final",
+   "pacing_hint": "Fumie label; Mitsuki voicemail; he decides to see her in person or to let her go"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0114",
+   "mood": "neutral",
+   "pacing_hint": "Bare labels"
+  }
+ ],
+ "invariants": [
+  "Reika gives: Wang (Longjing) lives in the apartment building Shinjuku Center Park near Central Park, room 2404; Zongyi (Li) is usually with Wang.",
+  "Mitsuki has already gone to the police; Jinguji already handed the insurance-murder evidence to the police.",
+  "Yoshii confessed about Mitsuki and Jinguji to Iwabe after being roughed up; Iwabe-gumi is hunting for them.",
+  "Reika's message for Li and Wang: 'I kept searching' (exact meaning is not explained).",
+  "Jinguji says he is going to settle accounts (ケジメ) with Li and Wang."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "the recorded voice of Youko (answering machine)",
+   "addressee": null,
+   "register_level": "polite business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows it is only the old greeting and calls anyway."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He avoids Kuma because Kuma, a cop, would have to arrest him."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji, about the person he would call",
+   "addressee": "none",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "The person is dead ('永遠にな'); he is thinking of deleting the number. Do not say who or how."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A terrible incident at your office' = the frame-up; she heard it from others."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time he drops the polite register with her; 'sorry' covers the worry he caused and the silence."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Reika",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Li is her protector, so Iwabe-gumi cannot touch her."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Iwabe (the 'he' who is looking for them)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwabe wants them found so they never reach the police."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Reika",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His calm voice is the alarming part: it means he has given up or is ready for something."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Better to go quickly, just in case': he fears Wang may harm himself or others."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ケジメ",
+   "subtext": "'Settle accounts' or 'make this right', not a formal yakuza ritual; Reika understands it as confrontation."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Reika",
+   "addressee": "Wang and Li",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A message only they will understand; he asks and she refuses to explain."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "居留守",
+   "subtext": "Either she is out or pretending to be out."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mitsuki said she would be in Central Park (earlier scene)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

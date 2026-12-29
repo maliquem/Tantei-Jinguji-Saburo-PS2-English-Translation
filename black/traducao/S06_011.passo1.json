@@ -1,0 +1,123 @@
+{
+ "summary": "In front of Alta, Hazuki bumps into Jinguji after school, teases him about presents and gives him another bonus-menu password, ＤＣＧＲ, as his birthday gift, then vanishes into the crowd. Other boxes are scenery for the Alta screen.",
+ "tone_profile": "Hazuki quick, cheeky, then briefly sad; Jinguji dry, gruff but fond.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "teasing, with a shadow",
+   "pacing_hint": "Hazuki fast; she brushes off the grim day"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0026",
+   "mood": "playful warm",
+   "pacing_hint": "password reveal, her exit"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0132",
+   "mood": "neutral crowd narration",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "The password is ＤＣＧＲ: write DCGR letter by letter in ASCII, keep {c2}…{c0} once each, never explain it. Hazuki says it is a secret to be found by trying things.",
+  "It is Jinguji's birthday and Hazuki wanted him to pick his own present; he declines.",
+  "Hazuki knows about today's events (Abe) and says she could not focus at school.",
+  "Jinguji says he is on duty and has taken on a new job."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, cheeky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さっきはあんな事 = what he said earlier about presents; she grins that he really wants one"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I came here by chance'"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, subdued",
+   "register_shift": "voice drops",
+   "idiom_or_pun": null,
+   "subtext": "こんな事 = Abe's death and everything that happened"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "shakes off the gloom",
+   "idiom_or_pun": null,
+   "subtext": "asks if he is free"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "暇な時は暇 = when it's slow, it's slow",
+   "subtext": "self-mocking"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, sulking",
+   "register_shift": null,
+   "idiom_or_pun": "つまんないよぉ = that's boring",
+   "subtext": "drawn-out whine"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "つまるも何も = 'boring or not...'",
+   "subtext": "echoes her つまんない"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gift = a secret code; she asks him to memorize it"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いろいろ試して = try things out",
+   "subtext": "what it is stays unexplained"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "身を翻す = turns on her heel"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

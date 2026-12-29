@@ -1,0 +1,118 @@
+{
+ "summary": "Phone menu (the Gouzou residence murder day). A 110 call on the main branch, plus contact calls: Youko checks he is safe, Kuma out, labels, refusals.",
+ "tone_profile": "Brisk and formal in the 110 call; low-key and worried with Youko.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "prompt"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0010",
+   "mood": "urgent",
+   "pacing_hint": "110 call reporting murder at Gouzou's house"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0023",
+   "mood": "worried",
+   "pacing_hint": "Youko call; refusals"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0034",
+   "mood": "steady",
+   "pacing_hint": "Kuma not in; message left for later"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0055",
+   "mood": "neutral",
+   "pacing_hint": "Touko delete; Kasumi; labels; refusals"
+  }
+ ],
+ "invariants": [
+  "The 110 call: Jinguji reports a murder at the Fuurin Gouzou residence at the edge of Kabukicho, says the culprit is probably still inside, and asks the police to prepare because it matches the Shinjuku serial stabbing case.",
+  "He says 'probably the same as' the serial case: keep it as a guess, not a statement of fact.",
+  "0031: Kuma may have been pulled in by the Meiji-gumi matter; Jinguji only guesses.",
+  "0037-0038: same Touko-number text as S21_012 (0050-0051).",
+  "Labels: Youko's phone, Kuma's Yodobashi line, Hazuki Ninomiya, Akio Ninomiya, Touko's number (delete), Bar Kasumi, Reika, SV Staff, Fumie Kitagawa, Mitsuki Kitagawa, Mikasa House, Aoba Life Insurance."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Operator",
+   "addressee": "Jinguji",
+   "register_level": "formal emergency line",
+   "register_shift": null,
+   "idiom_or_pun": "警視庁110番 = Metropolitan Police emergency line",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Operator",
+   "register_level": "clipped, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "Operator",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is reasoning from a pattern, not certain."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks if something is wrong; she is shaken."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is fine; she is more worried about him."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As I said before' refers to an earlier warning not shown here; keep it."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Switchboard man",
+   "addressee": "Jinguji",
+   "register_level": "polite police desk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "Switchboard man",
+   "register_level": "formal (stranger: 私-level)",
+   "register_shift": "drops 俺 for a stranger",
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

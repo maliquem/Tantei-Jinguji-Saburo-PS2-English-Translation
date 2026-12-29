@@ -1,0 +1,33 @@
+{
+ "summary": "In front of the Alta building (Shinjuku). Crowd noise, traffic, smoking lines in which Jinguji feels like a man with time to spare and thinks he should return to the hospital. Menu and target lines; the Alta screen shows news, weather, ads.",
+ "tone_profile": "Dry, observational, a little guilty.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "street bustle, smoking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0055",
+   "mood": "menus; the screen",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The Alta screen is a Shinjuku landmark and probably the most famous screen in Japan; a crowd gathers under it at weekday lunch hours."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Isn't it time to go back to the hospital?': he is dawdling."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,68 @@
+{
+ "summary": "Inside Yodobashi Police Station, the front counter area: hot and stuffy with staff. Smoking variants (an ashtray exists; he smokes openly, a bit shameless), menu (look at notebook choice shown, no phone here, go outside), targets: surroundings, counter, wanted notices, mascot poster.",
+ "tone_profile": "Wry, slightly out of place; observant about police bureaucracy, a little rueful about leaning on Kuma.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "dry",
+   "pacing_hint": "stuffy station; empty pack variants"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0094",
+   "mood": "wry",
+   "pacing_hint": "smoking in a police station, reflections"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0141",
+   "mood": "calm",
+   "pacing_hint": "menu: notebook, phone refusal, go outside, save"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0166",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, counter, notices, poster"
+  }
+ ],
+ "invariants": [
+  "Jinguji smokes at the ashtray inside the station and knows it is brazen; he may be leaning on Kuma and others too much (0091-0092).",
+  "Notices: wanted/information posters with surveillance-camera photos; reward money is advertised even on street tissues (0155-0160).",
+  "Mascot posters: Japanese public agencies use mascots; he can't tell if it is cute (0162-0166).",
+  "Counter: familiar faces nod; staff run about; Shinjuku is the 'city that never sleeps' (不夜城) (0151).",
+  "Phone use is refused here: 'Better not to use the phone here' (0134).",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'There is an ashtray, technically...' he notes it is there but unusual to use."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "不夜城 = a city that never sleeps (Shinjuku's nickname)",
+   "subtext": "Written in quotes as a nickname."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild joke: wanted photos hang beside cute mascot posters, which feels a little pathetic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

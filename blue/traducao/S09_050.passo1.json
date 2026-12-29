@@ -1,0 +1,269 @@
+{
+ "summary": "Inside the Lifeboat conference room. Sai hands Jinguji to Aiko as 'your guest'; the first conversation: Jinguji gives his card, says a client sent him, asks about Eddie (she denies knowing him and flares up), the song 'Blue Over the Blue' (he tells her it is her name), and her past (she refuses to answer and leaves). Also no-smoking variants, the item/notebook/phone menus, a reflection on Aiko, and look-at targets (desk, whiteboard, phone, Aiko).",
+ "tone_profile": "Aiko is formal and cold, then breaks; Jinguji polite and patient with her (私, desu/masu), dry and wry in his thoughts. Tense, restrained. Key moment: the song title becomes her name.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "awkward, polite",
+   "pacing_hint": "Sai deflects visitors, hands Jinguji to Aiko; she says she was told nothing"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0079",
+   "mood": "quiet",
+   "pacing_hint": "no-smoking and waiting thoughts"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0118",
+   "mood": "cautious",
+   "pacing_hint": "card, pamphlet, then the reflection on Aiko's other face"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0158",
+   "mood": "thoughtful",
+   "pacing_hint": "menu and look-at targets"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0182",
+   "mood": "wary",
+   "pacing_hint": "first questions; client confidentiality"
+  },
+  {
+   "start_line_id": "0183",
+   "end_line_id": "0224",
+   "mood": "tense, rising",
+   "pacing_hint": "three question branches; Aiko's denial and exit"
+  }
+ ],
+ "invariants": [
+  "Aiko denies being Eddie's granddaughter (0189, 0191, 0204) and refuses to explain the hospital visits (0221); do not hint at her real reason.",
+  "Jinguji saw her at Eddie's ICU bed, looking at him with hatred (0160-0162); she did not look like a worried relative.",
+  "'Blue Over the Blue' (the song title) is, in Jinguji's words, her name (0197). Eddie called her 'Blue'; the 藍 in 藍子 means indigo (see the wordplay note).",
+  "The song is not complete yet; Jinguji is searching for it for 'certain people' (0199-0200). He will tell her the content of the request but not who asked (0176).",
+  "Jinguji calls her Aiko and uses the formal Masakuni Edo for Eddie in 0185 and 0214, then 'Eddie'/'grandfather' in 0218.",
+  "Sai assigns Aiko to Jinguji as her 'guest' (0002); she does not know why he is there (0007)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Sai",
+   "addressee": "a group of visitors (people from a crime-victims' support association)",
+   "register_level": "polite, jovial (ですな)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«お話は、私が承りますので» 'I will hear what you have to say'; Sai is speaking to the arriving group, not to Jinguji."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Sai",
+   "addressee": "Aiko",
+   "register_level": "polite order from a boss",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«君のお客様» Sai treats Jinguji as Aiko's visitor/client and hands him off; «藍子君» = 'Aiko'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«何も話を聞いていなくて» she was told nothing about him or why he is here."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«藍子の態度、気になるな» it is her attitude that bothers him."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«探偵さん・・・？» she reads his card; 'Detective' as a question, not a name."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«ある人物の依頼» 'at the request of a certain person'; singular here, plural ('ある人達') in 0199. Keep both as written."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«きちんと話をしてからでいいだろう» he decides to use the item after they have talked properly."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "«尖った刃物は、冷えたまま» a metaphor: her cutting manner stays cold, like a sharp blade.",
+   "subtext": "Ambiguous: it could be read as a literal knife; keep it figurative and equally open in English. '別の顔' in 0115 = another side of Aiko behind the cold front; do not reveal what it is."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "«『ブルー、オーバー・ザ・ブルー』» the song title is the key: 'Blue' is Aiko (藍 = indigo, Eddie's pet name for her).",
+   "subtext": "«そして、そこに» 'and there, behind that other face' he sees the link to Eddie's song. See the wordplay note at 0197."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«あの時、病院で会ったのは彼女だ» the woman at Eddie's hospital bed was Aiko."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "«仇でも見るかのような目» = looking at him as if at a mortal enemy.",
+   "subtext": "Do not hint why."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "«私の顔になにか・・・？» = 'Is something wrong with my face?', said because he stares.",
+   "subtext": null
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, suspicious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«誰かの素行調査» a background check on someone; she suspects he is investigating a person. 0172: no, it is not a background check, but he is acting on a client's request."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«こういうのは普通教えてくれないんですよね？» she assumes he will not name the client."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«その内容に関しては» he will explain what the job is about, but not who hired him."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "angry, formal",
+   "register_shift": "cold courtesy to shouting",
+   "idiom_or_pun": null,
+   "subtext": "«そんな人» 'such a person' = Eddie; she refuses to be linked to him."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite, careful",
+   "register_shift": null,
+   "idiom_or_pun": "«江戸正国さん» is Eddie's real name (Masakuni Edo); Eddie comes from 江戸 (Edo).",
+   "subtext": "He confirms the legal name before using the nickname; «おじいさん» = grandfather. Keep 'Masakuni Edo' here and in 0214, then 'Eddie' in 0218."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "panicked, formal",
+   "register_shift": "her calm breaks",
+   "idiom_or_pun": null,
+   "subtext": "«ち、違います！» stammered denial; 0188 'いきなり様子が変わった' she suddenly changed."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite, firm",
+   "register_shift": "from polite question to confrontation",
+   "idiom_or_pun": "«あなたの名前だ» 'it is your name': WORDPLAY. The song title 『ブルー、オーバー・ザ・ブルー』 contains 'Blue', Eddie's pet name for Aiko, written 藍 (indigo) in 藍子. The title also echoes the proverb 青は藍より出でて藍より青し (blue dye is bluer than the indigo plant it comes from; the pupil outdoes the master) in the 青 / 藍 / ブルー family.",
+   "subtext": "In English 'Blue' alone shows the link; the 藍 = indigo detail cannot be explained here. Suggest: ‘Blue Over the Blue’… That's your name. Blue.  Optionally one word: ‘Blue Over the Blue’… Blue is you. Keep the title exactly as is in 0116, 0195 and 0197; her reaction in 0198 ('・・・っ') is a sharp intake of breath, the first crack."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«曲はまだ完全な状態ではない» the song exists only partly; he has pieced together some of it."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, irritated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«私で答えられる事なら・・・と、確かに言いましたけど» she is quoting herself from earlier ('if it is something I can answer')."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite, pointed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«知らないのなら» 'if you do not know him' = the trap; then «どうして、病院に？» why were you at the hospital?"
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«ＩＣＵのエディを» = Eddie in the hospital's intensive care unit; «見舞ってました» visiting a sick person. 'ICU' is the hospital unit, not a band or house name."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«藍子の消えたドア» Aiko has walked out through the door and is gone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

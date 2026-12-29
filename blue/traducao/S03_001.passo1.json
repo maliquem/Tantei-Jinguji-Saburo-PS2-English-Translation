@@ -1,0 +1,122 @@
+{
+ "summary": "Hub scene in the agency's main room (June 8). Jinguji feeds and fusses over the stray cat ('buddy'), grabs a spare pack of Marlboros, and after each cigarette muses on Gamou, Kuma, Officer Karasuhama and Superintendent Kuki. Targets: room, table, window, phone, cat. Menus: notebook/cell phone/where to go/save.",
+ "tone_profile": "First-person, dry, tired, self-mocking noir; short sentences; rain; loneliness of the office (never says why). Tender with the cat, hard on himself.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "tired, wry, soft toward the cat",
+   "pacing_hint": "short boxes; cat sounds stand alone"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0141",
+   "mood": "habitual, reflective",
+   "pacing_hint": "smoking/menu boilerplate; many boxes are fixed phrases"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0185",
+   "mood": "flat, rainy, faintly empty",
+   "pacing_hint": "two-box target descriptions"
+  },
+  {
+   "start_line_id": "0186",
+   "end_line_id": "0235",
+   "mood": "fond, then briefly self-alarmed",
+   "pacing_hint": "cat target; the raised-hand lines (0203-0208) need a beat of silence"
+  }
+ ],
+ "invariants": [
+  "The narrator is Jinguji; 俺 = I. The cat has no name; 相棒 = 'buddy' only when he calls it that (0193 etc.).",
+  "Marlboro stash: the cabinet in the main room is stuffed with spare packs; he bought them all and cannot say how many cartons.",
+  "It is raining (June, rainy season). Date card shows June 8 in S03_002.",
+  "熊さん = Kuma; 九鬼 = Kuki, a Superintendent and career officer who is much younger than Kuma; 烏浜 = Officer Karasuhama, 'earnest as a picture of earnestness'.",
+  "The lines about meeting Kuki / worrying about Kuma's mood refer to the day before ('昨日'); do not add details of what happened.",
+  "Nobody says why the office feels empty; Youko is never named in this block."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "足音がうるさかった = his footsteps were too loud for the cat; he is being scolded by a cat, played for comedy."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "the cat (あいつ)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鳴けば食事にありつける",
+   "subtext": "Wry envy: it only has to meow to be fed; 人間様 = 'us humans' said sarcastically. Not about Gamou although 0046-0047 mention his face."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yesterday yakuza, today cops': contrasts the Meiji-gumi visit of the day before with going to the police; the detective trade is absurd."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バリバリのキャリア",
+   "subtext": "Career-track officer, made Superintendent young; opposite of Kuma, a rank-and-file man who came up on the street and has heart (人情)."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji about Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hunch that they will meet again; do not turn it into a promise or plot fact."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-portrait: smoke-and-liquor stink plus a detective with no drive is enough to scare off any decent client. Keep it dry, not self-pitying."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even if the rain stopped he would not feel filled (満たされはしない): an unspoken loneliness (Youko's absence) that the text never names."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He raised a hand to hit it and could not understand why he wanted to; unease at his own mood. Not cruelty played for laughs."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "“そこ”",
+   "subtext": "The quotes mark a particular spot (the chair the cat sleeps on is Youko's, implied). Do not name the owner; keep 'that spot' in quotes or equivalent."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

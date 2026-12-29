@@ -1,0 +1,66 @@
+{
+ "summary": "In front of the giant screen at Shinjuku Station's South Exit, on a rainy day. Standard cigarette gags, Gamou-case thought branches and crowd observations; menus; targets include the surroundings, the monitor, the station and the buildings. Jinguji half-spots a familiar face among the umbrellas and dismisses it.",
+ "tone_profile": "Dry, observational; city noise dulled by rain; brief unease at a familiar face.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "observant",
+   "pacing_hint": "huge monitor above the crowd; cigarette gag"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0099",
+   "mood": "routine, dry",
+   "pacing_hint": "echoes copy S02_009 and S02_014"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0150",
+   "mood": "idle",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0181",
+   "mood": "observational",
+   "pacing_hint": "targets: umbrellas, monitor, station, buildings"
+  }
+ ],
+ "invariants": [
+  "Boxes marked '=' repeat S02_009 lines word for word; they must read the same in every block. Cigarette-state lines (empty pack / lit cigarette / vending machine) are variants of one recurring gag: vary the wording but keep the beats.",
+  "0156-0158: he thinks he saw a familiar face under an umbrella, then waves it off. Do not name or hint who.",
+  "0169: stairs up to the South Exit ticket gate. 0173: Shinjuku Station has 'hundreds of thousands' of users a day (数十万人), not 'tens of thousands'.",
+  "0162-0167: the giant screen shows ads for cosmetics, phones, cars, music promos."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "巨大なモニター = giant screen (the 'vision')",
+   "subtext": null
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Occupational hazard': in his trade he always studies faces, more so when umbrellas hide them (0160)"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "数十万人 = hundreds of thousands",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

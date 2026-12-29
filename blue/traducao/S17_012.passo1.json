@@ -1,0 +1,103 @@
+{
+ "summary": "Central Park west side in fog and rain. Look-around boxes (surroundings, payphone, bench, ashtray) and the smoking boxes copied from S17_009.",
+ "tone_profile": "Lonely, foggy, softly personifying objects (a weeping payphone, a bench nobody wants); dry asides about the anti-smoking trend.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "gloomy",
+   "pacing_hint": "entry"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0174",
+   "mood": "reflective",
+   "pacing_hint": "smoking boxes ('=' copies) and menus"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0199",
+   "mood": "lonely, wistful",
+   "pacing_hint": "look-around boxes, each stands alone"
+  }
+ ],
+ "invariants": [
+  "Smoking-thought boxes are copies of S17_009.",
+  "Early 2000s: payphones fading out, anti-smoking campaigns growing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0177",
+   "resolved_subject": "the empty park",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both sad and run-down-looking."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can't picture the place lively again."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "the payphone",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Personified: it looks lonely."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Lately he hardly noticed payphones himself."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "the bench",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Just being wet makes everyone ignore it."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "the bench",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "根本的なところから否定されている = rejected at the root",
+   "subtext": "Mock-solemn: rain denies its very reason to exist."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "the ashtray",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Personified: resigned to disuse, it stands side by side with the bench like a friend."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A smoker's dry worry: soon you won't be able to smoke even outdoors."
+  }
+ ],
+ "model_used": "claude-opus"
+}

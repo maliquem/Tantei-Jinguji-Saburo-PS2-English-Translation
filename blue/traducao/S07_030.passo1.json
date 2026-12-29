@@ -1,0 +1,73 @@
+{
+ "summary": "West side of Central Park at night: payphone, benches and an ashtray. Same free-roam set (empty pack, smoking/plan variants, items, menus); the only way out is Cancel (the map options are not listed here).",
+ "tone_profile": "Lonely, wistful narration about things left in the rain (payphone, empty benches, a faded ashtray).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "sunken",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0119",
+   "mood": "dry, reflective",
+   "pacing_hint": "empty pack, smoking and plan variants"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0147",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0165",
+   "mood": "melancholy",
+   "pacing_hint": "surroundings, payphone, benches, ashtray: 2-3 boxes each"
+  }
+ ],
+ "invariants": [
+  "Night, mist and drizzle; payphone and ashtray are fixed objects of the park.",
+  "The 'residents' of the benches are the homeless; they are away because of the rain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silent payphone getting wet makes him sad: projection of his own loneliness."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "the homeless residents",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ここの住人達」",
+   "subtext": "'The people who live here' = the homeless; they were expected to return once the rain stopped."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "the ashtray in the park",
+   "addressee": null,
+   "register_level": "dry joke",
+   "register_shift": null,
+   "idiom_or_pun": "「どこぞの探偵事務所の灰皿」",
+   "subtext": "'Some detective's office ashtray' is his own: it is always full."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「孤独には慣れているって事か」",
+   "subtext": "The ashtray has stood alone for years, so it is 'used to loneliness'; he applies it to himself. Keep the double reading."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

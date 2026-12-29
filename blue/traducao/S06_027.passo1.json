@@ -1,0 +1,79 @@
+{
+ "summary": "In front of Yodobashi Police Station, about a day after the Gamou incident (evening variants too). Empty-pack and smoking asides (a smoker's guilt in front of the police), ready inventory memos, menus: going inside is rejected (the real killer is not caught and Kuki will not give up on him), targets: surroundings, Yodobashi station, entrance, police shield (with the letters SHYD).",
+ "tone_profile": "Tense, wary noir narration in the past tense; dry and defensive humor about smoking; the station looms over him.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0089",
+   "mood": "uneasy, wry",
+   "pacing_hint": "arrival; no cigarettes; guilty smoking in front of a police station"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0147",
+   "mood": "neutral",
+   "pacing_hint": "ready boxes, inventory memos, menus; 0137-0138 explain why he will not enter"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0174",
+   "mood": "oppressive",
+   "pacing_hint": "targets: surroundings, station, entrance, shield"
+  }
+ ],
+ "invariants": [
+  "Entering is refused (0136-0138): the real killer of Gamou is still free and Kuki will not drop Jinguji, so he avoids meeting Kuki. Do not name more than the Japanese does.",
+  "He was held at this station as a suspect for a whole day (0162, まる１日). The original contradicts other blocks (two hours, half a day); keep the number as written here.",
+  "0173: the shield carries the letters {c2}SHYD{c0} (ＳＨＹＤ): copy letter by letter in ASCII, keep both color tags, no explanation.",
+  "The station covers Nishi-Shinjuku and Kabukicho, 'Japan's biggest entertainment district' (0157). Kuma works here; Jinguji has many acquaintances here but feels uneasy (0158).",
+  "Smoking aside 0079-0088: the ashtray by the guardrail means smoking is allowed, but guilt and the police presence spoil the taste."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuki would not give up on me' = Kuki is hostile and hunting him; keep Kuki as 'Kuki', not his rank."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さん = Kuma (Kumano's nickname); the 'past few days' = Kuki's ban on contact, the arrest."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "容疑者 = suspect; detained here for a full day."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ジュラルミン製の防護盾 = duralumin riot shield (riot police gear)."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shootings a few times a year' = the shield is for shootouts; speculation, phrased as a question."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

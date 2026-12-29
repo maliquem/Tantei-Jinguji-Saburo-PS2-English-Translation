@@ -1,0 +1,160 @@
+{
+ "summary": "Evening, outside the shop Karako (a general store) in Higashi-Shinjuku. What he says depends on what he has done so far: whether it is closed, whether he has already won over a clerk, and whether he has been round the other shops. Also the smoking lines, the where-to-go menu, and remarks on the quiet, glamorous neighbourhood.",
+ "tone_profile": "Dry noir, short sentences; tired humour (the pun at 0003); practical planning in a few lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, tired",
+   "pacing_hint": "one thought per box; a pun at 0003"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0037",
+   "mood": "calm, planning",
+   "pacing_hint": "smoking asides, then notes on how to handle the staff"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0090",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text and where-to-go prompts"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0106",
+   "mood": "observant",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "Karako is a general shop in Higashi-Shinjuku; it closes early (it may already be closed) (0000, 0106).",
+  "If a clerk has already promised to help, there is no need to go back to that shop (0071, 0086).",
+  "If the owner of Karako or the Manga Castle clerk is wary of him, going back would only make it worse (0077-0079, 0085).",
+  "He should watch the clerk and adapt to her character before asking for help (0020).",
+  "Do not give the clerk any reason to doubt him, or he may never be allowed back (0022).",
+  "The Manga Castle clerk seems to be the owner (0078).",
+  "The next day he can still come to Smile Mart for the part-timer (0028, 0082).",
+  "The shop names are Karako, Manga Castle, Smile Mart and Burger Burger; the choice labels are 漫画喫茶 manga cafe, コンビニ convenience store, バーガーショップ burger shop."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the shop is shut however often he comes: said with flat resignation"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "しまった (damn) / 閉まってしまった (it has closed): the pun that follows in 0003",
+   "subtext": "pun is the point of 0002-0003"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "Pun: 閉まって、しまった: 'it's closed, damn it' (しまった = oops)",
+   "subtext": "he groans at his own bad joke; keep a pun or the self-mocking tone, not a literal version"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "出直す: come back later",
+   "subtext": "he postpones until tomorrow"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彩られた: coloured/lit up",
+   "subtext": "bright, fashionable lighting; the shop looks like a trendy place"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "捜索: search; 腕にかかっている: depends on his skill",
+   "subtext": "the clerk's cooperation depends on how well he handles her"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "通りいっぺん: perfunctory, by the book",
+   "subtext": "a standard polite request will not win her help"
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "オーナー: the owner of Karako",
+   "subtext": "he is uneasy about how the owner reacted; hopes it is nothing"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない: accept the situation",
+   "subtext": "he moves on to other shops; do not use 'It can't be helped'"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "よし、行こう: right, let's do it",
+   "subtext": "resolve; avoid 'Let's go'"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "通報: report to the police; かもしれん: gruff 'might'",
+   "subtext": "he fears she called the police"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "話にならない: no use talking",
+   "subtext": "the Smile Mart clerk (Ota) is hopeless for today"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "この空間だけ: only this spot",
+   "subtext": "the glamour of the area, not loudness; keep it plain"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

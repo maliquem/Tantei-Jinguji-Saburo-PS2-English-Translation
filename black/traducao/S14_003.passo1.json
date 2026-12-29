@@ -1,0 +1,34 @@
+{
+ "summary": "Warehouse IH-6: same search as IH-3 but another door; still not the right number.",
+ "tone_profile": "Frustrated, urgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "urgent",
+   "pacing_hint": "reused menu"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0052",
+   "mood": "frustrated",
+   "pacing_hint": "reused lines and one new wall number"
+  }
+ ],
+ "invariants": [
+  "The wall reads IH-6 (0050-0052); not Yoshii's number. Other lines repeat IH-3's block exactly.",
+  "Choices: entrance, north, east, cancel (0019-0028)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "Yoshii's number differs from IH-6"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

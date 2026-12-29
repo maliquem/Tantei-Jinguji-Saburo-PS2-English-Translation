@@ -1,0 +1,124 @@
+{
+ "summary": "Subway riddle, step 4, back at Shinjuku Station. The voice: 'Bet you'd like to see the light after so long? It's at the end of Edo. Come to the factory outside that station within 30 minutes. That's the last stop.' Answer: Hikarigaoka (光 = light; terminus of the Oedo Line). After arriving, Jinguji senses two watchers who vanish; the hand-over happens off-screen; he parts with Imaizumi without a word and reports the job done to Boss Gouzou.",
+ "tone_profile": "Thriller climax, then a flat, melancholy coda: no words between him and Imaizumi, different worlds.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0073",
+   "mood": "tense, taunting",
+   "pacing_hint": "arrival variants by speed/mistakes; same final clue"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0100",
+   "mood": "puzzling",
+   "pacing_hint": "station menu with reasons"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0109",
+   "mood": "suspense",
+   "pacing_hint": "short beats: eyes on his back, turns, they're gone"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0114",
+   "mood": "quiet, bitter",
+   "pacing_hint": "slow, reflective"
+  }
+ ],
+ "invariants": [
+  "RIDDLE MECHANISM (kanji meaning + line map): 光 hikari = 'light' is in the name 光が丘 Hikarigaoka; 江戸の果て = the far end of the Oedo Line, and 終点 = last stop. Answer: Hikarigaoka. Wrong: Tochomae, Daimon, Ryogoku, Azabu-Juban ('doesn't feel right'), Kasuga (日 'sun/day' could suggest light but does not fit 'end of Edo').",
+  "English recreation (same answer): keep the voice natural ('Bet you'd like to see the light again, huh?' / 'Somewhere at the end of Edo… that's the end of the line.'). 'End of the line' already singles out Hikarigaoka among the choices. Let Jinguji's reasoning carry the meanings: 0091 Kasuga is written with 'sun', which could pass for light, but it doesn't fit the end of Edo; 0096 Hikarigaoka: last stop on the Oedo Line, and 'hikari' means light. No label, no explanation in the voice's lines.",
+  "終点 is double: last stop of the line and the end of this chase ('that's the end of the line').",
+  "光が見たい is double: he has been underground all day (daylight), and a hint of the station name.",
+  "The factory is outside Hikarigaoka Station; deadline 30 minutes.",
+  "0104-0109: he feels eyes on him since Shinjuku, turns, two people vanish; who they are is NOT said.",
+  "0110: the trade itself is not shown; Imaizumi is free and they part at once, with no words. 0114: back at the office he phones Boss Gouzou to say the job is over.",
+  "Role: clue/obstacle; the voice's taunts by speed (fast: 'underestimated you'; slow: 'thinking hard, were you?'; very slow: 'and you call yourself a detective… start over? Just kidding')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji's time",
+   "addressee": "Jinguji",
+   "register_level": "cool",
+   "register_shift": null,
+   "idiom_or_pun": "まあまあ = so-so",
+   "subtext": "Grades his speed: 'Not bad, not great.'"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "カリカリする = be on edge; 光が見たい = want to see (day)light",
+   "subtext": "Taunt plus clue; keep 'light' as the key word."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the voice",
+   "addressee": "Jinguji",
+   "register_level": "cool",
+   "register_shift": null,
+   "idiom_or_pun": "江戸の果て = the end of Edo; 終点 = last stop / end of the line",
+   "subtext": "One box with three facts: place = end of the Oedo Line; factory outside that station; 30 minutes."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "よく探偵やってるな = and you call yourself a detective",
+   "subtext": "Very slow branch; 0059 threatens a do-over, 0061 'just kidding'."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration (reasoning)",
+   "register_shift": null,
+   "idiom_or_pun": "春日: 日 = sun/day, so loosely 'light'",
+   "subtext": "The near-miss; tells the player names carry meanings. Continues in 0092-0093."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "光が丘 contains 光 'light'",
+   "subtext": "Solution: terminus + light. English should gloss hikari = light here."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "the feeling of being watched",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "背中にまとわりついていた = clinging to my back",
+   "subtext": "He had felt followed all the way from Shinjuku without noticing why."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "two watchers (unidentified)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あいつら' = those two; he does not know or say who they are. Keep vague."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji and Imaizumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not anger, just no words to understand each other; 0113 different worlds and ways of living."
+  }
+ ],
+ "model_used": "claude-opus"
+}

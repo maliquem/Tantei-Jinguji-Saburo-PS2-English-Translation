@@ -1,0 +1,60 @@
+{
+ "summary": "Youko cracks the cipher: wrapping the horizontal text at the number printed lower right and reading down the columns reveals 'Tonight at midnight, I will come for the gold bullion at Bank A'. She gets fired up; a child and mother passing by react to her villain laugh.",
+ "tone_profile": "Triumphant, comic. Youko's 'Aha!' then a theatrical villain-hunter laugh. The child's remark and the mother's hush are the punchline.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "dawning realization",
+   "pacing_hint": "two short boxes then an exclamation"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "fierce, gloating",
+   "pacing_hint": "read out the message, then the threat"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0007",
+   "mood": "deadpan gag",
+   "pacing_hint": "two tiny lines, mother/child"
+  }
+ ],
+ "invariants": [
+  "Decoding rule: line-break the horizontal text by the number at the lower right, then read vertically. The English version must keep this logic and decode to the same message: tonight, midnight, gold bullion, Bank A (pass 2 recreates the cipher; see G012 for the sibling riddles).",
+  "The decoded message is a notice from the FB: 'Tonight at midnight, we will pay a visit to Bank A for the gold bullion' (参上 = showing up, a villain's calling-card tone).",
+  "The child says 'Mommy, scary'; the mother says 'Don't look.' Speakers: 子供 (child), 母親 (mother).",
+  "Dummy lines: ダミー = Dummy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "the FB (quoted message)",
+   "addressee": null,
+   "register_level": "gloating quote",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is reading the decoded notice aloud with 'ですって〜' (reporting it with indignation); she is not the author."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "the FB, absent",
+   "register_level": "defiant, informal",
+   "register_shift": null,
+   "idiom_or_pun": "なめんじゃないわよ = don't underestimate me/don't mess with me",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "the FB",
+   "register_level": "theatrical",
+   "register_shift": null,
+   "idiom_or_pun": "見てらっしゃい〜 = 'just you wait'",
+   "subtext": "villain-style laugh; the child reacts to it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

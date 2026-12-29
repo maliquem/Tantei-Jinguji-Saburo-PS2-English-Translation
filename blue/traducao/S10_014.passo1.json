@@ -1,0 +1,239 @@
+{
+ "summary": "Daytime in front of Yodobashi Police Station. Kobayashi is outside having a smoke. Jinguji chats about his items (card, matchbook, notebook, phone, brochure, netsuke, lighters, bottles), declines to go inside because of Kuki, and asks Kobayashi about himself and, after the second ask, for advice on handling Toyama. Surroundings boxes describe the station and Jinguji's distance from Kuma.",
+ "tone_profile": "Loud, rough, friendly banter from Kobayashi (俺様, teasing, barks then softens); Jinguji answers dry and short. Narration is tired and a little bitter about Kuki.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "casual greeting",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0095",
+   "mood": "wry (cigarette variants)",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0199",
+   "mood": "teasing, relaxed small talk about items and drink",
+   "pacing_hint": "short exchanges, each item is standalone"
+  },
+  {
+   "start_line_id": "0200",
+   "end_line_id": "0223",
+   "mood": "functional menu text, Kobayashi's warning about Kuki",
+   "pacing_hint": "terse"
+  },
+  {
+   "start_line_id": "0224",
+   "end_line_id": "0249",
+   "mood": "uneasy, distant from the police",
+   "pacing_hint": "slow narration"
+  },
+  {
+   "start_line_id": "0250",
+   "end_line_id": "0259",
+   "mood": "bantering, bitter about Kuki",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0260",
+   "end_line_id": "0285",
+   "mood": "practical, brotherly advice",
+   "pacing_hint": "monologue boxes"
+  }
+ ],
+ "invariants": [
+  "Kobayashi calls the hero 神宮寺 without honorific; Jinguji calls him 小林さん (Kobayashi).",
+  "Kobayashi's rank is 警部補 (Assistant Inspector), same year group (同期) as Kuma; he is a baseball fan and a drinker, calls himself 俺様.",
+  "Kuki is the 'hysterical Superintendent' who has made the station uncomfortable; Jinguji will not go inside so as not to bring Kuki's pressure on Kuma (0209-0211, 0228, 0232).",
+  "Kobayashi barely touched the Gamou murder case and only writes statements for trivial cases now (0263-0265).",
+  "Kobayashi hints at a lottery win; Jinguji stays silent (he did win one, S02): keep the guess generic (0269-0270).",
+  "Advice on Toyama in order: he is contrary; do not go at him head-on; he reacts badly to the police; at heart he is not a bad man (0274-0277). Do not anger him; staying silent in front of him works (0278-0282). Show sincerity, be considerate if he is in a bad mood, he then answers surprisingly openly (0283-0285).",
+  "Notebook items: Jinguji says it holds the data of the case he is working on (0111); Kobayashi warns he is a detective, not a cop, and should know his place (0115).",
+  "He carries Boss Gouzou's cell phone; Kobayashi presses him, Jinguji answers only with confidentiality (0118-0122).",
+  "Kobayashi on the Lifeboat: re-offending is very common, so police suspect former offenders first (0126-0133).",
+  "Netsuke: 見ザル; Jinguji wants 言わザル and 聞かザル to complete the set; also a crab, a monkey trainer, a dragon.",
+  "Lighters: promotional push-top lighter; a wartime lighter painted so metal would not flash and give away a soldier's position; a lighter thought to be Italian.",
+  "Whisky/shochu chat: Jinguji claims both come from barley; Kobayashi prefers shochu (barley and sweet potato); some whisky is made from corn; US bourbon needs at least 51% corn.",
+  "Jinguji has 4 or 5 glasses as a nightcap and smokes with it; the unopened expensive bottle was a gift and he lacks the courage to open it.",
+  "Choices: Look/Don't Look (notebook), Somewhere Else/Go Inside/Central Park/Shinjuku Station West Exit/Cancel, Yes/No for saving.",
+  "Where a first box has no closing 」 (0107, 0114, 0121, 0132, 0181, 0186, 0273-0276, 0278-0281, 0283-0284) the speech continues in the next box."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0099",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, joking",
+   "register_shift": null,
+   "idiom_or_pun": "「飲み屋の姉ちゃん」 = bar hostesses/girls",
+   "subtext": "He lost Jinguji's card but keeps hostesses' cards."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, vulgar",
+   "register_shift": null,
+   "idiom_or_pun": "「ケッ」 = Tch/Bah; 「俺様」 = this big shot",
+   "subtext": "Jazz means nothing to him; baseball and beer mean more."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "stern, fatherly",
+   "register_shift": "from teasing to serious",
+   "idiom_or_pun": "「己の分をわきまえろ」 = know your place",
+   "subtext": "Real worry: Jinguji is poking into something dangerous."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "threatening, rough",
+   "register_shift": null,
+   "idiom_or_pun": "「怪我じゃすまないぞ」 = it will end worse than an injury",
+   "subtext": "Worried anger, not a real threat."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「言わザルや聞かザル」 = the see-no-evil, speak-no-evil, hear-no-evil monkeys; ザル plays on 猿",
+   "subtext": "Netsuke set lacking two pieces."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「警察関係者だと思うんだが」 = he thinks the monkey trainer's face looks like someone in the police",
+   "subtext": "Left unnamed on purpose; do not name anyone."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "「ならそう言えよ！！」 = he does not know the English loanword ノベルティ (promotional giveaway) and snaps 'Then say so!'",
+   "subtext": "Comic; render as annoyance at jargon."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「馬子にも衣装」 = clothes make even a nobody look good",
+   "subtext": "A backhanded compliment; Jinguji answers hurt."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「お前みたいに無茶な飲み方はしない」 = Kuma does not drink recklessly like you",
+   "subtext": "Kobayashi knows Jinguji drinks too much; Jinguji goes silent."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「・・・開ける勇気が、ね」 = he lacks the courage to open it",
+   "subtext": "The bottle matters to him; giver not named."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "「おまえもえらくなったもんだな」 = you've gotten pretty important; 「俺様の前で」 = in front of me, the big shot",
+   "subtext": "The thing Jinguji tried to use is not named; keep it as 'that'."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "warning",
+   "register_shift": null,
+   "idiom_or_pun": "「警視殿」 = sarcastic for Superintendent Kuki; 「因縁つけられる」 = be picked on / have fault found",
+   "subtext": "Kuki is not named by Kobayashi, only by Jinguji in 0211."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "Speaker label 小林 on a narration box is an error in the original",
+   "subtext": "Translate as narration, no quotes."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「組織の一員」 = member of the police organization",
+   "subtext": "Kuma cannot just take Jinguji's side; Jinguji always knew and pretended not to (0238)."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "「相手してやってもいいぞ」 = I can keep you company",
+   "subtext": null
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "bitter, rough",
+   "register_shift": null,
+   "idiom_or_pun": "「ヒステリー警視殿」 = the hysterical Superintendent (Kuki)",
+   "subtext": "He resents Kuki; keep contemptuous."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, confiding",
+   "register_shift": null,
+   "idiom_or_pun": "「ひねくれ者」 = contrary, twisted person",
+   "subtext": "Not a villain."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "「直球で攻めてくのは良くない」 = baseball: do not throw him a straight fastball, i.e. do not go at him head-on",
+   "subtext": "Baseball image suits Kobayashi."
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, amused",
+   "register_shift": null,
+   "idiom_or_pun": "「ウンともスンとも言わず」 = not saying a single word; 「ガンたれて」 = glaring",
+   "subtext": "Toyama gets fidgety when met with silence."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

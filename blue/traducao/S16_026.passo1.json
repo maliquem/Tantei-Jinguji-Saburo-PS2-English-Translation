@@ -1,0 +1,40 @@
+{
+ "summary": "Hospital lobby near reception. Jinguji does not smoke in a hospital. Look-around boxes: waiting patients and busy nurses; the number board, the reception counter and the exam room doors, all compared to banks and factory lines.",
+ "tone_profile": "Dry social satire of large hospitals, with a worried undertone.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "calm",
+   "pacing_hint": "arrival captions"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0090",
+   "mood": "idle",
+   "pacing_hint": "smoking and shared reflections; independent branches"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0113",
+   "mood": "wry",
+   "pacing_hint": "look-around boxes, independent"
+  }
+ ],
+ "invariants": [
+  "Hospital rules: no smoking; he is not that tactless.",
+  "Reception, number board and exam room are compared to a bank counter and an assembly line."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自動車試験場 = the driver's license test center",
+   "subtext": "He thinks of the number board at the license test center."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

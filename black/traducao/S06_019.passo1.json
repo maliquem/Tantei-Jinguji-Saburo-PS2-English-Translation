@@ -1,0 +1,220 @@
+{
+ "summary": "Jinguji tracks Mitsuki Kitagawa (Takehiko's wife on paper) to her apartment building (Sun Royal Okubo). He reaches her through the intercom with a pretext (an item from Takehiko's mother), she opens the door in outing clothes and in a hurry, and he questions her at the door. She is cold, evasive and keeps cutting him off. He learns the apartment was handled through the realtor Mikasa House, which becomes his next lead, and he comes away doubting the marriage was real. Smoking, item and menu boxes are reused stock.",
+ "tone_profile": "Dry first-person noir, short sentences, suspicious undertone. Jinguji is polite and probing in speech, slyly setting small traps. Mitsuki is polite on the surface but icy, defensive, then sharp (drops to 'anta', 'you') when cornered. Menu and item texts plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "quiet, awkward",
+   "pacing_hint": "short stock smoking asides; the 0003-0004 exchange is comic"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0037",
+   "mood": "neutral, functional",
+   "pacing_hint": "item texts, one line each; 0029-0037 short guarded exchanges"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0086",
+   "mood": "tense, probing",
+   "pacing_hint": "topic menu: each topic is its own short interrogation; she deflects"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0160",
+   "mood": "stuck, wary",
+   "pacing_hint": "targets: surroundings, intercom, door; intercom call is the one real exchange"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0165",
+   "mood": "observant",
+   "pacing_hint": "two or three boxes of appraisal of her looks"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0212",
+   "mood": "confrontational, cold",
+   "pacing_hint": "questions about belongings and the marriage, her answers ever shorter; ends with her outburst"
+  }
+ ],
+ "invariants": [
+  "Jinguji does not reveal he is a detective to Mitsuki (0024-0025). He presents himself as someone bringing an item from Takehiko's mother (0115, 0035).",
+  "Mitsuki says she handled the whole move-out of Takehiko's apartment herself (0048) yet claims she does not remember where it was because Mikasa (realtor) mediated (0051, 0055-0056). Keep this contradiction exactly as written; do not smooth it.",
+  "Takehiko's birthday is November 3 (0061). Jinguji's 'it's coming up soon' (0059) is a deliberate bait and she goes along with it (0060); the narrator concludes she does not even know her husband's birthday. Do not make her correct him.",
+  "Mitsuki says they lived separately the whole time (0071, 0181, 0183 no reason given) and knows nothing of his job, friends or life.",
+  "She threw away all of Takehiko's belongings through a contractor (0194-0198). Jinguji asks for keepsakes (遺品) to give to the mother (0173-0175); she has none.",
+  "Next lead: 'Mikasa House' (ミカサハウス), a big realtor whose number should be in the phone book (0084-0086).",
+  "She is about to go out and is in a hurry (0075, 0099, 0206); her dress looks like going-out clothes (0164). Whether she was genuinely leaving or only pretending is left open (0128, 0140).",
+  "Mitsuki's apartment building is Sun Royal Okubo; the front door has two keyholes and is not auto-lock (0152-0153).",
+  "Jinguji earlier phoned her (0108 'the one who called a moment ago'); she did not shake him off then. He does not name the call's content.",
+  "The job: tracing Takehiko's two years of whereabouts (0033). Nothing says why he vanished. Do not hint.",
+  "Locked glossary words: Look / Don't Look, Call / Don't Call, Go Out, Cancel, Yes / No. Stock lines keep their fixed English (0013 Not right now, 0001 back here again)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji asks permission to smoke in front of her",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic: he trails off, she reacts with a startled 'Huh!?' (0004), and he decides it would get him thrown out (0005)."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "polite but icy, uses 'atashi'",
+   "register_shift": null,
+   "idiom_or_pun": "他に用事がおありなんでしたら どうぞお帰り下さい",
+   "subtext": "Sarcasm: 'if you have other business, feel free to go; it's fine with me.' She is telling him to leave."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Mitsuki (as the one who did the checkout)",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "引き払う (give up the lease and clear out)",
+   "subtext": "A trap: he asks whether she did the paperwork, then offers the out 'or someone else?' (0046-0047). She takes the lie to cover herself."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She starts to say 'in Okubo…' and breaks off: she does know the area, then retreats to 'I don't remember'. Keep the broken-off start."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ミカサ is shorthand for a major realtor, Mikasa House (glossary). Spoken as if he is recognising the big company."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "False premise on purpose (see invariants). The narrator confirms it in 0061."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, irritated",
+   "register_shift": "politeness slips",
+   "idiom_or_pun": null,
+   "subtext": "Defensive: 'what about the birthday, so what?'"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji thinking",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That woman' (あの女) is cold and distrustful; he doubts the marriage was real, but does not say why."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Mitsuki, heard over the intercom",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label is 'Mitsuki's voice'. Her short 'Yes?' becomes shock at 0109 when he names himself."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "Pretext: 'even if you were out I thought I'd leave it with your neighbor.' It makes his turning up look innocent."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "the woman (Mitsuki)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She opens only because she needs the door open to take the item, and reluctantly. 0121 'So that's Mitsuki' is first sight."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Mitsuki, not answering",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "居留守 (pretending not to be home)",
+   "subtext": "Narrator suspects she is hiding behind the door; in 0140 he is unsure."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji estimating her age",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His guess ('late twenties or early thirties') is only a guess; she is 26. Keep it a guess. Thick makeup is typical of night-trade (水商売) women."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Takehiko's mother cares a great deal about you': he pushes the mother as the human reason to talk."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite, with an edge",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Pardon me, but you were married, weren't you?' It is a jab at how little she keeps of him."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, harsh",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Creepy to use a dead person's things': callous; the narrator reads it as odd for a wife (0199)."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll wait; talk to me on the way to the station': pressure disguised as courtesy."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": "calls him 'anta' (you), dropping all politeness",
+   "idiom_or_pun": null,
+   "subtext": "His last question (the date of the marriage) is the one that hits a nerve."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

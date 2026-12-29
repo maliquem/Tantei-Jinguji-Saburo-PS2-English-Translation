@@ -1,0 +1,145 @@
+{
+ "summary": "Outside the Vice Director's Office, far left end of the 5th floor, where Jinguji scouts before tonight. Mostly narration targets and menu texts: the locked door, the knob, the empty floor, smoking asides (no smoking here), reminders to get Ninomiya's permission and spare key, and worry about how Fumie Kitagawa learned who he is (a nurse supposedly told her; Nanami denies it). Reached in varying order depending on what has been done.",
+ "tone_profile": "Wary, quiet, dry first-person noir; short thoughts; slight gallows humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0061",
+   "mood": "wary, restless",
+   "pacing_hint": "two- or three-box smoking asides plus stray worries"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0091",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text, one line each"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0113",
+   "mood": "observant, tense",
+   "pacing_hint": "two short boxes per target: door, doorknob, surroundings"
+  }
+ ],
+ "invariants": [
+  "The Vice Director's Office is at the far left end of the 5th floor; the Director's Office is on the same floor (0000, 0087, 0099).",
+  "Patients are not allowed on this floor, so nobody is around (0093-0095).",
+  "The door is locked; knocking gets no answer; Jinguji needs a spare key from Director Ninomiya (0102-0113). Branch 0113: he already has the key and will sneak in at night.",
+  "Smoking is not allowed here (0004, 0010); the cell phone cannot be used or should be off inside the hospital (0056, 0070-0071).",
+  "Fumie Kitagawa knew who Jinguji was and said a nurse told her. He first suspects Nanami Sugihara (0036-0039); then Nanami said she did not tell her (0043). Only Nanami and the Ninomiyas (father and daughter) know he is a detective in the hospital (0045-0046), and the two Ninomiyas are not nurses (0047). Who actually told Fumie stays unanswered here.",
+  "Tonight's break-in needs Director Ninomiya's permission and his help (0007-0009, 0023-0026); in later branches he already has the permission (0017-0019).",
+  "Takehiko Kitagawa's chart: Ninomiya should be about done checking it (0050); later Jinguji plans to phone in his report from outside and ask about the nurse who told Fumie (0055-0058).",
+  "Several lines are shared ready texts (⇒); keep the same voice and tense."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (先生 = Director Ninomiya)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 here means the director as a doctor, not Boss"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "lingering on this floor is dangerous because he should not be seen"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wishful: a smoke here would be nice, but obviously not"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "something nags about Fumie Kitagawa; see 0032 for what exactly"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji (彼女 = Nanami Sugihara)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the 'she' who most likely spoke is Nanami, the nurse who knew he is a detective"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "口止め = tell her firmly to keep it to herself"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nanami said she had not told Fumie; the person is still unknown"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fumie's 'nurse' condition rules out Ninomiya and his daughter"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the report call goes to the client Fumie; he will ask about the nurse then"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot go into the office now and would not want to; do not make it sound like a refusal by someone else"
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "joke: it would be worse if someone did answer"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the spare key was already borrowed; he will sneak in at night"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

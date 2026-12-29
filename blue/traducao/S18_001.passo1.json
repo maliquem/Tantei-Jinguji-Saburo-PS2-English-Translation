@@ -1,0 +1,87 @@
+{
+ "summary": "The office workroom on June 25 (day card), with the sleeping stray cat. Jinguji's opening thoughts: the tumor found in Genda's body may change everything; if the case isn't solved fast, Aiko will destroy herself, as yesterday showed. Smoking (shared progress thoughts), cat and office targets, move menu.",
+ "tone_profile": "Quiet and lonely office; urgent inner voice; small wry comedy with the cat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "urgent, brooding",
+   "pacing_hint": "day card then continuous thought"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0009",
+   "mood": "wry",
+   "pacing_hint": "cat asleep / cat woken"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0150",
+   "mood": "dry",
+   "pacing_hint": "smoking, menus, cat target; mostly ready"
+  }
+ ],
+ "invariants": [
+  "Day card: June 25, Jinguji Detective Agency.",
+  "A tumor (腫殤 = 腫瘍) was found in Genda's body; its link to the case is still unknown (0000-0001).",
+  "Yesterday (June 24) convinced him that Aiko will destroy herself unless the case is solved (0004).",
+  "The cat has no name."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two day-card lines with marks ({a2}{c2}…{xfe03}…{c0}) = 'June 25' / 'Jinguji Detective Agency' as in the METODO day-card rule, then the narration line about the tumor."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分で自分を潰す = crush herself, destroy herself",
+   "subtext": "昨日 = what happened yesterday with her; stay as vague as the original."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うらやましな is a typo for 'how enviable': he envies the cat's sleep."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "行って来る: said to the cat on leaving."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = Good grief (series phrase)",
+   "subtext": "こいつ = the cat (neutral 'it' as elsewhere)."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry irony: 'Fine hobby it's got.'"
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,296 @@
+{
+ "summary": "Inside Alto Music's jazz corner with clerk Fuyuki (30, eager jazz fan, informal and slangy). Greeting, then item-by-item banter: Jinguji's card, the Django matchbook (Fuyuki goes to live shows), Eddie's tape (poor quality, Fuyuki wants to dub it), SO-WHAT's card, Eddie's score, Jazz Report (Fuyuki reads it too), Eddie's legendary album (he begs to buy it), a Matsuguchi Tomie idol flexi disc, an antique-shop LP, watches, lighters, whisky (the 1940 vintage Scotch in a wooden box). Then target boxes (surroundings, jazz corner, a baby-on-a-hook poster, Fuyuki) and Fuyuki's talk topics: a Miles Davis lecture and gossip about Sawaguchi (touchy, hates amateurs; show him Jazz Report; be humble).",
+ "tone_profile": "Light, comic, youthful banter. Fuyuki: casual, enthusiastic, 'totally/for sure' style; Jinguji: relaxed, a bit older ('I'm an old man'), polite deflection when asked to give things away. Narration dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "bright",
+   "pacing_hint": "cheerful greeting"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0126",
+   "mood": "light, comic",
+   "pacing_hint": "card, matchbook, tape, SO-WHAT card, score"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0174",
+   "mood": "excited",
+   "pacing_hint": "magazine, legendary album, idol disc, flexi disc, antique-shop LP"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0229",
+   "mood": "teasing",
+   "pacing_hint": "watches, lighters, whisky: each item a short self-contained joke"
+  },
+  {
+   "start_line_id": "0235",
+   "end_line_id": "0260",
+   "mood": "dry",
+   "pacing_hint": "surroundings, jazz corner, poster of the band whose singer died"
+  },
+  {
+   "start_line_id": "0261",
+   "end_line_id": "0297",
+   "mood": "warm",
+   "pacing_hint": "Fuyuki target: Eddie's health, then a Miles Davis lesson"
+  },
+  {
+   "start_line_id": "0298",
+   "end_line_id": "0320",
+   "mood": "gossipy, cautionary",
+   "pacing_hint": "how to handle Sawaguchi"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; Fuyuki is Kimio Fuyuki, jazz-corner clerk, not the Fuyuki of Innocent Black. He calls Jinguji お客さん ('sir') and 探偵さん ('Detective'); Jinguji speaks casually to him.",
+  "Fuyuki already received Jinguji's card earlier (0103) though 0098 shows him handing it over: two different states of the same item.",
+  "The tape: Eddie's song in poor sound; Fuyuki can't tell the song from this alone; Jinguji won't let him dub it because it belongs to his client SO-WHAT (0115).",
+  "The score is Eddie's own handwriting, borrowed from the Satin Doll's owner (Tokiwa); Jinguji will return it. Fuyuki can't read music.",
+  "The 'legendary album' is borrowed and cannot be given or sold (0151); the antique-shop LP was bought by Jinguji from an acquaintance (0165).",
+  "Whisky: the 1940 vintage Scotch in a wooden box was a gift (0224-0228); Fuyuki cannot afford whisky (beer-like drinks and shochu).",
+  "Fuyuki's Sawaguchi tips: touchy; throws out people who talk jazz like amateurs; his collection is rarely shared; he is looking for records by famous jazzmen (try an antique shop in Kabukicho); show him Jazz Report; stay humble until accepted.",
+  "Miles Davis works Fuyuki names: Kind of Blue, So What, Blue in Green (the game lists them all as 'works').",
+  "The poster of a baby chasing a dollar bill on a hook underwater evokes a real band whose vocalist killed himself nearly ten years ago; the game does not name the band."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0099",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, startled",
+   "register_shift": null,
+   "idiom_or_pun": "「探偵さん」 = 'Detective' (vocative)",
+   "subtext": "Jokes nervously: surely not investigating me."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's 0104 'そうだったかな' shows he forgot; Fuyuki asks if he is tired."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'その店' = Django (matchbook): live jazz, goes two or three times a month."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, wheedling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'お客さん' = 'sir'; asks to dub the tape."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'サテンドールの店長' = the master/owner of the Satin Doll (Tokiwa)."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "begging",
+   "register_shift": null,
+   "idiom_or_pun": "「一生のお願い」 = 'the favor of a lifetime'",
+   "subtext": null
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "begging",
+   "register_shift": null,
+   "idiom_or_pun": "「出世払い」 = pay later, once I've made it",
+   "subtext": "He offers to pay whatever it takes, on credit if short."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「松口登美枝」 = Tomie Matsuguchi (reading unconfirmed)",
+   "subtext": "A retro idol; 0154 'idol from when I was young' is Jinguji half-joking about age (he is 32); Fuyuki says he only knows the revival CD."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「ソノシート」 = flexi disc (thin vinyl sheet bundled with magazines)",
+   "subtext": null
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「甘いなお客さん」 = 'you're naive, sir'",
+   "subtext": null
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「古典」 = a classic",
+   "subtext": "Fuyuki: old style is fine, 'good things stay good'."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The first watch (0175-0182) is a 20-year-old, sturdy, youthful model; the next (0183-0186) is analog and hand-wound; the third (0187-0194) is a gaudy chunky watch ('成金趣味'). Three different watch items."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "「成金趣味」 = nouveau-riche taste",
+   "subtext": "Same word as Sawaguchi's in S07_048/0187, but Fuyuki is insulting it."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「ノベルティ」 = promotional giveaway",
+   "subtext": "A real, valuable lighter that looks like an ad giveaway (0200-0204: Fuyuki: is it a replica? Jinguji: seems genuine); later 0205-0209 is the old Zippo."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fuyuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'インドやフランス' = India and France also make whisky (the game's claim)."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'体壊すよ' = you'll wreck your health drinking this daily."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irony: Jinguji already won a lottery prize; Fuyuki doesn't know."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'赤ん妨' is a typo for 赤ん坊 (baby). Do not name the band or album."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The band broke up shockingly when their vocalist killed himself; about ten years ago (0259)."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'この間の人か' = 'oh, you're the guy from the other day.'"
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「エディの事だし」 = knowing Eddie (he's tough)",
+   "subtext": "Fuyuki doesn't know Eddie's real condition; Jinguji told him Eddie is unconscious (0273)."
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, enthusiastic",
+   "register_shift": null,
+   "idiom_or_pun": "「主な作品」 = main works",
+   "subtext": "The game lists Kind of Blue, So What and Blue in Green as separate works though the last two are tracks; do not add 'album/track' corrections. 'So What' here is the Miles tune, not the band SO-WHAT."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, quoting",
+   "register_shift": null,
+   "idiom_or_pun": "「素人がジャズを語るな」 = amateurs, don't talk about jazz!",
+   "subtext": "Quoting Sawaguchi's tirade."
+  },
+  {
+   "line_id": "0310",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「ジャズニスト」 = jazz musician/jazzman (odd coinage)",
+   "subtext": "Rumor that Sawaguchi is looking for records by famous jazzmen; antique shop in Kabukicho."
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「下手に出た」 = act humble/defer (下手に出る)",
+   "subtext": null
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, ironic",
+   "register_shift": null,
+   "idiom_or_pun": "「澤口先生」 = 'Sawaguchi' with mock-respect sensei",
+   "subtext": "Per decision no sensei: use the plain name, keep the mocking tone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,120 @@
+{
+ "summary": "At the door of Night Hag (Kabukicho), Feb 15. He cannot light up; he rings and waits; nobody answers. A young woman in a hostess outfit comes up behind him and asks what he is doing; she sees his wound and kindly tells him to come in to be treated. She is unnamed here.",
+ "tone_profile": "Wary, stiff; the woman is soft, direct, concerned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "alert",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0041",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0063",
+   "mood": "waiting, uneasy",
+   "pacing_hint": "ellipsis-heavy"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0077",
+   "mood": "surprised, tense",
+   "pacing_hint": "quick dialogue"
+  }
+ ],
+ "invariants": [
+  "The woman is a hostess of Night Hag, early twenties; she says the shop is not open yet. Keep her unnamed (she is Reika later).",
+  "She notices his wound and tells him to come in to be treated.",
+  "He rang and waited; nobody answered at first. No smoking: bad manners.",
+  "The matchbook confirms: 'This is the place.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "また",
+   "subtext": "'Again': he has been here before (case 1)."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Manners: smoking while waiting for staff to come out would be rude."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "女",
+   "addressee": "神宮寺",
+   "register_level": "polite, curious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The woman speaks to him from behind; 'looking around so much' = he looks suspicious."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "神宮寺",
+   "addressee": "女",
+   "register_level": "polite, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No…': evasive to a stranger (polite 私 register)."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "・・・・・・・",
+   "subtext": "Rows of ellipses (0052-0055, 0059-0062) = repeated waiting after pressing the bell; each '…' is a new box, not words."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "女",
+   "addressee": "神宮寺",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "まだお店はやってない",
+   "subtext": "'We're not open yet.' Gentle correction, not rude."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "神宮寺",
+   "addressee": "女",
+   "register_level": "formal, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Excuse me, but are you with this club…' asked politely."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "女",
+   "addressee": "神宮寺",
+   "register_level": "concerned, direct",
+   "register_shift": null,
+   "idiom_or_pun": "その傷",
+   "subtext": "'That wound': his visible injury. Not romantic; concern."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "女",
+   "addressee": "神宮寺",
+   "register_level": "soft, urgent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You need to get that treated, it'll get worse if you leave it': kind, no hesitation."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

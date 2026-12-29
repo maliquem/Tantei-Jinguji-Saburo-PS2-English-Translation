@@ -1,0 +1,82 @@
+{
+ "summary": "Entrance of Shinjuku Central Park in rain, daytime. Empty-pack variants (no vending machine in the park), the same job/Gamou reminders (copies), smoking-spot musings, map menu to other park areas and places, targets (surroundings, plaza with the dry 'Niagara Falls', sky, buildings).",
+ "tone_profile": "Idle, dreary, a little guilty: a man with nothing to do on a rainy afternoon.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "atmospheric",
+   "pacing_hint": "arrival at the park, almost no one about"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "dry",
+   "pacing_hint": "no cigarettes, no vending machine"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0098",
+   "mood": "wry",
+   "pacing_hint": "job reminders (copies) and idle smoking thoughts"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0161",
+   "mood": "calm",
+   "pacing_hint": "menu to park south/west/north, station, apartment"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0180",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, plaza, sky, buildings"
+  }
+ ],
+ "invariants": [
+  "Time here: lunchtime / afternoon (0001, 0091), though other park blocks are dark: keep each as written.",
+  "The park has many ashtrays but no vending machine (0012); cigarettes may be unobtainable here.",
+  "'ナイアガラの滝' is the plaza's landmark fountain; the plaza is empty in the rain; blue plastic sheets (homeless) with no one in them.",
+  "Rainy season (梅雨) clouds, June.",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "仕方ない here is a shrug: nothing to be done. Avoid 'it can't be helped'."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels like a bad case of a person: lounging and smoking at this hour."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ナイアガラの滝 = the plaza's fountain nickname (the park's Niagara Falls fountain)",
+   "subtext": "Landmark name in quotes in the Japanese; keep as a name."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "梅雨明け = the end of the rainy season",
+   "subtext": "The clouds seem set to stay until then."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,77 @@
+{
+ "summary": "The reception room (guest room). Cigarette-stash lines, items, and look-around targets: table, painting, plant. Quietly marks the absence of Youko.",
+ "tone_profile": "Dry, quiet, a little sad.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "passing visit",
+   "pacing_hint": "short lines"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0138",
+   "mood": "idle lines",
+   "pacing_hint": "same patterns as other rooms"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0155",
+   "mood": "absence in small objects",
+   "pacing_hint": "brief melancholy"
+  }
+ ],
+ "invariants": [
+  "The painting was bought by 'she' (Youko, never named here) to calm clients; its traces remain.",
+  "The withering plant gets a small apology from Jinguji.",
+  "Do not state why Youko left."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "客用の部屋 = the room for guests",
+   "subtext": "he hesitates to smoke here"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彼女 = she (Youko, implied)",
+   "subtext": "leave her unnamed in the box"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "人がいた痕跡 = traces of someone who was here",
+   "subtext": "hints at her absence without stating it"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "落ち着くどころか = 'far from calming'",
+   "subtext": "the picture meant to soothe now unsettles"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": "the plant",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すまん = 'sorry' said to the plant",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

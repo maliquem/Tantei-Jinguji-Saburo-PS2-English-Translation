@@ -1,0 +1,28 @@
+{
+ "summary": "Same stakeout routine at Mitsuki's building: out-of-cigarettes lines, a nearby vending machine, then a one-line examine of the room.",
+ "tone_profile": "Dry first-person noir, past tense, one short thought per box; Jinguji staking out a door, no jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "quiet, watchful",
+   "pacing_hint": "very short boxes"
+  }
+ ],
+ "invariants": [
+  "The room is Mitsuki's (0038): 住んでいる = she lives here (a current fact in the scene).",
+  "A vending machine is within reach here (0001); it is not in S15_063 or the S16 scenes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0038",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここに美月が住んでいる: states who lives there, not an address. Mitsuki without surname (narration form); keep the 'lives here' fact."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,68 @@
+{
+ "summary": "Inside Jinguji's office (S14 morning): the cat, the window and the sky, the phone; most boxes repeat S14_000. Only a few new boxes need translating.",
+ "tone_profile": "Tired, wry; the cat is a comic relief.",
+ "beats": [
+  {
+   "start_line_id": "S14_001_0000",
+   "end_line_id": "S14_001_0016",
+   "mood": "cat and cartons of cigarettes",
+   "pacing_hint": "light"
+  },
+  {
+   "start_line_id": "S14_001_0017",
+   "end_line_id": "S14_001_0064",
+   "mood": "same reflections as S14_000",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S14_001_0065",
+   "end_line_id": "S14_001_0160",
+   "mood": "weary office observation, wish for blue sky",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "The cat meows and snores; it lounges on the chair at will.",
+  "He has not seen blue sky for many days.",
+  "Same invariants as S14_000 for repeated boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S14_001_0001",
+   "resolved_subject": "Cat",
+   "addressee": null,
+   "register_level": "sleep sounds",
+   "register_shift": null,
+   "idiom_or_pun": "「す〜・・・す〜・・・」",
+   "subtext": "The cat sleeping; snoring sound."
+  },
+  {
+   "line_id": "S14_001_0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「毎日が、また今日も流れて」",
+   "subtext": "Days flowing by unchanged; weary monotony."
+  },
+  {
+   "line_id": "S14_001_0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「青空を欲した事は あっただろうか」",
+   "subtext": "Never wished so much for blue sky; faint echo of the 'Blue' motif, do not explain."
+  },
+  {
+   "line_id": "S14_001_0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「猫の立場というのを味わってみたい」",
+   "subtext": "Wishes to know what it's like to be a cat."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

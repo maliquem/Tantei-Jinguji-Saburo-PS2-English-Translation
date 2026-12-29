@@ -1,0 +1,91 @@
+{
+ "summary": "Outside Yodobashi Police Station, ringed by the press after Kuki's arrest. Arrival on first visit (0000-0001) or after leaving (0002); no-cigarette and smoking states; items; map menu (West Exit, Asou's home, the school); targets: surroundings (hidden reporters watching), the station (a career officer's scandal), entrance (officers feel watched; Jinguji reflects on why he works for the truth, for Kuma), and a riot shield.",
+ "tone_profile": "Dry, wary narration; sympathy for the officers under pressure; resolve about the truth.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "uneasy, wry",
+   "pacing_hint": "arrival; no cigarettes at a police station"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0101",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0130",
+   "mood": "neutral",
+   "pacing_hint": "items, map menu, save prompt"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0155",
+   "mood": "tense, reflective",
+   "pacing_hint": "targets: surroundings, station, entrance, shield"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Press (マスコミ) surround the station because of Kuki's arrest; the officers are tense and angry at Kuki, as Kuma is (熊さん = Kuma).",
+  "Jinguji works to clear Kuki, but not for Kuki's sake: he wants the truth more than Kuki's guilt or innocence (0146-0147), and he owes it to Kuma and the officers who have helped him (0148-0149)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「今向かうべきはここではない」 = this is not where he should be going now",
+   "subtext": "he came by anyway; the target is Takashina tonight"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「スコミ」 = typo for マスコミ (the press); 「虎視眈々」 = watching and waiting for a chance",
+   "subtext": null
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「警察とマスコミの気」 = the aura or mood of the police and the press clashing",
+   "subtext": "the fight lasts until the case is solved"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「キャリアの不祥事」 = a scandal involving a career-track officer (Kuki)",
+   "subtext": "the officers' confusion is natural"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "the officers",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「九鬼の裏切り行為」 = Kuki's betrayal (of the force)",
+   "subtext": "Jinguji assumes they are as angry as Kuma"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「真実が知りたい」 = he wants the truth, not a verdict on Kuki",
+   "subtext": "he is explicit that he does not work for Kuki"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

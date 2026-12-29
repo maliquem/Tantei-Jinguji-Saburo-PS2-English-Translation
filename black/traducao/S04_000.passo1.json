@@ -1,0 +1,104 @@
+{
+ "summary": "February 3, Jinguji's office. Youko scolds him for vanishing without a call. He tells her the case is solved but cannot say Abe will confess or that diverting is proven; there is a buyer behind Abe who threatens Ninomiya and Hazuki. He asks for the report to be drafted, will continue on his own, and naps in the study; he wants calls from Ninomiya sent straight through.",
+ "tone_profile": "Light office banter, warm, with an undertone of worry; Youko polite and worried; Jinguji tired and dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "scolding, warm",
+   "pacing_hint": "quick domestic"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0028",
+   "mood": "smoking beats",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0074",
+   "mood": "observation",
+   "pacing_hint": "one line each"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0118",
+   "mood": "worry, plan",
+   "pacing_hint": "explanatory dialogue, Youko prompts"
+  }
+ ],
+ "invariants": [
+  "Date card: February 3, Jinguji Detective Agency.",
+  "Jinguji worked through the night without calling Youko; she was worried.",
+  "Abe's theft is nearly certain (stolen drugs seized) but diverting/selling has no evidence; Abe could claim a momentary impulse.",
+  "There is likely a powerful buyer/backer behind Abe; if he is released he could harm Ninomiya or Hazuki. The police were told of Abe's threats to Ninomiya.",
+  "Jinguji will keep investigating personally (Abe's contacts), asks Youko to prepare the investigation report; interviews will finish by tomorrow.",
+  "He sleeps in the study, wants Ninomiya's calls put through at once; Ninomiya also pulled an all-nighter."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "来ていたのかじゃありませんよ = 'Never mind whether I'm here'"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "二宮先生 = Dr. Ninomiya; Youko respectfully calls the director 'sensei'"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Theft is as good as proven; diverting (selling) is not"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "取り引き相手 = buyer/business partner of the diverted drugs; unnamed, stays unnamed"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll act as an individual now' = the agency job ends, he continues unpaid/off the books"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gentle insistence that he rest"
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "上 = upstairs (where he sleeps); he refuses so he can take calls quickly"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

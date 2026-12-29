@@ -1,0 +1,74 @@
+{
+ "summary": "Free-roam: in front of the mahjong parlor Toutensou, a street of old signboards and shops that are mostly not open yet in daytime. Cigarette variants (pack purchase; the district's other face by day; closed shops; loneliness after a party), map choices (King, Kabukicho, Pink Angels, Koma Theatre; going inside is refused: shops are not open), targets: surroundings, the parlor, signboards, its interior.",
+ "tone_profile": "Lonely daytime Kabukicho; faded glamour; short wry sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "nostalgic",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0069",
+   "mood": "idle, lonely",
+   "pacing_hint": "variants"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0128",
+   "mood": "neutral",
+   "pacing_hint": "menu and choices"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0154",
+   "mood": "wistful, uneasy",
+   "pacing_hint": "target descriptions"
+  }
+ ],
+ "invariants": [
+  "Toutensou is a mahjong parlor (雀荘); in daytime it is closed ('shop is not open yet', 0116).",
+  "The parlor and signs look old; the facade is gaudy but rusted, the building neglected.",
+  "Bars, cabarets, mahjong parlors, game centers show their real face only at night (0061)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0061",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Real face' after dark: the district is a mask by day."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "poetic",
+   "register_shift": null,
+   "idiom_or_pun": "宴の後の孤独感 = the loneliness after a banquet",
+   "subtext": "Keep the image of after-party emptiness."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "サビついている = rusting (錆); the glossary entry サビ = chorus is wrong here",
+   "subtext": "Describes rust on the building, not music."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "常連 = regulars",
+   "subtext": "The parlor feels closed to casual visitors."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

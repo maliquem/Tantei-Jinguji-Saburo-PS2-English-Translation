@@ -1,0 +1,147 @@
+{
+ "summary": "Forensics at Yodobashi: Miyoshi, deadpan and busy. No smoking in front of her. She has no news of Aiko (forensics does not get such calls; ask Inspector Kumano) and does not know a place called Bird in Ichigaya; Jinguji declines her offer to look it up. Targets: records, Miyoshi, PC.",
+ "tone_profile": "Cool, deadpan; Miyoshi a little irritated today. Jinguji brisk and apologetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0056",
+   "mood": "neutral",
+   "pacing_hint": "arrival, smoking, menus, mostly ready"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0066",
+   "mood": "dry",
+   "pacing_hint": "targets"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0085",
+   "mood": "deadpan, brisk",
+   "pacing_hint": "talk branches by state"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0090",
+   "mood": "dry",
+   "pacing_hint": "PC target"
+  }
+ ],
+ "invariants": [
+  "Miyoshi has no news of Aiko and does not know Bird.",
+  "Jinguji already knows Bird is in Ichigaya (0085).",
+  "0031 belongs to the state before the Lifeboat (worried about Sai's call).",
+  "0057 target 資料 has no ready English: it needs one (Title Case, e.g. 'Records')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0031",
+   "resolved_subject": "Sai's call",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "悠長な事 = dawdling",
+   "subtext": null
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "target label",
+   "register_shift": null,
+   "idiom_or_pun": "資料 = records, files",
+   "subtext": "Untranslated target; must be filled."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "the data",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Proof of all the cases it helped solve."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "crime",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Completes 0060: records only grow, just as crime never shrinks."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan stare, no reaction."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "this place",
+   "addressee": "Jinguji",
+   "register_level": "polite, exasperated",
+   "register_shift": null,
+   "idiom_or_pun": "もう = honestly",
+   "subtext": null
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "she",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "退散する = beat a retreat",
+   "subtext": null
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "I (Miyoshi)",
+   "addressee": "Jinguji",
+   "register_level": "polite, curt",
+   "register_shift": null,
+   "idiom_or_pun": "こう見えても = believe it or not",
+   "subtext": null
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "forensics",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Missing-person reports do not come to forensics."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "熊野さん = Inspector Kumano",
+   "subtext": null
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Bird",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『バード』という店 = a place called Bird",
+   "subtext": "He says 店 (place/shop), not studio."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Faster to go himself; he already knows it's in Ichigaya."
+  }
+ ],
+ "model_used": "claude-opus"
+}

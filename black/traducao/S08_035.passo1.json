@@ -1,0 +1,120 @@
+{
+ "summary": "Hospital lobby. In the cutscene Jinguji tells Director Ninomiya he will take the murder suspicion to the police; Ninomiya agrees, will cooperate, warns his insurance contact and goes home to tell Hazuki. Then the rest is menu text, smoking filler and descriptions of the lobby.",
+ "tone_profile": "Ninomiya formal and measured, resolved; Jinguji respectful; narration dry and brief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "busy, neutral",
+   "pacing_hint": "one line"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0025",
+   "mood": "grave, resolved",
+   "pacing_hint": "measured; Ninomiya's lines come in short paragraphs"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0046",
+   "mood": "wry, impatient",
+   "pacing_hint": "one-liners; hospital is no-smoking"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0071",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0081",
+   "mood": "calm",
+   "pacing_hint": "short descriptions"
+  }
+ ],
+ "invariants": [
+  "Murder is suspected; Jinguji will tell a detective he knows (Kuma) and wants to call him tonight.",
+  "There is no physical evidence yet, so going to the police at once would be useless.",
+  "Ninomiya agrees to cooperate fully, even if the police enter the hospital again, so that Hazuki will not despise him.",
+  "Ninomiya may tell Hazuki beforehand; Jinguji asks that she keep it quiet.",
+  "Ninomiya will tell Takehiko Kitagawa's insurance contact that the cause of death is suspicious.",
+  "Ninomiya goes home because Hazuki will soon be back.",
+  "Smoking is not allowed inside the hospital."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "formal",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": "Speech starts in 0001 and continues in 0002 (no closing quote)."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "知り合いの刑事 = a detective I know (Kuma); keep unnamed.",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "しない訳にはいかない = 'we can't not do it'.",
+   "subtext": "He means: the police must be told and the problem cannot be left alone."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His reason is his daughter's respect for him."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gently waves off Jinguji's bow; it is his duty as director."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "保険の担当者 = the insurance company's person in charge."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No material evidence; going to the police cold would fail."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの女 = the informant woman, unnamed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

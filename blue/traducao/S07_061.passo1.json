@@ -1,0 +1,48 @@
+{
+ "summary": "Night outside the Satin Doll jazz bar, in rain. Music leaks out into the warm light; he smokes and enjoys it, then looks at the quiet surroundings, the coin parking, the thick black oak door (soundproofed), the sign that doesn't say what the shop is, and the wall covered in posters of bands tied to the bar's history.",
+ "tone_profile": "Warm, calm, slightly sentimental; music as comfort; dry.",
+ "beats": [
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "stepping out into the rain"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0084",
+   "mood": "soothed",
+   "pacing_hint": "soft sound and a cigarette"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0160",
+   "mood": "observant",
+   "pacing_hint": "door, sign, posters"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; the bar's name Satin Doll; the door is soundproof black oak."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'その恩恵にあずかる' = he enjoys the comfort of the music only as long as the smoke rises."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sign alone gives no hint what kind of shop it is."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

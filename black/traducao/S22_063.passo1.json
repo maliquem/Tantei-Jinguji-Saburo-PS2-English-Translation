@@ -1,0 +1,58 @@
+{
+ "summary": "Hazuki's vanity contents: Lipstick (many from the same maker), Nail Polish (red, pink, white, yellow) and Accessories (few, plain). Wry male bewilderment at how many cosmetics she owns, and a guess that she does not care for jewelry.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "dry, bemused",
+   "pacing_hint": "lipsticks: he knows numbers mean colors; why so many?"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0014",
+   "mood": "dry, bemused",
+   "pacing_hint": "nail polish: does she need every color?"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0016",
+   "mood": "musing",
+   "pacing_hint": "accessories: few and plain compared with the cosmetics"
+  }
+ ],
+ "invariants": [
+  "Several lipsticks of the same maker, numbered by color (0001); many nail polishes in red, pink, white and yellow (0007-0008); a few plain rings and earrings, fewer than the cosmetics; he wonders if she dislikes accessories (0016).",
+  "The tone is mild puzzlement, never mockery of Hazuki."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "番号によって色が違う = shades are identified by number; he knows that much.",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "～もんだ = rough colloquial mutter ('you'd think she wouldn't need…'); casual male voice.",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地味め = on the plain/quiet side; not showy.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

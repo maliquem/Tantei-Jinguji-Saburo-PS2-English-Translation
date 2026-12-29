@@ -1,0 +1,280 @@
+{
+ "summary": "Jinguji drops into Bar Kasumi on a rainy day, outside business hours. Manami is out with friends, so he talks only with Kasumi. Most boxes are reactions to what he shows her (business card, photos, Eddie's record and flexi disc, a woman's bag, two different watches, netsuke, lighters), plus cigarette refills, a scotch/whisky coin menu, and a quiet scene where a low Kasumi opens up while they drink together. Ends with 'Where should I head?' or a polite goodbye.",
+ "tone_profile": "Warm, easy, a little teasing between two people who know each other well. Kasumi is gentle and polite (desu/masu, ですわ), Jinguji casual and dry with his usual self-mockery. Her jealous fishing about the woman's bag is light, not a fight. The sad-Kasumi scene is quiet and tender, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "easy, a little apologetic",
+   "pacing_hint": "short greetings; Manami's absence and the rain are small talk"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0096",
+   "mood": "routine, domestic",
+   "pacing_hint": "cigarette refill and drinking menu; short, repeatable lines"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0365",
+   "mood": "playful, curious",
+   "pacing_hint": "one exchange per item shown; Kasumi asks, Jinguji explains or dodges; comic embarrassment (idol record, flexi disc, bag, watch)"
+  },
+  {
+   "start_line_id": "0366",
+   "end_line_id": "0374",
+   "mood": "gentle farewell",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "0534",
+   "end_line_id": "0560",
+   "mood": "quiet, tender, melancholy",
+   "pacing_hint": "she is low because of the rain; slow pauses; he comforts her without pushing; narration is short and reflective"
+  },
+  {
+   "start_line_id": "0561",
+   "end_line_id": "0677",
+   "mood": "relaxed, mellow",
+   "pacing_hint": "drinks and games; she cautions him about drinking too much; ends with contentment"
+  }
+ ],
+ "invariants": [
+  "It is raining and the bar is closed or nearly so: Jinguji apologizes for coming outside business hours (0015). Manami is out with friends (0018): only Kasumi is here.",
+  "Kasumi already has Jinguji's business card from before (0100); if he offers a card she reacts with surprise (0097).",
+  "Kasumi's parents died in a traffic accident and she took over the bar (0536); this is why her 'my father had a watch like that' (0178) makes Jinguji go silent (0179).",
+  "Two DIFFERENT watches are shown: a retro/digital one (0176-0179), a chunky youth-style one (0180-0184), a hand-wound one (0185-0188), and a flashy one (0191). They are separate cases, not one watch; do not merge them.",
+  "Jinguji shows a record of Eddie's song and the Eddie record means 'a jazz musician named Eddie' (0122). Kasumi does not know Eddie.",
+  "The woman's bag (0163-0175): Kasumi suspects a present for a woman; Jinguji does NOT confirm it ('it's not that', 0166). Do not state who it is for.",
+  "The idol record (0132-0136): an idol from 20 years ago; Jinguji answers the fan question with 'No comment', which is a joke, not a confession.",
+  "Kasumi is 25 and Manami 22 in the cast sheet; Jinguji calls them Kasumi and Manami without honorifics, Kasumi calls him 'Mr. Jinguji'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`まなみはいないのか` Manami is the sister; Jinguji uses the bare name. He is only checking where she is, not disappointed."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`こんな雨の日に` + `よく遊ぶ気になるな`: mild wonder that Manami goes out in the rain, not criticism."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, feminine",
+   "register_shift": null,
+   "idiom_or_pun": "`嬉しいですわ` is a soft, ladylike ending: warm and a little formal.",
+   "subtext": null
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`殺人事件の犯人か何かですか？` She is looking at a photo of a man and thinks he looks like a murderer; 0105 is Jinguji teasing: was he that scary-looking?"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi (and Manami in absentia)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`まなみもかすみも、わからないよな` he names both sisters as too young to know the idol.",
+   "subtext": "Embarrassed fan: he is talking about a record of an idol he likes."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`ノーコメントだ`",
+   "subtext": "A joking non-denial: yes, he was a fan."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`ジェネレーションギャップ` = generation gap",
+   "subtext": "Self-mocking: she did not know a flexi disc (ソノシート) is a kind of record."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`かすみより年寄りのレコード` the record is older than Kasumi herself; she answers 私より？ in surprise."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "`羨ましいですわ`",
+   "subtext": "Light jealousy, half joking, half fishing for who the present is for. Keep it ambiguous."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "`ただのお知り合いじゃないでしょう？`",
+   "subtext": "She infers that the recipient is a woman close to him, not an acquaintance; the question is leading, not an accusation."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`隠していたのに` he had kept the bag out of sight; `目ざといな` = you notice everything."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`そんなに怖い顔するなよ` the silence of 0174 is her cold look; he is teasing her."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`私の父が同じようなデジタル時計を持っていた` her father owned one; she lost her parents, hence Jinguji's silence in 0179."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`できればもう少し落ち着いた物の方が` polite way of saying the watch is too young for him; 0183 本当にそう思ってるか？ shows he catches it."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "`ご趣味、変わられました？`",
+   "subtext": "Honorific verb; she asks if his taste has changed, a gentle jab at the loud watch."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`根付` netsuke: small carved toggle that hung from the cord of a pouch, explained to her as `昔のキーホルダー`.",
+   "subtext": null
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`ここにいる誰よりも古いライター` older than anyone in the bar: includes Jinguji; a friendly joke on the lighter."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`ローラータイプライター` is the sheet's spelling for a flint-wheel (roller) type gas lighter; he explains `オイルではなく、ガスで着火する`.",
+   "subtext": null
+  },
+  {
+   "line_id": "0368",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leaving the bar; 0371 またいらして下さい is her warm invitation to come back."
+  },
+  {
+   "line_id": "0540",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`雨が続いてるせいか、何か気分が沈んじゃって` the long rainy season is making her low; 0541 she has fears with no reason."
+  },
+  {
+   "line_id": "0544",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": "`語り合おうじゃないか` let's talk it out over a drink",
+   "subtext": "He offers company, not advice."
+  },
+  {
+   "line_id": "0553",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`もちろん、自分も含めての事だが` people are weak and fragile, himself included; says a lot about his state of mind."
+  },
+  {
+   "line_id": "0556",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`かすみやまなみに元気づけられた時だってある` he too has been cheered up by both sisters; he is returning the favor."
+  },
+  {
+   "line_id": "0562",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, honorific",
+   "register_shift": null,
+   "idiom_or_pun": "`飲まれるんですか` honorific passive form",
+   "subtext": "Caring, not scolding; 0564 気を付けて下さいね is a gentle warning."
+  },
+  {
+   "line_id": "0569",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`もう、今日は、おやめになった方が` trailing off; softly suggests he stop."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

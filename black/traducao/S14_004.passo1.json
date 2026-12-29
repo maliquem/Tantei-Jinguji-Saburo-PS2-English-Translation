@@ -1,0 +1,60 @@
+{
+ "summary": "Warehouse HK-6: the right place. Its doors stand open, no sound inside. Jinguji thinks that if Li is there he'll have to settle it. He finds the HK-6 sign.",
+ "tone_profile": "Anxious, resolute; hushed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "urgent",
+   "pacing_hint": "reused menu"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0046",
+   "mood": "tense",
+   "pacing_hint": "listening, then a thought of Li"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0056",
+   "mood": "urgent, relieved",
+   "pacing_hint": "finding the number"
+  }
+ ],
+ "invariants": [
+  "The warehouse is HK-6, the number Yoshii gave; Youko should be here (0051-0054).",
+  "Silence from inside is a bad omen (0041-0043).",
+  "If Li is there, he must be settled with, in any case (0044-0046).",
+  "Choices: entrance, north, south, cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "李 = Li; the hitman; unspoken fear"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "決着をつける = settle accounts",
+   "subtext": "he will face him either way"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "ＨＫ―６号: write HK-6; kept as written"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

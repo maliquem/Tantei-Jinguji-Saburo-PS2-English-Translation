@@ -1,0 +1,55 @@
+{
+ "summary": "South Exit during the day, waiting early for the evening meeting with Kishi. Short smoking and waiting lines, crowd description, nothing new said.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense, short sentences; wry about smoking; plain concrete description of place. Idle waiting; mild boredom.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "arrival, crowd",
+   "pacing_hint": "one box per image"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0029",
+   "mood": "smoking while waiting, restless",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0064",
+   "mood": "menu/item text",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0085",
+   "mood": "crowd and screen description",
+   "pacing_hint": "plain, concrete"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "It is still too early for the 6 pm meeting; Kishi might already be there, none of the men matches his description yet (as described by Yokoyama)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "岸 = Kazunori Kishi, not yet identified by sight",
+   "subtext": null
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "岸という男の特徴 = Kishi's features as already known",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

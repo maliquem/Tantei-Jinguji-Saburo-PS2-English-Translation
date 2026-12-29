@@ -1,0 +1,169 @@
+{
+ "summary": "Outside Ninomiya General Hospital, the hub for the day. Ninomiya goes ahead and asks Jinguji to come to the Director's Office later, and to keep his detective identity strictly secret. Jinguji tracks his plans by story state: ask Ninomiya for the requested materials, question Nanami Sugihara about Abe, scout the 5th-floor Vice Director's Office, get Ninomiya's permission for tonight, and (after Fumie Kitagawa hires him) check who told her he was a detective, review Takehiko Kitagawa's chart with Ninomiya, and phone Fumie. Someone's gaze follows him outside; at the end a woman he has seen before slips away. Also menus, targets (surroundings, hospital, sky, woman) and a save prompt.",
+ "tone_profile": "Dry first-person noir, focused and slightly uneasy. Boxes are thought-sized; most smoking asides carry a plan note. Ninomiya formal.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "tense, resolved",
+   "pacing_hint": "Ninomiya's instructions, then Jinguji looking up at the hospital"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0121",
+   "mood": "planning, wry",
+   "pacing_hint": "smoking asides that branch on story state; each states the next step in two or three short boxes"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0164",
+   "mood": "neutral, functional",
+   "pacing_hint": "item and menu text, one line each"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0183",
+   "mood": "quiet then startled",
+   "pacing_hint": "target remarks; the woman target builds from puzzlement to a stunned fragment"
+  }
+ ],
+ "invariants": [
+  "Jinguji must keep secret that he is a detective (Ninomiya repeats this from the earlier investigation).",
+  "The Director's Office is on the 5th floor, and so is the Vice Director's Office.",
+  "Takehiko Kitagawa's chart is something Ninomiya is going through; Jinguji will go to the Director's Office to hear the result.",
+  "Fumie Kitagawa claimed a nurse told her Jinguji was a detective; Nanami Sugihara denies telling her; the only others who know are Ninomiya and Hazuki, so neither fits 'nurse' (0096-0101): the leak is unexplained.",
+  "The only reason he can think of why Fumie knew his name is a leak (0086: a single possible reason).",
+  "Ninomiya Hospital director is second generation (0173).",
+  "He feels a gaze on him and has been in this spot before (0015-0022, 0151-0152); the 'woman' (0178-0183) is someone he saw the other day: do not name or identify her.",
+  "The materials requested from Ninomiya may not be ready yet (0025)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "私は一足先に = I will go ahead; they part at the hospital gate."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この前の調査 = the earlier investigation (before this case)."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence box; then he senses being watched."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'one person' he can think of is Nanami (named in 0047)."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tonight's plan needs Ninomiya's approval; one misstep could become a major scandal."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Ninomiya",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hopes Ninomiya is in his office; 部屋 = the Director's Office."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新たな依頼 = Fumie Kitagawa's job, taken mid-investigation."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Fumie Kitagawa",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject of 'knew who I was' is Fumie."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Nanami (彼女)",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Nanami Sugihara, the likeliest source of the leak."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "the Ninomiyas, father and daughter",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『看護婦』 in quotes = the word Fumie used",
+   "subtext": "Neither of the two is a nurse."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "教えたという看護婦 = the nurse who supposedly told her",
+   "subtext": "Doubts the story slightly."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あの人物 = that person, Fumie Kitagawa",
+   "subtext": "He will phone her before moving on."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Heads for Ninomiya's home though he has no particular business there."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "the woman",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She leaves before he can speak; identity left open."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

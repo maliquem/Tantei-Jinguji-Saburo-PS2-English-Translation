@@ -1,0 +1,62 @@
+{
+ "summary": "In front of Takehiko's room at Shimizusou (room 101): cannot smoke here; items, move menu (Go Out / Cancel), save prompt; remarks on the newspaper slot, packing tape, door; knocking gets no answer.",
+ "tone_profile": "Dry first-person noir: short sentences, tired, self-mocking about smoking. Menu and item texts neutral and plain; target remarks quiet and observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "wry, restless",
+   "pacing_hint": "one thought per box, very short; smoking asides vary with story state"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0042",
+   "mood": "observational, idle",
+   "pacing_hint": "menu text one line each; target remarks two short boxes"
+  }
+ ],
+ "invariants": [
+  "Takehiko's room is empty because he died: the last tenant is gone (0041).",
+  "Stock phrases stay identical wherever they recur (empty pack, I lit a cigarette, Not right now, Save your investigation up to here?).",
+  "Button words (Look / Don't Look, Yes / No, Cancel, Go Out, Go In, Go Elsewhere) are locked glossary terms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he steps out in front of the building"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "nobody is left behind this door"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "不在になってから = since he stopped being there",
+   "subtext": "the previous tenant is Takehiko, who is dead, not 'missing'; the ready English 'went missing' is misleading"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no point in knocking"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,56 @@
+{
+ "summary": "Free-roam: in front of Koma Theatre (the plaza among cinemas). Cigarette variants (same as S03_022), map choices (King, Toutensou, Pink Angels, Kabukicho), targets: surroundings (lively even by day), buildings (cinema district, many cinema-goers), signboards (huge movie billboards; one looks interesting), passersby (fans at stage greetings, theater crowds).",
+ "tone_profile": "Light, observational, wry; a touch of wishful movie-lover.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "imposing",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0071",
+   "mood": "idle",
+   "pacing_hint": "variants"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0128",
+   "mood": "neutral",
+   "pacing_hint": "menu and choices"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0151",
+   "mood": "light, curious",
+   "pacing_hint": "target descriptions"
+  }
+ ],
+ "invariants": [
+  "Koma Theatre is the large theater and its plaza among the cinemas; the plaza is the only free place to rest (0133).",
+  "0147: 'I shouldn't watch a movie now' is a self-correction; keep it light.",
+  "The player's choices use the map labels: King, Toutensou, Pink Angels, Kabukicho."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0138",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ハシゴ = hopping from one to another",
+   "subtext": "Cinema-hopping."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "舞台挨拶 = stage greetings (cast greeting the audience)",
+   "subtext": "Fans create intense heat on release days."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

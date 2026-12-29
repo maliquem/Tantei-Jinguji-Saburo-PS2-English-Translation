@@ -1,0 +1,59 @@
+{
+ "summary": "The passage under the footbridge where Jinguji first met Ren while fleeing the police, about two weeks ago. Ren is not there now. Look-around boxes: gloomy walkway, unlit streetlights, a cloudy sky; Jinguji wonders how much Ren knows about Eddie and then decides to head for Aoyama's.",
+ "tone_profile": "Quiet, melancholy, introspective; bad memories as stains on a wall.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0115",
+   "mood": "idle",
+   "pacing_hint": "arrival, smoking and shared reflections; independent branches"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0123",
+   "mood": "wistful",
+   "pacing_hint": "memory of the chase and the sax; Ren's absence"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0141",
+   "mood": "gloomy",
+   "pacing_hint": "walkway, streetlight and sky boxes, independent"
+  }
+ ],
+ "invariants": [
+  "Ren (漣) is the sax player Jinguji met under this footbridge; Jinguji calls him 'Ren'.",
+  "He was on the run from the police then and followed the sound of a saxophone here.",
+  "Only about two weeks have passed since."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The day the police were after me': the day after Gamou's death. Keep implicit."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "彼 = Ren",
+   "subtext": "He suspects Ren knows something about Eddie."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "心の壁に跡を残している = leaves marks on the wall of my heart",
+   "subtext": "Bad memories compared to stains on the wall."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,253 @@
+{
+ "summary": "Phone menu, part 2 (after the Lifeboat case is open). Same call tree as S31_007 with new branches: Yodobashi (Kumano is away from his desk and Kuki seems to block him; Miyoshi's comic scolding; Kuki barks), Meiji-gumi (a rude low-ranking member who objects to Jinguji saying 'Imaizumi' with no title), Bar Kasumi (same), Django, Office SO-WHAT, hospital (ask for Shimizu: a new branch where Jinguji learns from the visitors' register that Aiko Hibino visited Eddie and gets her address through directory assistance; Ishigami; nothing), Lifeboat (Sai teases Jinguji about Aiko).",
+ "tone_profile": "Dry, lonely noir narration with comic phone gags (Miyoshi's mock anger levels, the yakuza goon, Sai's jokes). Straight and urgent when Aiko's trail appears.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "empty, wry",
+   "pacing_hint": "same opening as S31_007"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0077",
+   "mood": "wry, comic",
+   "pacing_hint": "Yodobashi: Kumano unreachable; Miyoshi's mock-scolding runs several beats and ends with Jinguji puzzled; Kuki barks, Jinguji silent"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0094",
+   "mood": "comic, hostile",
+   "pacing_hint": "Meiji-gumi goon escalates over Jinguji's bare 'Imaizumi'; Jinguji turns tired and leaves"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0203",
+   "mood": "warm, idle",
+   "pacing_hint": "Bar Kasumi, same as S31_007 with small variants"
+  },
+  {
+   "start_line_id": "0204",
+   "end_line_id": "0248",
+   "mood": "flat, brisk",
+   "pacing_hint": "Django, then Office SO-WHAT (they are at White Road)"
+  },
+  {
+   "start_line_id": "0249",
+   "end_line_id": "0301",
+   "mood": "tense, hopeful",
+   "pacing_hint": "Hospital, Shimizu branch with news: Jinguji asks about other visitors, learns Aiko's name and phone number, gets her address from 104"
+  },
+  {
+   "start_line_id": "0302",
+   "end_line_id": "0369",
+   "mood": "worried, restrained",
+   "pacing_hint": "Hospital repeat-call branches: Shimizu (unchanged), Ishigami (critical), nothing, or no need"
+  },
+  {
+   "start_line_id": "0370",
+   "end_line_id": "0400",
+   "mood": "comic, tired",
+   "pacing_hint": "Lifeboat: Sai's booming jokes twice trip Jinguji into agreeing by reflex, then he protests"
+  },
+  {
+   "start_line_id": "0401",
+   "end_line_id": "0403",
+   "mood": "neutral",
+   "pacing_hint": "bare phone-book labels"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are non-sequential; most boxes repeat S31_007 (marked =).",
+  "Kumano is 'away from his desk' (a receptionist answers); Jinguji half-says 'Kuma' then corrects to 'Inspector Kumano'. Jinguji suspects Kuki ordered his calls blocked, and Kumano owns no cell phone, so he turns to another contact instead.",
+  "Miyoshi answers in one Yodobashi branch. She is a woman (女性の声). She playfully scolds Jinguji for calling a police station with nothing to say; she mimics his words; 'anger level 3'. Jinguji ends confused about why she was angry.",
+  "Meiji-gumi: the man who answers is NOT Mizuno. He is a young, aggressive member, angry that Jinguji said 'Imaizumi' without any title. He threatens him (take you outside; sink you). Jinguji hangs up.",
+  "Hospital Shimizu branch (0249-0288): Jinguji asks if there were visitors other than himself; Shimizu checks the visitors' register; the name is Aiko Hibino (Jinguji supplies the name himself and she confirms); only a phone number is written; she normally refuses but gives it for Eddie's sake; Jinguji gets the address from directory assistance (104): the Shinjuku Lifeboat, behind Hanazono Shrine at the edge of Kabukicho. He decides to go there.",
+  "Shimizu asks Jinguji to find Eddie's song; Jinguji says leave it to him. Ishigami still says the condition is dangerous.",
+  "Lifeboat call: Sai answers. Jinguji says he visited earlier ('the detective from a while ago'). Aiko is not there. Sai jokes that there are plenty of women in the world and that he should bring flowers or Aiko will run away; Jinguji answers by reflex then clarifies he does not mean it that way; Sai says it was a joke.",
+  "Phone-book labels (0401-0403): Daijirou Hasegawa, Naoki Aoyama, Kazuo Sai."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "station receptionist",
+   "register_level": "polite",
+   "register_shift": "starts with the nickname 熊さ and breaks off",
+   "idiom_or_pun": null,
+   "subtext": "Keep the self-correction: 'Kuma… I mean Inspector Kumano'."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "厳命 = strict order",
+   "subtext": "He suspects Kuki ordered that his calls not be put through."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あの男 = that man",
+   "subtext": "Written as 'man' but the next branch is Miyoshi (a woman). Keep it vague ('that one' / 'someone else')."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "困ったちゃん = a little troublemaker (cutesy slang)",
+   "subtext": "She quotes his earlier line back in a silly voice ('…heh heh'). It is playful scolding, not real anger."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "怒りレベル３ = anger level 3 (as if on a scale)",
+   "subtext": "A deadpan non-answer; Jinguji says it makes no sense."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch with Kuki: the first box 0066 differs from S31_007 ('What do you want? Spit it out!')."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "unnamed Meiji-gumi member",
+   "addressee": "Jinguji",
+   "register_level": "thuggish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not Mizuno. Rude yakuza speech: 'Who is this?!'"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "unnamed member",
+   "addressee": "Jinguji",
+   "register_level": "thuggish",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴を呼び捨て = calling the boss by his bare name; 表に出る = take it outside",
+   "subtext": "The joke: Jinguji only said 'Imaizumi'. The English must show that he used the name with no title."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "unnamed member",
+   "addressee": "Jinguji",
+   "register_level": "thuggish",
+   "register_shift": null,
+   "idiom_or_pun": "沈めるぞ = I'll sink you (dump you in the bay)",
+   "subtext": "A threat to kill him, said over the phone."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "unnamed member",
+   "addressee": "Jinguji",
+   "register_level": "thuggish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off mid-word (このや・・・ = you jerk…): Jinguji hangs up."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Did you find something out?' She hopes for news about the song."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Other visitors besides me' recently: he is checking who has seen Eddie."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses the name and gets it right ('Aiko Hibino, isn't it?'). Not a question he learned from Shimizu."
+  },
+  {
+   "line_id": "0276",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "念のためって事 = just in case",
+   "subtext": "Only a phone number is written at the hospital, as a precaution."
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "差し出がましい = presumptuous",
+   "subtext": "He asks for the phone number even though it is a privacy matter."
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "１０４ = directory assistance",
+   "subtext": "He gives the name and number to directory assistance and gets the address."
+  },
+  {
+   "line_id": "0373",
+   "resolved_subject": "Sai",
+   "addressee": "caller",
+   "register_level": "booming, joking",
+   "register_shift": null,
+   "idiom_or_pun": "ライフボートどぇす = 'Lifeboat desu' said with a silly drawl",
+   "subtext": "Jinguji guesses it is Sai just from the voice."
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "俺の見渡す限りでは = as far as my eye can see",
+   "subtext": "A joke answer: Aiko is not there."
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai assumes Jinguji is sad about a love interest; Jinguji's 0382 'That's right' is an automatic agreement, then 0383 he notices and 0384 corrects himself. Keep that beat."
+  },
+  {
+   "line_id": "0389",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "藍子君 (Sai calls Aiko by name with 君)",
+   "subtext": "'Or Aiko will run away again': Sai knows she keeps her distance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

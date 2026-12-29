@@ -1,0 +1,30 @@
+{
+ "summary": "In front of Alta, a day of the search. Opening lines on the crowd, continuing the search; remarks on the Alta building and the Alta screen.",
+ "tone_profile": "Dry, reflective.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, determined",
+   "pacing_hint": "smoking asides"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0056",
+   "mood": "neutral",
+   "pacing_hint": "menus and short remarks"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0059",
+   "mood": "observant",
+   "pacing_hint": "the screen"
+  }
+ ],
+ "invariants": [
+  "He continues searching for Hazuki (0004-0010).",
+  "The Alta screen shows the news and weather (0059)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

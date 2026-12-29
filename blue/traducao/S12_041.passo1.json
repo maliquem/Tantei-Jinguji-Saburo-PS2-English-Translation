@@ -1,0 +1,90 @@
+{
+ "summary": "Yodobashi Police Station reception area at dusk. Jinguji returns for more information, mixed feelings, cannot smoke in peace in front of police, usual recap and plan boxes, a phone refusal, and the choice to go to Forensics or leave. Descriptions: the station is tense and worn out by the press because a Superintendent has been arrested for murder; counter staff are busy; notices and mascot posters.",
+ "tone_profile": "Dry, observant, slightly sorry for the staff. Wry humor about mascots and about crime never going away.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "uneasy",
+   "pacing_hint": "arrival at reception, mixed feelings"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0012",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes and no peace to smoke"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0101",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0157",
+   "mood": "neutral",
+   "pacing_hint": "smoking variants, items, phone refusal, move menu (Forensics, Go Out), save prompt"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0183",
+   "mood": "weary, observant",
+   "pacing_hint": "descriptions: press siege, tension, counter staff, notices, mascot posters"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "The arrested officer is a Superintendent (警視), Kuki; arrest happened while Gamou's killer is still free (0163).",
+  "Kuma is one of the people whose efforts Jinguji respects (0175).",
+  "Mascot posters are police posters; the humor is deadpan."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "複雑な思い = mixed feelings",
+   "subtext": null
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "警視 = Superintendent",
+   "subtext": "an officer of this very station is under arrest for murder (Genda), which is why the press is here"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "the arrest of Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "現役キャリア = a serving career-track officer",
+   "subtext": "Gamou's killer is still at large, so tension is doubled"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "the station's staff",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "よりによって九鬼のために = of all people, because of Kuki",
+   "subtext": "pity for the staff, scorn for Kuki"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "the station",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "notices appealing for information about the Kuki case may appear"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,54 @@
+{
+ "summary": "Night in front of Saiga's apartment building; Jinguji reminds himself he has an appointment with Takashina tonight, and the player may go inside or move on. Observations: no streetlights, silence, water tank.",
+ "tone_profile": "Quiet, lonely, slightly eerie; narration dry with a recurring nudge that he should leave for Takashina.",
+ "beats": [
+  {
+   "start_line_id": "S13_069_0000",
+   "end_line_id": "S13_069_0121",
+   "mood": "arrival, reminder of the date, smoking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_069_0122",
+   "end_line_id": "S13_069_0140",
+   "mood": "dark silent street, impatience",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Jinguji has a date with Takashina tonight; boxes repeatedly nudge him to go there.",
+  "Saiga's room is 201; the light is off, so he may be out.",
+  "The street has no lamps, only window light.",
+  "Choices: Somewhere Else, Go Inside, In Front of Alta, Yasukuni Street, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_069_0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, self-prodding",
+   "register_shift": null,
+   "idiom_or_pun": "「あったはずだが？」",
+   "subtext": "He should be somewhere else tonight (Takashina's place); the question is a nudge to himself."
+  },
+  {
+   "line_id": "S13_069_0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「マンション前」",
+   "subtext": "Same building as Saiga's apartment; wording varies (apartment building)."
+  },
+  {
+   "line_id": "S13_069_0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「浄水タンク」",
+   "subtext": "Water purification tank at the building front; he muses nobody would notice tampering at night."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

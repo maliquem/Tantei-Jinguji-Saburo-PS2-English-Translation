@@ -1,0 +1,73 @@
+{
+ "summary": "Seihokudai General Hospital, in the rain. Opening variants: he parks and runs in; or arrives again for no good reason; or leaves with heavy thoughts about how to make Aiko Hibino open up and decides to go tell Aiko. Cigarette variants, menus; targets: surroundings, hospital, entrance, blood-donation bus. He finds a keychain near the bus.",
+ "tone_profile": "Subdued, reflective, a little guilty about smoking; hospital melancholy.",
+ "beats": [
+  {
+   "start_line_id": "S11_044_0000",
+   "end_line_id": "S11_044_0010",
+   "mood": "wet, weary, uncertain",
+   "pacing_hint": "four short arrival/departure variants"
+  },
+  {
+   "start_line_id": "S11_044_0164",
+   "end_line_id": "S11_044_0204",
+   "mood": "thoughtful, health-conscious",
+   "pacing_hint": "short descriptive boxes; keychain pickup is a ready line"
+  }
+ ],
+ "invariants": [
+  "The hospital is Seihokudai General Hospital; Eddie is hospitalized here.",
+  "Jinguji parked the car nearby and ran in the rain; his suit got wet.",
+  "He wonders how to make Aiko Hibino speak or open her heart, and plans to go tell her (0007-0009); do not state what he will tell her.",
+  "The keychain found near the blood bus becomes an item (ready lines).",
+  "Blood donations stop on rainy days; banners are down."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_044_0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "なぜ、またここに来てしまったのか = he returns without a reason; no job here now"
+  },
+  {
+   "line_id": "S11_044_0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "口を開かせる / 心を開かせたら = make her open her heart",
+   "subtext": "日比野藍子 is full name; she has been secretive; he can't tell which approach will work"
+  },
+  {
+   "line_id": "S11_044_0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "病気は人の心を驚くほど触む = illness eats at a person's mind",
+   "subtext": "the kanji is a variant spelling; 'those who come here look gloomy'"
+  },
+  {
+   "line_id": "S11_044_0192",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "タバコ = cigarettes",
+   "subtext": "he wonders if he should cut down; mood only"
+  },
+  {
+   "line_id": "S11_044_0197",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "動物 = living creature",
+   "subtext": "it says 'animals' for humans in the philosophical sense: living beings are mysterious"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

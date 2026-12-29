@@ -1,0 +1,138 @@
+{
+ "summary": "Jinguji outside on Yasukuni Street (day), buying or lighting cigarettes, mulling the plan, then choosing where to go (Alta-mae or other). Targets: surroundings, Yasukuni Street, buildings, movie theater.",
+ "tone_profile": "Dry noir city narration, short sentences, mild loneliness; self-mocking about money and habits.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "quiet, urban",
+   "pacing_hint": "two sentences on traffic like a river around an island"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0092",
+   "mood": "wry, restrained",
+   "pacing_hint": "cigarette vending or smoking branches; reused thoughts from S06_043"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0144",
+   "mood": "neutral menus and item descriptions",
+   "pacing_hint": "fixed phrases"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0166",
+   "mood": "observational, nostalgic",
+   "pacing_hint": "city details and small reflections"
+  }
+ ],
+ "invariants": [
+  "Jinguji has no money for cigarettes in the 'se' branch (0002-0004); otherwise he buys Marlboros (red pack) from a vending machine.",
+  "The nearby hospital to visit is Seihoku University General Hospital in Ichigaya; White Road is at Shinjuku South Exit.",
+  "Smoking-line thoughts reuse S06_043 text exactly (marked =).",
+  "Gamou is dead; the memo is meaningless (0125)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "車の川 / 小島 = river of cars / small island",
+   "subtext": "Shinjuku as an island surrounded by a river of cars"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is broke; not even enough for a pack"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ジッポを弾く = flick open a Zippo",
+   "subtext": "the lighter sound is lost in the traffic"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カタギ = civilians (law-abiding people)",
+   "subtext": "contrast between busy salarymen and himself"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "mutual indifference is the unspoken rule of the city; stepping out of it looks like meddling or a sales pitch"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アルタ前 = in front of Alta",
+   "subtext": "place name"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "original typo 喧躁 = 喧騒 (hubbub)",
+   "subtext": "crowds replace car noise once you step into Kabukicho"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "軽油燃料のトラック = diesel trucks",
+   "subtext": "early-2000s regulation of diesel vehicle emissions"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "original typo ハイブリット = ハイブリッド",
+   "subtext": "companies swapping to hybrid cars, for tax or environmental reasons"
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "栄枯盛衰 = rise and fall",
+   "subtext": "the buildings embody it"
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "new releases quickly become video or DVD; he still prefers the big screen"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

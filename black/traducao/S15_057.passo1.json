@@ -1,0 +1,36 @@
+{
+ "summary": "Inside Nitta Auto Repair. Smoking refused because of oil/gasoline; target lines for a red car, tool shelf, and Nitta.",
+ "tone_profile": "Plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "routine",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The black leather notebook is Jinguji's."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "遠慮した方が身のため",
+   "subtext": "'Safer not to.'"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Look/Talk command texts: 'I'll look at Nitta'; 'I'll talk to Nitta.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

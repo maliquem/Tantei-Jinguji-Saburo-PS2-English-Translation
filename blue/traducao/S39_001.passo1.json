@@ -1,0 +1,60 @@
+{
+ "summary": "File of Youko Misono: 26, born Aug 1, blood type A; studied foreign languages at an American university; speaks several languages; met Jinguji in America and reunited in Shinjuku; fired after the stabbing case; went to New York to visit a friend, met Aiko Hibino there and returned to Japan with her.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "header",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0007",
+   "mood": "praise, wry",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0012",
+   "mood": "sad, brief",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Name: Youko Misono. Occupation: Jinguji Detective Agency, 'former assistant' (quotes kept).",
+  "Age 26; Aug 1; type A. Yokohama high school, American university, foreign languages: English, French, German, Chinese and more.",
+  "0005: sad joke: these days she only uses her languages to watch foreign films without subtitles.",
+  "Met Jinguji over an incident in America; reunited in Shinjuku; became his assistant (0006). Fired after the stabbing case (0008). Went to New York to see a friend, met Aiko Hibino there and returned to Japan with her (0009). Add nothing about why or about the wedding."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋画を字幕なしで見る = watching foreign films without subtitles",
+   "subtext": "悲しいところ = a rueful, ironic lament"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'a woman who could be called Jinguji's assistant in every sense'",
+   "subtext": "ironic given the firing"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女の帰国 = Aiko's return to Japan"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

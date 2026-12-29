@@ -1,0 +1,84 @@
+{
+ "summary": "Entrance of Shinjuku Central Park while Jinguji hunts for Chou. Mostly shared boxes (empty pack, smoking, recaps, map choices to Yodobashi Police Station or Shinjuku Station West Exit) and descriptions of the park on the first dry day after the rain: surroundings, plaza, sky.",
+ "tone_profile": "Quiet, damp, weary narration with small wry touches; weather and the homeless returning to the park carry the mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "weary",
+   "pacing_hint": "arrival or return, no sign of Chou"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0149",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps, map choices"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0152",
+   "mood": "neutral",
+   "pacing_hint": "save prompt"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0169",
+   "mood": "gloomy, gently hopeful",
+   "pacing_hint": "two-box observations about people, plaza, sky"
+  }
+ ],
+ "invariants": [
+  "Chou is not found here in any branch; he can be met on the north side of the park or in Kabukicho (Maeda said so).",
+  "The rain has stopped for the first time in a while (rainy season); the sky still threatens more.",
+  "The park has no cigarette vending machine, only ashtrays; the pack is empty in some branches.",
+  "Map choices: Yodobashi (police station) and Shinjuku Station West Exit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had already walked the whole park; Chou was not anywhere."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People's faces look gloomy, like the weather."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After two overcast days without rain, more people are in the park than usual."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "the park crowd",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "天の気まぐれ = the whim of heaven",
+   "subtext": "People enjoy the break in the weather; the same 'whim of the sky' recurs in the ready box 0168, keep the wording consistent."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dark clouds look about to rain; leads into the ready 'how long would the sky's whim last?'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

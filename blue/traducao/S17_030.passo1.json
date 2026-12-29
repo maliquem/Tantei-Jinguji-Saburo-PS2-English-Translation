@@ -1,0 +1,108 @@
+{
+ "summary": "Lifeboat office with Director Sai. Jinguji asks after Aiko: she is off today, left in the morning, said to be feeling unwell, probably still shaken by old Genda's death. Sai refuses to give out her number, fearing Aiko and Mika, and jokes that Jinguji has fallen for her. In another branch Sai starts a long tale (age 22) and Jinguji slips away.",
+ "tone_profile": "Warm, loud, comic with Sai (booming laughter, bluff teasing); Jinguji is polite and wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "light",
+   "pacing_hint": "Sai present or the office empty; separate branches"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0203",
+   "mood": "dry, idle",
+   "pacing_hint": "smoking ban, items, menus; branches separate"
+  },
+  {
+   "start_line_id": "0204",
+   "end_line_id": "0228",
+   "mood": "quiet, observing",
+   "pacing_hint": "window, desk, bookshelf and Sai targets"
+  },
+  {
+   "start_line_id": "0229",
+   "end_line_id": "0242",
+   "mood": "comic, trapped",
+   "pacing_hint": "Sai's story variant and Jinguji escaping"
+  },
+  {
+   "start_line_id": "0243",
+   "end_line_id": "0258",
+   "mood": "teasing, a little worried",
+   "pacing_hint": "Aiko inquiry; Sai refuses contact details; 0257 the joke"
+  }
+ ],
+ "invariants": [
+  "Aiko is off today; she went out in the morning, saying she did not feel well.",
+  "Sai thinks she is still affected by the old man Genda's affair.",
+  "Sai refuses to give her contact details because Aiko and Mika would give him an earful.",
+  "Sai says Aiko with 君 (Aiko); Mika with ちゃん (Mika)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どうもお邪魔してます: polite greeting to an older man"
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "話が長くなりそうだな: Sai's tales run long"
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "boisterous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "俺が２２歳の時だったかな: opener of an old story, age 22, left unfinished"
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今朝、どこかに出かけちまったよ: Aiko went out this morning, destination unknown"
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "源田のじいさんの件がまだ堪えてるんじゃないかねぇ: Sai guesses Genda's death still weighs on her; じいさん = 'old man', affectionate"
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どやされちまう: he would get chewed out"
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さては、藍子君にホレたな: he jokes that Jinguji has fallen for Aiko"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

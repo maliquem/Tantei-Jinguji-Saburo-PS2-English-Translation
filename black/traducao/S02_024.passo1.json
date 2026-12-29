@@ -1,0 +1,24 @@
+{
+ "summary": "Inside the Manga Castle manga cafe. Stock smoking, item and menu text, then short remarks on the counter, register and clerk.",
+ "tone_profile": "Dry, plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "neutral, wry",
+   "pacing_hint": "stock smoking and menu lines"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0035",
+   "mood": "observant",
+   "pacing_hint": "one or two lines per target"
+  }
+ ],
+ "invariants": [
+  "He will not smoke inside the shop (0000).",
+  "Ordinary check-in counter system for reading manga (0030)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,92 @@
+{
+ "summary": "Entrance to the White Road studio (SO-WHAT's rehearsal studio, 2nd floor of a new building near the south exit). Opening thoughts: he drifts here out of habit, then decides the next lead is Toyama, or that he should lean on the old men's experience after Toyama's behavior baffled him; after seeing them he heads back into town with a bit of strength. Cigarette variants and the story-state thoughts. Menu: go inside, Shinjuku Station South Exit, South Exit Vision, cancel. Targets: surroundings (quiet, calm), the building (1F parking), sign (yellow, guitar logo), car (kei one-box).",
+ "tone_profile": "Calm, mellow, slightly nostalgic; dry self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "drifting, tired",
+   "pacing_hint": "arrival variants"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0109",
+   "mood": "waiting",
+   "pacing_hint": "cigarettes, story-state thoughts, studio description"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0120",
+   "mood": "neutral",
+   "pacing_hint": "menu, save"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0142",
+   "mood": "calm",
+   "pacing_hint": "targets: surroundings, building, sign, car"
+  }
+ ],
+ "invariants": [
+  "The studio is White Road; the old jazzmen of SO-WHAT use it (0123).",
+  "After Toyama puzzled him, he next wants to look into Toyama (0002, 0004); the old men give him a little strength (0005).",
+  "Choices 'Shinjuku Station South Exit' and 'South Exit Vision' show the same destination line (0114, 0116): keep the same English."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『クセになってしまった』 = it's become a habit",
+   "subtext": "Self-mocking: he keeps ending up here."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『年の功』 = the wisdom of age",
+   "subtext": "He is considering relying on the old men's experience."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『戸山の行動に困惑している』 = baffled by Toyama's behavior."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『オールドジャズマン』 = old jazzmen",
+   "subtext": "SO-WHAT's members; fond."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『ミニ』 = Mini",
+   "subtext": "A kei one-box about the size of an old (classic) Mini; his own car is a Mini."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『車上荒らし』 = car break-in",
+   "subtext": "If he stares too long, someone may think he is a thief."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,77 @@
+{
+ "summary": "Shinjuku, in front of Alta (Scramble Crossing, giant Alta screen, Alto Music building, Yasukuni exit). A free-roam hub: arrival lines (before and after Jinguji smokes), cigarette-buying lines at a vending machine (or no money), repeated self-talk copied from S10_029, look-around descriptions (Surroundings, Intersection, Monitor, Building), movement choices (Somewhere Else, Yasukuni Street, Cancel) and the save prompt. Most smoking and travel boxes are ready.",
+ "tone_profile": "Jinguji's dry, observational narration, a little fond of Shinjuku's crowd; short sentences, no dialogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0053",
+   "mood": "neutral, wry",
+   "pacing_hint": "arrival lines and shared self-talk about Toyama, Kuma and the case"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0111",
+   "mood": "neutral",
+   "pacing_hint": "smoking and menu lines, mostly ready"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0137",
+   "mood": "contemplative, light",
+   "pacing_hint": "three-box descriptions of crowds, crossing, screen, building"
+  }
+ ],
+ "invariants": [
+  "Place names must match the map labels in other blocks: In Front of Alta, Yasukuni Street, Central Park etc.; the screen is 'the Alta screen'; the building holds 'Alto Music' (『楽器のアルト』).",
+  "Cigarette lines: either he has money for a pack or he is broke (0003-0005); the ready English for these must not be changed.",
+  "Self-talk lines (0015-0053) are the same as S10_029/0044-0082 and fall by what Jinguji did before; they mean the same: Karasuhama message to Kuma, Toyama, Aiko, the attack, the advantage."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The Scramble Crossing is as crowded as ever'; 0002 'Now, what to do'."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Walking straight to Yasukuni Street from the crossing; movement line after the choice."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「アルタビジョン」 (Alta Vision, the big screen)",
+   "subtext": "'Shinjuku's signature screen, probably the most famous monitor in Japan.' Keep 'Alta' the same as in the other Alta lines."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「有志」",
+   "subtext": "Volunteers pool money to screen their hobby videos on the big screen; reported as hearsay (らしい)."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "『楽器のアルト』",
+   "subtext": "The Alto Music shop sign (Alta/Alto gag from S06): a large sign among many; a store sign should stand out."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

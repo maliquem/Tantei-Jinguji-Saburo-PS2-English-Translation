@@ -1,0 +1,204 @@
+{
+ "summary": "Visiting room of the Detention House, where Kuki, furious, greets Jinguji with 'Found proof I'm innocent?'. Jinguji tries a card, a brochure and an item; Kuki insults him; he stays curt. Smoking refusals, reflections, map menu, target descriptions (surroundings, glass, guard, door, Kuki) and a short talk.",
+ "tone_profile": "Bitter, tense, shut-in; Kuki barks and insults ('Hmph', parasite, two-bit detective); Jinguji answers short and cold.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "hostile",
+   "pacing_hint": "Kuki opens with a snarl"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0073",
+   "mood": "restrained, wry",
+   "pacing_hint": "no-smoking variants and shared reflections"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0107",
+   "mood": "explosive, petty",
+   "pacing_hint": "Kuki rejects the card, then the item; loops of the same insult"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0114",
+   "mood": "neutral",
+   "pacing_hint": "map and save menus"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0145",
+   "mood": "claustrophobic observation",
+   "pacing_hint": "three short looks per target"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0151",
+   "mood": "combative",
+   "pacing_hint": "short shouted exchange"
+  }
+ ],
+ "invariants": [
+  "Kuki (Superintendent, in custody) insults Jinguji: ダニ = parasite, ヘボ探偵 = two-bit detective, 貴様 = you. He says Jinguji works for him.",
+  "The item in 0083-0086 makes Kuki react ('Why do you have that?!'). It is not named in the boxes; per the glossary it is the blue Pegasus origami. Do not explain; he cannot take items in here.",
+  "Visits last 30 minutes; a guard records the talk.",
+  "Jinguji will think about Kuki's demands only if he tells what he is hiding."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "探偵 = 'Detective' (contemptuous)",
+   "subtext": "'俺が無罪だという証拠を見つけたのか！？': he demands proof of his innocence."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "ダニ = parasite (tick)",
+   "subtext": "'ダニの名刺なんぞ': \"a parasite's business card\"."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "vulgar",
+   "register_shift": null,
+   "idiom_or_pun": "尻を拭く紙にもなりゃしない = not even good as toilet paper",
+   "subtext": null
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'こんな所にいたんじゃ貴様の名刺すら貰えねえんだよ': stuck in here he cannot even accept a card."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'何度、名刺を渡せば気が済むんだ？': the same card again."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive, rattled",
+   "register_shift": "snarl to alarm",
+   "idiom_or_pun": null,
+   "subtext": "'なぜ貴様がそんなものを持っている！！': he recognizes the item and is shaken; keep the reaction, do not explain what it means."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "ヘボ探偵 = two-bit detective",
+   "subtext": null
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'部屋の広さは部屋の中央には… しきりがしてあり、': the sentence is garbled; the sense is that a glass-and-armrest partition runs through the middle of the room, so two grown men have little room."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "間違っても向こう側には行かないように",
+   "subtext": "A dark joke: he will never end up on the other side of the glass."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'まるで動物園のようだ': a zoo; glass partition."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ろくな記録にならないだろう': the guard's transcript will be useless."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "自業自得 = you reap what you sowed",
+   "subtext": "A hard line about Kuki's repeated stay; keep it short."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A police officer sitting here must feel humiliated; that fuels Kuki's irritation."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'俺の所に来る時は証拠が見つかった時だけだと言ったはずだぞ': he told him to come only with proof."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "casual, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'俺に隠している事を言ったら考えてやるさ': Jinguji answers his demand: tell me what you're hiding and I'll consider it."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'お前は俺に雇われているんだぞ': you are employed by me."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "真犯人 = the real culprit",
+   "subtext": "He wants out and the real killer caught."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

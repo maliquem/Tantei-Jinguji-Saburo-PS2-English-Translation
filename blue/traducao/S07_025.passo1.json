@@ -1,0 +1,137 @@
+{
+ "summary": "Standing among the skyscrapers of Nishi-Shinjuku looking for the building with TOKYO JAZZ FM, whose address he took from a phone book. Cigarette and planning variants, menus, and targets: the walkway (Gijido Avenue), hotel, sky, and the far building.",
+ "tone_profile": "Anticipation under a cold, rainy cityscape; the skyscrapers look like tombstones.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "ominous, anticipatory",
+   "pacing_hint": "four-box opening and fallback"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0082",
+   "mood": "routine",
+   "pacing_hint": "copied lines"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0151",
+   "mood": "neutral",
+   "pacing_hint": "smoking musings, items, moves"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0171",
+   "mood": "cold",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "He found the radio station's building address in a phone book; it is the far building.",
+  "The hotel (nearby building) is run by the railway group linking Shinjuku and Tama; do not name it.",
+  "Move choices: Central Park, Yodobashi Police Station, Shinjuku Station West Exit, FM Station Building."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「電話帳に書かれていたビルの住所」: the address in the phone book; he is looking for the building."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "ominous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「雨に煙るビルが、墓石に見えた」: past tense; 「誰の墓かは知らないが」 = whose grave, he does not know."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "poetic",
+   "register_shift": null,
+   "idiom_or_pun": "「虚像の世界」 = a world of reflected images",
+   "subtext": "The wet road (0083) mirrors the buildings."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「巨人が見下ろしている錯覚」: the illusion of giants looking down on passers-by."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「目指すＦＭ局の入ったビル」: the building that houses the FM station he is aiming for."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「議事堂通り」 = Gijido Avenue (fixed)",
+   "subtext": "Main street of the sub-center, north-south."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「都の議会場」: the Metropolitan Assembly hall on the left."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「新宿から多摩にかけてを結ぶ鉄道グループが経営しているホテル」: operated by the railway group connecting Shinjuku and Tama; no hotel name in the text."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「話題になっているらしい」: reputedly a talked-about luxury; hearsay."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "poetic",
+   "register_shift": null,
+   "idiom_or_pun": "「つきだした槍のごとく」 = like thrust-up spears",
+   "subtext": "Skyscrapers bristle under the rain clouds."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「おそらく、あのビルだろうな」: probably that building, going by the phone-book address."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

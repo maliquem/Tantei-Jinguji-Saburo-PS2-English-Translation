@@ -1,0 +1,66 @@
+{
+ "summary": "Jinguji outside Burger Burger (Shinjuku branch). Same night-scene and destination-menu structure as S01_013 with result lines for the Burger Shop and idle remarks on the shop and customers.",
+ "tone_profile": "Dry, short first-person narration; plain menu text.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "tired",
+   "pacing_hint": "scene-setting"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0028",
+   "mood": "wry, cautious",
+   "pacing_hint": "smoke lines then short thoughts"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0081",
+   "mood": "functional",
+   "pacing_hint": "menu text and prompts"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0096",
+   "mood": "observant, idle",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "0018-0020: the Burger Shop approach succeeded for now, but 'that girl' (the clerk) is not always there, so he will come back tomorrow.",
+  "Cooperation from Burger Burger is promised; no need to return that day (0063-0064).",
+  "0094: the shop also has seating in the basement.",
+  "Burger Burger is a nationwide franchise (0089)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ひとまず成功 = a partial success, for now."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "the clerk (Takanobu)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの子 = Takanobu, the part-time girl; she is not always there."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ellipsis is longer than usual; same as ・・・."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

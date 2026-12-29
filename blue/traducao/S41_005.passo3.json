@@ -1,0 +1,15 @@
+{
+ "approved": true,
+ "has_real_conflict": false,
+ "issues": [
+  {
+   "line_id": "0579",
+   "kind": "meaning",
+   "detail": "Original error: the 100,000-yen branch says 1万円札 (10,000-yen bill), copy of 0565. Left as in the original; her decision whether to change it.",
+   "fix": null,
+   "blocks_approval": false
+  }
+ ],
+ "summary": "All boxes compared with the Japanese. 'I'll come back later' appears only for 出直す (0039 and copies, 0623); 0024 and copies are Asahina asking Jinguji to come back, 0624 is 'stop by again later' for また後で来させてもらう. One blocking fix (0082); rest is clean.",
+ "model_used": "claude-sonnet"
+}

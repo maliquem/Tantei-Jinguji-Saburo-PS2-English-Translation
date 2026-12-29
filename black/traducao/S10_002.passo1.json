@@ -1,0 +1,97 @@
+{
+ "summary": "Jinguji's study: shared smoking and menu boxes, then idle checks of the radio or TV. The news reports Akira Kinoshita, a Kanto Meiji-gumi member, stabbed to death in Kabukicho on the early morning of the 9th, and the Tojima brothers' love-triangle story winding up.",
+ "tone_profile": "Wry, idle, a little weary. News lines in formal anchor style; Jinguji's reactions dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "wry, restless",
+   "pacing_hint": "shared smoking boxes"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0077",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text and descriptions"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0090",
+   "mood": "idle then grim, then bored",
+   "pacing_hint": "news in steady anchor boxes, short reaction"
+  }
+ ],
+ "invariants": [
+  "Day is February 10: Kinoshita was killed the night of the 8th (news says early morning of the 9th, Imaizumi says 'the night before last'). The Kishi meeting is at 6 p.m.",
+  "News: Kinoshita Akira, 31, Kanto Meiji-gumi member, found stabbed in a Kabukicho alley in the early hours of the 9th; Yodobashi Station of the Metropolitan Police sees it as similar to the Shinjuku serial stabbing case and increasingly treats him as a victim of it (0080-0082).",
+  "News: actor Keisuke Tojima, ex-husband of singer Mika Kunimura, spoke to the press; he had told his younger brother Shousuke and Kunimura to forget him; Shousuke tearfully gave up his feelings for Keisuke and vowed to look after Kunimura in his place (0085-0088).",
+  "Tojima = the actor's surname (Keisuke and Shousuke Tojima); Mika Kunimura (decisions already made).",
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0080",
+   "resolved_subject": "anchor",
+   "addressee": "viewers",
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": "未明 = the small hours before dawn",
+   "subtext": "'the 9th' is a day of the month; do not add a month"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "anchor",
+   "addressee": "viewers",
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cuts off mid-sentence with '…', continues in 0082"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "anchor",
+   "addressee": "viewers",
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": "元夫 = ex-husband",
+   "subtext": "tabloid tone"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "anchor",
+   "addressee": "viewers",
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": "諭した = counseled / urged",
+   "subtext": "he urged both to forget him"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "anchor",
+   "addressee": "viewers",
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": "断ち切り = gave up (his feelings for Keisuke)",
+   "subtext": "泣く泣く = tearfully"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "anchor",
+   "addressee": "viewers",
+   "register_level": "formal news",
+   "register_shift": null,
+   "idiom_or_pun": "泥沼 = a muddy mess",
+   "subtext": "a tabloid-style wrap-up"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = Good grief",
+   "subtext": "relief that it is over, mild boredom"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

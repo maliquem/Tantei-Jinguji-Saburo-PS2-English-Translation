@@ -1,0 +1,37 @@
+{
+ "summary": "Sushi case, photo 4: Sara left for the toilet at this moment; the manager had gone to the office (his testimony); 19:59:03/19:59:28; a 100-yen plate behind the part-timer; the victim's third plate is 100 yen.",
+ "tone_profile": "Dry descriptive observations; clipped, factual.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "Matter-of-fact",
+   "pacing_hint": "Evidence reports"
+  }
+ ],
+ "invariants": [
+  "Sara went to the toilet when this photo was taken; the manager went to the office around then (his testimony). Times 19:59:03 (prefilled) and 19:59:28.",
+  "A 150-yen plate shows behind the part-timer (prefilled), but a second view shows a 100-yen plate; victim's third plate is 100 yen."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably the moment' Sara left his seat: inference, not certainty."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The manager said in his testimony he went to the office; this must be then.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,93 @@
+{
+ "summary": "June 7. Jinguji's study at the agency: smoke smell, a desk drawer stuffed with Marlboros, files, newspapers. Cigarette and smoking lines are the same as in the workroom (shared lines), with study-specific comfort lines. Targets: room, desk, file shelf, newspapers. Also a menu to leave the room.",
+ "tone_profile": "Quiet, settled, self-mocking; the study is the one room where he feels at home. Dry about the mess, fond of the desk, honest about the habit.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "calm, familiar",
+   "pacing_hint": "entering the study; cigarette boxes by situation"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0093",
+   "mood": "routine, dry",
+   "pacing_hint": "shared smoking and Gamou-planning lines, then comfort lines about smoking at home"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0146",
+   "mood": "flat",
+   "pacing_hint": "menus: move around the office, leave, save"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0175",
+   "mood": "fond, rueful",
+   "pacing_hint": "describing the room, desk, files and newspapers"
+  }
+ ],
+ "invariants": [
+  "Spare Marlboros are kept in the study desk drawer.",
+  "The study is the room where Jinguji feels most at ease; it smells faintly of ink.",
+  "Kuma frowns whenever he sees the desk.",
+  "The file shelf holds records of past jobs, mostly handwritten by Jinguji."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening the study door; faint tobacco smell."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice prompt; shared 'Well… Now what…' is already done."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits he always makes excuses for himself."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma; he frowns at the clutter every time he sees it.",
+   "subtext": null
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Handwritten and sloppy: self-mocking, ‘analog and lazy’ beyond saving."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: the best use of a newspaper is shooing off newspaper salesmen."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

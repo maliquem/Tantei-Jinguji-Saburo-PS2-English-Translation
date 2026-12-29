@@ -1,0 +1,232 @@
+{
+ "summary": "Inside the antique/pawn shop Garandou. The old manager (Kankichi Hanada, folksy, uses じゃ/のう/お主) buys or refuses the inventory items Jinguji offers (business card, an unnamed machine item, records, flexi disc, wallet, bags, watches, netsukes, lighters, keychains, cord, 100-yen lighter, ring, whisky) with item-by-item replies; recognizes Jinguji from the old Eiji Hosokawa job; gives a password (MISY) if Jinguji owns many items. Plus smoking-in-the-shop refusals, menus, and examine boxes (the shop, antiques, record rack, display shelf, the manager). Narrator Jinguji.",
+ "tone_profile": "Lighter, almost comic: a cranky, eccentric old shopkeeper bargaining; Jinguji answers short and dry. Narration reflective and a little wry. Weaves in the fugitive/tailing echoes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0114",
+   "mood": "wry, restrained",
+   "pacing_hint": "entry, 'no smoking in here' refusals, shared echoes"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0318",
+   "mood": "brisk, comic bargaining",
+   "pacing_hint": "item-sale dialogue, same template many times; the manager's voice keeps old-man phrasing"
+  },
+  {
+   "start_line_id": "0319",
+   "end_line_id": "0335",
+   "mood": "neutral",
+   "pacing_hint": "menu, notebook/cell phone refusals, leaving the shop"
+  },
+  {
+   "start_line_id": "0336",
+   "end_line_id": "0377",
+   "mood": "amused, observant",
+   "pacing_hint": "examine targets and the password dialogue; one numeric gag (price tag)"
+  }
+ ],
+ "invariants": [
+  "Manager = old, eccentric antiquarian (Kankichi Hanada); he speaks old-man Japanese (お主, じゃ, のう, おる) and says 私 for himself: gruff, folksy, not formal. Jinguji answers casual (俺).",
+  "He knows Jinguji from the Eiji Hosokawa job (0119-0124); Eiji and his son still visit. He already has Jinguji's business card (0126).",
+  "Buying policy: he buys at half the purchase price, you may take it elsewhere (0148); he refuses stolen goods and will hand thieves to the police (0139-0140).",
+  "Specialty items: the bootleg jazz record is a 'phantom' rarity; a specialist shop pays more (0136-0137). Wallet with contents cannot be bought (0143). Keychain: he doesn't deal in them but says collectors exist, giving them away might bring luck (0245-0248). Cord and half-used 100-yen lighter are worthless; he'd want money to take them (0282). Platinum ring: no certificate, no known shop, may be stolen; bring proof of purchase (0288-0292). Nothing else changes.",
+  "Password: if the player owns a lot of items the manager reveals the password {c2}MISY{c0} ('work out what it means yourself'); copy MISY in plain ASCII capitals, never explain it (0359).",
+  "Smoking: he cannot smoke inside the shop (rule, respect, avoid trouble). 0013 ('I lit a…') continues in 0014: 'Oops, I can't smoke in here.'",
+  "Counting gag (0374): Jinguji counts the digits of a price tag one by one, ending in million, then backs off: 'I saw nothing.'",
+  "Swords next to brand bags (0341-0344): surreal mix; 'a yakuza's taste'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji (customer)",
+   "register_level": "casual shopkeeper",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Come in' drawled, tired; voice of an old man who does not look up."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Follows 0013 (I lit a...): he stops himself; humor from the interrupted gesture."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Well, thank you... ehm, a detective...?' he half-remembers the card."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Claims bad memory because he is old; he really remembers when prompted (0121)."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": "お主",
+   "subtext": "お主 = an archaic 'you' (fellow); do not write 'sir' or 'thou'."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already received Jinguji's card once; 'Oh, so you did.' 0127 acknowledges."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": "機械関係",
+   "subtext": "The offered item is 'machine-related' (probably the cell phone: 0132 says it would affect his work). Do not name the item; follow the word 'machine/electronics' in the text."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": "the manager",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "幻の一枚",
+   "subtext": "'Legendary one-off' among collectors; bootleg with few pressings."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man, threatening",
+   "register_shift": null,
+   "idiom_or_pun": "警察に突き出す",
+   "subtext": "He would hand a thief over to the police; Jinguji, himself a suspect, takes the warning dryly (0141)."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A good but well-worn wallet; cannot buy it with the contents still inside."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Half of the purchase price (買値), not the selling price; 'take it elsewhere if you don't like it'."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint: a collector wants keychains; giving it away may pay off (used with Chou, 長さん)."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "私が金を貰いたいくらい",
+   "subtext": "'I should be the one being paid to take it'; scrap."
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": "鑑定書",
+   "subtext": "Appraisal certificate; plus proof of purchase because it might be stolen (盗品)."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji",
+   "addressee": "the manager",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "徹底している",
+   "subtext": "Compliment-and-gripe: 'You don't cut corners.'"
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "シュール",
+   "subtext": "A katana next to a designer bag looks surreal; keep it dry."
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Jinguji about the manager",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "彼の味",
+   "subtext": "Jinguji can't get used to the man's strange look (no description given); 'that's his flavor/charm'. Do not invent a description."
+  },
+  {
+   "line_id": "0353",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": "よく揃えたなぁ",
+   "subtext": "He praises Jinguji for having collected so many belongings (持ち物); the reward is the password."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Password MISY is full-width in the source: write MISY in plain ASCII, wrap with {c2}...{c0}; no explanation."
+  },
+  {
+   "line_id": "0366",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prices are safe but judged strictly; the manager doesn't look expert but is."
+  },
+  {
+   "line_id": "0374",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一、十、百、千、万、十万、百万",
+   "subtext": "He counts the zeros out loud: one, ten, hundred, thousand, ten thousand, hundred thousand, million; works in English as 1, 10, 100, 1,000..., keep the climb."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,106 @@
+{
+ "summary": "Jinguji alone in the reception room, the tidiest room of the agency, decorated by Youko and rarely used. Smoking asides (no spare pack here, smoking feels awkward), item texts, remarks on the room, the glass table and the leather sofa.",
+ "tone_profile": "Dry, mildly self-mocking, a little ill at ease in the neat room; fondness for Youko's taste. Short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "uneasy, wry",
+   "pacing_hint": "short smoking asides"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0072",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one line each"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0089",
+   "mood": "fond, self-deprecating",
+   "pacing_hint": "two or three short boxes per object"
+  }
+ ],
+ "invariants": [
+  "The reception room is the guest room of the office and the best-kept room; Youko coordinated it and hardly let him say anything (0074-0076).",
+  "There is no spare pack here: the stock is in the main work room (0003).",
+  "The glass table is polished, the ashtray has no butt; he is too in awe to use it (0083-0084).",
+  "The sofa is leather and has no stain so far (0086-0087).",
+  "Button 部屋を出る is the same as in the study: Leave the room."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕事場 = the main work room of the office, not 'workplace' in general",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所の中であっても = 'even though it is inside the office'",
+   "subtext": "0007 an unconscious sense that he must not smoke up this room"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "と言いつつ吸ってしまう辺り = 'for a man who says that and lights up anyway'",
+   "subtext": "wry self-reproach"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "応接 = short for 応接室, the reception room",
+   "subtext": null
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Youko (agent hidden)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'she didn't let me put in a word': fond complaint, not criticism"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恐れ多くて = 'too intimidated', half joking",
+   "subtext": "the shine of the ashtray is partly due to his not daring to use it"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今のところは = 'so far', with an implied 'but I'll probably spoil it'",
+   "subtext": null
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さすがに = 'as you'd expect of Youko'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

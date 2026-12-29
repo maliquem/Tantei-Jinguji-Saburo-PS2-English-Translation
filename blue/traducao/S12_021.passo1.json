@@ -1,0 +1,68 @@
+{
+ "summary": "Outside the White Road studio building (second floor studio, ground floor parking) at dusk or night; Jinguji notices the calm side street, the yellow guitar sign and a white one-box kei car. Free-roam thoughts, smoking, map choices (go inside, South Exit, South Exit Vision, Takashina's house).",
+ "tone_profile": "Quiet, pleasant, slightly nostalgic; the calm spot among Shinjuku's noise; mild humor about his own neglected car.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "quiet, easy",
+   "pacing_hint": "arrival and exit lines"
+  },
+  {
+   "start_line_id": "0155",
+   "end_line_id": "0167",
+   "mood": "neutral",
+   "pacing_hint": "map choices, save"
+  },
+  {
+   "start_line_id": "0168",
+   "end_line_id": "0185",
+   "mood": "calm observation",
+   "pacing_hint": "surroundings, building, sign, car"
+  }
+ ],
+ "invariants": [
+  "White Road is on the upper floors of a building whose ground floor is parking; a yellow sign with a guitar logo marks music tenants.",
+  "Going inside leads to the studio (S12_022/S12_016).",
+  "The kei car is a one-box type about the size of an old Mini (Jinguji drives a Mini)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "やけに気分がよくなる = strangely uplifted just coming here (the old jazzmen's presence)."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あのオールドジャズマン達 = the old men of SO-WHAT, who like it here."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "軽自動車 = kei car; ワンボックス = one-box (van-like)",
+   "subtext": "Size comparable to an old Mini, which is why he thinks of his own car."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Staring at someone's car could look like a break-in scouting; 車上荒らし = car theft/breaking into cars."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

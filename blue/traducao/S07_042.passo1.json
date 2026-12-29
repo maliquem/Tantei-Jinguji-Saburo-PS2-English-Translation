@@ -1,0 +1,43 @@
+{
+ "summary": "Second visit to the antique shop Garandou (the same box set as S07_039 with only the surroundings and owner description changing). Most boxes repeat the first visit; unique ones are the shop description and the owner's introduction.",
+ "tone_profile": "Warm, gruff old shopkeeper; wry narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0318",
+   "mood": "friendly, comic",
+   "pacing_hint": "repeats of the first visit (greeting, appraisal, menus)"
+  },
+  {
+   "start_line_id": "0319",
+   "end_line_id": "0359",
+   "mood": "wry",
+   "pacing_hint": "shop description, the eccentric owner"
+  }
+ ],
+ "invariants": [
+  "Same English as S07_039 for every repeated box.",
+  "The owner is described as a 'quite eccentric-looking old man'; here the text does not mention the sunglasses of the first visit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0328",
+   "resolved_subject": "the owner",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「かなり変わった風体の老人」",
+   "subtext": "'Somewhat… no, quite' eccentric in looks: a self-correction joke."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "the owner",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His intensity is hard to get used to, but 'that's his flavor'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

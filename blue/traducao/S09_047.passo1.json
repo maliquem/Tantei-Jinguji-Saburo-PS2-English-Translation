@@ -1,0 +1,139 @@
+{
+ "summary": "Hanazono Shrine grounds next to the Lifeboat (Aiko's workplace), a map-style hub scene. Cigarette-out or smoke variants, then Jinguji's planning thoughts that change with what he knows (Eddie's granddaughter Aiko, the Lifeboat as an NPO for ex-offenders, her hostile reaction, his plan to reach Kuma through Karasuhama), shrine atmosphere, and targets: surroundings, shrine, torii, komainu. Many boxes repeat in S09_048/049/050/051.",
+ "tone_profile": "Jinguji alone, past-tense dry noir narration in the rain; quiet and a little wistful. Plain thoughts, no jokes except small self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "flat, tired",
+   "pacing_hint": "short; pack is empty, no vending machine"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0057",
+   "mood": "thoughtful, determined",
+   "pacing_hint": "case-by-case planning thoughts; keep each variant standalone"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0069",
+   "mood": "quiet, nostalgic",
+   "pacing_hint": "smoke at the empty shrine; atmosphere"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0151",
+   "mood": "calm, wistful",
+   "pacing_hint": "menu and look-at targets (surroundings, shrine, torii, komainu)"
+  }
+ ],
+ "invariants": [
+  "Aiko is Eddie's granddaughter; the SO-WHAT members told Jinguji (0018). Her full name in this game is Aiko Hibino.",
+  "Aiko has a prior conviction from three years ago (0041). Do not add details.",
+  "The Lifeboat is an NPO that helps ex-offenders rejoin society (0028, S09_048/0165); it sits behind Hanazono Shrine.",
+  "Jinguji avoids Yodobashi Station because of Kuki and will pass a message to Kuma through Karasuhama (0046-0049, 0052).",
+  "Target labels: Surroundings, Shrine, Torii, Komainu; the Lifeboat menu entry must match the S09_048 menu."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«ここだけは変わらない» 'here' = this shrine precinct, not the whole town."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«俺には思い当たる人物がいた» he already has someone in mind for Aiko: the woman he saw at Eddie's hospital bed (see 0021). Keep it unnamed here."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«あの女性が藍子だったか» 'that woman' = the one from the hospital; he confirms his hunch."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "«触れてはいけない傷» = a sore spot / old wound she does not want touched.",
+   "subtext": "Emotional wound, not the 'wall scar' clue (傷 in the glossary)."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«あんな事があったばかりで» 'so soon after that' = her angry reaction when he asked about Eddie. «電話ぐらいなら» he is thinking of phoning Kuma, not visiting the station."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«最高の友人» = Kuma (Kumano), the police friend who could tell him about Aiko's record. Do not name him in this line unless the English needs it."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«例の陰湿な男» 'that nasty piece of work' = Kuki. Jinguji fears a fuss that would also trouble his friend."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«真面目な警官» = Karasuhama, who loves Shinjuku and stands at his usual post (the police box by Alta); he will carry the message ('伝言') to Kuma (0048). Unnamed in the Japanese."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "the Yodobashi officers",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«やはり、どことなくよそよそしいな» the station staff are standoffish toward him; 0051 says it changed after Kuki arrived."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«以前この場所で出会ったある男» a man he met at this shrine earlier; keep him unnamed and vague."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "«中央公園に次いで» 'second only to Central Park' for quiet; Central Park is the one with the homeless camp where Chou lives."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

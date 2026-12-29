@@ -1,0 +1,69 @@
+{
+ "summary": "Youko ambushes two FB members who gloat that Jinguji could not solve their cipher. She announces herself as the genius woman of the agency, is mocked for calling herself that, and beats them with a flurry of blows.",
+ "tone_profile": "Slapstick action parody. Youko is wildly out of character: loud, boastful, laughing like a villain. Gang members play it like stock henchmen.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "smug",
+   "pacing_hint": "villain chuckle, brief"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0009",
+   "mood": "loud, comic",
+   "pacing_hint": "entrance and showdown, exclamations"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0011",
+   "mood": "pummeling",
+   "pacing_hint": "sound-effect style; one line each"
+  }
+ ],
+ "invariants": [
+  "The FB member says Jinguji failed to solve their cipher; they plan to pull the job tonight (they do not know Youko solved it).",
+  "Youko calls herself the 'genius woman' (才女) of the Jinguji Detective Agency and gives her full name, Youko Misono.",
+  "The henchman objects to her calling herself a genius (0008).",
+  "Same laugh as S33_045 0000 (= 0005 here); keep the translation identical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "the FB",
+   "register_level": "theatrical, bold",
+   "register_shift": "from her usual polite voice to a boisterous parody",
+   "idiom_or_pun": null,
+   "subtext": "Deliberately over the top; not her normal voice."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "the FB",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "その人あり = 'that person exists'; stock hero introduction (the famed X of Y)",
+   "subtext": "Mock heroic entrance."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "FB member",
+   "addressee": null,
+   "register_level": "cartoon henchman",
+   "register_shift": null,
+   "idiom_or_pun": "げげぇ = 'Gah!'",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "the FB",
+   "register_level": "battle cry",
+   "register_shift": null,
+   "idiom_or_pun": "オラオラ... = rapid-punch 'ora ora' cry",
+   "subtext": "Beating them."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

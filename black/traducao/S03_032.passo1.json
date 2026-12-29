@@ -1,0 +1,62 @@
+{
+ "summary": "Abe is shown the evidence and snaps; Ninomiya refuses the threat, saying it's too late. Mostly the following menu and target texts: Jinguji outside the Ninomiya home with intercom, house and car.",
+ "tone_profile": "Explosive then cold (Ninomiya wins); outside, observation lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "escalating confrontation",
+   "pacing_hint": "short alternating lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0059",
+   "mood": "quiet, observation",
+   "pacing_hint": "one or two lines each"
+  }
+ ],
+ "invariants": [
+  "Abe is caught with the evidence; his threat is 'what happens to your daughter'; Ninomiya won't yield any more.",
+  "Nobody answers the intercom.",
+  "Jinguji is out of cigarettes and no vending machine is near."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Abe",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shock at seeing the evidence; keep exclamatory"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Abe",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "娘がどうなってもいいんだな = you don't care what happens to your daughter; a threat, vague"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Abe",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もう遅い = too late; implies the evidence and Jinguji are already in play, no details"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He goes up to the intercom and presses the button, nobody answers; gives no reason why he rings"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

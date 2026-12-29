@@ -1,0 +1,165 @@
+{
+ "summary": "Inside Burger Burger: Jinguji and Kawanishi, the rude young counter clerk (21). Photo shown with no link to Takanobu = Kawanishi suspects a stalker and throws him out. The route through Takanobu (the girl Jinguji asked yesterday) works: Kawanishi thinks Hazuki is Jinguji's little sister, offers to help, and asks him to put in a good word with Takanobu.",
+ "tone_profile": "Dry noir narration; Kawanishi is loose, casual, brash; Jinguji plays along, wry about the lie.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "terse, functional",
+   "pacing_hint": "short reactions, menu text"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0035",
+   "mood": "hostile, curt",
+   "pacing_hint": "quick sharp exchange, ends in failure"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0041",
+   "mood": "guarded, cooperative",
+   "pacing_hint": "Kawanishi leans in as he realizes the link"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0064",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu, targets, one or two boxes each"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0103",
+   "mood": "comic, loose",
+   "pacing_hint": "dialogue-led; he sells the sister story"
+  }
+ ],
+ "invariants": [
+  "Name tag (0001): Takayuki Kawanishi. Yesterday's girl is Hiroko Takanobu, who has not come in yet (0002, 0073).",
+  "Jinguji already asked Takanobu yesterday to phone him if the photo girl turned up; Kawanishi works this out at 0039-0040.",
+  "Failure route (0024-0035): shown the photo cold, Kawanishi takes him for a stalker and he is shooed off.",
+  "Success route (0075-0103): Kawanishi asks if the girl is his sister; Jinguji lets him think so (0083-0086); she 'ran away yesterday'. She must not be told (0094).",
+  "Kawanishi wants Jinguji to speak well of him to Takanobu (0097); Jinguji asks if the 'sister' gets the same (0098).",
+  "BGBG (0063) is a four-letter password: ASCII, never explain it; Jinguji reads it as the name of the shop's original burger (0064).",
+  "No smoking at the counter (0005); no phone calls at the counter, take it to a seat (0014-0016)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "rough, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "stock rudeness; he spots the cigarette"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "casual, slangy",
+   "register_shift": null,
+   "idiom_or_pun": "ポイント高い = she scores high (cute); コ = girl",
+   "subtext": "he likes her looks"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "hostile",
+   "register_shift": null,
+   "idiom_or_pun": "ストーカー = stalker",
+   "subtext": "he does not believe the story"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "brash",
+   "register_shift": null,
+   "idiom_or_pun": "かわいいコの味方 = I'm on the side of cute girls",
+   "subtext": "puts his own taste above logic"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "puts two and two together: the favor asked of Takanobu is this"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kawanishi",
+   "register_level": "polite, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a pretext to open the talk; the favor is real"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "妹というには少し辛い = a stretch to call her a sister (she is 16, he is 32)",
+   "subtext": "he goes along with it for now"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "言う事聞かない訳にはいかねぇじゃん = I can't say no to that",
+   "subtext": "cheerful flattery: Takanobu plus the sister"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a favor traded for a favor"
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kawanishi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "half-joke: does the 'sister' get the same treatment"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そっち = the sister's side",
+   "subtext": "he is hitting on both"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい加減な奴 = a flaky character",
+   "subtext": "mild contempt, no real anger"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = for the moment",
+   "subtext": "this shop is covered"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

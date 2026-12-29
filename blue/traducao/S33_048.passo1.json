@@ -1,0 +1,54 @@
+{
+ "summary": "Details of the theft: 100,000 yen vanished from the safe when the student treasurer opened it after club practice. Last check about 6 p.m.; the theft window is 6 p.m. to 8:30 p.m. A very bright but ill-behaved student is suspected; Jinguji asks to meet her.",
+ "tone_profile": "Procedural, polite questioning; the principal pompous and condescending about the girl.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "investigative",
+   "pacing_hint": "question and answer, numbers and times"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0016",
+   "mood": "wary",
+   "pacing_hint": "suspect introduced; agree to meet"
+  }
+ ],
+ "invariants": [
+  "Amount: 100,000 yen (１０万円), gone 'clean as a whistle'.",
+  "The money was last in the safe about 6 p.m.; the treasurer put it there before club practice and returned from club practice at 8:30 p.m. So the crime happened between 6:00 and 8:30 p.m.",
+  "The suspect is a student whose name is hidden (□□□□（□□□□）), top grades but bad behaviour; the principal says she looks down on adults because she's smart.",
+  "Jinguji uses the formal 'Mr. Jinguji' register from the principal (神宮寺さん)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "principal",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "才女 = brilliant girl",
+   "subtext": "Name is a placeholder; gender is stated by the original here (female)."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "principal",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "ですな = old-man 'hmm'",
+   "subtext": "Says she is clever, so she looks down on adults."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "principal",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = first of all; avoid 'For now'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

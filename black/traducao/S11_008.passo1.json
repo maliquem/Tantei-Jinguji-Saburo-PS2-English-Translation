@@ -1,0 +1,252 @@
+{
+ "summary": "Imaizumi's room at the Meiji-gumi office. Jinguji shows two photos: the South Exit man (said to be Kazunori Kishi, unknown to Imaizumi) and the Okubo man, whom Imaizumi recognizes as Makoto Yoshii. Imaizumi explains: Yoshii left three years ago and now belongs to the Iwabe-gumi, a splinter gang already expelled; its boss Keiichirou Iwabe dealt drugs, which the Meiji-gumi forbids, and showed contempt at the disciplinary council. Jinguji presses on the stabbings; Imaizumi begs him to wait until he has reported to the boss.",
+ "tone_profile": "Imaizumi: courteous, controlled, then barely containing anger; musical yakuza endings. Jinguji: calm, probing, sympathetic, firm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "tense",
+   "pacing_hint": "stiff greeting; hint of past events"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0088",
+   "mood": "wry",
+   "pacing_hint": "smoking asides; items, photos"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0152",
+   "mood": "grave",
+   "pacing_hint": "interview; anger rising; submission to the boss's decision"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0201",
+   "mood": "tense, heavy",
+   "pacing_hint": "target descriptions; branch dialogue"
+  }
+ ],
+ "invariants": [
+  "0045: Jinguji says the South Exit man is 'apparently' named Kazunori Kishi, maybe an alias; Imaizumi doesn't know him (0046).",
+  "0048-0051: Imaizumi recognizes the Okubo man as Yoshii; Jinguji asks if it is Makoto Yoshii and he confirms.",
+  "0092: Yoshii left the Meiji-gumi three years ago; now he belongs to the Iwabe-gumi. 0094: the Iwabe-gumi is a splinter of the Meiji-gumi, all of them already expelled.",
+  "0099-0101: Keiichirou Iwabe led them; three years ago they dealt drugs (strictly forbidden by the Meiji-gumi); at the disciplinary council something more happened, cut off.",
+  "0107-0113: Imaizumi shows Jinguji a photo of Iwabe, formerly a senior member, now Iwabe-gumi boss.",
+  "0123-0131: Jinguji suspects the Iwabe-gumi is behind the stabbings of Meiji-gumi men and that Imaizumi stays silent because they were once family; Imaizumi doesn't deny it, and asks him to wait until he has reported to the old man (Boss Gouzou).",
+  "0187-0190: Imaizumi says Yoshii was a Meiji-gumi member until three years ago, not now.",
+  "Imaizumi: underboss of the Kanto Meiji-gumi, right-hand man of boss Gouzou Fuurin (0164).",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それ以来 = 'since then'; refers to an earlier incident in a box not shown"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "武闘派 = militant faction, the muscle",
+   "subtext": "手柄 = achievements, credit"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うちの名を使った = used the Meiji-gumi's name",
+   "subtext": "so suspicion falls on the Meiji-gumi first"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offers to have cigarettes brought"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "親分 = boss (Gouzou)",
+   "subtext": "until Imaizumi has spoken to the boss"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "らしい hedges: the name may be false"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "muttering the name through gritted teeth"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "組を抜けた = left the gang"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "破門 = formally expelled; 分派 = splinter",
+   "subtext": "expelled after they left"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous but raw",
+   "register_shift": null,
+   "idiom_or_pun": "ハラワタが煮えくり返る = my guts boil, I'm furious",
+   "subtext": "アタシ as first person"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "（いわべ　けいいちろう） = kana reading, drop it",
+   "subtext": "筆頭 = headed by"
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "御法度 = strictly forbidden",
+   "subtext": "薬物の取り引き = drug dealing"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懲罰審議会 = disciplinary council",
+   "subtext": "cut off by a silent box"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "drops politeness, his hardest line",
+   "idiom_or_pun": null,
+   "subtext": "今更、見たくもねえツラだ = 'a face I never wanted to see again'"
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なめくさっている = holding us in contempt",
+   "subtext": null
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "suspicion that the Iwabe-gumi is involved"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "元は身内 = once family",
+   "subtext": null
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん = the old man, Boss Gouzou",
+   "subtext": "no 'oyassan'"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he can't act on his own judgment alone"
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "narration (Jinguji)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懐刀 = trusted right hand; （ふうりん　ごうぞう） = kana, drop it",
+   "subtext": null
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "second time he has seen Imaizumi this shaken"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "まさか… = 'don't tell me he's really a Meiji-gumi man'"
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゲス = lowlife, scum",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

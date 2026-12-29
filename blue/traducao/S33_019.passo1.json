@@ -1,0 +1,66 @@
+{
+ "summary": "Sushi case, solution: Kumano explains to the police officer that Uchida is the culprit because a fatty tuna plate vanished from both table and belt in photo 3 and reappears in photo 5; only Uchida could have tampered with it during the unseen time.",
+ "tone_profile": "Kumano's proud solving speech; the officer plays the awed straight man. Dry, steady, a little pompous.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "Pompous, then triumphant",
+   "pacing_hint": "Officer interjections short; Kumano's reasoning in measured steps"
+  }
+ ],
+ "invariants": [
+  "Culprit: Yuuji Uchida. Reasoning: in photo 3 the number of plates on the table and on the belt do not match; the missing fatty tuna plate is hidden behind the manager and part-timer, in Uchida's hands.",
+  "The vanished tuna reappears in photo 5; only Sachi could have picked it up there, and Sachi is the victim.",
+  "Kumano has 50 years on the job (現場一筋５０年).",
+  "0013 and 0021 repeat earlier 'Yes.'/silence lines (prefilled)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "police officer",
+   "addressee": "Kumano",
+   "register_level": "polite, admiring",
+   "register_shift": null,
+   "idiom_or_pun": "現場一筋５０年のベテラン",
+   "subtext": "'Veteran with 50 years on the case'; flattery."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "old-man 'washi' register",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Modest brush-off, not real humility."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Here!' pointing at the spot in the photo."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "police officer",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Officer says 'Mr. Sachi', polite; Kumano then says just 'Sachi'."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No other plate showed such suspicious movement': the vanished/reappearing tuna plate."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

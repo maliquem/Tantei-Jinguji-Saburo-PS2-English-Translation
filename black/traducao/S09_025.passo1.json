@@ -1,0 +1,328 @@
+{
+ "summary": "Evening, Night Flight bar in Shinjuku. Jinguji meets Touko to trade information. She teases him; he realizes she steered Mrs. Kitagawa to him. Topics are chosen by menu: why she knows him (she covered the old organ-trafficking case), why she uses Mrs. Kitagawa (to get a sympathetic 'victim' for the press), her fixation on the case (ex-publishing job, intimidation, a dead insurance investigator), the threats, and what she knows of the culprits (nothing solid; she suspected Abe, now believes Yokoyama is the next victim).",
+ "tone_profile": "Two sparring partners at a quiet jazz bar. Touko: fast, ironic, flirtatious, cynical, pushes; short teasing lines, then long cold monologues. Jinguji: dry, clipped, wary, disapproving; narration wry. Menu and examine texts are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "teasing, guarded",
+   "pacing_hint": "quick banter, then the business begins"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0066",
+   "mood": "relaxed banter, then a private realization",
+   "pacing_hint": "smoking exchanges; short thought boxes; menu texts one line"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0093",
+   "mood": "neutral, observant",
+   "pacing_hint": "save prompt, bar and Touko examine texts, two or three short boxes each"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0140",
+   "mood": "confrontational, cat and mouse",
+   "pacing_hint": "she lays out his motives; he bluffs her; she admits it"
+  },
+  {
+   "start_line_id": "0141",
+   "end_line_id": "0207",
+   "mood": "cold, cynical",
+   "pacing_hint": "menu topics: her media logic, one long speech per box run"
+  },
+  {
+   "start_line_id": "0208",
+   "end_line_id": "0311",
+   "mood": "serious, evasive, then candid",
+   "pacing_hint": "her backstory in long runs; deal-making; each exchange ends on a pause"
+  }
+ ],
+ "invariants": [
+  "Touko Himuro (28, freelance journalist) addresses Jinguji as 'Jinguji' (no -san); he calls her 'Touko' in narration and 'you/君' in speech.",
+  "0015: at the opening info exchange Jinguji decides to keep the Meiji-gumi lead from Touko for now. In the 'About the Threats' branch (0280-0284) he does tell her, after she agrees to a fair exchange. Both are valid; do not add 'as I said' across them.",
+  "0058-0065: Jinguji works out that Touko already knew about him and about Takehiko Kitagawa. Clue chain: he first saw her at Ninomiya General Hospital; Nanami Sugihara told him Fumie came to the hospital with a grandchild; Fumie reacted awkwardly when he asked about it. Conclusion left unspoken ('So that's how it was…'): Touko set up the contact with Fumie. Keep it unspoken.",
+  "0109-0117: Touko states his motive: he was hired by Takehiko's mother to look into her son's death, his investigation was too thin to spot insurance murder, he reported nothing unnatural about the death, and he feels responsible. She says she teamed up with him to solve it faster.",
+  "0122-0137: Jinguji BLUFFS that Fumie told him Touko introduced him. Fumie in fact never said anything. Touko admits she introduced Jinguji to Fumie, and that Jinguji only guessed it 'just now'. Fumie kept silent to the end (0136).",
+  "0126: it is Touko who told Fumie about Jinguji. 0131: Touko arranged for Fumie to hire him; 0155: she phoned Fumie after seeing him the second time.",
+  "0146: Touko learned of Jinguji from the organ-trafficking case he was involved in years ago; police hid his role. She did not interview him back then.",
+  "0156-0159: at the hospital she already suspected Takehiko was a victim but had no proof. She hoped to use Jinguji to confirm it; his investigation error spoiled that.",
+  "0168-0204: she told Fumie about her son partly to bring Jinguji in, partly for coverage. She photographed Fumie weeping without permission, because asking would mean telling Fumie about the insurance-murder case. Fumie does not know the case.",
+  "0180-0198: her media theory: the case will need a visible 'victim' for TV and photo magazines; a living mother is better than a corpse; exaggerate pathos; social 'death' of the enemy. Jinguji disapproves.",
+  "0216-0221: before explaining herself she asks Jinguji whether Vice Director Abe's death was suicide or murder; he answers murder.",
+  "0225: about six months ago she worked at a publishing company, not yet freelance. Write exactly this; do not hint at doubt.",
+  "0227-0231: an insurance investigator was run over and killed; she wrote that the case he was probing (victim Kazuhiko Naitou) was insurance murder.",
+  "0235-0247: anonymous threats by phone and mail to the editorial office and her home; the insurance company protested because she criticized its paying the victim's wife right after the investigator died; the editor-in-chief dropped the follow-up; she left voluntarily, not fired.",
+  "0251-0255: the culprits know who she is; she has quit and moved; she thinks she may be killed. She avoids direct contact with them.",
+  "0267-0268: her stated reason: she hates losing, to anyone, at any time. Jinguji points out earlier that this is not an answer about why she clings to the case (0260-0264).",
+  "0273-0274: the threats stopped when she quit; she warns the sender is dangerous. She trades her knowledge for his: he speaks first (0278).",
+  "0280-0284: Takehiko was introduced to the auto repair shop by a Kanto Meiji-gumi member, but only according to the shop owner (Nitta); unconfirmed. Jinguji doubts it: the Meiji-gumi he knows would not do this. He thinks organized crime is involved anyway. He visited Meiji-gumi today and found them busy; he will go again tomorrow.",
+  "0292-0307: she admits she knows almost nothing about the culprits; she bluffed to learn what he hides. She suspected Abe as mastermind because the only known participants were the victims' wives and Abe. Abe was a pawn; Yokoyama, a former homeless man, is lined up as the next victim. The case is ongoing.",
+  "Do not reveal who the stabber is, what Abe really did, or who the 'woman' behind the victims is. Touko's own statements stay as written."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Touko, naming the bar or something Jinguji chose",
+   "addressee": "Jinguji",
+   "register_level": "casual, flirtatious",
+   "register_shift": null,
+   "idiom_or_pun": "夜間飛行 = Night Flight, the bar (also a well-known perfume name)",
+   "subtext": "She teases; 'because I'm meeting you?' is bait. The referent of 'because' is never stated: stay vague."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "挨拶のようなもの = 'just a way of saying hello'",
+   "subtext": "She says the flirting is routine; he can brush it off if not interested."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He chooses to hold back the Meiji-gumi lead."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji; box shows Touko's nameplate by mistake",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "nameplate error",
+   "idiom_or_pun": null,
+   "subtext": "Narration, not Touko's speech. Echo: I lit a cigarette."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual question",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls she once said she dislikes cigarette smell."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "flirtatious",
+   "register_shift": null,
+   "idiom_or_pun": "あなたの匂いに染まる = soaked in your smell",
+   "subtext": "Teasing with a hint of interest; narration 0035 wonders how much is a joke."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "病気 = 'sick', i.e. a hopeless addict",
+   "subtext": "Affectionate mockery, not medical."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji, who reaches for his cell phone",
+   "register_level": "sharp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She dislikes being interrupted."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "張っていた = was tailing me",
+   "subtext": "He wonders if she was shadowing him when he first saw her at the hospital."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Fumie",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'With a grandchild' is what Fumie said; the implied truth (Touko) stays unsaid."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, cocky",
+   "register_shift": null,
+   "idiom_or_pun": "この体はタダじゃない = this body isn't free",
+   "subtext": "Joking vanity."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is about to state his motive for him."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "bluff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pure bluff: Fumie told him nothing (0136). Keep the lie smooth so Touko believes it."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お互い様 = 'we're even'",
+   "subtext": "She set him up; he tricked her back."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks how she knew him before she visited the agency."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Touko told Fumie about the son",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks whether she informed Fumie about her son's death in order to use her to bring him in."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "lecturing",
+   "register_shift": null,
+   "idiom_or_pun": "『被害者』 in quotes",
+   "subtext": "'Victim' as a media role; keep the quote marks."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "揚げ足を取る (source typo 楊げ足) = pick on my wording",
+   "subtext": "Don't twist my words."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "表を歩けない = can't show his face in public; 社会的な『死』",
+   "subtext": "Social death for the enemy."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, dismissive",
+   "register_shift": null,
+   "idiom_or_pun": "つまらない男 = a dull man",
+   "subtext": "He refuses to flirt; she shrugs it off."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A test question; she decides whether to trust him by the answer."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Touko",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A silence; echo of his earlier ellipsis."
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "自主的に = of my own accord",
+   "subtext": "She insists she was not fired."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "パートナー = partner",
+   "subtext": "She denies she was using him; he does not buy it."
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, evasive",
+   "register_shift": null,
+   "idiom_or_pun": "負け試合 = a lost match",
+   "subtext": "A deflection dressed as an answer; the real reason stays hidden."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A trade: his full knowledge for hers."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "俺の知っている明治組 = the Meiji-gumi I know",
+   "subtext": "He personally knows some Meiji-gumi men (Gouzou and others) and doesn't believe they would do this."
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'People known to be involved' means only the victims' wives and the vice director."
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "用意されている = being lined up",
+   "subtext": "Yokoyama is the next victim in the plan, not yet harmed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,43 @@
+{
+ "summary": "Night. Jinguji challenges a figure in the dark with 'What are you doing there?'; the figure is Youko. Same stock and ready text as S12_008.",
+ "tone_profile": "Dry; firm voice at first.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "wary, challenging",
+   "pacing_hint": "two short lines"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0037",
+   "mood": "neutral",
+   "pacing_hint": "ready"
+  }
+ ],
+ "invariants": [
+  "0000-0001: he speaks to someone in the dark who does not answer; the line is a challenge, not a polite question. In the Youko branch it reads as 0036.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "an unseen figure",
+   "register_level": "firm, low",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a silent pause before he speaks; the dots are a breath"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "an unseen figure",
+   "register_level": "firm, casual",
+   "register_shift": null,
+   "idiom_or_pun": "何をしている = what are you doing",
+   "subtext": "a challenge; no politeness"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

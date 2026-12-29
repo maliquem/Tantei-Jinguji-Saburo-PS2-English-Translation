@@ -1,0 +1,301 @@
+{
+ "summary": "Seihokudai General Hospital lobby during the endgame search for the missing Aiko. Arrival variants with nurse Shimizu; the shared smoking monologue (0021-0073), whose cases follow the stage of the search: Kuki's case is closed and Jinguji must see Aiko again; Sai's desperate call; Aiko gone; the five; Ren; finally 'Studio Bird in Ichigaya'. Reception number board. Talk with Shimizu: nobody visited Eddie today; she will call him if Aiko comes; he vows to save her and says he believes in the miracles jazz works.",
+ "tone_profile": "Urgent anxiety under restraint. Jinguji polite and tense with Shimizu; the monologue somber, tender toward Aiko, self-reproaching when he goes to the wrong place.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "anxious",
+   "pacing_hint": "arrival variants; Shimizu waiting"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0027",
+   "mood": "reflective, closure",
+   "pacing_hint": "monologue case 0: aftermath of Kuki's case"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0073",
+   "mood": "urgent, fearful, self-reproach",
+   "pacing_hint": "monologue cases 1-14, one stage of the search each; read each case on its own"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0127",
+   "mood": "terse",
+   "pacing_hint": "items and menus; no time"
+  },
+  {
+   "start_line_id": "0128",
+   "end_line_id": "0148",
+   "mood": "wry observation",
+   "pacing_hint": "number board target"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0175",
+   "mood": "tense, then resolute hope",
+   "pacing_hint": "Shimizu: observation, question, vow"
+  }
+ ],
+ "invariants": [
+  "Kuki was cleared of Genda's murder (a wrongful charge), but his selling of guns, extortion and intimidation came to light.",
+  "Togashi, internal affairs inspector of the Metropolitan Police Department, had been investigating Kuki covertly.",
+  "Aiko and the others are now free of the hold of the past (Kuki's blackmail).",
+  "Jinguji's job, finding Eddie's song, still needs Aiko's help.",
+  "Sai phoned Jinguji sounding desperate, without saying why (case 1).",
+  "Chau, Takashina, Saiga, Asou and Yabunaka were ready to become criminals to protect Aiko; what they did to save her ended up hurting her.",
+  "The man who knows Eddie's and Aiko's past (0057-0058) is Ren Asahina, but the text does not name him.",
+  "0058 quotes Aiko's note: fixed English, first person, in quotes: “the place where my grandfather and my father once faced each other”.",
+  "Studio Bird is in Ichigaya.",
+  "Shimizu was with Eddie all day; nobody came to see him today. Eddie is alive, in a coma.",
+  "Jinguji gives Shimizu his cell number; she is to tell him first if Aiko comes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Aiko; Jinguji told Shimizu about the search on an earlier visit."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Kuki's case",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "冤罪が証明された = proven a wrongful charge; 拳銃の横流し = illegally selling off (seized) guns",
+   "subtext": "Cleared of the murder, ruined anyway."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "内偵 = covert internal investigation",
+   "subtext": "Full title and name as a formal aside: 'Yukihiko Togashi, internal affairs inspector at the Metropolitan Police Department.'"
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "日の目を見る事はない = will never again see the light of day / live in the open (prison, career over); idiom",
+   "subtext": "おそらく = a guess, not a fact."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Aiko and the others",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "過去の呪縛 = the hold/spell of the past",
+   "subtext": "Kuki's blackmail over their records and Aiko's past."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "家庭が壊れ = her family fell apart (parents' deaths); 自分自身を傷つけ = she hurt herself (her wild youth); keep 'hurt herself' vague, not explicit self-harm. She chose to save people as a counselor."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Kuki (a man like him)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "執拗に執拗に = doubled for emphasis: hounded without letup",
+   "subtext": "Kuki's blackmail of Aiko; Kuki is not named here, 'a man like Kuki'."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "her friends' attempt to save her",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "仲間が救おうとした事 = the frame-up built on Genda's suicide; it hurt her in the end. Do not spell out the plot."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "短絡的な行動 = a rash act: euphemism for suicide; keep the euphemism",
+   "subtext": null
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "言葉に甘えて = take him up on his offer",
+   "subtext": "Kuma had offered help at Jinguji's office."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "the five",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "犯罪者になる事を覚悟で = knowing they would become criminals (again)",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "絶えて = typo: read as 'endured'",
+   "subtext": null
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "the taut thread (Aiko's nerves)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "張り詰めた糸 = a thread pulled taut, finally snapped",
+   "subtext": "かもしれない = a fear, not a fact."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "he = Ren Asahina",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep 'he' unnamed as in the original."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "he (Ren)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『かつて、祖父と父が向かい合った場所』 = quoted words of Aiko's note: fixed English in quotes, first person, with 'once'",
+   "subtext": null
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = the woman he is talking to in that scene (Shimizu, Mika or Youko), not Aiko."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "he = an unnamed man of that scene",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep 'he'; do not guess who."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不吉な予感 = an ominous feeling",
+   "subtext": "Fear for Aiko's life."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分の意志にそむく = going against my own will",
+   "subtext": "Self-mockery: he knows he must go to Bird but wandered elsewhere."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Shimizu; he must explain and ask her help before leaving."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "the patients",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "医局 = here the departments/consulting rooms",
+   "subtext": null
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Shimizu",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "背筋が寒くなった時のような身震い = shuddered as if a chill ran down her spine",
+   "subtext": "She reads the danger in his face."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He checks whether Aiko came to see her grandfather."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "江戸さん = 'Mr. Edo' (Eddie's surname, her formal way)",
+   "subtext": null
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "corrects herself from 'Mr. Edo' to 'Eddie': warmth",
+   "idiom_or_pun": null,
+   "subtext": "Keep both names: 'For Mr. Edo's… for Eddie's sake'."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "Echoes the band's motto (fixed 'Jazz works miracles'): 'I believe in the miracles jazz works.'",
+   "subtext": "Hope that Aiko and Eddie will meet in time."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Later state: he has worked out it is Studio Bird."
+  }
+ ],
+ "model_used": "claude-opus"
+}

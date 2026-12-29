@@ -1,0 +1,59 @@
+{
+ "summary": "Jinguji and Hazuki set off for her home. Outside the office on a later visit, Jinguji's smoking lines show the case has turned from a runaway into a drug-diversion investigation. Menu choices (Go Elsewhere, Go In, Bar Kasumi, Cancel); most boxes are ready.",
+ "tone_profile": "Plain noir narration; short and serious; a hint of self-doubt when he lingers at the office.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "brief",
+   "pacing_hint": "departure to the Ninomiya home"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0015",
+   "mood": "reflective",
+   "pacing_hint": "smoking lines tie the case together; sense of duty"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0064",
+   "mood": "routine",
+   "pacing_hint": "menu texts, mostly prepared"
+  }
+ ],
+ "invariants": [
+  "The case changes from a runaway search to an investigation of diverted drugs (横流し) at Ninomiya General Hospital.",
+  "He tells himself that the case's outcome rests on him, and that he should be at the hospital, not the office.",
+  "At Bar Kasumi: daytime, on duty, and he has just been there."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "(thought)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "横流し = diverting drugs, a leak from stock to the black market",
+   "subtext": "Crime angle."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "(thought)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "過言でない = it is no exaggeration to say",
+   "subtext": "He is solemn about his responsibility."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "(thought)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Questions why he keeps coming back to the office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

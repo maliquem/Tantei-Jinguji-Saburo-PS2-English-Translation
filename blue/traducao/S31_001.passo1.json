@@ -1,0 +1,161 @@
+{
+ "summary": "Phone menu, second set. Jinguji calls Yodobashi Station (Kobayashi, Miyoshi, then Kuma, who sounds strangely evasive and reluctantly agrees to meet him tomorrow noon), the Kanto Meiji-gumi (Mizuno on the phone, Imaizumi on the line, report that Gamou shakes down shops in the gang's name), and Bar Kasumi (Kasumi and Manami; first call, second call in the evening, a call after he has visited). Plus filler self-talk and the contacts list at the end.",
+ "tone_profile": "Dry noir with comic phone banter (Kobayashi, Miyoshi, Manami); Kuma's call is the odd, worrying note; yakuza lines are polite and rough-edged; Kasumi is gentle.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "idle, wry",
+   "pacing_hint": "short self-talk"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0040",
+   "mood": "light",
+   "pacing_hint": "quick call with Kobayashi"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0062",
+   "mood": "comic",
+   "pacing_hint": "Miyoshi call, deadpan"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0097",
+   "mood": "warm, then uneasy",
+   "pacing_hint": "Kuma call; slows down when he hesitates"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0167",
+   "mood": "business",
+   "pacing_hint": "Mizuno and Imaizumi calls, short"
+  },
+  {
+   "start_line_id": "0168",
+   "end_line_id": "0251",
+   "mood": "warm, teasing",
+   "pacing_hint": "Bar Kasumi calls; Manami is playful"
+  },
+  {
+   "start_line_id": "0252",
+   "end_line_id": "0258",
+   "mood": "neutral",
+   "pacing_hint": "target names"
+  }
+ ],
+ "invariants": [
+  "0017-0040 repeats S31_000 almost word for word; 0038 differs only by breaking the line differently ('there was somewhere I had to go').",
+  "Kumano's call (0063-0095): his voice is odd. He does not want Jinguji at the station ('署まで...?'), says it isn't bad exactly but hesitates, and finally agrees to see him for 10-15 minutes tomorrow around noon. Jinguji notices he sounds down. Do not explain why.",
+  "Kumano speaks old-man dialect (ワシ, ～とる), calls Jinguji 'Jinguji'; Jinguji calls him 'Kuma'. They are friends in work and private life; their age gap is like father and son (0069).",
+  "Miyoshi (forensics) is on switchboard duty because there are few cases; she nearly answers rudely (0048-0049), jokes she is busy because she spilled juice (0059).",
+  "Mizuno (Kanto Meiji-gumi): knows Jinguji is checking Gamou's background; offers help with the 'Pink Angels' hostess club; calls Imaizumi 'Boss' (兄貴); uses Hiroshima-style dialect.",
+  "The job is for Imaizumi: report to him is that Gamou uses the Meiji-gumi name to squeeze money from shops (0158); nothing more is known yet (0141, 0143-0144 'nothing, sorry').",
+  "In 0125-0127 Imaizumi reminds him he was supposed to come to the office; Jinguji says he's coming right away.",
+  "Kasumi is Mr. Jinguji's polite barkeeper; Manami is her younger sister who teases him. Jinguji has not visited the bar for a while.",
+  "0202: Jinguji says sorry about this morning; 0243: she thanks him for coming in today."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "俺様に不調という文字はない = 'no such thing as an off day in my vocabulary'",
+   "subtext": "Keep the swagger; same line as S31_000."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Miyoshi",
+   "addressee": "caller (unknown)",
+   "register_level": "polite then slips",
+   "register_shift": "from casual 'who?' to polite 'who is this?' in 0049",
+   "idiom_or_pun": null,
+   "subtext": "She almost says '誰？' bluntly and corrects herself; comic."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says she's too busy to talk, then 0059 admits it's only because she spilled juice: joke on 'busy'."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Gobusata' = 'long time no talk'; Jinguji says it with warmth."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "alarmed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Repeats '署まで...?' with surprise: he really does not want Jinguji coming to the station."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's not that it's bad... what to do' = he is conflicted, possibly because of Kuki (unconfirmed; do not state it)."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "rough dialect",
+   "register_shift": null,
+   "idiom_or_pun": "つかぁさい = 'please do', ワシ",
+   "subtext": "Mizuno uses 『ピンクエンジェルズ』 as a name the player knows; make it sound like a helpful local."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "male voice (Mizuno)",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴っスね？",
+   "subtext": "'You want the boss, right?'; here 兄貴 means Imaizumi."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "polite to firm",
+   "idiom_or_pun": null,
+   "subtext": "A polite reminder that Jinguji was supposed to come in; the second sentence is a request to hurry."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says sorry about this morning (朝); likely an earlier call or visit that day, keep the vague reference."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり = 'as I thought'",
+   "subtext": "Her tease: he is idle as well; Jinguji answers 0218 that 'as well' is the extra word."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

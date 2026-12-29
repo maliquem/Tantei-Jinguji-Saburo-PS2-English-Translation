@@ -1,0 +1,385 @@
+{
+ "summary": "Toyama Formwork factory (Ichigaya). Jinguji returns to question Toyama, Aiko's old gang friend, about her past. Toyama takes him for a cop and stonewalls unless Jinguji picks the right approach: stay silent about being a cop, question him (Toyama, old Aiko, her family, recent Aiko), or use items on him (card, music, money, coffee, watch, lighter, ring). Reveals: Aiko has known him since junior high (15 years), was the group's tough idol; never spoke of family; quit gang life after a rival couple died in a motorbike crash 3 years ago (rumored murder-suicide, ruled an accident); then went to America (New York), studied counseling and was a top student. Eddie's playing makes him recall that Aiko once flew into a rage over a jazz request. Also holds the cigarette-denial lines, menu lines (Look/Question/Go Out, save prompt) and self-talk lines for when Jinguji arrives from other places.",
+ "tone_profile": "Jinguji's dry first-person narration (past tense) with short self-talk; Toyama is rough, slangy, sullen, suspicious of cops but not hostile to the point of violence; he softens a little when flattered or given coffee. Jinguji is careful and polite in questions, blunt in narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "tense, wary",
+   "pacing_hint": "arrival variants: Toyama greets him by visit count, each reaction short"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0043",
+   "mood": "neutral",
+   "pacing_hint": "cigarette-denial and entry lines, mostly ready"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0082",
+   "mood": "reflective",
+   "pacing_hint": "self-talk by what Jinguji did before arriving; two short boxes each"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0187",
+   "mood": "tense, comic",
+   "pacing_hint": "item use: each item gets a short exchange; Toyama's reactions are the punchline"
+  },
+  {
+   "start_line_id": "0188",
+   "end_line_id": "0209",
+   "mood": "neutral",
+   "pacing_hint": "menu and exit lines"
+  },
+  {
+   "start_line_id": "0210",
+   "end_line_id": "0238",
+   "mood": "dry, wry",
+   "pacing_hint": "look-around descriptions, 2-3 short boxes each"
+  },
+  {
+   "start_line_id": "0239",
+   "end_line_id": "0316",
+   "mood": "guarded, then candid",
+   "pacing_hint": "interview: short alternating lines; the motorbike story slows and darkens"
+  },
+  {
+   "start_line_id": "0317",
+   "end_line_id": "0353",
+   "mood": "tense",
+   "pacing_hint": "first meeting: the choice to stay silent or deny being a cop, then being thrown out"
+  }
+ ],
+ "invariants": [
+  "Toyama thinks Jinguji is a cop (マッポ = cops) unless Jinguji denies it; Jinguji can let him believe it or deny it, and denying gets him thrown out. Never call Jinguji an actual cop in narration.",
+  "Aiko and Toyama have known each other for 15 years, since junior high (中坊 = 中学生). Toyama is 30 and was in love with her once; she was tough and kept men away.",
+  "Aiko never talked about her family to anyone in the group; Toyama knows nothing about her family.",
+  "Quit-gang story: about 3 years ago a rival (a man) kept pestering Aiko; they 'taught him a lesson'; later he died with his girlfriend in a motorbike crash (the woman thrashed about while they argued two-up). Rumor of murder-suicide (無理心中) but ruled an accident. It hit Aiko hard though she did nothing directly; she quit the life. Do not link this to her parents; Jinguji does not know that yet.",
+  "Aiko left for America the month after the accident, stayed 3 years (as the original says), settled in New York after wandering, wrote after a year, studied counseling and was an excellent student. Reason given: no acquaintances there; staying comfortable with her friends would have ruined her.",
+  "Toyama has run this formwork factory alone for about a year, independent from his old boss (親方). He insists it is a straight business built with honest work. He is married (S10_029/0187, sheepish).",
+  "Eddie's scat means nothing to Toyama; the performance track makes him say it is jazz and recall that Aiko once raged at someone who requested a tune like it in a shop, and did not speak to that person for a week: she hates jazz and people who play it. This hints she knows the music.",
+  "Jinguji left a message last night with Karasuhama to pass to Kuma (熊さん) and is waiting for a phone call; he feels he has always been a burden to Kuma.",
+  "The Lifeboat five attacked Jinguji (arm hurt, now healed). He did not go to hospital, which would have been a disaster for his work, and he treats the fact that they carried out another assault as an advantage over them.",
+  "Jinguji uses the lines about not smoking in a workshop; wood plus an old extinguisher (a fire risk) is the setting. The extinguisher joke: he asks if he came to sell extinguishers.",
+  "Titles of targets and menu labels must match the other Lifeboat and map blocks: Look, Don't Look, Question, Hold Off, Go Out, Cancel, Surroundings, Man, Toyama."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "the unnamed man (Toyama)",
+   "addressee": "Jinguji",
+   "register_level": "curt, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label is 男 (man): Jinguji has not yet confirmed it is Toyama. Keep him anonymous in this box."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rough street talk",
+   "register_shift": null,
+   "idiom_or_pun": "「また来やがったのか」 rude 'you came back again'",
+   "subtext": "Four arrival variants by visit number: each shows more resignation (spits, glares, groans, laughs and scratches his head). Keep each reaction distinct, rude but weary."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0013 and 0014 are one speech: the quote is left open at the end of 0013 in the original, and 0014 closes it."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Last night's message to Karasuhama' = he asked Officer Karasuhama to pass word to Kuma (Kumano); no phone from Kuma yet."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": "「因果な商売」",
+   "subtext": "因果な = unlucky, thankless; the detective's trade forces him to dig into painful pasts."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aiko in New York echoes Jinguji's own distant past there; vague on purpose, do not add details."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「死活問題」",
+   "subtext": "Being hospitalized would be a life-or-death problem for his work and money, so he is relieved the arm healed."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'advantage' over the five: they committed assault again and he has not pressed charges; he keeps it in reserve."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Handing over a business card would reveal him as a private detective and make Toyama clam up; he plans to bluff (ready box in 0101 says the same)."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Toyama",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toyama still thinks Jinguji is a cop; Jinguji lets the mistake stand."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "「ゴソゴソ」",
+   "subtext": "'What are you fumbling around for?' Jinguji is rummaging in his pocket for the item."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'One of us' = one of the old gang requested a jazz-like tune in some shop; Aiko then did not speak to that person for a week. 「口きかなかった」 = silent treatment."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Aiko (quoted by Toyama)",
+   "addressee": null,
+   "register_level": "vehement, slangy quote",
+   "register_shift": null,
+   "idiom_or_pun": "「へドが出る」 (へド = ヘド, 'it makes me puke')",
+   "subtext": "Aiko's hatred of jazz, quoted in Toyama's words; the original has the unconventional spelling へド for ヘド."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "offended, slangy",
+   "register_shift": null,
+   "idiom_or_pun": "「はした金」 pocket change; 「口を割る」 spill",
+   "subtext": "Jinguji showed his wallet; Toyama takes it as a bribe attempt and is insulted by the small sum. Jinguji apologizes."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendlier",
+   "register_shift": "softer after the coffee",
+   "idiom_or_pun": "「親方」",
+   "subtext": "He went independent from his boss craftsman (親方) and built this factory; do not call the boss 'yakuza boss'."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The item shown is not named in the text; Toyama recognizes it but gives nothing away ('Yeah… sort of'). Do not name the item."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "casual, nosy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toyama asks whether the watch is genuine; Jinguji can say real (Toyama hates rich people) or fake (Toyama warms to his vanity: a man has to put on a front)."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "「スケ」 = girlfriend (slang)",
+   "subtext": "He asks if the (woman's) ring belongs to Jinguji's girlfriend; Jinguji says he is single. Toyama then advises settling down and blushes when asked if he is married."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, jokey",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Old fire extinguisher in a lumber workshop; 0215 jokes that he came to sell extinguishers."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「作業代」",
+   "subtext": "Typo in the original for 作業台 (workbench); translate as workbench."
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "「マッポ」 old slang for cops",
+   "subtext": "Used for 'cops'; the glossary says 'cops'. Keep the rude slang flavor in English."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「足は洗った」",
+   "subtext": "'Washed his hands of it' = left the criminal life (Toyama's answer in 0250 calls his past 'playing the delinquent', やんちゃ; keep it light)."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "「デコスケ」 old slang for cops",
+   "subtext": "Box is left open in the original (no closing quote); 0259 continues the speech. 'That's a cop's stock line.'"
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "「中妨」 typo for 中坊 (junior-high kid)",
+   "subtext": "'Since junior high... it's already 15 years' and he feels like an old man (オヤジ)."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if she had no steady boyfriend, even later; Toyama says a few, but she always threw them out."
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Said of Aiko's friends: nobody pokes into anyone's sore spots, so it is comfortable. Toyama hears it as a jab at himself (0271); Jinguji apologizes."
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Probably because that guy died.' Toyama answers the 'why did she quit' question one question at a time because he is 'not smart' (0284)."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「可愛がってやった」 'showed him some love' = beat him up",
+   "subtext": "Jinguji guesses the gang beat the man up; Toyama half admits it ('well, something like that')."
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "slangy, fumbling",
+   "register_shift": null,
+   "idiom_or_pun": "「無理・・・何とか」 (he cannot remember 無理心中)",
+   "subtext": "He half-remembers the word; Jinguji supplies 無理心中 (murder-suicide). It was officially an accident."
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "「潮時」",
+   "subtext": "It hit her harder than being hurt herself, though she did nothing directly; 'time to quit' when you start feeling that."
+  },
+  {
+   "line_id": "0308",
+   "resolved_subject": "Toyama (quoting Aiko)",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aiko's reason for America: there were no acquaintances there. Jinguji reacts in 0309 ('Hm?'); the logic comes in 0310: comfort would ruin her."
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is polite to a stranger (名前を確認してから) and gives only his surname."
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Toyama",
+   "addressee": null,
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "「マッポか」",
+   "subtext": "He assumes 'cop' on hearing 'Hibino Aiko' and a plain-clothes man. Jinguji can say nothing (0327) to let it ride."
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "very rough",
+   "register_shift": null,
+   "idiom_or_pun": "「おめえ」",
+   "subtext": "If Jinguji denies being a cop, Toyama gets angry and throws him out: 'then what the hell are you? Don't walk into my factory.'"
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "「マッポの匂い」",
+   "subtext": "'I can tell a cop by the smell'; second visit. If Jinguji stays silent, 'figured as much' (図星)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

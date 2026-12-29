@@ -1,0 +1,57 @@
+{
+ "summary": "Copy of S47_000's front part with Manami as the host (same game, casual voice); boxes are mostly prefilled from S46_001.",
+ "tone_profile": "Manami: casual, teasing, as in S46_001.",
+ "beats": [
+  {
+   "start_line_id": "S47_001/0000",
+   "end_line_id": "S47_001/0022",
+   "mood": "casual",
+   "pacing_hint": "ask, continue, bets, results"
+  }
+ ],
+ "invariants": [
+  "Boxes equal to S46_001 / S47_000 are prefilled; translate the rest in Manami's casual voice and keep the same terms as S46_001.",
+  "0003 has no speaker name and is in quotes: it is the host's 'continue the game?' question (in this file Manami's, casual).",
+  "0014 and others lack a closing 」 in the original: the speech continues in the next box.",
+  "Manami says 'Jinguji', not 'Mr. Jinguji'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Manami (host)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "speaker label is — but the text is her question in quotes",
+   "idiom_or_pun": null,
+   "subtext": "labeling slip; translate as her casual question"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reacts to a small bet: 'is that all?' (compare S46_001/0016: それしか vs それだけしか)"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "win line, same sense as S46_001/0020"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Aww, I lost' like S46_001/0022"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,135 @@
+{
+ "summary": "Bar Kasumi again, in a different state: a short welcome, bar chatter, items, the bottle exchange, opening bottles, and Manami's umbrella personality test (choices: wait for the rain to stop, run, buy an umbrella, call an acquaintance, take a taxi), plus jukebox, cards and darts. Most boxes repeat S07_004.",
+ "tone_profile": "Warm, lazy, affectionate; Manami teasing, Kasumi gentle and concerned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "welcome",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0297",
+   "mood": "comfortable lingering and item chatter",
+   "pacing_hint": "two-to-six line mini scenes"
+  },
+  {
+   "start_line_id": "0298",
+   "end_line_id": "0554",
+   "mood": "bottle system and drinking",
+   "pacing_hint": "explanatory then gentle"
+  },
+  {
+   "start_line_id": "0555",
+   "end_line_id": "0671",
+   "mood": "tired mood and the personality test",
+   "pacing_hint": "Manami's quiz, then each result"
+  },
+  {
+   "start_line_id": "0672",
+   "end_line_id": "0776",
+   "mood": "bar corners and games",
+   "pacing_hint": "descriptive narration"
+  }
+ ],
+ "invariants": [
+  "Same bar rules as S07_004: coin rates 100/500/1000/2000/3000, {v} = coin count.",
+  "The test: it suddenly rains and he has no umbrella. Results: waiting = cautious, loses chances; running = acts quickly, easygoing optimist; buying an umbrella = influenced by others, hides doubt; phoning someone = dependent, gives up before shrugging it off; taxi = conscientious, a little nervous, stubborn finisher, 'a model detective'.",
+  "The taxi result box (0666) quotes the menu label of 0661; the English must match it.",
+  "Kasumi mentions Manami's test in 0563 as something he already tried."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0555",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, caring",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れ = tired",
+   "subtext": "she reads his state at a glance"
+  },
+  {
+   "line_id": "0558",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "何でも見透かされている = 'you see right through me'",
+   "subtext": null
+  },
+  {
+   "line_id": "0563",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "心理テスト = personality test (the umbrella quiz)",
+   "subtext": null
+  },
+  {
+   "line_id": "0618",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "playful quiz voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sets the scene: sudden rain, no umbrella"
+  },
+  {
+   "line_id": "0627",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "reading the result",
+   "register_shift": null,
+   "idiom_or_pun": "開き直る = to shrug and brazen it out; 開き直り度 = how readily he does so",
+   "subtext": null
+  },
+  {
+   "line_id": "0636",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "reading the result",
+   "register_shift": null,
+   "idiom_or_pun": "楽天家 = optimist",
+   "subtext": null
+  },
+  {
+   "line_id": "0640",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "所詮 = 'after all'",
+   "subtext": "he dismisses the test but is a little shaken"
+  },
+  {
+   "line_id": "0666",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "quiz voice",
+   "register_shift": null,
+   "idiom_or_pun": "タクシーに乗るを選んだ = 'chose Take a Taxi'; must match the menu label (0661)",
+   "subtext": null
+  },
+  {
+   "line_id": "0668",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "approving",
+   "register_shift": null,
+   "idiom_or_pun": "探偵の鑑 = 'a model detective'",
+   "subtext": null
+  },
+  {
+   "line_id": "0670",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "内心ほっとした = 'secretly relieved'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

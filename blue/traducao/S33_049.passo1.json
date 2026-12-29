@@ -1,0 +1,88 @@
+{
+ "summary": "Jinguji meets the suspect, a defiant girl. She claims an alibi: from 7:05 she borrowed the Building B key and walked to Building B and back for plywood; round trip 90 minutes because the schoolyard is under construction. She gives a precise timeline thanks to a new watch. Jinguji lets her go, doubting the alibi.",
+ "tone_profile": "Teen defiance versus Jinguji's easy, patient manner; principal scolds, then is quieted. Clipped, snappy girl; Jinguji friendly but sharp.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "tense, defiant",
+   "pacing_hint": "short barbs; she bursts out with the alibi"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0031",
+   "mood": "calm questioning",
+   "pacing_hint": "the timeline, step by step"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0047",
+   "mood": "suspicious",
+   "pacing_hint": "she leaves; Jinguji hints at doubts"
+  }
+ ],
+ "invariants": [
+  "The girl's timeline: plywood ran out around 7:00; she left the classroom about 7:00; reached the teachers' room about 7:05 (the night-duty teacher lent the Building B key); walked to B; got back to A with the plywood about 8:30; back in the classroom about 8:35; returned the key about 8:45.",
+  "Round trip A-B on foot takes 90 minutes because the schoolyard is under construction (0016).",
+  "She remembers times well because she bought a new watch the day before.",
+  "The key to B is from the teachers' room (職員室); the night-duty teacher saw her.",
+  "Jinguji tells the principal he'll investigate the school; the alibi may not hold ('if it's as she says')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "suspect",
+   "addressee": "Jinguji",
+   "register_level": "rude, teenage",
+   "register_shift": null,
+   "idiom_or_pun": "あんた誰よ = who the hell are you",
+   "subtext": "Cheeky; not crude."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "principal",
+   "addressee": "suspect",
+   "register_level": "scolding, pompous",
+   "register_shift": null,
+   "idiom_or_pun": "キミィ！！ = stern 'young lady!'",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "principal",
+   "register_level": "polite, firm",
+   "register_shift": "uses 私 to the principal, 俺 later with the girl in S33_052",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "suspect",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'徒歩で往復９０分' = the walking round trip is 90 minutes (the detour)."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "suspect",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "= 0008 (her silence)."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "principal",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あの子の言う通りのアリバイがあったらですが' = if she really has that alibi (he doubts it)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

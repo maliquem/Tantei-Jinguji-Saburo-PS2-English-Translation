@@ -1,0 +1,109 @@
+{
+ "summary": "The pier at Hayama Marina, where big cruisers are moored. Jinguji looks for Tsutsumi's boat: checks several cruisers (one shows only 'APOC', one is the Hiryu), then spots the APOCALYPSE. Includes the return after Toba drops him at the pier ('Looking forward to the song'). Surroundings, sky, cruisers, menus.",
+ "tone_profile": "Dry noir; slow observation, mild wit (the cat needs a name; executives and recession).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "searching / aftermath of meeting Toba",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0019",
+   "mood": "dry comic",
+   "pacing_hint": "cigarette business; no vending machine here"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0145",
+   "mood": "reflective recap and menus",
+   "pacing_hint": "thought pairs; many repeats"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0160",
+   "mood": "neutral menu",
+   "pacing_hint": "flat"
+  },
+  {
+   "start_line_id": "0155",
+   "end_line_id": "0186",
+   "mood": "wry description and search",
+   "pacing_hint": "slow; target by target"
+  }
+ ],
+ "invariants": [
+  "Jinguji is looking for the boat Tsutsumi described (an Eddie fan's cruiser named APOCALYPSE).",
+  "The cruiser marked 'APOC' (partial) is a different boat; the spelling is similar but letters are missing.",
+  "The cruiser named 飛龍 (Hiryu) is another boat, not the one he wants.",
+  "After the meeting Toba put Jinguji back on the pier and said he looked forward to the song, then sailed out again (so the boat is at sea in the later-visit branch).",
+  "No vending machine near the pier."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「浅橋」 is a typo for 桟橋 (pier).",
+   "subtext": "he returned to the pier."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Toba says the quoted line",
+   "addressee": "Jinguji",
+   "register_level": "quoted speech inside narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm looking forward to the song' = Toba is waiting for Jinguji to find Eddie's song; unspoken threat/interest."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "Boat name is only {c2}ＡＰＯＣ{c0}: keep those four letters and the color marks.",
+   "subtext": "similar to APOCALYPSE but incomplete, so it is another boat."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「飛龍」 = 'flying dragon'; keep the name Hiryu and let the joke show: a flying-dragon name for a boat on the sea.",
+   "subtext": "'a name that does not suit a cruiser'."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he should name the stray cat, which has no name; callback to the cat leitmotif."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, metaphor",
+   "register_shift": null,
+   "idiom_or_pun": "'a pot lid made of cloud' (雲のなべぶた).",
+   "subtext": "heavy low sky."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "choice label",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "葉山マリーナ前 here and 葉山マリーナ入口 in S08_038 are the same place (the marina entrance): use one English label."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

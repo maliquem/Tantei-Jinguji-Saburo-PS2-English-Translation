@@ -1,0 +1,18 @@
+{
+ "summary": "Park South Side at night; unready: arrival 0000-0002, Under the Footbridge menu line 0123, Surroundings 0130, some descriptions of the buildings.",
+ "tone_profile": "Night, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0151",
+   "mood": "quiet night",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Place label: Park South Side; the footbridge here is the same place as the next night block.",
+  "0001 means he climbed stairs and came back from under the pedestrian walkway."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

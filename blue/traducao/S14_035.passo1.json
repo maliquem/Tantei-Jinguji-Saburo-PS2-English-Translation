@@ -1,0 +1,28 @@
+{
+ "summary": "Forensics at night. Miyoshi nearly asleep. Unready: arrival, her answers and the dozing scene (0191-0198), Surroundings in the PC target. Boxes marked = reuse S14_027 exactly.",
+ "tone_profile": "Comic, tired.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0206",
+   "mood": "tired, comic",
+   "pacing_hint": "short exchanges"
+  }
+ ],
+ "invariants": [
+  "Miyoshi is so tired she dozes mid-conversation; Jinguji tells her to hang in there.",
+  "0182 differs from S14_027/0183 only slightly (珍しいなぁ)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0195",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, drowsy",
+   "register_shift": null,
+   "idiom_or_pun": "ふにゃ = a sleepy mumble",
+   "subtext": "She wakes with a drowsy sound; her answer in 0198 is a sleepy 'yes'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,894 @@
+{
+ "summary": "Day Abe flees, then dies; Jinguji's office hub, non-linear. Youko's cover-ups for his birthday (Feb 6) leak out; news of Abe's fall and suicide note arrives by phone; he calls Mikasa House (clerk Konishi) posing as Mitsuki's helper and learns lease facts on Takehiko's Shimizusou room, then calls Mitsuki, who stonewalls. Youko arranges Fumie's visit.",
+ "tone_profile": "Dry, tired noir in Jinguji's narration; warm, gently teasing office banter with Youko; polite, probing phone work with Konishi; guarded, clipped Mitsuki; unease after Abe's death (relief mixed with doubt).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "quiet, restless office",
+   "pacing_hint": "short exchanges; Youko supportive, Jinguji distracted by Abe"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0057",
+   "mood": "numb, smoke-hazed reflection",
+   "pacing_hint": "one or two short thoughts per smoke; keep each different"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0154",
+   "mood": "light, mysterious errand",
+   "pacing_hint": "quick; Youko puzzled by the gift request, no reveal"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0191",
+   "mood": "shock, then flat relief with lingering unease",
+   "pacing_hint": "Youko relays the call in broken, halting lines; Jinguji terse"
+  },
+  {
+   "start_line_id": "0209",
+   "end_line_id": "0225",
+   "mood": "gently comic",
+   "pacing_hint": "phone book was on Youko's own desk; she is embarrassed"
+  },
+  {
+   "start_line_id": "0233",
+   "end_line_id": "0268",
+   "mood": "warm, teasing, birthday subtext",
+   "pacing_hint": "Youko evasive about shopping and celebration; Jinguji oblivious"
+  },
+  {
+   "start_line_id": "0269",
+   "end_line_id": "0300",
+   "mood": "professional, polite pretext",
+   "pacing_hint": "phone manner, pauses (・・・) for dialing"
+  },
+  {
+   "start_line_id": "0301",
+   "end_line_id": "0383",
+   "mood": "methodical Q&A, growing suspicion of Mitsuki",
+   "pacing_hint": "one question per menu item; short factual answers"
+  },
+  {
+   "start_line_id": "0384",
+   "end_line_id": "0418",
+   "mood": "tense, cold",
+   "pacing_hint": "Mitsuki curt and dodging; Jinguji courteous and probing"
+  },
+  {
+   "start_line_id": "0419",
+   "end_line_id": "0480",
+   "mood": "warm, caring",
+   "pacing_hint": "Youko worries about him; sets up Fumie's visit; her phone call is one-sided"
+  }
+ ],
+ "invariants": [
+  "Abe has fled (before the news) and is later found dead after falling from a building; police treat it as suicide or homicide but suicide is likely; a note reads 'I'm sorry for what I did' (「申し訳ない事をした」), nothing more specific.",
+  "Abe admitted nothing about 横流し (diverting drugs) in questioning and police have no evidence. Head Nurse Takagi, after learning he died, told everything: she helped steal drugs on Abe's orders but was never told about the diversion.",
+  "Jinguji says nothing is truly settled ('we still know nothing'), Youko says it can be considered resolved; he agrees Abe can no longer harm Hazuki and the others.",
+  "Today is Jinguji's birthday (Feb 6, age 32, 'this age'); he never celebrates. Youko is secretly buying a present at the South Exit (revealed only later); do not reveal it in her evasive lines.",
+  "The phone book was on Youko's desk; she thought it was in the study.",
+  "Konishi of Mikasa House (Shin-Okubo branch) handled Kitagawa Takehiko's lease. Jinguji poses as someone Takehiko's wife Mitsuki asked to handle the aftermath (a pretext).",
+  "Takehiko's address: Shimizusou, room 101, Okubo 1-chome; the landlady lives on the same grounds. Rent 35,000 yen, no bath. Deposit 2 months, key money 1 month; at move-in also 2 months' rent, 1 month agency fee, and consumption tax: total over 200,000 yen.",
+  "Lease date last Feb 1; rent began Feb 1, so he actually moved in during January last year.",
+  "Guarantor: Kazuharu Nitta (にった かずはる), president of Nitta Auto Repair (新田整備), Hyakunincho 2-chome, home and workshop behind Fukushi Kaikan. Takehiko worked there as a mechanic (整備工), a big change from his old job.",
+  "First payment was in cash. Takehiko never came to the agency's office; Mitsuki came to sign and said her husband was busy. Her workplace is not in the records.",
+  "Mitsuki does not know Takehiko's birthday or the apartment's address, yet she signed the lease: the contradiction that bothers Jinguji.",
+  "Mitsuki gives no schedule and will not meet; Fumie had phoned her earlier and complained they barely spoke.",
+  "Fumie lives in Sakura, Chiba, about two hours by train; she says she will come to the agency herself."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji; 奴 = Abe",
+   "addressee": "Youko",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no leads yet, only the need to find him"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Fumie (北川さん) , her appearance",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'when I met her at the hospital' = Fumie looked far worse then; she has improved since"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko hoping Fumie recovers; 息子さん = Takehiko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gentle concern"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, to assistant",
+   "register_shift": null,
+   "idiom_or_pun": "電話帳 = phone book",
+   "subtext": "he wants Mikasa House's number"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "煙草どころじゃない = not even in the mood to smoke",
+   "subtext": null
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Abe: fled, then died",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "this smoke line is for after the death news (逃亡・・・そして、死亡)"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "doubts that Abe's death really ended it"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "narration; 北川文枝の事 = Fumie's request",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he had not yet formally accepted her job; 依頼を受ける = take her job"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "紫煙 = literary 'smoke'",
+   "subtext": null
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he left the contact with Fumie to Youko"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お歳暮 = year-end gift items",
+   "subtext": "he wants an unopened gift as an ice-breaker for someone he will visit; recipient not named"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'we don't drink instant here', a small pride in her real coffee"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いいきっかけ作り = a good way to break the ice",
+   "subtext": "he does not explain; Youko baffled (？？？)"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "cut off by the ringing phone",
+   "idiom_or_pun": null,
+   "subtext": "'行ってらっしゃい' trailing off"
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Youko, speaking to Dr. Ninomiya; 葉月ちゃん = Hazuki",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いらして = Hazuki is here or was just here (ambiguous); Youko is surprised by the news that follows (ええ！？)"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Youko listening to Ninomiya",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko speaks only her half; the others (0161-0168) are reactions, not answers to Jinguji"
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Abe, vice director",
+   "addressee": "Jinguji",
+   "register_level": "polite, subdued",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "遺体で見つかった = found dead"
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "police",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "自殺と他殺の両面 = both suicide and homicide",
+   "subtext": "leaning to suicide"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Abe wrote the note",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the note's wording is unspecific: apology without naming the deed"
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "婦長 = Head Nurse Takagi",
+   "addressee": "Youko",
+   "register_level": "casual, probing",
+   "register_shift": null,
+   "idiom_or_pun": "吐く = spill, confess",
+   "subtext": null
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Takagi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she admits helping steal the drugs, not the diversion; 'it seems' (ようです) = Youko relaying second-hand"
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Youko, 'we'",
+   "addressee": "Jinguji",
+   "register_level": "polite, hopeful",
+   "register_shift": null,
+   "idiom_or_pun": "一応 = more or less",
+   "subtext": "asking permission to feel it is over"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Abe; 葉月達 = Hazuki and her friends",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "only comfort he admits: Abe can no longer hurt them"
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "良かったという言い方 = saying 'good' about a death",
+   "subtext": "relief, with some guilt at feeling it"
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ただ・・・ trails off: unspoken doubt"
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "internal, wry",
+   "register_shift": null,
+   "idiom_or_pun": "灯台下暗し = it is darkest under the lighthouse (you miss what is right beside you)",
+   "subtext": null
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'unusual for you' softens it"
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "俄然（がぜん）= suddenly, all at once",
+   "subtext": null
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "天職 = a true calling",
+   "subtext": "at first he never thought she suited detective work"
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "華やいだ表情 = bright, radiant look",
+   "subtext": "she is excited about something; he blames his imagination (0239)"
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = for now, as a first step",
+   "subtext": "二宮院長's report is the Hazuki case, already finished"
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "南口 = South Exit of Shinjuku Station; she is buying his present (not stated)"
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "East Exit is nearer and he does not see why she goes south"
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "flustered; hiding the reason"
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Youko, 'celebration'",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さっきの話 = an earlier conversation; お祝い = celebration for his birthday"
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'no deeper meaning' protests too much"
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hazuki had offered or hinted earlier about buying him a present (see 0259 and S06_011)"
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "後が怖い = I'd dread what comes after",
+   "subtext": "Hazuki would tease him about it or demand something back"
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "熊野さんあたり = 'someone like Kumano'",
+   "subtext": "Kumano as a possible celebrant; Jinguji doubts it (0263)"
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the one call is to Mikasa House"
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "unnamed woman at Mikasa House",
+   "addressee": "Jinguji",
+   "register_level": "polite, business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "label 女の声; the first number is the main office, she redirects him to the Shin-Okubo branch"
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Jinguji",
+   "addressee": "branch woman",
+   "register_level": "polite, businesslike",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks about the cancellation (解約) of Takehiko's apartment"
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a high-pitched man's voice: Konishi"
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite, salesman",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "私、北川さんの担当 = handled Mr. Kitagawa's contract"
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Jinguji",
+   "addressee": "Konishi",
+   "register_level": "formal, deferential",
+   "register_shift": null,
+   "idiom_or_pun": "後始末 = clearing up the affairs",
+   "subtext": "a pretext: he claims Mitsuki asked him; not true as stated"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ご愁傷様 = my condolences",
+   "subtext": null
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Jinguji, 'your trouble'",
+   "addressee": "Konishi",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he guesses Mitsuki caused problems; その節 = at that time"
+  },
+  {
+   "line_id": "0297",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite, discreet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he excuses her but confirms there was friction (see 0299 一悶着)"
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Jinguji",
+   "addressee": "Konishi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the wife does not know the address (true, confirmed later)"
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite, puzzled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "it is odd that she does not know, since she signed the contract"
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "contract Feb 1, rent from Feb 1, so he moved in during January"
+  },
+  {
+   "line_id": "0316",
+   "resolved_subject": "real estate practice",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "日割り = daily proration",
+   "subtext": "if someone moves in late in a month, the contract starts the next month"
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite, reluctant",
+   "register_shift": null,
+   "idiom_or_pun": "守秘義務 = confidentiality duty",
+   "subtext": "he breaks the rule 'just this once'"
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "guarantor Nitta",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "勤め先の社長さん = the president of where he worked",
+   "subtext": null
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "整備工 = auto mechanic",
+   "subtext": "contrast with Takehiko's earlier white-collar job"
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "風呂なし = no bath",
+   "subtext": "'not cheap for what it is, just average for a bathless unit'"
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "手数料 = agency fee",
+   "subtext": "2 months' rent + 1 month's fee + tax, on top of deposit and key money"
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Takehiko, first payment",
+   "addressee": "Konishi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks if he paid in cash; Konishi confirms"
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takehiko never came to the office"
+  },
+  {
+   "line_id": "0362",
+   "resolved_subject": "Mitsuki signed the lease",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奥さん = Mitsuki; she said her husband was busy at work"
+  },
+  {
+   "line_id": "0370",
+   "resolved_subject": "Konishi",
+   "addressee": "Jinguji",
+   "register_level": "polite, suspicious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he starts to doubt the claim that the wife sent him"
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "あの女 = Mitsuki",
+   "addressee": null,
+   "register_level": "internal, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0382",
+   "resolved_subject": "Mitsuki, who did not know his birthday or the address",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "誕生日も知らない夫 = a husband whose birthday she did not know; draws on an earlier scene"
+  },
+  {
+   "line_id": "0384",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "手始め = first step",
+   "subtext": "Mitsuki will be the hardest to crack"
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "unnamed woman",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she answers without giving her name; Mitsuki herself (0390)"
+  },
+  {
+   "line_id": "0389",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks by given name, 美月さん"
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, wary",
+   "register_shift": "guarded, drops the polite hostess voice",
+   "idiom_or_pun": null,
+   "subtext": "first-person あたし, not 私; no professional smoothness yet"
+  },
+  {
+   "line_id": "0393",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he says he acts for Takehiko's mother (not true as phrased: he works for Fumie)"
+  },
+  {
+   "line_id": "0397",
+   "resolved_subject": "Fumie complained",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks whether Mitsuki was rude to her on the phone"
+  },
+  {
+   "line_id": "0400",
+   "resolved_subject": "Fumie, just bereaved",
+   "addressee": "Mitsuki",
+   "register_level": "formal, conciliatory",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'forgive her small things'"
+  },
+  {
+   "line_id": "0402",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, impatient",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trailing-off 'is that all'"
+  },
+  {
+   "line_id": "0403",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "some sound on the line interrupts; its source is not stated; keep it vague"
+  },
+  {
+   "line_id": "0404",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "casual, annoyed",
+   "register_shift": null,
+   "idiom_or_pun": "んもう = ugh/honestly",
+   "subtext": "annoyed by whatever the sound is; then asks him to hold"
+  },
+  {
+   "line_id": "0407",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, curt",
+   "register_shift": "politer (です) once she is back",
+   "idiom_or_pun": null,
+   "subtext": "'I'm busy'"
+  },
+  {
+   "line_id": "0408",
+   "resolved_subject": "Jinguji, on Fumie's behalf",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "ご挨拶 = a courtesy visit",
+   "subtext": "a pretext to meet her"
+  },
+  {
+   "line_id": "0411",
+   "resolved_subject": "Mitsuki's outing",
+   "addressee": "Mitsuki",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お仕事 = her night job (hostess)"
+  },
+  {
+   "line_id": "0412",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'yes, well': does not confirm"
+  },
+  {
+   "line_id": "0414",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "polite, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "refuses to give any time"
+  },
+  {
+   "line_id": "0417",
+   "resolved_subject": "Mitsuki hung up",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0427",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "葉月から聞いた話 = what Hazuki told them earlier (unspecified in this block)"
+  },
+  {
+   "line_id": "0436",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'as for talking...': he has nothing to say"
+  },
+  {
+   "line_id": "0443",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, caring",
+   "register_shift": null,
+   "idiom_or_pun": "気分転換 = a change of mood",
+   "subtext": "she thinks he is worn down by the Abe affair"
+  },
+  {
+   "line_id": "0445",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "ケリ = settled, over",
+   "subtext": "'whatever shape it took'"
+  },
+  {
+   "line_id": "0450",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he hands over the number of his new client (Fumie)"
+  },
+  {
+   "line_id": "0452",
+   "resolved_subject": "Fumie",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "新しい依頼人 'met at the hospital' = Fumie; he had told her he would call when the work was done"
+  },
+  {
+   "line_id": "0456",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "working keeps him afloat; 'if I do it, I give it everything'"
+  },
+  {
+   "line_id": "0461",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fumie insisted on coming herself; Youko told her it was unnecessary"
+  },
+  {
+   "line_id": "0464",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sakura, Chiba; about two hours by train"
+  },
+  {
+   "line_id": "0472",
+   "resolved_subject": "Youko",
+   "addressee": "Fumie",
+   "register_level": "formal business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "her surname Misono (御苑)"
+  },
+  {
+   "line_id": "0475",
+   "resolved_subject": "Jinguji wants to talk",
+   "addressee": "Fumie",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offers to visit her; Fumie declines (0477)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

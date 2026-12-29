@@ -1,0 +1,297 @@
+{
+ "summary": "Jinguji's office, morning June 16. He comes home to the sleeping cat and waits for Kuma's call. State-dependent boxes repeat the same worries as S10_000. The phone rings: first Kobayashi (calling for Kuma, who is under Kuki's watch) takes Jinguji's request about Aiko's record, then calls back: Aiko was a serious delinquent (extortion, assault, reckless driving, drugs; juvenile guidance and arrests from her teens); the name that appears in old and new records is Kouji Toyama, 30, Ichigaya 1-chome, inside Toyama Formwork; Kobayashi once interrogated him in the Juvenile Division and warns Jinguji about Kuma's position. Targets: room, table, window, phone, cat.",
+ "tone_profile": "Dry, lonely, mildly comic; Kobayashi loud, vulgar, friendly and keeps count of favors; Jinguji quiet and grateful; sleepy cat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "lazy, wry",
+   "pacing_hint": "cat sounds, spare packs, 'speak of the devil' as the phone rings"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0118",
+   "mood": "waiting, reflective",
+   "pacing_hint": "smoking and waiting for Kuma's call; same story-state thoughts as S10_000"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0173",
+   "mood": "idle",
+   "pacing_hint": "menus, room/table/window/phone descriptions with 'the phone is ringing' variants"
+  },
+  {
+   "start_line_id": "0174",
+   "end_line_id": "0191",
+   "mood": "gruff, favor-trading",
+   "pacing_hint": "Kobayashi's first call: he took the request instead of Kuma; Jinguji names Aiko"
+  },
+  {
+   "start_line_id": "0192",
+   "end_line_id": "0220",
+   "mood": "serious, cautionary",
+   "pacing_hint": "callback: her record, Toyama, a warning about Kuma"
+  },
+  {
+   "start_line_id": "0221",
+   "end_line_id": "0230",
+   "mood": "light",
+   "pacing_hint": "the cat target"
+  }
+ ],
+ "invariants": [
+  "Kobayashi took the request instead of Kuma (0180); Kuma is under Kuki's pressure and cannot move (0181).",
+  "Jinguji owes Kobayashi a meal ('今度おごれ', 0183).",
+  "Jinguji asks about Aiko Hibino's record, not Toyama's; Kobayashi volunteers that Kouji Toyama (戸山浩次), 30, is the name common to old and new records (0203).",
+  "Toyama's address: Ichigaya 1-chome, inside Toyama Formwork Industries (0205).",
+  "Aiko's record from her teens: extortion, assault, reckless driving, drugs; juvenile guidance and arrest history (0199).",
+  "Kobayashi interrogated Toyama several times when he was in the Juvenile Division (0209).",
+  "The call is off the record: Kobayashi reminds Jinguji not to leak (0185-0186)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『奴』",
+   "subtext": "Fond, not rude, about the cat; cat's sex unknown, avoid gender pronouns."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『噂をすれば影だ』 = speak of the devil",
+   "subtext": "He thinks of the call and it rings."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses the call is from Yodobashi (Kuma's station) and puts the cigarette off."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "casual, talking to a cat",
+   "register_shift": null,
+   "idiom_or_pun": "『つれない奴』 = a cold/aloof one",
+   "subtext": "Wry fondness when the cat only sleeps."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『やる気のない探偵所長』 = himself, a half-hearted agency head; self-mockery."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, casual",
+   "register_shift": null,
+   "idiom_or_pun": "男の声 = a male voice",
+   "subtext": "Speaker label is 'male voice' until Jinguji recognizes him in 0176."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, loud",
+   "register_shift": null,
+   "idiom_or_pun": "『烏浜に熊さんへの伝言を頼んだ』",
+   "subtext": "He heard about the message Jinguji left with Karasuhama for Kuma."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, swaggering",
+   "register_shift": null,
+   "idiom_or_pun": "『俺様』 = self-styled big shot; 『脇からかっさらって』 = snatched from the side",
+   "subtext": "He intercepted Jinguji's message meant for Kuma so that Kuma is not drawn in; use the 'this big shot' self-reference."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "『睨みきかされてる』 = being kept under watch; 『仕方ない』",
+   "subtext": "『警部』 = Inspector Kumano, watched by Kuki. 仕方ない = grudging 'no choice'; avoid 'can't be helped'."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "『今度おごれ』",
+   "subtext": "His running phrase: you owe me a meal next time."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『マエ』 = priors (slang for 前科)",
+   "subtext": "Asking about a person's record."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『わかってるだろうが』 = you know it's confidential; 0186 Jinguji promises not to leak."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji gives Aiko Hibino's name and asks for her crimes and arrest history."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "『折り返しかける』 = I'll call you back",
+   "subtext": "He will check and ring back."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "『俺様だ』",
+   "subtext": "Announces himself by his self-reference; no name."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, suspicious",
+   "register_shift": null,
+   "idiom_or_pun": "『お前さん』",
+   "subtext": "He is curious how Jinguji knows the woman."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "『ワル』 = delinquent; 『相当の』",
+   "subtext": "Not known about her now, but she was seriously bad in the past."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, factual",
+   "register_shift": null,
+   "idiom_or_pun": "『暴走行為』 = reckless riding (bike gang); 『補導歴』 = juvenile guidance record; 『目白押し』 = packed in a row",
+   "subtext": "A long list from her teens."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『パクられた』 = got busted",
+   "subtext": "He asks for names of accomplices arrested with her."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A name appearing in both the old and the new records."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "『さすがだな』 = you're good",
+   "subtext": "He praises the idea of cross-checking. Name: Kouji Toyama, 30."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": "wistful",
+   "idiom_or_pun": "『懐かしい名前』",
+   "subtext": "A name he remembers from the Juvenile Division days."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "『俺様のところに来いや』",
+   "subtext": "Offers to explain Toyama if Jinguji comes to see him; keeps the big-shot self-reference."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "serious, low",
+   "register_shift": "drops the swagger",
+   "idiom_or_pun": "『熊さんの事情』",
+   "subtext": "Kuma's position: he is under Kuki's watch; a warning not to drag him in. Do not explain further."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologizes for the trouble; understands the warning."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『とにかく・・・仕事だ。』 = Anyway, work."
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "“そこ” in quotes",
+   "subtext": "The spot where the cat lies (likely Youko's chair); the quote marks mark it as a loaded place."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

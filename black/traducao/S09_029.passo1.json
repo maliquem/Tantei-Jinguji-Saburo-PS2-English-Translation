@@ -1,0 +1,36 @@
+{
+ "summary": "Central Park in winter sun: plaza, pigeons and other targets examined.",
+ "tone_profile": "Jinguji's dry narration of the place: short sentences, small wry asides about smoking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0090",
+   "mood": "quiet, observational",
+   "pacing_hint": "short narration boxes, one object per target"
+  }
+ ],
+ "invariants": [
+  "Plain location/examine scene; no plot facts beyond the notes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0088",
+   "resolved_subject": "pigeons",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Present tense in 0089-0090 is a general truth about city pigeons."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どれも体が黒っぽい = they are all darkish",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,56 @@
+{
+ "summary": "Youko spots a chance, charges off roaring toward the crime and drags Jinguji along, and the clerk shouts after them that they are dining and dashing.",
+ "tone_profile": "Pure slapstick; Youko turns bold and theatrical, Jinguji bewildered.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "Frantic comic escape",
+   "pacing_hint": "Very short lines; Youko's roar is a sound effect"
+  }
+ ],
+ "invariants": [
+  "Youko sees the 'chance' to turn a case into payment for dinner (the payoff is in 057-059).",
+  "The clerk accuses them of dining and dashing (食い逃げ): it is true in effect, they leave without paying.",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "チャンス with a long vowel: she says it with relish: 'This is our chance!'"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "theatrical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko speaks in a dramatic detective-story voice ('A case is calling to us')."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Battle-cry / roar while running; a sound effect, not words."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "the clerk",
+   "addressee": "bystanders",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "食い逃げ = dining and dashing; the clerk, not the manager (店員)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

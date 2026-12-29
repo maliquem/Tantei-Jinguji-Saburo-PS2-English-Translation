@@ -1,0 +1,74 @@
+{
+ "summary": "At Takashina's door at dusk, second variant of S12_018: Jinguji will not leave before speaking with him. Knocking, polite calls ('Are you there, Mr. Takashina?'), Takashina's shouting from inside, bell (cut cable), mailbox, doorknob, window; then map menu (go back / cancel) and save.",
+ "tone_profile": "Stubborn, patient noir narration; Takashina gruff through the door.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "wry, determined",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0114",
+   "mood": "tired",
+   "pacing_hint": "smoking beats about the room"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0167",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0168",
+   "end_line_id": "0232",
+   "mood": "dry, stubborn",
+   "pacing_hint": "door, bell, mailbox, doorknob, window"
+  }
+ ],
+ "invariants": [
+  "Jinguji won't leave until he has spoken to Takashina; he'll try what he can.",
+  "The door is flimsy and badly fitted; the bell cable is cut.",
+  "Takashina answers only with shouts: 'I'm sleeping!' / 'Let me sleep!'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will not leave until he has spoken with Takashina."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite 'いらっしゃいますか' (Are you in?) instead of the blunter 0174 version; change of register = a cooler, more patient approach."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina (behind the door)",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "すいません = excuse me / sorry to disturb",
+   "subtext": "Apologetic, then Takashina shouts again."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "いなかい is a typo for the standard negative form",
+   "subtext": "He can't pick the lock now."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

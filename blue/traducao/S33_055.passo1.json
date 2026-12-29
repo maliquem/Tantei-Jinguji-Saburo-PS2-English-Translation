@@ -1,0 +1,38 @@
+{
+ "summary": "Verdict screen for a top score on the bonus case: Jinguji praises the player as a detective who might rival him, tells them not to be satisfied and to keep improving, and invites another challenge.",
+ "tone_profile": "Jinguji at his most puffed-up and theatrical, speaking directly to the player; warm praise with a push to improve.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "Self-assured, praising, then a nudge",
+   "pacing_hint": "Five short lines, one speech"
+  }
+ ],
+ "invariants": [
+  "Jinguji addresses the player directly ('you').",
+  "Praise: the player's skill is outstanding, maybe on par with Jinguji himself; then 'but' do not rest, keep training; he waits for the next challenge (0001-0004).",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "theatrical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'この俺に匹敵する': he is boasting; 'maybe' hedges it. Keep it playful, not sincere humility."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "commanding, mentor",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "～したまえ is an order in a mentor's voice; keep the lofty teacher tone, not rude."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

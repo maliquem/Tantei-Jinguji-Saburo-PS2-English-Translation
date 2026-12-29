@@ -1,0 +1,114 @@
+{
+ "summary": "Night rain, 11 June. Jinguji comes back to the office building after the police hold and finds Imaizumi (senior underboss, Kanto Meiji-gumi) waiting alone under an umbrella. Imaizumi apologizes, cancels the Gamou job, hands over money, refuses to explain the black-clad men who just called themselves The Pale Horse, and warns Jinguji to drop it. He walks off into the rain. Rest of the block: menu boilerplate and target descriptions (surroundings, building, vending machine, Imaizumi).",
+ "tone_profile": "Jinguji's dry first-person narration, past tense, short sentences, tired and wary. Imaizumi: courteous, stiff, suppressed anger; Jinguji: terse, probing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "weary, then alert",
+   "pacing_hint": "slow arrival, beat of surprise at 0005, name drop 0006-0007"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0021",
+   "mood": "neutral, tense",
+   "pacing_hint": "short menu refusals (cigarettes, notebook, phone, save)"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0058",
+   "mood": "uneasy, watchful",
+   "pacing_hint": "inspect targets; 0048-0058 study Imaizumi's silence and anger"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0101",
+   "mood": "tense, clipped",
+   "pacing_hint": "dialogue with long silences; Imaizumi shuts the door on the case; ends on 'The mystery only deepens'"
+  }
+ ],
+ "invariants": [
+  "Place and time: outside Jinguji's office building (office on the 6th floor), night, rain, right after his release and the encounter with the black-clad men. Imaizumi is alone, umbrella up, and waited outside the building on purpose.",
+  "Imaizumi knows Jinguji was held by the police (0062-0064); the man killed (Gamou) was one of Imaizumi's own gang members. Jinguji says so to his face.",
+  "Imaizumi apologizes and CANCELS his own job (the Gamou background check) and gives money 'up to today'. Branch 0072-0073: the sum includes the advance Jinguji earlier refused plus extra; branch 0074: it is the rest of the advance. 'This time take it properly.'",
+  "'The Pale Horse' = the black-clad men's name for themselves (0058). Imaizumi reacts to 'black-clad' (0081), silently admits he knows them (0083-0084), but gives no information and does not confirm they killed Gamou (0085-0086). Do not reveal more than that.",
+  "Imaizumi's warning: stay out of this and away from them; otherwise it could be worse than this time (0087-0089). He never meant Jinguji to get involved: the job was only the Gamou check (0093-0094).",
+  "Imaizumi says 'we' (アタシら) = the Meiji-gumi will handle it from here. Pronoun アタシ = plain 'I'. Imaizumi calls him 'Mr. Jinguji'; Jinguji calls him 'Imaizumi' bare and uses おまえ 'you'.",
+  "Fixed items: 'Save your investigation up to here?' / Yes / No; 'Not right now.'; cigarettes: 'I was out of cigarettes.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You knew I'd been arrested': he is testing whether Imaizumi's visit is only an apology."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Gamou",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おまえのところの組員 = a man from your outfit",
+   "subtext": "Reminds Imaizumi the victim was his own man, so he surely knew."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My request this time': the job itself, not the money. 'Forget it' = cancellation."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "色つけて = add a little extra",
+   "subtext": "Branch where Jinguji had refused the advance earlier."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We' = Meiji-gumi; from here it is family business, no outsiders."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "片足突っ込んだ = already has a foot in it",
+   "subtext": "He is already involved; asks for information in return."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "片足も突っ込ませる気はなかった picks up the idiom: not even one foot",
+   "subtext": "Keep the foot/foot echo if the English idiom allows."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "drops the polite ending",
+   "register_shift": "です/ます to plain だ",
+   "idiom_or_pun": null,
+   "subtext": "Final blunt line: 'It's for your own good.' Then he leaves without waiting for an answer (0099)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

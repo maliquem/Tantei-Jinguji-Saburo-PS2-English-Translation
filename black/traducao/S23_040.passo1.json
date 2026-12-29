@@ -1,0 +1,55 @@
+{
+ "summary": "Photo 1 of the quiz, a children's park: selecting an item gives Kumano's comment: sandbox, slide, restroom, seesaw, swings. Kumano asks whether the player is done with this photo.",
+ "tone_profile": "Nostalgic, comic old-man remarks.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0024",
+   "mood": "nostalgic, comic",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Sandbox: small; fewer kids play in sandboxes than they used to.",
+  "Slide: colorful and cute, but the paint is peeling in places.",
+  "Restroom: a public toilet; hit or miss; Kumano is always nervous going in.",
+  "Seesaw: nostalgic; he once rode one at his age and hurt his lower back.",
+  "Swings: single-seat swings; one child is on it; the child has nothing to do with the case; do not get the wrong idea."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji / Youko",
+   "register_level": "reminiscing",
+   "register_shift": null,
+   "idiom_or_pun": "〜ような気がするのお = I get the feeling",
+   "subtext": "Sandbox play is less common."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "当たり外れ = hit or miss; ドキドキ = nervous",
+   "subtext": "Comic."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "warning",
+   "register_shift": null,
+   "idiom_or_pun": "事件には何の関係もない = nothing to do with the case",
+   "subtext": "Fair-play note: the child is not a clue."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

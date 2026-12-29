@@ -1,0 +1,94 @@
+{
+ "summary": "Bar Kasumi, daytime (outside opening hours). Kasumi and Manami greet him; he orders coffee; he is tired and she tells him to relax. Manami says she is worried; he teases that it must be a heavy snow outside (it is rare for her to say it); Kasumi plays along. Plus Look Around, Kasumi and Manami targets, bottles, jukebox (CD changer in 1960s style), coffee compliment, and more boxes (dart machine, Indian poker, coins for bottle exchange are in the ready boxes).",
+ "tone_profile": "Warm, easy banter between old friends; gentle comedy; Kasumi calm and polite, Manami bright and teasing; Jinguji tired but relaxed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "cozy",
+   "pacing_hint": "arrival; they greet him; he apologizes for the off-hours visit"
+  },
+  {
+   "start_line_id": "0386",
+   "end_line_id": "0390",
+   "mood": "idle",
+   "pacing_hint": "bottles on the shelf"
+  },
+  {
+   "start_line_id": "0537",
+   "end_line_id": "0602",
+   "mood": "affectionate, teasing",
+   "pacing_hint": "Kasumi's coffee; Manami's snow gag"
+  },
+  {
+   "start_line_id": "0603",
+   "end_line_id": "0721",
+   "mood": "easy",
+   "pacing_hint": "jukebox, coffee praise"
+  }
+ ],
+ "invariants": [
+  "Daytime, the bar is not open: Kasumi says it is still daytime so she does not serve drink; he asks for coffee.",
+  "Kasumi calls him 'Mr. Jinguji' (polite); Manami says 'Jinguji' with polite endings; he calls them Kasumi and Manami.",
+  "Manami calls Kasumi 'Sis' (おねえちゃん); they are sisters; Manami is bright and chatty, Kasumi quiet and composed (looks older than she is).",
+  "Coffee: he praises Kasumi's coffee as good as ever, she demurs ‘お世辞はいいですよ’.",
+  "Fixed lines keep the same English: 'The pack was empty…'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "‘営業時間外にすまないな’ = sorry to come outside business hours",
+   "subtext": "friendly, no formality"
+  },
+  {
+   "line_id": "0546",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "‘そんな気になさらなくてもいいんですよ’ = you needn't worry about it",
+   "subtext": "he sighs and apologizes; she reassures him"
+  },
+  {
+   "line_id": "0594",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘まなみがそんな事を言うなんて珍しいな’ = it's rare for you to say that, Manami",
+   "subtext": "setup for the snow gag: kindness from Manami is unusual"
+  },
+  {
+   "line_id": "0597",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "‘外は大雪かな？’ = is it snowing hard outside?",
+   "subtext": "like 'pigs might fly': Manami being nice is so unlikely he suggests a freak snowfall (in June, in the rainy season)"
+  },
+  {
+   "line_id": "0599",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, playful",
+   "register_shift": null,
+   "idiom_or_pun": "‘もう、だいぶ積もってますよ’ = it has piled up quite a lot already",
+   "subtext": "she plays along with the joke against her sister; Manami protests in 0601: you too, Sis!"
+  },
+  {
+   "line_id": "0719",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "‘お世辞はいいですよ’ = no need for flattery",
+   "subtext": "pleased but modest"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

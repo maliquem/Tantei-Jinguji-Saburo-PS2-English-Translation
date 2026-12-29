@@ -1,0 +1,28 @@
+{
+ "summary": "Alta building and intersection again, in the rain: crowds, headlights in the rain, the screen as a meeting place.",
+ "tone_profile": "Dry, observant street narration with a little weary humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0999",
+   "mood": "wet, restless",
+   "pacing_hint": "short observation boxes by target"
+  }
+ ],
+ "invariants": [
+  "Same names as S11_047: Alta building, the Alta screen, intersection.",
+  "Rain is constant; the text never says the weather has changed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "社会ってもの",
+   "subtext": "He wryly accepts that people have to go out in the rain; no complaint."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,40 @@
+{
+ "summary": "Map menu: Shinjuku targets (south exit, Alta, Kabukicho, Yasukuni Street) plus the hospital and Ninomiya's house. Each is asked ('Should I go?') and answered with a short go/don't-go line.",
+ "tone_profile": "Plain first-person narration and menu text, short, dry, lightly self-talking; choices are fixed labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral, functional",
+   "pacing_hint": "one line each"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0035",
+   "mood": "neutral, tentative",
+   "pacing_hint": "ask, go, don't go"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0047",
+   "mood": "neutral",
+   "pacing_hint": "ready echoes"
+  }
+ ],
+ "invariants": [
+  "Choices Hold Off / Go Somewhere Else are fixed labels (0001, 0003): the question 0000 must lead into them.",
+  "Kabukicho go-line is fixed as 'I decided to head for Kabukicho.' (0027); its siblings (南口, アルタ前, 靖国通り) must read the same way."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "事にした",
+   "subtext": "Fixed English given; make the sibling lines for 南口, アルタ前, 靖国通り use the same pattern."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

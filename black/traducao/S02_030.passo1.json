@@ -1,0 +1,23 @@
+{
+ "summary": "Inside the Smile Mart, second version: stock lines, then shelves, goods and clerk.",
+ "tone_profile": "Dry, plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "neutral, wry",
+   "pacing_hint": "stock smoking and menu lines"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0034",
+   "mood": "observant",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "He will not smoke here (0000)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,536 @@
+{
+ "summary": "Day, at Asou Emiko's apartment door (Jinguji's second day on the Lifeboat five, bout with Takashina set for tonight). Branches: no-smoking states and inner thoughts about the five clients; item and menu boxes; target descriptions (door with kick marks, intercom, notices, Yabunaka); intercom outcomes (nobody home, or someone inside who plays dead, or Emiko and Yabunaka come out); a talk where the pair suddenly offer to answer anything, which Jinguji rejects as a rehearsed script; and an ask-about menu (Kuki, Aiko, Genda) with separate Yabunaka and Emiko versions. Yabunaka's face darkens at Genda's name; Emiko cuts in to protect him.",
+ "tone_profile": "Dry, tough first-person narration. Jinguji is blunt with the two kids ('お前', surnames or given name), reads their behaviour like a cop, and mocks himself ('I've worn out my welcome'). Yabunaka is loud and rough; Emiko is flustered, sticks to 'we know nothing', pleads with 'Ken'.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "restless, wry",
+   "pacing_hint": "arrival at the door; two short boxes"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0094",
+   "mood": "flat, then a rising fighting mood",
+   "pacing_hint": "no-smoking states, then inner thoughts about the five clients and tonight's bout; one idea per box"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0137",
+   "mood": "neutral",
+   "pacing_hint": "item descriptions, Yabunaka's brush-off, menus, save prompt"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0190",
+   "mood": "grim, watchful",
+   "pacing_hint": "targets: surroundings, door, intercom, notices, Yabunaka; the intercom branches"
+  },
+  {
+   "start_line_id": "0191",
+   "end_line_id": "0222",
+   "mood": "confrontational, then cold",
+   "pacing_hint": "quick exchanges; Emiko and Yabunaka stammer; Jinguji ends it with a flat line and leaves"
+  },
+  {
+   "start_line_id": "0223",
+   "end_line_id": "0331",
+   "mood": "probing, tense",
+   "pacing_hint": "menu of topics; Kuki, Aiko and Genda answers are short and defensive"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Boxes in different branches are not read in sequence; each stands alone.",
+  "The five Lifeboat clients are Chau, Takashina, Saiga, Asou (Emiko) and Yabunaka. Jinguji thinks they have lined up their stories and that one crack in the five is enough; he has picked Takashina as the weak point.",
+  "Tonight's bout (今夜の勝負, 夜の勝負) is the fight with Takashina set in S13_015; 昨日の申し出 (0222) is Takashina's punching-bag offer. Jinguji means to make him talk in the ring.",
+  "Chau's words yesterday woke Jinguji's fighting spirit (0033-0034). Keep it as gratitude, not friendship.",
+  "Gamou is dead; Imaizumi's memo is useless (0096).",
+  "Yabunaka and Emiko suddenly agree to talk (0201-0206). Jinguji reads it as a story prepared in advance and refuses the scripted answers (0208-0213). Do not say whether they lie about anything specific.",
+  "At Genda's name Yabunaka's manner changes and his face turns sad (0236-0237). Jinguji only notes it; no reason is given. Emiko then cuts in (0241). Keep it exactly this vague.",
+  "Yabunaka calls Genda 'あんなオッサン' (0234) after saying he does not know him: the slip is meant to be noticed.",
+  "Kuki is, in public, the cop in the news who is a murderer (0228). Jinguji says he suspects Aiko Hibino is tied to Kuki's case and that she has been acting strangely since the day before yesterday (0305-0309); it is only a suspicion.",
+  "Emiko calls Yabunaka 'Ken' (健ちゃん); she calls Aiko 'Aiko' (藍子さん, no honorific in English).",
+  "Menu 源田の事 = 'About Genda' (same pattern as the ready 'About Kuki' / 'About Aiko'); it repeats at 0318.",
+  "Door shows kick/dent marks and torn-tape marks from debt collectors and notices; notices are all over the corridor (0181). S13_043 says notices are only at the entrance and the door: keep each as written."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「今夜の勝負」 = tonight's bout with Takashina (8 p.m., in front of Koma Theatre), not a bet or a deal",
+   "subtext": "he is here by habit, drawn back to Asou's door, when he should be focused on the fight"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji about Asou Emiko",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「真実を語る人間は一人だけで十分」 = he only needs one of the five to tell the truth",
+   "subtext": "he decides not to squeeze Emiko; she is the sly one of the five ('狡猾' = cunning, not cruel)"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji (Chau's words yesterday)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「スイッチを入れてくれた」 = flipped a switch in me (woke his drive)",
+   "subtext": "gratitude toward Chau for provoking him back into fighting form"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "the five Lifeboat clients",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「嘘で塗り固めた」 = plastered over with lies; 「付け込む隙」 = an opening to exploit",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "the five (Chau, Takashina, Saiga, Asou, Yabunaka)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「口裏を合わせている」 = they have their stories lined up",
+   "subtext": "warns himself not to be fooled by surface words (うわべの言葉)"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji about Saiga",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「下手な嘘」 = a clumsy lie",
+   "subtext": "Saiga's earlier lie proves they are hiding something together"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「居留守」 = pretending to be out (Chau did not answer at his own building)",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「口を割らせれば」 = make one of them crack and talk",
+   "subtext": "only one of the five needs to break"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Asou and Yabunaka (like Chau yesterday)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「心を打ち明ける振り」 = pretending to confide; 「嘘のシナリオ」 = a ready-made false script",
+   "subtext": "he can still see through that kind of acting"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ほころび」 = a seam coming apart, i.e. one crack in their story (same image at 0074 'このほころびを、大きく切り裂き' = rip that crack wide open)",
+   "subtext": "five people means more places to find the crack, so it is also their weakness"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji about himself and Takashina",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「煙草と体力不足のハンデを持ったアマボクサー」 = an amateur boxer handicapped by smoking and poor stamina (himself)",
+   "subtext": "self-mocking; he expects an even match with a drunk ex-pro"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji about Takashina",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「直情的」 = hot-headed, acts on impulse (not 'straightforward')",
+   "subtext": "this is why he is the target"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「錆付いていない」 = not rusty",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Jinguji",
+   "register_level": "rough, shouting",
+   "register_shift": null,
+   "idiom_or_pun": "「とっとと帰れ」 = get lost",
+   "subtext": "Emiko calls him 'Ken' (0101) to calm him; Jinguji's 0102 is wry: they hate him now"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「取り立て業者」 = debt collectors; the dents sit at toe height, i.e. kicked",
+   "subtext": "Asou is chased by creditors"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「いたちごっこ」 = an endless back-and-forth game (people stick notices, others tear them off)",
+   "subtext": null
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「あの調子だと」 = given how they have been acting",
+   "subtext": "he expects nobody to answer but presses anyway"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asou Emiko (behind the door)",
+   "register_level": "rough shout",
+   "register_shift": "uses her full name",
+   "idiom_or_pun": null,
+   "subtext": "he heard a noise inside and is calling her out; 0160 'また' = she has played dead before"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Jinguji",
+   "register_level": "rough, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "「探偵」 = bare 'Detective', jeering",
+   "subtext": "he is surprised and defensive to be caught here with Emiko"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yabunaka",
+   "register_level": "rough, turning the question back",
+   "register_shift": null,
+   "idiom_or_pun": "「いい仲」 = on intimate terms, an item",
+   "subtext": "he provokes on purpose to see the reaction"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Jinguji",
+   "register_level": "very rough",
+   "register_shift": null,
+   "idiom_or_pun": "「ゲス野郎」 = lowlife, scumbag; 「ブッ殺してやる」 = hot-headed threat ('I'll kill you'), not a plan",
+   "subtext": null
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「居留守」 = playing dead at the door",
+   "subtext": "contrast with 0160: this time he judges nobody is home"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji about Yabunaka",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ボロを出す」 = let something slip",
+   "subtext": "he expected a hot-head to blow up; it did not work"
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「俺とした事が」 = 'and me, of all people'",
+   "subtext": "he admits he underestimated Yabunaka"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yabunaka",
+   "register_level": "casual-rough",
+   "register_shift": null,
+   "idiom_or_pun": "「いいかげん、まともな話が聞きたくてな」 = I'm tired of this; I want a straight story",
+   "subtext": null
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Jinguji",
+   "register_level": "rough, challenging",
+   "register_shift": null,
+   "idiom_or_pun": "「証拠でもあるのか」 = do you have any proof?",
+   "subtext": "bluster; Jinguji answers only with silence"
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yabunaka",
+   "register_level": "blunt, pressing",
+   "register_shift": null,
+   "idiom_or_pun": "「知っている事はわかっている」 = I know that you know him",
+   "subtext": "he states it as fact to break the silence"
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Emiko",
+   "addressee": "Yabunaka",
+   "register_level": "casual, pleading",
+   "register_shift": null,
+   "idiom_or_pun": "「話してあげようよ」 = let's just tell him",
+   "subtext": "0203 she checks with Yabunaka by eye; the sudden surrender is the tell"
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Emiko",
+   "register_level": "rough, grudging",
+   "register_shift": null,
+   "idiom_or_pun": "「しょうがねえから」 = since there's no way around it (do not write 'can't be helped')",
+   "subtext": "stiff, rehearsed"
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "casual, over-eager",
+   "register_shift": null,
+   "idiom_or_pun": "「何でも聞いて、探偵さん」 = ask anything, Detective",
+   "subtext": "too ready; Jinguji's 0205 '!!' and 0208 show he sees through it"
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「あらかじめ嘘の話を用意していた」 = they had a false story ready beforehand",
+   "subtext": null
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「今更」 = at this point; 「付き合っている暇はない」 = no time to humor them",
+   "subtext": null
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yabunaka and Emiko",
+   "register_level": "cold, flat",
+   "register_shift": "drops the pressure and walks away",
+   "idiom_or_pun": "「シナリオ通りの答え」 = answers that follow the script",
+   "subtext": "'答えは、わかってる' = I already know what you'd say; not a claim to know the truth"
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「吐かせてみせる」 = I'll make him spill it; 「夜の勝負」 = tonight's bout",
+   "subtext": "Takashina is now the only way left"
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「あの男」 = Takashina; 「昨日の申し出」 = yesterday's offer (his punching-bag service)",
+   "subtext": null
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yabunaka",
+   "register_level": "casual-rough",
+   "register_shift": null,
+   "idiom_or_pun": "「九鬼という警察の人間」 = a cop named Kuki",
+   "subtext": "0228 Yabunaka plays dumb with what the news says; 0229 'そう来たか' = so that's how they will play it"
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "「あんなオッサン」 = that old guy (dismissive)",
+   "subtext": "he denies knowing Genda but refers to him in a way that shows he does"
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji about Yabunaka",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his face suddenly darkens and he even looks to be grieving; the reason is not given"
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "panicked, polite 'please go home'",
+   "register_shift": "from casual to polite in a rush",
+   "idiom_or_pun": null,
+   "subtext": "'体調が悪い' = excuse; she steps in to stop Yabunaka from talking"
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「今度は」 = this time it is Emiko's turn to interrupt",
+   "subtext": null
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "meeting two at once seemed lucky, but now it is a nuisance because they back each other up"
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "firm",
+   "register_shift": null,
+   "idiom_or_pun": "「それで今のところは十分だ」 = that's enough for now",
+   "subtext": "he lowers the ask to 'just say what you do and don't know'"
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Emiko (labelled 麻生)",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "speaker 麻生 here and at 0260, 0263 is Emiko Asou, the same person as 恵美子"
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "blunt",
+   "register_shift": "calls her by given name",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko and Yabunaka",
+   "register_level": "casual-rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "they are retreating inside; he says that will not change anything"
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「ニュースとか見ないから」 = I don't watch the news or anything",
+   "subtext": "her excuse for not knowing Kuki"
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko and Yabunaka",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "「一昨日からずっと様子がおかしい」 = has been acting off since the day before yesterday",
+   "subtext": "he uses Aiko's full name (日比野藍子)"
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko and Yabunaka",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "「関わっているように思えてならない」 = I can't shake the feeling she is involved",
+   "subtext": "a suspicion said aloud on purpose to see how they react"
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Jinguji",
+   "register_level": "very rough",
+   "register_shift": null,
+   "idiom_or_pun": "「よりによって」 = of all people; 「いい加減にしとけよ」 = knock it off",
+   "subtext": "0315 both overreact the moment Aiko's name comes up"
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "firm, emotional",
+   "register_shift": null,
+   "idiom_or_pun": "「許さないんだから」 = we won't forgive you",
+   "subtext": null
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "「被害者」 = the victim (Genda)",
+   "subtext": null
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "dry, pointed",
+   "register_shift": null,
+   "idiom_or_pun": "「むしろ知らない方がおかしい」 = if anything, not knowing him would be the odd thing",
+   "subtext": "Genda was a Lifeboat client, so Emiko must know him"
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ここで、いつも邪魔が入るはずなんだが」 = someone always cuts in about here",
+   "subtext": "he expected Yabunaka to interrupt; this time nobody does"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

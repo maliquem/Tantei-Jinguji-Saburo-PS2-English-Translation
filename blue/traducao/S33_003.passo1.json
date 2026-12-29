@@ -1,0 +1,109 @@
+{
+ "summary": "Bonus kitchen case at Elbowar. Menu to question Yamakawa (ex-head chef, rude, alibi) and the manager (chatty, 'well, well' style) about the day Umino died, Umino, Yamakawa, and other matters; then choose next step. Branches repeat in two passes (first pass 0000-0027, second 0028-0053). Last boxes are Dummy test text.",
+ "tone_profile": "Interview menu. Yamakawa: gruff, defensive, starts with 'Hmph'. Manager: chatty, fussy, 'でしょ?' tag questions, gossip. Jinguji prompts the player dryly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "gruff, defensive",
+   "pacing_hint": "Yamakawa interview; each topic is a separate branch"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0053",
+   "mood": "chatty, nervy",
+   "pacing_hint": "Manager interview; same menu shape"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0056",
+   "mood": "test",
+   "pacing_hint": "Dummy placeholders"
+  }
+ ],
+ "invariants": [
+  "Umino died around 4 a.m. while skimming/simmering soup at the pot all night (Yamakawa knows this from hearsay).",
+  "Yamakawa's alibi: drinking at a coworker's home from the night until about 5 a.m.",
+  "The kitchen door was locked from the inside; Yamakawa uses this to say it was an accident.",
+  "The manager was the 'official' first finder; staff broke the door down and found Umino collapsed.",
+  "Manager saw Yamakawa shut in the kitchen alone, acting sneaky, the night before the incident.",
+  "The kitchen air conditioner had been broken for days, someone broke it, and it was a sweltering tropical night.",
+  "Manager told Yamakawa to stay out of the kitchen until Jinguji's investigation ends; he has not set foot in it since.",
+  "Umino worked alone at night because he hated working with others (very proud)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Yamakawa",
+   "addressee": "Jinguji (the player's detective)",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shocked that police were already there when he came in the morning."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Yamakawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "turns defensive",
+   "idiom_or_pun": null,
+   "subtext": "Bristles because he is the suspect."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Yamakawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A locked-from-inside kitchen is his main argument that it was an accident; the player must later break it."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "manager",
+   "addressee": "Yamakawa (relayed)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yamakawa complains the ban keeps him from the kitchen; he says 'since the incident' he has not stepped in, which matters for the trick."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "manager",
+   "addressee": null,
+   "register_level": "polite, fussy",
+   "register_shift": null,
+   "idiom_or_pun": "'いやいやいや' and sentence-final 'でしょ?' repeat as a verbal tic",
+   "subtext": "Keep the chatty tic."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "manager",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'First finder' is said with a shrug: officially him, not necessarily by choice."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Umino",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "山のようにプライドが高い = mountain-high pride",
+   "subtext": "Genius type, hard to manage."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "探偵さん = 'Detective'; the manager has a secret to confide."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

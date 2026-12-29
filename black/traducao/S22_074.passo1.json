@@ -1,0 +1,55 @@
+{
+ "summary": "Receipt scraps found outside the wastebasket (Scrap of Paper / Receipt Scrap targets): all say Burger Burger, a big chain; the last piece shows the Shinjuku South Exit store and fits those from the wastebasket.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "quiet, building certainty",
+   "pacing_hint": "scraps accumulate: 'another scrap', 'looks like the others', 'so it was Burger Burger South Exit'"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0033",
+   "mood": "procedural",
+   "pacing_hint": "end-of-search prompt or 'oversights remain'"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0071",
+   "mood": "repeat",
+   "pacing_hint": "target repeats the same ladder"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0075",
+   "mood": "plain",
+   "pacing_hint": "receipt scrap target: short reminders"
+  }
+ ],
+ "invariants": [
+  "Each scrap says 'Burger Burger', a big-chain hamburger shop (0001); the last identifies the Shinjuku South Exit branch (0010); it matches the pieces found in the wastebasket (0036, 0075).",
+  "Do not name the location earlier than the box that does."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こんなところにも…！ = 'Here too!' small surprise when he finds more scraps.",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿南口店 = Shinjuku South Exit store.",
+   "subtext": "Same wording as S22_073 0025."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

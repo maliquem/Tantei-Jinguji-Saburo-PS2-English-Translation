@@ -1,0 +1,55 @@
+{
+ "summary": "In front of the building that holds TOKYO JAZZ FM (34th floor), at Shinjuku West Exit. Empty-pack variants (no vending machine), smoking variants, menus (Go Inside, Park Entrance, Yodobashi Police Station, Shinjuku Station West Exit), and descriptions: the building, the floor plate, the underground parking entrance.",
+ "tone_profile": "Dry, observant, slightly dwarfed by the towers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "rueful",
+   "pacing_hint": "arrival; no cigarettes"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0116",
+   "mood": "dry, reflective",
+   "pacing_hint": "smoking and plan variants"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0147",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0164",
+   "mood": "observant",
+   "pacing_hint": "surroundings, plate, building, parking: 2-3 boxes each"
+  }
+ ],
+ "invariants": [
+  "The FM station is on the 34th floor of a skyscraper in the Nishi-Shinjuku towers; the plate reads 『TOKYO JAZZ FM』 (copy as in the glossary).",
+  "Destination labels: Go Inside, Park Entrance, Yodobashi Police Station, Shinjuku Station, West Exit, Somewhere Else, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「巨人が見下ろしている錯覚」",
+   "subtext": "A feeling unique to the West Exit towers."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「都庁の前の道に比べると」",
+   "subtext": "Compared with the road in front of the Metropolitan Government Building: here it is narrow and crowded."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

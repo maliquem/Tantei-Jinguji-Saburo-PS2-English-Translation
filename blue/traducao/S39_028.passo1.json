@@ -1,0 +1,200 @@
+{
+ "summary": "Staff comments menu for KIND OF BLUE. Categories: Producer, Character Original Art, Development Staff (Planning/Script, Program, Graphics). Each staff member gives a short personal note; the producer thanks everyone; character artists comment on Aiko-era cast (Kuki, Manami); an in-world note from Miyoshi in the Mystery Casebook slot; plenty of friendly jokes.",
+ "tone_profile": "Casual, personal, first-person staff voices in polite or chatty Japanese; each person has a different register (the programmer Maeda is jokey, Ube is bouncy, Sugiura affectionate). Not noir; friendly credits-page prose.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "welcoming",
+   "pacing_hint": "Heading, intro, menu prompt."
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0013",
+   "mood": "heartfelt, thankful",
+   "pacing_hint": "Producer speaks to staff and players; ends with a pointed 'one more push until master' line (an in-joke on the dev schedule)."
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0026",
+   "mood": "friendly, proud",
+   "pacing_hint": "Two artists, each with name label then comment."
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0079",
+   "mood": "casual, varied",
+   "pacing_hint": "Sub-menu by group (Planning, Program, Graphics); each staff entry = credit label then 2-4 boxes; short humor beats."
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0081",
+   "mood": "neutral",
+   "pacing_hint": "Pre-filled menu entries."
+  }
+ ],
+ "invariants": [
+  "Each credit has a label box (role, then name right-aligned with spaces) followed by their comment; keep the role label and name format. Real staff names (surname first in the file): producer Eiichi Nishiyama; character art Hikaru Takahashi, Yoshio Sugiura; planning/script Mitsue Kaneko, Takashi Katou, Hidenori Ookishi, Ryou Nakajima; main program Yuuichi Shiono, system program Tooru Maeda; character graphics Eimi Sakamoto, Kiyoka Ishii; system Kouichi Ishikawa; direction Tooru Hanayama; background Makoto Ube; Mystery Casebook Shiho Miyoshi; photography Akiyoshi Nakamura (given in katakana as ナカムラ　アキヨシ). Readings are given only for Ookishi (kana in glossary) and Nakamura; the rest are best readings from kanji: confirm before finalizing romanization.",
+  "Producer (0005-0013): this is the 9th Jinguji game; he was involved from project start and spoke up a lot, so he caused trouble for many people; thanks Miyashita (long scenario meetings), Takahashi and Sugiura (accepted impossible requests with a smile), Hashimi/Hasemi (adjusted music through all-nighters; reading 馳見 uncertain), all staff, and players; asks for continued support of Jinguji.",
+  "Sugiura (0018-0026): first time on the series; had planned to help Takahashi with sub-characters but ended up drawing main characters Youko, Imaizumi, Maeda and Miyoshi and many key story characters; worried how fans will take a newcomer's art; enjoyed drawing quirky supporting characters and hateful villains; found handsome characters hard; likes Manami, the always-smiling one among many grim faces.",
+  "Kaneko (0031-0033): pun on 9: 苦（９）労 (kuro = hardship, with ku=9); thanks the player for buying Jinguji 9; asks for candid opinions on the survey postcard.",
+  "Nakajima (0043-0045): second Jinguji job after the i-appli (DoCoMo mobile app) version.",
+  "Sakamoto (0055-0057): eight years with this smoking detective (she writes '長い！'); wants to make the Taisho-era grandfather story and the New York days of Jinguji someday ('Let's do it!').",
+  "Ishii (0059-0061): loves Kuki despite expecting he is unpopular; found him cute from the many expressions; 'Kuki is a lovable guy (lol)'.",
+  "Ishikawa (0063-0065): unified design, jazzy cool image, simple balanced screens; had to also work on the i-appli version; research trip to a darts bar; 'it gets addictive (lol'. The (笑 is missing its closing paren in the original.",
+  "Hanayama (0067-0068): handled scenario direction; hardest part was matching live-action footage with illustrations.",
+  "Ube (0070-0073): bouncy 'dom-o~' greeting; felt 'pokan' (blank) after finishing in a rush; wants more locations than Shinjuku next time, maybe the student-days Jinguji; closing: please keep enjoying 'Kami-9' (神９); parenthetical about Takashina: '(Takashina... what a good character!)' using ～っす.",
+  "Miyoshi (0075-0076): says many items this time and she can't go looking so she envies the player; wants to visit Garandou; 'by the way, I no longer collect pull-tabs'; the box under the role 謎の事件簿 is in the in-game character Miyoshi's voice (pull-tab collecting is a gag from earlier games; keep the gag vague, do not explain).",
+  "Nakamura (0078-0079): 'hobby becomes job' saying; camera hobby came in handy; shot 7 GB of photos for the job and feels he got his money's worth; ends with 'ふふ' (a quiet chuckle).",
+  "Codes in 0013: {a1} appears twice and {xfe03} {xfe05} {xfe08} are spacing/timing codes around 'master' and 'one more push'; keep them once each. 'マスターまで' = 'until the master (gold master)'.",
+  "Heading 0000 has two lines with ■ and {c2}; keep both.",
+  "The character names named in these notes follow fixed spellings: Youko, Imaizumi, Maeda, Miyoshi, Manami, Kuki, Takashina, Garandou."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Producer",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": "pushes toward the finish",
+   "idiom_or_pun": "マスターまで = until the master disk (gold master)",
+   "subtext": "Dev-schedule in-joke inside a thank-you; the codes {a1}{xfe..} carry the slow-then-fast text-timing effect."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Sugiura",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": "two boxes run on",
+   "idiom_or_pun": "主要キャラクター = main characters, key-to-story persons",
+   "subtext": "0019-0020 are one sentence."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Kaneko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "苦（９）労 = pun: 苦労 (hardship) with the ku read as 9 (the ninth game)",
+   "subtext": "English needs a 9/hardship pun or a plain 'ninth game was hard going'."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Kaneko",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "アンケート葉書 = survey postcard included with the game",
+   "subtext": "Candid opinions invited."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Nakajima",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ｉアプリ = i-appli (NTT DoCoMo mobile phone applications)",
+   "subtext": "The second Jinguji job after the mobile version."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Nakajima",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "頑張って下さい = good luck / hang in there",
+   "subtext": "He tells the player to do their best at the game."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Maeda (programmer)",
+   "addressee": "the player",
+   "register_level": "very casual",
+   "register_shift": "どーも ... ガ　ン　バ　レ　！！",
+   "idiom_or_pun": "ガ　ン　バ　レ = 'Do your best!' with spaced-out letters",
+   "subtext": "Jokey sign-off; same surname as the in-game Maeda but different person."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Sakamoto",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": "parenthetical aside",
+   "idiom_or_pun": "喫煙探偵 = the smoking detective (affectionate)",
+   "subtext": "'Eight years... that's long!'"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Sakamoto",
+   "addressee": "the company/team",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "大正時代の神宮寺のおじいさん = Jinguji's grandfather in the Taisho era; ニューヨーク時代 = Jinguji's New York days",
+   "subtext": "A wish for future games; 'やりましょうよ！' = 'Let's do it!'."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Ishii",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "九鬼愛いやつ = Kuki-ai-yatsu: 'Kuki is a lovable guy' (愛いやつ = 愛い奴, an affectionate old phrase)",
+   "subtext": "（笑） = (lol)."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Ishikawa",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ハマる = to get hooked; （笑 = (laughs, unclosed paren)",
+   "subtext": "Darts bar research; the darts minigame is in the game."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Ube",
+   "addressee": "the player",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "どもー...でーす = 'hiya, it's Ube'; 「ぽかん」 = in a daze",
+   "subtext": "Exhausted after the rush, now blank."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Ube",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": "parenthetical",
+   "idiom_or_pun": "神９ = Kami-9 (nickname for Jinguji 9); (高品‥、いいキャラっす) = '(Takashina... what a great character, man)'",
+   "subtext": "A fan aside about Takashina; ～っす is a casual, slightly bro-ish ending."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Miyoshi (in-world)",
+   "addressee": "the player",
+   "register_level": "bright, polite",
+   "register_shift": null,
+   "idiom_or_pun": "謎の事件簿 = the Mystery Casebook",
+   "subtext": "Written as the game character Miyoshi who cannot go out to search for items herself."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Miyoshi",
+   "addressee": "the player",
+   "register_level": "bright, casual",
+   "register_shift": null,
+   "idiom_or_pun": "プルトップ = ring pull tabs; 流石にもう...集めてませんよ = 'I really don't collect them anymore'",
+   "subtext": "A running gag from earlier games about her collecting pull-tabs; kept as a throwaway aside."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Nakamura",
+   "addressee": "the player",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "元をとる = to get one's money's worth; ふふ = a soft chuckle (use the series' 'Heh heh' only if a man; staff gender not stated)",
+   "subtext": "He shot 7 GB of data."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

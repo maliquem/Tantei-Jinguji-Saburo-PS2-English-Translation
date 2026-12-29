@@ -1,0 +1,66 @@
+{
+ "summary": "Hazuki's desk contents: Stationery, Matches (a coffee-shop book of matches, unused), Postcards, Notebooks (class notes, memo pad with practiced signatures). Mostly trivia; the signature practice shows a private, playful side.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "plain",
+   "pacing_hint": "stationery: pen case, red pen, cutter, clips, hole punch"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0019",
+   "mood": "wry, then dismissive",
+   "pacing_hint": "matches: does she smoke? no, a freebie from a chain coffee shop"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0023",
+   "mood": "quietly appreciative",
+   "pacing_hint": "postcards: watercolors, nothing written"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0041",
+   "mood": "gently amused",
+   "pacing_hint": "notebooks: color-coded notes; secret signature practice"
+  }
+ ],
+ "invariants": [
+  "The pencil case has a checked pattern (0001); ordinary stationery (0002).",
+  "The book matches are from a big coffee-shop chain and are free at the register; unused; no lead (0016-0019). He briefly wonders if Hazuki smokes: answer is no.",
+  "Postcards: watercolor, various artists, nothing on the backs (0021).",
+  "Notebooks: class notes color-coded with colored pens (0026); a memo pad covered in celebrity-style signatures spelling out Ninomiya Hazuki (0027-0029): she secretly practiced autographs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブックマッチ = matchbook (book of matches).",
+   "subtext": null
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "に・・・の・・・み・・・や・・・はづき = he sounds out the loose scrawl syllable by syllable: ni… no… mi… ya… hazuki. 'It reads Ninomiya Hazuki.' Keep the sounding-out visible in English letters.",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フッ = a short exhale of amusement (a soft chuckle), not a word.",
+   "subtext": "Fond, a little amused; not mockery."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,29 @@
+{
+ "summary": "The reception room, a repeat of S13_003 with the same nine hidden branches and the plant lines.",
+ "tone_profile": "Brief, dry, domestic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "idle",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0088",
+   "mood": "resolute",
+   "pacing_hint": "thought branches (copies)"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0130",
+   "mood": "light",
+   "pacing_hint": "items, menus, last target"
+  }
+ ],
+ "invariants": [
+  "Same facts as S13_003; keep the wording identical for repeated boxes."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

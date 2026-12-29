@@ -1,0 +1,195 @@
+{
+ "summary": "Sakura Street in front of the game cafe King (Kabukicho). First time: Gamou fights with a punk, runs, and bumps into Jinguji, dropping a matchbook (Jazz Club Django). Jinguji questions the punk, then examines the matchbook. Also later visits (descriptions, a rainy day that feels the same as yesterday), items, and the destination menu (Toutensou, Pink Angels, In Front of Koma Theatre, Kabukicho) with a variant in the evening when darkness falls.",
+ "tone_profile": "Noisy, busy, rainy Kabukicho; Gamou rude and loud, the punk full of bluster; Jinguji polite and dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "comic, tense",
+   "pacing_hint": "Gamou's shouting match; collision"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0018",
+   "mood": "wry",
+   "pacing_hint": "buying a pack"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0093",
+   "mood": "wry",
+   "pacing_hint": "shared thoughts"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0136",
+   "mood": "wry, observant",
+   "pacing_hint": "smoking in the crowd"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0152",
+   "mood": "neutral",
+   "pacing_hint": "items; phone (not now)"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0185",
+   "mood": "neutral",
+   "pacing_hint": "map menus; darkness variant"
+  },
+  {
+   "start_line_id": "0186",
+   "end_line_id": "0217",
+   "mood": "atmospheric, wry",
+   "pacing_hint": "descriptions; Gamou"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0243",
+   "mood": "tense, comic",
+   "pacing_hint": "bump; punk interview; the matchbook"
+  }
+ ],
+ "invariants": [
+  "The matchbook (0240) reads: 'Shinjuku Gyoen JAzz CLUB DJANGO' (full-width ＪＡｚｚ): printed text, not a password; keep the odd case 'JAzz'.",
+  "Gamou is already a regular nuisance at King (the punk says 'every day'); the punk is a customer, not staff.",
+  "The punk thinks Jinguji belongs to Meiji-gumi: 'that's your stray dog, keep him on a leash'.",
+  "Gamou bumps into Jinguji and runs on; he drops something; do not say what until 0240.",
+  "0150 is a stray line 使う (just the choice word as narration): render as 'Use.'",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Gamou",
+   "addressee": "punk",
+   "register_level": "rough, yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kid' (ガキ) at a young punk; 'Don't you know Gamou of the Kanto Meiji-gumi?'"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "punk",
+   "addressee": "Gamou",
+   "register_level": "rough, mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ジジイ = 'old geezer'; 'call the office, gather the soldiers' (兵隊): bluff or his own gang's muscle; leave unexplained."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "時代遅れの野良犬",
+   "subtext": "He didn't need to go to the shop: an outdated stray dog (Gamou) stands out."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou, running without looking, crashes his shoulder into Jinguji, who was standing still."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rain again, so it doesn't feel like a day has passed; 0189: rain muddles the sense of date. Light, quiet."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First sight of Gamou: a hard-faced man; 'this kind of yakuza already feels like the old days'."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Scary faces no longer scare people into line; Gamou may not realize it."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gamou",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Excuse me…' though Gamou was the one who bumped him; irony."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Gamou",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Watch it, you idiot!'"
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The bruise on the punk's face: Gamou's work, just now."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "punk",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アヤつけて",
+   "subtext": "'picked a fight with me out of nowhere'; 'every damn day' = it has happened before."
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "punk",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He's your stray dog! Keep him leashed! Next time I'll kill him!'"
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "マッチ",
+   "subtext": "Matchbook with the Django name and 'Shinjuku Gyoen'; 'a place that does not suit that man'."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "punk",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Damn! Where did that bastard go…?!' The punk runs out of King looking for Gamou."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

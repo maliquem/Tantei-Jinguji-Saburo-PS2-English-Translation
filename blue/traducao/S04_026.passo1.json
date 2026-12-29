@@ -1,0 +1,195 @@
+{
+ "summary": "Night of 6/10, Yasukuni Street in the rain. Free-roam hub for tailing Gamou (pre-murder variants) and, after Jinguji wakes beside Gamou's body, for hiding as a fugitive (post-murder variants). Mostly cigarette/idle musings, short looks at targets (surroundings, Yasukuni Street, buildings, cinema), the memo from Imaizumi, a no-go phone, the map prompt and save prompt.",
+ "tone_profile": "Dry, tired first-person noir; rain, taxis, neon. Pre-murder lines are wry and routine; post-murder lines are hunted, hollow, self-mocking. Short sentences, trailing dots.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wet, weary",
+   "pacing_hint": "scene setting; taxi jam; losing Gamou's cab"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0019",
+   "mood": "wry, broke",
+   "pacing_hint": "one-liners: pack empty, buying or not buying cigarettes"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0062",
+   "mood": "routine tailing, then uneasy",
+   "pacing_hint": "tailing days, Django, SO-WHAT job, Gamou goes home, open door"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0082",
+   "mood": "panicked, cornered",
+   "pacing_hint": "post-murder: calm down, think, who framed me"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0134",
+   "mood": "hollow, detached",
+   "pacing_hint": "smoking beside traffic; fugitive's alienation; the city's rule of indifference"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0170",
+   "mood": "self-reproach",
+   "pacing_hint": "laying off cigarettes; mostly ready-made lines"
+  },
+  {
+   "start_line_id": "0171",
+   "end_line_id": "0201",
+   "mood": "functional",
+   "pacing_hint": "memo, phone, map choices, save prompt, surroundings"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0234",
+   "mood": "observant, bleak",
+   "pacing_hint": "targets: Yasukuni Street, buildings, cinema"
+  }
+ ],
+ "invariants": [
+  "Timeline: night of 6/10. Lines about tailing Gamou (0004-0005, 0023-0036, 0048-0062 area) are BEFORE the murder; lines about fleeing, police, framing (0063-0082, 0097-0108, 0184, 0198-0200 patrol talk) are AFTER Jinguji wakes next to Gamou's body. Do not mix tenses of knowledge.",
+  "Gamou took a taxi toward Django (0194); Jinguji lost him in the jam of empty cabs and got out on Yasukuni Street (0004-0005).",
+  "0008: Jinguji has no money for cigarettes; 0007 says a vending machine is nearby. In the 'bought a pack' variants (0011, 0013, 0015, 0017) the brand is his usual Marlboro in the red pack (0015, 0017).",
+  "0021-0024: the stray dog is Gamou (barks, shakes down shopkeepers on a fixed route, seems to look for his owner). Do not make it a real dog.",
+  "0035-0047: tied to the Django matchbook and the SO-WHAT old men: they want a song found for Eddie, who is in a coma; his only kin is a granddaughter nobody can find; Jinguji will take the job after the Gamou case.",
+  "0048-0050: Gamou went straight home with another man; Jinguji wants to tail that man too, but Gamou comes first. 0051-0053: the door is open (Jinguji does not yet know about the body).",
+  "0070: going back to the office is impossible (police). 0078: he cannot ask the Meiji-gumi for help because they are tied to the case. Few people knew he was investigating Gamou (0080).",
+  "0171-0172: the memo is Imaizumi's list of places Gamou frequents; it names several Kabukicho shops. 0184: he cannot call anyone, he is on the run and won't drag anyone in.",
+  "0231-0232: Jinguji half-recalls a film about a man framed for murder and on the run, whose hero was a doctor or lawyer; likely a nod to The Fugitive, but the text names no title: do not name it.",
+  "No police are in sight on Yasukuni Street yet (0102, 0198-0200); their patrol area is around Kabukicho 1-chome."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'name product of Yasukuni at night' = the notorious jam of empty taxis waiting for fares",
+   "subtext": "he lost Gamou's cab in it"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he had no cash at all"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Gamou (the 'stray dog')",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "stray dog barking for show, looking for its owner = Gamou bluffing, seeking his boss",
+   "subtext": "metaphor only"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'meticulous or simple, whichever' = he is predictable",
+   "subtext": "easy to tail"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'jobs that make you want to claim the right to choose are a dime a dozen'",
+   "subtext": "he could be picky but this job is no worse than the usual ones"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the 'miracle' is Eddie waking up"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'or else...' left hanging",
+   "subtext": "he senses something wrong, not yet knowing it is a murder"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'plant of trouble' = adding to his troubles",
+   "subtext": "smoking now would draw attention"
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'landline' is out, cell phone is the other way (a call is still the plan)"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "カタギ = civilian, law-abiding working people",
+   "subtext": "he feels apart from them"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "the city's people",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "mutual indifference as the unwritten rule; break it and you are taken for a busybody or a tout",
+   "subtext": "he likes living here for that"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'two characters of tension' = the word 'tension' (緊張)",
+   "subtext": "a fugitive is always tense"
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wry exaggeration: more cars than people in this country"
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "film he half remembers: the hero may have been a doctor or lawyer",
+   "subtext": "echoes his own situation; no title named"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

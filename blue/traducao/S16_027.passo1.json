@@ -1,0 +1,58 @@
+{
+ "summary": "In front of the Alta building's giant screen at Shinjuku's East Exit area. Jinguji buys cigarettes or, in one branch, is broke. Shared boxes, map menu, look-around boxes about the intersection, the screen's passer-by figures, signboards including Alto Music, and the lively post-rain mood.",
+ "tone_profile": "Dry city-watching, hearsay numbers handled with doubt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0054",
+   "mood": "restless",
+   "pacing_hint": "arrival, buying cigarettes, shared reflections; independent branches"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0111",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0137",
+   "mood": "wry",
+   "pacing_hint": "look-around boxes, independent"
+  }
+ ],
+ "invariants": [
+  "アルタビジョン = the Alta screen; アルタビル = Alta Building; the shop sign is 楽器のアルト = Alto Music (the Alta/Alto echo is deliberate).",
+  "The passer-by figure and the screen size are hearsay: keep the hedge 'I don't know if it's true'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, skeptical",
+   "register_shift": null,
+   "idiom_or_pun": "本当か嘘かは知らないが = true or not, I don't know",
+   "subtext": "Reports the one-million-a-day figure as hearsay; 0126 derives 'about one in four Shinjuku Station users'."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "畳６０畳 = sixty tatami mats",
+   "subtext": "Keep the tatami unit (or convert only if the translator chooses); stays hearsay ('so they say')."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『楽器のアルト』 = Alto Music (store); echoes the Alta building name",
+   "subtext": "The Alto Music sign stands out among the signs on the Alta building front."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,89 @@
+{
+ "summary": "Hazuki's room: Table (an ordinary chabudai, tidy), Cushion (same bright green), Door (shared leave-the-room prompt), Wastebasket (the only one, hard to see from here).",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, practical",
+   "pacing_hint": "shared end-of-search prompt: 'I guess I've checked it all' / 'still some left' / End or Continue"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0016",
+   "mood": "neutral, quick",
+   "pacing_hint": "chabudai: tidy, nothing above or below"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0021",
+   "mood": "wry, self-conscious",
+   "pacing_hint": "cushion: he feels slightly creepy for inspecting it so hard"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0032",
+   "mood": "procedural",
+   "pacing_hint": "door: shared prompt"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0038",
+   "mood": "plain",
+   "pacing_hint": "wastebasket: too far"
+  }
+ ],
+ "invariants": [
+  "The table is an ordinary low chabudai, tidy, nothing on or under it (0009-0010).",
+  "The cushion matches the bed and carpet in bright green; nothing unusual (0018-0019).",
+  "The wastebasket is the room's only one; he cannot examine it from here (0034-0035)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared prompt, same in S22_038-S22_054: variant 0000 'It seems I've checked everything', variant 0001 'there may be more, but the main leads are in'; then 'Shall we end the search?' with End / Continue."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrowed (the desk-drawer key); he locks the drawer again and puts the key back where it was. He had borrowed it earlier in the search, with the family's knowledge.",
+   "subtext": "Do not say he stole it."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちゃぶ台 = low Japanese tea table; 'what you'd call a chabudai'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "変質的 = perverted / creepy; he jokes that inspecting a cushion so much is a bit pervy.",
+   "subtext": "Light self-deprecation, not a confession."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Same shared door/end prompt as S22_045 0024-0033.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

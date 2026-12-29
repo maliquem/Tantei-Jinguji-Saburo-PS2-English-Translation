@@ -1,0 +1,69 @@
+{
+ "summary": "Files of Kazuo Sai (55, Jan 30, B, director of the NPO Shinjuku Lifeboat) and Mika Hanamura (29, Jun 28, O, volunteer): Sai, a Zainichi Korean former thug and businessman, gave up money after a latent leukemia diagnosis to help the needy; Mika is a cheerful volunteer who traded pull tabs for a wheelchair and found the Lifeboat through soup kitchens.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Warm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "sincere",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0020",
+   "mood": "bright",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0023",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Sai: Kazuo Sai, NPO 'Shinjuku Lifeboat', person in charge (運営責任者), on two lines; the second has leading full-width spaces. Mika: Mika Hanamura, NPO 'Shinjuku Lifeboat', volunteer staff, two lines.",
+  "Sai 55; Jan 30; B. Mika 29; Jun 28; O.",
+  "Sai: raised in a Zainichi Korean (resident Korean) family; a rough, ill-reputed youth; changed jobs, founded a company, tried many businesses and moved hundreds of millions of yen; at a hospital check-up learned he has latent leukemia (0006); this made him give up status, honor and money and think of relief for the needy (0007); causes: PTSD (post-traumatic stress disorder), DV (domestic violence), human rights (0008); wants to be a lifeline (助け舟) for the suffering (0009-0010).",
+  "Mika: runs around Shinjuku on minimal pay since the Lifeboat is non-profit (0015); class president from elementary through high school; proud of collecting aluminum can pull tabs and trading them for a wheelchair she donated (0018); office clerk at a small trading firm; serving at soup kitchens for the homeless she learned of the Lifeboat (0020)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Sai",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地位や名誉、金を全て捨て = gave up status, honor and money",
+   "subtext": "救済措置 = relief measures"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "助け舟 = a helping hand / lifeline; echoes the name 'Lifeboat'",
+   "subtext": "keep the echo"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "天真爛漫 = naive, carefree, sunny",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "プルタブ = pull tabs (ring pulls)",
+   "subtext": "the thing she is proud of (自慢)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

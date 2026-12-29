@@ -1,0 +1,94 @@
+{
+ "summary": "Profiles of patrol officer Karasuhama, Hazuki (more detail) and nurse Nanami Sugihara.",
+ "tone_profile": "Earnest and comic for Karasuhama; light for Hazuki; soft and warm for Nanami.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "earnest, comic",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0017",
+   "mood": "light",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0025",
+   "mood": "soft, warm",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0027",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Karasuhama: 37, Jan 1, blood A; police box in front of Alta; private-university graduate; strong sense of justice and seriousness, police work is his calling; hates two-faced people and rages at them; cannot rest until he corrects anyone who calls him 'Torihama'; coworkers find him tiresome, he does not mind; wants to marry, goes to a marriage agency, several arranged meetings so far with no result.",
+  "Hazuki (0014-0016, new): her school's rules are strict and she learned to dodge teachers; joined the tennis club, quit after one month because of the hierarchy; no clubs since; plays around with friends after school.",
+  "Nanami: 19, Mar 21, blood AB; nursing high school, came to Tokyo as an assistant nurse at Ninomiya General; studies at night school for registered nurse; lives in the nurses' dormitory on the Ninomiya grounds and is like a sister to Hazuki; gentle, hardworking; patients often hit on her and she now declines with a smile."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Karasuhama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "烏浜 (Karasuhama, 'crow') is misread as トリハマ ('bird'): the kanji 烏/鳥 look alike; he corrects it every time",
+   "subtext": "keep the mix-up readable in English without explaining it at length"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Karasuhama's coworkers",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煙たがられる = found tiresome, avoided",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Karasuhama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "結婚相談所 = marriage agency",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Occupation: 看護婦 = nurse, with the hospital name",
+   "subtext": null
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Nanami; the dormitory stands on the Ninomiya residence grounds",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "姉妹のように = like sisters",
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "patients are the ones hitting on Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "口説かれる = being hit on",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

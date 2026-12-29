@@ -1,0 +1,46 @@
+{
+ "summary": "Jinguji and Imaizumi reach Gouzou's silent hospital room and hear a groan; Imaizumi calls out to the old man. Prepared search lines follow (cigarettes, Manami).",
+ "tone_profile": "Hushed, then alarmed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "hush to alarm",
+   "pacing_hint": "short exchange"
+  }
+ ],
+ "invariants": [
+  "Gouzou's room is deep inside the place; the groan comes from inside.",
+  "Imaizumi calls Gouzou 'おやっさん' (Boss / the old man)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Imaizumi and Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration says they 'slid in' half skidding: they arrived running into a very quiet area."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji speaks first and checks the location; Imaizumi confirms it is the boss's room."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Gouzou (unseen voice, not yet named)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker tag 声 = a voice; do not name him in the line."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

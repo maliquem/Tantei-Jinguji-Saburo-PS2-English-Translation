@@ -1,0 +1,77 @@
+{
+ "summary": "Night, at the door of Takashina's room, to confirm he has left. Knocking and calling get no answer. A bell, mailbox, doorknob and window description; mostly copies of S13_016. The exit choice is blocked until he is sure Takashina is gone.",
+ "tone_profile": "Dry and wary; short procedural observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0098",
+   "mood": "flat, wry",
+   "pacing_hint": "arrival and duplicated thoughts"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0122",
+   "mood": "neutral",
+   "pacing_hint": "ready boxes and menus"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0171",
+   "mood": "patient",
+   "pacing_hint": "door, knocking, bell, mailbox, knob, window"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Purpose: confirm Takashina has left the room (0000).",
+  "Jinguji refuses to leave if he is not yet sure Takashina is out (0114); after confirming (0118) he goes back to the street.",
+  "Here he calls him bare 高品, unlike the polite 高品さん of the daytime visit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he checks if Takashina has gone out"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "this is the answer to 'Go Out' when he is not yet sure Takashina is gone; not a narration of leaving"
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "after confirming Takashina is not there he goes back to the street in front"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina through the door",
+   "register_level": "casual",
+   "register_shift": "bare 高品 and plain いるのか, rougher than the daytime 高品さん",
+   "idiom_or_pun": null,
+   "subtext": "night; he is more direct"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wonders about pressing the bell"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

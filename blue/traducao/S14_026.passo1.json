@@ -1,0 +1,98 @@
+{
+ "summary": "Yodobashi reception: Jinguji arrives (with or without Youko's videotape), shows Kumano items from his pocket (comic show-and-tell), asks Kumano to have the videotape checked by Forensics, and calls Kumano out to reception. Unready: arrival boxes, all the item-by-item dialogues, notes on memos, the verb menu, the request to the receptionist and Kumano's reply.",
+ "tone_profile": "Warm, comic between old friends; Kumano fatherly with old-man speech; tired, serious when the case comes up.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "tense, tired",
+   "pacing_hint": "short arrival narration"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0201",
+   "mood": "warm, comic",
+   "pacing_hint": "one short exchange per item"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0274",
+   "mood": "serious, quiet",
+   "pacing_hint": "request and waiting"
+  }
+ ],
+ "invariants": [
+  "Kumano calls Jinguji 'Jinguji'; Jinguji calls him 'Kuma'.",
+  "In the videotape exchange (0112-0123) Jinguji asks Kumano to send the tape to Forensics: it may be evidence in Kuki's case; Kumano agrees urgently and excuses himself (外させて貰う).",
+  "Boss Gouzou's phone: Jinguji holds it because of a favor for the Boss (0130-0135).",
+  "Kumano trusts the Lifeboat people personally but says society will not (0141-0143).",
+  "Netsuke: see-no-evil monkey; speak-no-evil and hear-no-evil are missing (0147); crab, monkey trainer, dragon (Kyoto) are the other netsuke.",
+  "Each item exchange is independent; Kumano's lines use ワシ/じゃ/のう (old man)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0105",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "君の名刺なら持っているが？ = I already have your card",
+   "subtext": "Jinguji took out his business card out of habit; he is slightly out of it (0107: you're tired, take a rest)."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "外させて貰う = to step away / excuse myself",
+   "subtext": "He leaves to send the tape; 0121 says he will call as soon as he knows what is on it."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザと探偵 お互い、あまり変わりはない = yakuza and detectives aren't that different",
+   "subtext": "Dry self-mockery, not a defense of yakuza."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "うちで使うならまだしも 外で使うなら人目も = fine to use at home, but outside mind people's eyes",
+   "subtext": "The item is not named in this sheet (a cutesy object, probably a character-themed lighter or similar); keep the 'use' wording neutral so it fits whichever item opens it. Jinguji's 0163 'I just bought it by chance' is an embarrassed excuse."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "先輩 (senior) joke: the lighter is older than Kumano",
+   "subtext": "Kumano calls the WWII-era lighter his 'senior'; Jinguji answers there is no senior or junior among lighters (0174). The joke needs both lines kept."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ワシの知人に顔が似ている",
+   "subtext": "Kumano says the monkey trainer netsuke looks like someone he knows; Jinguji (0155) teases that he has funny friends."
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "About ten minutes pass; Kumano arrives at a trot."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

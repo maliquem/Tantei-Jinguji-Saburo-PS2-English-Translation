@@ -1,0 +1,84 @@
+{
+ "summary": "Under the footbridge on the south side of Central Park, by day under overcast skies (a different time of day from S12_048). Jinguji recalls the night he fled here as a murder suspect and was drawn by a saxophone; walkway, streetlights and gray sky bring back that unease. Usual smoking and thinking boxes, move menu, save prompt.",
+ "tone_profile": "Brooding, uneasy, memory-laden narration; cloudy mood mirrors his own.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "uneasy",
+   "pacing_hint": "arrival under the footbridge; nobody around"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "mildly irritated",
+   "pacing_hint": "no cigarettes in the park (settled)"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0161",
+   "mood": "brooding",
+   "pacing_hint": "smoking, planning, menu, save prompt; the cigarette box 0101 about clearing his head"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0182",
+   "mood": "oppressive, memory-laden",
+   "pacing_hint": "descriptions: the dark that is always there, walkway, streetlight, the gray sky"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "He first came here on the night he fled after waking next to Gamou's body (被疑者 = suspect), led by a sax (Ren Asahina) (0170).",
+  "It is daytime here (0164, 0168) but dark and dim because of clouds.",
+  "0173: he says fleeing as a suspect is something best never repeated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'it hasn't been long, yet it feels like ages'"
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "サックスの音に導かれて = led by the sound of a sax",
+   "subtext": "the sax belonged to Ren Asahina, unnamed here"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "被疑者として逃亡 = flight as a suspect",
+   "subtext": "wry: best never to repeat it"
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'for me this place is darkness itself'; he is not talking about light"
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "his mood is as tangled and murky as the clouds"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

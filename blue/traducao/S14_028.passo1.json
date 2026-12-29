@@ -1,0 +1,28 @@
+{
+ "summary": "Shinjuku Station West Exit, daytime, cloudy. Unready: arrival 0000, 0131, taxi/car talk (0144, 0146-0147). Mood: lively crowd grateful for the break in the rain.",
+ "tone_profile": "Dry city observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0153",
+   "mood": "busy, wry",
+   "pacing_hint": "descriptive pairs"
+  }
+ ],
+ "invariants": [
+  "Place: Shinjuku Station West Exit; the rotary (traffic circle) has taxis and highway buses.",
+  "Rain has stopped in the middle of the rainy season."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0132",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "老舗のカメラ店が店舗を増やしている",
+   "subtext": "A long-established camera store opening more branches nearby (a real chain); keep generic, no brand name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,100 @@
+{
+ "summary": "Central Park, north side: a crossroads-like open space with a view of the Metropolitan Government Building. Sax fades again. Smoking and shared recap thoughts (= S08_015), map and save choices. Descriptions: the surroundings (rain has stopped, fewer puddles), the ground (puddles gone, paved paths), the Government Building (hazy in the dark and drizzle, dwarfed by day-time memory), the stairs (wide, empty, his damp suit sticks as he climbs).",
+ "tone_profile": "Dry, tired, quiet; scenery as mood; self-aware fatigue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "quiet",
+   "pacing_hint": "Arrival through drizzle; the sax gets farther away"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0055",
+   "mood": "idle",
+   "pacing_hint": "Smoking and recap thoughts (mostly = S08_015)"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0158",
+   "mood": "damp, empty",
+   "pacing_hint": "Descriptions: crossroads, ground, Government Building, stairs"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. Rain has stopped today (people still pass); drizzle and haze remain, and the night is dark.",
+  "Boxes 0014-0053 are the shared recap thoughts (= S08_015/0022-0061).",
+  "'Government Building' = Tokyo Metropolitan Government Building (都庁); in 0143 'from the Nishi-Shinjuku side' means the skyscraper district (副都心) across the road."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "subtext": "He passes through a 'curtain of drizzle and darkness' to reach the north side."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "subtext": "A crossroads inside the park where people usually pass even at night."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "subtext": "Fewer people on rainy days; today the rain has stopped, so some are still around."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「雨上がりの靄」 = haze after rain",
+   "subtext": "The haze is thinning; only the dampness remains."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ビューポイント」 = viewpoint",
+   "subtext": "With luck you can see the moon and the Government Building together here; he is not lucky tonight."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "subtext": "When it rains again the whole area will be one puddle."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "subtext": "The place shows him a different face from rainy days."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "subtext": "Almost all the park paths are paved; no bare soil except flowerbeds."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「副都心側」 = the Nishi-Shinjuku (sub-center) side",
+   "subtext": "Seen from the park the Government Building looks like a different building."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "subtext": "The building that dominates by day has lost its presence at night."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "subtext": "Looking at the stairs again he notes how wide they are; today that width feels empty (虚しく)."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "subtext": "Tired, he finds even climbing the stairs a little painful."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "subtext": "His rain-soaked suit clings to his skin at each step, adding discomfort."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

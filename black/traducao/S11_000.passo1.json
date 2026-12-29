@@ -1,0 +1,224 @@
+{
+ "summary": "Day of February 11. Either Jinguji sets off for the Meiji-gumi, or Touko is waiting in front of the office with a proud smile. She says she has found out about Takehiko Kitagawa's insurance (beneficiary his wife Mitsuki, 30 million yen), then breaks off: yesterday's story was all lies (no publisher, no investigator, no dead lover). She wants Jinguji off the case, will work alone, and leaves with a cold goodbye. If he already knows the Iwabe-gumi name from Imaizumi, he tells her the culprits are probably the Iwabe-gumi, a splinter of the Kanto Meiji-gumi, and may be linked to the stabbings.",
+ "tone_profile": "Touko: casual, fast, ironic, pushing, cruel on the surface; play her straight and let the text decide what she hides. Jinguji: clipped, increasingly worried, stubborn. Narration dry, a little hurt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "wry",
+   "pacing_hint": "smoking asides around the Imaizumi photo thought"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0083",
+   "mood": "tense, guarded",
+   "pacing_hint": "menu text, then short observations of Touko's face"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0149",
+   "mood": "icy, confrontational",
+   "pacing_hint": "fast clipped exchange; the brush-off lands hard"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0183",
+   "mood": "focused, uneasy",
+   "pacing_hint": "question menu; information trade, ends in silence"
+  }
+ ],
+ "invariants": [
+  "Touko's confessions (0114-0125): the lover's death story from yesterday, her job at a publisher and the investigator story were all invented to win Jinguji's help; she says Takehiko's insurance contact fell for it too. Add nothing beyond what she says.",
+  "0153/0157: the insurance sum is 30 million yen (3千万); the gang lowered the amount per victim and raised the number of victims, to avoid investigations.",
+  "0162/0166: the beneficiary is his wife Mitsuki Kitagawa; this backs up that Takehiko is a victim of the serial insurance murder case and Mitsuki the gang's accomplice.",
+  "0172-0178: Jinguji says the culprits are probably the Iwabe-gumi, a gang split off from the Kanto Meiji-gumi, violent and undaunted by crime; the Iwabe-gumi used the Meiji-gumi's name; they may also be behind the Shinjuku serial stabbing case, not certain (0180).",
+  "0182: Touko repeats the name slowly, as if absorbing it; do not state whether she knew it already.",
+  "Touko's goodbye (0143-0145) is ambiguous: cold brush-off or protective farewell; do not resolve it. She never says why she is busy.",
+  "0097-0099: they had been meeting every night at 'that bar' (Bar Kasumi) to plan; she now refuses.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, direct",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "doesn't want him smoking while she works"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ご挨拶ね = 'nice way to say hello' (sarcasm)",
+   "subtext": "teasing, ironic"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "つまらない男 = a dull man, no fun",
+   "subtext": null
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the line is cut off by the next box"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バッチリ = nailed down, solid",
+   "subtext": null
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual-friendly",
+   "register_shift": null,
+   "idiom_or_pun": "例のバー = their usual bar, Bar Kasumi",
+   "subtext": "meet tonight as usual and decide the next step"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "パスさせてもらう = I'll pass",
+   "subtext": "politely cold"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "殺されないように気を付けてね = 'try not to get killed', light and mocking",
+   "subtext": "could hide real concern; keep it ambiguous"
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "素性を知られている = they know who she is"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自分の恋人 = her lover, from yesterday's story",
+   "subtext": "he refers to the death story she told him"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日の話 = yesterday's story about the lover's death",
+   "subtext": null
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "可哀想な女に弱い = soft on a pitiful woman",
+   "subtext": null
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Touko; 保険担当 = the insurance contact handling Takehiko Kitagawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he fell for it the same way"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "騎士ぶる = play the knight in shining armor",
+   "subtext": "sarcastic"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "用済み = no longer needed, used up",
+   "subtext": null
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "情報収集役 = the one who gathered information"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "drops to quiet and formal",
+   "idiom_or_pun": "神宮寺さん here = 'Jinguji' (no -san)",
+   "subtext": "first time she uses his name; goodbye with weight"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今まで、ありがとう = thanks for everything so far; sincere or not is left open"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "連中 = those people, the gang"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "名をかたる = pose as, borrow the name of",
+   "subtext": "Iwabe-gumi men posed as Meiji-gumi men"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,85 @@
+{
+ "summary": "Jinguji explains the trick: she left at 7:00, inflated the balloon on the roof (7:05), reached the teachers' room at 7:10 (not 7:05; the stairs student confirms), took the service elevator to the fourth floor (7:15), opened the safe (7:30), crossed on the balloon bridge to B, got the plywood, and walked back to match her alibi times. He bluffs that her fingerprints were found on the balloon; she slips and confesses.",
+ "tone_profile": "Classic detective denouement: Jinguji calm, step by step; the girl cracks from defiant to stunned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "laying out the trick",
+   "pacing_hint": "timeline with the 5-minute discrepancy"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0027",
+   "mood": "building the case",
+   "pacing_hint": "elevator, the balloon bridge, time saved"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0038",
+   "mood": "challenge",
+   "pacing_hint": "she says it's sophistry; he says it is a hypothesis"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0046",
+   "mood": "trap springs",
+   "pacing_hint": "the fingerprint bluff and her slip"
+  }
+ ],
+ "invariants": [
+  "The trick, in order: leave at 7:00; roof, set the balloon between A and B and start inflating (7:05); to the teachers' room at 7:10 (she claimed 7:05; the stairs student says 7:10); then the service elevator on floor 1 up to the 4th floor (7:15); opening the safe takes 15 minutes (7:30); inflation takes 25 minutes.",
+  "She crossed A to B on the balloon bridge: normally 40 minutes on foot, 10 by bridge.",
+  "From B's first floor storeroom at 7:45, a normal walk back reaches A at 8:25 and the classroom at 8:30, matching her stated times.",
+  "Jinguji admits it is only a hypothesis (0031), then claims her fingerprints were found on the balloon from the schoolyard; she blurts that she wiped them clean, which gives her away (0042-0043).",
+  "The timeline in 0021-0023 and 0033-0036 must stay internally consistent as written."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "the girl",
+   "register_level": "formal slip",
+   "register_shift": "uses 私 here, 俺 elsewhere",
+   "idiom_or_pun": null,
+   "subtext": "Treat as plain 'my deduction'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "the girl",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'階段にいたの学生' typo for 階段にいた学生 (the student on the stairs)."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "the girl",
+   "register_level": "formal ('でしょう')",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'空気を入れ初めてから' typo for 始めて; 25 minutes from 7:05 to 7:30."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "suspect",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "詭弁 = sophistry",
+   "subtext": "She argues he can't calculate times this precisely unless he did it himself."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "suspect",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She says 'it's a lie, because I wiped the fingerprints completely ...!' and breaks off: the slip is the confession; do not add more."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

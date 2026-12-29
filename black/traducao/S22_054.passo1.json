@@ -1,0 +1,80 @@
+{
+ "summary": "Hazuki's room seen from a distance: Study Desk, Small Desk (bottles and a mirror), Vanity, Bed (cover turned down at the foot), Wastebasket (full).",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, practical",
+   "pacing_hint": "shared end-of-search prompt: 'I guess I've checked it all' / 'still some left' / End or Continue"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0013",
+   "mood": "plain, procedural",
+   "pacing_hint": "study desk: too far to examine"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0021",
+   "mood": "plain",
+   "pacing_hint": "small desk and vanity: used as a dressing table"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0030",
+   "mood": "idle",
+   "pacing_hint": "bed seen from afar: soft, inviting"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0032",
+   "mood": "plain",
+   "pacing_hint": "wastebasket: lots of trash, too far"
+  }
+ ],
+ "invariants": [
+  "The study desk is too far to examine closely (0009).",
+  "Hazuki used the small desk and vanity as a dressing table; she likely left the bed cover turned down at the foot as usual (0023).",
+  "The wastebasket seems full, but he cannot see well from here (0032)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared prompt, same in S22_038-S22_054: variant 0000 'It seems I've checked everything', variant 0001 'there may be more, but the main leads are in'; then 'Shall we end the search?' with End / Continue."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrowed (the desk-drawer key); he locks the drawer again and puts the key back where it was. He had borrowed it earlier in the search, with the family's knowledge.",
+   "subtext": "Do not say he stole it."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She probably always leaves it like this' = guess from the turned-down cover."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遠目にも = even from a distance.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

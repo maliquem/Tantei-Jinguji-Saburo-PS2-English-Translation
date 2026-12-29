@@ -1,0 +1,33 @@
+{
+ "summary": "A run-down Kabukicho street in the afternoon. Smoking thoughts: feeling like a useless man loitering at midday; the smoke stings his eyes (wind or fatigue?); doubt whether he should be here. Targets describe signs and small shops, none open yet.",
+ "tone_profile": "Self-deprecating noir; seedy daytime street, lonelier than at night.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "lonely, self-mocking",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0054",
+   "mood": "menus; faded signs and shops",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Shops here are not yet open at this hour; signs carry sales pitches and crude words."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "the smoke",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "イヤに目に染みる = stings the eyes unusually",
+   "subtext": "0008: 'wind, or am I tired?': tears left unsaid."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

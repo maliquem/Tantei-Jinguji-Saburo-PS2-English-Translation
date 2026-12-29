@@ -1,0 +1,34 @@
+{
+ "summary": "End of a long day: Jinguji, worn out, says he is exhausted. The rest is stock smoking text and ready descriptions of the building (a plain place he likes).",
+ "tone_profile": "Spent, flat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "exhausted",
+   "pacing_hint": "single line"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0045",
+   "mood": "neutral",
+   "pacing_hint": "ready"
+  }
+ ],
+ "invariants": [
+  "0000 is a spoken mutter in quotes: a short flat line, no complaint added.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself (aloud)",
+   "register_level": "casual mutter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "疲れた = I'm beat; a single word of fatigue"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

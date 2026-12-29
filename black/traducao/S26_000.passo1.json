@@ -1,0 +1,89 @@
+{
+ "summary": "System messages and map/location labels: end-screen prompt, PS2 memory card checks and errors (not enough space, not formatted, format fail), save/load/copy/delete flows with confirmations, new-data creation and overwrite prompts, save-slot date labels (30/1 to 16/2), then 150 location names used on maps and save screens.",
+ "tone_profile": "System text: neutral, plain console-style messages. Not Jinguji's voice despite the block narrator tag.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0077",
+   "mood": "neutral",
+   "pacing_hint": "short UI prompts; keep each within the box"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0095",
+   "mood": "neutral",
+   "pacing_hint": "date labels (January 30 ... February 16)"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0186",
+   "mood": "neutral",
+   "pacing_hint": "location names; Title Case, short"
+  }
+ ],
+ "invariants": [
+  "Yes/No in every confirmation use the same EN as elsewhere (Yes, No); leading full-width space is menu indent.",
+  "Sizes stay exact: 6KB, 7KB, 80KB; full-width digits become ASCII.",
+  "Memory card = Memory Card (PS2); slots 1 and 2; 初期化 = format/initialize consistently.",
+  "Warnings not to remove the card during save, load, copy, delete must stay.",
+  "Dates run 30 Jan to 16 Feb, one per day.",
+  "Location names reuse series terms: Jinguji Detective Agency, Bar Kasumi, Manga Castle, Burger Burger, Smile Mart, Karako, Ninomiya General Hospital, Night Hag, Harumi Pier."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": "player",
+   "register_level": "system",
+   "register_shift": null,
+   "idiom_or_pun": "空き容量 = free space",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": "player",
+   "register_level": "system",
+   "register_shift": null,
+   "idiom_or_pun": "初期化 = format (a memory card)",
+   "subtext": null
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "debug",
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = test text",
+   "subtext": "Original dummy label; translate as 'Dummy' per method."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spot where Hazuki is found in front of the Alta building."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": "桜場総合病院",
+   "subtext": "Reading of 桜場 is not given in the glossary; likely a hospital elsewhere (Sakura/Sakuraba?). Flag for decision, do not guess silently."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "title",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Game title in full-width letters: Innocent Black."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

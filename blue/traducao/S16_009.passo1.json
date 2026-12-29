@@ -1,0 +1,156 @@
+{
+ "summary": "June 22. White Road, the SO-WHAT rehearsal studio (lobby/floor). Free-roam look-around boxes plus short talks: Shiohama jokes about playing for the Detective; Kirino hopes Aiko will open up and wants Eddie to hear the song soon; Hidari says he now accepts any music and longs to play Eddie's full song. Jinguji cannot smoke here, so the shared 'reflection' set (smoking-menu thoughts: Meiji-gumi job done, Pale Horse, Lifeboat/Kuki lead dead, Eddie's song postponed) is stored here and reused in every location of the group.",
+ "tone_profile": "Warm, easygoing old men who tease and bicker like a family; Jinguji dry, polite with them, a little guilty about the unfinished song hunt. The shared reflection boxes are Jinguji's private, weary, resolute inner voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "friendly greeting",
+   "pacing_hint": "band has just finished playing; Shiohama asks about the song hunt"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0055",
+   "mood": "reflective, resolved",
+   "pacing_hint": "independent two-line thought boxes, one set per story flag; each branch stands alone; same text recurs in every location"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0208",
+   "mood": "calm, observational",
+   "pacing_hint": "look-around boxes; each case is read alone"
+  },
+  {
+   "start_line_id": "0209",
+   "end_line_id": "0216",
+   "mood": "joking, affectionate",
+   "pacing_hint": "Shiohama's gag then Hidari scolding him; light back-and-forth"
+  },
+  {
+   "start_line_id": "0217",
+   "end_line_id": "0228",
+   "mood": "hopeful, earnest",
+   "pacing_hint": "Kirino speaks slowly; Jinguji answers briefly and sincerely"
+  },
+  {
+   "start_line_id": "0229",
+   "end_line_id": "0253",
+   "mood": "gentle, wistful",
+   "pacing_hint": "Hidari reflects; tape/instrument menu at the end"
+  }
+ ],
+ "invariants": [
+  "The speaker label 塩野 in 0001 is a typo for 塩浜 = Shiohama (drummer, 'Shio').",
+  "SO-WHAT members call Jinguji 探偵さん = 'Detective'; Jinguji calls Hidari 'Hidari' (no -san) and Kirino by name.",
+  "Kirino is a man. He is grateful for the job (0221) but Jinguji says the job is not finished yet (0222).",
+  "Kirino confirms Aiko's name (0223) and hopes she will open her heart (0225); Jinguji agrees with 'That's right/Yes' at 0224, not 'Coming'.",
+  "The shared reflection set (0015-0055) recurs verbatim in every location, so it must read correctly anywhere: no 'here', 'this place' or 'this studio'.",
+  "Reflection facts: the Meiji-gumi job is done (Imaizumi is back safe; the MO was not handed to Toba); Jinguji will not report to the Meiji-gumi yet; he will use the MO he holds to settle with The Pale Horse his own way.",
+  "Reflection facts: he fears a big war between The Pale Horse and the Meiji-gumi; Gouzou and Imaizumi are surely ready for it.",
+  "Reflection facts: the Lifeboat/Kuki lead has no evidence and was killed by Youko's testimony; he will restart the investigation from scratch once the Pale Horse matter is settled. Do not explain what the testimony was.",
+  "Reflection facts: Eddie could worsen any time, so the song hunt is postponed with apology to SO-WHAT.",
+  "Aoyama (Naoki) is waiting on the MO analysis; time is short."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Shiohama (speaker label has a typo)",
+   "addressee": "Jinguji",
+   "register_level": "friendly, casual old man",
+   "register_shift": null,
+   "idiom_or_pun": "曲探し = the hunt for Eddie's song",
+   "subtext": "He asks how the song search is going; no pressure intended."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, introspective",
+   "register_shift": null,
+   "idiom_or_pun": "the word for 'way' is a slip for 'way of life' (a detective's way of life)",
+   "subtext": "Yakuza cannot fathom his way of living any more than he can theirs."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "自分の器 = his own capacity/caliber",
+   "subtext": "Three jobs at once are too much for one man, and he has not yet learned his limits."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her testimony removed the only lead on the Lifeboat people. Keep the nature of the testimony vague."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, resolute",
+   "register_shift": null,
+   "idiom_or_pun": "この淀橋署 = the Yodobashi station (generic in every location)",
+   "subtext": "Because the box is reused everywhere, say 'Yodobashi Police Station' without 'this'."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He offers to play a number for the Detective, then takes it back in 0213 as a joke because Jinguji looks busy. The quote stays open into 0213."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Shiohama",
+   "addressee": "Hidari, Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "人生はジャズに似ている = 'Life is like jazz'",
+   "subtext": "An out-of-nowhere profound remark, which is why Hidari scolds him in 0215."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "突拍子のない事 = out-of-the-blue statements",
+   "subtext": "Calls it Shio's bad habit; affectionate scolding, not anger."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirino",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Modest refusal of praise: the job he was hired for (the song) is not done yet."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirino",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "はい = 'Yes/That's right' answering a name check",
+   "subtext": "Kirino asks 'Aiko, wasn't it?'; Jinguji confirms. The pre-filled English 'Coming.' misreads this."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Hidari (and the people around him)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He denies being a fine person himself: the people around him made him that way."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

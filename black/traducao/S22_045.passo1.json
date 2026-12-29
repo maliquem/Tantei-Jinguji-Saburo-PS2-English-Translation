@@ -1,0 +1,98 @@
+{
+ "summary": "Hazuki's room: Wastebasket (no text), Bed, Shelf, School Bag, Door (leaving mid-search), Carpet. A hair-salon membership card under the carpet is the one lead: Hair Salon Jam at Meidaimae Station.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, practical",
+   "pacing_hint": "shared end-of-search prompt: 'I guess I've checked it all' / 'still some left' / End or Continue"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0008",
+   "mood": "idle",
+   "pacing_hint": "wastebasket has no text"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0022",
+   "mood": "observant, a little warm",
+   "pacing_hint": "bed in bright green like the carpet; school bag left behind"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0055",
+   "mood": "formal, procedural",
+   "pacing_hint": "door: can't leave mid-search; reuses the shared prompt"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0060",
+   "mood": "alert, then satisfied",
+   "pacing_hint": "carpet: a card sticks out from under it"
+  }
+ ],
+ "invariants": [
+  "The bedding and pillow are bright green, matching the carpet: her favorite color, he guesses (0011).",
+  "She left her school bag behind; no one takes a school bag on a runaway night, so she left at night (0022).",
+  "Under the carpet is a beauty-salon membership card for 'Hair Salon Jam' at Meidaimae Station; Hazuki was a member (0059-0060). Keep the salon name and Meidaimae exact; it is a lead."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared prompt, same in S22_038-S22_054: variant 0000 'It seems I've checked everything', variant 0001 'there may be more, but the main leads are in'; then 'Shall we end the search?' with End / Continue."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrowed (the desk-drawer key); he locks the drawer again and puts the key back where it was. He had borrowed it earlier in the search, with the family's knowledge.",
+   "subtext": "Do not say he stole it."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He deduces she left at night with no school bag; the time of day is inferred, not stated."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'Can't just walk out mid-search': he will not leave until finished.",
+   "subtext": null
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Box 0058 already has English ('This is…'); the surprise is a trailing fragment."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "へアサロン is a typo for ヘアサロン; read as Hair Salon. ジャム = Jam.",
+   "subtext": "Salon name is a clue; spell it the same everywhere."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

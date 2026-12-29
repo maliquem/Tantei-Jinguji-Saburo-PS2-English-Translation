@@ -1,0 +1,45 @@
+{
+ "summary": "Photo 4 of the quiz, a museum: entrance, car, sign, poster, with Kumano's comment on each.",
+ "tone_profile": "Chatty with a flash of indignation over illegal parking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0020",
+   "mood": "chatty, indignant",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Entrance: a museum entrance; looks impressive.",
+  "Car: stopped in spite of the no-parking sign; Kumano is outraged, then admits the design is cute and the color is to his taste.",
+  "Sign: a no-parking sign.",
+  "Poster: can't be read from here; probably an announcement of a museum event."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "indignant, then softened",
+   "register_shift": null,
+   "idiom_or_pun": "けしからん = outrageous",
+   "subtext": "Then 0016 retreats to a smile."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "多分〜だろう = probably",
+   "subtext": "Uncertain; the poster is unreadable."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

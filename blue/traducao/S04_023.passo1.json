@@ -1,0 +1,124 @@
+{
+ "summary": "Toutensou, the mahjong parlor (Kabukicho, Kuyakusho-dori). The terrified manager (beaten by Gamou) mistakes Jinguji for another shakedown man; Jinguji looks for Gamou, finds him absent, reacts to items he shows (card refused, Gamou photo, matchbook, canned coffee), and checks the room, the mahjong table, the wall and the manager. Same shared smoking and thought pools as S04_021.",
+ "tone_profile": "Dry, slightly sorry for the manager; the manager is hysterical, frightened and bitter; comic edge when Jinguji offers a canned coffee.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0155",
+   "mood": "tired, dry, fugitive when relevant",
+   "pacing_hint": "manager's opening complaint, then the shared pools"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0190",
+   "mood": "tense, comic",
+   "pacing_hint": "items shown to the manager: card (no), photo, matchbook, canned coffee; then menus"
+  },
+  {
+   "start_line_id": "0191",
+   "end_line_id": "0217",
+   "mood": "wry",
+   "pacing_hint": "targets: parlor, mahjong table, nicotine-yellow wall, the cowed manager"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Each branch stands alone.",
+  "The manager (店長, Sakata) was beaten by Gamou: bruise, cracked glasses. He thinks Jinguji is more of the same (yakuza-type extortion) and is afraid to accept anything, even a canned coffee: 'in this town you cannot run a business without dealing with yakuza' (0168-0170).",
+  "Gamou is not here today. The place has no customers.",
+  "Jinguji does not hand over a card: if he reveals his identity the manager won't talk (0156).",
+  "The matchbook (Django): the manager thinks Jinguji is asking directions and snaps 'we're not a police box' (0160-0162)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "angry, frightened",
+   "register_shift": null,
+   "idiom_or_pun": "また、あんたか",
+   "subtext": "'You again? Give me a break!' He has seen Jinguji before. Plain speech, no polite endings."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "plaintive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Allows smoking but begs him not to drop butts on the floor; Jinguji: 'I know.'"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "tearful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼 = the manager, near tears; 0080 Jinguji judges he is badly scared."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Decides not to show the card; then the manager, suspicious, asks who he is."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "panicked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shown Gamou's photo he shouts 'Stop it! I don't want to see that face!' (そんな顔 = Gamou's face)."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": "manager",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "おいおい",
+   "subtext": "Offering a can of coffee; 'I only asked if you wanted a canned coffee.'"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "bitter",
+   "register_shift": null,
+   "idiom_or_pun": "イチャモン",
+   "subtext": "イチャモンを付ける = pick a fight or find fault to extort; he fears even a free coffee would be used to squeeze him."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "neutral",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Leaving to an awkward silence behind me': Jinguji leaves Toutensou."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "貧相な外見",
+   "subtext": "The manager's bruises still show; with his scrawny look he seems even more pitiful."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "負けず劣らず嫌われた",
+   "subtext": "'I'm as hated as Gamou is.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

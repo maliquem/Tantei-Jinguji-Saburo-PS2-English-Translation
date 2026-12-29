@@ -1,0 +1,48 @@
+{
+ "summary": "Work-area search: Window (twice), Partition (twice). Windows are fixed, floor-to-ceiling, over three meters; partition texts repeat.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0010",
+   "mood": "plain, observant",
+   "pacing_hint": "window descriptions"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0018",
+   "mood": "repeat",
+   "pacing_hint": "partition texts, reused"
+  }
+ ],
+ "invariants": [
+  "The windows are fixed (do not open), well over three meters tall; a contractor wipes the outside now and then (0004-0006). Do not say they can be opened or washed by staff."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "はめ殺し = fixed, non-opening window.",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "優に３メートル = easily three meters (about ten feet) tall; keep as is, no conversion needed.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

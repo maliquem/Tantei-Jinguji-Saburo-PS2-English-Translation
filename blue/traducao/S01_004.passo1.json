@@ -1,0 +1,77 @@
+{
+ "summary": "June 6. Two more crank voicemails (June 6, 1:35 p.m. and 4:13 p.m.); Jinguji, bored, picks up the TV remote. The TV news anchor reports the ballplayer Takei's 10-at-bat hitless slump; Jinguji sees himself in it. The cat is asleep and wakes; he asks it questions, then feeds it. Smoking boxes repeat S01_000.",
+ "tone_profile": "Dry, self-deprecating; the slump parallel is the one emotional beat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "bored, sarcastic",
+   "pacing_hint": "title card, voicemails, picks up remote"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0091",
+   "mood": "idle",
+   "pacing_hint": "repeated smoking/items/save"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0121",
+   "mood": "gloomy",
+   "pacing_hint": "room, table, window, phone, cat"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0145",
+   "mood": "wry then soft",
+   "pacing_hint": "TV: Takei's slump; talk to the cat; feed it"
+  }
+ ],
+ "invariants": [
+  "Date card 6月6日 / 神宮寺探偵事務所.",
+  "Messages: June 6, 1:35 p.m. (a man wants to sell an ID; he guesses the detective wouldn't know an ID dealer); June 6, 4:13 p.m. (a woman was hit by an online scam, but figures the agency is too analog to help).",
+  "The cat arrived yesterday (0118) and is already at home.",
+  "TV news: the major-leaguer Takei has gone ten at-bats without a hit; asks how long and what is missing. Jinguji: 'Same for me'; then 'Is it rude to compare a samurai who crossed the sea with a small-time city detective?'",
+  "0139-0141: Jinguji asks the cat 'what's missing?' and adds that maybe it was never there; 0143: the cat is hungry, so he prepares the cat food.",
+  "Interaction with the cat: no words, just 'にゃあ'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry, bitter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Callers phone a detective to feel a little better. 'Cheap and handy', but no income. 'Unwanted advice' (余計なお世話) is Jinguji's reply to the 'analog' remark."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm the same' = he is also in a slump."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "しがない街の探偵 = lowly small-town detective",
+   "subtext": "Self-mockery comparing himself to a star player."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What's missing?' answered: maybe it was never there to begin with. A bleak joke about himself."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,682 @@
+{
+ "summary": "Yodobashi Police Station. Kumano scolds Jinguji for hanging up on him, then briefs him: Forensics says the same weapon was likely used on Touko, but this time the brainstem was missed, so she did not die instantly. Jinguji deduces she typed the mail beforehand and left it ready to send. Kumano warns that as the first person to find her, he is under some suspicion. He also says the method has not been made public, so a copycat would have to be police, an accomplice or Jinguji (joke).",
+ "tone_profile": "Kumano: fatherly, old-fashioned (ワシ, ～おる, ～とる), blunt, then a grim joke. Jinguji: curt, on edge, apologetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "strained, familiar",
+   "pacing_hint": "Kumano scolds, Jinguji apologizes"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0033",
+   "mood": "restless, functional",
+   "pacing_hint": "smoking and item branches"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0064",
+   "mood": "official, then warm",
+   "pacing_hint": "Kumano's briefing opens and closes"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0111",
+   "mood": "grave, clinical",
+   "pacing_hint": "three topic branches; Kumano explains medical details clearly"
+  }
+ ],
+ "invariants": [
+  "The mail from Touko: Jinguji argues (0084-0086) that she typed it on arrival at the park and left only the send button to press; she was attacked while holding the phone. Keep it as his reasoning, not fact.",
+  "Kumano's key points: same weapon likely; the earlier victims were pierced in the central brainstem with one stab; Touko's wound was 5 cm off and 30+ degrees different; she struggled before dying (0069-0096).",
+  "Only the police and the killer's side know the stabbing method; a copycat would have to be police, the killer's associates, or Jinguji (a bleak joke, 0102-0106).",
+  "0058: the case is officially investigated as part of the Shinjuku serial stabbings.",
+  "The first-finder rule: Jinguji is under some suspicion (0057).",
+  "Kumano's voice: 'Jinguji' in dialogue; 君 = you. Jinguji says Kuma. Keep the ワシ-style old-fashioned warmth without an accent.",
+  "Same term for the killer's helpers in 0104 as in S12_007 0011.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano (unnamed 'voice')",
+   "addressee": "Jinguji",
+   "register_level": "familiar, concerned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the speaker label is just a voice; it is Kumano"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, impatient",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wants to get to the point"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "それを電話で言おうとした = I was trying to tell you this over the phone",
+   "subtext": "he reminds Jinguji that he is the one who cut him off"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he doesn't remember or admits it grudgingly"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly scolding",
+   "register_shift": "おって = old-fashioned flustered",
+   "idiom_or_pun": "慌てる = to be flustered",
+   "subtext": "君らしくもない = not like you; real concern under the scolding"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "気が急く = to be impatient / on edge",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, sympathetic",
+   "register_shift": null,
+   "idiom_or_pun": "昨晩の事を考えれば = given last night",
+   "subtext": "he excuses him; unspoken: Touko"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks for permission to smoke"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "brief, familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thanks for the permission"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "一言たりとも = not a single word",
+   "subtext": "he wants to concentrate"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he admits to himself he's rattled"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, observant",
+   "register_shift": null,
+   "idiom_or_pun": "苛立っている = on edge",
+   "subtext": "he reads Jinguji's smoking as nerves"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, impatient",
+   "register_shift": "ワシ, ～の",
+   "idiom_or_pun": "それなりに = in my own way, reasonably",
+   "subtext": "mild irritation; he is a busy man"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "apology and a push to continue"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, stern",
+   "register_shift": null,
+   "idiom_or_pun": "ふざけとる = fooling around",
+   "subtext": "genuine reproach; the joke is gone"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, rambling",
+   "register_shift": null,
+   "idiom_or_pun": "総務 = General Affairs",
+   "subtext": "a comic aside: he forgot to file for new cards; keep the ワシ-style tone"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "other people look at them: because he is with Kuma"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "common sight; no one stares"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "long trust, thus he shares sensitive information with Jinguji alone"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gratitude; plain"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, warm",
+   "register_shift": null,
+   "idiom_or_pun": "少しづつ = bit by bit",
+   "subtext": null
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, official",
+   "register_shift": null,
+   "idiom_or_pun": "可能な範囲で = within what I can say",
+   "subtext": "he is setting limits"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, warm",
+   "register_shift": null,
+   "idiom_or_pun": "聞いとくれ = go ahead and ask",
+   "subtext": null
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, official",
+   "register_shift": null,
+   "idiom_or_pun": "嫌疑 = suspicion; 第一発見者 = first person to find the body",
+   "subtext": "a warning, said gently"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, formal",
+   "register_shift": "決定されておる",
+   "idiom_or_pun": "一応 = for the record, officially",
+   "subtext": "they treat it as part of the series, even with the differences"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he wishes him well"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "殊勝 = humble, meek",
+   "subtext": "a gentle tease: a subdued Jinguji isn't himself"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "手厳しい = harsh",
+   "subtext": "a small laugh"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, sincere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rare open gratitude; the dots show it costs him something"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he decides to ask questions"
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "かい = casual tag question",
+   "subtext": null
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, guarded",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he starts by downplaying"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "可能性が高い = highly likely",
+   "subtext": "the same weapon as the serial case; a probability, not a certainty"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": "検死解剖 = autopsy",
+   "subtext": "a difference found"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, clear",
+   "register_shift": null,
+   "idiom_or_pun": "脳幹の中枢部 = the central part of the brainstem",
+   "subtext": "explanatory"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, explaining",
+   "register_shift": null,
+   "idiom_or_pun": "耐久力の強い = resilient",
+   "subtext": "explains to a layman"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "explaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "only one spot in the brain kills instantly"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "explaining",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "explaining",
+   "register_shift": null,
+   "idiom_or_pun": "司る = to govern",
+   "subtext": "it keeps the heart and life going"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, grave",
+   "register_shift": null,
+   "idiom_or_pun": "神業的な精度 = god-like precision",
+   "subtext": "the killer is extraordinarily skilled; do not add detail"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he finishes the thought: this time the strike missed"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, grave",
+   "register_shift": null,
+   "idiom_or_pun": "もがき苦しむ = struggle in agony",
+   "subtext": "traces of her struggle"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reasons she was alive long enough to send the mail; Jinguji will contradict"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he thinks she foresaw this; do not state more"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, puzzled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "short"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, logical",
+   "register_shift": null,
+   "idiom_or_pun": "致命傷 = a fatal wound",
+   "subtext": "he rejects Kumano's reading"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, logical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she typed the mail on arrival and left it ready to send"
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, logical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she was doing something with the phone in hand when she was attacked; the doing is unspecified"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he accepts the argument"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, grave",
+   "register_shift": null,
+   "idiom_or_pun": "死を覚悟して = resigned to dying, prepared to die",
+   "subtext": "an inference, not a fact"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, grave",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the strike did not pierce the brainstem"
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, grave",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she suffered a long time"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, grave",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if she had prepared to send the mail, she went in knowing"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks how different"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, familiar",
+   "register_shift": null,
+   "idiom_or_pun": "盆の窪 = the hollow at the nape of the neck",
+   "subtext": "a needle-like wound; drop the kana reading in English"
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, exact",
+   "register_shift": null,
+   "idiom_or_pun": "５センチ = 5 cm",
+   "subtext": "the numbers matter: 5 cm off"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, exact",
+   "register_shift": null,
+   "idiom_or_pun": "角度にして３０度以上 = more than 30 degrees of angle",
+   "subtext": "suggests she noticed and moved; guess, not fact"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same spot, different angle"
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": "一発で即死 = instant death in one blow",
+   "subtext": null
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, trailing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the same technique, but the result differs; unfinished"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "模倣犯 = copycat",
+   "subtext": "he proposes a copycat"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": "公にはされておらん = has not been made public",
+   "subtext": "rules out a copycat from outside"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": "知り得る = could know",
+   "subtext": null
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "official, ominous",
+   "register_shift": null,
+   "idiom_or_pun": "実行犯の仲間 = the killer's accomplices",
+   "subtext": "list of who could know; do not add a boss behind it"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a beat: 'And you…'"
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a bleak joke; keep the dryness"
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, tired",
+   "register_shift": null,
+   "idiom_or_pun": "同一犯 = the same culprit",
+   "subtext": "even that isn't known yet"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, tired",
+   "register_shift": null,
+   "idiom_or_pun": "遅々として進まず = progressing at a crawl",
+   "subtext": null
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, earnest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he asks for cooperation; warm"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

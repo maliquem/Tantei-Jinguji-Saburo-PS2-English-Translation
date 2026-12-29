@@ -1,0 +1,35 @@
+{
+ "summary": "Same office material as S11_007 in the guest room: no cigarette stock here, notes on the room's cleanliness, the table (glass, coffee stains), the painting Youko wanted, the neglected plant. Most boxes are copies of S11_007.",
+ "tone_profile": "Dry noir interior narration, melancholy about Youko's absence; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0094",
+   "mood": "routine, tired",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0176",
+   "mood": "wistful, guilty",
+   "pacing_hint": "slow; the painting and plant carry the sadness"
+  }
+ ],
+ "invariants": [
+  "The painting was bought at 'her' request (彼女 = Youko, not named) to calm clients; now it only feels empty (0165-0170).",
+  "Jinguji is guilty about the dying plant: he forgot to water it (0172-0176).",
+  "This is the guest/client room: he does not want to smoke in it (0094 ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0165",
+   "resolved_subject": "Youko ('she')",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 is Youko, who left four months ago; never name her, never say why."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

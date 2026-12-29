@@ -1,0 +1,183 @@
+{
+ "summary": "Losing branches. Kumano gloats when the answers fail (more or less mercy depending on how many parts were right: three must be right to count), then offers a hint, which Jinguji accepts or refuses; Kumano gives four escalating hints (read vertically in three parts; the string is a place name, use the map; the pictures hardly matter, only the characters; write it horizontally and compare with map/photo). In another branch Youko gives three hints for the date cipher (split at the line, date on top, place below; the / and : are the clue; turn it over to see non-alphabet shapes). He declines (proudly) or accepts.",
+ "tone_profile": "Kumano gloating but kindly; Jinguji wounded pride; Youko loyal, encouraging, polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "gloating, sympathetic",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0043",
+   "mood": "hints, Kumano branch",
+   "pacing_hint": "measured"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0050",
+   "mood": "gloat, then Youko's offer",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0077",
+   "mood": "Youko's hints, encouraging",
+   "pacing_hint": "gentle, measured"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0080",
+   "mood": "test filler",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Jinguji lost, so he treats Kumano (0046-0047: 'let me eat at your expense', 'a loss is a loss').",
+  "Hints are in a fixed order of strength: Kumano hint 1 = read the cipher vertically, it divides into three; hint 2 = 日十ノ木ノツ旧口十 is a place name, study the map; hint 3 = the drawings hardly matter, the characters do; hint 4 = write the vertical text horizontally and compare with map and photos, no more hints after this.",
+  "Kumano's hint 1 also says the date part (alphabet) is no longer relevant for the place cipher.",
+  "Youko's hints for the date cipher: 1 = split at the line: upper part (alphabet) is the date/time, lower part is the place; 2 = notice the '/' and ':' (everyday knowledge: date and time separators); 3 = it is not readable as-is: from a certain direction (upside down) the characters resemble characters that are not alphabet (digits).",
+  "The 'three correct' rule: Kumano says it counts as correct only with three right answers (0005); the other branches reflect how many were right.",
+  "The sheet shows the 3-and-5 branch nesting (caso 0 > caso 0 ...): wording about 'you got some right' only in the near-miss branches; outright failure and total win text differ.",
+  "0062 and 0070 use full-width symbols (／ ： ０): copy as plain ASCII in English; the string quoted at 0070 has a zero (S0:E LI/z), a typo, keep the same string as elsewhere (SO:E LI/z)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "さすがの君でも = even you; 見えるな = it seems so (to him)",
+   "subtext": "Smug."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "ほほっ = old-man laugh",
+   "subtext": "Gentle gloating."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "名探偵 = master detective, said sarcastically; 大した事ない = nothing great",
+   "subtext": "He is rubbing it in."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She feels the loss personally."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "言うな = don't say it",
+   "subtext": "Sharing the disappointment."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, reluctant",
+   "register_shift": null,
+   "idiom_or_pun": "頼む = please (hint request)",
+   "subtext": "He swallows pride."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, indulgent",
+   "register_shift": null,
+   "idiom_or_pun": "大ヒント中の大ヒント = the biggest hint of all hints",
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, proud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pride: hints are beneath him."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "う… = grunt of pain, already ⇒ 'Ngh…'",
+   "subtext": null
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "おごってもらう = have you treat me",
+   "subtext": "He collects."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, comforting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She offers hints with a nudge."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'so, that's about it' (METODO: not For now/Anyway)",
+   "subtext": "Wrapping up the hint."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "身の回りにある知識 = everyday knowledge",
+   "subtext": "'/' and ':' mean date and time."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hinting",
+   "register_shift": null,
+   "idiom_or_pun": "とある向きから = from a certain direction (upside down)",
+   "subtext": "Does not say 'digits': says 'characters that are not letters'."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, admiring",
+   "register_shift": null,
+   "idiom_or_pun": "それでこそ = that's the Boss I know",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

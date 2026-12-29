@@ -1,0 +1,123 @@
+{
+ "summary": "Phone menu, later variant (after Touko is gone and the day's events). Youko by phone, a thank-you call to Kuma, Kasumi/Manami calls, labels, refusals; Touko's number can only be deleted.",
+ "tone_profile": "Quiet, tired Jinguji; warmth toward Youko and Kasumi; a heavy beat at 0050-0051.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "neutral",
+   "pacing_hint": "prompt, voicemail, refusals"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0033",
+   "mood": "warm",
+   "pacing_hint": "Youko calls; understated thanks"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0047",
+   "mood": "steady",
+   "pacing_hint": "Kuma thank-you call; refusals"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0051",
+   "mood": "heavy",
+   "pacing_hint": "Touko's number: no use calling; delete it"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0070",
+   "mood": "soft",
+   "pacing_hint": "Kasumi/Manami calls; fumbled call; refusal"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0076",
+   "mood": "neutral",
+   "pacing_hint": "contact labels"
+  }
+ ],
+ "invariants": [
+  "Touko is dead by this point: 0050 'forever' means she will never answer; do not state it outright.",
+  "0042-0046: Jinguji is thanking Kuma for something done 'a little while ago' (not specified).",
+  "0021: he thanks Youko for her consideration (she went out of her way for him); keep it unexplained.",
+  "Labels: 8 = SV Staff (agency), 12 = Aoba Life Insurance."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is going to see Kuma; he asks when she'll be back."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A small errand has turned into something that will keep her out a long time; she does not explain."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A real thanks; she has been tiptoeing around him. Understated, not gushing."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is standing in front of the office, about to go home; the branch has them nearly passing each other."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "性分 = 'it's just how I am'",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "永遠にな = 'Never. Not ever.' dry and bleak",
+   "subtext": "He means Touko's phone will never be answered. Do not name her death."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says her name tentatively; he has no real reason."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apologetic, hangs up before explaining."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

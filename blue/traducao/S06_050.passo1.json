@@ -1,0 +1,274 @@
+{
+ "summary": "Day after the Gamou frame-up. Jinguji, on Eddie's lost-song job for SO-WHAT, visits the jazz bar Satin Doll (tip from the Alto Music clerk). The man he takes for the manager is the owner, Tokiwa, who tells of Eddie's one secret live set there three years ago and lends Eddie's score. Also: route-planning thoughts, item talk, whisky chat.",
+ "tone_profile": "Dry first-person noir; relaxed and warm in the bar. Jinguji polite with strangers (watashi); Tokiwa courteous, fond, slightly old-fashioned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "wary courtesy",
+   "pacing_hint": "quick introductions"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0119",
+   "mood": "idle, rainy-day calm",
+   "pacing_hint": "short reflective lines, many state variants"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0184",
+   "mood": "friendly shop talk",
+   "pacing_hint": "brisk back-and-forth about items and whisky"
+  },
+  {
+   "start_line_id": "0185",
+   "end_line_id": "0223",
+   "mood": "quiet, observational",
+   "pacing_hint": "menus and look-around lines"
+  },
+  {
+   "start_line_id": "0224",
+   "end_line_id": "0305",
+   "mood": "nostalgic, then hopeful",
+   "pacing_hint": "Tokiwa's story builds to the lent score"
+  }
+ ],
+ "invariants": [
+  "Tokiwa is the bar's OWNER; the opening narration only says a man he took to be the manager (0000), and Tokiwa introduces himself as owner (0003).",
+  "Eddie played Satin Doll exactly once, about three years ago, in secret, for Tokiwa's late father (previous owner, a big Eddie fan, too ill to go out). Tokiwa wrote to Eddie, who agreed. The father later died; Tokiwa has not seen Eddie since.",
+  "No recording of that live exists. Only Eddie's handwritten score survives, written for the guest BASS player: chord changes only, no melody. Tokiwa lends it; Jinguji promises to return it.",
+  "Tokiwa recognizes Eddie's voice on the tape; he trusts Jinguji because of the SO-WHAT contact card.",
+  "Branch-specific: in one branch Jinguji hands Tokiwa his card, in another Tokiwa already has it (0130).",
+  "Jinguji's pack is empty; where he has coins he buys a Marlboro from Tokiwa (0013, 0015).",
+  "The woman who stared at Eddie (0034) stays unnamed and unexplained.",
+  "Satin Doll is too small for live bands; one piano fills it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narrator Jinguji",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "店長と思われる = 'a man I took to be the manager'",
+   "subtext": "he is really the owner (0003)"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite, stranger/client register (watashi)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "apologizes for intruding while the owner is busy"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, shop-owner courtesy",
+   "register_shift": "hesitates on the name, then states his title",
+   "idiom_or_pun": "オーナー = owner, quietly correcting the guess",
+   "subtext": "he does not know Jinguji yet: the pause is wariness, not recognition"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない = 'Oh well'; never 'can't be helped'",
+   "subtext": null
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その前に前に is a doubled typo for その前に ('before that')",
+   "subtext": "hospitals are no-smoking"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの女 = the woman who stared at Eddie in the hospital; unnamed",
+   "subtext": "keep her unnamed; the frozen look is the clue"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'first of all', not 'for now' or 'anyway'",
+   "subtext": null
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "例の場所 = the contact on the SO-WHAT card (their office)",
+   "subtext": null
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "下手な考え休むに似たり = proverb: poor thinking is no better than resting; use a natural English equivalent",
+   "subtext": "he drops the worry about last night and gets on with the job"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日 = the day after Gamou's death: interrogation, the video, the men with the origami",
+   "subtext": "'worst day' vs 'best day'; adds no new detail about it"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite client register",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he points to the address on the card: 'that is my office'"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, gently teasing",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん = 'Detective'",
+   "subtext": "he already holds Jinguji's card"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "courteous older man (-desu na)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Django still has live jazz, rare these days"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": "rueful ending",
+   "idiom_or_pun": null,
+   "subtext": "his bar is too small for live acts"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "excited",
+   "register_shift": "from polite to exclaiming",
+   "idiom_or_pun": "エディさん: drop the suffix in English",
+   "subtext": "he recognizes the voice"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "promises to return the score once the job is done"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, expert",
+   "register_shift": null,
+   "idiom_or_pun": "レアボトル = rare (vintage) bottle; Japanese whisky is a young industry",
+   "subtext": null
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the bottle was a prize from an acquaintance's bar (Bar Kasumi); it looks expensive"
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カミュ = Camus cognac, his usual drink",
+   "subtext": null
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, fond",
+   "register_shift": null,
+   "idiom_or_pun": "お忍び = incognito; 照れ屋 = shy type",
+   "subtext": "Eddie kept it secret out of shyness, not for any hidden reason"
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "先代のオーナー = the previous owner",
+   "subtext": "Tokiwa's own father"
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お父さん = 'your father'",
+   "subtext": null
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "excited, polite",
+   "register_shift": null,
+   "idiom_or_pun": "ゲストのベース = the guest bassist at that live",
+   "subtext": "the score was written for the bass part"
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "patient explaining",
+   "register_shift": null,
+   "idiom_or_pun": "コード進行 = chord progression; the bass plays chords, not the melody",
+   "subtext": "the page cannot name the tune"
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "プロ = the professionals, i.e. the band",
+   "subtext": "leads to asking SO-WHAT"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

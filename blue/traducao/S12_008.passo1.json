@@ -1,0 +1,33 @@
+{
+ "summary": "Guest room of the office again: no spare cigarettes, plan thoughts, the plant he forgets to water.",
+ "tone_profile": "Quiet, self-deprecating.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0094",
+   "mood": "idle",
+   "pacing_hint": "short thought lines"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0172",
+   "mood": "wry",
+   "pacing_hint": "look-around"
+  }
+ ],
+ "invariants": [
+  "Spare cigarettes are in the workroom or study, not here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same plant line as S12_003/0172."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,171 @@
+{
+ "summary": "Outside the Kanto Meiji-gumi office building (office on the 2nd floor, shutter down, lights off), night of June 10. Jinguji, a fugitive, thinks Gamou will not appear there and fears Kuki's police are watching it. Content: cigarette echoes, his long history with Gouzou's gang, his guilt over Aizawa and Enami dying in the case months ago, a decent-client reflection about yakuza, memo/phone prompts, a where-to-go menu (to the office or back), and look-targets: surroundings, the office building, the shutter, the road (puddles).",
+ "tone_profile": "Rain-soaked noir, self-aware and wary; the Meiji-gumi reflections are tired and a bit rueful. Dry irony about yakuza as clients; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "uneasy",
+   "pacing_hint": "arrival; two variants: 'seems normal' vs 'police smell'"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0082",
+   "mood": "mixed",
+   "pacing_hint": "cigarette echoes shared with S04_000"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0096",
+   "mood": "reflective, guilty",
+   "pacing_hint": "history with the gang; slow; ends on Gouzou hiding his grief"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0171",
+   "mood": "weary",
+   "pacing_hint": "same smoke/reflection boxes as S04_000"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0203",
+   "mood": "cautious",
+   "pacing_hint": "memo, phone, menu; short refusals"
+  },
+  {
+   "start_line_id": "0204",
+   "end_line_id": "0250",
+   "mood": "watchful",
+   "pacing_hint": "targets in 2-3 boxes; ends on leaving"
+  }
+ ],
+ "invariants": [
+  "This is the Meiji-gumi's office building; the gang office is on the 2nd floor, shutter closed, lights out (0224, 0231, 0235).",
+  "Kuki leads the police search and may have the building watched (0003, 0005, 0214, 0228). Jinguji will not break in; that would play into Kuki's hands (0238).",
+  "Gamou is a member (構成員) of the gang; his murder makes the Meiji-gumi a natural police target (0229).",
+  "Aizawa and Enami, gang members who died in a case months ago because of Jinguji; he will not forget their names (0086-0088). Keep Aizawa and Enami as written.",
+  "Gouzou (Boss Gouzou) hid his grief over the losses (0095-0096). Kuma's complicated face about Gouzou (0085): 'Kuma' per the project decision.",
+  "Imaizumi's memo (0172): the places Gamou frequents; destinations in Kabukicho.",
+  "He cannot call anyone and will not involve others (0185)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tailing phase: Gamou will not come to the gang now. Keep tense, not hunted."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "警察の臭い = smell of cops",
+   "subtext": "Hunch that police are around; no proof."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ties with Gouzou last long; he once solved a case for Gouzou."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Kuma (熊さん)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma always looks conflicted about Gouzou: a cop and a boss who know each other."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "俺のせいで = because of me",
+   "subtext": "Survivor's guilt about the gang members who died."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "カタギ = civilian (not the underworld)",
+   "subtext": "A detective is never a straight job; mild irony."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Compared to recent lousy jobs, a yakuza client is decent; he finds that absurd."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The memo of Gamou's haunts."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "パトランプを消す = turn off the roof light",
+   "subtext": "A police trick: patrol cars switch off lights before arriving at a scene, so absent sirens do not mean safety."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "泣く子も黙る = even a crying child falls silent (very feared)",
+   "subtext": "Describes the Kanto Meiji-gumi; keep the idiom's force."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "“営業時間” in quote marks = 'business hours'",
+   "subtext": "Ironic: the gang's 'hours' are over; keep the scare quotes."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "何人たりとも立ち入るべからず = no one may enter",
+   "subtext": "The shutter says 'Keep out'."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opening the shutter would play into Kuki's plans (九鬼の思惑)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

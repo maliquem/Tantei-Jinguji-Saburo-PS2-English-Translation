@@ -1,0 +1,129 @@
+{
+ "summary": "Inside the White Road studio, second visit/variant of S12_016: same investigation-plan thoughts, with Shiohama, Kirino and Hidari more openly counting on Jinguji (Shiohama apologizes for leaning on him, Hidari tells him not to look so gloomy), the tape deck for 'Blue Over the Blue', and map choices. Exit line: 'Go Out' with a farewell.",
+ "tone_profile": "Warm, gently melancholic; the old men are kind and a little anxious; Jinguji is quietly moved and determined.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0099",
+   "mood": "reflective",
+   "pacing_hint": "same planning thoughts as S12_016"
+  },
+  {
+   "start_line_id": "0235",
+   "end_line_id": "0243",
+   "mood": "neutral",
+   "pacing_hint": "menus: leave, save"
+  },
+  {
+   "start_line_id": "0244",
+   "end_line_id": "0283",
+   "mood": "warm, supportive",
+   "pacing_hint": "observations then talks with the three men"
+  },
+  {
+   "start_line_id": "0284",
+   "end_line_id": "0292",
+   "mood": "quiet",
+   "pacing_hint": "deck menu"
+  }
+ ],
+ "invariants": [
+  "Shiohama (ワシ), Kirino (a man, あたし), Hidari (俺) call him 探偵さん.",
+  "Jinguji promises to do his best as long as they believe in him.",
+  "Shiohama says he would like to keep in touch even after this is over.",
+  "Deck: 'Blue Over the Blue'; choices Listen / Stop the Song / Hold Off."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0254",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly, old-man casual",
+   "register_shift": null,
+   "idiom_or_pun": "皆まで言わなくても = no need to say it all",
+   "subtext": "He can tell from Jinguji's face that it's tough."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "他力本願 = relying on someone else (lit. other-power)",
+   "subtext": "He apologizes for sounding like he's leaving it all to Jinguji."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そう信じてもらえる限り = as long as you believe in me like that."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "warm, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wants to keep the friendship after the case ends."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "narration about Kirino",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tall, solid build for an old man."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "narration about Kirino",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "もてはやされた = was fawned over (popular with women/peers); 'maybe still'."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Kirino (a man)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あたし達は待つだけ = we can only wait; あたし is just 'I' for him; 無理はするんじゃないよ = don't push yourself."
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He notices Jinguji's gloomy face."
+  },
+  {
+   "line_id": "0279",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "駄目だよ、そんなんじゃ = don't look like that; gentle scolding."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Hidari (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Name appears as 左さん in narration; he smiles to cheer Jinguji up."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,150 @@
+{
+ "summary": "Interrogation room at Yodobashi (取調室). Jinguji is held by Kuki. Opening: he blames himself for underestimating this man. Optional boxes: smoking is out of the question here (same variants as S03_016 plus 'I can't smoke here' lines), item reactions (the bribe-style card/bottle exchanges repeat S03_016 but now with speaker 九鬼 named), room/desk/ashtray descriptions, and the key scene (0196-0233): Kuki introduces himself (Yasutaka Kuki, Superintendent, new head of the Organized Crime Control Headquarters this month), says Jinguji is tied to the Meiji-gumi, warns he will investigate Jinguji and Kumano, Jinguji snaps back about hanging around with power, Kuki says he'll ignore it once only, and someone knocks at the door.",
+ "tone_profile": "Claustrophobic, dry noir with contempt both ways. Kuki: arrogant, barking, 貴様. Jinguji: silence, then one cutting line he regrets.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0077",
+   "mood": "stifled, resigned",
+   "pacing_hint": "cigarette-denial variants, 1-2 short boxes"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0159",
+   "mood": "hostile",
+   "pacing_hint": "item/bribe exchanges, repeats of S03_016 with Kuki named"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0195",
+   "mood": "oppressive",
+   "pacing_hint": "room and desk description, Kuki barking"
+  },
+  {
+   "start_line_id": "0196",
+   "end_line_id": "0233",
+   "mood": "tense confrontation",
+   "pacing_hint": "Kuki introduces himself and threatens; Jinguji's retort at 0221-0225; door at 0231"
+  }
+ ],
+ "invariants": [
+  "The man is 九鬼保孝 (Yasutaka Kuki), 警視 = Superintendent, 組織犯罪対策本部長 = head of the Organized Crime Control Headquarters, posted this month (今月付け). His name appears at 0198 (self-introduction) and in speaker labels 九鬼 from 0117.",
+  "Kuki accuses Jinguji of having pull with the Meiji-gumi and of hanging around with yakuza (ツルむ); Jinguji's retort (0221-0223) throws the same verb back: 'you hang around with power'. Keep the echo of the same verb/phrase.",
+  "Kuki threatens to investigate yakuza, then Jinguji as one of the same kind (同類), then Kumano 'as your associate'.",
+  "Kuki gives Jinguji exactly one pass: 'I'll pretend I didn't hear it. Once. There is no second time.' Jinguji answers he forgets things lately (0228).",
+  "Someone arrives at 0231-0233: it is Kumano (S03_021). Do not name him here.",
+  "In the 男 variants (comando 1 > caso 0) he is unnamed; in the 九鬼 variants (caso 1) he is named; the lines are identical in meaning and should stay identical in English.",
+  "The cigarette-denial boxes must say he does not smoke here for a reason of caution or not wanting trouble, not 'for now'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こいつ = Kuki; 'I may have underestimated him'. The next line says it would not have gone like this on a normal day."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "畳６畳 = six-tatami room (about 10 m2)",
+   "subtext": "Give the size in plain terms: a small room, desk, chairs, and a man glaring at him."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Old desk lamp and an overflowing ashtray; 'like a set from a TV drama'."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'at any rate'",
+   "subtext": "Do not render as 'For now'; he wants a smoke but Kuki would pick a fight."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant, formal introduction",
+   "register_shift": null,
+   "idiom_or_pun": "今月付けで着任した; この意味、わかるな？",
+   "subtext": "'You know what that means, don't you?' = a crackdown on yakuza, and on people near them."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "accusatory",
+   "register_shift": null,
+   "idiom_or_pun": "顔がきく = has pull/influence; ツルむ = to run around with",
+   "subtext": "Accusation of collusion with the Meiji-gumi."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "九鬼 contains 鬼 (demon/ogre); 'name matches impression'",
+   "subtext": "A pun on the name that English cannot show; keep 'the name fits the man' without explaining the kanji."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant threat",
+   "register_shift": null,
+   "idiom_or_pun": "目を光らせる = keep a sharp eye on; 同類 = same kind",
+   "subtext": "He frames Jinguji as the same kind as yakuza."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "rude, sarcastic",
+   "register_shift": "politeness inverted: 本部長さん",
+   "idiom_or_pun": "あんたもだろ = 'You too, aren't you?'; 本部長さん = mock-polite 'Mr. Chief'",
+   "subtext": "'You hang around with power; must feel great' = the insult that triggers Kuki. Jinguji's 'I blew it' (0225) is the self-aware reaction."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "cold threat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll pretend I didn't hear. Once. Not twice. Remember it.'"
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "dry insolence",
+   "register_shift": null,
+   "idiom_or_pun": "'I've been forgetful lately'",
+   "subtext": "Direct mockery of Kuki's 覚えとけ; keep it deadpan."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuki",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Looks like someone's here. Is that all right?' He heard a knock; a taunt."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

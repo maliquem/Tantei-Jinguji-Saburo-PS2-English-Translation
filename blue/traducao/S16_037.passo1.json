@@ -1,0 +1,84 @@
+{
+ "summary": "Hayama Marina entrance area on a weekday afternoon, rain stopped but sky overcast. Jinguji has a hunch that the man he wants is here. Out-of-cigarettes variants, item and map menus (he goes to the North Side, West and East Side are not needed), and target descriptions: sign, ticket machine, buildings, sky.",
+ "tone_profile": "Quiet, tense anticipation turned into idle observation; dry narration in the past tense; slight envy of the rich marina.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "tense, certain",
+   "pacing_hint": "two-box opening: he feels the target is here"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0026",
+   "mood": "wry, mundane",
+   "pacing_hint": "smoking variants and item prompts"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0037",
+   "mood": "neutral",
+   "pacing_hint": "map menu and save prompt"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0056",
+   "mood": "idle observation",
+   "pacing_hint": "three short looks per target"
+  }
+ ],
+ "invariants": [
+  "'奴' in 0000 is not named (Toba, the yacht owner, is meant); keep it as 'he'/'the man', do not add a name.",
+  "Hayama Marina has a north side, east side, west side and entrance; place names as in the lote. Destination here: North Side; West Side and East Side are 'no need to go'.",
+  "It is a weekday afternoon; parking 600 yen an hour; rain has stopped but clouds remain.",
+  "Jinguji has little to do with the place (members include celebrities)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'奴は・・・ここにいる': he means the man he came for (not named); his gut says so."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "勘 = hunch",
+   "subtext": null
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even non-boat-owners can park here; the lot jams on weekends but is empty on a weekday noon."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wanted lunch by the sea in good weather; no appetite today."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'せっかくここまで来たんだ': he came all this way; asks the rain to stay away."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

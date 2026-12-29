@@ -1,0 +1,40 @@
+{
+ "summary": "The reception room, June 20. He has no business here; no spare cigarettes in this room (it is for guests, smoke would stink). Morning musings, items, menus, and a final pair of boxes about a plant (0129-0130: apologises, may water it later if he remembers).",
+ "tone_profile": "Brief, dry, domestic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "idle",
+   "pacing_hint": "arrival; where the spare cigarettes are"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0088",
+   "mood": "resolute",
+   "pacing_hint": "thought branches and smoke remarks (copies)"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0130",
+   "mood": "light",
+   "pacing_hint": "items, menus, last target (a neglected plant)"
+  }
+ ],
+ "invariants": [
+  "This is the guest room; he hesitates to smoke (0053, ready).",
+  "0129-0130 refer to a thing he neglects ('Sorry…', 'maybe I'll water it later, if I don't forget'); the original does not name it in these boxes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating: he may well forget."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

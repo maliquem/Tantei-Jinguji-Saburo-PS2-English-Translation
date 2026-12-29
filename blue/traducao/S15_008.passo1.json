@@ -1,0 +1,69 @@
+{
+ "summary": "In front of White Road, the sound studio where SO-WHAT rehearses (2nd floor, near the South Exit). Arrival variants (intended Aoyama but ended up here; or came for new information and doubts they know more), leaving it, cigarette boxes, copies of S15_000 reactions, map menu (Shinjuku South Exit, South Exit Vision, Aoyama's House, Cancel), a van near the studio.",
+ "tone_profile": "Dry, restless; impatient with himself; light remarks on the studio and its van.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "restless",
+   "pacing_hint": "arrival or leaving; short"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0145",
+   "mood": "idle",
+   "pacing_hint": "smoke by the studio; map menu"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0163",
+   "mood": "light",
+   "pacing_hint": "the van"
+  }
+ ],
+ "invariants": [
+  "Studio name: White Road (sound studio), used by SO-WHAT.",
+  "Menu labels: Shinjuku South Exit and South Exit Vision (ready), 'Aoyama's House' for 青山直輝宅 (0142 copies S15_005/0140), Cancel.",
+  "He wonders whether the old men can tell him more about Imaizumi or the Pale Horse (0003). Do not decide yes or no.",
+  "Fixed lines keep the same English: 'I came out of White Road.', 'Now, what next…'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘なぜかホワイトロードの前に来ていた’ = for some reason I'd come to White Road",
+   "subtext": "unconscious detour, restlessness"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘あの人達’ = those people (SO-WHAT)",
+   "subtext": "he doubts they can give more info"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘気分も落ち着いた事だし’ = now that I've calmed down",
+   "subtext": "the music or talk with them settled him"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘焦る気持ちを抑えつつ’ = holding down my impatience",
+   "subtext": "the Imaizumi deadline weighs on him"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

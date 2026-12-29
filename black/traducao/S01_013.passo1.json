@@ -1,0 +1,96 @@
+{
+ "summary": "Jinguji stands outside Manga Castle (second floor of a tenant building in Shinjuku) at night, planning how to get the clerk's help. Includes reactions after the other shops, the destination menu (Manga Castle, Convenience Store, Burger Shop, Variety Shop), and idle remarks about the building and sign.",
+ "tone_profile": "Dry first-person noir, short sentences, self-doubt and caution about the approach. Past tense for narration; present for direct thought.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "tired, weary",
+   "pacing_hint": "short scene-setting"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0031",
+   "mood": "wry, cautious",
+   "pacing_hint": "smoke line then a few short worried thoughts"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0085",
+   "mood": "functional",
+   "pacing_hint": "menu text and destination prompts"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0103",
+   "mood": "observant, idle",
+   "pacing_hint": "two or three short boxes per target"
+  }
+ ],
+ "invariants": [
+  "He must read the clerk's character before approaching; careless handling could ban him from the shop (0013-0017).",
+  "0021-0023: appropriate handling counts as neither success nor failure.",
+  "0066-0068: the Manga Castle clerk is probably the owner and now wary; he cannot go back that day.",
+  "0071: the convenience store clerk was no use; try again when a different clerk is on.",
+  "0075-0076, 0079-0081: cooperation from the Burger Shop and Karako clerks is already promised; no need to return that day.",
+  "Manga Castle is on the 2nd floor; a pharmacy is on the 1st, a mahjong parlor on the 5th (0093, 0095, 0097).",
+  "0083: save prompt 'Save your investigation up to here?' fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Time limit message when the day's investigation time is up: 'Already this late… I'll pick it up tomorrow.'"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whether the clerk will help depends on his own skill."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "the Manga Castle clerk",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is probably on guard: another visit could even lead to a report to the police."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの店員、オーナーらしいからな: the clerk seems to be the owner (info from the visit)."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "二宮葉月の姿は・・・ / 見当たらないな: he is looking for Hazuki among passers-by."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They emphasize prices on signs in such places."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

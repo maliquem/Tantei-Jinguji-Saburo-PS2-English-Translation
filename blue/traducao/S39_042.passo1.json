@@ -1,0 +1,102 @@
+{
+ "summary": "Bonus menu: 'Shinjuku Guide', version A. Three characters introduce places from the game: Kumano on Kabukicho, Karasuhama on the area in front of Alta (Shinjuku Station East Exit), Maeda on Shinjuku Central Park. Menu: back to start / quit.",
+ "tone_profile": "Three distinct guide voices: Kumano fatherly old-cop (ワシ, ～じゃ); Karasuhama pompously formal (本官, parade-ground declarations); Maeda measured and educated, plain, slightly formal (俺 here, but cultivated).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "neutral",
+   "pacing_hint": "title card, intro: characters will introduce places"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0010",
+   "mood": "fatherly, wry",
+   "pacing_hint": "Kumano: Kabukicho facts, history, a dark side hinted at"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0015",
+   "mood": "stiff, proud",
+   "pacing_hint": "Karasuhama: Alta-mae, plaza, pedestrian paradise"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0022",
+   "mood": "calm, informative",
+   "pacing_hint": "Maeda: Shinjuku Central Park"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0025",
+   "mood": "closing",
+   "pacing_hint": "closing title card, menu"
+  }
+ ],
+ "invariants": [
+  "Kumano says 'I' (ワシ), Karasuhama says 'this officer' (本官) and ends with 'I shall conclude my explanation'; Maeda says 'I'll explain this place' and ends 'Let's meet here someday'.",
+  "Kabukicho: northeast of Shinjuku Station, an area only a few hundred meters on each side; Kabukicho 1-chome runs from Yasukuni Street to the Koma Theatre, and 2-chome from the Koma Theatre to the Okubo side. Today called the biggest entertainment district in Japan, even in Asia.",
+  "Origin of the name: a postwar reconstruction plan to build a grand entertainment center around a Kabuki theater; the plan was dropped soon after the war because of money problems and only the name remained. The Showa 25 (1950) Industry and Culture Exposition and the Showa 27 (1952) Seibu Line extension improved the location, creating today's downtown; the town kept prospering and so did its dark side. 'There are a thousand stories about this town; another time.'",
+  "Alta-mae: named after the building by the East Exit of Shinjuku Station; a million people pass daily; a plaza between the station front and the building where many young people meet watching the monitor; on holidays Shinjuku-dori becomes a pedestrian paradise with street performers.",
+  "Central Park: at the foot of the Metropolitan Government Building, west of the sub-center; 88,000 square meters; built in April Showa 43 (1968) on the site of the Yodobashi Water Treatment Plant with the construction of the sub-center; trees, lawns, a plaza busy with flea markets, and an artificial waterfall called 'Niagara Falls'; nearby Shinjuku Juunisou Onsen, Kumano Shrine, the Metropolitan Government Building, old and new sights.",
+  "The heading 0000 says 'Shinjuku Guide' (新宿案内) but the closing card 0023 says 'Shinjuku Landmark Guide' (新宿名所案内): original inconsistency; pass 2 should give both the same English.",
+  "Each speaker's speech runs over several boxes: open the quote in each box, close only in the last box of that speaker."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "the player",
+   "register_level": "Old-fashioned fatherly: ワシ, ～おる, ～じゃ; 'Let me give you a short tour'.",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The dark side of the town' hints at the district's crime; keep it dry, no explanation."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゴマン = a huge number (loads of topics); 次の機会に譲る = leave it for another time",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Karasuhama",
+   "addressee": null,
+   "register_level": "Pompous: 本官 = this officer; ご説明させて頂きます = 'allow me to explain'.",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": "Cultivated, firm; 俺 here, but the speech is measured and expository.",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人口の滝 = typo for 人工の滝 (artificial waterfall)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

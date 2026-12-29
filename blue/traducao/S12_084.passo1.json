@@ -1,0 +1,57 @@
+{
+ "summary": "Daytime, in front of the Tokyo Detention House (Kosuge), June 19. Cigarette handling, musings, a few lines of flavor about the building and the wall, then targets: surroundings (a riverbank behind), the building, the sky (heavy clouds, waiting for the end of the rainy season), the wall. The Visiting Room choice leads to S12_085.",
+ "tone_profile": "Grey, contemplative, a little ironic about the institution; plain past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "ominous",
+   "pacing_hint": "arrival under a heavy sky"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0100",
+   "mood": "pensive",
+   "pacing_hint": "fillers and musing branches (copies of S12_079)"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0159",
+   "mood": "wry, sombre",
+   "pacing_hint": "smoking-flavor lines about the prison and the wall, menus"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0177",
+   "mood": "bleak",
+   "pacing_hint": "targets: surroundings, building, sky, wall"
+  }
+ ],
+ "invariants": [
+  "Name: Tokyo Detention House, nicknamed Kosuge (the katakana コスゲカンゴク here). Use 'Kosuge' consistently.",
+  "0102 ironic: even crooked politicians who make the headlines have stayed here.",
+  "Rainy season (梅雨) is still on; he waits for the declaration that it has ended (0172-0173).",
+  "He thinks the people inside cannot smoke freely (0103-0104)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration, ironic",
+   "register_shift": null,
+   "idiom_or_pun": "お世話になる = (mock-polite) 'to be looked after by', i.e. to be locked up",
+   "subtext": "由緒正しき = 'of distinguished pedigree': mock praise."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "梅雨明け宣言 = the official announcement that the rainy season is over",
+   "subtext": "'I've been oddly weather-conscious this year.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

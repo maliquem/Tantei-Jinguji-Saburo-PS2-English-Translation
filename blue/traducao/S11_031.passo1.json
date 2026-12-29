@@ -1,0 +1,64 @@
+{
+ "summary": "Inside Yodobashi Station at night. Kuma, exhausted by the press, has a conference with the chief; Jinguji asks about Kuki's case. Kuma says the discipline waits for the prosecutor, then says he does not see it as groundless, 'at least about the case', and takes him elsewhere. Comic detail: Kuma's droopy mustache; mascot police poster.",
+ "tone_profile": "Tense and tired; Kuma fatherly, old-fashioned (ワシ), sheepish and dodging; Jinguji dry and probing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "weary greeting",
+   "pacing_hint": "short exchange"
+  },
+  {
+   "start_line_id": "0207",
+   "end_line_id": "0247",
+   "mood": "tense, then evasive",
+   "pacing_hint": "short boxes; the ambiguity at 0237 must stay open"
+  }
+ ],
+ "invariants": [
+  "Kuma (熊野) calls Jinguji 'Jinguji' (神宮寺君), he calls Kuma 'Kuma'.",
+  "Kuma has to go to a press conference with the chief (0006).",
+  "The action against Kuki depends on the prosecutor (0231, 0233); disciplining first and finding it groundless would be irreversible (0233).",
+  "Kuma moves the talk elsewhere (0239) because he cannot say it here.",
+  "Kuki is a serving career officer of the Metropolitan Police (0229)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0225",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "Running gag: his proud mustache droops with fatigue (自慢の髭). ROLE: gag.",
+   "subtext": "Mustache = 髭, his trademark."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "dialect, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "Ambiguous answer: ワシはどうも見とらんよ, 'I don't really see it (that way)'. ROLE: clue, hint that Kuma knows more.",
+   "subtext": "He does not see it as groundless, 'at least about the case', and then asks to talk elsewhere; keep the ambiguity open."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry about mascots on police posters: 'I can't tell if they're cute'."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's up to the prosecutor; waiting for that is the policy.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

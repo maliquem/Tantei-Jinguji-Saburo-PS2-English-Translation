@@ -1,0 +1,119 @@
+{
+ "summary": "Night outside Seihokudai General Hospital in Ichigaya, rainy. Visiting hours are over, so Jinguji only lingers: smoking/vending-machine lines, the usual Eddie-hunt planning monologues, item descriptions (SO-WHAT's business card, Tsutsumi's memo with Sawaguchi's address, Sawaguchi's magazine piece), menus, and look-at descriptions of the surroundings, the hospital, its entrance and the blood-donation bus.",
+ "tone_profile": "Quiet, damp, melancholy first-person noir; dry self-talk; a little unease about the hospital at night. Past tense narration; thoughts without quotes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "weary",
+   "pacing_hint": "arrival; visiting hours over"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0013",
+   "mood": "routine",
+   "pacing_hint": "empty pack and vending machine variants (fixed lines), then lighting up"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0078",
+   "mood": "resolute",
+   "pacing_hint": "reused monologues about the Eddie hunt (same as S07_048)"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0090",
+   "mood": "contemplative",
+   "pacing_hint": "smoking in front of the hospital; hospital/university thoughts"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0129",
+   "mood": "dry",
+   "pacing_hint": "item descriptions"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0147",
+   "mood": "neutral",
+   "pacing_hint": "menus: notebook, phone, destination, save"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0173",
+   "mood": "uneasy, observant",
+   "pacing_hint": "look-at descriptions of road, hospital, entrance, blood bus"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Night, rain, early rainy season; the hospital is where Eddie lies in a coma (name: Seihokudai General Hospital). He cannot go in now.",
+  "Items: SO-WHAT's business card (address and phone of their office); a memo from Tsutsumi with Sawaguchi's home address (Ichigaya, near the Defense Agency); Sawaguchi's magazine article titled 'Enjoying Unreleased Takes!' (未発表テイクの楽しみ).",
+  "Map label 澤口忠雄宅 = Sawaguchi's House (a one-line destination); 西北大総合病院 stays Seihokudai General Hospital."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Habit joke: 吸いだめ = smoking a lot before a stretch of abstinence (going into a no-smoking hospital); the second clause = the smoke that ends the abstinence on leaving. Two alternative thoughts, 'before' and 'after'."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「白い巨塔」 = 'the white tower', a famous novel/TV drama about a university hospital",
+   "subtext": "Used as imagery for the hospital block; no need to cite the title."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "neutral",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Title of Sawaguchi's piece in a jazz magazine; 0127-0128 quote its text in 『』 across boxes (open in each, close in the last)."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Sawaguchi (in print)",
+   "addressee": null,
+   "register_level": "hyperbolic",
+   "register_shift": null,
+   "idiom_or_pun": "「親や恋人の生命と引き換えても」 = hyperbole: even in exchange for a parent's or lover's life",
+   "subtext": "Sets up Sawaguchi's greed for unreleased takes."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reply when choosing 'Go Inside': he can no longer get into the hospital this late."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Map destination: 'Sawaguchi's House' (house of Tadao Sawaguchi)."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ghost stories about hospitals at night; he feels uneasy even while calling it disrespectful."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

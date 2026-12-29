@@ -1,0 +1,434 @@
+{
+ "summary": "Same room, last of the five: Emiko Asou, 28, ex jewelry-shop clerk with 27 arrests for pickpocketing and theft. She fakes tears, then drops the act, lifts Kobayashi's cigarettes and has Jinguji light one. Jinguji shows her bag, watch, lighter, money and a found platinum ring; she banters. In the end she says the five and the likes of Jinguji live on opposite sides of a river no bridge can cross, returns Kobayashi's lighter at Jinguji's call, and Kobayashi announces Aiko has arrived. Kuki bursts in before Jinguji leaves. The block also holds the shared smoking and mood boxes (0035-0073) that other scenes reuse.",
+ "tone_profile": "Emiko is breezy, teasing, slangy, with flashes of bitterness. Kobayashi is out of his depth with a woman. Jinguji is dry and amused, then quiet when the river image lands. The shared narration boxes are reflective and tired, with Kuma and Toyama on his mind.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "comic, sly",
+   "pacing_hint": "fake crying, then the sudden switch to Light. Quick short lines"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0091",
+   "mood": "idle, varied",
+   "pacing_hint": "shared smoking and mood boxes: each case is two or three short thoughts"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0150",
+   "mood": "playful, a little barbed",
+   "pacing_hint": "item by item, short exchanges; Emiko teases, Jinguji deadpans"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0189",
+   "mood": "neutral to wry",
+   "pacing_hint": "item descriptions, system prompts, look boxes"
+  },
+  {
+   "start_line_id": "0190",
+   "end_line_id": "0209",
+   "mood": "tired, then alarmed",
+   "pacing_hint": "Kobayashi's complaint, Jinguji's thoughts, then Kuki's shouting"
+  },
+  {
+   "start_line_id": "0210",
+   "end_line_id": "0246",
+   "mood": "quiet, honest, then light",
+   "pacing_hint": "Emiko's river speech is halting and plain; the lighter gag releases the tension; Kobayashi's last box is sour"
+  }
+ ],
+ "invariants": [
+  "Emiko Asou, 28, ex jewelry-shop clerk, 27 arrests (pickpocketing, bag lifting, theft). She uses あたし; she steals Kobayashi's cigarettes and his lighter; Jinguji spots the lighter (0238).",
+  "Jinguji lights her cigarette with his own lighter (0013).",
+  "Emiko is the fifth of the five: 'the four so far' = the others (0216); 'the five' in 0243.",
+  "Emiko will not say why they attacked; she only knows Aiko hates being followed (0222). The five's devotion to Aiko is all Jinguji learns (0243).",
+  "The platinum ring is something Jinguji found, not his; he will not give it up because its owner may be looking for it (0147-0149).",
+  "Kobayashi tells Jinguji Aiko has come to the station (0245).",
+  "Kuki shows up and shouts at Jinguji; Jinguji leaves the room (0201-0209). Kuki is still a Superintendent here.",
+  "Jinguji left a message for Kuma through Karasuhama last night (0035) and is waiting for Kuma's call (0036).",
+  "Toyama is Aiko's old friend (0072); his factory is in Ichigaya (0045). He was part of her wild past (0044)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kobayashi reading the file",
+   "addressee": "Emiko",
+   "register_level": "bullying cop talk",
+   "register_shift": null,
+   "idiom_or_pun": "逮捕歴２７回 = 27 arrests; スリ = pickpocketing; 置き引き = taking unattended bags",
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Emiko",
+   "addressee": "Kobayashi",
+   "register_level": "fake tearful, polite 私",
+   "register_shift": null,
+   "idiom_or_pun": "シクシク = sobbing sound, written out",
+   "subtext": "she claims she tried to stop the others: it is an act"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Emiko",
+   "register_level": "bullying",
+   "register_shift": null,
+   "idiom_or_pun": "性悪な猫 = a vicious cat",
+   "subtext": "cat as sly thief"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Emiko",
+   "register_level": "gruff, old-fashioned (通用せん)",
+   "register_shift": null,
+   "idiom_or_pun": "泣き落とし = winning by crying",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Emiko",
+   "addressee": "Kobayashi",
+   "register_level": "casual, flippant",
+   "register_shift": "from tearful to breezy",
+   "idiom_or_pun": null,
+   "subtext": "she drops the act in one line"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Emiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she already has the cigarette in her hand: she lifted it from Kobayashi's pocket without being seen"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Emiko",
+   "addressee": "Kobayashi",
+   "register_level": "curt order",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a one-word demand: Light"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Emiko",
+   "register_level": "outraged, stammering",
+   "register_shift": null,
+   "idiom_or_pun": "貴様 = you (insult)",
+   "subtext": null
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "tired, reflective",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": "he left a message for Kuma through Karasuhama last night and hopes it reached him; reused in other scenes"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "rueful",
+   "register_shift": null,
+   "idiom_or_pun": "迷惑を掛けっぱなし = always putting him to trouble",
+   "subtext": "self-reproach about leaning on Kuma"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry, weary",
+   "register_shift": null,
+   "idiom_or_pun": "因果な商売 = an unlucky trade, one with a curse attached",
+   "subtext": null
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "付き合っていた = ran with, was close to",
+   "subtext": "the original keeps it open whether Toyama was a friend or her boyfriend; 0072 calls him an old friend. Stay neutral"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he too was in New York long ago; do not add details"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "死活問題 = a matter of survival",
+   "subtext": "no savings to cover a hospital stay"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "アドバンテージ = the edge he has over them (they attacked and he will not press charges)",
+   "subtext": null
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "名を伏せて = without giving the name",
+   "subtext": "he plans to ask Kobayashi about Toyama's character without naming him"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "casual, あたし/あんた",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "puzzled why he hands her a card after being attacked"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "気がある = interested in",
+   "subtext": "the joke that he fancies her"
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "flirty, cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "高い = expensive",
+   "subtext": "she reads his money as an offer; the line stays suggestive and does not say what she sells"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "mocking",
+   "register_shift": null,
+   "idiom_or_pun": "出直しておいで = come back when you can pay",
+   "subtext": "出直し here means come back later with more money; kyahaha laughter"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "dry, lonely",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has no one to give a bag to"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "傷を嘗め合う = lick each other's wounds (console each other in misery)",
+   "subtext": "he declines her offer to take the bag"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she says it is the victim's fault for being stolen from; 0136 answers that it is a thief's way of thinking"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "cynical",
+   "register_shift": null,
+   "idiom_or_pun": "エゴ = ego, selfishness",
+   "subtext": "she cannot believe anyone works for others"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "gentle, polite",
+   "register_shift": "calls her 君",
+   "idiom_or_pun": null,
+   "subtext": "he turns her cynicism around: you want help yourself, don't you"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the ring was found, so someone may be looking for it"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "this box says business card, while S10_028 0097 says memo: each stays as written"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff, old-fashioned (言わんさ)",
+   "register_shift": null,
+   "idiom_or_pun": "人権がないとは言わん = I won't say they have no rights",
+   "subtext": "grudging concession before 0193"
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he does not understand why they are let go (or why Lifeboat exists): the original does not say which"
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "祖父やあの曲 = her grandfather and that song",
+   "subtext": "the song is Blue Over the Blue; Eddie is the grandfather"
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "barking, aggressive",
+   "register_shift": null,
+   "idiom_or_pun": "貴様 = you (insult)",
+   "subtext": "shouts from the doorway"
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "stunned by Kuki's entrance"
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "casual, direct",
+   "register_shift": null,
+   "idiom_or_pun": "四人 = the four who spoke before her",
+   "subtext": "the first four are Takashina, Yabunaka and the two others of the five"
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "casual, slightly polite (あなた)",
+   "register_shift": null,
+   "idiom_or_pun": "うろちょろ = hanging around, snooping",
+   "subtext": "all she knows is that Aiko does not like him around"
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "plain, bitter",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あんた達 = people like him, the straight world"
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "plain, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "頭悪い = not smart; she is groping for the words"
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "plain, bitter",
+   "register_shift": null,
+   "idiom_or_pun": "そっち側とこっち側 = your side and our side; 橋 = bridge; 川 = river",
+   "subtext": "the river image carries on in 0235: forcing a bridge only breaks it"
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": "破綻する = it falls apart",
+   "subtext": "he half agrees with her; keep the bridge image"
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": "置いてけ = leave it behind",
+   "subtext": "he saw her pick Kobayashi's pocket again; 刑事さん is Kobayashi"
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Emiko (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "すまし顔 = straight face",
+   "subtext": null
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "思慕 = longing, devotion",
+   "subtext": "五人 = all five; abnormal devotion to Aiko, not romance"
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Kobayashi (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kobayashi is sour that Aiko came for them; he points toward the door with his eyes"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

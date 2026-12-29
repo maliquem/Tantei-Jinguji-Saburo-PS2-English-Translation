@@ -1,0 +1,93 @@
+{
+ "summary": "Hanazono Shrine in the rain, during the search: the quiet precinct; smoking (no vending machine) with the shared monologue (= S19_023); run through the grounds to the Lifeboat building; targets: shortcut walkers, the shrine's history, torii, komainu.",
+ "tone_profile": "Still, reverent, rain-soaked; a breath before the Lifeboat.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "calm",
+   "pacing_hint": "opening image"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0125",
+   "mood": "urgent",
+   "pacing_hint": "smoking, monologue, menus"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0151",
+   "mood": "quiet, reflective",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "The Lifeboat building is behind Hanazono Shrine."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Here he could almost forget the noise around."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "境内を駆け抜けて = ran through the shrine grounds",
+   "subtext": null
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "some passersby",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "抜け道 = shortcut",
+   "subtext": "0134: they walk in fast, so you can tell them at a glance."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "people",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "信心深くない人でも = even people who aren't devout",
+   "subtext": "General truth: present tense allowed."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "the torii",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Its presence contrasts with the Nishi-Shinjuku skyscrapers."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "この空間に浸っていると = steeped in this place",
+   "subtext": "Continues 0145."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "the komainu",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "睨みをきかせている = glaring",
+   "subtext": "Komainu = the guardian lion-dogs; 0149-0151 same image."
+  }
+ ],
+ "model_used": "claude-opus"
+}

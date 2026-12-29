@@ -1,0 +1,76 @@
+{
+ "summary": "Tokyo Detention House (Kosuge), June 26: day card, smoking with the shared monologue (= S19_023), move menu (no need for the visiting room anymore), gloomy rain targets: deserted surroundings, the white building, the sky, the wall.",
+ "tone_profile": "Gloomy, still, a little resigned; rain as the only sound.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "neutral",
+   "pacing_hint": "day card"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0119",
+   "mood": "neutral",
+   "pacing_hint": "smoking, monologue, menus"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0135",
+   "mood": "gloomy",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "Card date: June 26 (S19_001_p1 says June 27: keep as written).",
+  "Jinguji no longer needs the visiting room: Kuki's case is closed for him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "day card",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "One English line per Japanese line, no leading spaces, keep {a2}{c2}{xfe03}…{c0} on each line: 'June 26' / 'Tokyo Detention House'."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No more need to visit Kuki."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "this place",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inversion: not that people avoid it; the place keeps people away."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "もう、どうでもよくなってくる = I was past caring",
+   "subtext": "Wry resignation about the endless rain."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "the inmates",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "罪が重たくて = their crimes weigh too heavy",
+   "subtext": "The wall is climbable; guilt keeps them in."
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,356 @@
+{
+ "summary": "Phone menu after Jinguji has met people about Takehiko and is heading back to the office. Youko: he can't say why he called; says he was at a coffee shop at the south exit, then that he'll be back soon. Kumano senses he sounds down and invites him to lunch; Miyoshi and Kobayashi banter. Manami scolds him. Fumie fetches Takehiko's family-register copy: marriage in January last year to a Chinese woman, Chen Meiyue; Jinguji senses the truth. He phones Urakawa Trading and gets through to Hiiragi, who dodges a meeting today.",
+ "tone_profile": "Tired but moving forward; Jinguji quiet on the phone, polite to Fumie and Hiiragi. Kumano warm, Miyoshi sparring, Kobayashi busy, Hazuki and Manami sharp. A grave, controlled note when the marriage is revealed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral, menu",
+   "pacing_hint": "one box each"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0082",
+   "mood": "quiet, a bit lost",
+   "pacing_hint": "Youko office and cell; short"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0138",
+   "mood": "warm, banter",
+   "pacing_hint": "Kumano, Miyoshi, Kobayashi"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0203",
+   "mood": "light, scolding",
+   "pacing_hint": "labels; Manami complains"
+  },
+  {
+   "start_line_id": "0204",
+   "end_line_id": "0270",
+   "mood": "polite, probing",
+   "pacing_hint": "Fumie's errand; Jinguji phones Hiiragi's company"
+  },
+  {
+   "start_line_id": "0271",
+   "end_line_id": "0310",
+   "mood": "neutral",
+   "pacing_hint": "refusals and labels"
+  },
+  {
+   "start_line_id": "0311",
+   "end_line_id": "0335",
+   "mood": "grave, revealing",
+   "pacing_hint": "Fumie reads the register; Jinguji reads the truth in it"
+  },
+  {
+   "start_line_id": "0336",
+   "end_line_id": "0351",
+   "mood": "neutral",
+   "pacing_hint": "voicemail and refusals"
+  }
+ ],
+ "invariants": [
+  "0013, 0053: Jinguji says he will be back in an hour or two; Youko is to keep working on the report (報告書).",
+  "0023-0025: until just now he was at a coffee shop at the south exit, meeting someone; he doesn't say who.",
+  "0090-0093: Kumano hears dejection in his voice; Jinguji denies it. Kumano invites him to lunch; he declines because of errands.",
+  "0116-0118: Miyoshi works on the serial stabbing case; forensics has little left to do.",
+  "0249-0252: Jinguji asks for Hiiragi of Industrial Projects at Urakawa Trading; the section was gone two years ago; he says he found the name on an old business card.",
+  "0262: he says he is an acquaintance of Takehiko Kitagawa; Hiiragi hesitates and says he is busy today.",
+  "0318-0324: the register shows Takehiko and Mitsuki married in January last year; the remarks field says the wife is a Chinese woman, Chen Meiyue.",
+  "0327-0328: Jinguji says he now sees the truth; do not specify it.",
+  "0331-0333: he asks Fumie to come to the office later today; he will give the time later."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She senses something is off."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls with nothing to say, and then silence."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Concerned."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "報告書 = the report (for the client)",
+   "subtext": null
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, gently probing",
+   "register_shift": null,
+   "idiom_or_pun": "調査に行く = going out to investigate",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "南口 = the south exit (Shinjuku Station)",
+   "subtext": null
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そのつもりでいてくれ = 'expect me'",
+   "subtext": null
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He senses Jinguji's low mood."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ハッキリとは言えんのだが = 'I can't put my finger on it, but…'",
+   "subtext": null
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ワシがどうこう言っても仕方ない = 'it's no use for me to push'",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちょうどいい = 'perfect timing'",
+   "subtext": null
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration confirms it is Miyoshi."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, sulky",
+   "register_shift": null,
+   "idiom_or_pun": "暇人 = 'someone with nothing to do'",
+   "subtext": null
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry: 'let's leave it at that.'"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "熊さんだったら、いねぇぞ = 'Kuma's out'",
+   "subtext": null
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "バタバタ = rushed",
+   "subtext": null
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Something is going on; he won't say."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "名物警部補 = 'the local-character assistant inspector'",
+   "subtext": null
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, sing-song",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "営業時間外に平然と来るクセ = habit of coming by outside hours",
+   "subtext": null
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "武彦がかつて勤めていた会社 = Takehiko's former employer (Urakawa Trading)",
+   "subtext": null
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "a woman at the company",
+   "addressee": "Jinguji",
+   "register_level": "polite, receptionist",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "産業プロジェクト課 = Industrial Projects Section",
+   "subtext": null
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Jinguji",
+   "addressee": "the woman",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smooth pretext: an old business card."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hiiragi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "知り合いの者 = 'someone who knew him'",
+   "subtext": null
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Hiiragi",
+   "addressee": "Jinguji",
+   "register_level": "polite, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "籍を入れた = registered the marriage",
+   "subtext": null
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: the marriage is about a year old."
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He notes the timing matches Takehiko's job and his lease; no conclusion stated."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "陳美月（チン メイユエ）= Chen Meiyue, Mitsuki's Chinese birth name; pinyin, surname first",
+   "subtext": null
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He grasps the truth but the text withholds it."
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants to explain in person at the office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

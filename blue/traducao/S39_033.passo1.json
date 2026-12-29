@@ -1,0 +1,85 @@
+{
+ "summary": "Bonus menu: a 10-question quiz about the game (Garandou shop stock, phone fortune categories, office objects, lottery booth ornament, answering-machine call of June 4 at 8:14 pm, name of the new questioning system, Imaizumi's yakuza line, Takei's hitless streak on June 6, what NPO means, June 8 weather for Shikoku and Kyushu), then a score screen by points (0 to 10). A perfect score gives the title-screen password BOTB. Menu: back to start / quit.",
+ "tone_profile": "Neutral polite quiz host (unnamed narrator, desu/masu); light and encouraging, gently teasing on low scores; short friendly lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "friendly, welcoming",
+   "pacing_hint": "title card then short intro: 10 questions, aim for all correct"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0073",
+   "mood": "playful, quiz-show",
+   "pacing_hint": "each question: number, 1-2 setup lines, the question, then 4 choice boxes; repeat 10 times"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0098",
+   "mood": "teasing to congratulating",
+   "pacing_hint": "score screen: one branch per score; low scores scold lightly, 7-8 almost there, 9 so close, 10 reward"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0102",
+   "mood": "celebratory, then menu",
+   "pacing_hint": "password line in color, closing title card, Back to Start / Quit"
+  }
+ ],
+ "invariants": [
+  "The text never states the answers; do not invent or imply which choice is correct. Every question refers to a scene of the game, so item wording must match the game text (Garandou, lottery booth, Talk system, etc.).",
+  "Q1: items on display at Garandou (the shop that buys and sells items): bag, vase, sword, wallet; asks which is NOT on display.",
+  "Q2: phone-service fortune telling; categories offered: health luck, money luck, overall luck, love luck; asks which is NOT a category.",
+  "Q3: objects in the office: playing cards, video game, dartboard, chess board.",
+  "Q4: the lottery booth is at Shinjuku Station South Exit, run by a clerk 'you have seen somewhere' (Kisae Oota); ornaments in front: dog, Seven Lucky Gods, bear, beckoning cat.",
+  "Q5: the call recorded June 4 at 8:14 pm on the agency's answering machine; choices: wants to sell an ID / wants a pistol bought / infidelity investigation / background investigation. Date and time are exact.",
+  "Q6: name of the new system for getting information out of people. The four names differ only after 'Talk Pro': Wrestling / Prologue / Plot / Profile. English must keep the same Talk Pro- pattern so no choice gives itself away.",
+  "Q7: Imaizumi's line 'yakuza eat on ??': choices skimming (pinehane) / appearance (nari) / threats (odoshi) / 'this' (kore, a gesture word). The answer comes from the Imaizumi call in the opening; keep four street-slang nouns of the same kind.",
+  "Q8: Takei's consecutive hitless at-bats as of June 6 (TV scene with the cat): 5, 10, 15, 30. Exact numbers, plain digits.",
+  "Q9: NPO as explained by Mika of the Lifeboat staff: four choices of the form non-X organization (informal / non-private / governmental / profit). Keep the four parallel 'non-...' forms; the true meaning is non-profit organization, never relabel it.",
+  "Q10: phone weather forecast for June 8, Shikoku and Kyushu, morning: sunny, cloudy, rain, thunder.",
+  "Scores 0-3 share one message, 4-6 another, 7-8 another; 9 and 10 have their own. The score number appears in each box and must be right.",
+  "Perfect score reward: new title-screen password BOTB. Copy letter by letter in plain ASCII capitals; never explain it.",
+  "0000 and 0100 are the same title card (color mark {c2} opened; 0100 closed with {c0}); 0099 has {c2} without {c0} and a leading line break."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "Question numbers (第N問) are plain headings: 'Question 1' style, same form for all ten.",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザは？？で飯を食っている = 'yakuza make their living off ??' (the ?? is the blank). ピンハネ = skimming a cut off others' pay; ナリ = outward appearance; オドシ = intimidation; コレ = 'this', said with a gesture.",
+   "subtext": "Slang quiz; each option must read as a plausible blank."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "NPO options: 非公式組織, 非民間組織, 非政府組織, 非営利組織 (non-official / non-private / non-governmental / non-profit). Only the last is correct; non-governmental is the NGO trap.",
+   "subtext": null
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": null,
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": "Score messages: teasing for 0-3 ('you still do not know Jinguji well'), lukewarm for 4-6 (hesitant 'Hmm...'), encouraging for 7-9, joyful for 10.",
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

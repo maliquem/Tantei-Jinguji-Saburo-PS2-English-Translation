@@ -1,0 +1,141 @@
+{
+ "summary": "In front of Shinjuku Lifeboat. Yabunaka is outside; Jinguji hands him a card and items; Yabunaka stays hostile and calls him 'two-bit detective'; the final exchange has Yabunaka saying Jinguji does not know a lot and leaving angrily. Descriptions of the quiet street, the building, entrance, bulletin board and Yabunaka.",
+ "tone_profile": "Cool, melancholy; Yabunaka is rough, snarling and evasive; Jinguji patient, a little sad about the district and its wounded people.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wary",
+   "pacing_hint": "arrival; Yabunaka present or gone"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0113",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0155",
+   "mood": "hostile, deadpan",
+   "pacing_hint": "item-by-item banter; Yabunaka sneers"
+  },
+  {
+   "start_line_id": "0156",
+   "end_line_id": "0189",
+   "mood": "neutral",
+   "pacing_hint": "menus and prompts"
+  },
+  {
+   "start_line_id": "0190",
+   "end_line_id": "0214",
+   "mood": "melancholy",
+   "pacing_hint": "descriptions of the quiet area and Yabunaka"
+  },
+  {
+   "start_line_id": "0215",
+   "end_line_id": "0221",
+   "mood": "cryptic, tense",
+   "pacing_hint": "short, clipped, he walks off"
+  }
+ ],
+ "invariants": [
+  "Yabunaka (Kenichi Yabunaka, 23) was one of the five who attacked Jinguji; he calls him 'two-bit detective' (ヘボ探偵) and uses rough speech (テメェ).",
+  "Yabunaka reveals nothing; his parting line is cryptic and must stay vague about what Jinguji does not know.",
+  "The Lifeboat helps ex-offenders; its street is quiet and out of character with Shinjuku.",
+  "Yabunaka refuses the card and is unimpressed by sake offered to him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ライフボード = Lifeboat (katakana typo for ライフボート)",
+   "subtext": "The 'ド' is a typo in the original; read as Lifeboat."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decides to try talking to Yabunaka first."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maybe Shinjuku has more people with wounded hearts; 0201: maybe it is a town like this that wounds them."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "躇躊 = typo of the word for hesitation",
+   "subtext": "A first-time visitor might hesitate at the door."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From the foot traffic the bulletin board is probably not working; the thought makes him a little sad."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Flashy blond hair, big build; looks quarrelsome at first glance (the next box adds a hint of sadness)."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Jinguji",
+   "register_level": "rough, curt",
+   "register_shift": null,
+   "idiom_or_pun": "テメェ = you (rude)",
+   "subtext": "Recognizes him with disdain."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Yabunaka",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "知らない事が多すぎる = there is too much you don't know",
+   "subtext": "Not 'you know too much'; he says Jinguji lacks knowledge but need not learn it. Do not say what."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Yabunaka",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He storms off with raised shoulders."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puzzled about what Yabunaka was trying to say."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

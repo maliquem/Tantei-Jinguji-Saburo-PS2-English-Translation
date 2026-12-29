@@ -1,0 +1,316 @@
+{
+ "summary": "Forensics Division at Yodobashi Station. Jinguji comes for new information on Genda. Miyoshi (24, forensics officer, sleepy, ironic, odd) reacts to every item he shows her: his business card (he gives it; or she thinks she already has one), the sealed MO disc she could crack, netsuke (see-no-evil monkey, crab, monkey trainer, dragon), the Murder Dog Bokusatsu lighter, a cartoon meat item, dog tag, nazar boncuk, a pistol bullet, a fluffy keychain, the Mini Cooper, a cord, the 100-yen lighter and a ring found in the street. Plain talk: Kuma is stuck handling the press; Miyoshi herself feels uneasy about this case. Descriptions of equipment, the PC and Miyoshi.",
+ "tone_profile": "Comic and light with a dark streak: Miyoshi is bright, polite (desu/masu), gives sudden enthusiasm and quietly morbid hopes (a real bullet, a murder weapon). Jinguji answers dry and resigned, 'お前' to her. Serious only in 0178-0186.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "dry",
+   "pacing_hint": "arrives; lecture about smoking he wants to avoid; settled phrases"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0057",
+   "mood": "light, curious",
+   "pacing_hint": "card, MO disc, first netsuke"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0144",
+   "mood": "comic, then slightly dark",
+   "pacing_hint": "one item per 4-8 lines; Miyoshi enthuses, Jinguji deadpans"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0156",
+   "mood": "neutral",
+   "pacing_hint": "notebook, phone refusal, move menu, save prompt"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0170",
+   "mood": "observant",
+   "pacing_hint": "equipment and room descriptions"
+  },
+  {
+   "start_line_id": "0171",
+   "end_line_id": "0189",
+   "mood": "quiet, a little worried",
+   "pacing_hint": "talking with Miyoshi: no progress, Kuma, her unease"
+  },
+  {
+   "start_line_id": "0190",
+   "end_line_id": "0197",
+   "mood": "observant",
+   "pacing_hint": "the PC and printer"
+  }
+ ],
+ "invariants": [
+  "Miyoshi is Shiho Miyoshi, 24, forensics officer at Yodobashi; polite speech (desu/masu). She calls him 'Mr. Jinguji'; he calls her Miyoshi and 'お前' (a rough but friendly 'you').",
+  "MO disc: before he has it opened, Miyoshi says she could break the protection (0039) but is too busy (0041); after it was opened by someone else (0046), she treats it as a lost contest (不戦敗) and wants a rematch (0049-0051).",
+  "Netsuke: see-no-evil monkey from Nikko Toshogu (0054-0055), hear-no-evil and speak-no-evil are missing (0056-0057); a crab, a monkey trainer and a dragon, all hand-carved Edo-period pieces.",
+  "Boxes 0072-0088: the lighter is the Murder Dog Bokusatsu; 'give' or 'don't give' (あげる / あげない); in the 'gave it before' branch Miyoshi tells him to stop using such a lighter (0086).",
+  "0099-0104: the dog tag was engraved from the start; Miyoshi wanted the data. Do not explain what she intends.",
+  "0111-0116: a real cartridge with powder removed and a hole in the casing; Miyoshi is disappointed.",
+  "0121-0128: Jinguji drives a Mini Cooper in another color; Miyoshi's parents will not let her drive.",
+  "0129-0138: cord and 100-yen lighter were picked up on the street, not his usual lighter; Miyoshi offers to test them as a weapon or arson tool.",
+  "0139-0144: a ring found on the street; Miyoshi asks if he is married.",
+  "Kuma is stuck assisting with the press and cannot go to scenes (0179).",
+  "洋子君 = Youko; the PC she used had only word processing and accounting software (0195)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if he smoked in front of Miyoshi he would get a long lecture on the harm of cigarettes"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "絵文字だらけ = full of emoji",
+   "subtext": "'your mails are all emoji and hard to read'"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she thinks she already got a card, then isn't sure: a small comic exchange, keep the indecision"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same sentence as an Aiko line elsewhere; here Miyoshi, so keep her bright tone, not Aiko's cold one"
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "預かった = holding it for someone",
+   "subtext": "he does not say who gave it to him"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "プロテクト = copy protection or password lock on the disc",
+   "subtext": null
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, playful",
+   "register_shift": null,
+   "idiom_or_pun": "プロテクト解除勝負 = a contest to crack protection; 不戦敗 = losing by forfeit",
+   "subtext": "she treats cracking as a game and counts last time as a forfeit because of her work"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "見ザル = see-no-evil monkey (the Nikko Toshogu trio)",
+   "subtext": "she collects netsuke these days; 0056 asks for the hear-no-evil and speak-no-evil ones"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "マンモス = mammoth",
+   "subtext": "an Edo-period piece could not be a mammoth; deadpan"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "リアルすぎる = too real",
+   "subtext": "the carving of the monkey eating while looking away is almost uncanny"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ボクサツ君 = Murder Dog Bokusatsu; the name sounds like the word for bludgeoning to death (possible pun, kept in the name)",
+   "subtext": "he learns the name only now and finds the character unpleasant"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'when I gave it to you you were so happy' after she asked him to stop using such a lighter; the second lighter is unexplained, do not explain"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": "腹が立ってくる = it makes me angry just looking at it",
+   "subtext": null
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, nervous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "her silence in 0093 made him think she was angry; she was actually delighted"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, excited",
+   "register_shift": null,
+   "idiom_or_pun": "ツッコミ = the comic straight-man retort; 存在し得ない肉 = meat that could not exist (cartoon meat)",
+   "subtext": "she cannot help joking about which cut it is"
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, sinister",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she hoped to get detailed data about him; his 'what are you going to do' is genuine unease"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, informative",
+   "register_shift": null,
+   "idiom_or_pun": "邪視 = evil eye; 身代わり = takes the harm in the owner's place",
+   "subtext": "the nazar boncuk is a Turkish amulet in the shape of a blue eye"
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "火薬と炸薬は抜いてある = both the powder and the charge are removed",
+   "subtext": "so it is harmless"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'there's a hole in the casing too… what a shame' means she wanted a live round; morbid"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "her parents worry about pedestrians and other cars, not about her"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the cord might be a murder weapon (strangulation); he finds it a grim thing to say"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "放火 = arson",
+   "subtext": "offers to lift fingerprints off the 100-yen lighter"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "you don't give a woman a ring you found on the street"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "即物的 = materialistic, matter-of-fact",
+   "subtext": "her argument: the recipient wouldn't know"
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "補佐 = assisting",
+   "subtext": "Kuma is assigned to help with the press, so he can't go out to the scene and is stressed"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おまえ = 'you', a rough tone he uses with her",
+   "subtext": "he is surprised she asks his opinion; she usually wants only evidence"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "胸がもやもやする = something nags at me",
+   "subtext": "she does not trust the case"
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko",
+   "subtext": "he once heard that her PC held only a word processor and accounting software"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,38 @@
+{
+ "summary": "Shinjuku Central Park entrance, daytime, cloudy. Rain has stopped but the rainy season is not over. Unready: arrival 0000 and the targets Surroundings, Plaza, Sky, Building. Plaza: boys with skateboards, pigeons, homeless people under plastic sheets waiting for the end of the rains.",
+ "tone_profile": "Gray, patient, a little melancholy; descriptive past tense with idle thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0159",
+   "mood": "gray, waiting",
+   "pacing_hint": "short descriptive pairs"
+  }
+ ],
+ "invariants": [
+  "It has stopped raining but the rainy season (梅雨) has not ended; everyone waits for it to end.",
+  "The plastic-sheet people (homeless) would have to flee to the underpass if the rain returned.",
+  "Place: Shinjuku Central Park (entrance)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0145",
+   "resolved_subject": "the people living under plastic sheets",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ビニールシートの主 = the 'owner' of a plastic-sheet shelter = a homeless person",
+   "subtext": "Sympathetic, not mocking; keep it neutral ('the people living under plastic sheets')."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "登頂 is a typo for 頂 (top)",
+   "subtext": "Translate as the tops of the skyscrapers covered by low dark clouds."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

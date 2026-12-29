@@ -1,0 +1,218 @@
+{
+ "summary": "Jinguji's workroom in the morning. The cat sleeps. He plans the Eddie-song hunt and decides to phone SO-WHAT's office instead of guessing; the call turns into a relay among forgetful Shiohama, Hidari and Kirino, who finally name Tsutsumi at TOKYO JAZZ FM. Also the phone menu (Meiji-gumi and Yodobashi Station rejected as absurd), the desk and the cat.",
+ "tone_profile": "Dry morning noir; the phone call is light comedy of old men forgetting; wistful note at Youko's empty desk.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "sleepy, self-mocking",
+   "pacing_hint": "short lines about the cat and the stash"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0163",
+   "mood": "planning",
+   "pacing_hint": "reflections and menus"
+  },
+  {
+   "start_line_id": "0164",
+   "end_line_id": "0195",
+   "mood": "resolve",
+   "pacing_hint": "decides to phone"
+  },
+  {
+   "start_line_id": "0196",
+   "end_line_id": "0263",
+   "mood": "comic confusion",
+   "pacing_hint": "rapid relay of voices; Shiohama forgets everything"
+  },
+  {
+   "start_line_id": "0264",
+   "end_line_id": "0286",
+   "mood": "wistful",
+   "pacing_hint": "desk and cat lines"
+  }
+ ],
+ "invariants": [
+  "Shiohama tells Jinguji that director Eiichirou Tsutsumi of TOKYO JAZZ FM knew Eddie; Shiohama will contact Tsutsumi first and Jinguji should mention the band.",
+  "TOKYO JAZZ FM is in the skyscrapers at the Shinjuku West Exit (34th floor, 0279). Shiohama does not even know that; Hidari confirms Jinguji has it right.",
+  "Jinguji does not call Kanto Meiji-gumi or Yodobashi Station: neither knows the music world.",
+  "He nearly dials Bar Kasumi out of habit and stops himself (0265-0269).",
+  "Youko's desk has been unused for months and became a storeroom; he relied on her too much. The reason she left is not given.",
+  "Hidari and Kirino speak only as voices on the line."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺にも劣らぬ堕落ぶり = 'as lazy as I am'",
+   "subtext": "self-mocking comparison with the cat"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あしらわれる = being brushed off; オチ = the likely outcome",
+   "subtext": null
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'let me start by'",
+   "subtext": "phones the band first"
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "押しかけるという意味では = 'if all you want is to barge in'",
+   "subtext": "dry joke about yakuza muscle; he rules it out"
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "old man, rambling",
+   "register_shift": null,
+   "idiom_or_pun": "うむ = 'Hmm'; repeats the name word by word",
+   "subtext": "running gag: he does not remember"
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Hidari (voice)",
+   "addressee": "Shiohama",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "塩さん = 'Shio'; の声 = off-screen voice",
+   "subtext": null
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Hidari (voice)",
+   "addressee": "Kirino",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "桐さん = 'Kiri' (nickname for Kirino)",
+   "subtext": null
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "伝言ゲーム = game of telephone",
+   "subtext": null
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Kirino (voice)",
+   "addressee": "Hidari",
+   "register_level": "casual, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "そこなら、あそこじゃないか = 'that place? isn't it over there?'",
+   "subtext": "a vague hint that Hidari decodes"
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Shiohama",
+   "addressee": "Hidari",
+   "register_level": "confused",
+   "register_shift": null,
+   "idiom_or_pun": "左ちゃん = 'Hidari'",
+   "subtext": null
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Hidari (voice)",
+   "addressee": "Shiohama",
+   "register_level": "exasperated, affectionate",
+   "register_shift": null,
+   "idiom_or_pun": "しょうがないな = 'honestly'",
+   "subtext": null
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "courteous old man",
+   "register_shift": null,
+   "idiom_or_pun": "堤栄一郎（つつみ えいいちろう） = Eiichirou Tsutsumi",
+   "subtext": null
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly older man (washi)",
+   "register_shift": null,
+   "idiom_or_pun": "ワシら = 'we' (the band)",
+   "subtext": "he will call first; Jinguji should drop the band's name"
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "startled",
+   "register_shift": null,
+   "idiom_or_pun": "そうなのかい？ = 'is that so?'",
+   "subtext": "he really did not know the place"
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Hidari (voice)",
+   "addressee": "Jinguji",
+   "register_level": "scolds Shio, kind to Jinguji",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん = 'Detective'; その場所でいいよ = 'you have the right place'",
+   "subtext": null
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "encouraging",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん = 'Detective'",
+   "subtext": null
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いかんな = 'careless of me'",
+   "subtext": "the bar is Kasumi's; no more than that"
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この机も、主がいなくなってから = 'since the desk lost its occupant'",
+   "subtext": "Youko, implied; her reason for leaving stays unstated"
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = 'Youko'; ツケ = the bill for leaning on her too much",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

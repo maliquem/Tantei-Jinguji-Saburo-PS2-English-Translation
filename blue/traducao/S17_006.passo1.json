@@ -1,0 +1,86 @@
+{
+ "summary": "Jinguji peers into the lottery booth at the south exit and chats with the young clerk Kisae (gal slang, calls him 'mister'). Visible branches: he asks about Aiko (she does not know her, jokes that names ending in -ko are old-fashioned, assumes Aiko is his girlfriend or that he is stalking), asks if she noticed anything, and then thinks about buying a ticket to test his luck after winning a million before.",
+ "tone_profile": "Light, chatty, comic. Kisae speaks fast early-2000s gal slang ('totally', 'like', 'for real'), never crude. Jinguji is dry and amused, tempted by greed in his thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "idle, curious",
+   "pacing_hint": "short observational lines"
+  },
+  {
+   "start_line_id": "0364",
+   "end_line_id": "0374",
+   "mood": "breezy, teasing",
+   "pacing_hint": "quick back-and-forth with Kisae; the topic menus (About Aiko, Anything Unusual)"
+  },
+  {
+   "start_line_id": "0375",
+   "end_line_id": "0389",
+   "mood": "wry, tempted",
+   "pacing_hint": "his thoughts about luck and greed; ends on the buy-a-ticket prompt"
+  }
+ ],
+ "invariants": [
+  "Kisae does not know Aiko (0366) and introduces herself: 'my name is Kisae' (0367).",
+  "She calls Jinguji `オジサン` ('mister'); she assumes Aiko is his girlfriend (0368) and half-jokes he is stalking her (0370).",
+  "Jinguji won one million yen from a scratch ticket here earlier (0387-0388): 'I didn't expect to hit a million again and again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`何の気は無しに` is a slip for 何の気なしに: without any particular reason.",
+   "subtext": null
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang, casual",
+   "register_shift": null,
+   "idiom_or_pun": "`枯れたリーマン` dried-up (past it) salarymen; 'rare' means flattery of Jinguji.",
+   "subtext": "She is flirting lightly/teasing him as a customer."
+  },
+  {
+   "line_id": "0366",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "`名前に子が付く名前って古いんじゃ〜ん？` joke: a -ko name is old-fashioned. In English keep the -ko visible so the joke works.",
+   "subtext": "She does not know Aiko; it is just chatter. あ、ちなみにあたしの名前、キサエ she introduces herself in 0367."
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "`カノジョ` = girlfriend",
+   "subtext": "She teases that he runs around all of Shinjuku looking for his girlfriend."
+  },
+  {
+   "line_id": "0370",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": "0371 softens: そんな風には見えないけどサ",
+   "idiom_or_pun": "`ストーキング、ナウってワケじゃないよね` 'stalking, right now' with dated 'now'.",
+   "subtext": "A joke; she does not really suspect him."
+  },
+  {
+   "line_id": "0388",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`欲というのは恐ろしいものだ` he feels the pull of greed after his big win."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

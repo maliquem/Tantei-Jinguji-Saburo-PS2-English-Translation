@@ -1,0 +1,357 @@
+{
+ "summary": "Phone menu in a later state: the office gives Youko's answering message; Youko's phone connects; Kuma's direct line (a cheerful catch-up); an unnamed number that stays off; Ninomiya's household; contacts (Touko Himuro, Reika, SV Staff, Fumie Kitagawa, Mitsuki Kitagawa, Mikasa House, Aoba Life Insurance). One branch has Jinguji call Youko to the East Exit public restroom because he found Hazuki.",
+ "tone_profile": "Dry, plain first-person; phone dialogue is polite but warm between Jinguji and Youko, comic when he plays the fool.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "neutral, functional",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0054",
+   "mood": "light, comic, domestic",
+   "pacing_hint": "Youko polite and fond; he plays the fool"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0089",
+   "mood": "warm, tired",
+   "pacing_hint": "Kumano's cadence and bluster"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0098",
+   "mood": "flat",
+   "pacing_hint": "out of service message"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0110",
+   "mood": "formal",
+   "pacing_hint": "Ninomiya's household"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0171",
+   "mood": "neutral",
+   "pacing_hint": "contact list entries, mostly ready"
+  }
+ ],
+ "invariants": [
+  "Youko is out investigating today (0009); the office answering machine plays Youko's recorded message (0005-0006).",
+  "The branch in which Youko is called to the East Exit public restroom (0042-0053): Jinguji says he found Hazuki and she went into the restroom, so he cannot follow; he asks Youko to come.",
+  "The woman at the Ninomiya house calls Ninomiya 旦那様 and Hazuki お嬢様 (0104, 0107): household staff.",
+  "Kumano mentions yesterday's drinking (0060-0061); do not add where or when."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko (recorded voice)",
+   "addressee": "caller",
+   "register_level": "polite, recorded",
+   "register_shift": null,
+   "idiom_or_pun": "洋子の声",
+   "subtext": "The speaker label means a recording (answering machine). The same message as S21_000 'caso 0' but recorded; do not use a live greeting."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Youko should be out working her own leads, same as me; of course nobody's in.' 当然か = 'of course'."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "caller",
+   "register_level": "polite, phone answer",
+   "register_shift": null,
+   "idiom_or_pun": "はい",
+   "subtext": "Here はい is the phone pick-up ('Hello?'/'Yes?'), but the ready English 'Of course.' does not fit; override."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Boss, I'm right in front of you…' trailing."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Youko",
+   "addressee": "caller",
+   "register_level": "polite, phone answer",
+   "register_shift": null,
+   "idiom_or_pun": "はい",
+   "subtext": "Phone pick-up again; override the ready 'Of course.'"
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "手は尽くしている",
+   "subtext": "'I'm doing everything I can, but nothing worth reporting yet.' 収穫 = results."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "失礼します",
+   "subtext": "Polite sign-off: 'Well, goodbye / I'll let you go.' The ≈ hint (Jinguji 'Well, I'll be going.') is the same words."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Boss? What's the matter?' She picks up knowing it is him."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "一応",
+   "subtext": "一応 = 'just in case / as a precaution'. He is about to call Youko, with a plan."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Youko",
+   "addressee": "caller",
+   "register_level": "polite, phone answer",
+   "register_shift": null,
+   "idiom_or_pun": "はい",
+   "subtext": "Phone pick-up again; override the ready 'Of course.'"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has just arrived at Shinjuku Station."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "公衆トイレ",
+   "subtext": "East Exit public restroom. 'Perfect timing': he is giving her an order."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, startled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The restroom…?' bewildered."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お手上げ",
+   "subtext": "お手上げ = 'I'm at my wits' end / can't do anything'. He found Ninomiya Hazuki but she went into the restroom, and he can't go in."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "本腰を入れて張り込む",
+   "subtext": "'Settle in for a proper stakeout.' Avoid 'Let's'."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Kumano",
+   "addressee": "caller",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "誰だね",
+   "subtext": "'Hello. Who is this?' old-cop phone voice."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "昨日は邪魔したな",
+   "subtext": "'Sorry I barged in yesterday' / 'thanks for yesterday'; a farewell-style phrase for a visit."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, jovial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ワシ; chuckles; たまには = once in a while. Do not add place or reason."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "仕事仕事じゃ",
+   "subtext": "'All work and no play wears me out.' Proverbial."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "課長",
+   "subtext": "課長 = section chief; he is called away."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Same as ever. Busy but no progress.'"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "うらやましいのお",
+   "subtext": "'I envy you.' のお = old-fashioned drawl."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "しょぼくれた声",
+   "subtext": "'You don't have to sound so down.' しょぼくれる = droop, dejected."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, bluster then sheepish",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hm… I'm not down at all!' The bluster covers that he is."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, bluster",
+   "register_shift": null,
+   "idiom_or_pun": "へこたれる",
+   "subtext": "'I'm not a man to be beaten down by this.' へこたれる = give up, wilt."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, fond",
+   "register_shift": null,
+   "idiom_or_pun": "それでこそ",
+   "subtext": "'That's the Kuma I know.' それでこそ = that's exactly how you should be."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "おだてても、何も出ん",
+   "subtext": "'Flattery won't get you anything.' Kumano laughs, pleased."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "フッ = a soft chuckle; 'too bad'. He is joking; no real disappointment."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Calling Youko matters more right now.' Used as a refusal line in several branches."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Still turned off, huh…' The text does not name the owner of the number; context points to Hazuki's phone, but keep it unnamed."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Household woman (女の声)",
+   "addressee": "caller",
+   "register_level": "polite, servant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This is the Ninomiya residence.' Ready."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Household woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, servant",
+   "register_shift": null,
+   "idiom_or_pun": "うかがっております",
+   "subtext": "'We've heard about you / we've been told.' She knows who he is."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Household woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, servant",
+   "register_shift": null,
+   "idiom_or_pun": "旦那様",
+   "subtext": "旦那様 = the master (Ninomiya) in a servant's voice; お取り次ぎ = 'I can put you through'."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Household woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, servant",
+   "register_shift": null,
+   "idiom_or_pun": "お嬢様",
+   "subtext": "お嬢様 = the young lady (Hazuki); お嬢様の捜索 = the search for her."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

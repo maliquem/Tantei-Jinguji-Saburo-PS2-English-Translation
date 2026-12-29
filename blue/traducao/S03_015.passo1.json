@@ -1,0 +1,53 @@
+{
+ "summary": "In front of Yodobashi Police Station. Intimidating atmosphere; smoking under the police presence. Menu: Other Places / Go In / Shinjuku Central Park / Gamou's apartment / West Exit. Targets: surroundings, station, entrance, riot shield (inscribed OSKJ).",
+ "tone_profile": "Subdued, wary; dry humor about being a smoker near the police.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0128",
+   "mood": "uneasy, habitual",
+   "pacing_hint": "smoking boxes; he arrives and leaves"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0161",
+   "mood": "observational, wry",
+   "pacing_hint": "targets in two or three short boxes; shield clue 0159-0161"
+  }
+ ],
+ "invariants": [
+  "OSKJ = the inscription on the riot shield (0160), in {c2}…{c0}; he guesses it is an equipment-control code. (The glossary entry for 盾 says SHYD; the source says OSKJ.)",
+  "Yodobashi Police Station: no vending machine nearby; an ashtray sits by the guardrail (smoking is allowed).",
+  "The shield is described as duralumin although he has heard they are being phased out."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不夜城",
+   "subtext": "Shinjuku as 'the city that never sleeps'; the huge station is needed to keep it under watch."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Everyone has something to feel guilty about, so people avoid the police station without thinking.'"
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＯＳＫＪ",
+   "subtext": "Password-type letters; keep ASCII."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

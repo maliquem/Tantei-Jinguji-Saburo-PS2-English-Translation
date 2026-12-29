@@ -1,0 +1,118 @@
+{
+ "summary": "Yodobashi Police Station, rainy day after Kuki's arrest. Jinguji meets Kuma at reception: gives him a business card, learns the video tape is truly from June 17, and Kuma declines to ask why Youko is in counseling. Also menu boxes, target descriptions (press siege, posters, Kumano) and a hint talk 'About Kuki' (Kuki is weak against confident people; money is rumored to work).",
+ "tone_profile": "Dry, tired, friendly. Kuma is fatherly, old-fashioned (washi, ~jan, ~ndai) and worn out by the press. Jinguji is casual with him and a little guilty about Youko. Narration is short and wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "neutral",
+   "pacing_hint": "four entry variants (Kuma present or absent); separate branches"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0158",
+   "mood": "dry, idle",
+   "pacing_hint": "smoking and item thoughts; each caso is a separate branch"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0260",
+   "mood": "warm, tired, a bit guilty",
+   "pacing_hint": "item talks with Kuma (card, matchbook, tape, case file, whisky gift); never read in sequence"
+  },
+  {
+   "start_line_id": "0261",
+   "end_line_id": "0293",
+   "mood": "neutral / wry",
+   "pacing_hint": "move and save menus, then target descriptions of the station"
+  },
+  {
+   "start_line_id": "0294",
+   "end_line_id": "0318",
+   "mood": "gentle, then conspiratorial",
+   "pacing_hint": "Kumano target, small talk, then the 'About Kuki' hint talk"
+  }
+ ],
+ "invariants": [
+  "Kuki is in the detention house on a wrongful charge (Genda's murder); Jinguji believes he is innocent of that.",
+  "The video tape was shot on June 17 (Kuma checked it).",
+  "Kuma will not ask why Youko is receiving counseling; Jinguji says he will explain another time. The reason stays unsaid.",
+  "Jinguji calls him Kuma; Kuma calls him Jinguji.",
+  "Hint about Kuki: he is weak against a confident attitude; some people on the account list say money works when he is in a bad mood. Kuma calls that no better than yakuza."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0114",
+   "resolved_subject": "Kuki (the noisy man, no longer around)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あのうるさい男 = Kuki, who used to bar contact with Kuma; now jailed, so Jinguji can talk freely"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji hands Kuma his business card (item implied by 熊さん、これ)",
+   "addressee": "Kuma",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "前にも渡してると思うが、一応な: 'I think I gave you one before, but just in case'; card confirmed by the parallel 0164 box"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "疲れているんじゃよ: he reads Jinguji's slip as plain tiredness; kind, not suspicious"
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "polite slip",
+   "register_shift": "そうですか is polite although he is normally casual with Kuma",
+   "idiom_or_pun": null,
+   "subtext": "stiff, subdued reaction to the tape result; keep it a quiet 'I see'"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君がカウンセリングを受けている: Youko is the one RECEIVING counseling; do not turn her into a counselor; reason withheld"
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "冤罪で捕われている人間を捕まえて: he feels it is improper to call Kuki's absence the best thing, since Kuki is locked up on a wrongful charge; the verb is loose, read it as 'talking about'"
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "some people named on the account list (Kuki's extortion victims)",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "金を積むといいと言っておった: they said piling up money works when Kuki is in a bad mood; Kuma disapproves in 0315"
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "根拠のない自信などは通用せん: baseless confidence will not fool a Superintendent; the hint needs real grounds"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

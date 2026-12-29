@@ -1,0 +1,34 @@
+{
+ "summary": "Back at the Iwabe-gumi floor in the dark after the office: he calls Youko's name, takes a spare pack of cigarettes. Nearly all other boxes are stock and already translated.",
+ "tone_profile": "Hushed, urgent first-person noir.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "urgent, anxious",
+   "pacing_hint": "short repeated name; stock smoking"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0044",
+   "mood": "neutral",
+   "pacing_hint": "stock and ready boxes; bookshelf at the end"
+  }
+ ],
+ "invariants": [
+  "Youko is still missing; the repeated call of her name is desperation (0000-0001).",
+  "Out of cigarettes: he takes a spare pack (0002-0003). Stock lines recur across the game and must stay identical: pack empty, I lit a cigarette, Not right now, the save prompt, button words (Look/Don't Look, Call/Don't Call, Cancel, Yes/No)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "the second 洋子 is more anguished (！！)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

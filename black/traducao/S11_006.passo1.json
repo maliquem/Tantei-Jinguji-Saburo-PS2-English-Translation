@@ -1,0 +1,74 @@
+{
+ "summary": "Outside the Kanto Meiji-gumi office. Smoking asides: Jinguji thinks about the Iwabe-gumi and Keiichirou Iwabe as part of the insurance murders and probably the stabbings; Imaizumi's reaction; the Iwabe-gumi borrowing the Meiji-gumi's name. Choices of where to go next; building description.",
+ "tone_profile": "Dry, brooding, determined.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "brooding",
+   "pacing_hint": "wry smoking asides"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0065",
+   "mood": "functional",
+   "pacing_hint": "menu text; stock"
+  }
+ ],
+ "invariants": [
+  "0011-0013: the Iwabe-gumi (boss Keiichirou Iwabe) is surely involved in the insurance murders and probably the stabbing case.",
+  "0015-0016: Imaizumi himself probably thinks the Iwabe-gumi is tied to the killings of Meiji-gumi men.",
+  "0018-0019: besides crime, they use the Meiji-gumi's name; they are truly nasty.",
+  "0064: the Meiji-gumi owns the building and uses every floor.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "岩辺組・・・岩辺圭一郎か = 'the Iwabe-gumi… Keiichirou Iwabe, huh?'"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一枚噛んでいる = has a hand in it",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji (about Imaizumi)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "明治組の組員が刺殺された事件 = the stabbing of Meiji-gumi men; 'probably' hedged"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "名をかたる = pose as, use the name of",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タチが悪い = vicious, nasty",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

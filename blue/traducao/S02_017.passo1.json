@@ -1,0 +1,147 @@
+{
+ "summary": "Evening, Shinjuku Station area, just after the 1,000,000 yen lottery win. Free-roam location with random smoking lines, reminders of the Gamou job for Imaizumi (background check, Gamou's haunts, his loyalty and fall), then the map menu, save prompt and targets (station, road, lottery booth, surroundings).",
+ "tone_profile": "Dry, tired noir narration by Jinguji; short sentences, self-mocking. Rainy-season city color; no drama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "reflective",
+   "pacing_hint": "crowd at dusk, then relief at the money"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0020",
+   "mood": "dry",
+   "pacing_hint": "empty pack / buying cigarettes variants"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0095",
+   "mood": "wry",
+   "pacing_hint": "state-dependent reminders about Imaizumi's job, Gamou, Kuma"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0162",
+   "mood": "calm",
+   "pacing_hint": "ambient smoking lines, menu, save prompt"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0190",
+   "mood": "observational",
+   "pacing_hint": "targets: station, road, lottery booth, surroundings"
+  }
+ ],
+ "invariants": [
+  "Jinguji has 1,000,000 yen on him from the scratch lottery (just received); money 'settles many things' and is a useful weapon for the investigation.",
+  "Job: background check (身辺調査) on Gamou for Imaizumi, who is senior underboss of the Kanto Meiji-gumi; Boss Gouzou knows and approves, but the request is made as Imaizumi's own.",
+  "Gamou's haunts: his apartment in Nishi-Shinjuku, King (game cafe), Toutensou (mahjong parlor), Pink Angels (hostess club); a Jazz Club Django lead appears later (0067).",
+  "Expulsion (破門状) is still only a possibility, not done (0054).",
+  "Kuma is the nickname for Kumano; Jinguji plans to meet him 'tomorrow' (0080, 0083).",
+  "Lottery booth is closed now (evening); it is the booth where the 1M yen was won.",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Money settles a great many things in this world': Jinguji's cynical view; he sees the windfall as a tool."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ナリで飯食ってる = living off one's appearance (yakuza and their look); 同じ穴のムジナ = birds of a feather",
+   "subtext": "He is the same sort as yakuza, yet in his shabby get-up he would not earn a yen on looks. Wry self-deprecation."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Called by Imaizumi, first job in a week, and from a yakuza': he feels like a yakuza errand boy; ends with 'a job while you have one is the flower' (work at all is good)."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Variant when he went to the Meiji-gumi office and left without seeing Imaizumi: puzzling at his own odd behavior."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing: 'did you come to smoke?'. Imaizumi calls him 神宮寺さん ('Mr. Jinguji')."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou: dirty work for the family, came back expecting welcome and found someone younger above him. Sympathetic view of why he turned stray."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "野良 = stray; Gamou as a stray who lost his owner",
+   "subtext": "Excess of loyalty plus feeling betrayed made him a stray. Sets up the dog/collar metaphor."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "破門状が回る = an expulsion letter circulates among gangs",
+   "subtext": "Pity for Gamou but 'being alive is good enough' means expulsion is milder than the alternative. Not yet issued."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "飼い主に首輪を外された野良犬: a dog whose owner removed the collar, wandering aimlessly",
+   "subtext": "Subject left open; shown when Jinguji wanders without a goal. Reads as a lonely image (of Gamou or of himself): keep ambiguous."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yakuza, detectives and police 'much the same?' Kuma would be angry. Affectionate joke."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The person in front of me knows Momoi': he is about to question someone present; who is set by the scene, do not name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

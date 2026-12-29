@@ -1,0 +1,104 @@
+{
+ "summary": "Shinjuku Central Park entrance in drizzle. State lines: he meant to go to Sai at the Lifeboat and drifted here; during the search, Ren is his only hope and should be at his usual spot; once he knows, Studio Bird is in Ichigaya. Smoking (no machine in the park) with the shared monologue, move menu to park areas, Yodobashi and West Exit, targets: surroundings, plaza, sky, building.",
+ "tone_profile": "Misty, hushed, fairy-tale eerie; quiet urgency.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "urgent",
+   "pacing_hint": "state branches, each alone"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0138",
+   "mood": "neutral",
+   "pacing_hint": "smoking (0021-0073 = S19_005), menus"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0155",
+   "mood": "misty, eerie",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "0000-0002 belong to the state before the Lifeboat: no mention of Aiko missing.",
+  "Ren's usual spot is under the footbridge (0004).",
+  "Map choice 淀橋署 is the label 'Yodobashi Station'; in narration (0132) 'Yodobashi Police Station'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつの間にか = before I knew it",
+   "subtext": null
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Sai",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sai sounded in a hurry; reason unknown."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "もはや漣さんを頼るしかない = Ren was my last hope",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの場所 = his usual spot",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Studio Bird",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "スタジオ・バード = Studio Bird",
+   "subtext": null
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "the owners of the blue sheets (homeless people)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "主 = the owners",
+   "subtext": "Out wandering in search of shelter."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "the buildings",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "うすく濁った色 = a faint, muddy colour",
+   "subtext": "With 0153: unlike on sunny days."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "the misty buildings",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Blurred, yet it feels like their true face."
+  }
+ ],
+ "model_used": "claude-opus"
+}

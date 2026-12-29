@@ -1,0 +1,115 @@
+{
+ "summary": "Character files, page 2: Teruyoshi Genda (58, unemployed, Lifeboat client, resents Kuki, was exploited by him, secretly thinks of Aiko as his child, has just been told his illness is incurable) and Tsuneji Nishiwaki (61, Genda's landlord, enka fanatic). Same menu.",
+ "tone_profile": "Plain reference prose with a quiet sadness for Genda and a comic note for Nishiwaki (enka, vibrato).",
+ "beats": [
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0010",
+   "mood": "somber, humane",
+   "pacing_hint": "Life story in order; last box is the stark diagnosis."
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0018",
+   "mood": "comic, affectionate",
+   "pacing_hint": "Build up the karaoke obsession; last box is a deadpan punchline about his fancy vibrato."
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0021",
+   "mood": "neutral",
+   "pacing_hint": "Pre-filled."
+  }
+ ],
+ "invariants": [
+  "Genda: age 58, born November 30, blood type B, unemployed, client of Shinjuku Lifeboat. The kanji of his given name here (輝義, Teruyoshi) differs from the usual 照義; one person, one romanization: Teruyoshi Genda.",
+  "Genda holds a grudge against Kuki above all other Lifeboat members; after a petty crime long ago he was preyed on by Kuki and could not rebuild his life; he joined Aiko's counseling after learning others were in the same boat.",
+  "Financially hopeless, but gentle and generous in nature; secretly thinks of Aiko like his own child and wanted to help her when she was in trouble; recently told by a doctor that his illness is incurable. Do not add what he did afterwards (the file stops there).",
+  "Nishiwaki: Tsuneji Nishiwaki, 61, born May 5, blood type O, landlord (a man) of the building where Genda lived; enka fan, amateur singing contest TV regular, appeared on it several times; has a professional networked karaoke set; rumor of enka singing at night near the building.",
+  "Lines 0000 and 0011/0019 repeat S39_020/0000 and are pre-filled; 0020/0021 menu entries too."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Genda",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "職業 無職 = unemployed. Name reads げんだ てるよし on the card."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Genda / Kuki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "食い物にされる = to be preyed upon / exploited",
+   "subtext": "Kuki extorted him monthly after a minor crime; this is the same extortion shown in the main story (bank deposits)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Genda",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": "two boxes form one sentence",
+   "idiom_or_pun": "煩悶 = tormented, anguished",
+   "subtext": "He then found people like himself; sentence continues in 0007."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Genda",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "あてにできない = can't count on him (for money); 包容力 = capacity to embrace/accept others",
+   "subtext": "No money, but a big heart."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Genda",
+   "addressee": "Aiko",
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "密かに = in secret; he never told her."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Nishiwaki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "素人のど自慢 = an amateur singing contest TV show (a national TV format)",
+   "subtext": "Watches it religiously, and has been a contestant himself a few times."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Nishiwaki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "業務用の通信式 = commercial online (networked) karaoke machine",
+   "subtext": "He equipped his home like a karaoke bar."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Nishiwaki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "聞こえるとか聞こえないとか = 'it's said you can or can't hear it' (hedged rumor)",
+   "subtext": "Hedged, rumor-mill tone."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Nishiwaki",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "こぶしがきく = a singer's vibrato/ornament (enka technique)",
+   "subtext": "Punchline: 'strangely, loaded with vibrato'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

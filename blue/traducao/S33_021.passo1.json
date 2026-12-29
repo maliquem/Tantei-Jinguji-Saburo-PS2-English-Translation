@@ -1,0 +1,66 @@
+{
+ "summary": "Sushi case hint lines by case: Kumano asks for more time, the manager says he'll shut the shop, and Kumano murmurs the next piece of reasoning about plate colours, prices and slots.",
+ "tone_profile": "Kumano's repeated stalling banter; the manager polite and apologetic; ends on Kumano's muttered clues.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "Repetitive patter, then thoughtful muttering",
+   "pacing_hint": "Same patter every case; clue line changes"
+  }
+ ],
+ "invariants": [
+  "Blue plates are 100 yen (egg, cucumber roll, salmon); orange plates 150 yen (fatty tuna). Sachi took a blue plate; Hiyoko took an orange; Uchida an orange; Sara a blue.",
+  "Both Sachi and Uchida took orange plates; the belt moved 8 slots: who could take that tuna?",
+  "Case 4: Kumano says he wants to count the plates again; case 5: 'an unseen plate: when did it return?'",
+  "The shop-closing lines repeat in every case: keep the English identical wherever the Japanese is identical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう少し事件をおくれ",
+   "subtext": "Original typo for 時間: 'give me a little more time'. Translate as time, same as case 0."
+  },
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "the manager",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks for more time before the shop closes; he does not mean to quit."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "夢は幻と消えた",
+   "subtext": "'The dream of all-you-can-eat sushi vanished like an illusion': wry, not tragic."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'8マス進んでいる': the belt advanced eight slots."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Something is off': he'll recount the plates."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

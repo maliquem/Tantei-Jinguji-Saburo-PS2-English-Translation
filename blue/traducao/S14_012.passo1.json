@@ -1,0 +1,60 @@
+{
+ "summary": "Jinguji reaches Shinjuku Station's south exit, sore from yesterday's fight. Cigarette variants; thoughts at the lottery booth about luck and hope and the jackpot he once won; the road and the crowd near the station.",
+ "tone_profile": "Dry city observation, mild self-mockery about luck; light and urban.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0059",
+   "mood": "tired, practical",
+   "pacing_hint": "arrival, cigarette variants, shared reflections"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0143",
+   "mood": "wry, wistful",
+   "pacing_hint": "short musings about the lottery booth and the luck he used up"
+  },
+  {
+   "start_line_id": "0154",
+   "end_line_id": "0156",
+   "mood": "hectic, plain",
+   "pacing_hint": "three short lines on the busy road"
+  }
+ ],
+ "invariants": [
+  "Yesterday's fight left him hurt; the date is June 21.",
+  "He once hit a 1,000,000 yen scratch prize at this booth and wonders if he used up a lifetime's luck.",
+  "The booth is a box-type stand selling instant (scratch) tickets.",
+  "Passers-by buy tickets for the dream of the first prize."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0137",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘スピードくじ’ = instant lottery (scratch tickets)",
+   "subtext": "same product as the スクラッチ elsewhere"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘運を使い果たして’ = used up one's luck",
+   "subtext": "he won the million here earlier; a lifetime's luck in 0140"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "people in general",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘夢を買っている’ = buying a dream",
+   "subtext": "gentle sympathy"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

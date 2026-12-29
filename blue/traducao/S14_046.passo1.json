@@ -1,0 +1,38 @@
+{
+ "summary": "Hospital lobby: nurse Shimizu may be present. Unready: arrival, no-Shimizu line, her chat after the card exchange, the Surroundings, Reception, the last Shimizu conversation (0205-0214: any progress with the song?).",
+ "tone_profile": "Gentle, hushed, polite; hospital atmosphere.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0214",
+   "mood": "hushed, kind",
+   "pacing_hint": "short exchanges"
+  }
+ ],
+ "invariants": [
+  "Shimizu is Eddie's nurse (woman, polite); she calls him 'Mr. Jinguji'.",
+  "Eddie woke once and went back; Jinguji is 'one step away' from finding the song.",
+  "Shimizu asks him to find it for Eddie's sake."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0207",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'After waking once' refers to the day he spoke; he is back to how he was."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あと一歩の所まで = right on the edge of it",
+   "subtext": "He is nearly there but stuck on the last step."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

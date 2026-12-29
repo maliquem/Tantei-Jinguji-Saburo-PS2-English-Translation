@@ -1,0 +1,198 @@
+{
+ "summary": "Day 2 of the leg-work: Jinguji at manga cafe Manga Castle, Yukari the timid clerk. Menu/item/target texts, plus two talk routes. Photo shown first = she panics (the manager has warned her about a creepy man hunting a schoolgirl) and he is thrown out. Photo shown after asking about her job = he reveals he is a detective, then chooses Play on Sympathy (she agrees to phone him) or Threaten (she screams, he flees).",
+ "tone_profile": "Dry noir narration, light comedy in Yukari's stammering and Jinguji's helplessness. Menu texts plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "awkward, comic",
+   "pacing_hint": "entrance, short boxes"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0054",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one line each"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0077",
+   "mood": "observant, dry",
+   "pacing_hint": "two or three boxes per target"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0098",
+   "mood": "gentle, probing",
+   "pacing_hint": "short polite exchange, he sizes her up"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0120",
+   "mood": "warm, manipulative",
+   "pacing_hint": "building sympathy, her stammering softens"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0134",
+   "mood": "tense then comic collapse",
+   "pacing_hint": "quick, escalating, ends in a rout"
+  }
+ ],
+ "invariants": [
+  "Yukari Higashiyama is the clerk (nameplate, 0003); she is very timid and stammers when nervous.",
+  "The manager (店長) told her a strange man is stalking a high-school girl, so she takes Jinguji for a trafficker (0038-0039). That is why the photo-first route fails. Jinguji did not know this beforehand (0047).",
+  "Jinguji reveals he is a detective hired by the girl's father only after she has calmed down (0091); in the failed route he never gets to explain.",
+  "Play on Sympathy (0099-0120): she agrees to phone the number he gives; he asks her to keep it from the manager (0117-0118). Threaten (0121-0134): a bluff that backfires; he never means harm (0129 'a light joke').",
+  "The memo by the counter reads CASL (0067): four-letter password, copy as ASCII, never explain it; Jinguji does not understand it (0068).",
+  "No smoking and no cell phone use in the shop (0004, 0018); Jinguji complies. He decides not to hand over his business card (0024).",
+  "After the failed routes he can never come back (0046, 0133)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Yukari (clerk)",
+   "addressee": "customer entering",
+   "register_level": "polite shop greeting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "cut off mid-word because she is startled by him"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "nameplate gives the name with furigana (ひがしやま ゆかり)",
+   "subtext": "he reads the nameplate"
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": "panicked, shouting",
+   "register_shift": null,
+   "idiom_or_pun": "変質者 = pervert/molester",
+   "subtext": "she assumes he is the man the manager described"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": "stammering polite",
+   "register_shift": "stutter 'ててて' on 店長",
+   "idiom_or_pun": null,
+   "subtext": "the stammer is her nervous tic; keep it light"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犯罪組織の人間 = a member of a criminal organization that sells off high-school girls",
+   "subtext": "the manager's story, repeated as fact"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = stock sigh",
+   "subtext": "dry resignation"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ろくでもない事を吹き込んでくれた = filled her head with nonsense",
+   "subtext": "blames the manager"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plans to show the photo only after she is at ease"
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yukari",
+   "register_level": "polite, reassuring",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gives away that he is a detective to win her over"
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": "hesitant polite",
+   "register_shift": null,
+   "idiom_or_pun": "山々 = I'd love to, but",
+   "subtext": "genuinely wants to help but fears the manager"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう一押し = one more push",
+   "subtext": "he reads her as nearly persuaded"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yukari",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一生を棒に振る = throw away one's whole life",
+   "subtext": "laying it on thick"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "almost a confession of interest; flattered by his attention"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yukari",
+   "register_level": "menacing, mock-tough",
+   "register_shift": null,
+   "idiom_or_pun": "店長に義理立て = stay loyal to the manager",
+   "subtext": "a bluff that she reads as a real threat"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yukari",
+   "register_level": "menacing, bluff",
+   "register_shift": null,
+   "idiom_or_pun": "手荒な手段 = rough methods",
+   "subtext": "implies violence or molestation; she hears the worst"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yukari",
+   "register_level": "panicked, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "claims it was a light joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

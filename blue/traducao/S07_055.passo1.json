@@ -1,0 +1,66 @@
+{
+ "summary": "Daytime on Yasukuni Street, Shinjuku, in rain. Opening thought of Shinjuku as an island surrounded by a river of cars, map labels (Alta front, Satin Doll), look-at descriptions of the traffic and exhaust laws, the shifting buildings and tenants, and the cinema (he used to see films here; popcorn).",
+ "tone_profile": "Dry, wistful city musing; mild social commentary (pollution, shops that come and go).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "wry",
+   "pacing_hint": "island in a river of cars"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0146",
+   "mood": "neutral",
+   "pacing_hint": "map labels"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0172",
+   "mood": "wistful",
+   "pacing_hint": "traffic, buildings, cinema"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; Yasukuni Street in daytime; no case facts."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0145",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Map label: Satin Doll (jazz bar)."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ハイブリット' is a typo for ハイブリッド: hybrid cars."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「栄枯盛衰」 = rise and fall (of fortunes)",
+   "subtext": "The buildings embody it."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cinema chat: new releases go straight to video/DVD; he still prefers big screen and loud sound (0169-0172)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

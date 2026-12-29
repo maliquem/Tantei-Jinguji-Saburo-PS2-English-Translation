@@ -1,0 +1,29 @@
+{
+ "summary": "Evening outside Mitsuki's apartment building (Sun Royal Okubo): quiet residential street, lit-or-dark windows, Mitsuki's room looks empty. Boxes shown are surroundings, targets and smoking lines.",
+ "tone_profile": "Quiet dry observation at dusk.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0055",
+   "mood": "quiet, waiting",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "It is already after dark ('日が暮れてしまった').",
+  "The room belongs to Mitsuki Kitagawa and seems unlit/unattended.",
+  "The pack is empty and he can buy one at a vending machine here (nearby)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he can only see some windows, so absence is not certain"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

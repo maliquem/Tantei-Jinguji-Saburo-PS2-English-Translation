@@ -1,0 +1,122 @@
+{
+ "summary": "Inside Garandou, the antique and pawn shop, with the old manager (Kankichi Hanada). Jinguji shows his card, tries selling items (records, bags, watches, netsuke, lighters, whisky; cannot sell keychains, string, 100-yen lighter, the MO; the ring needs proof of purchase). If he has enough items, the manager gives him the password MISY. Shop descriptions: swords next to handbags, records, a netsuke case with a million-yen price tag.",
+ "tone_profile": "Warm, folksy comedy with an old shopkeeper (お主, じゃ); Jinguji dry and polite; narration amused by the clutter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0094",
+   "mood": "wry",
+   "pacing_hint": "greeting, smoking refusals"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0113",
+   "mood": "warm, folksy",
+   "pacing_hint": "card and memory of Eiji Hosokawa's case; MO refused"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0298",
+   "mood": "folksy, repetitive",
+   "pacing_hint": "item-by-item buyback lines, same price rule each time"
+  },
+  {
+   "start_line_id": "0299",
+   "end_line_id": "0314",
+   "mood": "neutral",
+   "pacing_hint": "menus and save prompt"
+  },
+  {
+   "start_line_id": "0315",
+   "end_line_id": "0329",
+   "mood": "amused",
+   "pacing_hint": "descriptions of the shop and the manager"
+  },
+  {
+   "start_line_id": "0330",
+   "end_line_id": "0342",
+   "mood": "sly, folksy",
+   "pacing_hint": "the manager praises his collection and gives the password"
+  },
+  {
+   "start_line_id": "0343",
+   "end_line_id": "0357",
+   "mood": "wry",
+   "pacing_hint": "records, display case, absurd price tag"
+  }
+ ],
+ "invariants": [
+  "The manager buys most things at half of the purchase price; he does not buy keychains, string or a half-used 100-yen lighter; the MO and other machines are not handled.",
+  "He refuses stolen goods and will call the police; the platinum ring needs proof of purchase.",
+  "The password is {c2}MISY{c0} (copy letter by letter, with the colour marks); he tells Jinguji to work out its meaning himself.",
+  "The manager remembers Jinguji from the Eiji Hosokawa case and is still on friendly terms with Eiji and his son.",
+  "Swords and handbags share the shelves; one netsuke has a price tag with many zeros (a million).",
+  "The shop's manager has an odd, striking look and is a good man."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0096",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "old-man, folksy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not remember Jinguji at first."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "old-man, folksy",
+   "register_shift": null,
+   "idiom_or_pun": "お主 = you (old-fashioned)",
+   "subtext": "Recognizes him once the earlier case is mentioned."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "gruff, humorous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The string is trash; he would be the one asking to be paid."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "careful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He won't buy a ring with no certificate and unknown origin; it could be stolen; proof of purchase is needed."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "manager",
+   "addressee": "Jinguji",
+   "register_level": "sly, folksy",
+   "register_shift": null,
+   "idiom_or_pun": "合い言葉 = password",
+   "subtext": "He rewards Jinguji's thorough collection with a password; he will not explain what it is for (0341)."
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He counts the zeros on the tag: one, ten, hundred, thousand, ten-thousand... a million."
+  },
+  {
+   "line_id": "0355",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He pretends he never saw the price."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

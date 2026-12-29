@@ -1,0 +1,49 @@
+{
+ "summary": "South side of Central Park (under the clouds): smoking thoughts, map choices to the park north side and under the footbridge, observation boxes on the footbridges, the Metropolitan Government Building, the streetlight and gloomy lighting. First day without rain in a while, but the sky threatens.",
+ "tone_profile": "Dry, moody city noir; quiet and damp.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "gloomy",
+   "pacing_hint": "arrival and no cigarettes"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0165",
+   "mood": "neutral",
+   "pacing_hint": "map choices (park north side, under the bridge)"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0183",
+   "mood": "quiet",
+   "pacing_hint": "bridge and streetlight observations"
+  }
+ ],
+ "invariants": [
+  "This is the south side of the park; the footbridges run from the sub-center (Nishi-Shinjuku).",
+  "The map label 'Under the Bridge' = 歩道橋下; the choice takes him there."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "副都心 = the Shinjuku sub-center (business district)",
+   "subtext": "Footbridges connect the park to it."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even without rain the sky is dark: it's too early for the streetlight to assert itself (0183)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

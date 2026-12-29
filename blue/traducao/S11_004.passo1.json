@@ -1,0 +1,135 @@
+{
+ "summary": "Jinguji visits Bar Kasumi in the daytime. Greetings with Kasumi and Manami (opening hours gag), cigarettes, drinks and coins, look-around texts, Kasumi's dream analysis (Pegasus, cat, rain stops, nearly being killed), Manami teasing, the jukebox, the whisky exchange game, and Kasumi gently telling him he has had enough. Most boxes are ready; the visible ones are mood and dream-reading lines.",
+ "tone_profile": "Warm, lightly comic. Kasumi gentle and polite (desu/masu), Manami casual and teasing. Jinguji tired, slightly loosened by drink. Keep the Kasumi/Manami voices distinct.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "warm, welcoming",
+   "pacing_hint": "quick greetings"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0533",
+   "mood": "relaxed",
+   "pacing_hint": "long run of ready boxes: drinks, coins, shelves"
+  },
+  {
+   "start_line_id": "0534",
+   "end_line_id": "0576",
+   "mood": "gentle, curious",
+   "pacing_hint": "Kasumi's dream readings: three-beat pattern (listen, verdict, thanks)"
+  },
+  {
+   "start_line_id": "0577",
+   "end_line_id": "0607",
+   "mood": "tender, wry",
+   "pacing_hint": "Kasumi cautions him, short gentle lines"
+  },
+  {
+   "start_line_id": "0608",
+   "end_line_id": "0730",
+   "mood": "light",
+   "pacing_hint": "Manami teasing, jukebox, whisky game"
+  }
+ ],
+ "invariants": [
+  "Kasumi: polite, calls him Mr. Jinguji. Manami: casual, 'Jinguji', calls Kasumi 'Sis' (おねえちゃん).",
+  "Dream readings: Pegasus flying = a new friend appears; cat appears = staying calm matters; rain stops = luck improves; nearly killed = things are not going smoothly.",
+  "It is still daytime (まだお昼) in the drinking branch.",
+  "Kasumi 25, elder sister and owner; lost parents in a car accident; Manami 22, younger sister, hostess."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "営業時間外",
+   "subtext": "He shows up outside opening hours again; a running joke."
+  },
+  {
+   "line_id": "0542",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ハマってる",
+   "subtext": "She is hooked on dream analysis. The interjection in 0541 is an idea striking her."
+  },
+  {
+   "line_id": "0548",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "新しい友人が現れる",
+   "subtext": "The Pegasus dream echoes the blue Pegasus origami of The Pale Horse; Jinguji's 'Ha ha, I bet…' and 'nothing' in 0549-0551 hide that. Do not explain it."
+  },
+  {
+   "line_id": "0555",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "冷静になる事が大切",
+   "subtext": "A cat dream means: stay calm. Kasumi herself is the calm one."
+  },
+  {
+   "line_id": "0566",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "本当に雨があがるといいな",
+   "subtext": "A wish for the endless rain to stop; sincere."
+  },
+  {
+   "line_id": "0570",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "順調でない",
+   "subtext": "Reads it as: things are not going smoothly; accurate, unintended irony."
+  },
+  {
+   "line_id": "0597",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "また頼んでしまった",
+   "subtext": "He ordered another drink without thinking."
+  },
+  {
+   "line_id": "0605",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ついつい",
+   "subtext": "Out of habit, he reached for more; she points out his glass is not empty."
+  },
+  {
+   "line_id": "0615",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おねえちゃん",
+   "subtext": "Sis = Kasumi."
+  },
+  {
+   "line_id": "0623",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An awkward laugh; Manami spots it (0624)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

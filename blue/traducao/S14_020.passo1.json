@@ -1,0 +1,29 @@
+{
+ "summary": "Second variant of the White Road studio (daytime, targets Kirino, Hidari, Deck, plus the listen-to-the-tape menu). Unready: arrival, Hidari's miracle line, Kirino's Eddie lines mostly equal to S14_016.",
+ "tone_profile": "Warm, wistful; same as S14_016.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0248",
+   "mood": "warm, wistful",
+   "pacing_hint": "menu boxes and short exchanges"
+  }
+ ],
+ "invariants": [
+  "The band's creed: jazz works miracles, here narrowed to 'that song' (the unfinished tune).",
+  "Deck plays Eddie's scat tape and the song as played by the band for Jinguji ('Blue Over the Blue').",
+  "Boxes marked = copy S14_016 exactly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0237",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "奇跡を起こす = works miracles (the band's motto, 'Jazz works miracles')",
+   "subtext": "He starts with 'jazz' then corrects himself to 'that song' (いや): the song is the miracle he hopes for; continues in 0238 ('so I'm counting on you, Detective')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

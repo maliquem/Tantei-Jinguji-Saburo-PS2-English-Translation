@@ -1,0 +1,30 @@
+{
+ "summary": "Inside the police station variant, after learning of the Kitagawa-Abe link.",
+ "tone_profile": "Location scene: short past-tense narration, one thought per box, dry and observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "observational",
+   "pacing_hint": "short, one idea per box"
+  }
+ ],
+ "invariants": [
+  "Setting: lobby of Yodobashi Police Station.",
+  "After the hospital visit he thinks of the serial insurance murder case and the link between Takehiko Kitagawa and Abe he had not expected (0004-0005).",
+  "Pre- and post-chunk smoking lines repeat the series set: 'The pack was empty…', 'I lit a cigarette.', and the lines about checking the woman's story at the hospital.",
+  "Jinguji's running thought in the pre-hospital smoking lines: he must go to Ninomiya General Hospital and check what the woman said; he has a bad feeling and wants the truth fast."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is surprised: Takehiko Kitagawa and Abe were connected; no further detail should be added."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

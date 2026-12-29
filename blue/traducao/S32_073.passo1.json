@@ -1,0 +1,68 @@
+{
+ "summary": "On the cruiser: backrest, helm seat, window (with copies). Seats are odd: a round backrest, a flat mat-like helm seat, compared with car seats. The window shows marina and sea but he could be seen; the sun is breaking through.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "wary",
+   "pacing_hint": "menu copy"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0036",
+   "mood": "idle",
+   "pacing_hint": "musing on seats"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0061",
+   "mood": "wary",
+   "pacing_hint": "window copies"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "Window: peeking out is risky; do not contradict."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puzzling over the round backrest."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "股や脇のあたりにサポート = supports at the thighs and sides",
+   "subtext": "Sports-car seats compared with boat seats."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The backrest reminds him of a bench seen somewhere; vague, no payoff."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders whether all cruisers' helm seats look like this."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

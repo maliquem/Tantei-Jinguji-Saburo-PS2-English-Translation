@@ -1,0 +1,44 @@
+{
+ "summary": "A short floor of the Iwabe-gumi building: Jinguji notes that there are two people on this floor, Yoshii and the man he has just questioned, who said he knew nothing. Dummy test boxes follow.",
+ "tone_profile": "Hushed, calculating.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calculating",
+   "pacing_hint": "thought chain with trailing ellipses"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "neutral",
+   "pacing_hint": "dummy text"
+  }
+ ],
+ "invariants": [
+  "Two people on this floor: Yoshii and the man he just dealt with (0000).",
+  "The man said he knew nothing (0001); so the other one, Yoshii, becomes the lead. Do not name more than the text does.",
+  "ダミー = Dummy test text (0003)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "今の男 = the man he just dealt with, unnamed"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "あの男 = same man; 'which leaves…' implies Yoshii"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

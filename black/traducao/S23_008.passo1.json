@@ -1,0 +1,42 @@
+{
+ "summary": "Schedule briefings. Kuroda arrived at her hotel on the 24th and went home the night of the 25th, cutting a 3-day trip short after hearing of Akai's death; her car stayed in the hotel parking lot; the resort is about 4 hours from the scene (Yokohama) by train. Shirakawa was on a city date on the 25th. The 25th was a Sunday (key fact).",
+ "tone_profile": "Plain briefing voice, with a dry aside.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "neutral, informative",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0019",
+   "mood": "neutral, informative",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0025",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Death estimate: Dec 25, 5:00 pm. Dec 25 was a Sunday (clue).",
+  "Kuroda: arrived 24th, returned night of 25th, plan was 2 nights 3 days, came back early after the news; car stayed in the hotel parking lot; train ride to Yokohama ~4 hours.",
+  "Shirakawa: on a date on the 25th in the city; nothing special the day before (stated as certain).",
+  "Variants repeat the same facts; a 'case' branch is how much the player already knows."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Remark: she was under suspicion, so a trip makes no sense; explains why she came back."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,132 @@
+{
+ "summary": "Hospital lobby with nurse Shimizu (polite, gentle, a bit starstruck by SO-WHAT and Eddie): show-and-tell choices of items to talk about (business cards, tape, sheet music, Jazz Report, rare record, bags, ring). Jinguji answers in polite register, stays vague about Aiko's difficulty and says Eddie is still the same.",
+ "tone_profile": "Polite hospital small talk; Shimizu is gentle with a fan's excitement; Jinguji courteous and a little embarrassed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0083",
+   "mood": "subdued, polite",
+   "pacing_hint": "arrival and smoking resist"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0158",
+   "mood": "friendly, comic",
+   "pacing_hint": "item-by-item reactions"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0218",
+   "mood": "calm, concerned",
+   "pacing_hint": "targets and Shimizu's concern for Eddie"
+  }
+ ],
+ "invariants": [
+  "Eddie's condition is unchanged; he should be unconscious.",
+  "Shimizu knows the name 'Aiko Hibino' from an earlier phone talk.",
+  "The ring he found is a woman's ring; she tells him to turn it in to the police.",
+  "He is single (独身)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0085",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「所長さん」: head of the agency; she reads his card",
+   "subtext": "Light surprise at his title."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「ＩＣＵ」: copy as ICU",
+   "subtext": "'Recorded in the ICU' = Eddie scatting while in the intensive care unit."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He explains the card is SO-WHAT's contact info, so he can always reach them for work."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, gushy",
+   "register_shift": null,
+   "idiom_or_pun": "「出待ち」: stage-door waiting",
+   "subtext": "Joking fangirl; 0106 Jinguji teases her as a 'groupie' (ミーハー)."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "excited, stammering",
+   "register_shift": null,
+   "idiom_or_pun": "「じ、神宮寺さん/そ、それ・・・」",
+   "subtext": "Stutter on the first letter: 'Mr. J-Jinguji, th-that…'."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「幻のレコード」: the phantom (legendary, unfindable) record",
+   "subtext": "A collector's grail; 'treasure' follows in 0127."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "「私にはエディという人が」",
+   "subtext": "A comic reference to her devotion to Eddie."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite, embarrassed",
+   "register_shift": null,
+   "idiom_or_pun": "「私は独身ですから」: he says 'I am single'",
+   "subtext": "Shimizu was fishing for his love life."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The owner is surely looking for it': return it to the police."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The person we talked about by phone earlier': Aiko Hibino; she asks how it went."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite, hedging",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It looks like it will be troublesome': Aiko is hard to persuade."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

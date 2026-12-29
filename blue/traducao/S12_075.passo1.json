@@ -1,0 +1,136 @@
+{
+ "summary": "Lifeboat meeting room. Jinguji (cigarettes forbidden) finds Aiko (or Mika, or nobody) there. Aiko, cold and clipped, refuses to talk about clients, Genda or herself; when he names Genda she is visibly shaken; she warns that Sai will not talk about her. If Mika is there, she is searching for the guest snacks; Jinguji knows Sai ate them; branches: tell her (she storms off to scold Sai) or lie (she mutters the pun 'odd... sweets' and makes him search with her).",
+ "tone_profile": "Aiko: formal, cold, clipped, polite distance; trembling under it. Mika: bright, casual, teasing, gets cross. Narration: dry, past tense, a little guilty in the snack scene.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "tense",
+   "pacing_hint": "short entry lines; who is in the room varies"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0217",
+   "mood": "cold, guarded",
+   "pacing_hint": "no-smoking boxes, item prompts, Mika-style card/ring/bag banter reused, map exits"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0297",
+   "mood": "tense, restrained",
+   "pacing_hint": "target descriptions then Aiko's refusals; Genda hits a nerve; Sai warning"
+  },
+  {
+   "start_line_id": "0298",
+   "end_line_id": "0331",
+   "mood": "comic, awkward",
+   "pacing_hint": "Mika hunts the snacks; short punchy lines; the pun lands at 0321 and dies in Jinguji's silence"
+  },
+  {
+   "start_line_id": "0332",
+   "end_line_id": "0362",
+   "mood": "tense",
+   "pacing_hint": "repeat of Aiko targets and ask menu"
+  }
+ ],
+ "invariants": [
+  "Aiko refuses everything about clients (Chau and the others, Genda) and says Sai has been told not to talk about her; 'a donation might get you a hearing, though' (寄付金) is a sarcastic jab.",
+  "Aiko did not mention Genda was a Lifeboat client in the news; Jinguji claims police contacts (0275); do not let him say how he knows.",
+  "Jinguji's interest in Aiko stays suspicion only; he cannot conclude her reaction means guilt.",
+  "Snack gag: Mika is looking for the guest sweets (お菓子); Jinguji knows Sai ate them; in S12_076 Mika scolds Sai about it. Keep the noun for the sweets identical in 0304, 0306, 0319, 0321 and 0329 (S12_076).",
+  "Mika calls him 'Jinguji' once she suspects he knows (0307 神宮寺さん) and 'Detective' elsewhere; Aiko calls him nothing/you."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0262",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal cold",
+   "register_shift": null,
+   "idiom_or_pun": "あなたに心配していただく筋合いはありません = 'you have no right/standing to worry about me'.",
+   "subtext": "Polite but cutting; she shuts him out. Keep it formal, no contractions."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Catches him: the news did not say Genda was a Lifeboat client, so how does he know? Suspicion, not accusation."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この取り乱しよう = 'this loss of composure'; he questions whether grief for a murdered client explains it (0281); no conclusion yet."
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "寄付金でも積めば = 'pile up a donation and maybe he'll humor you': a barbed joke at Sai's expense; ends with a trailing sneer (0296)."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal cold",
+   "register_shift": null,
+   "idiom_or_pun": "お調子者 (a cheerful flatterer-type) and flattering him",
+   "subtext": "Sai looks easy to butter up; he is not. He is more worldly than both of them."
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "Setup of the pun in 0321: お菓子 = snacks/sweets for guests (sounds like 'okashii', strange).",
+   "subtext": "She has been searching for the guest snacks; the missing snacks is the running gag (Sai ate them, 0306)."
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Sai (eater of the snacks)",
+   "addressee": null,
+   "register_level": "narration, unfinished",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The snacks, Sai...' breaks off: Jinguji already knows Sai ate them (from the earlier Sai scene); do not spell it out here."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おかしいな = 'that's strange'; first plain use of the word that the pun in 0321 repeats on purpose.",
+   "subtext": "Here it is an ordinary line (no joke) in the branch where he lies and says he knows nothing; his guilt (0320 'it hurt a little') is genuine. The English for 0319 and 0321 should share the adjective that the pun uses."
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji (and herself)",
+   "register_level": "casual, mock-serious",
+   "register_shift": null,
+   "idiom_or_pun": "PUN. Mechanism: sound (homophone): okashii 'odd, strange' ~ お菓子 'sweets, snacks'; だけに = 'precisely because it is...'. A dad-joke (oyaji gag): she says 'strange', then 'strange - since it's the snacks'. Written form differs (おかしい vs お菓子), the effect is in speech and in the sentence structure 'odd... [because] snacks'. Role: GRAÇA (comic relief, no clue).",
+   "subtext": "She says it half to herself while searching; the joke is meant to be corny and falls flat (Jinguji answers only with silence '…' in 0322). For English: an adjective that has a food-sound pair (e.g. 'cookie-ous' / 'curious', 'fishy', 'sweet/suite') in the same slot, same setup word in 0319; keep the corny, self-aware delivery and the deadpan silence of 0322. The joke must not be explained."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No slacking!' - she turns the lie into forced labor; Jinguji obeys out of guilt (0331 'how long will this pointless job go on')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

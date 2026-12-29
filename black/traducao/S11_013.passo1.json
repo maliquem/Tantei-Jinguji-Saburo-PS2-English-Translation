@@ -1,0 +1,280 @@
+{
+ "summary": "Evening at Bar Kasumi. Kasumi and Manami greet Jinguji and both notice he looks tense and irritable; he denies it. Opening exchange, smoking lines, exit and save prompts, idle bar texts. Drinks, jukebox and Manami's profile are already translated.",
+ "tone_profile": "Jinguji dry and a little stiff. Kasumi gentle, indirect, hostess-polite. Manami quick, casual, teasing, with real worry underneath.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "tense, quietly worried",
+   "pacing_hint": "short exchange; Kasumi probes politely, Jinguji deflects"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0021",
+   "mood": "gentle, watchful",
+   "pacing_hint": "Kasumi hands him a pack; she returns to his mood twice"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0058",
+   "mood": "functional menu text; Manami curious",
+   "pacing_hint": "one line per box"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0386",
+   "mood": "relaxed bar chatter (mostly ready)",
+   "pacing_hint": "keep ready English untouched"
+  },
+  {
+   "start_line_id": "0387",
+   "end_line_id": "0523",
+   "mood": "warm, low-key",
+   "pacing_hint": "Kasumi offers food; Manami asks if he is tired; later ready exchange about the Silver Bullet"
+  }
+ ],
+ "invariants": [
+  "Both sisters see that Jinguji is on edge; he insists he is not aware of it (0003-0004, 0017-0018, 0021, 0468-0470). Do not make him admit it.",
+  "Manami had been unwell earlier; he asks and she says she is fine now (0006-0008). Keep it a passing kindness, not a medical talk.",
+  "Kasumi keeps a pack of Marlboros under the counter for him (0010-0011).",
+  "Kasumi calls him Mr. Jinguji; Manami says Jinguji; he says Kasumi and Manami. Kasumi's sister address from Manami is Sis (ready lines).",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, flirty",
+   "register_shift": "the stock greeting is cut off mid-word when she sees his face",
+   "idiom_or_pun": "いらっしゃ… = the start of いらっしゃいませ, left unfinished",
+   "subtext": "do not complete the greeting; she stops short because of his expression"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess, honorific なさる",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gentle concern; どうなさったんです = what's the matter, not what are you doing"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "deflecting; どうって = what do you mean?"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "怖い顔 = a forbidding, hard look",
+   "subtext": "she hesitates before saying it; soften, no horror-movie reading"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is unaware of how he looks; そんなつもりはない = I don't mean to (look like that)"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "具合 = how she's feeling",
+   "subtext": "changing the subject off his own mood; quiet kindness"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, sing-song",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "brushing it off cheerfully"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trailing: relieved, but a flicker of doubt remains; なら、いいが = as long as you're all right"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "どうぞ = here you are (she is already handing it over)",
+   "subtext": "she anticipates him; keep it short and service-like"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "courteous, casual",
+   "register_shift": null,
+   "idiom_or_pun": "すまない = thanks, sorry for the trouble",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She returns to his mood a second time; same どうなさる-level politeness as 0001"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hedged",
+   "register_shift": null,
+   "idiom_or_pun": "苛々 = on edge, irritable (not angry); ようですけれど = softened observation",
+   "subtext": "she does not accuse; she observes carefully"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "genuine self-doubt, not agreement: Am I?"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "third time she says it, now flatter and surer; she is not asking anymore"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plain goodbye, no emphasis"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "subdued; またね = see you"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he backs out of leaving and wonders if he should still be sitting here at all; restless, a little guilty, with no reason given"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ジロジロ見る = look around openly, gawk",
+   "subtext": "she notices he can't settle"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, feminine わね",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gentle observation, trailing"
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": "よろしければ = if you like",
+   "subtext": "an offering of care, not a sales pitch"
+  },
+  {
+   "line_id": "0388",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "polite refusal"
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "気を遣わせて = making you go out of your way / worry",
+   "subtext": "he knows she is looking after him"
+  },
+  {
+   "line_id": "0392",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, tender",
+   "register_shift": null,
+   "idiom_or_pun": "ゆっくりなさっていって下さい = please stay as long as you like",
+   "subtext": "she hints that he needs rest"
+  },
+  {
+   "line_id": "0468",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she asks if he's tired; 神宮寺さん here = Jinguji (no Mr.)"
+  },
+  {
+   "line_id": "0469",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "denial"
+  },
+  {
+   "line_id": "0470",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, colloquial",
+   "register_shift": null,
+   "idiom_or_pun": "感じする = I get a feeling/vibe",
+   "subtext": "same observation as her sister; she is not buying the denial"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

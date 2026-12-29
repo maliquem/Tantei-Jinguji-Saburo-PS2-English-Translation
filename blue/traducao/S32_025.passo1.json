@@ -1,0 +1,49 @@
+{
+ "summary": "Office work side: Youko's old PC (left untouched since she left), study door, trash bags, fridge, whiteboard (schedule mostly empty, meaning little work), printer (a half-year-old inkjet already outdated; he refuses to follow makers' sales strategies but the price still stings), water heater, Shinjuku map, trash.",
+ "tone_profile": "Dry, self-mocking first-person inventory of the messy office; wry and lonely, never sentimental out loud. Short plain statements about objects; habits and thoughts in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "wry",
+   "pacing_hint": "menu; Youko's absence surfaces in the PC and whiteboard boxes"
+  }
+ ],
+ "invariants": [
+  "Office = Jinguji's own detective office (agency, 6th floor, also his home). Youko is his former assistant, gone for months; he calls her Youko (洋子君). Where the text says only 'she' or 'the woman who used to be my assistant', keep her unnamed.",
+  "He drinks mostly beer these days (cans, bottles, snacks) and rarely cleans; rubbish piles up with nobody to take it out. Keep the self-mocking admission, no moralizing.",
+  "Same object = same English name in every box and every block (targets are shared across S32_021-039).",
+  "The PC belonged to the woman who used to be his assistant; he barely touches it. Keep her unnamed in 0004-0005.",
+  "Whiteboard is empty because there is little work and he is alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "調査 = the case he is working on; 戻る = stop poking at the furniture and get back to it. Pause prompt copied in every block; same English everywhere."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko (unnamed)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He avoids her name: 'the woman who once served as my assistant'."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refuses to upgrade on principle; half serious, half joking."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

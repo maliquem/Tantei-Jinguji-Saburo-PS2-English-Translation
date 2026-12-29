@@ -1,0 +1,67 @@
+{
+ "summary": "Bonus case, the second riddle: the mail holds pairs of numbers; Youko picks what the left and right numbers mean, the first and last kana, and the method (cell phone mail function, calendar, horse racing, scores). Correct: left = keypad key, right = number of presses; first kana う, last kana い; method: the cell phone mail function.",
+ "tone_profile": "Youko's hesitant deduction, quiz style, many short options.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0080",
+   "mood": "Hesitant, deductive",
+   "pacing_hint": "Choice prompts; echo lines per choice"
+  }
+ ],
+ "invariants": [
+  "Correct: left number = keypad key; right number = number of presses; first kana う; last kana い; method = cell phone mail (character entry) function.",
+  "Wrong options: date, horse-race ticket (1st place/2nd place), count; characters ら が そ こ and め の き な; calendar, horse racing, scores.",
+  "First kana う and last kana い come from the answer string うえのえきこうないにこい (ends with こい).",
+  "Per decision 2026-12-18: recreate in English with the same logic (a keypad cipher spelling an English message with the same sense: come inside Ueno Station), consistent with S33_038; Opus in pass 2.",
+  "The cipher numbers are shown in an image, redrawn later."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Left number means...': first question about the left digit."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "馬券・・・左は一着・・・？",
+   "subtext": "Horse-race ticket reading: left = 1st place, right = 2nd place. A decoy."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First kana derived from the cipher; 'ら, う, が, そ, こ' options."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It was a cipher using that!': what the cipher uses; the right answer is the cell phone mail function."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong answer restarts choices (prefilled)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

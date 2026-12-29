@@ -1,0 +1,73 @@
+{
+ "summary": "Day, reception hall of Yodobashi Police Station, noisy and tense with the press outside. Arrival (0000) or return from Forensics (0001); no-cigarette and smoking states; items (memo, matchbook, SO-WHAT card, Tsutsumi's memo); menus; targets: surroundings (cops glare at him), counter (phones ringing), notices (info-request posters, sketches), police posters with mascots.",
+ "tone_profile": "Dry, observant; mild sympathy for the staff; dry humor about public posters.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "wry",
+   "pacing_hint": "arrival; no cigarettes in a station"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0100",
+   "mood": "focused",
+   "pacing_hint": "thoughts, smoking states, item descriptions"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0114",
+   "mood": "neutral",
+   "pacing_hint": "menus: Forensics or outside; save prompt"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0137",
+   "mood": "tired, dry",
+   "pacing_hint": "targets: surroundings, counter, notices, posters"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Menu 外へ出る = same as the ready 外に出る 'Go Out'; 鑑識課 = 'Forensics'; 受付 (S13_040/0151) = 'Reception'.",
+  "Cops stare at him because of how the people around them (the press and public) have been treating them (0116-0117)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「慌しいそうな」 = typo for 慌ただしそうな (looking hectic)",
+   "subtext": null
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「周囲の対応」 = how the people around them (press, public) have treated the police; not the target 周囲",
+   "subtext": null
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rhetorical: in an age when many do not know their neighbors, can a poster catch a culprit?"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「似顔絵」 = hand-drawn composite sketch",
+   "subtext": "sketches still often decide arrests despite security cameras"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,60 @@
+{
+ "summary": "In front of the Kanto Meiji-gumi office, silent and empty at first. In the other branch something has plainly happened and police are about: Jinguji suspects something odd but rules out the Meiji-gumi. He can go in, go elsewhere or stop by the agency. Describes surroundings, office and building.",
+ "tone_profile": "Quiet, watchful, dry; short narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "arrival: quiet front or tension after an incident",
+   "pacing_hint": "uneasy"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0074",
+   "mood": "smoking, map choices, save prompt",
+   "pacing_hint": "routine"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0089",
+   "mood": "look-around descriptions",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "The office belongs to the Kanto Meiji-gumi; he has been there before (0086).",
+  "Kobayashi's (小林さん) presence keeps him from going in (0068): he decides not to interfere.",
+  "In the incident branch (0001-0002) he does not know what happened (一体、何が起きたんだ). He doesn't think the Meiji-gumi is behind it but the timing makes him suspicious: keep both thoughts.",
+  "Building is over ten years old and the Meiji-gumi uses every floor (0088-0089)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "まさか、明治組に限ってとは思うが = 'I can't believe it of the Meiji-gumi, of all people, but…'",
+   "subtext": "Reluctant suspicion, the timing suggests a link; do not say what happened."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "小林さん = Kobayashi in narration (glossary)",
+   "subtext": "Kobayashi has some reason of his own to be there."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "self",
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "刑事 (0081) = police detectives in general",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

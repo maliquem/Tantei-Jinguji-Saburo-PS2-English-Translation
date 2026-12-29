@@ -1,0 +1,64 @@
+{
+ "summary": "Evening, in front of Asou Emiko's door inside the apartment house. Same smoking and thought states as S13_032; items; map menu (Go Out); targets: surroundings (lit corridor, no sign of tenants), door, intercom (Jinguji presses it; no answer; he calls out his name), notices (stained, flapping).",
+ "tone_profile": "Dry, gloomy narration; one short shout.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "uneasy",
+   "pacing_hint": "arrival; no smoking here"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0075",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states (ready by reference)"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0095",
+   "mood": "neutral",
+   "pacing_hint": "items, menu, save prompt"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0121",
+   "mood": "gloomy",
+   "pacing_hint": "targets: surroundings, door, intercom, notices; the intercom outcome is silence"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Asou does not answer; she seems not to be in (0115-0116).",
+  "Notices are only at the entrance and on Asou's door (0120); in S13_032 they are all over the corridor. Keep each as written."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「昼間の暗さに比べて」 = compared with the darkness of the daytime visit",
+   "subtext": "the lights make it less damp-looking"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asou Emiko (through the door)",
+   "register_level": "rough shout",
+   "register_shift": "uses her surname",
+   "idiom_or_pun": "「神宮寺だ」 = 'Jinguji.' (series announce phrase)",
+   "subtext": "he calls her 麻生 here; earlier by full name"
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「救いになる事はないだろう」 = it won't be any consolation",
+   "subtext": "each time someone comes to stick a notice, the tenant is frightened"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

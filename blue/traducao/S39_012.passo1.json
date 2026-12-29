@@ -1,0 +1,70 @@
+{
+ "summary": "Files of SO-WHAT's three older members: Gorou Shiohama (68, Oct 6, O, drums), Tatsuaki Hidari (63, May 17, O, piano) and Akira Kirino (68, Jun 7, O, bass): Shiohama once slim and adored, now round from his wife's cooking and drinking despite a diabetic tendency; Hidari the upper-class pianist whose family resents the band; Kirino the quiet bookworm who melts for his grandchild.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Affectionate and comic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "comic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0016",
+   "mood": "dry",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0027",
+   "mood": "warm, comic",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Shiohama: drums, 'SO-WHAT'. Hidari: piano, 'SO-WHAT'. Kirino: the occupation line shows only 'SO-WHAT' (no instrument); his bass is stated in 0020. Kirino is a man.",
+  "Shiohama 68; Oct 6; O. Hidari 63; May 17; O. Kirino 68; Jun 7; O.",
+  "Shiohama: fan letters and stage-door crowds when slim; married a beautiful wife and grew fat on her loving cooking; fan mail now only from hardcore male fans; slight diabetes, careful with food, not with alcohol (0008).",
+  "Hidari: born to an upper-class family; piano from childhood; his refined manner is still going strong (顕在 is a slip for 健在); once the family's pillar, now his family resents the band; no intention of quitting (0016).",
+  "Kirino: bookworm; reads on a sunny veranda; loves literary fiction and once wanted to be a writer; silent and expressionless but beams at his grandchild and does whatever the child says; will keep playing until the grandchild is old enough to understand jazz (0024)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "糖尿の気 = diabetic tendency; keeps drinking anyway"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "顕在 (apparent) is a typo for 健在 (still going strong)",
+   "subtext": "translate as 'still going strong'"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Hidari",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大黒柱 = family breadwinner",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kirino",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "破顔 = breaks into a smile; 孫の言いなり = does whatever the grandchild says",
+   "subtext": "おじいちゃん = grandpa"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

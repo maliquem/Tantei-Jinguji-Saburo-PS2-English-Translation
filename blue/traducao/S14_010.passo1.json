@@ -1,0 +1,50 @@
+{
+ "summary": "Mostly no-smoking reactions (he cannot smoke in this room or at Gouzou's mansion, shared reflections of S14_002), then the reception-room targets: room, glass table with a spotless ashtray, leather sofa.",
+ "tone_profile": "Dry, self-aware; the mansion lines are cautious and respectful toward the yakuza household.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0058",
+   "mood": "restrained",
+   "pacing_hint": "smoking not allowed; shared reflections"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0068",
+   "mood": "careful, wary",
+   "pacing_hint": "short thoughts; many unseen eyes at the mansion"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0107",
+   "mood": "calm, mildly self-mocking",
+   "pacing_hint": "one or two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "Lines 0059-0066 are set at Gouzou's mansion: he will not smoke there; some gang members dislike him; he feels several unseen gazes.",
+  "The reception room is the tidiest in his agency; he rarely goes in; the ashtray has no butts because he rarely uses it.",
+  "The leather sofa is comfortable and unstained."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘図太い根性’ = thick nerve",
+   "subtext": "even he would not light up at Gouzou's"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘恐れ多くて’ = too awed",
+   "subtext": "his reluctance keeps the ashtray clean"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

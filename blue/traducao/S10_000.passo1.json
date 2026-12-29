@@ -1,0 +1,176 @@
+{
+ "summary": "Street outside the agency, June 16 (rainy, dark sky), plus the building exterior and a vending machine. Daytime thoughts about waiting for Kuma's call (he left a message with Karasuhama last night), Toyama as the man who knows Aiko, the Toyama Formwork factory in Ichigaya, Aiko in New York, the aftermath of the beating (arm pain gone, leverage against the ex-cons), asking Kobayashi about Toyama, and hiding Toyama's name when asking Aiko. Targets: surroundings and the building (older than Jinguji's, 6th-floor office), vending machine (already has canned coffee).",
+ "tone_profile": "Tired, self-mocking noir; waiting game; sober about the case and about his debt to Kuma; wry about the city.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "decadent, gloomy",
+   "pacing_hint": "dark sky over the block; cigarette variants"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0053",
+   "mood": "waiting, reflective",
+   "pacing_hint": "state-dependent thoughts: Kuma's call, Toyama, factory, NY memory, the attack and its leverage, asking Kobayashi/Aiko"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0127",
+   "mood": "calm, wry",
+   "pacing_hint": "smoking and the building's look; 6th floor"
+  },
+  {
+   "start_line_id": "0128",
+   "end_line_id": "0148",
+   "mood": "light",
+   "pacing_hint": "targets: building, vending machine"
+  }
+ ],
+ "invariants": [
+  "Jinguji left a message for Kuma through Karasuhama last night; he is waiting for the call (0014-0017).",
+  "Toyama is the man who knows Aiko (0020); his workplace is in Ichigaya (0024) and the sign says Toyama Formwork (0027).",
+  "Aiko was also once in New York, and it reminds Jinguji of his own old New York days (0032-0033); keep it vague.",
+  "Arm pain is gone; hospital stay would be fatal for his business (0044).",
+  "He will keep Toyama's name hidden when asking about his character (0052).",
+  "His office is on the 6th floor of this building (0127)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『退廃的な空気』 = decadent air",
+   "subtext": "Mixed-use buildings under a dark sky; not literally a ruin."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『昨夜の烏浜への伝言』 = last night's message to Karasuhama for Kuma (Kumano)."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『迷惑を掛けっぱなし』 = always causing trouble",
+   "subtext": "He feels he has burdened Kuma again, as always."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『因果な商売』 = an unlucky/thankless trade",
+   "subtext": "Wry about forcing people to talk about their dark pasts."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『その時代に付き合っていた戸山』 = the Toyama she was involved with in her wild years; doubt about his cooperation."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『屋号』 = trade name on the sign",
+   "subtext": "Sign says Toyama Formwork: his own or family business."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『知り合いを失って』 = Aiko lost someone she knew (in New York); not detailed here."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『しくじったな』 = I botched it",
+   "subtext": "The talk with Toyama failed; he will try again after gathering info."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『小林さん』 = Kobayashi (no honorific in English)."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『連中』 = those guys",
+   "subtext": "The five Lifeboat clients who beat him; he never imagined they hated him this much."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『アドバンテージ』 = advantage (leverage)",
+   "subtext": "They assaulted a detective, so he has the upper hand and means to use it."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『相当の覚悟』 = serious resolve: for ex-offenders to risk assault again, they had a strong reason."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『この小林さん』 = this Kobayashi",
+   "subtext": "He plans to ask Kobayashi about Toyama's character."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『戸山の名を伏せて』 = keeping Toyama's name hidden",
+   "subtext": "The person he will ask is Aiko, Toyama's old friend; he will not say who he is asking about."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "About his own building (ready translation exists); 0127: the office is on the 6th floor."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

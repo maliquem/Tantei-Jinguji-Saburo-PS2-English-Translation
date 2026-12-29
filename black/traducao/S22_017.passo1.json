@@ -1,0 +1,47 @@
+{
+ "summary": "Main office room: chair, stairs, door, table, bookshelf, refrigerator.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "neutral",
+   "pacing_hint": "chair"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0016",
+   "mood": "warm",
+   "pacing_hint": "stairs"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0022",
+   "mood": "wry",
+   "pacing_hint": "door"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0026",
+   "mood": "neutral",
+   "pacing_hint": "table"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0035",
+   "mood": "wry",
+   "pacing_hint": "shelf; fridge"
+  }
+ ],
+ "invariants": [
+  "Same facts as S22_013/S22_011."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

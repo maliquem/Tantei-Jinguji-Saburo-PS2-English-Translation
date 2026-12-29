@@ -1,0 +1,103 @@
+{
+ "summary": "Youko and Jinguji burst in on a Korean detective, Youko demanding payment of their bill as a reward for solving his case. The detective is bewildered, claims he already solved it himself, and (for the fun of it) accepts the challenge. He outlines the case: the victim, game magazine editor Hong Seongbo, was killed by a blow to the head in a sauna; five customers in the building besides the staff; the four editors and the employee say the victim went straight to the sauna.",
+ "tone_profile": "Comic absurdity, then a brisk factual briefing. The detective is polite, proud, slightly pompous (ボク), and visibly out of his depth.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "Absurd comic confrontation",
+   "pacing_hint": "Banter; Youko's challenge and the detective's reluctant acceptance"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0015",
+   "mood": "Briefing; neutral and clear",
+   "pacing_hint": "Facts in order; no detail may drift"
+  }
+ ],
+ "invariants": [
+  "Youko offers the 'great detective' service in exchange for the barbecue bill (0000-0001); Jinguji finds this too pushy (0002).",
+  "The detective claims he has already solved the case (0006) but later turns out not to know the culprit (S33_061 0040, S33_066 0001): keep it a boast.",
+  "Victim: Hong Seongbo, game magazine editor, found dead in the sauna by an employee (0010).",
+  "Cause: hit on the head with a blunt object (0011); body not moved, killed on the spot (0012).",
+  "The victim came with four editorial colleagues (0013); at the time only those five and the staff were in the shop (0014).",
+  "The four editors and the employee all say the victim headed to the sauna right after entering (0015).",
+  "Korean names keep Revised Romanization; no gender for the four suspects is given.",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": "the detective",
+   "register_level": "theatrical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko sells Jinguji as a 'famous detective' in a dramatic way."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "the detective",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "報酬 = reward; the bill is the fee she wants."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the detective",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long silence: the detective is stunned."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the detective",
+   "addressee": null,
+   "register_level": "grumbling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aside, not addressed to them: 'Who ARE these people?'"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "the detective",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "挑戦状 (challenge letter, from mystery fiction)",
+   "subtext": "挑戦状 = a 'challenge letter' (detective-novel challenge to the reader)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "the detective",
+   "addressee": "them",
+   "register_level": "polite, pompous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The detective uses ボク (I) and boasts; he is polite but self-important; the sarcasm is for the reader."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the detective",
+   "addressee": "them",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Says he accepts since they came all the way from Japan and it will be a souvenir of Seoul."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "the detective",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He admits this is a somewhat forced development; とりあえず = 'first', 'let me start with'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

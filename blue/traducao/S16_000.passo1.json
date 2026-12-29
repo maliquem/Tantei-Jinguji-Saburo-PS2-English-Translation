@@ -1,0 +1,80 @@
+{
+ "summary": "Outside Aoyama's apartment building (Yoyogi), June 22-23, on the way to get the MO analysis. Smoking thoughts that sum up where the cases stand (shared word for word with S16_001-S16_008), plus look boxes and a drink machine.",
+ "tone_profile": "Reflective, hard-bitten. After Imaizumi's cold parting, Jinguji takes stock: yakuza are yakuza, he will settle with The Pale Horse his own way.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "brooding",
+   "pacing_hint": "arrival and smoke"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0055",
+   "mood": "stock-taking",
+   "pacing_hint": "one thought set per place/state; each set stands alone"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0151",
+   "mood": "quiet",
+   "pacing_hint": "look boxes"
+  }
+ ],
+ "invariants": [
+  "These thought sets (0015-0055) are copied in S16_001-S16_008: they depend on where he is (caso 2 Lifeboat, caso 4 Yodobashi, caso 5-8 Aoyama) and on progress; each must work alone.",
+  "Facts: the Meiji-gumi job is done; Imaizumi is back with the gang; the MO was not handed to Toba (0024). He will not report to the Meiji-gumi yet; he will use the MO to settle with The Pale Horse his own way (0025).",
+  "A big war between The Pale Horse and the Meiji-gumi looms; Gouzou and Imaizumi are ready for it (0028-0029).",
+  "Lifeboat people are probably involved in the Kuki murder, but no proof; Youko's testimony killed the lead (0034-0035).",
+  "Aoyama wants an 'Epos 3260BL' watch as payment (0051-0055).",
+  "Pending jobs: Eddie's song, the truth of the Kuki murder, the Meiji-gumi job (0026)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "the Kanto Meiji-gumi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was reminded, hard, that they are yakuza (after Imaizumi's wordless parting)."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "the yakuza / Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "探偵の行き方 is a typo for 生き方 (way of life)",
+   "subtext": "Their way of life is closed to him just as a detective's is closed to them."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "器 = one's capacity",
+   "subtext": "Self-mocking: he took on more than one man can handle and still doesn't know his own limits."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "洋子君 in narration = 'Youko' (no suffix). Her testimony = the alibi; don't hint she is lying."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Aoyama (the boy who wants the watch)",
+   "addressee": null,
+   "register_level": "narration, ironic",
+   "register_shift": null,
+   "idiom_or_pun": "ご所望の = mock-polite 'the one he so desires'",
+   "subtext": "Irritated irony at a 14-year-old's demand; 0053 'cheeky for a kid'."
+  }
+ ],
+ "model_used": "claude-opus"
+}

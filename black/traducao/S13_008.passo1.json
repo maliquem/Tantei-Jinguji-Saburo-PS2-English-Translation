@@ -1,0 +1,53 @@
+{
+ "summary": "Deeper in the mansion, Jinguji sees Imaizumi, who is crushed. Imaizumi apologises for losing his head and acting on his own, and says the dead man was a peer of his, someone who came up with him. He recovers his composure; Jinguji urges him to hurry to Gouzou. Mostly stock lines follow, ending with a bookshelf remark. Only part of the block is shown.",
+ "tone_profile": "Subdued and grave; Imaizumi's courtesy returns after a break. Narration brief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "grief held in, formal",
+   "pacing_hint": "long silences; Imaizumi speaks in short broken lines"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0058",
+   "mood": "neutral, functional",
+   "pacing_hint": "stock smoking lines, targets and remarks"
+  }
+ ],
+ "invariants": [
+  "Imaizumi acted rashly out of anger and grief (0006). The dead man is of his own intake (同期): 'we came up together', not a 'friend' and not a 'rival' (0008).",
+  "Jinguji tells him not to dwell on it (0007) and says Gouzou is the worry (0015).",
+  "Imaizumi uses アタシ and polite forms; he is 'Mr. Imaizumi' to no one, plain 'Imaizumi' from Jinguji."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "breaks off",
+   "idiom_or_pun": "アタシとした事が / 頭に血が昇って",
+   "subtext": "'It's not like me': he lost his temper and ran in alone."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the dead man",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "同期",
+   "subtext": "The subject is omitted: 'he was one of my intake'. Say it as 'someone I came up with'."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "composure back",
+   "idiom_or_pun": "取り乱しました",
+   "subtext": "'I lost my composure'; he is formal again."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

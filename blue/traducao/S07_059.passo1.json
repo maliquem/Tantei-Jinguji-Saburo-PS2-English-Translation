@@ -1,0 +1,67 @@
+{
+ "summary": "Inside Alto Music's jazz corner at night with Fuyuki; most boxes are shared with the daytime visit (S07_054) and are prepared. The new/different lines: Fuyuki's busy but fulfilled look, Eddie 'knowing him he'll recover soon', and the topic menu answer where Fuyuki lectures on Thelonious Monk (bebop founder, pianist, 'Round About Midnight' used in Japanese TV commercials) instead of Miles Davis.",
+ "tone_profile": "Warm, light; Fuyuki enthusiastic and informal; Jinguji relaxed.",
+ "beats": [
+  {
+   "start_line_id": "0264",
+   "end_line_id": "0264",
+   "mood": "warm",
+   "pacing_hint": "narration about Fuyuki"
+  },
+  {
+   "start_line_id": "0274",
+   "end_line_id": "0274",
+   "mood": "hopeful",
+   "pacing_hint": "Fuyuki on Eddie"
+  },
+  {
+   "start_line_id": "0283",
+   "end_line_id": "0291",
+   "mood": "enthusiastic",
+   "pacing_hint": "short jazz lecture on Monk and a closing quip"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; speaker Fuyuki (Kimio Fuyuki), informal, calls Jinguji お客さん; the Miles Davis lecture is in S07_054, this is the Monk variant.",
+  "Monk = Thelonious Monk, one of the bebop founders, original, legendary pianist; his best-known piece is the one the game spells ラウンド・アバウト・ミッドナイト; Fuyuki says it has been used in Japanese TV commercials."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0283",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'セロニアス・モンク' = Thelonious Monk (real name, usual spelling)."
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, explanatory",
+   "register_shift": null,
+   "idiom_or_pun": "「ラウンド・アバウト・ミッドナイト」 = Monk's standard, known as 'Round Midnight",
+   "subtext": "Real title: use the usual English title ('Round Midnight / 'Round About Midnight)."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, explanatory",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ビバップの創始者の一人' = one of the founders of bebop; 'a legendary master pianist'."
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Fuyuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ジャズって、いろんな意味で深いだろ？' = jazz is deep in all kinds of ways, right? (a catchphrase repeated in 0287)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

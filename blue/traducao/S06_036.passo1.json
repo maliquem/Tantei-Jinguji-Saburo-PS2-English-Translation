@@ -1,0 +1,35 @@
+{
+ "summary": "In front of Koma Theatre at night. Smoking asides (copies), memos, menus (only Cancel), targets: surroundings, buildings, signs, people (couples, drunks, hostesses, waiting people).",
+ "tone_profile": "Night-time city narration in the past tense; quieter than Kabukicho proper, a little melancholy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0140",
+   "mood": "neutral",
+   "pacing_hint": "arrival; ready boxes; memos; menus"
+  },
+  {
+   "start_line_id": "0141",
+   "end_line_id": "0168",
+   "mood": "relaxed, melancholy",
+   "pacing_hint": "targets: surroundings, buildings, signs, people"
+  }
+ ],
+ "invariants": [
+  "Night: lit-up movie signs; many couples; drunks begin to appear; the place changes character by day (0166).",
+  "Fewer people than usual because of the rain (0167); still more than elsewhere (0168).",
+  "Jinguji would like to see a film when he has time (0160-0161)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Women who work here' = hostesses; keep it discreet, not crude."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

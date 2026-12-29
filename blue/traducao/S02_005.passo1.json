@@ -1,0 +1,176 @@
+{
+ "summary": "Day 1 of the Gamou case (7 June), around the Meiji-gumi office building. Jinguji's inner narration: Jinguji arrives at the building (cigarette business, the no-money gag, the stray-dog metaphor for Gamou), thoughts on Meiji-gumi history (Aizawa and Enami died because of him; Gouzou hid his grief), and the usual tap-a-target boxes (surroundings, office building, door, road/rain). Almost every branch stands alone; the long 'se' block repeats the same stock thoughts that depend on what Jinguji has already done (visited Imaizumi, got the list of Gamou's haunts, talked to Kuma, and so on).",
+ "tone_profile": "Dry, lonely, self-mocking first-person noir; short sentences; resigned humor about working for yakuza; quiet melancholy in the rain lines; the stray-dog lines are pitying, not mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "weary, wry",
+   "pacing_hint": "one-liners on arrival; the cigarette and empty-pack variants are interchangeable, keep each short"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0091",
+   "mood": "reflective, wry",
+   "pacing_hint": "stock thoughts that depend on progress: broke-and-bitter, the odd job, pity for Gamou the stray, Kuma and the police, how to get Momoi to talk"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0108",
+   "mood": "nostalgic, heavy",
+   "pacing_hint": "smoking beats; memories of the Meiji-gumi and the two dead men, then the 'Well... Now what...' menu line"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0161",
+   "mood": "neutral",
+   "pacing_hint": "menu labels, save prompt, short action lines"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0187",
+   "mood": "quiet, rainy",
+   "pacing_hint": "descriptions of surroundings, building, door, road; two or three plain sentences each"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Branches are not read in sequence; each box must make sense alone.",
+  "Gamou (stray dog whose owner took the collar off) is described as someone whose loyalty to the gang was too strong; he came back from prison expecting a welcome and found someone younger above him (Imaizumi). Pity, not contempt.",
+  "Gamou's haunts per Imaizumi: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the hostess club Pink Angels. Gamou made trouble at King and hit the mahjong parlor's manager; Momoi is the Pink Angels manager Jinguji needs to make talk.",
+  "Imaizumi did not know about Jazz Club Django: it means Gamou has a range Imaizumi does not know about.",
+  "Aizawa and Enami (Meiji-gumi men) died a few months ago because of Jinguji (the earlier case); Gouzou hid his sorrow. Do not add details.",
+  "Kuma sounded cold on the phone; Jinguji will see him tomorrow (appointment made). Kuma always looks conflicted about Gouzou.",
+  "Jinguji expects Gamou's punishment to be getting expelled (expulsion notice circulated), not death: 'at least he keeps his life'.",
+  "Jinguji's pack is empty; he may be broke (no money for even a pack of cigarettes) or buys a pack from the vending machine; red package = Marlboro.",
+  "The Meiji-gumi building is old, owned by the gang, has a bulletproof glass door; Meiji-gumi office is not far from Jinguji's office. It rains; rainy season."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji, about the building and then himself",
+   "addressee": null,
+   "register_level": "inner monologue, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Same as ever, this place. Like me...': nothing has changed for him either; bleak self-comment."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "ナリで飯食ってる = living off one's looks / outfit; 同じ穴のムジナ = birds of a feather (here: he dresses and looks like a yakuza, same kind)",
+   "subtext": "He looks the part but his get-up earns him nothing; wry."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "仕事があるうちが華 = while there's work you're in bloom (better to have work)",
+   "subtext": "First job in a week, and it comes from yakuza; he swallows his pride."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous yakuza, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing: 'Did you come to smoke?' (he has often been given cigarettes here)."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Gamou (never named in the box)",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "野良 = stray (a gang member without a master); 組 = the gang",
+   "subtext": "Sympathy for Gamou: he did dirty work for the gang and the boss, came back expecting a welcome, and found a younger man above him."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "破門状が回って破門になる = an expulsion notice goes around and he is thrown out",
+   "subtext": "Expulsion is a pity but 'at least he is alive' (命があるだけでも上等)."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Gamou (metaphor)",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "飼い主に首輪を外された野良犬 = a stray dog whose owner took off its collar",
+   "subtext": "Gamou wandering aimlessly; 'a sad sight'."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Django is a regular place, Gamou has a life Imaizumi does not know."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ピンクエンジェル is the same place as Pink Angels (shortened)."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yakuza, detective, and... police. Much the same?' Joke that Kuma would take badly."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refers to a phone call with Kuma that already happened in another branch; he sounded distant and as if hiding something. Do not say what."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue, grave",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Several Meiji-gumi men died because of him in a case 'a few months ago'; only Aizawa and Enami are named."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gouzou was truly low but hid it in front of others."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "the door",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Apparently' (そうだ) it is expensive bulletproof glass: hearsay, not certain. 'Even in Japan the yakuza world is dangerous.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

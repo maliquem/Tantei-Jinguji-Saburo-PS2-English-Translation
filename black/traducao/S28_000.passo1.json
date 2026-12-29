@@ -1,0 +1,28 @@
+{
+ "summary": "Exit prompt at the bar: should Jinguji go back to the counter? Yes/No.",
+ "tone_profile": "Jinguji asking himself, casual.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "one question plus choices"
+  }
+ ],
+ "invariants": [
+  "Yes/No same EN as elsewhere.",
+  "'Counter' = Bar Kasumi's counter, where he sits."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (self)",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": "Phrased as 'shall we', soft self-suggestion.",
+   "idiom_or_pun": null,
+   "subtext": "Not a menu title: a spoken-style question to himself/the player."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,103 @@
+{
+ "summary": "Jinguji meets Maeda at the West Exit of Shinjuku Station. Smoking asides, polite chat about Jinguji's smoking, Maeda's vague memory of Takehiko's photo, a rumor that today is Jinguji's birthday, and a sad hint that a homeless friend died last month. Item and menu text, plus the targets Surroundings, Shinjuku Station, Traffic Circle and Maeda.",
+ "tone_profile": "Quiet, plain, warm: Maeda is courteous and educated, Jinguji relaxed and casual with him. Narration is dry and observant about the contrast between the neat west side and the other side of the station.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0022",
+   "mood": "wry, relaxed",
+   "pacing_hint": "short exchanges about cigarettes; Maeda's gentle compliment"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0061",
+   "mood": "neutral, serious",
+   "pacing_hint": "photo question, Maeda's honest vagueness, menus"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0080",
+   "mood": "calm, observant",
+   "pacing_hint": "two or three short boxes per target"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0092",
+   "mood": "light, then sober",
+   "pacing_hint": "birthday rumor, then a short, trailing line about the cold season"
+  }
+ ],
+ "invariants": [
+  "Maeda leads the homeless of the area in an informal way and knows the most about them; he is also Jinguji's dependable source (0076-0078). Maeda himself says he only acts like a sort of leader (0045) and has not spoken to every homeless man in the city.",
+  "Takehiko was homeless in Central Park until a year ago (0041). Maeda only vaguely recalls seeing him (0043-0044, 0047): he must not seem to know more than that.",
+  "Maeda speaks polite 'desu/masu' to Jinguji and calls him Mr. Jinguji; Jinguji speaks casually to him, using the casual 'omae' (0009).",
+  "Maeda says he is cutting back on cigarettes (節煙中) and has had today's share (0012).",
+  "0092: a companion of Maeda's died last month (hinted by the trailing line); do not say how."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Maeda",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "禁煙中 (quitting) vs 節煙中 (cutting down), the next line's correction.",
+   "subtext": "Jinguji assumes he has quit; Maeda corrects him politely."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Heavy smoker' (typo へビー = ヘビー in the original). 'Just like you': he finds Jinguji's smoking oddly reassuring."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "サマになる: looks the part, looks good doing it.",
+   "subtext": "A backhanded compliment: Marlboro and Jinguji go together (0020: 'apparently it was a compliment')."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, thoughtful",
+   "register_shift": null,
+   "idiom_or_pun": "リーダーまがい: something like a leader, a would-be leader.",
+   "subtext": "Humble: he does not claim to know every homeless man in the city."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I managed to get Nobu to talk' (the Nobu meeting went well)."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "風の噂: a rumor on the wind; he heard it from someone he can't recall.",
+   "subtext": "Gentle comedy: the birthday news has spread across Shinjuku through Kumano."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, somber",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Winter is hard for the homeless; the trailing line implies a friend died last month. Leave it unfinished."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,73 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Cassette recorders wired to black devices: bugs on the 3rd, 4th and 5th floors of this building. The 3F recorder is running in real time (3:30), voices mention the boss and Li and Wang; after turning up all the volumes he hears Yoshii and Youko on the 5F recorder. Many repeated states.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "puzzled, then alarmed",
+   "pacing_hint": "discovery in steps"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0178",
+   "mood": "dry, then shocked",
+   "pacing_hint": "short boxes; dots as silence"
+  }
+ ],
+ "invariants": [
+  "Three bugs are connected to three cassette recorders labeled 3F, 4F and 5F (sticky notes); the machines start recording on sound and stop on silence.",
+  "Iwabe bugs every floor of his own building because he trusts none of his men.",
+  "He hears Yoshii (Mitsuki's man: あの、北川美月の男) on the 5F recorder, then something about Youko; the box trails off.",
+  "Wang is mentioned: Jinguji wonders if the gang has other Chinese besides Li (say no more).",
+  "Recorded tapes lying around may be evidence; he takes them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リアルタイム = real time",
+   "subtext": "the time heard (3:30) means the voices are live now"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Iwabe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悪趣味 = bad taste",
+   "subtext": "distrust of subordinates"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "self-correction",
+   "idiom_or_pun": null,
+   "subtext": "he reverses the logic: nobody trusts Iwabe, so he bugs them"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Yoshii",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの、北川美月の男 = that man of Mitsuki Kitagawa's (her man)",
+   "subtext": "the Yoshii-Mitsuki link is already known to him"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trailing dots then ！！: shock at hearing Youko's name"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

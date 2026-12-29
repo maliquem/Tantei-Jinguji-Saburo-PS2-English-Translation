@@ -1,0 +1,69 @@
+{
+ "summary": "Jinguji stands outside Chau's apartment building (auto-lock, security, parking on the ground floor; a high-end place for a young foreigner). Opening lines say either he wonders if Chau is back or the visit was a bust. Menu: Go Inside, King, Kabukicho, In Front of Koma Theatre (he heads for where Takashina probably is). Targets: Surroundings, Apartments, Entrance, Parking Lot.",
+ "tone_profile": "Dry stakeout narration; observational, a little suspicious of how Chau can afford this.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wondering, then deflated",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0068",
+   "mood": "calm, assessing",
+   "pacing_hint": "smoking pause, building observations"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0146",
+   "mood": "quiet, empty street",
+   "pacing_hint": "menu then target observations"
+  }
+ ],
+ "invariants": [
+  "Chau is the target of the visit (apartment 403 in S13_057); he is not seen in this block.",
+  "The building has an auto-lock and a security system; it is a block of flats ('mansion'), not an old apartment house.",
+  "0121: Jinguji heads for the front of Koma Theatre because Takashina is probably there (his punch-bag spot).",
+  "Prepared boxes: 'pack is empty', 'I lit a cigarette', 'Now what…', menu labels."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0061",
+   "resolved_subject": "Chau (earnings)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": "past 'had enough income'",
+   "idiom_or_pun": "'I don't know about now' hedges the claim",
+   "subtext": "He only infers from the building that Chau once earned well; no accusation yet. Do not state where the money came from."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Chau",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A young man who came from abroad to work': the flat is too nice for that, which is Jinguji's first impression."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Takashina, who is probably there': an assumption from the fight challenge he set up, not a certainty."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aside about his own car (neglected); a bit of dry humor."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

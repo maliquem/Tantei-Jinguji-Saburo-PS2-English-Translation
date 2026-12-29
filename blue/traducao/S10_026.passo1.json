@@ -1,0 +1,111 @@
+{
+ "summary": "Outside Seihokudai General Hospital in Ichigaya, where Eddie lies. It has not rained yet. The block holds the cigarette boxes, the move menu (Somewhere Else, Go Inside, Toyama Formwork, Cancel), and looks at Surroundings, Hospital, Entrance and Blood Donation Bus. Jinguji lights up out of habit before going in, and muses on hospitals, his unhealthy life and giving blood.",
+ "tone_profile": "Dry and reflective with a streak of dark humor about his own health. Short observations on how hospitals work, no sentimentality about Eddie.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "flat",
+   "pacing_hint": "arrival and cigarette business"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0064",
+   "mood": "idle, reflective",
+   "pacing_hint": "shared mood boxes and hospital-front smoking thoughts"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0117",
+   "mood": "neutral",
+   "pacing_hint": "prompts, menus, save"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0149",
+   "mood": "musing, droll",
+   "pacing_hint": "look boxes in any order, two or three short sentences each"
+  }
+ ],
+ "invariants": [
+  "The hospital is Seihokudai General Hospital in Ichigaya; Eddie is an inpatient (0061).",
+  "The choice 戸山型枠工業 leads to Toyama's factory, which Jinguji knows as the business of Aiko's friend (0113).",
+  "Ambulances average about five minutes from the scene to the hospital, as the text says (0124).",
+  "It has not rained yet (0001)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "マンモス大学 = a huge university",
+   "subtext": "the hospital belongs to a very large university"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "吸いだめ = smoking up in advance",
+   "subtext": "a smoke before the no-smoking stretch, or after it: he cannot tell which"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "白い巨塔 = the white giant tower; allusion to the famous hospital novel and TV drama of the same title",
+   "subtext": "keep it as an image of a big white hospital; do not explain the allusion"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "たらい回し = being passed from one hospital to the next",
+   "subtext": "he knows the news about ambulances refused by hospitals"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "少子化 = falling birth rate",
+   "subtext": "he muses whether this hospital's pediatrics ward is still open"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he scolds himself for stating the obvious"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "ゾッと = a chill",
+   "subtext": "half a joke about his own health"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a vague wish to give blood someday"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

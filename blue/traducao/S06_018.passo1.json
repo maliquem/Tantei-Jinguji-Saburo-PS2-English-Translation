@@ -1,0 +1,220 @@
+{
+ "summary": "South side of Shinjuku Central Park under thick clouds, rain stopped. Arrival branches, filler, menus (park entrance, under the pedestrian bridge), targets: surroundings, the walkway toward the Metropolitan Government Building, the street lamp, buildings.",
+ "tone_profile": "Calm and dry; mild personification of lamp and clouds; sparse observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "idle",
+   "pacing_hint": "arrival from the promenade or from under the bridge"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0134",
+   "mood": "idle",
+   "pacing_hint": "shared filler"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0146",
+   "mood": "neutral",
+   "pacing_hint": "menus, map lines"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0152",
+   "mood": "dry",
+   "pacing_hint": "target Surroundings: returning people, clouds, birds"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0158",
+   "mood": "observant",
+   "pacing_hint": "target Walkway: the Metropolitan Government Building swallows people"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0166",
+   "mood": "wry",
+   "pacing_hint": "target Street Lamp: waiting for night"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0173",
+   "mood": "wry",
+   "pacing_hint": "target Buildings: they seem to watch him"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Rain has stopped, thick clouds, dim light, birds and office workers back.",
+  "0001 '歩道の下から': he returns from under the pedestrian bridge (歩道橋下, the other exit here), to the south side.",
+  "Map: 0136 'I headed toward the park entrance'; 0142 'toward the pedestrian bridge on the south side'. Labels: Park Entrance, Under the Pedestrian Bridge (park sides are in S06_017).",
+  "通路 target is the path leading toward the Metropolitan Government Building (都庁 per glossary).",
+  "0172-0173: he feels the towers could spot him wherever he wanders: a wry paranoia, no police or case named."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "薄暗くなっている遊歩道",
+   "subtext": "The promenade is dim because of the cloudy sky."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "歩道の下から",
+   "subtext": "From under the pedestrian bridge (歩道橋下) back to the south side."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "歩道橋の下に向かった",
+   "subtext": "Map movement line: a pedestrian bridge on the park's south side."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "サラリーマンの談笑",
+   "subtext": "Office workers chatting in the park, with traffic noise."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "濁った雲が邪魔をしている / どいてくれると",
+   "subtext": "Clouds 'obstruct' the open space; he wishes they would move away. Personification, light."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "住み慣れた場所に戻ってきたらしい",
+   "subtext": "The birds have come back to familiar places; らしい = his guess."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "都庁",
+   "subtext": "The Tokyo Metropolitan Government Building across the walkway; use the glossary term."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飲み込まれ、また、吐き出されていく",
+   "subtext": "Metaphor: the building swallows and spits out people."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "傘を持っていないだけで",
+   "subtext": "Just not holding an umbrella changes how the road feels."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不本意ではあるが",
+   "subtext": "The clouds are unwelcome ('不本意'), yet the open feeling is welcome."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "水滴に濡れた外灯",
+   "subtext": "The lamp stands quietly, wet with drops."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "近くに来てからこの外灯に気づく",
+   "subtext": "He always notices the lamp only when close."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こいつは目立たない",
+   "subtext": "こいつ = 'this guy': he addresses the lamp as a pal, personification."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一人舞台",
+   "subtext": "Come night the lamp has the stage to itself; it seems to be waiting patiently."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自己主張する時間には早い",
+   "subtext": "Too early for the lamp to 'assert itself' (to shine)."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それぐらいここにビルが多い",
+   "subtext": "A buildings-everywhere remark; 'まあ' = well, naturally."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつもとは違って印象的",
+   "subtext": "Looking up at the buildings from the park, they look different and striking."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "どこをうろついても見つかってしまいそう",
+   "subtext": "The towers feel like watchers: he fancies he'd be found wherever he wanders. Personification; keep vague."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,82 @@
+{
+ "summary": "Crime-scene search of the kitchen, first screen. Menu to interview Yamakawa/manager or keep searching, plus clickable targets: storeroom, hose, body outline, shelf (front/back), refrigerator, pot. Jinguji narrates facts to the player.",
+ "tone_profile": "Explanatory, measured. Short factual narration with small asides ('Not that...'). Addresses the player.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "orderly, expository",
+   "pacing_hint": "Intro to the scene; case 0 first visit, case 1 later visits"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0016",
+   "mood": "neutral",
+   "pacing_hint": "menu lines"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0047",
+   "mood": "observational",
+   "pacing_hint": "one target per description; pair facts then asides"
+  }
+ ],
+ "invariants": [
+  "Police verification just ended; the scene is kept as when the body was found, except the body was removed.",
+  "Storeroom: vegetables and food; no lock between kitchen and storeroom; no windows or door to outside, so nobody can come in from outside.",
+  "The faucet is loosened, the hose runs, its end goes into the washtub under the sink, which overflows; floor flooded; Yamakawa had been washing vegetables; the tub has been like this since the body was found, 'as if hiding the tub'.",
+  "Chalk outline on the floor; cans that killed Umino are scattered around.",
+  "The shelf: cans fell from the second tier, leaving a gap; they hit Umino's head as he stood at the pot; no earthquake that day, and the shelf is sturdy anyway.",
+  "Umino always used the same gas burner; the night was a tropical night, hard work standing at the pot.",
+  "Back of the shelf: no text beyond the choice.",
+  "Refrigerator: large commercial unit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Explains this is after the police inspection finished."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Yamakawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yamakawa was the one who washed the vegetables; flagged as suspicious."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint: the tub hides something (the bowl/ice trick is hidden by the flood)."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "被害者 refers to Umino at the pot; keep neutral: 'the victim'."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eliminates earthquake as cause; keep precise."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

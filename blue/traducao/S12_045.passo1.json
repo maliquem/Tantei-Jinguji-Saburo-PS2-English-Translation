@@ -1,0 +1,87 @@
+{
+ "summary": "Inside Asou's building, in front of her door, in the evening (second visit). Jinguji cannot smoke in the corridor, rings the intercom, gets no response and decides she is out. Short descriptions of the dim corridor, door, intercom and notices; a trace of sympathy.",
+ "tone_profile": "Gloomy, flat narration; the door-front lines are short. This is the 'she is out' version of S12_034: no sound inside.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "gloomy",
+   "pacing_hint": "returns after dark; corridor covered with notices"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0014",
+   "mood": "mild",
+   "pacing_hint": "cannot smoke indoors; settled phrases"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0138",
+   "mood": "neutral",
+   "pacing_hint": "settled recap and plan boxes; menu"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0157",
+   "mood": "gloomy",
+   "pacing_hint": "surroundings, door, intercom: dim light, a button he feels is useless"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0168",
+   "mood": "dry",
+   "pacing_hint": "he rings, calls out, gets nothing; she is probably out"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0175",
+   "mood": "pitying",
+   "pacing_hint": "the notices: she brought it on herself, but it is too much"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji; his only lines are 0161 (Mr./Ms. Asou!) and 0166 (Asou, it's Jinguji!).",
+  "Here nothing stirs inside (0160, 0168); in S12_034 he heard a sound. Do not mix them.",
+  "0172: 'can't be helped' is not the meaning; he means she has earned some of it.",
+  "Settled phrases for 'I couldn't smoke here'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asou",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "calling through the door"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asou",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺だ = the series phrase 'Jinguji.' as self-introduction",
+   "subtext": "no first name this time"
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない・・・と言わざるをえない = 'I have to say she's got it coming'",
+   "subtext": "not 'it can't be helped'; he means that given what she's done, she brought it on herself"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "無駄だとは思うが = I know it's pointless, but",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

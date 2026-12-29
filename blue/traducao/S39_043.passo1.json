@@ -1,0 +1,63 @@
+{
+ "summary": "Bonus menu: 'Shinjuku Landmark Guide', version B: the same guide as S39_042 with small wording changes (Kumano, Karasuhama, Maeda). Menu: back to start / quit.",
+ "tone_profile": "Same as S39_042: Kumano fatherly, Karasuhama pompous, Maeda measured.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "neutral",
+   "pacing_hint": "title card, intro"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0010",
+   "mood": "fatherly",
+   "pacing_hint": "Kumano on Kabukicho"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0015",
+   "mood": "stiff, proud",
+   "pacing_hint": "Karasuhama on Alta-mae"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0023",
+   "mood": "calm",
+   "pacing_hint": "Maeda on Central Park; closing card"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0025",
+   "mood": "menu",
+   "pacing_hint": "back to start / quit"
+  }
+ ],
+ "invariants": [
+  "All facts as in S39_042 (Kabukicho, Alta-mae, Central Park). This page is a variant with its own wording: boxes marked '=' are copies of S39_042 boxes (0009, 0010, 0013, 0018, 0022); the other boxes differ and must be translated separately, with the same facts and names.",
+  "Kumano 0007: the plan was cancelled and 'only its name remained'; 0008 ends with a comma (the sentence continues in the next box).",
+  "0023 is tagged with the speaker Maeda (前田) but is the closing title card, color-marked: treat as narration with no quotes (mislabel in the original).",
+  "Quote logic: close the quote only at each speaker's last box (0010, 0015, 0022)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0023",
+   "resolved_subject": "narration, not Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong speaker tag: closing card, same as 0023 of S39_042."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新宿ナイアガラの滝 = Shinjuku Niagara Falls; 人口の滝 = typo for 人工の滝 (artificial waterfall)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

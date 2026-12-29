@@ -1,0 +1,93 @@
+{
+ "summary": "Jinguji reaches the north side of Central Park after the rain. Same out-of-cigarettes and smoking-reflection boxes as S10_012 (copies), park descriptions (sky, ground, Metropolitan Government Building, stairs), then a short evening talk with Chou, the homeless man.",
+ "tone_profile": "Dry, tired noir narration; warm and plain with Chou, who talks in a slow drawn-out way and calls Jinguji 'kid'.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "damp, quiet",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0053",
+   "mood": "wry, brooding (copies of S10_012)",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0306",
+   "mood": "idle, observational (ready boxes, menus)",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0307",
+   "end_line_id": "0329",
+   "mood": "weary, weather-conscious",
+   "pacing_hint": "slow, descriptive"
+  },
+  {
+   "start_line_id": "0330",
+   "end_line_id": "0354",
+   "mood": "warm, gently worried",
+   "pacing_hint": "slow, spoken"
+  }
+ ],
+ "invariants": [
+  "Location: Central Park, north side; the rainy season has not ended; the sky is still covered by rain clouds.",
+  "0001-0053 are the same state-dependent boxes as in S10_012.",
+  "Jinguji calls him 長さん (Chou); Chou calls Jinguji 兄ちゃん (kid).",
+  "Chou speaks in a slow, drawn-out, friendly way: 俺ぁ、いつでも元気だよぉ.",
+  "0345: summer is near but nights are still cold; Jinguji tells Chou to look after himself and not catch a cold.",
+  "0347/0353: Chou asks what is wrong with Jinguji and says he will really catch a cold; Jinguji agrees without explaining.",
+  "0319: the Metropolitan Government Building has an observation room on the 45th floor, visible Mt. Fuji and Yokohama Landmark Tower on a clear day."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0309",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「今年に限ってやけに天気を気にする」 = this year, of all years, he is oddly aware of the weather",
+   "subtext": "The rain motif; no reason given."
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Students gather here after school; today the steps are wet and empty."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「これは精神的な問題であるとは思うが」 = he admits his heavy legs are in his head",
+   "subtext": "Quiet low mood."
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual, caring",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Concern for a man sleeping outdoors; plain, not sentimental."
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "「ホントによぉ、風邪ひくぞぉ」 = drawn-out endings, not an accent to spell out",
+   "subtext": "Role reversal: the homeless man worries about Jinguji, who looks lost in thought."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

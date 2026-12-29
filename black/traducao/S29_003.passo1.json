@@ -1,0 +1,78 @@
+{
+ "summary": "Profiles of Assistant Inspector Kobayashi and forensics officer Miyoshi.",
+ "tone_profile": "Brisk, comic sports-team tone for Kobayashi; odd, scientific deadpan for Miyoshi.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "brisk, comic",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0017",
+   "mood": "deadpan, odd",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0019",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Kobayashi: 50, Mar 10, blood A; Criminal Investigations at Yodobashi; same class (同期) as Inspector Kumano; sports university (baseball, judo, rugby); player-manager of the station baseball club and presses newcomers to join; known as rough but trusted; catchphrases 'ore-sama' and 'your treat next time'; his hair goes white as a case nears its end and returns when it is solved (one of Yodobashi's 'seven mysteries').",
+  "Miyoshi: 24, Dec 24, blood A; national-university science graduate, worked at a pharmaceutical company, then took the civil-service exam; specialty chemistry; also forensic pathology, psychopathology, materials engineering, acoustics, information processing; hobbies: odd collectibles and forensics (she has staked her life on it); knows Jinguji through Kumano."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "同期 = same graduating class at the academy; Kumano is his classmate",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "口癖「俺様」「今度おごれ」 = his verbal tics: 'I, the great me' and 'you're buying next time'",
+   "subtext": "人望は厚い = well liked and respected despite the reputation"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kobayashi's hair",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "７不思議 = like a school's 'seven mysteries': one of the station's famous oddities, said as a joke",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人並外れた感性 = a sensibility out of the ordinary (polite way of saying odd)",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人生を賭けている = she is betting her life on forensics",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

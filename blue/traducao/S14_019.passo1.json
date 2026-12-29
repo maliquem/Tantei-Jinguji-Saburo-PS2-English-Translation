@@ -1,0 +1,18 @@
+{
+ "summary": "Street outside White Road (day and night variants). Unready: the two arrival boxes 0000 and 0001. Rest already translated (car near the studio, smoking, surroundings).",
+ "tone_profile": "Quiet scenery, past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0145",
+   "mood": "quiet",
+   "pacing_hint": "scenery"
+  }
+ ],
+ "invariants": [
+  "Place: outside the studio White Road, a quiet street that does not feel like Shinjuku.",
+  "0001 is the return visit: it is dark with suspicious clouds."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

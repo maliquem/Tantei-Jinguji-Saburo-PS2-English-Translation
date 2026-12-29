@@ -1,0 +1,91 @@
+{
+ "summary": "Phone menu, first set. Jinguji looks at his cell phone and decides whether to call someone. Filler self-talk for people he will not call; one call to Yodobashi Station where Kobayashi answers, says Kuma is out, brushes him off and hangs up in a hurry; a list of contacts at the end (target names).",
+ "tone_profile": "Dry, lonely, self-mocking. Kobayashi is loud and brusque; the call is comic but hints that Kuma is being kept away.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "idle, wry",
+   "pacing_hint": "prompt and short self-talk"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0013",
+   "mood": "empty, wistful",
+   "pacing_hint": "slow, trailing off"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0036",
+   "mood": "light, then uneasy",
+   "pacing_hint": "quick phone banter ending in a brush-off"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0041",
+   "mood": "flat",
+   "pacing_hint": "short refusals"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0048",
+   "mood": "neutral",
+   "pacing_hint": "target names"
+  }
+ ],
+ "invariants": [
+  "Kobayashi is an Assistant Inspector at Yodobashi Station, Kumano's colleague; Jinguji calls him 'Kobayashi' (no -san); Kobayashi calls him 'Jinguji' and Kumano 'Kuma' if needed.",
+  "Kuma is out ('ちょっと出てる'). Kobayashi cuts the call short with an obvious excuse (0033-0035): he is dodging, not busy for real.",
+  "Jinguji has no real reason to call (0028 'nothing important'); Kobayashi scolds him for it.",
+  "Jinguji does not want to chat with a yakuza (0039); he has not been to the bar lately (0040).",
+  "Contacts list (0042-0048): Jazz Club Django, SO-WHAT Office, Seihokudai General Hospital, Lifeboat, Daijirou Hasegawa, Naoki Aoyama, Kazuo Sai; same English as everywhere else."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kobayashi (unnamed)",
+   "addressee": "caller",
+   "register_level": "rough, cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answers like a cop shop greeting; name is not given yet, narration 0018-0021 identifies him."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "boastful",
+   "register_shift": null,
+   "idiom_or_pun": "俺様に不調という文字はない = 'there's no such word as slump in my book'",
+   "subtext": "His bluster; Kobayashi calls himself 俺様, keep the swagger."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hmm... he's out right now' sounds like he is hiding where Kuma is."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "abrupt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He trails off and invents an errand to end the call; keep the break as 'Oh...' then the excuse in the next box."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yakuza here means Imaizumi's people: he doesn't feel like making small talk with them."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

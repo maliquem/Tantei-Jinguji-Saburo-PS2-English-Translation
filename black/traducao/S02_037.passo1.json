@@ -1,0 +1,34 @@
+{
+ "summary": "Hospital lobby. He will not smoke or use his phone; items; choice to go upstairs or outside; remarks on the crowd, reception and hallway.",
+ "tone_profile": "Dry, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0029",
+   "mood": "neutral, wry",
+   "pacing_hint": "menus and stock lines"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0038",
+   "mood": "observant",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "He does not smoke or use his phone in the hospital (0001, 0011).",
+  "Colds are going around this year (0031)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Switching off the phone in a hospital is basic manners (人間としてのマナー)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

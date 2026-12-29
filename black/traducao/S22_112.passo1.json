@@ -1,0 +1,18 @@
+{
+ "summary": "Abe's room: right locker is locked; he can try the key found earlier; left locker has an umbrella and shoes only; golf bag.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0042",
+   "mood": "practical",
+   "pacing_hint": "short, with menu prompts"
+  }
+ ],
+ "invariants": [
+  "Right locker is locked (0006-0007); the key from before is tried (0008); left locker holds umbrella and shoes, irrelevant (0027).",
+  "Key question 'Should I try that key from before?' is a shared stock line."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

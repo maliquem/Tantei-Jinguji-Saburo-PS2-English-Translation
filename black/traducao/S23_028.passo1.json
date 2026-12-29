@@ -1,0 +1,63 @@
+{
+ "summary": "Photo G (clear blue summer sky) and photo H (a high-school girl walks past the house; newspaper in the mailbox and morning glory in bloom). Youko gets wistful about her own youth, then cuts herself off.",
+ "tone_profile": "Light comedy, Youko sensitive about her age; menu lines functional.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0093",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0098",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0103",
+   "mood": "wry, self-mocking",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0191",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0192",
+   "end_line_id": "0194",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Photo G: clear, transparent blue summer sky; nothing else noted.",
+  "Photo H: a girl of high-school age walks alone in front of the house; newspaper in the mailbox; morning glory in bloom.",
+  "Youko's aside (0100-0102): she had such days too, 'now I'm completely like this', then she stops herself: she is not yet at the age to talk like that. Do not state her age.",
+  "{v} is a number filled in by the game (1 to 12): write 'number {v}' or a form that works for any numeral; never '{v}th'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0100",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "wistful, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "今では、すっかりこんなだけど = but now I'm completely like this",
+   "subtext": "Vague self-deprecation about her present self; keep it vague."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "brisk, self-correcting",
+   "register_shift": null,
+   "idiom_or_pun": "断じて = absolutely not",
+   "subtext": "Comic denial that she is old."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

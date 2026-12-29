@@ -1,0 +1,37 @@
+{
+ "summary": "Outside the Tokyo Detention House (Kosuge), on the way to see Kuki. Look boxes: surroundings, the building, the sky, the wall.",
+ "tone_profile": "Grim and quiet. Grey sky, high walls; Jinguji thinks he could have been locked up here himself.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0155",
+   "mood": "oppressive, grey",
+   "pacing_hint": "independent look boxes, slow"
+  }
+ ],
+ "invariants": [
+  "The building was a prison in the Meiji era and keeps brick walls from then; it is being rebuilt (0143-0146).",
+  "He could have been held here over the Gamou frame-up (0142)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0148",
+   "resolved_subject": "the clouds",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'俺達' = us people below (everyone), not a group with him."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The wall only seems higher because he knows what it is; self-aware."
+  }
+ ],
+ "model_used": "claude-opus"
+}

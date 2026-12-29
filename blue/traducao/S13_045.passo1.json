@@ -1,0 +1,82 @@
+{
+ "summary": "Day, overcast. Jinguji goes down under the footbridge in Shinjuku Central Park, where he met Ren Asahina on the night he fled as a suspect, half expecting Ren not to be there on a cloudy day. No-cigarette and smoking states; thoughts; items; menu (back up to the park's south side); targets: surroundings (a dark, staring gloom even by day), walkway (memory of the sax that led him here), streetlight, sky (gray clouds, a clear blue sky above them).",
+ "tone_profile": "Heavy, melancholy, introspective; the weather mirrors his mood. Short sentences, a few wry notes about running as a suspect.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "doubtful, flat",
+   "pacing_hint": "arrival; no cigarettes in the park"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0098",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0118",
+   "mood": "neutral",
+   "pacing_hint": "items, menu, save prompt"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0139",
+   "mood": "oppressed, brooding",
+   "pacing_hint": "targets: surroundings, walkway, streetlight, sky; one to three boxes each"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. This is where he met Ren Asahina (漣さん = 'Ren') under the footbridge after fleeing as a suspect; a sax led him here (0127). Ren is not here now.",
+  "Menu: 公園南側 = 'Park South Side' (ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「漣さんには会えないであろうと思いつつも」 = he doubts he will meet Ren on a gloomy day",
+   "subtext": "Ren Asahina is the sax player; 漣さん = 'Ren' without honorific"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「坂道を上り公園内に戻る」 = climb the slope back into the park",
+   "subtext": "the footbridge underpass is lower than the park"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ここは闇そのもの」 = for me this place is darkness itself",
+   "subtext": "tied to the memory of fleeing as a suspect"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「濁っている」 = murky, clouded",
+   "subtext": "his mind is as murky as the clouds"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「澄み切った青空」 = a clear blue sky above the cloud",
+   "subtext": "he resents the clouds; the 'blue sky' echoes the game's blue motif"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

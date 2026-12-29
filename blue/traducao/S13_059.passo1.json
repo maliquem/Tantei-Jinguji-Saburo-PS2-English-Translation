@@ -1,0 +1,146 @@
+{
+ "summary": "The three-round boxing match against Takashina, built from branches. Opening status lines (who is ahead), then for each of four attack choices (hook, jab, straight, uppercut) Jinguji lands or is countered, Takashina replies with a punch type (straight, hook, jab or uppercut), and the player picks Guard or Sway: exactly one of the two works in each variant. Between rounds Jinguji asks 'where were you the day before yesterday, and with whom'. If he wins, Takashina blurts that he was at the Lifeboat with everyone and passes out; if he loses, he gets Takashina to say it anyway and then collapses. After a win, extra map-hub lines show the square outside Koma Theatre.",
+ "tone_profile": "Fast, physical, repetitive; short narration with onomatopoeia and shouts. Takashina sneers, Jinguji clipped and deadpan. Keep fight narration crisp.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0043",
+   "mood": "tense, assessing",
+   "pacing_hint": "status read of both fighters, then 'What now?'"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0843",
+   "mood": "intense, fast",
+   "pacing_hint": "punch / counter / guard-or-sway loops, many copies"
+  },
+  {
+   "start_line_id": "0845",
+   "end_line_id": "0884",
+   "mood": "bantering, panting",
+   "pacing_hint": "round breaks with questioning"
+  },
+  {
+   "start_line_id": "0885",
+   "end_line_id": "0917",
+   "mood": "revelation then exhaustion",
+   "pacing_hint": "win ending (0885-0897) and loss ending (0898-0917)"
+  },
+  {
+   "start_line_id": "0918",
+   "end_line_id": "1056",
+   "mood": "calm after the bout",
+   "pacing_hint": "map hub and target observations after a win"
+  }
+ ],
+ "invariants": [
+  "Each Guard/Sway pair has exactly one success (the narration says he blocked or dodged) and one failure (he took the hit 'full on'). Which one works depends on the variant; never swap success and failure lines.",
+  "Takashina's catchphrases are reused many times (Next is my turn!, Hmph, Tch, Hah, damn it): same English each time.",
+  "Questions between rounds: 'Who were you with and where the day before yesterday?'. Takashina's answer is always the same fact: the Lifeboat, everyone together.",
+  "The winning ending (0885-0897) and the losing ending (0898-0917) both deliver that same fact.",
+  "Jinguji's suspicion of Aiko Hibino deepens after the answer.",
+  "Choice labels: Hook, Jab, Straight, Uppercut; Guard / Sway (prepared glossary terms)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0051",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "'a mere amateur boxer'",
+   "subtext": "He is shocked and annoyed at being hit by an amateur; a speech that continues without a closing quote."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "'a former student boxer after all'",
+   "subtext": "Sneer when his own attack lands; keep the same wording everywhere."
+  },
+  {
+   "line_id": "0446",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "'You cheeky...!' (a scornful, slightly old-fashioned word)",
+   "subtext": "Reaction to Jinguji's straight/uppercut being countered."
+  },
+  {
+   "line_id": "0848",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shut up!' in answer to the alibi question; continues in 0849 as silence and in 0858 as 'Quit running your mouth, you're all talk'."
+  },
+  {
+   "line_id": "0847",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, hard",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The day before yesterday': he interrogates Takashina about his alibi in the ring."
+  },
+  {
+   "line_id": "0868",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sarcasm: 'looks like I hit you too hard' (implying Takashina's memory is gone)."
+  },
+  {
+   "line_id": "0871",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, taunting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'll go easy next round, so take your time remembering'."
+  },
+  {
+   "line_id": "0894",
+   "resolved_subject": "Emiko Asou (called by the wrong given name in the original) and Chau and the others",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Original error for Emiko; use Emiko. 'Chau and the others' = the Lifeboat five (Chau, Takashina, Yabunaka, Asou, Saiga)."
+  },
+  {
+   "line_id": "0896",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not worth asking: no one will say more, and he doesn't need them to."
+  },
+  {
+   "line_id": "0900",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "'kid / punk'",
+   "subtext": "Insult from a gasping man; Jinguji is also near the end of his strength."
+  },
+  {
+   "line_id": "0907",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, harsh",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same question three times in a row, almost shouted, while hitting him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

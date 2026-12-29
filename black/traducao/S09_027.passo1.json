@@ -1,0 +1,136 @@
+{
+ "summary": "West Exit of Shinjuku Station. Jinguji looks for Maeda, the homeless community's leader and his reliable informant. Maeda is polite and friendly. The one real exchange: Jinguji asks whether any of Maeda's people got a job through someone's referral in the last half year; Maeda names Yokoyama, who works at a nearby construction site. Rest is stock: smoking, farewell and travel lines for the move menu (construction site, Central Park, Yodobashi Station), save prompt and look-around texts.",
+ "tone_profile": "Warm, plain, a little wry. Maeda: educated, measured, courteous with a hint of humor. Jinguji: casual, relaxed with Maeda, short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "easy, friendly",
+   "pacing_hint": "arrival; Maeda present or absent"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0071",
+   "mood": "relaxed",
+   "pacing_hint": "smoking exchanges"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0134",
+   "mood": "functional",
+   "pacing_hint": "menu, farewell and travel lines"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0157",
+   "mood": "calm, observant",
+   "pacing_hint": "look-around texts, Maeda description"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0177",
+   "mood": "purposeful, then small talk",
+   "pacing_hint": "request and answer; short courtesy exchange"
+  }
+ ],
+ "invariants": [
+  "0158-0162: Jinguji's criteria for the people he wants: got a job in about the last six months, aged 50 or younger, got the job through someone's introduction, and Maeda knows a contact or whereabouts.",
+  "0165-0168: Maeda names Mr. Yokoyama (Yokoyama in narration), who works for a construction company, currently at a nearby site. He rented an apartment when he got the job, but Maeda does not know where.",
+  "0153: Maeda is a leader-type among the homeless who base themselves around Shinjuku; 0155: Jinguji sees him as a dependable informant. 0157: not friends exactly, but close for several years.",
+  "Maeda speaks to Jinguji as 'Mr. Jinguji' in polite Japanese; Jinguji speaks casually (お前) to Maeda.",
+  "0062: Maeda says he is cutting down (節煙), not quitting."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He came hoping to find Maeda and does not see him."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Maeda greets Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda's friendliness is courteous, not servile."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "禁煙中か = are you quitting?",
+   "subtext": "Maeda corrects: cutting back (節煙中)."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ヘビースモーカー (source typo へビー) = heavy smoker; らしくて = 'it's so like you'",
+   "subtext": "Affectionate teasing."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "この付近にあるという建設現場 = a construction site said to be nearby",
+   "subtext": "He knows the site only by Maeda's word; with 0111 he already knows it is Yokoyama's workplace."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "横山の勤める = where Yokoyama works",
+   "subtext": "Same text reused at 0112."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "根城 = base of operations",
+   "subtext": "Neutral, respectful; no condescension."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual, brusque",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Searching for former homeless men placed in jobs by a referrer, a lead in the insurance-murder case. Do not explain it."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "アパート",
+   "subtext": "A rented apartment; keep it plain."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, curious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He guesses it is job-related and apologizes for prying right after (0174)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

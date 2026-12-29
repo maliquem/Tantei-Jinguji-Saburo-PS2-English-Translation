@@ -1,0 +1,59 @@
+{
+ "summary": "Youko, relieved that her cover-up worked, congratulates herself, feels a small pang and promises to make it up to Boss secretly. She addresses the player directly, gives the letter E, and sings a short silly song about it.",
+ "tone_profile": "Cheerful, smug, a little guilty; the song is playful nonsense with a lilt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "smug, guilty",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0008",
+   "mood": "playful, singing",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0011",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Youko hands the player the letter E (colored mark around the letter, plain ASCII E).",
+  "The song says: E is a wonderful spell that belongs only to you; it comes last, at the very end; remember it carefully.",
+  "She announces the song as 'Youko Misono will now sing' (full name locked)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "herself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "私の推理力 = my powers of deduction",
+   "subtext": "Pleased with the cover-up."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "the player (あなた)",
+   "register_level": "polite, cheerful",
+   "register_shift": "breaks the fourth wall",
+   "idiom_or_pun": "あなた = 'you', the player",
+   "subtext": "Direct address to the player; keep the color marks around E."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "sing-song",
+   "register_shift": null,
+   "idiom_or_pun": "〜 = lilting vowel stretch; るんらら = la-la nonsense",
+   "subtext": "Song lines, keep them light."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

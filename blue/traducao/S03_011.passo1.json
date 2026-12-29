@@ -1,0 +1,53 @@
+{
+ "summary": "Shinjuku Central Park entrance. Rain, empty park. Smoking boxes. Menu to other park sides, Yodobashi Station, Gamou's apartment, West Exit. Targets: surroundings (a stone marked T), plaza, sky, buildings, a scrap of paper reading 入、北、西、南.",
+ "tone_profile": "Rainy, hushed melancholy; self-mockery about loafing; small puzzle hooks.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0135",
+   "mood": "habitual, damp",
+   "pacing_hint": "smoking boxes and menu"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0192",
+   "mood": "quiet; clue discovery",
+   "pacing_hint": "0144-0147 stone with T; 0183-0192 the paper is sighted and read in stages"
+  }
+ ],
+ "invariants": [
+  "T = the single letter on an out-of-place stone at the park entrance (0145), in {c2}…{c0}. Copy exactly as ASCII T.",
+  "The paper scrap reads 「入、北、西、南」 (0190): entrance, north, west, south. Jinguji does not understand it. Keep as four words in this order.",
+  "Park locations used elsewhere: 公園入口 (Park Entrance), 公園南側 / 西側 / 北側 (South, West, North Side)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ｔ",
+   "subtext": "Cipher letter (part of a four-letter code found around the park: T here, M south, Y west, K north); do not state the code."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "入、北、西、南",
+   "subtext": "Reads as a list of the park's sections (entrance, north, west, south). He sees no meaning."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nature has no word for moderate'; wry about people wanting rain or no rain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

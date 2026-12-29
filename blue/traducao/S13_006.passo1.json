@@ -1,0 +1,60 @@
+{
+ "summary": "The office when the phone rings (June 20). Same morning fillers and targets (room, desk, window, phone). He answers the office phone: Imaizumi calls to ask to meet right away, at their place. Small talk about the rain, suits and yakuza vanity.",
+ "tone_profile": "Messy, tired; the call is relaxed, courteous on Imaizumi's side, casual on Jinguji's.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0128",
+   "mood": "resolute",
+   "pacing_hint": "cat, cigarettes, thought branches, items, menus (copies of S13_001)"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0142",
+   "mood": "wry",
+   "pacing_hint": "target descriptions: room, desk, window, phone"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0158",
+   "mood": "relaxed, then businesslike",
+   "pacing_hint": "short phone exchange; ends on a meeting request"
+  }
+ ],
+ "invariants": [
+  "Imaizumi uses アタシ (plain 'I'); he is courteous. Jinguji answers casually with 'Imaizumi'.",
+  "The call: it is still raining on Imaizumi's end (0146); nobody likes rain, yakuza least (0148); suits come first (0150).",
+  "Imaizumi asks to meet 'now' and 'over here' (0154, 0156): at the Meiji-gumi side, location unnamed.",
+  "Jinguji answers the office phone with 'Jinguji Detective Agency…' (ready)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Weather small talk as a greeting."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can we meet right away?' is a request, not a question about a job."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "よろしく = closing courtesy ('thanks, I'm counting on you')",
+   "subtext": "Not a literal 'regards'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

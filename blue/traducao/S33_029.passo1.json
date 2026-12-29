@@ -1,0 +1,56 @@
+{
+ "summary": "Bonus case 'FB letter': Youko enjoys a nice autumn day, a postman delivers an express letter, and Jinguji (in the office) takes it.",
+ "tone_profile": "Light slice-of-life; Youko is dreamy and a bit scatterbrained. Sets up a comic scene.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "Light, drifting",
+   "pacing_hint": "Slow musing then a quick delivery"
+  }
+ ],
+ "invariants": [
+  "Youko is shown in the office with Jinguji: in this extra she is still his assistant (the bonus case is outside the main plot's four-month-gap).",
+  "Season is autumn (秋), although the main game is in June: the extra is non-canon; keep as written.",
+  "Youko calls Jinguji 先生 = Boss."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thinking aloud, relaxed."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう、秋ね・・・って、前にもこんな事言った気がするわ",
+   "subtext": "'It's autumn already... I think I said this before': a gentle gag on repeating herself."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "postman",
+   "addressee": null,
+   "register_level": "cheery, informal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Express delivery!' (速達)."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Boss seems to have taken it': Youko notices he signed for it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

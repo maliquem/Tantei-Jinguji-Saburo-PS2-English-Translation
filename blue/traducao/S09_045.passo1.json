@@ -1,0 +1,132 @@
+{
+ "summary": "Alta, where Jinguji finds Officer Karasuhama. Karasuhama (pompous, formal) first refuses to carry a message, citing duty; Jinguji says it is only a message and he relents and takes it: tell Kuma to contact him. Karasuhama confesses envy of Jinguji's freedom; Jinguji answers it is a hard business too and swallows a question. Items he shows trigger comic denials; card handling is comic.",
+ "tone_profile": "Comic and a little sad. Karasuhama: stiff, self-important (本官, ありますぞ), cracks under pressure. Jinguji: patient, dry; the closing is bittersweet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "dry, comic",
+   "pacing_hint": "narration then pompous refusal"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0187",
+   "mood": "routine",
+   "pacing_hint": "menus, item reactions, descriptions"
+  },
+  {
+   "start_line_id": "0188",
+   "end_line_id": "0231",
+   "mood": "warm, wistful",
+   "pacing_hint": "negotiation, envy, parting"
+  }
+ ],
+ "invariants": [
+  "The message is for Kuma (Inspector Kumano): Jinguji wants him to get in touch; he cannot contact Kuma directly because of Kuki.",
+  "Karasuhama refuses to take a business card a second time ('already received').",
+  "Karasuhama says he sometimes envies Jinguji's freedom; he is proud of being a police officer.",
+  "Jinguji does not say the question 'why do the job, then?' (swallowed)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「街は誘蛾灯だ」: the city is a bug zapper / a lamp that draws moths",
+   "subtext": "'Where there are people, there's crime': keep the moth-lamp image, not a literal light."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous formal",
+   "register_shift": null,
+   "idiom_or_pun": "「本官」: this officer; ～ですかな",
+   "subtext": "Speaks of himself as 'this officer'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "「小間使い」: errand boy / servant",
+   "subtext": "He refuses to be Jinguji's gofer; 0008 'Police serve all the citizens'."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thinks Kuki ordered the cold shoulder."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "stiff, stammering",
+   "register_shift": "gives in",
+   "idiom_or_pun": "「い、いただきます」",
+   "subtext": "'I-I'll take it': a stammer, not formal thanks."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous",
+   "register_shift": null,
+   "idiom_or_pun": "「本官が知るわけがありません！」",
+   "subtext": "'How could this officer possibly know!': his denial is so loud it implies he does know; keep it comic."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous, wavering",
+   "register_shift": null,
+   "idiom_or_pun": "「そ、そんなに残念そうな顔をしても本官には無意味ですぞ！」",
+   "subtext": "Folds in the next line; keep the stammer."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "「熊さん」: Kuma",
+   "subtext": "Message: he wants Kuma to contact him; Karasuhama answers with 'Inspector Kumano'."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Karasuhama",
+   "addressee": "Jinguji",
+   "register_level": "pompous but candid",
+   "register_shift": "drops the swagger",
+   "idiom_or_pun": "「うらやましくなります」",
+   "subtext": "Confesses envy of Jinguji's freedom."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": "Karasuhama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「辛い商売」: a hard trade",
+   "subtext": "He answers lightly; the same words repeat in 0229."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「無理やり」: he forced it down",
+   "subtext": "He wanted to ask why Karasuhama stays in the job (or why he himself does); swallowed. Keep unsaid."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,24 @@
+{
+ "summary": "Second-floor hallway. Stock lines; choice of elevator, nurses' station, lounge; remarks on the quiet and the floor.",
+ "tone_profile": "Dry, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0032",
+   "mood": "neutral, wry",
+   "pacing_hint": "menus and stock lines"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0041",
+   "mood": "quiet, observant",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "He will not smoke in the hospital (0001).",
+  "The elevator is down the hallway; one can go up higher (0040)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

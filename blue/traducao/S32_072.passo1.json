@@ -1,0 +1,79 @@
+{
+ "summary": "On the cruiser. Prompt asking whether to get back to the investigation (Go Back / Stay), then targets: helm seat, cabin (stairs down; Yes/No ready), storage locker, gauges, outside. Gauges are dead with the engine off; looking out risks being seen; he envies life at sea but gets back to work.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "wary",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0020",
+   "mood": "curious",
+   "pacing_hint": "observational"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0027",
+   "mood": "wistful, wary",
+   "pacing_hint": "short daydream cut off"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "Engine is off: the gauges display nothing (0015).",
+  "Peeking out at the marina and sea risks being seen by others: he decides not to.",
+  "Sun is breaking through gradually after the rain (first in a long time)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "調査に戻る = return to the search proper (stop lingering)",
+   "subtext": "戻る = go back to detailed searching; 戻らない = keep looking around casually (0004)."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "レーダー = radar (his guess)",
+   "subtext": "A panel with a scale seen behind a sun shade."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "船舶免許 = boat licence",
+   "subtext": "Mild regret, joking."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "泥棒じみた真似 = thief-like behavior",
+   "subtext": "Acknowledges his own trespass wryly."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現実逃避 = escapism",
+   "subtext": "Tells himself to stop daydreaming and work."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

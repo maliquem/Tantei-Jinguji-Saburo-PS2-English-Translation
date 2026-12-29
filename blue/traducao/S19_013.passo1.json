@@ -1,0 +1,201 @@
+{
+ "summary": "North side of Central Park: Chou is there. Item branches (business card, netsuke, keychains for the GOAI password) are mostly ready. Jinguji asks if Chou knows where Ren is: Chou does not know the name, Jinguji explains he means the horn player, Chou has not seen him and forgets who Jinguji is again. Later visits: not yet / thanks, I found him. Targets: surroundings, ground, Government Building, stairs, Chou.",
+ "tone_profile": "Gentle comic relief inside the gloom: Chou's warm, drawling forgetfulness; Jinguji patient and kind. Ambient lines lonely, rain-heavy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0303",
+   "mood": "neutral, gently comic",
+   "pacing_hint": "smoking (0013-0065 = S19_005) and item branches, mostly ready"
+  },
+  {
+   "start_line_id": "0304",
+   "end_line_id": "0333",
+   "mood": "lonely, rain-heavy",
+   "pacing_hint": "menus and targets"
+  },
+  {
+   "start_line_id": "0334",
+   "end_line_id": "0346",
+   "mood": "warm",
+   "pacing_hint": "Chou target, small talk"
+  },
+  {
+   "start_line_id": "0347",
+   "end_line_id": "0374",
+   "mood": "gently comic, urgent underneath",
+   "pacing_hint": "0347-0360 read in sequence"
+  }
+ ],
+ "invariants": [
+  "Chou does not know Ren by name and has not seen him.",
+  "Chou never remembers Jinguji (running gag): 0357-0359.",
+  "The password GOAI is copied letter by letter (ready boxes).",
+  "Chou's word for any horn (ラッパ) must be the same English in 0351, 0362, 0365, 0372, 0374 (voice table: 'trumpet')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0111",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": "いいって事よ = no harm done",
+   "subtext": null
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "you (Chou)",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou is staring at the dragon netsuke."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "the keychains",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "俺が持っていても仕方ない = they're no use to me anyway",
+   "subtext": null
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "I (Chou)",
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": "そういう訳にはいかねえ = I can't just take them like that",
+   "subtext": "Quote continues into 0151."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あの晩逃げてきた時 = the night I fled here",
+   "subtext": "The night he woke beside Gamou's body and ran through the park."
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "this spot",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "公園の交差点 = the park's crossroads (where its paths meet)",
+   "subtext": null
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "the Government Building",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "暗雲の上にある青空 = the blue sky above the dark clouds",
+   "subtext": "Blue motif; keep 'blue sky'."
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "the stairs",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They feel higher because of the mud on his soles (or his weariness)."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "people / such ties",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Many look down on the homeless; ties like this matter to a detective."
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Ren",
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not know the name."
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": "サック・・・ = 'Sax…?' (he can't get the word out)",
+   "subtext": null
+  },
+  {
+   "line_id": "0351",
+   "resolved_subject": null,
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ラッパの事だよ = I mean the horn guy",
+   "subtext": "Jinguji switches to Chou's own word for any horn ('trumpet')."
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "that guy",
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": "あいつかぁ = oh, that fella",
+   "subtext": "Quote continues into 0353."
+  },
+  {
+   "line_id": "0356",
+   "resolved_subject": "you (Chou)",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks him to tell Ren that Jinguji was looking for him."
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "you (who are you again)",
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": "お安い御用 = easy enough",
+   "subtext": "Running gag: he has forgotten Jinguji again."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "I",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Patient, a little weary."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "folksy",
+   "register_shift": null,
+   "idiom_or_pun": "ジン・・・なんとか = Jin-something",
+   "subtext": null
+  },
+  {
+   "line_id": "0372",
+   "resolved_subject": "Ren",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おかげさまで = thanks to you (courtesy)",
+   "subtext": "Chou did not actually help; Jinguji is being kind."
+  }
+ ],
+ "model_used": "claude-opus"
+}

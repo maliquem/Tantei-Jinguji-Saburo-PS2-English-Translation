@@ -1,0 +1,120 @@
+{
+ "summary": "Gate of the Tokyo Detention House (the 'Kosuge' prison) where Kuki is held. Jinguji arrives to press a client who is still hiding something; smoking variants, shared reflections, menus (Somewhere Else / Visiting Room), and descriptions of surroundings, the building, the sky and the wall.",
+ "tone_profile": "Heavy, gray, restrained first-person narration in the past tense; dry irony; the rainy season mood weighs on him.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "tense, tired",
+   "pacing_hint": "arrival; first visit versus a fruitless later visit"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0057",
+   "mood": "wry, brooding",
+   "pacing_hint": "smoking variants and shared reflections"
+  },
+  {
+   "start_line_id": "0058",
+   "end_line_id": "0116",
+   "mood": "neutral",
+   "pacing_hint": "item and map menus; a short line on the nickname"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0139",
+   "mood": "oppressive observation",
+   "pacing_hint": "three short looks per target"
+  }
+ ],
+ "invariants": [
+  "Kuki is Jinguji's client and is still hiding something; Jinguji wants to break him. No facts revealed.",
+  "'小萱' in 0000 is the original's wrong kanji for 小菅 (Kosuge); the nickname コスゲカンゴク is Kosuge. Use Kosuge.",
+  "Official name Tokyo Detention House; 'Detention House' for the target; the visiting-room label is 'Visiting Room'.",
+  "The sky has no blue left: dark cloud, rainy season (梅雨), no sign it will end."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "小萱 is a wrong kanji for 小菅",
+   "subtext": "'まだ九鬼は何かを隠している': Kuki is still hiding something."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "無駄骨 = wasted effort; 落とす = break a suspect, get him to talk",
+   "subtext": "Another visit with nothing gained; he wonders what it takes to crack Kuki."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "お世話になる = 'be put up / looked after' (ironic)",
+   "subtext": "Dishonest politicians in the news also spend time here; ironic understatement."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": "空にも = press circling in the air (helicopters)",
+   "subtext": "When a celebrity goes in or out, reporters crowd the street and the sky."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": "巣鴨 = Sugamo",
+   "subtext": "The detention house formerly in Sugamo moved here and the name was changed; keep the history as written."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": "冤罪 = wrongful conviction",
+   "subtext": "'刑が執行されないまま': people held for decades here while the sentence was never carried out (death-row cases)."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The new building over there was made during the renovation."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "梅雨が明ける = the rainy season ends",
+   "subtext": "He fears a return to the gloomy rain."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not one patch of blue remains; this echoes Aiko's 'Blue' without saying it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

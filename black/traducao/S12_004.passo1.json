@@ -1,0 +1,82 @@
+{
+ "summary": "Jinguji collapses face-down on his bed, exhausted. Last night feels like a dream; he sleeps, then wakes in a cold sweat and tells himself it was real. Two dummy lines are placeholders.",
+ "tone_profile": "Spent, haunted. Short, quiet sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "exhausted, uneasy",
+   "pacing_hint": "one thought per box; dots mark the drift into sleep"
+  }
+ ],
+ "invariants": [
+  "'Last night' (昨晩) = the night Touko died; the text does not name it. Do not explain.",
+  "0011-0013 are the original's test text: Dummy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a flat statement of tiredness"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "plain narration, past tense"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "夢のように思えてくる = begins to feel like a dream",
+   "subtext": "the events of last night; keep it unspecific"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "焦燥感 = restlessness, a nagging need to act",
+   "subtext": "feeling both impatient and drained as he falls asleep"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a drowsy thought: a dream?"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he corrects himself: no, it was real"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "冷や汗 = cold sweat",
+   "subtext": "he wakes from the nightmare; plain action"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

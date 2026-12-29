@@ -1,0 +1,368 @@
+{
+ "summary": "Same phone menu on the next day (Imaizumi's birthday), with different content. Kumano is a bit more dialectal; the Kuki call is shorter. Calling the Meiji-gumi now pays off the present gag: Imaizumi thanks Jinguji for the sake (and gives him the code HITM), takes the bear plush with a straight face (and says he dislikes bears), likes the necktie that says KING, or Mizuno blames Jinguji for not helping. Bar Kasumi calls mirror S31_005. New route: Jinguji phones the band office, a game-of-telephone about TOKYO JAZZ FM, and learns Tsutsumi is its director. Hospital calls repeat S31_005.",
+ "tone_profile": "Dry noir narration; comic payoff of Mizuno's present gag, with Jinguji's dry horror at the bear and the tie; light comedy of the old men's forgetfulness; otherwise short, polite or casual phone talk.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "wry, idle",
+   "pacing_hint": "one thought per box; same as S31_005"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0051",
+   "mood": "wary, then close-call",
+   "pacing_hint": "brisk; Kuki's shout is short"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0189",
+   "mood": "comic payoff",
+   "pacing_hint": "slower: Imaizumi polite, Mizuno loud, Jinguji bone-dry; a final silent beat in several branches"
+  },
+  {
+   "start_line_id": "0190",
+   "end_line_id": "0300",
+   "mood": "warm, easy",
+   "pacing_hint": "same as S31_005"
+  },
+  {
+   "start_line_id": "0301",
+   "end_line_id": "0318",
+   "mood": "routine, flat",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0319",
+   "end_line_id": "0408",
+   "mood": "comic, then practical",
+   "pacing_hint": "band talks over each other; Shiohama forgets; quick wrap-up"
+  },
+  {
+   "start_line_id": "0409",
+   "end_line_id": "0476",
+   "mood": "polite, subdued",
+   "pacing_hint": "same as S31_005"
+  },
+  {
+   "start_line_id": "0477",
+   "end_line_id": "0480",
+   "mood": "neutral",
+   "pacing_hint": "contact names only"
+  }
+ ],
+ "invariants": [
+  "Timeline: this is the DAY OF Imaizumi's birthday ('today', 0075, 0178). What Jinguji recommended in S31_005 decides the branch: sake, plush bear, necktie, or no help.",
+  "Sake branch: Imaizumi is happy with the sake; the thank-you tip is the code HITM, copied letter by letter (0088); 'a keyword that protects you' (0090). Do not explain what it does.",
+  "Plush branch: it is a bear plush. Imaizumi says he does not think it is a bad present (0116) and was holding it while on the phone (Mizuno takes it, 0121-0125); asked if he likes bears he says he rather hates them (0136); Jinguji ends with 'You hate them…' (0139).",
+  "Tie branch: the tie has 'KING' written on it (0158); Mizuno says it is custom-made (0162); Jinguji suspects Mizuno made it himself and does not want to know (0164-0166). Wording of KING and of 'king of presents' must match S31_005 0101-0106.",
+  "Branch where Jinguji did not help: Mizuno says the present is still undecided because Jinguji did not cooperate yesterday (0180) and admits he cannot turn back time (0186). Jinguji feels he should have helped (0188).",
+  "Kumano in this route says 'the other day' (0022), not 'yesterday'; he still warns Jinguji not to call and Jinguji knows why (Kuki).",
+  "Kuki's second threat is 'throw you in', without 'the lockup' (0046). Same silence from Jinguji.",
+  "Band-route facts: TOKYO JAZZ FM is a radio station; director Eiichirou Tsutsumi knew Eddie (0360-0361); the station is in the skyscrapers of West Shinjuku (0369-0372). Shiohama will phone Tsutsumi ahead, and Jinguji should mention the band's names (0365).",
+  "Shiohama keeps forgetting (0373, 0353-0355): running gag. Hidari saves the day (0372). Kirino is heard as 'Kiri-san' (0341) and remembers the place (0345).",
+  "In the other band-route branch Jinguji asks whether anyone in the band knows critic Tadao Sawaguchi; the office replies somebody surely does (0385-0386).",
+  "White Road: studio near Shinjuku South Exit, band rehearsing there (0383, 0396, 0405).",
+  "Hospital calls and contact names: same facts as S31_005 (Shimizu, Ishigami, Seihokudai General Hospital, Lifeboat, Hasegawa, Aoyama, Sai)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned (じゃが)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Male voice' label, same as S31_005."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この前 = the other day",
+   "subtext": "Different from 'yesterday' in S31_005: this call is another day."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Kuki",
+   "addressee": "caller",
+   "register_level": "threat",
+   "register_shift": null,
+   "idiom_or_pun": "ブチ込んでやる",
+   "subtext": "'Throw you in' (the lockup); 'ブタ箱' is dropped here."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "deferential yakuza, dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi is out; 0070 branch puts him on."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = Boss",
+   "subtext": null
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bare name, no 'Mr.'; Imaizumi is courteous and says 'Mr. Jinguji'."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is surprised the call is only for his birthday."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "ＨＩＴＭ = HITM",
+   "subtext": "Password for the bonus menu; copy letters exactly and keep the {c2}/{c0} marks."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Say it is a keyword to protect himself/Jinguji; no further explanation."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls the plush was chosen, and a bear at that."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He confirms it is the bear plush."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "まんざら悪くない = not half bad",
+   "subtext": "Understated yakuza courtesy; アタシ = plain 'I'."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Admiration: Imaizumi does not complain about any gift."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Mizuno",
+   "addressee": "Imaizumi",
+   "register_level": "deferential, dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mizuno was holding the bear while Imaizumi talked; the box is a reply to 0118-0120, Imaizumi's stammer."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "クマ = bear",
+   "subtext": "Bear pun with Kuma is not in play; it is a plain question about bears."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan: rather dislikes bears."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Mizuno/Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『キング』",
+   "subtext": "Asks about the word KING on the tie."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Mizuno",
+   "addressee": "Imaizumi",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": "特製 = custom-made",
+   "subtext": "Mizuno's answer is 'It's custom-made!'"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Mizuno",
+   "addressee": "Imaizumi",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He starts to confess something about the tie; the call ends before he can."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "dialect",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Blames Jinguji directly."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It would help if you came more.'"
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり",
+   "subtext": "Same やっぱり joke as S31_005 0187-0188."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decides to ask the band directly."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Jinguji",
+   "addressee": "office woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks where the band is."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "『ＴＯＫＹＯ　ＪＡｚｚ　ＦＭ』",
+   "subtext": "Station name written with lowercase zz; use TOKYO JAZZ FM."
+  },
+  {
+   "line_id": "0336",
+   "resolved_subject": "Hidari (off-screen)",
+   "addressee": "Shiohama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "左の声 = Hidari's voice",
+   "subtext": "Speaker label for an unseen bandmate."
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": "Hidari (off-screen)",
+   "addressee": "Kirino",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "桐さん",
+   "subtext": "Short pet name for Kirino."
+  },
+  {
+   "line_id": "0344",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "伝言ゲーム = game of telephone",
+   "subtext": "US idiom 'a game of telephone' for the message passed from man to man."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "cordial, old",
+   "register_shift": null,
+   "idiom_or_pun": "Tsutsumi's reading in parentheses",
+   "subtext": "Do not copy the furigana; write the name once."
+  },
+  {
+   "line_id": "0365",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned (ワシ)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0372",
+   "resolved_subject": "Hidari (off-screen)",
+   "addressee": "Shiohama / Jinguji",
+   "register_level": "casual, scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First scolds Shiohama, then tells Jinguji his guess of the place is right."
+  },
+  {
+   "line_id": "0385",
+   "resolved_subject": "Jinguji",
+   "addressee": "office woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks about critic Tadao Sawaguchi."
+  },
+  {
+   "line_id": "0386",
+   "resolved_subject": "office woman",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

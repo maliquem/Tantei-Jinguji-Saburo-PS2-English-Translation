@@ -1,0 +1,34 @@
+{
+ "summary": "Opening of Youko's bonus case: she muses on the nice weather and the season (summer). Lines 0003-0005 are dummy test text.",
+ "tone_profile": "Soft, dreamy, dazed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "dreamy",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0005",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Youko is the speaker; the season is summer (the report is dated 8/5).",
+  "Dummy lines 0003-0005."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "soft, casual",
+   "register_shift": "she talks to herself",
+   "idiom_or_pun": null,
+   "subtext": "Summer has come; she is spacing out (see S23_024 0010)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

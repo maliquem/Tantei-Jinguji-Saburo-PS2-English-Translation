@@ -1,0 +1,29 @@
+{
+ "summary": "Yodobashi Police Station exterior at night; the press lurks. Unready: arrival, Surroundings (eyes on you), station mood, Kuma and the officers angry at Kuki, Entrance feelings.",
+ "tone_profile": "Tense, night, sympathetic to the cops.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0151",
+   "mood": "tense",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "The officers are angry at Kuki's betrayal (as an arrested police officer); do not mention weapons sales or the Pale Horse here.",
+  "The press waits for scoops; no culprit yet.",
+  "Jinguji feels pressed to find the truth for Kuma's sake (0145)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0140",
+   "resolved_subject": "the officers",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ready box; its 'betrayal' stays generic (Kuki as a cop accused of murder)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

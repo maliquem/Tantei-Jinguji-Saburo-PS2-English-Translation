@@ -1,0 +1,89 @@
+{
+ "summary": "Evening, outside Jinguji's office after a mail from Touko told him to come to Central Park. He wonders why now, why at this hour, whether it is a prank, then admits it isn't like her to joke: she is serious even when she seems to be playing. Choose where to go; surroundings and building description.",
+ "tone_profile": "Restless, edgy, unwilling to admit worry; dry and curt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "uneasy",
+   "pacing_hint": "short self-questions"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0058",
+   "mood": "functional",
+   "pacing_hint": "menu text; stock"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0072",
+   "mood": "quiet, tense",
+   "pacing_hint": "one image per target"
+  }
+ ],
+ "invariants": [
+  "The mail: Touko wrote 'I'm at Central Park. Come right away.' (seen in S11_010).",
+  "0060: the park is to the right; walking is quicker than driving (0062).",
+  "0065-0066: the building has several tenants; theirs is the only one that doubles as a residence.",
+  "0043: if he does not go he'd rather stay at the office, since a call would come if it were real.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "戻ってきた = came back to the office; a flat question to himself"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "人をそんな場所に呼び出す = to call a person to such a place"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの女 = Touko; 'it could be, with her'"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "even when she seems to be joking she is always dead serious"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "本当に行く気か？ = 'are you really going?', to himself"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "メールの事が気になる = bothered by the mail"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

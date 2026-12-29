@@ -1,0 +1,62 @@
+{
+ "summary": "Lifeboat office. Sai, the director, is there. Look boxes (papers, window, desks, bookshelf, Sai) and two short talks where Sai cracks jokes and heckles his own jokes.",
+ "tone_profile": "Warm comic relief. Sai is booming and silly ('Wahaha'); Jinguji is polite and tries to leave. Narration is observant and kind about the Lifeboat's work.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0175",
+   "mood": "quiet, busy office",
+   "pacing_hint": "independent look boxes"
+  },
+  {
+   "start_line_id": "0176",
+   "end_line_id": "0189",
+   "mood": "comic",
+   "pacing_hint": "Sai's gag, then his own punchline; timing matters"
+  }
+ ],
+ "invariants": [
+  "Sai calls him 'Detective'; Jinguji is polite with him (no business today).",
+  "0182-0183 and 0188-0189: Sai makes a joke and then retorts to it himself (Japanese tsukkomi); keep both halves.",
+  "The Lifeboat has few staff and few desks (0165-0166); it is busy because of that."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0183",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, joking",
+   "register_shift": null,
+   "idiom_or_pun": "ドンマイ ('don't mind') said for no reason, then he heckles himself: 'Don't mind what?!'",
+   "subtext": "A self-made non sequitur gag; English needs a line Sai can mock himself for, e.g. 'No worries!' / 'Wait, no worries about what?!'"
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, joking",
+   "register_shift": null,
+   "idiom_or_pun": "青春時代の純情編 = 'the pure-hearted chapter of my youth' (mock title)",
+   "subtext": "He pretends to be disappointed, says 'oh well', then in 0189 retorts 'Wait, it's NOT fine!' and laughs at heckling himself."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, joking",
+   "register_shift": null,
+   "idiom_or_pun": "一人でツッコんじゃった = I played the straight man to myself",
+   "subtext": "Keep the idea 'I just heckled myself' in plain English."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "the office atmosphere",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No tension; a relaxed place, probably because of Sai as director."
+  }
+ ],
+ "model_used": "claude-opus"
+}

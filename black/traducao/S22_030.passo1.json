@@ -1,0 +1,23 @@
+{
+ "summary": "Work-area search: four Window targets, all repeating earlier boxes (blinds down; fixed floor-to-ceiling windows).",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0018",
+   "mood": "idle",
+   "pacing_hint": "repeats only"
+  }
+ ],
+ "invariants": [
+  "Two window types: blinded ordinary windows (0004-0006) and fixed 3-meter windows (0012-0014); same facts as S22_023 and S22_026."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,55 @@
+{
+ "summary": "Bonus case: Youko brings coffee (after a charging slip of the tongue), Jinguji opens a nameless letter, Youko worries it's from a grudge-holder, and warns him it may be a bomb; he panics.",
+ "tone_profile": "Slapstick comedy: Youko cute and a bit dim, Jinguji dry and then yelping. Quick back and forth.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "Comic escalation",
+   "pacing_hint": "Deadpan setup, panic punchline"
+  }
+ ],
+ "invariants": [
+  "The letter has no sender name; Jinguji remembers no one with a grudge and says it may be a forgotten name.",
+  "Youko shouts a warning and Jinguji yelps; the ticking sound is explained in S33_031."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "充電終わりました・・・違った、コーヒーが入りました",
+   "subtext": "Slip of tongue: she says 'charging is done' (her phone) before correcting to 'coffee is ready'. Keep the gag."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Letter with no sender name, presumably a job request."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko speculates it could be from someone who holds a grudge: sets up the false bomb alarm."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic yelp; invented sound, not a word."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,133 @@
+{
+ "summary": "Series introduction menu and blurbs for games 1 to 4 (1987 to 1990).",
+ "tone_profile": "Back-cover-copy voice: tight, atmospheric, slightly teasing; each blurb ends in a punchy tagline.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "inviting",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "hardboiled hook",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0019",
+   "mood": "hardboiled hook",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0028",
+   "mood": "hardboiled hook",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0039",
+   "mood": "hardboiled hook",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0041",
+   "mood": "neutral",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  }
+ ],
+ "invariants": [
+  "Game 1: Detective Saburo Jinguji: Shinjuku Central Park Murder Case, April 1987: strangled body of Bar East's popular hostess Momoko in Shinjuku Central Park; no footprints despite rain; a body-disguise trick and the true culprit; first game of the series.",
+  "Game 2: Yokohama Port Serial Murders, February 1988: Eva of the Baraka Republic consulate in Yokohama vanishes; diplomatic immunity blocks the police so private detective Saburo Jinguji is hired; a coworker found drowned two days earlier; the consul's car seen outside Eva's home.",
+  "Game 3: Dangerous Pair, December 1988: Youko's old friend Kyouko's husband races bikes at Suzuka; accident; under the helmet is a stranger who replaced him; Kyouko is found murdered; the closing tagline links Youko's tears to Jinguji's quiet anger.",
+  "Game 4: As Time Goes By, September 1990: a dog in Shinjuku Central Park stirs Jinguji's memory; a stolen-painting search drags him into a family's tangled relations; a lost boy Youko brings in; everything returns to its place when the boy regains strength; the boy never becomes just a memory.",
+  "Each blurb header keeps its layout: title, blank line, dash-framed date."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "narration (back cover)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Header block: title / blank line / ―１９８７年４月― (a dash-framed date)",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バー・イースト = Bar East; 絞殺死体 = strangled body",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "偽装トリック = a trick that disguises the body; 真犯人の行方 = where the real culprit is",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バラカ共和国 = the fictional Baraka Republic; 領事館員 = consulate staff",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "外交官特権の壁 = the wall of diplomatic immunity",
+   "subtext": null
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "へルメット in the original is a typo for ヘルメット (helmet)",
+   "subtext": null
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頬を伝う = running down her cheek; 静かに燃える = quietly burns",
+   "subtext": "closing tagline: keep the parallel between Youko's tears and Jinguji's anger"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the dog is not identified; keep it just 'a dog'"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "小さな少年は思い出にはならない = the little boy never becomes a mere memory",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

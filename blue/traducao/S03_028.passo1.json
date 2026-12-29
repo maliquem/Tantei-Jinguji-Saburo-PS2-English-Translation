@@ -1,0 +1,84 @@
+{
+ "summary": "Free-roam: the Alta Vision screen at the Shinjuku East Exit intersection (also reached after Gamou's death). Cigarette variants, one ready box (0059) that says 'this room' despite being outdoors (a reused office box), items shown (Imaizumi's memo: pointless now that Gamou is dead; Django matchbook; SO-WHAT's card; Tsutsumi's memo on Sawaguchi), map choices (Yasukuni Street, other place), targets: surroundings (muffled noise, long rain), intersection (umbrellas), the monitor (Alta Vision; a mail arrives at 0137), buildings (loan companies, banks, music stores).",
+ "tone_profile": "Rainy, wry, mildly grumbling about daily Tokyo life (umbrellas, humidity).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "idle",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0098",
+   "mood": "reflective",
+   "pacing_hint": "smoking variants"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0119",
+   "mood": "neutral, a touch sad",
+   "pacing_hint": "item notes and menus"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0145",
+   "mood": "wry",
+   "pacing_hint": "target descriptions"
+  }
+ ],
+ "invariants": [
+  "The memo from Imaizumi is useless now that Gamou is dead (0100): these item boxes are reached after S05. Do not state the cause of death.",
+  "Mail arrives on the cell phone (0137): a plot hook, keep it open ('looks like I got mail').",
+  "Alta Vision is the giant screen; 'Alta' is the building (Alta Front police box is Karasuhama's post).",
+  "Weather: constant rain, humid season (梅雨), umbrellas jam the crossing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "この部屋 = this room",
+   "subtext": "A pre-filled box talks about a room, but this block is outdoors; pass 2 should check whether the ready translation fits and overwrite only if it is a data mismatch."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Now that Gamou's dead, this memo means nothing.'"
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "あくまで = 'strictly speaking'",
+   "subtext": "Quiet only compared to the usual din."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "grumbling",
+   "register_shift": null,
+   "idiom_or_pun": "カッパ = raincoat",
+   "subtext": "Complaint: umbrellas have not evolved in centuries; wishes for a better rain tool."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "総合楽器店 = a general music store",
+   "subtext": "The mix of loan companies, banks, music shops is typical Shinjuku."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

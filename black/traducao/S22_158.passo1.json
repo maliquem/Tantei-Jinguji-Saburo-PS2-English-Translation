@@ -1,0 +1,28 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. The household shrine and a photo of Iwabe-gumi senior members seated beneath it in black formal kimono. Box 0010 is already English (This is…).",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "grim",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The shrine is of new white wood with a thick shimenawa rope and clean.",
+  "The photo shows several tough-looking men in black crested kimono below the shrine; the one in the center must be Iwabe; they are Iwabe-gumi senior members (幹部)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "prefilled English 'This is…' leads into 0011"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

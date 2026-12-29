@@ -1,0 +1,203 @@
+{
+ "summary": "Shinjuku Station South Exit, in front of the giant video screen (South Exit Vision), dry daytime. Cigarette variants and shared musings, item/map/save menus, then targets: surroundings, the monitor, the station (stairs and ticket gates), buildings.",
+ "tone_profile": "Dry city-watcher noir; small sardonic remarks about advertising and crowds; self-mocking about his own face.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "observant",
+   "pacing_hint": "giant screen above people with no umbrellas"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0121",
+   "mood": "idle",
+   "pacing_hint": "cigarette variants, shared musings, filler"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0142",
+   "mood": "neutral",
+   "pacing_hint": "item descriptions, notebook/phone menus, map, save"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0150",
+   "mood": "observant",
+   "pacing_hint": "target Surroundings: crowd, stairs, acquaintances, his own face"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0158",
+   "mood": "dry",
+   "pacing_hint": "target Monitor: ads, waiting people, an e-mail alert"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0165",
+   "mood": "observant",
+   "pacing_hint": "target Station: ticket gates, daily crowds, chance meetings"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0172",
+   "mood": "wry",
+   "pacing_hint": "target Buildings: size, height, construction"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Dry daytime, nobody carries an umbrella. 0001: a day without umbrellas is the screen's best appeal time because people can look up (see S06_014/0162: on rainy days few look up).",
+  "Map: 0138 line after choosing the Shinjuku South Exit (label per lote: Shinjuku South Exit); 他の場所へ; やめる = Cancel.",
+  "0154 'メールが届いたみたいだな': an e-mail reaches his cell; no sender, no content. Same line in S06_017/0163 (marked =).",
+  "0147-0148 vs 0165: he may meet acquaintances in crowds (likely, since he lives in Shinjuku) vs the odds seem small. Alternate branches, not one thought.",
+  "0149-0150: his work makes him watch faces; to onlookers he looks like a shady man with a bad stare.",
+  "0164: 'they say' hundreds of thousands use the station daily (hearsay, not his count)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "絶好のアピールタイム",
+   "subtext": "With no umbrellas blocking faces, people look up, so the screen gets its best chance to be seen."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "歩き出した",
+   "subtext": "Map movement line: 'I headed toward the South Exit'; not 'I decided to'."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雨が止んだせいだろうか",
+   "subtext": "His own guess for the louder bustle; keep the guess."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その上下を繰り返していた",
+   "subtext": "People going up and down the stairs and the escalator all the time, without end."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "知っている顔と出会ったとしても",
+   "subtext": "Meeting a familiar face is not rare for someone who lives in Shinjuku: 'the odds are decent'."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こういう商売",
+   "subtext": "'This line of work' = detective work."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "ハタから見ると、目つきの悪い怪しい男",
+   "subtext": "Seen from outside he looks like a shady man with a bad stare; joke against himself."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "待ち合わせの人間 / 暇つぶし",
+   "subtext": "People waiting to meet someone; the screen is a ready time-killer."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "メールが届いたみたいだな",
+   "subtext": "Cell-phone mail alert; みたい = he feels the phone, so 'looks like'. Do not say who wrote."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ミュージックプロモ / 商品の展示会",
+   "subtext": "Music promo videos; the screen is like a product expo. Cosmetics, phones, cars."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "吐き出された",
+   "subtext": "Metaphor: the gates 'spit out' people who step down and scatter into Shinjuku."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雨だろうが、雪だろうが",
+   "subtext": "'Rain or snow': a figure of speech, not a real forecast."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どれだけの確率で",
+   "subtext": "He wonders how likely a chance meeting is; contrasts with 0147-0148 (alternate branch)."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "つい、興味をそそられる",
+   "subtext": "Curious how such huge buildings were built; casual curiosity."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "自分の背を競い合うように",
+   "subtext": "Buildings seem to compete in height like people comparing heights (背比べ)."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雲を突き抜けるような勢い",
+   "subtext": "Towers push into the clouds: you feel the force just by looking."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

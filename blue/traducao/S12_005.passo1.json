@@ -1,0 +1,42 @@
+{
+ "summary": "Jinguji returns to the office building as it gets dark: cigarette variants, plan thoughts, map menu choices (Bar Kasumi etc.), look-around of the building and vending machine.",
+ "tone_profile": "Dry, dusky, neon-lit loneliness.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0102",
+   "mood": "gloomy",
+   "pacing_hint": "shared plan narration"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0200",
+   "mood": "idle",
+   "pacing_hint": "menus and look-around"
+  }
+ ],
+ "invariants": [
+  "He decides at 0161-0162 that going to Bar Kasumi again would be a bother."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ready English says the entertainment-district light makes his building look deserted; the contrast is the point."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd only just been there': he was at the bar earlier the same day."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

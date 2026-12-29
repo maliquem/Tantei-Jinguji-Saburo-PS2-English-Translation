@@ -1,0 +1,155 @@
+{
+ "summary": "12 June, in the office (day card 'June 12 / Jinguji Detective Agency'). Jinguji wakes up with the cat; last night feels like a dream. Block: Marlboro stash and smoking lines (shared stage library), item descriptions, the plan for the day, targets (room, table, window, phone, cat), the phone call to the SO-WHAT office (Shiohama picks up, quiz about the hospital's name), petting or bothering the cat.",
+ "tone_profile": "Warm and dry in the cat scenes; Jinguji's narration self-mocking; Shiohama in the call: cordial, elderly, hearty.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "groggy, gently comic",
+   "pacing_hint": "day card then cat; 0011 switches to work"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0147",
+   "mood": "steady",
+   "pacing_hint": "cigarette stash, shared progress lines, items, menus"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0169",
+   "mood": "resolved",
+   "pacing_hint": "case summary; go-out/study/reception menu"
+  },
+  {
+   "start_line_id": "0170",
+   "end_line_id": "0197",
+   "mood": "wry, lonely",
+   "pacing_hint": "targets: messy room, table, window, phone"
+  },
+  {
+   "start_line_id": "0198",
+   "end_line_id": "0230",
+   "mood": "polite, friendly",
+   "pacing_hint": "phone call, hospital-name quiz"
+  },
+  {
+   "start_line_id": "0231",
+   "end_line_id": "0258",
+   "mood": "affectionate, comic",
+   "pacing_hint": "cat reactions: purring, yawning, bite, hiss, startled"
+  }
+ ],
+ "invariants": [
+  "0000: DAY CARD: first line {a2}{c2}...{xfe03}June 12{c0}, second line the agency name {a2}{c2}...{xfe03}Jinguji Detective Agency{c0}. Keep the marks and the date 12 June (6/12). The leading spaces in Japanese center the text; the inserter centers.",
+  "0007: yesterday: Gamou's body, being arrested by Kuma and that interrogation; now like a dream. 0011: he switches to thinking about the job.",
+  "Cat = buddy, nameless. 0160: the cat is still angry (after being hit/pestered earlier or in a branch); 0238-0258: petting (purring 0239; sleepy yawn 0240; bite 0241 for overdoing it; wary 0242-0246; hiss and scratch 0248-0250; hitting the cat 0253-0258 makes him feel bad).",
+  "The room is messy: hasn't cleaned in a month or two (0173-0175); smells of tobacco and liquor (0176-0177); 0171 animal smell is settling in.",
+  "0148-0154: Gamou case not dropped, but SO-WHAT's job (Eddie's song) is the next task; Eddie in critical condition; because Imaizumi's job is over, hurry.",
+  "Phone call 0198-0230: Female voice: 'This is the SO-WHAT Office'; Jinguji introduces himself as detective Jinguji; Shiohama (SO-WHAT's drummer, elderly, uses ワシ/ですかな) says he'd been waiting; asks if the 'job he was carrying' is sorted (Jinguji had said he was busy); Jinguji says he'll visit Eddie's hospital to talk to the doctor in charge.",
+  "Hospital-name quiz (0217-0226): the sentence stem '...Eddie was in' + choices: Nansaidai General Hospital (wrong; Shiohama: 'No, Seihokudai'), Higashiyama General Hospital (wrong: 'Not even close, Detective…'), Seihokudai General Hospital (right: 'That's a detective for you! Good memory'). All three choices must keep the same kind of name; the correct one stays Seihokudai General Hospital.",
+  "0227: location Ichigaya; the nurse in charge has been told; he may go anytime.",
+  "Menu strings from the earlier list are fixed (Look/Don't Look, Use/Don't Use, Cancel, Yes/No, Study, Reception Room, Go Out); where the map lists target names (Room, Table, Window, Phone, Cat) keep them consistent."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "cat",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Talks to the cat as to a partner; 'I've still got work'."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Seems my footsteps were loud; got scolded': cat's meow read as complaint."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe the stash is why this room feels safe': Marlboro cabinet as his security blanket."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cat's silence (≈ placeholder speaker) means it is sulking."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A detective agency reeking of tobacco and liquor, and a detective with no drive': a self-portrait, comic."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "a woman at the SO-WHAT Office",
+   "addressee": "Jinguji",
+   "register_level": "polite phone voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed woman; staff of the band's office."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "cordial, old",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん = Detective",
+   "subtext": "'いや、待っていたよ！': warm, loud; uses ですかな (old-fashioned ending)."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "cordial",
+   "register_shift": null,
+   "idiom_or_pun": "メドがつく = to see a prospect of finishing",
+   "subtext": "Jinguji had delayed starting because of another job (the Gamou case)."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite but uses 俺",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wants to speak to Eddie's attending physician."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "gently teasing",
+   "register_shift": null,
+   "idiom_or_pun": "全然違う = not at all (not even close)",
+   "subtext": "Wrong-choice branch."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Jinguji",
+   "addressee": "cat",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "シャレにならない = no joke / would get nasty",
+   "subtext": "Temptation to poke the wary cat vs the risk of a scratch."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

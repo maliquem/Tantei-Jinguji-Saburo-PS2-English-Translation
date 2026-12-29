@@ -1,0 +1,82 @@
+{
+ "summary": "Hayama Marina (Kanagawa). Jinguji arrives by day under grey sky after the rain, knowing only the boat name APOCALYPSE. He buys cigarettes at a machine if he has money, repeats the Eddie-case recap, and looks at the marina sign, parking ticket machine, white buildings and sky. Choice leads to the pier.",
+ "tone_profile": "Dry, wry noir observation; overcast mood, small jokes about money and weather.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "gloomy, determined",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0016",
+   "mood": "dry comic",
+   "pacing_hint": "cigarette business"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0099",
+   "mood": "reflective recap",
+   "pacing_hint": "repeats of the S08_034 thought pairs"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0149",
+   "mood": "neutral menu",
+   "pacing_hint": "flat"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0169",
+   "mood": "wry description",
+   "pacing_hint": "slow, paired lines"
+  }
+ ],
+ "invariants": [
+  "The only lead is the boat name APOCALYPSE (アポカリプス号, written 『ＡＰＯＣＡＬＹＰＳＥ』 in Latin capitals).",
+  "Hayama is the town; Hayama Marina is the place; its members are often celebrities.",
+  "Parking costs 600 yen per hour, about the same as Shinjuku; it is a weekday daytime so few cars.",
+  "Jinguji has no money for cigarettes in some branches.",
+  "Weather: rain has stopped but clouds remain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, figurative",
+   "register_shift": null,
+   "idiom_or_pun": "'sea and land still disliked by the sun' = still overcast.",
+   "subtext": "mood of the whole case: gloomy."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he came back to this spot a second time; 'that boat' = the APOCALYPSE he already found."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "target name 発券機 = parking ticket machine",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "it is the parking-lot ticket dispenser, not a train ticket machine."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wishes the rain would stay away now that he came all this way."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

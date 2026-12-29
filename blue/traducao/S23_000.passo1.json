@@ -1,0 +1,261 @@
+{
+ "summary": "Developer debug menu left in the data, not seen in normal play: movie player (00-59, play all once or on loop), lottery scene test (cloudy/rain, starting funds), search locations, deduction tests, Garandou buy/sell, inventory, mini-games with Kasumi and Manami (Indian Poker, Darts), scene jumps (19 Boxes, TPS with character names), bonus cases (なぞじけ: Jinguji, Kumano, Youko, Special), notebook, phone, script tests (scroll, money display, text size, message codes, white-out/in, page-break timing, BGM and SE fades), boxing, a joke karaoke song, new game with debug or story items, and Dummy.",
+ "tone_profile": "Plain developer labels, a few jokes (elevator-girl 'going up' lines, 'round and round', the karaoke song, 'Lucky!!'). Short, plain English; Title Case for choices.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0077",
+   "mood": "neutral",
+   "pacing_hint": "movie menu: numbers only"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0133",
+   "mood": "neutral",
+   "pacing_hint": "page 1 menus"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0243",
+   "mood": "neutral, joking test text",
+   "pacing_hint": "page 2 and script tests"
+  },
+  {
+   "start_line_id": "0244",
+   "end_line_id": "0253",
+   "mood": "playful",
+   "pacing_hint": "boxing, karaoke, new game, dummy"
+  }
+ ],
+ "invariants": [
+  "Full-width digits and letters become ASCII: ００〜０９ = 00-09, ０１ = 01, ＴＰＳ = TPS, ＷＩ／ＷＯ = WI/WO, ＢＧＭ = BGM, ＳＥ = SE, Ｉポーカー = Indian Poker.",
+  "Trailing full-width spaces in choices (０１　, 雨　　, 蒲生　, 上　　, ３秒　　　) are alignment padding: the English label needs none.",
+  "Keep every mark once, in the same order: {v} (0081, 0083), {a0} {a1} {a2} (0174-0176), {xfe..} {c1} {c2} {c0} {b1} {b0} (0178-0180), and all {xfe..} in 0246.",
+  "0081/0083: {v} is followed by 00 in the original ({v}００円); keep '{v}00 yen'.",
+  "Money: '10,000 yen', '5,000 yen' spelled out; ￥ is not in the English font (0166-0167).",
+  "Names and places as locked: Jinguji Agency (ready), Gamou, Sawaguchi, Aiko, Sai, Genda, Momoi, Toyama, Kuki, Asahina, Shouka, Garandou, Kasumi, Manami, Kumano, Youko.",
+  "Search locations match the game: 蒲生マンション = Gamou's Apartment (as already used); クルーザー = Cruiser; 源田アパート = Genda's apartment (the game's place label is 'Genda's House').",
+  "0246 has a ≈ from the character files (S39 karaoke): copy that English as is, all codes included.",
+  "0176: the game title in three sizes, same English each time.",
+  "もどる = Back everywhere (0012 and its = copies)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "ムービー = Movies (movie player)",
+   "subtext": null
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "連続再生 = Play All",
+   "subtext": "Submenu 0074 = once through; 0075 = loop over and over (playful 'round and round')."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "宝くじ = Lottery",
+   "subtext": "0080 and 0082 = Cloudy / Rain versions of the lottery scene."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "debug text, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "軍資金 = war chest, bankroll",
+   "subtext": "Starting funds for the lottery test."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "捜索 = Search (crime-scene search)",
+   "subtext": "0086 = Which location?"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "逃亡中 = On the Run (Jinguji fleeing after Gamou's murder)",
+   "subtext": "Deduction test labels: Gamou, On the Run, Sawaguchi, Record, Aiko 1, Aiko 2, Sai, Plan, Genda."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "持ち物 = Inventory / Items",
+   "subtext": null
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu, one line ~30",
+   "register_shift": null,
+   "idiom_or_pun": "姉 = elder sister; 酒に弱い = can't hold her liquor",
+   "subtext": "Parallel with 0116 (younger sister, 22, holds her liquor); keep both the same shape and short."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "we (Kasumi and Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite (Kasumi)",
+   "register_shift": null,
+   "idiom_or_pun": "勝負 = play against each other",
+   "subtext": "Kasumi polite; 0117 is the same question from Manami, casual."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "１９箱 = literally '19 boxes'",
+   "subtext": "Unclear developer label with no submenu; translate literally ('19 Boxes')."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "祥香？ = Shouka? with the question mark kept."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "なぞじけ = short for nazotoki jiken, the puzzle (bonus) cases",
+   "subtext": "Submenu: Jinguji's, Kumano's, Youko's and Special case; 0135 = Which scenario?"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "debug joke",
+   "register_shift": null,
+   "idiom_or_pun": "上へまいりまーす = department-store elevator girl's 'Going up!'",
+   "subtext": "Same joke for down, forward, left, right; 0148 = The end."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "debug text, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "拾った = found (picked up)",
+   "subtext": "Third person 'Jinguji found…'; 'Lucky!!' keeps the double '!'."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu, casual",
+   "register_shift": null,
+   "idiom_or_pun": "もういいや = that's enough / I'm good",
+   "subtext": "Pair with 0171 = One More Time."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "debug text",
+   "register_shift": null,
+   "idiom_or_pun": "普通 / 大きな / 小さな文字 = Normal / Large / Small Text",
+   "subtext": "{a0} normal, {a2} large, {a1} small size codes before each label; 0175 the same with no line breaks."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "title",
+   "register_shift": null,
+   "idiom_or_pun": "探偵　神宮寺三郎 = the series title",
+   "subtext": "Game title in three sizes; full-width Ｋｉｎｄ　ｏｆ　Ｂｌｕｅ = 'Kind of Blue' in ASCII."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "the area outside the office",
+   "addressee": null,
+   "register_level": "sample narration",
+   "register_shift": null,
+   "idiom_or_pun": "雑然 = cluttered, messy (the air outside the office)",
+   "subtext": "Test sentence for codes: {c2} on 'outside the office' and 'cluttered', {b1}…{b0} around 'cluttered', {c1} on 'air'."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "it",
+   "addressee": null,
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "hi-mi-tsu = it's a se-cret (spelled out syllable by syllable)",
+   "subtext": "Spacing test: three syllables each after {xfe0a}, dots after {xfe00}; split 'secret' into three pieces the same way. The original has {c1} and no {c0}: copy the marks as they are."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "debug text",
+   "register_shift": null,
+   "idiom_or_pun": "ホワイトアウト／イン = white-out/white-in (screen fades)",
+   "subtext": "0183/0185: Exclude Window / Include Window; 0184/0186: whether the message window stays or fades too."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "￥￥／＊＊ = names of two script control codes",
+   "subtext": "No ￥ in the English font: use the same ASCII stand-in here and in 0190."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "debug text, jokey",
+   "register_shift": null,
+   "idiom_or_pun": "どかーん = kaboom",
+   "subtext": "Page-break/timing test; each ' / ' is a line. Countdown ・・・・５ … １ shrinks one dot per step: keep the shrinking shape with periods."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "I (Jinguji), I (Youko), we, me (Kumano, washi)",
+   "addressee": null,
+   "register_level": "joke song",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Copy the ready S39 English given after ≈."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "デバッグ用アイテム全所持 = start with all debug items",
+   "subtext": "0250 = start with the main-story items; 0248 = New Game / From the Start."
+  }
+ ],
+ "model_used": "claude-opus"
+}

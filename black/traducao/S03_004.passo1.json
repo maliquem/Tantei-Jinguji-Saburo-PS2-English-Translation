@@ -1,0 +1,81 @@
+{
+ "summary": "Jinguji visits Bar Kasumi outside opening hours; Kasumi is alone, Manami is out shopping. She hands him Marlboros without asking. He deflects a question about the spare key (confidentiality); Kasumi suggests keeping work talk out of the bar.",
+ "tone_profile": "Warm, quiet, a little flirty on the edges; Kasumi gentle and polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "warm",
+   "pacing_hint": "easy, intimate; she is relieved"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0033",
+   "mood": "wry",
+   "pacing_hint": "smoking beats and drink menus"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0044",
+   "mood": "gentle",
+   "pacing_hint": "she asks about the key and pass, he demurs"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0051",
+   "mood": "brief",
+   "pacing_hint": "exit lines"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0410",
+   "mood": "routine",
+   "pacing_hint": "jukebox and menu texts, most ready"
+  }
+ ],
+ "invariants": [
+  "Kasumi addresses him as 'Mr. Jinguji'; he calls her Kasumi.",
+  "Manami is out shopping; Jinguji is slightly sorry to arrive during off-hours.",
+  "He keeps the spare key's purpose secret (confidentiality).",
+  "Director Ninomiya would be displeased if he heard Jinguji say he could forget work here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, affectionate",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pleasant for him to be alone with her; a mild flirtation, not a pass."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "hostess polite",
+   "register_shift": null,
+   "idiom_or_pun": "一安心 = a bit of relief",
+   "subtext": "She is relieved he doesn't mind her alone."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "守秘義務 = duty of confidentiality",
+   "subtext": "Polite refusal; a little formal for the bar."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep work talk to a minimum here."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

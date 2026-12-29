@@ -1,0 +1,28 @@
+{
+ "summary": "Bonus menu header page: 'Landmark Guide, Comical Version 3/3': same intro as the real version plus one line saying this one takes the comical route. Menu: Back, Back to First Page, Quit.",
+ "tone_profile": "Neutral guide voice with a light wink in the last line.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "neutral, light",
+   "pacing_hint": "title card, intro, comical-route note, menu"
+  }
+ ],
+ "invariants": [
+  "Title: Landmark Guide, Comical Version, page 3 of 3. The intro repeats S39_040/0001 and adds: 'This is the comical route.' The place pictures are images, redrawn later.",
+  "Choices are copies of the 037 and 038 labels."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コミカル路線 = 'comical route/line' (the comedy-style version of the guide)",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

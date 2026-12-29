@@ -1,0 +1,67 @@
+{
+ "summary": "In front of the White Road rehearsal studio in the rain (the band's studio, second floor, south exit side). Vending lines, items, map choices (go inside, south exit, South Exit Vision), and look-around targets: surroundings, building, sign, car.",
+ "tone_profile": "Quiet, damp anticipation of hearing Eddie's song; Jinguji feels out of place in a suit.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "arrival in the rain",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0143",
+   "mood": "idle and items, menus",
+   "pacing_hint": "two-line patterns"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0170",
+   "mood": "surroundings, building, sign, car",
+   "pacing_hint": "descriptive and wry"
+  }
+ ],
+ "invariants": [
+  "White Road is a new studio building in a quiet residential area near the south exit; only the band seems to use it.",
+  "His own car has gone unserviced for a while (0166)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "降りしきる雨 = steady pouring rain",
+   "subtext": null
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "躇躊 is a typo for 躊躇 = hesitate",
+   "subtext": "a suited man feels out of place at a music studio"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大学時代 = his university days",
+   "subtext": "he once sat in on a friend's band practice"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彼ら = SO-WHAT",
+   "subtext": "the band may be the only users of the building right now"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,49 @@
+{
+ "summary": "Bonus mystery 1: told by Jinguji to the player (speaker plate 神宮寺, not first-person narration). Kumano shows the two alibi photos. Kuroda: photographed by a bystander at a Tochigi ski resort; this year the resort began a Christmas-day event with Santa Claus handing out presents (Santa is in her photo); she stayed at the hotel on the 24th (verified), went back to Tokyo on the evening of the 25th, though she meant to stay till the 26th and changed plans after hearing of Akai's killing. Shirakawa: in Shibuya with the pickup man, who took the photo (no photo together); Shibuya confirmed; the scene is in Yokohama, at least an hour away.",
+ "tone_profile": "Kumano: bluff, informative, fatherly (ワシ, ～おる).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "matter-of-fact, bluff",
+   "pacing_hint": "Kumano's case notes, one fact per box"
+  }
+ ],
+ "invariants": [
+  "Kuroda's photo: at a Tochigi ski area, taken by someone nearby; Santa Claus appears because this year's new Christmas-day event has Santa handing out presents.",
+  "She stayed at the hotel on the 24th (confirmed), returned to Tokyo on the evening of the 25th; had planned to stay until the 26th and cut the trip short after hearing of Akai's murder.",
+  "Shirakawa's photo: in Shibuya, taken by the man she was dating; no photo of them together; the police confirmed it is Shibuya.",
+  "The crime scene is in Yokohama; getting there from Shibuya takes at least an hour.",
+  "Boxes 0013-0015 are 'Dummy'. Facts only: do not hint at who lied."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "the ski resort",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ユニークな企画 = a one-of-a-kind promotion",
+   "subtext": "the Santa detail is a clue; keep it plain"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": "old-fashioned cop talk",
+   "register_shift": null,
+   "idiom_or_pun": "裏は取れておる = it has been verified (裏を取る)",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "distance is a clue: at least an hour"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

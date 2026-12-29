@@ -1,0 +1,78 @@
+{
+ "summary": "Youko in a private hospital room, injured and pale; Jinguji brought her there in his car. He apologizes, she insists it is not his fault, and he tells her she should stay away from him.",
+ "tone_profile": "Tender, painful, restrained; Youko faint and gentle, Jinguji self-reproaching.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "gentle, tense",
+   "pacing_hint": "Youko's reminders about smoking and phone"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0037",
+   "mood": "hushed, aching",
+   "pacing_hint": "observation boxes"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0059",
+   "mood": "painful",
+   "pacing_hint": "short exchanges, long silences"
+  }
+ ],
+ "invariants": [
+  "Place: Youko's private hospital room, no smoking, no phones (0000, 0012-0015, 0029-0033).",
+  "She has scrapes and bruises, is pale but better than expected; do not say what was done to her (0035-0037).",
+  "Jinguji carried her there in his car (0039). She is sitting up in bed (0033).",
+  "He apologizes (0045-0048); she says it is not his fault (0050); he says she should no longer be near him (0058)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "reminds him about phones in the hospital"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "phone is off"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "懐かしい: nostalgic for the card; days feel like years"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "curious about the matches"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "君は、もう俺の近くにいない方がいい = starts the break"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

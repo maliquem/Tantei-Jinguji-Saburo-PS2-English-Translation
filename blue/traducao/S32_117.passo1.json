@@ -1,0 +1,40 @@
+{
+ "summary": "Teacup, teapot, ashtray, medical book and low table.",
+ "tone_profile": "Jinguji's dry first-person narration in past-tense-free thought: short, musing, concrete.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "Wry, melancholy",
+   "pacing_hint": "Slow"
+  }
+ ],
+ "invariants": [
+  "Genda lived alone in a bare, Showa-style one-room apartment; only a small TV/VCR combo is a luxury.",
+  "Everything shown is repeated menu text: the same object gets the same English every time it appears.",
+  "Do not reveal how Genda died or who did it: Jinguji only suspects Kuki and doubts it.",
+  "Miyoshi mentioned no fingerprints other than Genda's, so Jinguji assumes there are none.",
+  "Kuki, the last visitor, smokes cigars; the stainless ashtray may be for guests."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inference from Miyoshi's silence: no prints but Genda's."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ちゃぶ台 = low folding table, now unknown to young people; keep the joke on youth not knowing the word."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

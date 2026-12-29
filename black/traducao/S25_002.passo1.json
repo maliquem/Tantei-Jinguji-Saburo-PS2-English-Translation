@@ -1,0 +1,127 @@
+{
+ "summary": "Third deduction board (the weapons case, Nirasaki and David): Jinguji works out how Nirasaki got a pistol, what 'Function' is, and what a port suggests. Three questions: (1) Nirasaki obtained the gun on his own (right; wrong: issued by the gang, received from a gang member, mail order); (2) Function is a club in Kabukicho (right; wrong: a bar at the East Exit, a coffee shop at the West Exit); (3) pistol sales plus a harbor suggest smuggling (right; wrong: seeing someone off, fishing).",
+ "tone_profile": "Jinguji thinking aloud, clipped and exact like a police note; wrong answers are met with 'I'm a little confused' or 'tired' and a 'think again'. Ellipses of two dots in the original; board labels are one clipped line.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "taking stock",
+   "pacing_hint": "framing: Miyake saw Nirasaki and David meet at the pier"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0016",
+   "mood": "reasoning",
+   "pacing_hint": "Q1: how Nirasaki got the pistol"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0030",
+   "mood": "reasoning",
+   "pacing_hint": "Q2: what Function is, building the Furukian link"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0039",
+   "mood": "conclusive",
+   "pacing_hint": "Q3: smuggling; plan to think it over in the office"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0052",
+   "mood": "label",
+   "pacing_hint": "board headers"
+  }
+ ],
+ "invariants": [
+  "Nirasaki had a pistol; the Kanto Meiji-gumi bans pistols; so he got it on his own. Wrong: issued by the gang (the whole gang would be armed), received from a gang member (no one else known to have broken the rule), mail order (movie-like, no information).",
+  "Nirasaki's room memo carried the words 'Function' and 'David' (Latin letters in full-width form); 'Function' is a club in Kabukicho where Europeans gather; David is a Furukian who looks like some kind of dealer connected to Nirasaki. Wrong: bar at the East Exit, coffee shop at the West Exit (he does not know a place by that name there).",
+  "David is Furukian; a Furukian pistol broker whom Nirasaki showed interest in years ago is the other link; Nirasaki's gun matches the new model, believed Eastern European.",
+  "Q3 right: Smuggling. Miyake saw Nirasaki and David meet at Asami Pier (the notebook's weapons case).",
+  "Option names and labels must match: Issued by the gang, Received from a gang member, Obtained on his own, Mail order; Bar at the East Exit, Club in Kabukicho, Coffee Shop at the West Exit; Smuggling, Seeing Someone Off, Fishing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Miyake",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Miyake said he saw Nirasaki and David meet here; this makes the link between Nirasaki, David and Asami Pier certain."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Nirasaki",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Meiji-gumi bans pistols; so his having a gun means... (the options answer it)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "ちょっと混乱している",
+   "subtext": "'I seem a bit confused', a gentle self-correction on the wrong answer, then 'think it over again'."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "疲れている",
+   "subtext": "For the mail-order option: 'maybe I'm tired'; it is like a movie but cannot be ruled out, and there is no such information."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The memo in his room had 'Function' and 'David' in Latin letters (full-width in the original)."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Club in Kabukicho where Europeans gather; the Furukian dealer David is there."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "フルキア人",
+   "subtext": "'Furukian' (nationality name; fictional or rare). Keep one English form across the three lines (0024, 0025, 0028) and in later scenes."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The Japanese sentence is broken (the object and verb do not match): he means the smuggled new-model pistols are being brought ashore at/ships calling at Asami Pier. Rebuild the sense without adding facts."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I feel like I've touched the core'; he will think it over calmly at the office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

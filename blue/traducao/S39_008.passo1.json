@@ -1,0 +1,70 @@
+{
+ "summary": "File of Masakuni Edo, called Eddie: 70, born Jul 2, blood type B; leader and tenor sax of SO-WHAT; a dignified, diligent man once urged to run for ward council; crushed by expectations, he drank and gambled; living with his son's family, he made the one great blot of his life with his son's wife, Aiko's mother; he suffered, then a check-up revealed a serious illness and he is wasting away in hospital.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Somber and delicate; discreet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "dignified",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0009",
+   "mood": "pained, discreet",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0013",
+   "mood": "somber",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Name: Masakuni Edo (nickname Eddie). Occupation: tenor sax, 'SO-WHAT'. Age 70; Jul 2; B.",
+  "Eddie is a pet name twisting his real surname Edo (0004): say so in English.",
+  "0007: his son's wife comforted him; 'that was a tryst with Aiko's mother' (逢瀬). Keep it tactful and brief. 0008: the one 'blot' on his long life; 'how did it come to that…'.",
+  "0009-0010: he suffered for a long time; tests for poor health revealed a serious illness; hospitalized, thinner every day.",
+  "Band name: SO-WHAT in plain ASCII (the sheet writes 『ＳＯ―ＷＨＡＴ』)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "本名の江戸をもじったエディ = Eddie, a play on his real name Edo",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "区議会議員選挙 = ward assembly election",
+   "subtext": "people urged him to run"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Eddie and his son's wife (Aiko's mother)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "逢瀬 = a lovers' meeting",
+   "subtext": "the affair: do not name it more plainly than the original"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Eddie",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "汚点 = stain, blot",
+   "subtext": "the blot is the affair; keep as vague as the original"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

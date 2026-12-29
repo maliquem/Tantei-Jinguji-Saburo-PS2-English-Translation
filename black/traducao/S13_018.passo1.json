@@ -1,0 +1,75 @@
+{
+ "summary": "The boss's office of the Iwabe-gumi, dark. He uses the Maglite and a tiger rug meets him. No Youko here, but the boss's office could hold the evidence to destroy the Iwabe-gumi, so he decides to search.",
+ "tone_profile": "Hushed noir, wry about the gaudy decor; urgency under it.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "tense",
+   "pacing_hint": "whisper, then refusals"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0036",
+   "mood": "neutral, urgent",
+   "pacing_hint": "items and menu"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0050",
+   "mood": "cautious",
+   "pacing_hint": "reasoning in the dark, then the light"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0057",
+   "mood": "wry",
+   "pacing_hint": "two boxes per target"
+  }
+ ],
+ "invariants": [
+  "The room is the boss's office (組長室), dark; he cannot switch on the lights, so he uses the Maglite (0038-0043).",
+  "The rug is a tiger skin with the head; he remarks 'a tiger greets me' on lighting it (0021, 0055-0057). Alcove with hanging scroll and Japanese sword, tatami room beyond (0052-0054).",
+  "Youko is not here (0044, 0050). The reason to search anyway: proof that could wipe out the Iwabe-gumi, which he needs to bargain for her return (0031, 0046, 0048). Wording of 『岩辺組を壊滅させるだけの証拠』 must match S13_020 0115/0169.",
+  "0040 says he used the Maglite 'a moment ago': he recalls it was in his pocket; do not add 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko (absent)",
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "soft call; 'Youko…?'"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "虎のお出迎え = a tiger (the rug) welcomes him, joke",
+   "subtext": "startled, then dry"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "さっき使った: recalls the light he had used earlier (earlier on this raid or the night before); keep time vague"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "『…』ってヤツ = quoting the phrase as a catchword; 'that so-called evidence to wipe out the Iwabe-gumi'",
+   "subtext": "the same phrase he used in his bluff in S13_020"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

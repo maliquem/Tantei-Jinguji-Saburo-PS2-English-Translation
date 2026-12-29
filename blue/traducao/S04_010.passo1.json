@@ -1,0 +1,120 @@
+{
+ "summary": "Narrow street in front of Gamou's apartment building at night. Opening: Jinguji tails the drunk Gamou home, then is stopped by a bad premonition; menus here: Other Places, Go Inside (to see Gamou into his room), Yodobashi Station, Shinjuku Central Park. Vending-machine pack lines (money or not), shared smoking and fugitive lines, then targets Surroundings, Apartment Building, Entrance, Bicycle. Humor: Gamou on a bicycle looks like a circus bear.",
+ "tone_profile": "Dry noir, quiet night in a residential area, rain and mist, a bad feeling creeping in; wry self-awareness (a detective hired by a yakuza to tail a yakuza).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "uneasy",
+   "pacing_hint": "tailing ends; the sudden premonition stops him"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0017",
+   "mood": "wry",
+   "pacing_hint": "empty pack and vending machine lines; one is about being short of cash"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0164",
+   "mood": "quiet, hunted",
+   "pacing_hint": "night in a residential street; smoking lines and shared fugitive lines"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0192",
+   "mood": "neutral, tense",
+   "pacing_hint": "menu and the decision to see him into his room"
+  },
+  {
+   "start_line_id": "0193",
+   "end_line_id": "0223",
+   "mood": "atmospheric",
+   "pacing_hint": "look-at targets with rainy imagery; end on the bear joke"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Time: late at night on 10 June, Gamou returns drunk to his apartment building; Jinguji follows at a distance.",
+  "0003: Gamou walks with a staggering, drunken gait into his own building without noticing.",
+  "0006-0007: in the 'if' branch he has no money to buy cigarettes; in the other branches he buys a red-pack Marlboro from a vending machine (0016 = the usual red package).",
+  "0181-0182: his instinct rings an alarm about Gamou; he will see Gamou into his room.",
+  "0186: he cannot leave before seeing Gamou go in.",
+  "0199: the rain makes the alley dreamlike, but he is a detective hired by a yakuza to tail a yakuza.",
+  "The apartment is not luxurious, away from the main street (0202); it looks old and spooky in the rain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot see Gamou's face but recognizes him by build, gait habit and umbrella color."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "言いようのない予感",
+   "subtext": "An inexpressible premonition; the beginning of the trap. Do not name danger."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not even enough money for cigarettes; a conditional branch."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの赤いパッケージ",
+   "subtext": "His usual red package (Marlboro)."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The quiet residential area sleeps early; it contrasts with Kabukicho by a gulf."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "警鐘を鳴らしている",
+   "subtext": "Something inside him sounds an alarm about Gamou."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザに雇われヤクザを尾行している",
+   "subtext": "Dry irony: hired by a yakuza to tail a yakuza; reality is no movie."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "ヒグマ",
+   "subtext": "Humor: Gamou's bulk on a bicycle recalls a brown bear in a circus; 'no way it belongs to Gamou'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

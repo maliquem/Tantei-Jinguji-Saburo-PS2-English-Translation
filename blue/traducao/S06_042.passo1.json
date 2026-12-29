@@ -1,0 +1,101 @@
+{
+ "summary": "In front of and just outside Alto Music, a music and instrument shop near Alta in Shinjuku, Eddie job. Smoking boxes (shared), thoughts on CDs and DVDs, menu to go in or head to Alta, and flavor text: the sign (joke on Alta/Alto), shop entrance, a white and red guitar with an ASK price tag, a DVD poster of a recent animated hit.",
+ "tone_profile": "Dry, mildly self-mocking narration; he feels old next to the music scene; no dialogue.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "busy, observational",
+   "pacing_hint": "stall-like shop front; stepping out into the crowd"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0086",
+   "mood": "idle, wry",
+   "pacing_hint": "shared smoking boxes plus two boxes about music media and demo songs as BGM"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0139",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts, items, destinations (go in, in front of Alta), save prompt"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0165",
+   "mood": "light, rueful",
+   "pacing_hint": "targets: surroundings, signboard, entrance, poster; Jinguji feels like an 'old guy'"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). The shop is 'Alto Music' (楽器のアルト); the building near it is the Alta building, not the same place.",
+  "The shop sells instruments, CDs, DVDs and records.",
+  "The guitar tag reads ASK in capital letters (0158); do not translate or explain it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ポップ = shop POP ads (cards and posters); 露店 = street stall",
+   "subtext": "The front looks like a street stall."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whether records become CDs or DVDs, good music is good music: a jazz fan's stance."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "デモ曲 = demo tracks played in the shop",
+   "subtext": "He smokes to the shop's BGM and forgets the street noise for one cigarette."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "アルタ前にあるアルト = Alto in front of Alta",
+   "subtext": "Near-identical names are confusing; the gag works in English as Alto/Alta. The sign text is 'Alto Music' in quotes."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "オジサン = middle-aged guy, 'old man'",
+   "subtext": "He feels he has joined the 'uncle' crowd; he mocks himself. The shop clerk calls him this elsewhere (see Fuyuki's lines)."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ＡＳＫ = tag text, copied in uppercase ASCII",
+   "subtext": "He wonders if the guitar has a story, since the price tag only says ASK (price on request). Keep it ambiguous."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Refers to a recent animated film that was a worldwide hit; do not name it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

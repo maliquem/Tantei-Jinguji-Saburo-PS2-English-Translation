@@ -1,0 +1,84 @@
+{
+ "summary": "Jinguji on Yasukuni Street at night, in the rain; cigarette variants and the 'choose destination' menu now includes Satin Doll (told by Fuyuki). Targets: surroundings, Yasukuni Street, buildings (bars, neon), movie theater (all-night screening).",
+ "tone_profile": "Night-city observation; dry, a little thirsty; thinks of Bar Kasumi.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "familiar",
+   "pacing_hint": "one sentence"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0122",
+   "mood": "wry cigarette variants",
+   "pacing_hint": "repeats"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0145",
+   "mood": "menus",
+   "pacing_hint": "fixed"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0171",
+   "mood": "observational, taxis and drunks",
+   "pacing_hint": "short details; ends on wish for a drink at Bar Kasumi"
+  }
+ ],
+ "invariants": [
+  "Satin Doll was told to him by Fuyuki (0141).",
+  "It has been raining for days (0157).",
+  "Gamou is dead (0124).",
+  "The 'Big Underpass' (大ガード) is toward Shinjuku; tall trucks cannot pass (0149-0150)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the avenue that splits Shinjuku in two"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大ガード = the Big Underpass (railway underpass)",
+   "subtext": "local landmark; gives low clearance"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "two red-faced men",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "drunk men with arms on each other's shoulders, walking on the roadway without umbrellas"
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "considering Bar Kasumi when the job lets up"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "students",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オールナイト = all-night screening",
+   "subtext": "queuing in the rain for a new release's advance showing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

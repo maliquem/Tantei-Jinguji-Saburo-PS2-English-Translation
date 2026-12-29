@@ -1,0 +1,138 @@
+{
+ "summary": "Lottery booth at Shinjuku Station. First visit: he peeks in and sees a young clerk doing her nails; he vaguely feels he has seen her. Later visits: she greets him with a loud nickname (the million-yen mister), chats in early-2000s gal slang, and he can ask about lotteries, the Lifeboat (she thinks it is a religious group or an actual boat), Toyama (she thinks of an elementary-school teacher) and anything unusual. She misreads his questions as a pass at her and says her boyfriend is all she looks at. He can buy a ticket to test his luck.",
+ "tone_profile": "Comic: Jinguji dry and patient; the clerk (Kisae) is chatty, bored, slangy and self-centered.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wry, curious",
+   "pacing_hint": "peeking at the booth; half-recognition"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0258",
+   "mood": "comic, chatty",
+   "pacing_hint": "clerk's greeting, nickname, her slang; variants by his earlier talks"
+  },
+  {
+   "start_line_id": "0259",
+   "end_line_id": "0267",
+   "mood": "comic misunderstanding",
+   "pacing_hint": "she mishears Lifeboat as a religion/boat, Toyama as a teacher"
+  },
+  {
+   "start_line_id": "0268",
+   "end_line_id": "0285",
+   "mood": "light",
+   "pacing_hint": "'anything unusual' and the urge to gamble again"
+  }
+ ],
+ "invariants": [
+  "The clerk is Kisae Oota; she calls him 'mister' and the million-yen mister (S02 prize).",
+  "She knows nothing about the Lifeboat or Toyama (0260-0267).",
+  "Jinguji does not expect to win a million again (0283).",
+  "Her slang: 'like', 'totally', 'for real'; ベリ = very."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『あの売り子』 = the clerk who sold him the winning ticket (S02); he only half remembers; do not confirm yet."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang, loud",
+   "register_shift": null,
+   "idiom_or_pun": "『１００万円のオジサーン』",
+   "subtext": "A drawn-out nickname, 'Million-Yen Mister'; he asks her to stop (0009)."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "『何しにきたんだってーの』",
+   "subtext": "Annoyed: then why did you even come."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "『お付き合い』 = going out with someone",
+   "subtext": "She assumes he is hitting on her."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "『アウトオブ眼中』 = 'out of' + 眼中 (not on my radar)",
+   "subtext": "A made-up gal mix of English 'out of' and 眼中; 0220 he repeats it puzzled."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『出直した方がよさそうだな』 = better come back later",
+   "subtext": "This one has 出直す, so 'I'd better come back later' is correct."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『そうか、忙しいのか』",
+   "subtext": "Dry irony: she is busy with her nails."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "『宗教にはキョーミないからー』 = not into religion",
+   "subtext": "She takes ライフボート for a religious solicitation; 0261 he says it is not that."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "『聞いた事も、乗った事もない』 = never heard of it, never ridden one",
+   "subtext": "A boat pun: she takes Lifeboat as an actual boat. Keep the 'never been on one' joke."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "clerk",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "『戸山先生』 = Teacher Toyama",
+   "subtext": "Her elementary-school teacher; マッサカ (0267) = 'no way' with a drawl. Here 先生 means teacher, not 'Boss'."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu option to buy a ticket as a test of luck."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

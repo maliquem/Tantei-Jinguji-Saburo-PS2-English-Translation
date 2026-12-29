@@ -1,0 +1,78 @@
+{
+ "summary": "Profiles of convenience-store clerks Kanazawa and Kisae Oota.",
+ "tone_profile": "Breezy, a bit cheeky; Kanazawa's entry is matter-of-fact about his tastes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "breezy, cheeky",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0015",
+   "mood": "breezy, trendy",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0017",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Kanazawa: 26, Jul 6, blood B; until two months ago played gigs with friends while working part-time; kicked out of the band after it came out that he had made passes at several members; no group will take him now because of his reputation; hobby is picking people up; he has no interest in women, so his hunting grounds are limited; used to like only younger men, lately his taste runs to the more distinguished.",
+  "Kisae Oota: 18, Sep 29, blood B; freeter at Smile Mart; family of four (parents and a sister four years younger); quit an office job quickly because it did not suit her and left no time for clubbing; lives with her parents and spends her pay at clubs; follows fashion in magazines, reads them in slow moments and dog-ears pages, so her manager scolds her."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kanazawa; the 'members' are his bandmates",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the members he hit on are men (see 0005); do not smooth this away"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kanazawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "女に興味はない = not interested in women (he cruises for men); ナンパ + 釣れる魚 = fishing metaphor, 'plenty of fish'",
+   "subtext": "state it plainly and without mockery; keep the light fishing joke"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kanazawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "渋好み = a taste for the 'shibui', older understated type",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Kisae",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＯＬ = office worker; クラブ = dance club",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kisae; the one who scolds is her manager (店長)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

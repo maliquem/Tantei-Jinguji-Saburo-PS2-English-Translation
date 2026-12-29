@@ -1,0 +1,46 @@
+{
+ "summary": "Central Park at night, waiting for Mitsuki. Standard lines on smoking, items and look-around. Targets: surroundings, trees, streetlight.",
+ "tone_profile": "Cold, quiet, tense; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0055",
+   "mood": "tense, quiet",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Boxes with ⇒ or = are fixed: empty pack, I lit a cigarette, Time to go, Not right now.",
+  "The look-around line for the Mitsuki-turned-herself-in state is a developer memo (金子さんよろしく〜 …), not story text: it says the message after having Mitsuki turn herself in does not branch on whether Reika's call was heard. Pass 2 must decide how to render it (it will not appear in play)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0038",
+   "resolved_subject": "development memo",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "金子さんよろしく = 'Kaneko-san, I leave it to you' (note to a colleague)",
+   "subtext": "Not Jinguji's voice. Keep as a memo, do not fold into the story."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The rustling is eerie in the dark."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The light is too bright: look away."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

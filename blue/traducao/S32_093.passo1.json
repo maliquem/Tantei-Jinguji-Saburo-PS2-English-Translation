@@ -1,0 +1,87 @@
+{
+ "summary": "Genda's cheap apartment, rainy day, the investigation continues. He will not leave until the questions are answered. TV (14-inch, built-in VCR), remote, tea cabinet used as a TV stand, locks (the officer says every lock except the door was locked; no sign of tampering; the landlord heard the door, so window entry is unlikely), rain on the window, frosted glass.",
+ "tone_profile": "Jinguji's dry narration, investigative, quiet melancholy; rain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "persistent",
+   "pacing_hint": "investigative"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0020",
+   "mood": "analytic",
+   "pacing_hint": "locks and entry"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0025",
+   "mood": "moody",
+   "pacing_hint": "rain, frosted glass"
+  }
+ ],
+ "invariants": [
+  "Locks: according to the officer, every lock except the door's was locked; the scene examination showed no sign of tampering.",
+  "The landlord heard the door noise; had someone entered through the window, he would have heard that too. So window entry is unlikely (the deduction rests on this).",
+  "The TV is a 14-inch set with a built-in VCR; the man living here is old and lives alone; a cheap apartment (安アパート) with loud rain on the roof.",
+  "The window is frosted glass: no view; the view would not differ much from his office's."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Many questions remain; he will not leave until they are settled."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "液晶テレビ = LCD TV (a fad)",
+   "subtext": "Jab: a living-alone old man needs only this."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "茶箪笥 = tea cabinet (chadansu) used as a TV stand",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "the police officer who arrived at the scene",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reported speech."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "the landlord (大家)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ties to the thud heard through the wall in the deduction."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "面目躍如 = living up to its reputation",
+   "subtext": "Rain louder on the roof; a cheap apartment."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

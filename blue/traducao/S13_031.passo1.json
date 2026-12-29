@@ -1,0 +1,131 @@
+{
+ "summary": "In front of Emiko Asou's apartment in Nishi-Shinjuku. Pack variants, thoughts about her (the shrewdest of the five; he does not need to squeeze her, one truth-teller is enough), menu (Go Inside, Central Park, Yodobashi Station, West Exit, school), and descriptions: surroundings (houses beyond Juunisou-dori, subway nearby), the apartment (brick-style, single dwellers), the entrance (damp, dim), and posted notices of abuse and debt demands on her door.",
+ "tone_profile": "Dry, slightly irritated; sympathy and distaste at the cruel notices.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "irritated",
+   "pacing_hint": "arrival for more questioning; or leaving the building irritated"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0134",
+   "mood": "flat, wry",
+   "pacing_hint": "variants, thoughts about Asou, duplicates, menu"
+  },
+  {
+   "start_line_id": "0135",
+   "end_line_id": "0155",
+   "mood": "grim, pitying",
+   "pacing_hint": "neighborhood, the apartment, entrance, notices"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Asou is the most cunning of the five Lifeboat clients; he doesn't need to force her to talk because one person telling the truth is enough (0014-0015).",
+  "The notices read: 'Asou! Pay back the money!', 'I'll kill you!', 'Shoplifter! Pay back the money!' (0149-0151); they run from the corridor to her door.",
+  "0122: if he has already been inside, he decides there is no need to go again."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「聞き込み」 = canvassing questions",
+   "subtext": "he comes for further questioning"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「イラつく」 = getting irritated",
+   "subtext": "he leaves the building irritated"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Asou",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「狡猾」 = cunning, sly",
+   "subtext": "the most wily of the five"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he only needs one of the five to tell the truth"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu refusal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has already been inside; no need to go again"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「十二社通り」 = Juunisou-dori (a road in Nishi-Shinjuku)",
+   "subtext": null
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「雲の傘を被った」 = wearing a cloud as an umbrella (the Tocho's top in cloud)",
+   "subtext": null
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Asou's apartment",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「痛々しさ」 = painful to look at",
+   "subtext": "the notices on the red-brick wall make residents' lives hard"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "posted notice",
+   "addressee": "Asou",
+   "register_level": "abusive",
+   "register_shift": null,
+   "idiom_or_pun": "「金返せ」 = pay back the money",
+   "subtext": "debt-collector style abuse; text in quotes is the notice itself"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "posted notice",
+   "addressee": "Asou",
+   "register_level": "abusive",
+   "register_shift": null,
+   "idiom_or_pun": "「万引き女」 = shoplifter woman",
+   "subtext": "refers to her record of theft"
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "notices from the corridor all the way to her room"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

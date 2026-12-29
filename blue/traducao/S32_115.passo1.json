@@ -1,0 +1,43 @@
+{
+ "summary": "Pins, calendar date field, text and edge; Jinguji pieces together that the calendar was hung to hide the wall scar.",
+ "tone_profile": "Jinguji's dry first-person narration in past-tense-free thought: short, musing, concrete.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0062",
+   "mood": "Excited, deductive",
+   "pacing_hint": "Quick, then slow at yes/no choices"
+  }
+ ],
+ "invariants": [
+  "Genda lived alone in a bare, Showa-style one-room apartment; only a small TV/VCR combo is a luxury.",
+  "Everything shown is repeated menu text: the same object gets the same English every time it appears.",
+  "Do not reveal how Genda died or who did it: Jinguji only suspects Kuki and doubts it.",
+  "Calendar is stuck with pins at an odd height and position, overlapping the pillar.",
+  "There are no notes on the calendar's date squares.",
+  "The calendar's bank is the same as the statements; likely the bank that paid money into Kuki's account.",
+  "Theory: the calendar covered a scar on the wall; it explains the pin position.",
+  "Yes/No choices: 'Yes' and 'No' use the system words; 'Shall I turn the calendar back?' (めくる = lift/flip it)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki's account got deposits; the same bank is probable. Keep as a deduction."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "めくる: lift the calendar to see behind it, not turn the page."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

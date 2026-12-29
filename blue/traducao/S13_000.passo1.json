@@ -1,0 +1,95 @@
+{
+ "summary": "Outside the office building, June 20 (morning of a new day, with morning musings). Cigarette stock, branch thoughts: yesterday's talk with Chau set a switch off in him; the five stick together and have probably rehearsed their stories; their lies are weak points to pry open; plan to face Takashina. Item prompts (Imaizumi's memo, Django matchbook, SO-WHAT card, vending-machine coffee).",
+ "tone_profile": "Determined, edgy, a little wry about his old boxing; first-person present for thought, past for narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "gloomy",
+   "pacing_hint": "bleak sky; he mentally begs it not to rain"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0013",
+   "mood": "flat",
+   "pacing_hint": "cigarette fillers"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0058",
+   "mood": "resolute",
+   "pacing_hint": "progress-dependent thoughts about the five; short 2-3 box groups"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0154",
+   "mood": "flat",
+   "pacing_hint": "smoke, items, menus, can coffee"
+  }
+ ],
+ "invariants": [
+  "Yesterday = June 19; Chau's words (the 'switch') come from the evening of S12_079.",
+  "The five: Chau, Takashina, Saiga, Asou, Yabunaka. Their stories are rehearsed lies; one cracking is enough (0036, 0047-0048).",
+  "Takashina: 'a boozing former pro boxer' vs Jinguji 'an amateur handicapped by cigarettes and poor stamina' (0053); he is the most hot-headed of the five and the chosen target (0055). 0057-0058: he hopes his arms have not rusted.",
+  "Thought branches depend on progress (e.g. 'Saiga's clumsy lie', 0022); do not try to harmonise their days with S13_001.",
+  "Imaizumi's memo of Gamou's haunts no longer means anything now that Gamou is dead (0098).",
+  "ほころび (a seam coming apart) is the recurring image for a hole in their story: use one English image for all copies."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『雨よ、降るな』 is a silent plea in quotes; he glares at the sky near tears."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "スイッチを入れてくれた = 'flipped a switch in me'",
+   "subtext": "He feels grateful to Chau for provoking him (0016)."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "居留守 = pretending to be out",
+   "subtext": "Chau was not home; he may be hiding, but waiting is pointless."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Pretend to confide, then make us swallow the finished script': Asou and Yabunaka repeat Chau's act; 0049 refers to the same act he saw at the Lifeboat."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ほころび = a torn seam / loose thread, i.e. a flaw in the story. Mechanism: metaphor. Role: motif of his plan, not a gag.",
+   "subtext": "Five people make a flaw easier to find."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration, ironic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We might get a good match': mocking himself and Takashina, two ruined boxers."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

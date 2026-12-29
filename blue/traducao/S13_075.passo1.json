@@ -1,0 +1,86 @@
+{
+ "summary": "The Lifeboat office, where Sai (director) is. Jinguji shows him a bottle (Sai wants it), then asks about the clients; Sai refuses to say more than yesterday. Menus and idle observations.",
+ "tone_profile": "Warm, joking; Sai is booming and cheerful, Jinguji polite with him; dry narration.",
+ "beats": [
+  {
+   "start_line_id": "S13_075_0000",
+   "end_line_id": "S13_075_0139",
+   "mood": "friendly office banter, whisky bottle",
+   "pacing_hint": "light, quick"
+  },
+  {
+   "start_line_id": "S13_075_0140",
+   "end_line_id": "S13_075_0164",
+   "mood": "observation of the office and Sai",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "S13_075_0165",
+   "end_line_id": "S13_075_0173",
+   "mood": "polite refusal",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Sai is the director (所長) of the Shinjuku Lifeboat; he refuses to tell more about the clients than he did yesterday.",
+  "Sai is delighted by the whisky ('king of whiskies'); Jinguji says he can't bring himself to open it and declines Sai's offer to open it.",
+  "Jinguji says goodbye with a nod (会釈) and leaves for the conference room or outside."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_075_0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「王様か・・・」",
+   "subtext": "Quote continues in 0115; one speech across two boxes."
+  },
+  {
+   "line_id": "S13_075_0115",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「なかなか開ける勇気がでなくてね」",
+   "subtext": "He lacks the courage to open such a precious bottle; the reason is not stated beyond that."
+  },
+  {
+   "line_id": "S13_075_0129",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「じゃあね」",
+   "subtext": "Friendly 'see you'."
+  },
+  {
+   "line_id": "S13_075_0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「財源確保」",
+   "subtext": "The staff work to raise funds since it is a nonprofit."
+  },
+  {
+   "line_id": "S13_075_0165",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, booming",
+   "register_shift": null,
+   "idiom_or_pun": "「探偵さん」",
+   "subtext": "'Detective' as a friendly address."
+  },
+  {
+   "line_id": "S13_075_0170",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「昨日以上の事はもう話せないよ」",
+   "subtext": "He can say no more than he did yesterday."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

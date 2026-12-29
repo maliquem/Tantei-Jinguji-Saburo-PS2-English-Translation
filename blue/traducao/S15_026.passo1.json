@@ -1,0 +1,49 @@
+{
+ "summary": "Hospital lobby at Seihokudai General Hospital. Shared no-smoking and recap boxes, menus, and descriptions of the crowded outpatient area, nurses, electronic number board, reception, internal-medicine exam room.",
+ "tone_profile": "Plain and sympathetic observation; Jinguji respects nurses and grumbles lightly about queue systems.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "neutral",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0111",
+   "mood": "idle, wry",
+   "pacing_hint": "no-smoking lines, recaps, menus"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0139",
+   "mood": "sympathetic",
+   "pacing_hint": "descriptions of crowds, board, reception, exam rooms"
+  }
+ ],
+ "invariants": [
+  "Jinguji does not smoke in the hospital; he also avoids using his phone there.",
+  "The hospital is crowded; nurses are busy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A hospital this big lacks the typical disinfectant smell."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The numbered board resembles a fast-food drive-through."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

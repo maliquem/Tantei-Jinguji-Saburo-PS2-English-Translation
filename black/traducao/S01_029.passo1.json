@@ -1,0 +1,181 @@
+{
+ "summary": "Jinguji stands before the Ninomiya house. On arrival he is let in by the Director, flustered and comical about slippers; on the way out the Director asks him to find Hazuki. Mostly a hub: smoking jokes, item menus (notebook, card, photo), destination menu, target descriptions (surroundings, intercom, house, car).",
+ "tone_profile": "Dry noir, calm; the slipper scene is gentle comedy at the Director's expense, with Jinguji deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "reflective arrival, then formal farewell",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0021",
+   "mood": "wry smoker's lines outside a client's house",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0064",
+   "mood": "neutral menus, quiet jokes",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0088",
+   "mood": "warm, slightly absurd (slippers)",
+   "pacing_hint": "relaxed, the slippers beat needs deadpan timing"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0097",
+   "mood": "observational descriptions of the house and the car",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Jinguji has been to this house only once before (0000); he last saw the Director about six months ago (0077) and calls him 'Dr. Ninomiya' as a former patient; the Director calls him 'Mr. Jinguji' (神宮寺さん).",
+  "The Director asks to be contacted at his cell or the agency if Hazuki returns, and promises to do the same if he learns anything.",
+  "The slippers on offer are a crocodile, a frog, and a paw-pad (cat paw) pair; the Director picks 'frog' after Jinguji says any will do; guest slippers exist but he doesn't know where.",
+  "The house is a large but not extravagant home in an upscale quiet residential area; the car is a mid-size domestic car, nearly new.",
+  "After the interview, 'Go In' is not needed again (already heard everything)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has seen this house exactly once before, so the feeling of nostalgia is faint."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite (client)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'娘さん' = your daughter, respectful."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": "worry shows in 'とにかく…'",
+   "idiom_or_pun": null,
+   "subtext": "Pleads for his daughter; cracks slightly."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows he should not be smoking when the client is waiting; guilt, then moves on."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Embarrassed at the thought of the Director seeing him smoke at his gate."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いかがなものだろう",
+   "subtext": "Rhetorical 'is that really appropriate?'; he is smoking in front of a client's home."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My hand smokes against my will': self-mocking about addiction."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reason for not going in: he already got the interview done. Same box repeats as 0089."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Thank you for coming' after being slow; flustered voice on the intercom."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "二宮先生",
+   "subtext": "He calls him 'Dr. Ninomiya' since he is a former patient; narration (0077) confirms the old acquaintance."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, flustered",
+   "register_shift": "formal to bumbling",
+   "idiom_or_pun": "ワニとカエルのがありますが・・・ああ、あと肉球のも",
+   "subtext": "Comic: a respected director offers crocodile, frog and cat-paw slippers (family slippers). Keep the humor and the exact list."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Ninomiya (decides for him)",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "じゃ、カエルで・・・",
+   "subtext": "He picks the frog for his guest without asking again; deadpan comedy before Jinguji's silent reaction in 0086."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shows the household runs without the daughter's mother and he does not know his own house's storage; a gentle sign of loneliness."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only someone with money could own a house in this area."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Practical car for a family; wry observation about travel except into mountains."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

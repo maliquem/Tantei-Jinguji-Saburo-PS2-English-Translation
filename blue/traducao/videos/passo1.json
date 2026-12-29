@@ -1,0 +1,714 @@
+{
+ "EVENT_001": {
+  "nota": "Not speech: title logo above KIND OF BLUE. 探偵　神宮寺三郎 = the series name, 'Detective Saburo Jinguji' (PEDIDO_PASSADA, decisions line 76; glossary line 732 still has the old form 'Tantei Jinguji Saburo', superseded). On-screen box caixas.json [150,40,630,70]: one short line."
+ },
+ "EVENT_002": {
+  "bloco_antes": "(none: pre-title opening; script order puts the S47_001 poker minigame before it, unrelated)",
+  "bloco_depois": "S01_000_0000: {c2}June 3{c0} / {c2}Jinguji Detective Agency{c0}; S01_000_0001: “June 3. 7:27 a.m.” (answering machine)",
+  "summary": "Opening monologue before the title: Jinguji's inner voice on 'blue' as a mood: a deep blue dark that waits for dawn, forgotten songs, words and hearts, then the title, Kind of Blue.",
+  "tone_profile": "Lyrical, slow, melancholy; the most poetic passage of the game. Short phrases with long pauses; no plot facts.",
+  "narrator": "Jinguji, inner voice (all three entries in （）).",
+  "beats": [
+   {"de": 40.6, "ate": 63.533, "mood": "brooding, rain-dark", "intencao": "set the theme: darkness waiting to lift, things forgotten, then the title drop"}
+  ],
+  "invariants": [
+   "All three entries are thought in （）: keep them as parenthesised thought.",
+   "No subject and no addressee: do not add 'I' or 'you'.",
+   "The three 忘れられた… form a list of three with the same word repeated: keep the repetition.",
+   "Last entry is the title: 'Kind of Blue' (Miles Davis album, game title), unchanged."
+  ],
+  "cjk_notes": [
+   {"inicio": 40.6, "resolved_subject": "the dark (no person)", "addressee": null, "idiom_or_pun": "闇が明ける: 明ける is what night does at dawn: 'when will the deep blue dark give way to dawn'. 蒼 is the blue of 蒼ざめた馬 (The Pale Horse), not 藍 (Aiko) or 青.", "subtext": "rhetorical question; his mood and the case's darkness", "eco": null},
+   {"inicio": 51.533, "resolved_subject": "a song, words, a heart, forgotten (by whom is not said)", "addressee": null, "idiom_or_pun": null, "subtext": "foreshadows Eddie's lost song and the broken family; do not name them", "eco": null},
+   {"inicio": 63.533, "resolved_subject": null, "addressee": null, "idiom_or_pun": "カインド・オブ・ブルー = 'Kind of Blue': the album and the English phrase 'a little sad'; both work as is", "subtext": "title drop", "eco": "glossary カインド・オブ・ブルー = Kind of Blue; game title “Saburo Jinguji: Kind of Blue”"}
+  ],
+  "duvidas_de_leitura": []
+ },
+ "EVENT_003": {
+  "bloco_antes": "S04_020_0236: “Today's lineup… the jazz band SO-WHAT, huh.” (Django program board; he has tailed Gamou into the club: S34_000_0057 “Found Gamou at a jazz club”)",
+  "bloco_depois": "S04_021_0000 voice: “Mr. Jinguji… I believe?” / S04_021_0001 Jinguji: “Huh?” (the old SO-WHAT jazzmen call him)",
+  "summary": "Jazz Club Django, while tailing Gamou. SO-WHAT is playing so well that Jinguji jokes he might forget the job and needs a bracer; he orders a bourbon straight. Then he notices the man Gamou is meeting, who has a blue Pegasus and looks neither yakuza nor an ordinary citizen.",
+  "tone_profile": "Dry, self-mocking noir; the club's warmth, then a cold edge.",
+  "narrator": "Jinguji: two thoughts in （） and one spoken order to the bartender.",
+  "beats": [
+   {"de": 75.433, "ate": 81.633, "mood": "wry, seduced by the music", "intencao": "he is on a job but the band is too good; a drink 'to stay sharp'"},
+   {"de": 108.8, "ate": 108.8, "mood": "alert, puzzled", "intencao": "first sight of the Pegasus man: plant the clue"}
+  ],
+  "invariants": [
+   "仕事 = the job he is on (tailing Gamou).",
+   "Drink: Noah's Mill, 15-year, straight (real bourbon brand; keep it).",
+   "The man with Gamou is not named and not identified as Toba: only 'blue Pegasus' and 'neither yakuza nor civilian'.",
+   "蒼いペガサス = 'blue Pegasus' (glossary). The thought is a question: he is not sure what he sees."
+  ],
+  "cjk_notes": [
+   {"inicio": 75.433, "resolved_subject": "I (Jinguji) might forget I'm working", "addressee": null, "idiom_or_pun": "気付け = a bracer, a stiff drink to clear the head (ironic: drinking to stay sharp); 参ったな = 'Damn' / 'This is bad'", "subtext": "the music is that good", "eco": null},
+   {"inicio": 81.633, "resolved_subject": "Jinguji orders", "addressee": "the bartender", "idiom_or_pun": "ストレートで = straight / neat", "subtext": "terse order, plain and polite", "eco": "S08_014_0157 Jinguji: “This is one of my favorite brands… It's mostly corn, so it's a bourbon.”"},
+   {"inicio": 108.8, "resolved_subject": "a man sitting with Gamou (folding the Pegasus: notebook)", "addressee": null, "idiom_or_pun": "堅気 = civilian; in Jinguji's narration also 'ordinary folks' / 'respectable folks'", "subtext": "first sight of the Pale Horse sign; he cannot place the man", "eco": "S34_000_0058: “Gamou met a mystery man / He was folding a Pegasus origami”; S32_074_0024: “The man who met Gamou at the jazz club…”"}
+  ],
+  "duvidas_de_leitura": [
+   "The film text does not say 'origami'; the notebook (S34_000_0058) does. Check the video before writing 'origami'."
+  ]
+ },
+ "EVENT_004": {
+  "bloco_antes": "S04_011_0145: “My hunches tend to be right. And it's the bad ones that come true…”; the call sits in the door/intercom branch: S04_011_0146 “Even so, I couldn't help trying.” / 0147 “No change at all. Which left one last resort…”",
+  "bloco_depois": "S04_012_0000: “When I came to, right in front of me…” (S34_000_0062: door open, no answer, went in, hit from behind and knocked out)",
+  "summary": "Gamou's apartment, door open. Jinguji goes in and finds Gamou: his bad hunch has come true, and on top of that… this is the worst. Right after, he is knocked out from behind.",
+  "tone_profile": "Terse suspense; clipped, broken thought.",
+  "narrator": "Jinguji.",
+  "beats": [
+   {"de": 34.1, "ate": 40.6, "mood": "shock, dread", "intencao": "discovery and a trap closing"}
+  ],
+  "invariants": [
+   "Do not say Gamou is dead here: the video sent later shows Gamou writing the dying message after Jinguji was knocked out (S34_000_0068). He only sees Gamou.",
+   "しかも… stays unfinished; 最悪だ completes it. Do not say what the worse thing is.",
+   "The hunch thought echoes the line right before the film."
+  ],
+  "cjk_notes": [
+   {"inicio": 34.1, "resolved_subject": "Gamou", "addressee": null, "idiom_or_pun": "stammer が、蒲生 → 'G-Gamou…?!'", "subtext": "shock", "eco": null},
+   {"inicio": 36.833, "resolved_subject": "my hunch", "addressee": null, "idiom_or_pun": "悪い方に当たった = came true, the bad way", "subtext": null, "eco": "S04_011_0145: “My hunches tend to be right. And it's the bad ones that come true…”; S32_065_0022: “My hunch had been right… in the worst way.”"},
+   {"inicio": 40.6, "resolved_subject": "the situation", "addressee": null, "idiom_or_pun": null, "subtext": null, "eco": "S03_000_0032: “The worst…”; S05_000_0067: “This was the worst…”"}
+  ],
+  "duvidas_de_leitura": [
+   "Whether Gamou is standing, held or already down when Jinguji sees him only the video shows."
+  ]
+ },
+ "EVENT_005": {
+  "bloco_antes": "S04_012_0126 (choice) Use / S04_012_0127 Jinguji: “The police…” (he reaches for the phone)",
+  "bloco_depois": "S04_012_0128 (choice) Don't Use / S04_012_0129: “Not right now.”; story: S34_000_0064 “Didn't want to cause trouble for Kuma / Decided to run”, then Central Park and Ren Asahina's sax (S34_000_0065).",
+  "summary": "Beside Gamou's body, about to call the police, Jinguji hears in memory Kuki's threat and Kumano's advice from Yodobashi Police Station. Kuki would arrest him and Kuma would suffer for it, so he runs. Later, out in the rain with jazz in the air, he notes how fitting it all is for a fugitive.",
+  "tone_profile": "Tense, then dry self-irony.",
+  "narrator": "Jinguji; Kuki and Kumano are remembered voices.",
+  "beats": [
+   {"de": 3.4, "ate": 7.4, "mood": "cold, oppressive memory", "intencao": "the warnings come back"},
+   {"de": 12.3, "ate": 12.3, "mood": "cornered", "intencao": "why he won't call"},
+   {"de": 57.533, "ate": 57.533, "mood": "rueful irony", "intencao": "he sees himself as a noir cliché"}
+  ],
+  "invariants": [
+   "Kuki's and Kumano's lines are memories of what they said at Yodobashi (S03); reuse that English.",
+   "Kuki = Superintendent (警視); 熊さん = 'Kuma'.",
+   "He does not call because of Kuki and to spare Kuma: no other motive.",
+   "Last thought: rain, jazz, a fugitive, and 'all too fitting'."
+  ],
+  "cjk_notes": [
+   {"inicio": 3.4, "resolved_subject": "Kuki", "addressee": "Jinguji (remembered)", "idiom_or_pun": "目を光らせる = keep a close watch", "subtext": "memory, not present speech", "eco": "S03_017_0216 Kuki: “From now on, I'll be watching. If the yakuza pull anything, I'll investigate you too.”"},
+   {"inicio": 7.4, "resolved_subject": "you (Jinguji) should go home", "addressee": "Jinguji (remembered)", "idiom_or_pun": null, "subtext": "memory", "eco": "S03_021_0164 Kumano: “You'd better go home today. It's best for both of us…”"},
+   {"inicio": 12.3, "resolved_subject": "I (Jinguji) would be arrested by Kuki; Kuma would be dragged in", "addressee": null, "idiom_or_pun": "下手をすれば = one wrong move and / if it goes badly", "subtext": null, "eco": "S04_009_0196: “And then I'd cause trouble for Kuma again.”; S34_000_0064: “Didn't want to cause trouble for Kuma”"},
+   {"inicio": 57.533, "resolved_subject": "the scene / himself", "addressee": null, "idiom_or_pun": "似合いすぎだ = suits it all too well, like a movie", "subtext": "self-mockery", "eco": "S04_000_0091: “Tension dogs a fugitive's every step.” (逃亡者 = fugitive)"}
+  ],
+  "duvidas_de_leitura": [
+   "The 38 s gap (19.5–57.5) is probably the escape; the last thought may already be in Central Park with Ren's sax (S34_000_0065)."
+  ]
+ },
+ "EVENT_006": {
+  "bloco_antes": "S04_000_0001: “Wandering Shinjuku, flinching at every police siren, I'd carelessly ended up right in front of my office.”",
+  "bloco_depois": "S04_000_0002: “My pack was empty. Luckily, there was a vending machine close by, but…” (generic); story: S34_000_0066 “A cop was watching the entrance / Spotted by Kuma and arrested right there”.",
+  "summary": "A fugitive, Jinguji finds his office watched, as he expected, and curses himself: he ran without even wiping his prints. Something is missing in him now. Then he glimpses Youko in the street, calls her twice; she is gone. A vision? No, it was her, and he feels she knows what he is missing.",
+  "tone_profile": "Lonely, rain-soaked, self-reproachful; then a sudden ache.",
+  "narrator": "Jinguji (thoughts in （）, two spoken calls).",
+  "beats": [
+   {"de": 3.0, "ate": 14.867, "mood": "bitter self-reproach", "intencao": "he slipped; something in him is missing"},
+   {"de": 27.0, "ate": 33.933, "mood": "startle, longing", "intencao": "he sees Youko and calls out"},
+   {"de": 36.633, "ate": 41.2, "mood": "doubt, then certainty", "intencao": "not a ghost; she knows what he lacks"}
+  ],
+  "invariants": [
+   "Youko does not speak and vanishes; she is only named. 洋子君 = 'Youko'.",
+   "'Something missing' (欠けている) is a leitmotif of the game: same wording as the other uses (see eco).",
+   "Nothing about why she is back or New York.",
+   "見るべくして…会うべくして… stays unfinished, as fate."
+  ],
+  "cjk_notes": [
+   {"inicio": 3.0, "resolved_subject": "what he expected: the office is watched", "addressee": null, "idiom_or_pun": "やはりな = just as I thought", "subtext": null, "eco": "S34_000_0066: “A cop was watching the entrance”"},
+   {"inicio": 5.5, "resolved_subject": "I (Jinguji) ran without even wiping my prints", "addressee": null, "idiom_or_pun": null, "subtext": "self-reproach (his prints on the gun)", "eco": "S05_001_0006 Kuki: “We've seized the murder weapon with your prints on it.”"},
+   {"inicio": 7.733, "resolved_subject": "Jinguji", "addressee": null, "idiom_or_pun": "俺としたことが = not like me / me of all people", "subtext": null, "eco": "S05_006_0183: “Even if something in me was missing…”; S14_055_0210: “That I couldn't answer… that was exactly what I was missing.”; S20_003_0126 Youko: “I have to get back what's been missing…”"},
+   {"inicio": 14.867, "resolved_subject": "Jinguji", "addressee": null, "idiom_or_pun": "見るべくして見る / 会うべくして会う = to see / meet what one was bound to", "subtext": "leads into seeing Youko as meant to be", "eco": null},
+   {"inicio": 27.0, "resolved_subject": null, "addressee": "Youko", "idiom_or_pun": "stammer よ、洋子・・・君 → 'Y-Youko…?!'", "subtext": "disbelief", "eco": null},
+   {"inicio": 36.633, "resolved_subject": "what I just saw", "addressee": null, "idiom_or_pun": "幻 = illusion, phantom", "subtext": null, "eco": "S10_016_0019: “An illusion that had come and gone more times than I could count now stood there, wrapped in solid reality.”"},
+   {"inicio": 41.2, "resolved_subject": "she (Youko) would know what I am missing", "addressee": null, "idiom_or_pun": "そんな気がした = I had that feeling (past)", "subtext": null, "eco": null}
+  ],
+  "duvidas_de_leitura": [
+   "5.5 指紋も消さずに could also mean the killer left prints; the next thought (俺としたことが) points to his own carelessness."
+  ]
+ },
+ "EVENT_007": {
+  "bloco_antes": "S05_000_0078 Kumano: “If it was on my account… you needn't have given me a second thought.” / 0079 “…” / 0080: “He saw right through me…”",
+  "bloco_depois": "S05_001_0000 Kuki: “You've really done it now! Murder, of all things…” (interrogation)",
+  "summary": "Kumano has caught Jinguji behind the office. Old friends, now cop and suspect: Kumano says he wishes it were a dream; Jinguji agrees in silence.",
+  "tone_profile": "Quiet, heavy, intimate.",
+  "narrator": "Jinguji (one thought).",
+  "beats": [
+   {"de": 2.8, "ate": 8.067, "mood": "sorrowful", "intencao": "shared grief between friends"}
+  ],
+  "invariants": [
+   "Kumano says it aloud; Jinguji answers only in thought.",
+   "'Kuma' in Jinguji's thought."
+  ],
+  "cjk_notes": [
+   {"inicio": 2.8, "resolved_subject": "this (the situation)", "addressee": "Jinguji", "idiom_or_pun": "夢なら、覚めてほしい = if this is a dream, I want to wake up", "subtext": "sad, not angry; Kumano's fatherly voice", "eco": "S05_000_0069: “No matter how many years two old friends had shared, right now we were a cop and a suspect…”"},
+   {"inicio": 8.067, "resolved_subject": "I want to wake up too", "addressee": "Kuma (in thought)", "idiom_or_pun": null, "subtext": null, "eco": null}
+  ],
+  "duvidas_de_leitura": []
+ },
+ "EVENT_008": {
+  "bloco_antes": "S05_003_0191 Kumano: “Evidence of the crime. I can't show it to you, mind… but it had the whole of Gamou's murder on it, start to finish.” / 0192 Jinguji: “?!” / 0193 Kumano: “Let me start by telling you what's on it…”",
+  "bloco_depois": "S05_003_0194 Kumano: “One thing's for certain… it's a message, and a defiant one.” / 0195 Jinguji: “And a warning to me…”",
+  "summary": "Kumano describes the videotape sent to the police: whoever shot it noticed Gamou's dying message and filmed it instead of wiping it. Either they are sure they will never be caught, or they wanted that message left on purpose.",
+  "tone_profile": "Grave, puzzled police talk; Kumano thinking aloud.",
+  "narrator": "none (Kumano speaks).",
+  "beats": [
+   {"de": 11.867, "ate": 38.167, "mood": "uneasy analysis", "intencao": "two hypotheses that set up the 'defiant message' line after the film"}
+  ],
+  "invariants": [
+   "Who filmed is unknown: no gender, no number ('whoever shot it', 'they').",
+   "They noticed the dying message, did not erase it, filmed it as it was.",
+   "Two alternatives in parallel (なのか… なのか…).",
+   "ダイイング・メッセージ = 'dying message' (glossary)."
+  ],
+  "cjk_notes": [
+   {"inicio": 11.867, "resolved_subject": "the killer(s)", "addressee": "Jinguji", "idiom_or_pun": "大胆不敵 = brazen, fearless to the point of insolence; というか = 'or should I say…' (unfinished)", "subtext": null, "eco": null},
+   {"inicio": 26.633, "resolved_subject": "whoever shot the video", "addressee": "Jinguji", "idiom_or_pun": "撮影しとる = Kumano's 〜とる", "subtext": null, "eco": "S34_000_0068: “It even caught the dying message being written”"},
+   {"inicio": 33.6, "resolved_subject": "the killer(s)", "addressee": null, "idiom_or_pun": null, "subtext": "hypothesis 1: arrogance", "eco": null},
+   {"inicio": 38.167, "resolved_subject": "the killer(s)", "addressee": null, "idiom_or_pun": "あえて = deliberately", "subtext": "hypothesis 2: a message meant to be seen", "eco": "S05_003_0194: “One thing's for certain… it's a message, and a defiant one.”"}
+  ],
+  "duvidas_de_leitura": [
+   "Gap 14.2–26.6 s: probably images from the tape."
+  ]
+ },
+ "EVENT_009": {
+  "bloco_antes": "S05_003_0116: “I wandered the streets looking for a drink. The rain, which had let up, started falling again, as if on cue.” / 0117: “Left with no choice, I retreated into a nearby parking lot, a can of beer in hand.”",
+  "bloco_depois": "S05_003_0118/0119 (menu, save prompt); story: S05_004_0000 “I couldn't even get properly drunk. There was nothing left to do but go back to the office.”; notebook S34_000_0069.",
+  "summary": "Night, a parking lot. Men surround Jinguji; one, in black, with a Pegasus origami, quotes Revelation 6:8. Jinguji links it to the blood message “6-8” and accuses them of Gamou. The man won't say yes or no, calls this not a warning but a recruitment into 'our Pale Horse', since Jinguji is a sharp detective. Jinguji refuses to run with killers; the man tells him to forget it all if he wants to be breathing tomorrow.",
+  "tone_profile": "Menacing and ironic on the man's side; tight anger on Jinguji's.",
+  "narrator": "Jinguji (one thought); dialogue.",
+  "beats": [
+   {"de": 50.167, "ate": 50.167, "mood": "jolt", "intencao": "recognition of the sign"},
+   {"de": 60.167, "ate": 72.7, "mood": "revelation", "intencao": "quote → 6-8 → accusation"},
+   {"de": 75.833, "ate": 91.867, "mood": "cool mockery", "intencao": "deflection; warning turned into recruitment"},
+   {"de": 95.9, "ate": 102.033, "mood": "standoff, threat", "intencao": "refusal and a death threat"}
+  ],
+  "invariants": [
+   "The man is not named here; label 'Toba' is deduced (Jinguji recognises him on the yacht, S08_039_0003). Do not name him.",
+   "Revelation 6:8: same wording as the game for the pale horse, the rider and Death (S08_039_0239).",
+   "黙示録第六章第八節 = 'Revelation, chapter six, verse eight'; 『６－８』 = “6-8”.",
+   "The man never admits the killing: だったら？ = 'So what if we did?'.",
+   "我が『蒼ざめた馬』 = 'our Pale Horse' / 'The Pale Horse' (locked term).",
+   "Jinguji: they framed him (ハメて) and then went out of their way to save him (the video that freed him).",
+   "あいにくだが is said by both men; the second is a pointed echo: same English both times.",
+   "Threat: forget it, if you want to still be breathing tomorrow."
+  ],
+  "cjk_notes": [
+   {"inicio": 50.167, "resolved_subject": "this guy (the man in black / his origami)", "addressee": null, "idiom_or_pun": null, "subtext": "recognition", "eco": "S34_000_0069: “One was holding a Pegasus origami / The man who met Gamou at Django?”"},
+   {"inicio": 60.167, "resolved_subject": "the rider of the pale horse = Death", "addressee": "Jinguji", "idiom_or_pun": "Revelation 6:8 (Japanese Bible); 死！ is the shouted reveal", "subtext": "theatrical", "eco": "S08_039_0239: “The name of the one who rides the Pale Horse is Death.”"},
+   {"inicio": 67.2, "resolved_subject": null, "addressee": "the men", "idiom_or_pun": "６－８ = the blood message", "subtext": "the puzzle clicks", "eco": "S05_001_0044: “Revelation… Chapter six, verse eight…”; S34_000_0063: “What does “6-8” mean?”"},
+   {"inicio": 72.7, "resolved_subject": "you people (killed) Gamou", "addressee": "the men", "idiom_or_pun": null, "subtext": "accusation as a question", "eco": null},
+   {"inicio": 75.833, "resolved_subject": null, "addressee": "Jinguji", "idiom_or_pun": "だったら？ = so what if we did?", "subtext": "neither yes nor no", "eco": null},
+   {"inicio": 77.3, "resolved_subject": "you (the men) framed me, then saved me", "addressee": "the men", "idiom_or_pun": "ハメる = frame; わざわざ = go out of your way", "subtext": "the video that cleared him", "eco": "S05_003_0195 Jinguji: “And a warning to me…”"},
+   {"inicio": 81.967, "resolved_subject": "the video / this meeting", "addressee": "Jinguji", "idiom_or_pun": "警告、じゃなくて・・・勧誘、かな = not a warning… a recruitment, let's say", "subtext": "corrects Jinguji's 'warning' with mockery", "eco": "S05_003_0195: “And a warning to me…”; S34_000_0069: “Recruiting me for The Pale Horse?”"},
+   {"inicio": 91.867, "resolved_subject": "you (Jinguji)", "addressee": "Jinguji", "idiom_or_pun": "優秀な探偵らしい = a sharp detective, from what I hear (らしい = hearsay)", "subtext": null, "eco": null},
+   {"inicio": 95.9, "resolved_subject": "I (Jinguji)", "addressee": "the man", "idiom_or_pun": "ツルむ = run with, be thick with", "subtext": "throws back the man's あいにくだが", "eco": "S05_001_0000 Kuki: “And a yakuza you were thick with, no less!”"},
+   {"inicio": 102.033, "resolved_subject": "you (Jinguji) forget it", "addressee": "Jinguji", "idiom_or_pun": "息していたい = still be breathing", "subtext": "threat dressed as advice", "eco": null}
+  ],
+  "duvidas_de_leitura": [
+   "Speaker 'man in black (Toba)': agree; supported by S08_039_0003 and S32_074_0024, but he must stay unnamed here."
+  ]
+ },
+ "EVENT_010": {
+  "bloco_antes": "S08_039_0000: “Th-this is…!?” / 0001: “Blue Pegasus origami hung from the cabin ceiling…” / 0002: “Just as I thought…”",
+  "bloco_depois": "S08_039_0003 Jinguji: “You're…” / 0004 Toba: “Toba. I'm the underboss of the Bousou Kuroshio-kai out in Chiba. Pleased to make your acquaintance.”",
+  "summary": "Jinguji has slipped aboard the APOCALYPSE at Hayama Marina. The cruiser suddenly moves; the owner, the man from the parking lot, needles him as a burglar. Jinguji tells him to drop the act, puts their history off for later, says he is here on other business and orders him to turn back. The man ignores him: the rain has stopped, and jazz on the sea is nice.",
+  "tone_profile": "Dry sparring; Toba playful and mock-polite, Jinguji irritated.",
+  "narrator": "Jinguji (one thought).",
+  "beats": [
+   {"de": 6.333, "ate": 6.333, "mood": "alarm", "intencao": "the boat is under way"},
+   {"de": 9.0, "ate": 26.833, "mood": "verbal fencing", "intencao": "'burglar' jab; 'don't play dumb'"},
+   {"de": 29.033, "ate": 39.0, "mood": "firm", "intencao": "parks the old matter; demands to go back"},
+   {"de": 42.833, "ate": 49.1, "mood": "breezy", "intencao": "refusal with charm"}
+  ],
+  "invariants": [
+   "The man's name comes only after the film.",
+   "Jinguji implies they have met (the parking lot); Toba plays dumb (俺が？). Game continues the game of pretending: S08_039_0250 “Nice to meet you, Detective.”",
+   "別件 = Jinguji is here about Eddie's song and record, not the murder; do not name it.",
+   "The rain has stopped.",
+   "Toba switches to mock-polite desu/masu at 42.833 and 49.1: ironic courtesy."
+  ],
+  "cjk_notes": [
+   {"inicio": 6.333, "resolved_subject": "the boat", "addressee": null, "idiom_or_pun": null, "subtext": null, "eco": null},
+   {"inicio": 9.0, "resolved_subject": "you (Jinguji)", "addressee": "Jinguji", "idiom_or_pun": "泥棒じゃなさそうだな = you don't look like a burglar", "subtext": "mocking", "eco": null},
+   {"inicio": 14.2, "resolved_subject": "the boat / cabin wasn't locked", "addressee": "Toba", "idiom_or_pun": "〜もんでな = so I just…", "subtext": "deadpan excuse", "eco": null},
+   {"inicio": 17.233, "resolved_subject": "you (Jinguji): find it unlocked, so you go in", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": "throws Jinguji's logic back: 'so you are a burglar'", "eco": null},
+   {"inicio": 22.7, "resolved_subject": "you (Toba) know my line of work", "addressee": "Toba", "idiom_or_pun": "とぼけるな = don't play dumb; 俺の商売 = what I do for a living", "subtext": "they met in the parking lot", "eco": "S08_039_0250 Toba: “Nice to meet you, Detective.”"},
+   {"inicio": 26.833, "resolved_subject": "me?", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": "feigned innocence", "eco": null},
+   {"inicio": 29.033, "resolved_subject": "that matter (the parking lot, Gamou)", "addressee": "Toba", "idiom_or_pun": "いずれゆっくり = some other time, at length; 別件 = other business", "subtext": null, "eco": "S08_039_0252 Toba: “Don't be sore, Detective. Let's just leave it at that for today.”"},
+   {"inicio": 42.833, "resolved_subject": "the rain has stopped", "addressee": "Jinguji", "idiom_or_pun": "せっかく = now that, for once", "subtext": "mock-polite", "eco": null},
+   {"inicio": 49.1, "resolved_subject": null, "addressee": "Jinguji", "idiom_or_pun": null, "subtext": null, "eco": "S08_039_0255 Toba: “Put on a song you like and head out to sea… and you feel like you're at war with the world.”"}
+  ],
+  "duvidas_de_leitura": [
+   "Film plays between S08_039_0002 and 0003; S08_039_0249-0252 (“Nice to meet you, Detective”) is another branch of the same meeting. Pass 2 should not contradict it."
+  ]
+ },
+ "EVENT_011": {
+  "bloco_antes": "S09_049_0000: “Hm…? Awfully noisy in there…” / 0001: “What on earth is go…” / 0002: “Wh-what…!?”",
+  "bloco_depois": "S09_049_0003 voice: “Um…” / 0004: “I turned toward the voice. A woman was standing behind me; I had no idea how long she'd been there.”; later S09_051_0109: “So the scene earlier had been an act, part of the counseling…”, S09_051_0218 Sai: “All that just now was a true story. Chau's.”",
+  "summary": "At the Lifeboat, Jinguji looks in on what seems an assault: a man is pinned, threatened, his 'pretty face' burned; a woman calls him disgusting and dumps him. Jinguji sees the container is empty: is this acting? Yet the screams sound real. Aiko stops the scene and asks everyone to speak to Chau; the group cheers him on, roughly and warmly. Then Aiko notices someone.",
+  "tone_profile": "Shock turning to bewilderment, then warm group-therapy encouragement, rough and a bit comic.",
+  "narrator": "Jinguji (thoughts).",
+  "beats": [
+   {"de": 2.067, "ate": 14.7, "mood": "violent, frightening", "intencao": "staged attack"},
+   {"de": 20.0, "ate": 40.233, "mood": "confusion", "intencao": "empty… an act? but the pain looks real"},
+   {"de": 43.9, "ate": 45.9, "mood": "calm authority", "intencao": "Aiko stops the scene"},
+   {"de": 61.333, "ate": 70.7, "mood": "warm, rough comfort", "intencao": "the group cheers Chau"},
+   {"de": 83.667, "ate": 83.667, "mood": "alert", "intencao": "Aiko notices an onlooker"}
+  ],
+  "invariants": [
+   "The victim in the play is Chau (周君). It re-enacts his real story (S09_051_0218; face burned: S34_000_0119), but the film does not say so: do not explain.",
+   "Jinguji does not yet know it is therapy; he only suspects an act.",
+   "Chau's lines in the play are plain, grammatical Japanese (a scripted role): short and simple, not broken English.",
+   "周君 / 周ちゃん = 'Chau' (no -kun / -chan).",
+   "Emiko calls herself 'Emiko' in the third person: keep it (giggly, cute).",
+   "ハイ、そこまで = drama-therapy cue: 'Okay, cut' / 'All right, that's enough'.",
+   "No one in the film is named except by these words; do not add names."
+  ],
+  "cjk_notes": [
+   {"inicio": 2.067, "resolved_subject": "Chau (acting)", "addressee": "the attacker", "idiom_or_pun": null, "subtext": null, "eco": null},
+   {"inicio": 4.067, "resolved_subject": "you (Chau) hold still", "addressee": "Chau", "idiom_or_pun": "おとなしくしろ = hold still / quit struggling", "subtext": null, "eco": null},
+   {"inicio": 6.8, "resolved_subject": "I'll kill you", "addressee": "Chau", "idiom_or_pun": "ブッ殺す = crude 'kill'; てめえ = rough 'you'", "subtext": null, "eco": null},
+   {"inicio": 9.7, "resolved_subject": "I (attacker) will burn your face so you can never work again", "addressee": "Chau", "idiom_or_pun": "商売できなくしてやる = finish your trade; おきれいな顔 = sarcastic 'pretty face'", "subtext": "his looks were his living", "eco": "S12_057_0313 Jinguji: “And as a result, you got your face burned…”"},
+   {"inicio": 20.0, "resolved_subject": "the container the attacker uses (not named) is empty", "addressee": null, "idiom_or_pun": "空っぽ = empty", "subtext": "he sees through it", "eco": "S13_000_0044: “I could still see through acting like that.”"},
+   {"inicio": 28.333, "resolved_subject": null, "addressee": null, "idiom_or_pun": null, "subtext": "the scream sounds real", "eco": null},
+   {"inicio": 33.333, "resolved_subject": "a woman (acting) dumps him for his face", "addressee": "Chau", "idiom_or_pun": "連れて歩く価値もない = not even worth being seen with", "subtext": "cruel lover role", "eco": null},
+   {"inicio": 43.9, "resolved_subject": null, "addressee": "the group", "idiom_or_pun": "ハイ、そこまで = okay, cut", "subtext": null, "eco": null},
+   {"inicio": 45.9, "resolved_subject": "everyone, speak to Chau", "addressee": "the group", "idiom_or_pun": "声をかけてあげて = say something to him / encourage him", "subtext": null, "eco": "S10_033_0002: “He was the one Aiko had called “Chau.””"},
+   {"inicio": 64.0, "resolved_subject": "you (Chau) stop crying", "addressee": "Chau", "idiom_or_pun": "男じゃねーか = you're a man, aren't you", "subtext": "gruff kindness", "eco": null},
+   {"inicio": 67.1, "resolved_subject": "look at my face", "addressee": "Chau", "idiom_or_pun": "ツラ = mug (rough)", "subtext": "the speaker's own face is worse", "eco": null},
+   {"inicio": 70.7, "resolved_subject": "if Chau cries, Emiko will cry too", "addressee": "Chau", "idiom_or_pun": "third-person self-reference 恵美子も泣いちゃう", "subtext": null, "eco": null},
+   {"inicio": 83.667, "resolved_subject": null, "addressee": "an onlooker (probably Jinguji)", "idiom_or_pun": "ハイ？ = Yes? / Can I help you?", "subtext": null, "eco": null}
+  ],
+  "duvidas_de_leitura": [
+   "61.333 'Aiko?': 'we're all with you' may be Aiko in counselor mode or another woman (Mika); the text does not decide.",
+   "64.0 and 67.1 'Lifeboat man': 'look at my mug' suits Takashina (human punching bag); 64.0 could be Yabunaka. Maybe two men.",
+   "33.333 woman in the play: Emiko is likely (she speaks at 70.7).",
+   "20.0 空っぽ: what is empty (can, bottle) only the video shows.",
+   "83.667 ハイ？ vs the 'woman behind me' just after (S09_049_0004): check the video for who notices him."
+  ]
+ },
+ "EVENT_012": {
+  "bloco_antes": "S10_028_0116: “The wound she'd taken in the past… It had to be the reason she hated Eddie and jazz.” / 0117: “But how was I supposed to get any information about “Blue Over the Blue” out of someone like that…?”",
+  "bloco_depois": "S10_028_0118/0119 (menu) “Where should I head?”; story: S10_016_0000 “Luckily I wasn't badly hurt, and I ended up going along to Yodobashi Police Station as I was.”; notebook S34_000_0099.",
+  "summary": "Before going back to the office Jinguji stops for a quick drink, and pays for going easy on himself: a gang jumps him behind the batting center. He asks if they're the Pale Horse. Passers-by shout for the police; an officer comes running; the attackers are caught off guard.",
+  "tone_profile": "Self-mocking, then sudden violence and street chaos.",
+  "narrator": "Jinguji.",
+  "beats": [
+   {"de": 2.6, "ate": 14.0, "mood": "tired, rueful", "intencao": "the drink and its price"},
+   {"de": 23.4, "ate": 27.5, "mood": "violent confusion", "intencao": "attack, his guess, bystanders"},
+   {"de": 40.3, "ate": 46.067, "mood": "rescue", "intencao": "the police arrive"}
+  ],
+  "invariants": [
+   "Attackers are not identified (they are Aiko's Lifeboat clients, revealed later: S34_000_0099). No names, no gender beyond the text.",
+   "'The Pale Horse?' is a wrong guess and must stay a question.",
+   "１１０番 = Japan's police emergency number: 'Call the police!' (not 911).",
+   "The officer is Karasuhama (S34_000_0099); here he only shouts."
+  ],
+  "cjk_notes": [
+   {"inicio": 2.6, "resolved_subject": "I (Jinguji)", "addressee": null, "idiom_or_pun": "一杯引っかける = grab a quick drink", "subtext": null, "eco": null},
+   {"inicio": 14.0, "resolved_subject": "I went easy on myself and got punished for it", "addressee": null, "idiom_or_pun": "罰が当たった = got what I deserved / was punished for it", "subtext": "self-mockery", "eco": "S32_014_0004: “Maybe I was being punished for not watering it…”"},
+   {"inicio": 23.4, "resolved_subject": null, "addressee": "the attackers", "idiom_or_pun": "貴様ら = rough 'you people'", "subtext": null, "eco": null},
+   {"inicio": 26.067, "resolved_subject": null, "addressee": "the street", "idiom_or_pun": "喧嘩だ = a fight!", "subtext": null, "eco": null},
+   {"inicio": 27.5, "resolved_subject": null, "addressee": "someone in the crowd", "idiom_or_pun": "１１０番しろ = call the police", "subtext": null, "eco": null},
+   {"inicio": 40.3, "resolved_subject": null, "addressee": "the attackers", "idiom_or_pun": null, "subtext": null, "eco": "S34_000_0099: “Saved by Karasuhama”"}
+  ],
+  "duvidas_de_leitura": [
+   "Speaker 'officer (Karasuhama?)': agree (S34_000_0099)."
+  ]
+ },
+ "EVENT_013": {
+  "bloco_antes": "S10_016_0018: “There…” / 0019: “An illusion that had come and gone more times than I could count now stood there, wrapped in solid reality.”",
+  "bloco_depois": "S10_016_0020: “The pack was empty…” (generic); story: S34_000_0103 “Youko's story: Went to New York to help a friend / Met Aiko there / Asked her for counseling”.",
+  "summary": "Yodobashi Police Station lobby. Youko has come for Aiko. To Jinguji she says she has been in New York helping a friend, will go back, maybe for good; she met Aiko there while Aiko was studying counseling and asked Aiko to counsel her. Then she asks him to stop digging into Aiko: everyone has things they don't want touched, and nobody, not even he, has the right to expose them. She leaves. Jinguji feels the gulf between them.",
+  "tone_profile": "Restrained, painful reunion; Youko gentle but firm; bleak closing narration.",
+  "narrator": "Jinguji: the last two lines are narration without parentheses.",
+  "beats": [
+   {"de": 1.367, "ate": 12.267, "mood": "concerned, urgent", "intencao": "Youko and Aiko"},
+   {"de": 17.067, "ate": 33.733, "mood": "awkward, sad", "intencao": "small talk; 'I may not come back'"},
+   {"de": 35.133, "ate": 41.133, "mood": "explanatory", "intencao": "how she knows Aiko"},
+   {"de": 52.467, "ate": 69.733, "mood": "firm plea", "intencao": "stop investigating Aiko"},
+   {"de": 73.633, "ate": 78.367, "mood": "desolate", "intencao": "the distance between them"}
+  ],
+  "invariants": [
+   "事務所 at 7.833 is the Lifeboat office (where Mika works), not Jinguji's.",
+   "Youko is casual with Aiko and polite (desu/masu) with Jinguji: keep both registers.",
+   "先生 = 'Boss'; 藍子さん = 'Aiko'; 美加ちゃん = 'Mika'.",
+   "Aiko was studying counseling; Youko asked to receive counseling (never 'do' counseling).",
+   "Going back is a plan; never coming back is only a possibility.",
+   "Do not hint more than the text about why Youko 'had to come' (her part in the alibi comes out only at the end).",
+   "Jinguji's two そうか: keep the repetition.",
+   "Final narration: no parentheses, past tense."
+  ],
+  "cjk_notes": [
+   {"inicio": 1.367, "resolved_subject": "Aiko", "addressee": "Aiko", "idiom_or_pun": null, "subtext": "casual register with Aiko", "eco": null},
+   {"inicio": 5.967, "resolved_subject": "you (Youko) didn't have to come", "addressee": "Youko", "idiom_or_pun": "わざわざ = all this way / go to the trouble", "subtext": null, "eco": null},
+   {"inicio": 7.833, "resolved_subject": "I (Youko) heard from Mika at the Lifeboat office", "addressee": "Aiko", "idiom_or_pun": null, "subtext": null, "eco": null},
+   {"inicio": 12.267, "resolved_subject": "Youko", "addressee": "Aiko", "idiom_or_pun": "私・・・だから、来なくちゃいけないって = I… that's why I felt I had to come (broken, repeating herself)", "subtext": "agitation; leave it ambiguous", "eco": null},
+   {"inicio": 17.067, "resolved_subject": null, "addressee": "Jinguji", "idiom_or_pun": "お久しぶりです = it's been a long time", "subtext": null, "eco": null},
+   {"inicio": 19.633, "resolved_subject": "you (Youko)", "addressee": "Youko", "idiom_or_pun": "どうしてた = how have you been", "subtext": "awkward", "eco": null},
+   {"inicio": 22.367, "resolved_subject": "I (Youko) went to New York to help a friend", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": null, "eco": "S34_000_0103: “Went to New York to help a friend”"},
+   {"inicio": 35.133, "resolved_subject": "Youko met Aiko there; Aiko was studying counseling", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": null, "eco": "S10_028_0113: “She had learned how to save people who had sinned just as she had.”"},
+   {"inicio": 41.133, "resolved_subject": "I (Youko) wanted to receive counseling too", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": "she trails off", "eco": "S34_000_0103: “Asked her for counseling”"},
+   {"inicio": 59.567, "resolved_subject": "no one has the right to expose it", "addressee": "Jinguji", "idiom_or_pun": "暴く = expose, dig up", "subtext": "a rebuke to his trade", "eco": null},
+   {"inicio": 65.5, "resolved_subject": null, "addressee": "Jinguji", "idiom_or_pun": "たとえ先生でも、たとえ探偵でも = not even you, Boss; not even a detective", "subtext": null, "eco": null},
+   {"inicio": 73.633, "resolved_subject": "between us (Jinguji and Youko)", "addressee": null, "idiom_or_pun": "橋などかけられない = no bridge could span it", "subtext": null, "eco": "S15_039_0112: “We just had no words to bridge the gap between us.” (similar image, Imaizumi)"}
+  ],
+  "duvidas_de_leitura": [
+   "12.267 私・・・だから could also be 'because it's me…'; the broken syntax should stay open."
+  ]
+ },
+ "EVENT_015": {
+  "bloco_antes": "S15_039_0108: “The two of them… gone…” / 0109: “Those two bothered me, but… for now, all I could do was hurry on.”",
+  "bloco_depois": "S15_039_0110: “Imaizumi and I parted right there on the spot.” / 0111: “Neither of us said another word to the other.”",
+  "summary": "The exchange at the concrete factory: Jinguji brings the MO disk and demands the hostage, Imaizumi; the Pale Horse man wants the goods first. Then shooting breaks out (a third party); Jinguji tells Imaizumi to run and has to drag him away while Imaizumi fights to stay. Jinguji shouts that the boss used Imaizumi's life as bait to crush them; Imaizumi answers that if that's the old man's will, he follows it, and would die content.",
+  "tone_profile": "Action, shouting; loyalty against anger.",
+  "narrator": "none.",
+  "beats": [
+   {"de": 4.333, "ate": 10.933, "mood": "tense standoff", "intencao": "terms of the trade"},
+   {"de": 26.067, "ate": 32.5, "mood": "chaos", "intencao": "attack; Imaizumi resists rescue"},
+   {"de": 35.5, "ate": 42.0, "mood": "anger vs loyalty", "intencao": "the accusation and Imaizumi's code"}
+  ],
+  "invariants": [
+   "ブツ = 'the goods' (S15_022_0145) = the MO disk; 人質 = 'the hostage'.",
+   "親分 = Gouzou: Jinguji says 'the boss' / 'Boss Gouzou' (S15_039_0114); Imaizumi's おやっさん = 'the old man' (as in S02_007_0155).",
+   "Jinguji's claim: the boss used Imaizumi's life as bait to crush them (the Pale Horse). Keep it as his accusation; the attackers are not named.",
+   "Imaizumi: obeying is enough; 本望 = he'd die content.",
+   "生命 = life."
+  ],
+  "cjk_notes": [
+   {"inicio": 4.333, "resolved_subject": "I brought the goods; let the hostage go", "addressee": "the Pale Horse men", "idiom_or_pun": null, "subtext": null, "eco": "S15_022_0145: “The goods?”; S15_022_0148: “I have it. The hostage?”"},
+   {"inicio": 10.933, "resolved_subject": null, "addressee": "Jinguji", "idiom_or_pun": null, "subtext": "cold", "eco": null},
+   {"inicio": 30.333, "resolved_subject": "Imaizumi, stop (going back)", "addressee": "Imaizumi", "idiom_or_pun": null, "subtext": "Imaizumi is refusing the rescue", "eco": null},
+   {"inicio": 32.5, "resolved_subject": "you (Jinguji) let go, stay out of it", "addressee": "Jinguji", "idiom_or_pun": "余計なことをするな = don't interfere / keep out of this", "subtext": "Imaizumi's courtesy drops: rough here", "eco": null},
+   {"inicio": 35.5, "resolved_subject": "the boss (Gouzou) used your life", "addressee": "Imaizumi", "idiom_or_pun": "馬鹿野郎 = you idiot; ダシに使う = use as bait / as a pawn", "subtext": null, "eco": null},
+   {"inicio": 39.6, "resolved_subject": "the boss, to crush them (the Pale Horse)", "addressee": "Imaizumi", "idiom_or_pun": "ブッ潰す = smash, wipe out", "subtext": null, "eco": null},
+   {"inicio": 42.0, "resolved_subject": "if that's what the old man intends, I follow it", "addressee": "Jinguji", "idiom_or_pun": "従うまで = then I follow, that's all; 本望だ = I couldn't ask for more / I'd die happy", "subtext": "old yakuza loyalty", "eco": "S02_007_0155 Imaizumi: “That's the old man's cell phone, isn't it?”; S20_000_0074 Imaizumi: “We're yakuza, you know.”"}
+  ],
+  "duvidas_de_leitura": [
+   "Who attacks during the exchange is not said (S34_000_0143: “A third party attacked”); Jinguji's line implies Gouzou's side."
+  ]
+ },
+ "EVENT_016": {
+  "bloco_antes": "(film opens S16_038; previous scene S16_037, Hayama Marina: “Even though the rain had stopped, the sullen clouds stayed put.”; notebook S34_000_0146: “Chased Toba to Hayama Marina / Caught up just before departure, but he got away”)",
+  "bloco_depois": "S16_038_0000: “My pack was empty…” (generic); story: S17_000_0018 “Toba would most likely go to ground until the plan was carried out.”",
+  "summary": "Aboard the APOCALYPSE. Toba welcomes Jinguji, who sees what 'war with the world' meant. Toba explains: illegal immigrants once came to make a living, now they come to commit crimes; gangs once split by origin are now organised; Japan's yakuza and police don't get it; so they unify too, 'neocons'. Then: maybe he just wants to break things; someone else will rebuild. Gamou died because he came to them himself, lost his nerve and tried to rat to his bosses: a man who can't make his own place. Jinguji says he may be the same; Toba, maybe he is too, so he wants to smash it all. Toba renews the offer; Jinguji refuses: stubbornness is his only virtue, like the Samurai of New York keeping his form in the minors until the wind changes. 'Total fool.' 'Total fool.' Toba is gone; even the decoded data does not give X-Day, and he will lie low until that moment.",
+  "tone_profile": "Two loners sparring with respect: cynical politics, candid nihilism, then warm, wry banter; ends ominous.",
+  "narrator": "Jinguji (two closing thoughts).",
+  "beats": [
+   {"de": 10.1, "ate": 17.733, "mood": "ironic welcome", "intencao": "the 'war with the world' made real"},
+   {"de": 22.133, "ate": 42.4, "mood": "cool lecture", "intencao": "the Pale Horse's logic"},
+   {"de": 47.9, "ate": 55.4, "mood": "candid nihilism", "intencao": "just break it all"},
+   {"de": 60.333, "ate": 74.233, "mood": "hard questions", "intencao": "murder; why Gamou died"},
+   {"de": 80.167, "ate": 83.6, "mood": "mutual recognition", "intencao": "'maybe I'm the same'"},
+   {"de": 96.333, "ate": 118.967, "mood": "warm, wry banter", "intencao": "second refusal; samurai, minors, wind; 'fool'"},
+   {"de": 131.6, "ate": 135.233, "mood": "ominous", "intencao": "X-Day unknown; Toba goes to ground"}
+  ],
+  "invariants": [
+   "APOCALYPSE (the boat) in capitals; the ruby アポカリプス is only the reading: one name.",
+   "'War with the world' echoes Toba's and Jinguji's earlier lines (S08_039_0255, 0257).",
+   "ネオ・コン = 'neocons', the same word Jinguji used in S16_012_0196.",
+   "Gamou approached them first, got scared, tried to inform on them to his superiors. 手前 = 'himself' (twice), not 'you'.",
+   "80.167 is Jinguji, 83.6 is Toba (see doubts).",
+   "Takei: 'Samurai of New York' (glossary), sent down to the minors (S12_001_0001), keeps his batting form; 'the wind will change' (S20_000_0086).",
+   "大バカだ / 大バカさ: the same word thrown back; a mirrored pair.",
+   "Ｘデー = 'X-Day' (S34_000_0166); unknown even from the decoded MO data.",
+   "Last thought: Toba would go to ground until that day, that hour, that moment (three-step build).",
+   "密入国者 is Toba's word and view: translate without softening or adding."
+  ],
+  "cjk_notes": [
+   {"inicio": 10.1, "resolved_subject": null, "addressee": "Jinguji", "idiom_or_pun": "ようこそ = welcome (aboard)", "subtext": "theatrical", "eco": null},
+   {"inicio": 17.733, "resolved_subject": "what you (Toba) called going to war with the world", "addressee": "Toba", "idiom_or_pun": null, "subtext": null, "eco": "S08_039_0255 Toba: “…you feel like you're at war with the world.”; S08_039_0257 Jinguji: “At war with the world…”"},
+   {"inicio": 22.133, "resolved_subject": "illegal immigrants, in the past", "addressee": "Jinguji", "idiom_or_pun": "密入国者 = illegal immigrants / people smuggled in", "subtext": null, "eco": "S34_000_0145: “to counter foreign criminal syndicates”"},
+   {"inicio": 32.6, "resolved_subject": "gangs once divided by region or country", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": null, "eco": null},
+   {"inicio": 42.4, "resolved_subject": "we (the Pale Horse) unify and organise too", "addressee": "Jinguji", "idiom_or_pun": "ネオ・コン = neocon(s)", "subtext": null, "eco": "S16_012_0196 Jinguji: “Sounds like neocons. Yakuza neocons…”"},
+   {"inicio": 47.9, "resolved_subject": "I (Toba) maybe just want to break things", "addressee": "Jinguji", "idiom_or_pun": "さあな = who knows", "subtext": "answers an unheard question", "eco": "S08_039_0152 Toba: “I want to see the world ruined…”"},
+   {"inicio": 55.4, "resolved_subject": "once it's broken, someone will build something new", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": null, "eco": "S08_039_0157 Toba: “Then we start over from scratch. It won't be us doing it.”"},
+   {"inicio": 67.833, "resolved_subject": "Gamou: he made contact himself, got scared, tried to snitch to his bosses", "addressee": "Jinguji", "idiom_or_pun": "手前から = of his own accord; ビビる = lose one's nerve; チクる = rat; 上 = his superiors (the Meiji-gumi)", "subtext": null, "eco": "S08_039_0092 Toba: “If you don't want to die, you shouldn't come near us in the first place.”"},
+   {"inicio": 74.233, "resolved_subject": "an old guy (like Gamou) who can't make a place for himself", "addressee": "Jinguji", "idiom_or_pun": "手前で手前の居場所を作れねえ = can't carve out his own place; オヤジ = old guy (contempt); 所詮 = in the end", "subtext": null, "eco": null},
+   {"inicio": 80.167, "resolved_subject": "I (Jinguji) might be the same", "addressee": "Toba", "idiom_or_pun": null, "subtext": "the lonely detective recognises himself", "eco": null},
+   {"inicio": 83.6, "resolved_subject": "Toba: maybe me too; that's why I want to break it all", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": null, "eco": null},
+   {"inicio": 96.333, "resolved_subject": "I (Toba) meant it, the recruiting", "addressee": "Jinguji", "idiom_or_pun": "本気だったんだぜ = I was serious", "subtext": null, "eco": "EVENT_009 81.967 (勧誘、かな)"},
+   {"inicio": 101.4, "resolved_subject": "I (Jinguji)", "addressee": "Toba", "idiom_or_pun": "頑固だけが、取り柄 = stubborn is the only thing I've got going for me", "subtext": null, "eco": null},
+   {"inicio": 103.733, "resolved_subject": "you (Jinguji)", "addressee": "Jinguji", "idiom_or_pun": "天然記念物 = a protected species (these days) / a living fossil", "subtext": "teasing", "eco": null},
+   {"inicio": 106.833, "resolved_subject": "call me (Jinguji) the Samurai of New York", "addressee": "Toba", "idiom_or_pun": "ニューヨークのサムライ = Takei's nickname", "subtext": null, "eco": "S08_039_0258 Toba: “…the Samurai of New York.”; S01_000_0031: “The samurai who crossed the ocean, huh…”"},
+   {"inicio": 109.533, "resolved_subject": "he (Takei, and Jinguji by analogy) keeps his form even sent down to the minors", "addressee": "Toba", "idiom_or_pun": "フォーム = batting form", "subtext": null, "eco": "S12_001_0001: “…Takei has been sent down to the minors…”"},
+   {"inicio": 113.2, "resolved_subject": "he believes the wind will change one day", "addressee": "Toba", "idiom_or_pun": "風向きが変わる = the wind changes (luck turns)", "subtext": null, "eco": "S20_000_0086 Jinguji: “…All it takes is a change in the wind.”; EVENT_034 9.867"},
+   {"inicio": 117.1, "resolved_subject": "you (Jinguji)", "addressee": "Jinguji", "idiom_or_pun": "大バカ = total fool (affectionate)", "subtext": null, "eco": null},
+   {"inicio": 118.967, "resolved_subject": "I (Jinguji) am", "addressee": "Toba", "idiom_or_pun": null, "subtext": "accepts it with pride", "eco": null},
+   {"inicio": 131.6, "resolved_subject": "X-Day could not be found", "addressee": null, "idiom_or_pun": "解析データ = the decoded (MO) data; Ｘデー = X-Day", "subtext": null, "eco": "S34_000_0166: “Today was X-Day”"},
+   {"inicio": 135.233, "resolved_subject": "Toba meant to lie low", "addressee": null, "idiom_or_pun": "潜伏する = go to ground / lie low", "subtext": null, "eco": "S17_000_0018: “Toba would most likely go to ground until the plan was carried out.”"}
+  ],
+  "duvidas_de_leitura": [
+   "80.167 '神宮寺？' and 83.6 '鳥羽？': agree with both labels (Toba's 'me too… that's why I want to break it all' echoes his own 47.9).",
+   "47.9 さあな answers something not subtitled (gap 46.9–47.9): check the video for a question from Jinguji."
+  ]
+ },
+ "EVENT_017": {
+  "bloco_antes": "S17_018_0186 Asahina: “If I let you know, Detective, maybe something will change…” / 0187: “I want to bet on that chance… on that miracle…” / 0188: “In a slow voice, Ren began telling the old story of Eddie and his family.”",
+  "bloco_depois": "S17_018_0189: “Probably…” / 0190: “Kuki must have come into the picture back then. Worst time, worst man to run into.”",
+  "summary": "Ren Asahina tells the family's story. Eddie's son, Aiko's father, was in his way a genius on sax, but drank, chased women, beat his family and made them cry. Eddie pitied his son's wife and shielded her; he was kind, too kind, and they soon crossed a line that can't be forgiven. Aiko, barely ten, found out. She ran away again and again, got picked up by the police, turned violent at home, and before anyone noticed was walking her father's road.",
+  "tone_profile": "Somber, gentle, regretful; told secondhand.",
+  "narrator": "Asahina (spoken).",
+  "beats": [
+   {"de": 1.3, "ate": 9.267, "mood": "bitter memory", "intencao": "the father"},
+   {"de": 16.433, "ate": 30.367, "mood": "pained", "intencao": "Eddie's kindness and the affair"},
+   {"de": 35.733, "ate": 49.533, "mood": "sorrowful", "intencao": "Aiko finds out and goes the same way"}
+  ],
+  "invariants": [
+   "Hearsay (らしい) at 9.267 and 30.367: keep 'apparently' / 'from what I heard'.",
+   "The affair is only 'crossing a line that can't be forgiven': do not make it explicit and do not add the later murder-suicide.",
+   "Aiko was 'barely ten' (十歳そこそこ).",
+   "藍子ちゃん = 'Aiko'; Asahina's mellow, informal voice.",
+   "Subject of 42.8 and 49.533 is Aiko, not the father.",
+   "The father played sax."
+  ],
+  "cjk_notes": [
+   {"inicio": 1.3, "resolved_subject": "Eddie's son = Aiko's father", "addressee": "Jinguji", "idiom_or_pun": null, "subtext": null, "eco": null},
+   {"inicio": 5.333, "resolved_subject": "the son", "addressee": "Jinguji", "idiom_or_pun": "ある種、天才的な = a genius of a kind", "subtext": null, "eco": null},
+   {"inicio": 9.267, "resolved_subject": "the son", "addressee": "Jinguji", "idiom_or_pun": "酒に溺れ、女に溺れ = drowned in drink, drowned in women (keep the parallel); 泣かせまくった = made them cry again and again", "subtext": "らしい: hearsay", "eco": null},
+   {"inicio": 16.433, "resolved_subject": "Eddie pitied his son's wife and shielded her", "addressee": "Jinguji", "idiom_or_pun": "不憫に思う = feel sorry for; 息子の嫁 = his son's wife", "subtext": null, "eco": null},
+   {"inicio": 23.767, "resolved_subject": "Eddie", "addressee": "Jinguji", "idiom_or_pun": "優しい… いや、優しすぎた = kind… no, too kind (self-correction)", "subtext": null, "eco": null},
+   {"inicio": 30.367, "resolved_subject": "Eddie and his son's wife", "addressee": "Jinguji", "idiom_or_pun": "許されない一線を越える = cross a line that can't be forgiven", "subtext": "らしい: hearsay", "eco": "S39_022_0013: “…she crossed a line that should never be crossed.”"},
+   {"inicio": 35.733, "resolved_subject": "Aiko found out", "addressee": "Jinguji", "idiom_or_pun": "十歳そこそこ = barely ten", "subtext": null, "eco": "S34_000_0150: “Aiko, ten, found out and became delinquent”"},
+   {"inicio": 42.8, "resolved_subject": "Aiko", "addressee": "Jinguji", "idiom_or_pun": "警察の世話になる = get picked up by the police", "subtext": null, "eco": "S34_000_0097: “Extortion, assault, reckless driving, drugs, etc.”"},
+   {"inicio": 49.533, "resolved_subject": "Aiko walked her father's road", "addressee": "Jinguji", "idiom_or_pun": "いつの間にか = before anyone knew it", "subtext": "she became what she hated", "eco": null}
+  ],
+  "duvidas_de_leitura": []
+ },
+ "EVENT_018": {
+  "bloco_antes": "S18_032_0184: “With that, I steeled myself and slowly began to speak.” / 0185 Jinguji: “The victim… no. Teruyoshi Genda killed himself. And all of you knew it.”",
+  "bloco_depois": "(nothing after in this block; S18_034 continues the deduction: bank hack, the attack on him as an alibi; summary S34_000_0158)",
+  "summary": "Jinguji gives Aiko and the Lifeboat group the core of the truth: Genda had terminal cancer, so he planned to take Kuki down with him; as Kuki's fellow victims they helped; all of them together tried to bring Kuki down at their own cost.",
+  "tone_profile": "Quiet, exact, sorrowful; no triumph.",
+  "narrator": "Jinguji (spoken).",
+  "beats": [
+   {"de": 0.333, "ate": 35.7, "mood": "grave, gentle", "intencao": "state the truth plainly"}
+  ],
+  "invariants": [
+   "Genda's cancer was terminal.",
+   "刺し違える (6.833) and 差し違える (35.7) are the same idea (variant kanji): to bring an enemy down at the cost of one's own life; literally 'stab each other', which fits the knife Genda died on. Same English idea both times.",
+   "同じ被害者 = fellow victims of Kuki's extortion, like Genda.",
+   "君たち = Aiko and the five; 全員で = all of you together.",
+   "Add nothing beyond these lines (wallet, hacking come later)."
+  ],
+  "cjk_notes": [
+   {"inicio": 0.333, "resolved_subject": "Genda", "addressee": "Aiko and the Lifeboat group", "idiom_or_pun": "末期癌 = terminal cancer", "subtext": null, "eco": "S34_000_0152: “Malignant cancer cells had spread through his whole body”"},
+   {"inicio": 6.833, "resolved_subject": "Genda planned to take Kuki down with him", "addressee": "the group", "idiom_or_pun": "刺し違える", "subtext": null, "eco": null},
+   {"inicio": 23.367, "resolved_subject": "you (the group) helped, as fellow victims", "addressee": "the group", "idiom_or_pun": null, "subtext": null, "eco": "S34_000_0114: “The senders included Chau and the others / Extortion or mooching?”"},
+   {"inicio": 35.7, "resolved_subject": "all of you together", "addressee": "the group", "idiom_or_pun": "差し違えようとした (variant of 刺し違える)", "subtext": null, "eco": "S34_000_0159: “So the five and Genda teamed up and carried out the crime”"}
+  ],
+  "duvidas_de_leitura": []
+ },
+ "EVENT_019": {
+  "bloco_antes": "Best fit: S19_033_0000 header “June 26 / Tokyo Detention House” (S34_000_0160: “Kuki was released, but Togashi ordered him to appear before the review board”). Also listed in cenas.json: S18_035_0011 Kumano: “Miyoshi got in touch with me… Suppose we hear the whole story down at the station. All of you.” (followed by dummy lines).",
+  "bloco_depois": "S19_033_0001: “My pack was empty. Luckily, there was a vending machine close by, but…” (generic)",
+  "summary": "Tokyo Detention House. Kuki walks out cleared and gloats at Jinguji: it took one parasite to catch the others; thanks; he'll turn a blind eye now and then. A woman strikes him: 'You're the parasite.' Kuki orders arrests for assault. Kumano, who has hit him too, says that a few years younger he'd land ten more, and tells him why: he is an organisation man for life and loves those who work themselves to the bone inside it, and Kuki dragged them through the mud. Then Togashi tells Kuki the review board sits tomorrow; he must appear, and dismissal won't be the end of it.",
+  "tone_profile": "Cathartic and angry; Kumano's bluster and dignity; Kuki arrogant, then rattled.",
+  "narrator": "none.",
+  "beats": [
+   {"de": 24.533, "ate": 29.9, "mood": "smug", "intencao": "Kuki's gloat"},
+   {"de": 41.3, "ate": 57.467, "mood": "outburst", "intencao": "the blow and Kuki's panic"},
+   {"de": 61.433, "ate": 83.467, "mood": "righteous anger", "intencao": "Kumano's speech"},
+   {"de": 87.933, "ate": 94.967, "mood": "cold justice", "intencao": "Togashi's summons"}
+  ],
+  "invariants": [
+   "ダニ = 'parasite' (Kuki's insult); the woman throws the same word back.",
+   "ダニにはダニ: a parasite (Jinguji, to Kuki) to catch parasites (the Lifeboat group).",
+   "目こぼし = 'turn a blind eye', Kuki's own word earlier (S03_017_0130): ironic reversal.",
+   "暴行傷害の現行犯 = assault, caught in the act.",
+   "Kumano: ワシ, fatherly, blustering; 'five or six years younger', 'ten more' (punches). He is an Inspector striking a Superintendent.",
+   "調査委員会 = 'review board' (S34_000_0160); 出頭 = appear before it.",
+   "免職 = dismissal; Togashi needles.",
+   "Jinguji: 'Kuma…'."
+  ],
+  "cjk_notes": [
+   {"inicio": 24.533, "resolved_subject": "a parasite (Jinguji) against parasites (the group)", "addressee": "Jinguji", "idiom_or_pun": "ダニにはダニ ≈ 'set a thief to catch a thief', with 'parasite'", "subtext": "insult disguised as thanks", "eco": "S31_005_0046 Kuki: “You parasite!”"},
+   {"inicio": 27.133, "resolved_subject": "you (Jinguji) helped me", "addressee": "Jinguji", "idiom_or_pun": "探偵 = 'Detective' (contemptuous)", "subtext": null, "eco": "S10_016_0013 Kuki: “See you around, Detective.”"},
+   {"inicio": 29.9, "resolved_subject": "I (Kuki) will turn a blind eye now and then", "addressee": "Jinguji", "idiom_or_pun": "目こぼし", "subtext": "reversal of his old sneer", "eco": "S03_017_0130 Kuki: “Looking for me to turn a blind eye, are you? Parasite!”"},
+   {"inicio": 41.3, "resolved_subject": "you (Kuki) are the parasite", "addressee": "Kuki", "idiom_or_pun": "ダニはあなたよ", "subtext": "she strikes him", "eco": null},
+   {"inicio": 53.667, "resolved_subject": "this is assault, in the act", "addressee": "the officers around", "idiom_or_pun": "暴行傷害の現行犯", "subtext": "panic", "eco": "glossary 現行犯 = arrest in the act"},
+   {"inicio": 57.467, "resolved_subject": "these people (the woman and Kumano, or the group)", "addressee": "the officers", "idiom_or_pun": "こいつら", "subtext": null, "eco": null},
+   {"inicio": 61.433, "resolved_subject": "I (Kumano) would hit you ten more times", "addressee": "Kuki", "idiom_or_pun": "見舞う = land a blow; このワシが = me, old as I am", "subtext": "he has just hit Kuki", "eco": null},
+   {"inicio": 68.9, "resolved_subject": "I (Kumano) am an organisation man; I can never drop out", "addressee": "Kuki", "idiom_or_pun": "ドロップアウト = drop out", "subtext": "implicit contrast with Jinguji, who works alone", "eco": null},
+   {"inicio": 73.2, "resolved_subject": "I (Kumano) love those who work themselves to the bone inside the organisation", "addressee": "Kuki", "idiom_or_pun": "身を粉にして働く = work oneself to the bone; 愛しとる = Kumano's 〜とる", "subtext": null, "eco": null},
+   {"inicio": 79.067, "resolved_subject": "you (Kuki) dirtied them", "addressee": "Kuki", "idiom_or_pun": "泥を塗る = drag through the mud / disgrace", "subtext": null, "eco": null},
+   {"inicio": 83.467, "resolved_subject": null, "addressee": "Kumano", "idiom_or_pun": null, "subtext": "moved", "eco": null},
+   {"inicio": 87.933, "resolved_subject": "your (Kuki's) review board meets tomorrow", "addressee": "Kuki", "idiom_or_pun": "出頭してもらう = you'll have to appear", "subtext": null, "eco": "S34_000_0160: “Togashi ordered him to appear before the review board”"},
+   {"inicio": 94.967, "resolved_subject": "don't think you'll get off with dismissal", "addressee": "Kuki", "idiom_or_pun": "免職なんぞで済む; 覚悟しとけ = brace yourself", "subtext": null, "eco": "S34_000_0161: “Kuki was dismissed, then arrested”"}
+  ],
+  "duvidas_de_leitura": [
+   "Placement: content matches S19_033 (detention house, June 26), not S18_035.",
+   "41.3 'woman (Emiko?)': Emiko is plausible (she stole Kuki's wallet), but Aiko (blackmailed by Kuki) or Youko fit too. The text does not say; check the video.",
+   "87.933 and 94.967 'Togashi?': agree (internal affairs; S34_000_0160)."
+  ]
+ },
+ "EVENT_020": {
+  "bloco_antes": "S19_025_0000: “Holding down my unease, I stepped into Studio Bird.”",
+  "bloco_depois": "S19_025_0001 Jinguji: “So ‘Blue Over the Blue’ was made here… In this studio…” / 0002 Aiko: “…” / 0003: “Why… are you… here…”",
+  "summary": "Studio Bird, Ichigaya. Aiko, near suicide (S34_000_0164), says she can't die yet: not until she lets Eddie hear the song.",
+  "tone_profile": "Hushed, fragile, private.",
+  "narrator": "none.",
+  "beats": [
+   {"de": 15.833, "ate": 18.767, "mood": "fragile resolve", "intencao": "she holds herself back from dying"}
+  ],
+  "invariants": [
+   "Aiko speaks casually (よ), not in her cold formal register: probably to herself, not to Jinguji.",
+   "曲 = the song ('Blue Over the Blue'), not named here.",
+   "Eddie is still alive (he dies later with Aiko beside him: S34_000_0165)."
+  ],
+  "cjk_notes": [
+   {"inicio": 15.833, "resolved_subject": "I (Aiko) can't die yet", "addressee": "herself (or Eddie)", "idiom_or_pun": null, "subtext": "she has been thinking of dying", "eco": "S19_025_0043 Chau: “Please, Aiko, don't die!”; S34_000_0164: “Persuaded Aiko, who was on the verge of suicide”"},
+   {"inicio": 18.767, "resolved_subject": "until I let Eddie hear the song", "addressee": "herself (or Eddie)", "idiom_or_pun": "聞かせる = let him hear", "subtext": null, "eco": null}
+  ],
+  "duvidas_de_leitura": [
+   "Placement: listed at the start of S19_025, but right after it she asks why Jinguji is here and later says she hates the song (S19_025_0025). If the line belongs at the end of the scene (answering 'don't die') or at the hospital, the subtext changes. Check the video."
+  ]
+ },
+ "EVENT_022": {
+  "bloco_antes": "S20_003_0000: “Hm…?” / 0001: “Who's there…?” (morning, his office)",
+  "bloco_depois": "S20_003_0002: “The pack was empty…” (generic); later S20_003_0120 Jinguji: “Youko…”, 0121–0126 she gives up New York and comes back.",
+  "summary": "Epilogue morning: someone is in the office. It's Youko: 'Good morning, Boss.' He can only say her name. He had thought he would never see her again.",
+  "tone_profile": "Hushed surprise, restrained emotion.",
+  "narrator": "Jinguji (closing thought).",
+  "beats": [
+   {"de": 6.6, "ate": 13.067, "mood": "quiet astonishment", "intencao": "reunion"}
+  ],
+  "invariants": [
+   "先生 = 'Boss'; 洋子君 = 'Youko'.",
+   "The thought is about a past belief: he'd thought he'd never see her again.",
+   "Do not anticipate that she stays (said later, S20_003_0122–0126)."
+  ],
+  "cjk_notes": [
+   {"inicio": 6.6, "resolved_subject": null, "addressee": "Jinguji", "idiom_or_pun": "お早うございます = good morning", "subtext": "her old routine, as if nothing happened", "eco": null},
+   {"inicio": 10.3, "resolved_subject": null, "addressee": "Youko", "idiom_or_pun": null, "subtext": "speechless", "eco": "S20_003_0120: “Youko…”"},
+   {"inicio": 13.067, "resolved_subject": "I (Jinguji) would never see her again", "addressee": null, "idiom_or_pun": "そう思っていた = I had thought", "subtext": null, "eco": null}
+  ],
+  "duvidas_de_leitura": []
+ },
+ "EVENT_023": {
+  "nota": "Not speech: end credits rolling (0–310 s), cast and staff. Not transcribed yet; whether to subtitle them is her decision. If yes: real names in the usual reading (decision 2026-12-18, as S39_028); roles in plain English. Box caixas.json: null."
+ },
+ "EVENT_024": {
+  "bloco_antes": "S06_038_0258 Jinguji: “I just want to see him. Before I start work…” / 0259 Shimizu: “All right. I'll show you the way.”",
+  "bloco_depois": "S06_038_0260 Shimizu: “Mr. Jinguji, how did it go?” / 0261 Jinguji: “Well, Dr. Ishigami told me a lot. Thank you.”",
+  "summary": "ICU, Seihokudai General Hospital: Eddie sings in his coma; a woman is watching him, notices Jinguji and leaves (S34_000_0071). What stays with him: sharp, gleaming, cold. A woman like a blade. Who was she?",
+  "tone_profile": "Noir portrait, cool and intrigued.",
+  "narrator": "Jinguji.",
+  "beats": [
+   {"de": 19.133, "ate": 27.2, "mood": "chill, curiosity", "intencao": "the unknown woman"}
+  ],
+  "invariants": [
+   "The woman is unknown to him (she is Aiko, found later from the visitor list: S34_000_0090). Do not name or hint.",
+   "Subject of 鋭く光って、冷えていた is unstated: her eyes/gaze. The line begins mid-thought with ・・・.",
+   "刃物のような女 = a woman like a blade.",
+   "Past tense."
+  ],
+  "cjk_notes": [
+   {"inicio": 19.133, "resolved_subject": "her eyes (implied)", "addressee": null, "idiom_or_pun": "鋭く光って、冷えていた = gleamed sharp, and were cold", "subtext": "the blade image builds", "eco": null},
+   {"inicio": 23.033, "resolved_subject": "the woman", "addressee": null, "idiom_or_pun": "刃物のような女", "subtext": null, "eco": "S09_050_0114 (Jinguji later, on Aiko): “So the sharp blade was still cold…”"},
+   {"inicio": 27.2, "resolved_subject": "the woman", "addressee": null, "idiom_or_pun": null, "subtext": "rhetorical", "eco": null}
+  ],
+  "duvidas_de_leitura": []
+ },
+ "EVENT_028": {
+  "nota": "Not speech: end credits for the other ending (0–310 s); fonte.json says the same roll as EVENT_023, differences not checked. Same decision as EVENT_023."
+ },
+ "EVENT_031": {
+  "nota": "Not speech: fiction disclaimer before the game (box caixas.json [90,170,540,330]). Standard English formula: this story is fiction; all persons and organisations in it are fictitious and unrelated to real ones."
+ },
+ "EVENT_032": {
+  "bloco_antes": "S18_034_0000 Jinguji: “If I'm wrong, tell me I'm wrong.” / 0001 Emiko “…” / 0002 Yabunaka “…” / 0003 Takashina “…”",
+  "bloco_depois": "S18_034_0004 Jinguji: “It'd be easy for you, wouldn't it, Mr. Saiga? Slipping into your old workplace…” / 0006: “Though even you couldn't go as far as making a bankbook…”",
+  "summary": "Jinguji continues the deduction: and Kuki's account was created by hacking into the bank.",
+  "tone_profile": "Quiet, exact.",
+  "narrator": "Jinguji (spoken).",
+  "beats": [
+   {"de": 0.6, "ate": 2.733, "mood": "measured", "intencao": "one more piece of the deduction"}
+  ],
+  "invariants": [
+   "One sentence split in two subtitles.",
+   "Subject of 作った is unstated ('was set up'); Saiga is named only in the next game line.",
+   "ハッキング = hacking (S34_000_0158).",
+   "九鬼の口座 = Kuki's account (Tokyo Shinjuku Bank)."
+  ],
+  "cjk_notes": [
+   {"inicio": 0.6, "resolved_subject": "Kuki's account", "addressee": "the group", "idiom_or_pun": null, "subtext": "sentence continues", "eco": "S34_000_0114: “…into Kuki's Tokyo Shinjuku Bank account”"},
+   {"inicio": 2.733, "resolved_subject": "(unstated) the account was made by hacking the bank", "addressee": "the group", "idiom_or_pun": null, "subtext": null, "eco": "S34_000_0158: “Hacked the bank to create a fictitious account / That's why there was no bankbook”"}
+  ],
+  "duvidas_de_leitura": []
+ },
+ "EVENT_033": {
+  "bloco_antes": "S19_025_0050 Youko: “And Aiko… by saving everyone, you were saving yourself as well.” / 0051: “Isn't that right?”",
+  "bloco_depois": "S19_025_0052 (generic no-smoking lines); story: Eddie dies with Aiko beside him (S34_000_0165), SO-WHAT's last show, the call from Kuma (S34_000_0166).",
+  "summary": "Aiko breaks down: she'll never forgive them, Eddie, Papa, Mama, never. Jinguji hears 'I love you, I love you' in it. Later, after Eddie's death and SO-WHAT's last show, Kumano calls: Toba of the Pale Horse is dead. Today was X-Day, apparently, but nothing happened: a circular went out and their moves were shut down.",
+  "tone_profile": "Raw grief hiding love; then flat, ominous news.",
+  "narrator": "Jinguji (one thought); Kumano on the phone.",
+  "beats": [
+   {"de": 1.067, "ate": 11.4, "mood": "anguish, hidden love", "intencao": "'never forgive' that means love"},
+   {"de": 81.033, "ate": 92.933, "mood": "sober, ominous", "intencao": "Toba's death; the failed X-Day"}
+  ],
+  "invariants": [
+   "Aiko says 'I'll never forgive' (許すもんですか, three times); Jinguji hears 'I love you' (愛してる, twice). Keep both literal so the irony works.",
+   "Order as she says it: Eddie, Papa, Mama (glossary パパ = Dad, ママ = Mom).",
+   "Kumano: ワシ; 神宮寺君 = 'Jinguji'; 'It's me, Kumano'.",
+   "Toba of the Pale Horse is dead; the killer is not named.",
+   "Ｘデー = 'X-Day'; nothing happened.",
+   "回状 = a circular (letter sent round the gangs, like an expulsion notice); 動きが封じられた: who was shut down is unsaid (notebook: 'his')."
+  ],
+  "cjk_notes": [
+   {"inicio": 1.067, "resolved_subject": "I (Aiko) will never forgive Eddie, Papa, Mama", "addressee": "no one / herself", "idiom_or_pun": "許すもんですか = I'll never forgive (them); パパ / ママ = childlike Dad / Mom", "subtext": "hate that is love", "eco": "S19_025_0017 Aiko: “I'll never… forgive them…”; S19_025_0029: “Not even when Mom and Dad died…”"},
+   {"inicio": 7.667, "resolved_subject": "Aiko", "addressee": null, "idiom_or_pun": null, "subtext": "repetition breaking down", "eco": null},
+   {"inicio": 11.4, "resolved_subject": "what I (Jinguji) heard in her words", "addressee": null, "idiom_or_pun": "そう、俺には聞こえた = that's how it sounded to me", "subtext": "hatred as love", "eco": "S19_025_0038 Emiko: “…that anyone who's never hated and suffered can't ever truly love.”"},
+   {"inicio": 81.033, "resolved_subject": "Toba is dead", "addressee": "Jinguji", "idiom_or_pun": "ワシだ = it's me", "subtext": null, "eco": "S34_000_0166: “Heard that Toba is dead”"},
+   {"inicio": 88.0, "resolved_subject": "today was X-Day", "addressee": "Jinguji", "idiom_or_pun": "だったらしい = apparently", "subtext": null, "eco": "S34_000_0166: “Today was X-Day”"},
+   {"inicio": 92.933, "resolved_subject": "(unstated: Toba / the Pale Horse) was boxed in", "addressee": "Jinguji", "idiom_or_pun": "回状が出される = a circular went out; 動きを封じる = shut down someone's moves", "subtext": null, "eco": "S34_000_0166: “A circular went out, his movements were sealed, and he was attacked”"}
+  ],
+  "duvidas_de_leitura": [
+   "92.933: whose movements were sealed is unsaid; notebook says 'his' (Toba). A neutral wording is safest."
+  ]
+ },
+ "EVENT_034": {
+  "bloco_antes": "S20_003_0132 (target) TV / 0133: “This was no time for that. Besides…” (office, after Youko's return)",
+  "bloco_depois": "S20_003_0134 (target) Youko / 0135: “She'd already set about cleaning, with a practiced hand…”",
+  "summary": "Ending. TV: Takei, back in the majors, hits a grand slam in his first at-bat; asked how he feels, he says maybe the wind has changed. Jinguji tells the dead Toba: he's back. The stray cat appears; Youko asks it where it came from. Jinguji says 'welcome back', then covers it: the milk's in the fridge, the cat food on the shelf. Youko asks the cat's name: 'It's a cat.' She'll name it herself. Jinguji notes how different her attitude is, compared with how he gets treated.",
+  "tone_profile": "Light, warm, quietly happy ending; dry humour.",
+  "narrator": "Jinguji (last thought).",
+  "beats": [
+   {"de": 0.0, "ate": 9.867, "mood": "exuberant TV", "intencao": "Takei's comeback"},
+   {"de": 13.067, "ate": 13.067, "mood": "quiet, wistful", "intencao": "to Toba"},
+   {"de": 16.7, "ate": 33.9, "mood": "gentle comedy", "intencao": "Youko, the cat, 'welcome back'"},
+   {"de": 37.733, "ate": 48.033, "mood": "warm banter", "intencao": "naming the cat"}
+  ],
+  "invariants": [
+   "0.0 is the TV caption, not speech (on-screen box caixas.json [0,0,330,190]); it overlaps the announcer (2.533, 4.833): a technical choice for pass 2.",
+   "復活 = comeback / bounce back: Jinguji's line to Toba echoes Toba's “He'll bounce back. He's sure to.” (S08_039_0260).",
+   "Takei is 'the Samurai'; 満塁ホームラン = grand slam; first at-bat back in the majors.",
+   "Takei's 風向き line echoes EVENT_016 113.2 and S20_000_0086.",
+   "君 at 20.633 = the cat.",
+   "お帰り is ambiguous on purpose (to Youko or to the cat); her え？ and his cover-up depend on it.",
+   "猫だよ echoes “A cat is a cat.” (S01_003_0144): the cat has no name.",
+   "Youko: 'Boss'; polite to him, cooing to the cat.",
+   "やれやれ = 'Good grief' (S01_000_0006)."
+  ],
+  "cjk_notes": [
+   {"inicio": 0.0, "resolved_subject": "Takei", "addressee": null, "idiom_or_pun": "サムライ完全復活 = the Samurai is fully back; 満塁ホームラン = grand slam", "subtext": "TV caption, not speech", "eco": "S01_000_0031: “The samurai who crossed the ocean, huh…”"},
+   {"inicio": 4.833, "resolved_subject": "Takei hit a grand slam", "addressee": "viewers / Takei", "idiom_or_pun": "メジャー復帰第一打席 = first at-bat back in the majors", "subtext": null, "eco": "S12_001_0001: “…Takei has been sent down to the minors…”"},
+   {"inicio": 9.867, "resolved_subject": "the wind", "addressee": "the reporter", "idiom_or_pun": "〜んじゃないスかね = casual athlete talk ('guess the wind changed, huh?')", "subtext": null, "eco": "S20_000_0086 Jinguji: “…All it takes is a change in the wind.”; EVENT_016 113.2"},
+   {"inicio": 13.067, "resolved_subject": "he (Takei) bounced back", "addressee": "Toba (dead), aloud to himself", "idiom_or_pun": null, "subtext": "farewell to Toba", "eco": "S08_039_0260 Toba: “He'll bounce back. He's sure to. And then he'll win…”"},
+   {"inicio": 20.633, "resolved_subject": "you (the cat)", "addressee": "the cat", "idiom_or_pun": "君 = you (to an animal: 'little guy')", "subtext": null, "eco": null},
+   {"inicio": 25.467, "resolved_subject": null, "addressee": "ambiguous: Youko or the cat", "idiom_or_pun": "お帰り = welcome back / welcome home", "subtext": "his real feeling slips out", "eco": null},
+   {"inicio": 29.433, "resolved_subject": "milk in the fridge, cat food on the shelf", "addressee": "Youko", "idiom_or_pun": "いや = I mean / never mind", "subtext": "deflects", "eco": null},
+   {"inicio": 37.733, "resolved_subject": "the cat's name", "addressee": "Jinguji", "idiom_or_pun": "この子 = this little one", "subtext": null, "eco": null},
+   {"inicio": 40.133, "resolved_subject": "it's (just) a cat", "addressee": "Youko", "idiom_or_pun": null, "subtext": "deadpan", "eco": "S01_003_0144: “…What did it matter? A cat is a cat.”"},
+   {"inicio": 41.867, "resolved_subject": "I (Youko) will name you", "addressee": "Jinguji, then the cat (つけてあげるわね)", "idiom_or_pun": "そんなあ = oh, come on", "subtext": null, "eco": null},
+   {"inicio": 48.033, "resolved_subject": "her attitude toward the cat vs. toward me", "addressee": null, "idiom_or_pun": "やれやれ", "subtext": "amused, a little jealous", "eco": "S01_000_0006: “Good grief…”"}
+  ],
+  "duvidas_de_leitura": [
+   "48.033 全然態度が違うな。俺に対してと: most likely Youko's tone (sweet to the cat, scolding with him); it could also be the cat's attitude. A wording that fits both is safest.",
+   "25.467 お帰り: the target is ambiguous in Japanese; the joke works best if English keeps it so."
+  ]
+ }
+}

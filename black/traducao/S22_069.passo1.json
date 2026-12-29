@@ -1,0 +1,99 @@
+{
+ "summary": "Hazuki's desk contents: the drawer opens, Bankbook (name Hazuki Ninomiya; no cash card, she must carry it), Stationery Set (nothing useful), Memo Pad (a third of the pages torn out), Diary (blank). End-of-search prompt follows the bankbook.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "quiet satisfaction",
+   "pacing_hint": "'Okay, it's open.' then the bankbook"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0051",
+   "mood": "procedural, repeats",
+   "pacing_hint": "bankbook reprise plus end-of-search prompt or 'still more to check'"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0060",
+   "mood": "flat, no leads",
+   "pacing_hint": "stationery set: unused paper, nothing else"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0062",
+   "mood": "mildly curious",
+   "pacing_hint": "memo pad: a third of pages torn out"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0080",
+   "mood": "hopeful then deflated",
+   "pacing_hint": "diary: 'A diary!' then blank pages"
+  }
+ ],
+ "invariants": [
+  "The bankbook is a bank passbook in the name Hazuki Ninomiya; no cash card is found, so she probably carries it (0002-0003); it should help trace her movements (0004). The 'Bankbook' item and this scene must match.",
+  "The stationery set has a few unused sheets and three envelopes; no unfinished letter and no indentations from writing (0053-0054).",
+  "The memo pad with a fancy character has about one third of its pages gone, probably used and torn off (0062).",
+  "The diary is blank (0067); her real diary is in the notebook (S22_067 mentions it)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'よし、開いた。' = he has just unlocked the drawer with the key; short and satisfied."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'さて…' = 'Well…', beginning of the end-of-search question when everything is checked."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "根気よく = patiently; he will keep searching other places.",
+   "subtext": null
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sudden excitement at the word 'diary', then deflation at 0067; keep the beat."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ファンシー = 'fancy' character goods (cute, girly stationery in Japanese usage).",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キャッシュカード = cash card (ATM card), as in the glossary.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

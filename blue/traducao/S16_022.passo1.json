@@ -1,0 +1,30 @@
+{
+ "summary": "Ichibangai in Kabukicho, crowded as ever, and the antique shop Garandou noticed on the street. No cigarette purchase here (a pack from the vending machine). Look-around boxes on the street, shops and signs; the shop was once in Nakano.",
+ "tone_profile": "Dry, observant nostalgia for the street he knows by heart; mild gloom about signs nobody looks at.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "familiar",
+   "pacing_hint": "arrival captions"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0121",
+   "mood": "idle",
+   "pacing_hint": "vending machine, shared reflections and menus; independent branches"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0147",
+   "mood": "wry",
+   "pacing_hint": "look-around boxes; Garandou boxes at the end"
+  }
+ ],
+ "invariants": [
+  "Jinguji bought his usual red pack from a vending machine.",
+  "Garandou is an antique shop in Kabukicho."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

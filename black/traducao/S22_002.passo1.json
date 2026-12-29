@@ -1,0 +1,49 @@
+{
+ "summary": "Study: coat hanger, door.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0012",
+   "mood": "wry",
+   "pacing_hint": "hanger; summer joke"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0018",
+   "mood": "wry",
+   "pacing_hint": "door; fourth-wall joke; soundproofing annoys Youko"
+  }
+ ],
+ "invariants": [
+  "Youko recommended the coat hanger as interior decoration.",
+  "This door leads to the work area."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-aware aside: who is he even talking to? (the player)."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke about using it as a laundry pole in summer."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,45 @@
+{
+ "summary": "Nitta Auto Repair, outside the shop. Mostly prefilled lines, plus refusal to go in, choices to go to Mitsuki's apartment or Shimizusou.",
+ "tone_profile": "Neutral, routine.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0073",
+   "mood": "routine",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "He told Mitsuki everything he meant to; he will let her think and not contact her for now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "He won't interrupt the workers: no time."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Heads to Mitsuki's building (Sun Royal Okubo)."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'I told her everything. She needs time to think. I'll keep from contacting her for the time being.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

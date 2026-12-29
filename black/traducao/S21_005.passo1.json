@@ -1,0 +1,126 @@
+{
+ "summary": "A low-spirited version of the phone menu: Jinguji calls Youko, Kumano, Hazuki, Ninomiya, Kasumi and Fumie with nothing to say, mumbles that it's nothing and hangs up, or lets Ninomiya and Fumie answer his idle check-in. No reason is given for his mood. Each refusal says he no longer feels like calling.",
+ "tone_profile": "Subdued, restrained. Short broken lines, ellipses, apologies. Others answer with surprised concern. Narration flat and tired.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral, menu",
+   "pacing_hint": "one box each"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0024",
+   "mood": "subdued, awkward",
+   "pacing_hint": "Jinguji can't find words; others react with concern"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0049",
+   "mood": "subdued, awkward",
+   "pacing_hint": "same on Kumano and Hazuki"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0062",
+   "mood": "polite, flat",
+   "pacing_hint": "Ninomiya: formal, brief"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0092",
+   "mood": "subdued",
+   "pacing_hint": "Kasumi, Fumie; refusals and labels"
+  }
+ ],
+ "invariants": [
+  "The cause of his low mood is never stated; do not explain or invent one.",
+  "0011: he admits the call was a bad joke and hangs up; 0032, 0044: 'nothing, no real reason'.",
+  "0055-0056: Ninomiya is at home today; the police investigation has paused for now; Jinguji calls just to ask that.",
+  "0084-0085: Fumie has learned nothing new about her son."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "flat, quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He speaks as if he has nothing to say."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, startled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悪ふざけが過ぎた = 'I took the joke too far'",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "御苑です = 'Misono speaking'",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "葉月 = Hazuki bare, rare for him, soft",
+   "subtext": null
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks whether the police questioning has let up."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'for the moment / as far as I can', not a filler",
+   "subtext": null
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He apologises that he should have been the one to call."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

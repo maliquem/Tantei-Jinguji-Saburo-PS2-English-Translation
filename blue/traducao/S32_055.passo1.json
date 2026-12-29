@@ -1,0 +1,40 @@
+{
+ "summary": "Business cards (Gamou's rounds, all Kabukicho shops), cash (looks like collected protection money, though little), table.",
+ "tone_profile": "Tense, hushed, clinical: Jinguji alone in the dark with the body, thinking like a detective; short sentences, dry understatement, unease under the calm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "tense",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Setting: Gamou's apartment, dark, rainy night. Jinguji was knocked out, woke beside Gamou's body, and is searching before calling the police. He will not turn on the light and wants to leave no traces.",
+  "Gamou is dead (shot with a pistol); who did it and why stay unknown. Jinguji does not know why he himself was left alive. Do not guess the culprit.",
+  "The people who hit Gamou and Jinguji left and shut the door behind them; the door was open when Jinguji came in.",
+  "Same object = same English name in every box and every block (targets shared across S32_040-064).",
+  "All cards belong to shops in Kabukicho."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same pause prompt as S32_040 0000-0005."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: the man who squeezed shops ended up like this; trails off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

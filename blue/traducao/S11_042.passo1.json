@@ -1,0 +1,40 @@
+{
+ "summary": "Inside Garandou at night. Same structure as S11_039 (shopkeeper greeting, antiques, netsuke); unready boxes are the surroundings text and a few antique target lines. Mood: nostalgic, appreciation of old things, price shock.",
+ "tone_profile": "Warm and nostalgic, with a dry aside about throwaway culture.",
+ "beats": [
+  {
+   "start_line_id": "S11_042_0003",
+   "end_line_id": "S11_042_0005",
+   "mood": "mild",
+   "pacing_hint": "mail arrives; shopkeeper greets"
+  },
+  {
+   "start_line_id": "S11_042_0342",
+   "end_line_id": "S11_042_0347",
+   "mood": "nostalgic",
+   "pacing_hint": "short observations on old goods"
+  },
+  {
+   "start_line_id": "S11_042_0348",
+   "end_line_id": "S11_042_0385",
+   "mood": "wry",
+   "pacing_hint": "same antique target boxes as S11_039"
+  }
+ ],
+ "invariants": [
+  "Same shop and shopkeeper as S11_039; nighttime visit.",
+  "Surroundings boxes differ from S11_039 (they talk about old things being thrown away now)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_042_0345",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "古い物は捨てる時代 = an age of throwing old things away",
+   "subtext": "he values shops like this; but leaning on the past is also unwise (0346 the next box says relying on the past is unwise too)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

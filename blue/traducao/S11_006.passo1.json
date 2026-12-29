@@ -1,0 +1,87 @@
+{
+ "summary": "Night, Jinguji comes home to the office-home: the cat greets him or ignores him, he sets out cat food and takes beer to the study, cigarette branches, then look-around texts for the room, table, window with blinds, phone and cat.",
+ "tone_profile": "Quiet, lonely, a little fond. Dry self-mockery about drinking away fatigue. Present tense for thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "weary, tender",
+   "pacing_hint": "cat greeting, then the beer plan"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0171",
+   "mood": "routine",
+   "pacing_hint": "cigarette branches and fixed phrases"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0200",
+   "mood": "still, melancholy",
+   "pacing_hint": "night look-arounds, one or two boxes per target"
+  }
+ ],
+ "invariants": [
+  "Jinguji feeds the cat first, then goes to the study with a few cans of beer.",
+  "In 0009 相棒 is the beer cans (his companion tonight); elsewhere 相棒 is the cat.",
+  "The office feels empty and large since 彼女 (Youko) left; unnamed, no explanation.",
+  "Same fixed phrases as S11_001 for the cigarette and 'Meow' lines."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "返事はなし・・・か",
+   "subtext": "The cat does not answer his 'I'm home'; やれやれ = Good grief."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "缶ビールを相棒に",
+   "subtext": "He sets out cat food, then takes beer to the study as his company: 相棒 (usually the cat) is used for the beer cans. Keep the companion joke, e.g. 'the beer as my partner'."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ごまかしておかない",
+   "subtext": "Drown the tiredness in alcohol while he still can."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "彼女がいた時",
+   "subtext": "彼女 = Youko; the office felt smaller when she was there. Unnamed; why she left is not said."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "こんな遅くには",
+   "subtext": "He prays the phone will not ring this late."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "随分、太った",
+   "subtext": "The cat has gotten fat; he'll cut its portions."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

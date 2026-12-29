@@ -1,0 +1,147 @@
+{
+ "summary": "Shinjuku Station South Exit, in front of the big screen, night. Hazy air, electronic lights. Jinguji buys cigarettes (or cannot afford them), smokes, recaps the Eddie case in the same shared thoughts as S08_010, and keeps listening for the sax he cannot place. Targets: surroundings, the monitor, Shinjuku Station, the buildings.",
+ "tone_profile": "Dry, solitary narration; hazy, dreamy night images; one quiet note of loneliness (he has not laughed over a drink in a long time).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "hazy, dreamy",
+   "pacing_hint": "mist and electronic light; the cigarette purchase boxes are short variants"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0054",
+   "mood": "thoughtful, uneasy",
+   "pacing_hint": "shared recap thoughts about the Eddie case, same as S08_010"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0121",
+   "mood": "idle",
+   "pacing_hint": "smoking, crowd noise, menus"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0164",
+   "mood": "lonely, observant",
+   "pacing_hint": "targets: surroundings, monitor, station, buildings; each ends on the sax not being here"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Boxes 0015-0054 are the same text as S08_010/0030-0069 (shared).",
+  "The big screen is at the South Exit of Shinjuku Station; whether it is the Alta screen is not said.",
+  "The sax he cannot place is not given a location here.",
+  "'Surroundings' target: true quiet comes only hours after the station lights go out."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the area",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「靄」 = haze; 湿度 = humidity; hazy scenery under the big screen"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「真の静寂」 = true silence",
+   "subtext": "silence arrives only some hours after the station lights go out"
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has not laughed over drinks in a long while: loneliness; 「久しく」 = for ages"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sax warmth is missing from this damp air; he cannot recall where he heard it"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the melody he just heard and the sax tone overlap in his head"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "the monitor",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "when the monitor is switched off late at night, the place turns lonely"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sax he remembers did not come from this monitor's sound"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "commuters",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「新宿の灯りを求め」 = seeking the lights of Shinjuku",
+   "subtext": "plenty of people still getting off trains at this hour"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wonders whether anyone in this crowd knows the sax he is looking for"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "the crowd",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "far more people go up to the ticket gate than come down the stairs; evening commute direction"
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is curious how buildings this large are built"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "the buildings",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "「無機質な壁」 = lifeless walls",
+   "subtext": "glittering windows now, dark cold walls after closing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,312 @@
+{
+ "summary": "Phone menu, part 2. Calls: Youko at the office (while Jinguji is out on the Ninomiya hospital case; if he calls her while at the office, she asks if he is playing around), Kobayashi, Kumano or Miyoshi at Yodobashi (Kobayashi mentions the scandal at the Setagaya hospital; Kumano chat; Miyoshi pulled into a lecture), Hazuki, Ninomiya's house, Manami or Kasumi at Bar Kasumi (after a recent visit), and Fumie Kitagawa (worried mother of Takehiko). Also refusals when the call was just made, and menu labels.",
+ "tone_profile": "Warm and comic. Youko is gentle and teasing; Kobayashi loud and rude; Kumano fatherly with 'Fofo'; Miyoshi dry; Hazuki flat and cheeky; Manami chiding; Fumie tearful and grateful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0058",
+   "mood": "gentle, teasing",
+   "pacing_hint": "calls to Youko with three situations; the 'am I playing?' branch (0044-0055) is a small comic scold"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0114",
+   "mood": "gentle",
+   "pacing_hint": "repeat set of the Youko calls under a different menu path; the office pick-up differs ('Misono here' in 0074)"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0201",
+   "mood": "comic, concerned",
+   "pacing_hint": "Yodobashi calls (Kobayashi, Kumano, Miyoshi), then Hazuki's cold shoulder, then Ninomiya's housekeeper; refusals"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0262",
+   "mood": "cozy",
+   "pacing_hint": "Bar Kasumi calls after he has already visited: Manami chiding, Kasumi glad"
+  },
+  {
+   "start_line_id": "0263",
+   "end_line_id": "0321",
+   "mood": "tender, sad",
+   "pacing_hint": "Fumie calls; the second call makes her cry about Takehiko; menu labels at the end"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Time is the Ninomiya hospital case: he is out working on it (Youko thinks he is heading to the hospital; 'babysitting' = looking after Hazuki, who is with him at the hospital).",
+  "Jinguji tells Youko he is 'on his way to the hospital' in one branch (not yet arrived), 'arrived, starting the investigation' in another, 'progress close to nothing' in another.",
+  "0044-0055: calling Youko with no reason, apparently from the same building. Youko asks if he is playing; he admits he wanted to talk by phone; two endings (go to work / do you dislike talking face to face?).",
+  "Kobayashi says Kumano is out on his rounds and mentions a scandal at a hospital in Setagaya (Ninomiya General Hospital); his remark is tactless and Jinguji rebukes him; Kobayashi retracts. Do not reveal what the scandal is.",
+  "Kumano is close to retirement (定年間近). Jinguji calls him 'Kuma'; Kumano calls him 'Jinguji'.",
+  "Hazuki is physically in the office (同じ事務所の中にいる) in 0179 but in the hospital branch the cell phone is off (0186); she calls him Jinguji-san without a title.",
+  "Ninomiya's housekeeper says 'master' is busy (the hospital scandal); Jinguji only leaves word.",
+  "Fumie Kitagawa is the mother of the dead Takehiko (from Innocent Black); Jinguji is working on something for her and asks about her son. She says Takehiko is in heaven (0309).",
+  "The female caller in 0192 is not named: 'the lady of the house / a woman'.",
+  "Phone-number labels 0202, 0264, 0265, 0319-0321 are menu labels: Touko Himuro, Reika, SV Staff, Mitsuki Kitagawa, Mikasa House, Aoba Life Insurance."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お疲れさまです",
+   "subtext": "Standard greeting to someone out working; render naturally ('Hi, Boss. Hard at work?' style), not 'You must be tired'."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お守り",
+   "subtext": "'Babysitting': he has to look after Hazuki (a teenager) at the hospital; 0011 Youko says Hazuki would be angry to hear this."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君",
+   "subtext": "Uses 'Youko' without a title."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "遊んでますか",
+   "subtext": "'Are you messing around?' She is gently exasperated because he is calling from the same building."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If you are up, come to the workplace (the office) quickly': she treats the call as a lazy-morning prank."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, hurt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Half-joking: 'Do you hate talking to me face to face?'"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Youko",
+   "addressee": "caller",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "御苑です",
+   "subtext": "She answers with her surname 'Misono speaking' instead of the agency name; the box is the pick-up, not 'Garden'."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Kobayashi",
+   "addressee": "caller",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano's direct line is answered by Kobayashi: 'Yodobashi Criminal Investigations'."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "外回り",
+   "subtext": "Kuma is 'out on his rounds / out in the field'."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "不祥事",
+   "subtext": "A scandal/incident at the Setagaya hospital; Jinguji knows it is Ninomiya General."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, boastful",
+   "register_shift": null,
+   "idiom_or_pun": "俺様",
+   "subtext": "Self-reference 'the great me' / 'yours truly'; he says it is another jurisdiction and 'quite an interesting case', which is the tactless part."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You always look idle, do some work' affectionate jab."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ / 定年間近",
+   "subtext": "Does not like being treated as old; says he is still active."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "フォッフォッ",
+   "subtext": "A chuckle, rendered as a laugh in English."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Introduces Shiho Miyoshi, skilled forensics officer; the furigana reading みよし　しほ is given for the player."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おまえ",
+   "subtext": "'You', familiar; he asks why she keeps picking up the Criminal Investigations phone."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone rings only when Kumano is away and she walks past his desk: running gag."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, science-minded",
+   "register_shift": null,
+   "idiom_or_pun": "呪い",
+   "subtext": "Rejects 'curse' as unscientific and starts to lecture; Jinguji cuts it off (0166 ご高説 = 'your lecture')."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What are you doing?': he is calling someone in the same office; two endings 0178 / 0179 depend on the prior branch."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "ノリ",
+   "subtext": "'Not much of a good sport / does not play along'."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "recorded voice",
+   "addressee": "caller",
+   "register_level": "formal recording",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Standard 'the number you have dialed is unavailable' message; render with ordinary English phone-recording wording."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "unnamed woman at the Ninomiya house",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "旦那様",
+   "subtext": "A housekeeper/household staff: 'the master of the house (Director Ninomiya)'. Gender 'woman' stated by the label 女の声."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『俺だ』じゃ、わからないわよ",
+   "subtext": "Teasing: 'Saying 'it's me' doesn't tell me anything'; then 0243 he says she knows anyway."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, mock-scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She scolds his habit of arriving casually outside opening hours; the scolding is playful, ends with 'I'll let you off'."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Fumie",
+   "addressee": "caller",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answers 'Kitagawa residence'; Jinguji calls her 'Mrs. Kitagawa' (北川さん)."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks if he has finished the job he is currently holding (the Ninomiya case): he has not."
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Simple agreement ('Yes…'): yes, he called out of worry for her."
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "very polite, tearful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She believes Takehiko in heaven is grateful to Jinguji; she is crying (0310 tells her not to cry)."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0202, 0264, 0265, 0319-0321 are menu labels (names only)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

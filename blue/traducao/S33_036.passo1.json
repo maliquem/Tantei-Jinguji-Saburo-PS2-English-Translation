@@ -1,0 +1,28 @@
+{
+ "summary": "Bonus case: Youko reaches the spot at Ueno; no one is there; she finds a new mail on Jinguji's cell phone, which she took without asking.",
+ "tone_profile": "Short transition; Youko puzzled.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "Curious, a bit wary",
+   "pacing_hint": "Short"
+  }
+ ],
+ "invariants": [
+  "Youko took Jinguji's phone without permission (勝手に持ってきた); a mail arrives (the cipher text is shown as an image, not in this block's text).",
+  "Dummy lines are test text."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Took without asking' = she took it from his desk; light humour."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,174 @@
+{
+ "summary": "Night of June 21 outside the office building. Descriptions of the street and building, no money for a drink, vending-machine cigarettes. Kumano comes in person: the videotape dates from four days ago, so the alibi stands; Jinguji cannot tell him about Imaizumi, the MO disk or Gouzou. Menu lines to reach other places and a Gouzou mansion option.",
+ "tone_profile": "Late-night melancholy; terse and weary; Kuma fatherly, gruff, with ワシ/じゃ speech; Jinguji shut in by secrecy and guilt toward his friend.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "empty, mildly annoyed",
+   "pacing_hint": "street opening, then pack-empty variants"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0068",
+   "mood": "resolute, weary",
+   "pacing_hint": "shared reflections, then Kuma's changed expression and the office view"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0149",
+   "mood": "dutiful, uneasy",
+   "pacing_hint": "menu replies about where to go; Gouzou's mansion draws him; the Kuma talk is still open"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0198",
+   "mood": "quiet, lonely",
+   "pacing_hint": "observations of surroundings, building, vending machine; his guilt about silence toward Kuma"
+  },
+  {
+   "start_line_id": "0199",
+   "end_line_id": "0216",
+   "mood": "heavy, affectionate",
+   "pacing_hint": "short turns; Kuma reports on the tape, asks about Youko, leaves"
+  }
+ ],
+ "invariants": [
+  "Kumano says the video was shot four days ago (as reported to him); Jinguji concludes the alibi is complete and the case is at a deadlock.",
+  "Kuma asks why Youko is involved; Jinguji only promises to explain later.",
+  "Kuma returns the tape to Jinguji and leaves into the dark; he promises to call if anything comes up.",
+  "Jinguji does not use his cell phone with Kuma present and cannot tell him anything.",
+  "He has less than 100 yen on him in the branch where he cannot buy coffee or cigarettes; he will search the office for money.",
+  "If Gouzou's summons has not yet been answered, he must hurry (otherwise he will be yelled at).",
+  "Fixed lines: 'I lit a cigarette.', 'Not right now.', 'Should I call it a day on the investigation?'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘辞した’ = took his leave of",
+   "subtext": "this branch is after the Gouzou visit"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "‘熊さんの表情’: Kuma's usual smile is gone; both have been through too much"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘携帯’ = cell phone",
+   "subtext": "he does not want to use it in front of Kuma (Gouzou's phone with Pale Horse contact); do not state why"
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "casual friendly",
+   "register_shift": null,
+   "idiom_or_pun": "‘そうか、もう・・・’ goes on in 0129",
+   "subtext": "one utterance across two boxes: open quote in each, close in 0129"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff, old-fashioned (じゃ)",
+   "register_shift": null,
+   "idiom_or_pun": "‘散歩がてらじゃよ’ = just out for a stroll",
+   "subtext": "modest cover for coming in person"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "‘デッドロック’ = deadlock; ‘乗り上げちまった’ = run aground",
+   "subtext": "stuck for good"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘どやされる’ = get yelled at",
+   "subtext": "only when the Gouzou call is still pending"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘不吉な予感’ = bad omen",
+   "subtext": "foreboding; the reason is not given"
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma (about him)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘協力者である熊さん’ = Kuma, who has been his ally",
+   "subtext": "he is angry at himself for staying silent"
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "‘だそうだよ’ = they say (forensics' finding)",
+   "subtext": "the video is genuinely from four days ago"
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "worried, gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘どうなっとるんだ’ = what is going on",
+   "subtext": "0203-0204 are one speech: the question in 0204 (why Youko) asks why Youko is mixed up in it; do not explain"
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "‘いずれ・・・’ = eventually",
+   "subtext": "unfinished promise to explain someday"
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "‘とりあえず’ = for now (not 'anyway')",
+   "subtext": "‘これ’ = the videotape he returns"
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff, warm",
+   "register_shift": null,
+   "idiom_or_pun": "‘いまさら’ = after all these years",
+   "subtext": "waves off Jinguji's thanks"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

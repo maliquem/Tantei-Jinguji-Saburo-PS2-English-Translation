@@ -1,0 +1,138 @@
+{
+ "summary": "In front of Yodobashi Police Station (Nishi-Shinjuku). Bad memories of the detention pull him here; he thinks he never heard sax inside. Smoking lines (no vending machine, cops coming and going), shared recap thoughts (= S08_015), map choices (going in is refused: he must not face Kuki or make trouble for Kuma again), save prompt. Descriptions: the surroundings (no contact with Kuma since that day; tension of an unsolved case), the station (handcuffs, a day in detention), the entrance (the automatic door seems to refuse him), the riot shield.",
+ "tone_profile": "Dry, heavier than the other park scenes: bitter, restrained memory of arrest; no self-pity; wry about cops and cigarettes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "bitter, wary",
+   "pacing_hint": "Arrives at the scene of the arrest while shaking off the memory"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0055",
+   "mood": "idle, uneasy",
+   "pacing_hint": "Smoking and recap thoughts"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0125",
+   "mood": "resigned",
+   "pacing_hint": "Choices; refusing to go in; save prompt"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0149",
+   "mood": "tense, heavy",
+   "pacing_hint": "Descriptions: surroundings, station, entrance, shield"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. Kuma (熊さん) is Kumano; Jinguji calls him 'Kuma'.",
+  "Jinguji must not meet Kuki (new head of organised crime at Yodobashi, who forbade contact with Kuma): going in is refused. 出直す present in 0115: 'I'll come back later'.",
+  "The detention (拘留) lasted a full day (まる１日) as written; the original contradicts itself elsewhere (half a day, two hours): keep as written.",
+  "Boxes 0014-0053 are the shared recap thoughts (= S08_015/0022-0061).",
+  "Handcuffs (手錠) were put on him there; keep the bitterness short."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "subtext": "「その場面」 = the scene of his arrest and questioning; he walked here while trying not to think about it."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「まさか」 = 'don't tell me'",
+   "subtext": "He thinks he came to the police station by mistake."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "subtext": "No matter how often he used to come and go here, he does not remember hearing sax inside."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "subtext": "No vending machine, and smoking openly here is not wise either."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "「九鬼と顔を合わすわけにはいかない」: Kuki forbade contact; meeting him would again trouble Kuma (熊さん)."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「出直そう」 = 'I'll come back later'",
+   "subtext": "A refusal to go in now; he will return another time."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "subtext": "「あの日以来」: since the day of the arrest; neither side has called. It is not only Kuki's presence: unspoken hurt or distance between them."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「あの事件」 = the Gamou murder case",
+   "subtext": "A few days have passed (過ぎようとしている); the tension is the same as when it happened."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "subtext": "The tension will rule the area until the culprit is caught."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "subtext": "The weight and cold of the handcuffs on his wrists, never to be forgotten."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "subtext": "He has many acquaintances there, Kuma first, but after the last days it hurts to stand here."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「管轄が管轄だけに」 = given what the jurisdiction is (Kabukicho)",
+   "subtext": "A station that shrugs off petty cases shows a different face for a killing."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「まる１日」 = a whole day",
+   "subtext": "Held as a murder suspect (容疑者); keep 'a whole day'."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "subtext": "The glass entrance now looks like a thick, opaque metal gate."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "subtext": "Because he was held as a suspect the automatic door feels like it rejects him."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「防護盾」 = protective/riot shield",
+   "subtext": "For emergencies."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ジュラルミン」 = duralumin (light aluminium alloy) shield",
+   "subtext": "He heard they are going out of use; this one seems to be duralumin."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "subtext": "The shield stands alone in front of the station as if forgotten."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

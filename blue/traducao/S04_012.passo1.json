@@ -1,0 +1,96 @@
+{
+ "summary": "Inside Gamou's dark apartment after Jinguji is knocked out and wakes beside Gamou's body. He has to think of a way to alert the police other than the room phone. Menus: notebook, memo, matchbook, SO-WHAT card, Tsutsumi memo; the phone (Use: he starts to say 'The police…'); search the room? yes/no. Targets Room, Gamou (dead), Table (a Bible), Window (only light).",
+ "tone_profile": "Cold, terse noir; shock suppressed under professional calm; the realization that he has been framed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "disoriented, grim",
+   "pacing_hint": "waking up; short broken beats; the body in front of him"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0115",
+   "mood": "restrained",
+   "pacing_hint": "no smoking; shared with S04_011"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0136",
+   "mood": "urgent",
+   "pacing_hint": "menus, phone, 'search the room?'"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0171",
+   "mood": "cold, tense",
+   "pacing_hint": "look-at targets: nobody else here, Gamou dead, a Bible, near-darkness; short observation"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. He has been struck and knocked unconscious; Gamou lies dead in the room (shot).",
+  "0139: the people who did this use guns, they would not wait politely for him to wake up (so they are gone).",
+  "0141, 0142-0143: the attackers have left; no trace; he has been framed (ハメられた).",
+  "0150-0151: Gamou is dead; probable cause: shock from a gunshot or heavy blood loss (not certain).",
+  "0157-0160: a Bible on the table is out of character for Gamou; he wonders if the book hides a secret, then sets it aside.",
+  "0169: the lights were turned off by the intruders before Gamou came in.",
+  "0127: using the phone, he starts to say 'The police…' (a single fragment)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If his eyes are not deceiving him, Gamou lies there; leave the verb open."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wants a way to report to the police that is not the room phone (fingerprints, trap)."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "the attackers",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "人が起きるのを待っているほどお人好しではあるまい",
+   "subtext": "They are no good-natured types who wait for a man to wake: they killed Gamou with a gun; do not name them."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "the attackers",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "殴って気絶させ",
+   "subtext": "Plural attackers who hit him unconscious and killed Gamou; no identity, no trace: hence 'I was framed'."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A man who shakes down Kabukicho punks for money would hardly be interested in religion."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "intruders",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The room lights were switched off by intruders already when Gamou entered (speculation, -であろう)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

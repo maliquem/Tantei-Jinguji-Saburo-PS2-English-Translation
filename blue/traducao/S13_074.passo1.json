@@ -1,0 +1,86 @@
+{
+ "summary": "The Lifeboat conference room: description, whiteboard, desks, phone, and a short talk with Mika who is too busy; he leaves.",
+ "tone_profile": "Dry, wry thoughts; Mika is bright and casual; Jinguji polite-casual.",
+ "beats": [
+  {
+   "start_line_id": "S13_074_0000",
+   "end_line_id": "S13_074_0137",
+   "mood": "arrival, smoking ban, choices",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_074_0138",
+   "end_line_id": "S13_074_0172",
+   "mood": "bleak room, idle musing",
+   "pacing_hint": "slow, trailing"
+  },
+  {
+   "start_line_id": "S13_074_0173",
+   "end_line_id": "S13_074_0177",
+   "mood": "polite brush-off",
+   "pacing_hint": "brief"
+  }
+ ],
+ "invariants": [
+  "Mika is too busy to talk today; she apologizes and leaves; Jinguji apologizes back.",
+  "The conference room is spotless and bare; Jinguji can't picture what meetings are held there.",
+  "The whiteboard has faint, unreadable traces of writing."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_074_0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「クライアントの事だろうか」",
+   "subtext": "Guesses: the clients? future activities? Both are open guesses."
+  },
+  {
+   "line_id": "S13_074_0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「立派で高そうに見えてしまう」",
+   "subtext": "They may only look expensive because of where they are."
+  },
+  {
+   "line_id": "S13_074_0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「最も、シンプルで使いやすく、安上がりで」",
+   "subtext": "Wry over-praise of the whiteboard; 0156 deflates it."
+  },
+  {
+   "line_id": "S13_074_0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「なるほど」",
+   "subtext": "He doodles/writes something and reads it back; contents never said."
+  },
+  {
+   "line_id": "S13_074_0173",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "「探偵さん」 = 'Detective' as a friendly address",
+   "subtext": "Asks why he came; then politely brushes him off."
+  },
+  {
+   "line_id": "S13_074_0176",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He apologizes too: 'it's my fault for dropping by.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

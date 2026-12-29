@@ -1,0 +1,34 @@
+{
+ "summary": "In front of Koma Theatre, the place where Jinguji fought Takashina. He buys a pack from a machine unless broke. Mostly shared boxes and map; a few look-around boxes about the crowds and the open plaza.",
+ "tone_profile": "Dry, tired, mildly wry; faint memory of the fight.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0054",
+   "mood": "restless",
+   "pacing_hint": "buying cigarettes and shared reflections; independent branches"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0143",
+   "mood": "idle",
+   "pacing_hint": "look-around boxes, independent"
+  }
+ ],
+ "invariants": [
+  "Takashina and Jinguji fought here in front of the theatre; Takashina = Takashina.",
+  "'Koma Theatre' in running text; the map label is 'In Front of Koma Theatre' (handled elsewhere)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "高品と戦った舞台 = the stage where I fought Takashina",
+   "subtext": "A boxing match with Takashina; keep the 'stage/arena' feel without added detail."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

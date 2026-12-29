@@ -1,0 +1,41 @@
+{
+ "summary": "Trash bags (Tokyo-designated bags; convenience-store lunch boxes and cup noodles visible; Gamou didn't cook), fridge, microwave, trash bin (empty; its contents were bagged before going out; tomorrow was probably collection day, but 'not relevant'), kitchen (barely used; no dishes or kettle).",
+ "tone_profile": "Tense, hushed, clinical: Jinguji alone in the dark with the body, thinking like a detective; short sentences, dry understatement, unease under the calm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0037",
+   "mood": "tense",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Setting: Gamou's apartment, dark, rainy night. Jinguji was knocked out, woke beside Gamou's body, and is searching before calling the police. He will not turn on the light and wants to leave no traces.",
+  "Gamou is dead (shot with a pistol); who did it and why stay unknown. Jinguji does not know why he himself was left alive. Do not guess the culprit.",
+  "The people who hit Gamou and Jinguji left and shut the door behind them; the door was open when Jinguji came in.",
+  "Same object = same English name in every box and every block (targets shared across S32_040-064).",
+  "Tokyo-designated trash bags; Gamou ate convenience-store food and cup noodles.",
+  "The bin was emptied into the bag before he went out; tomorrow was likely collection day, but 'that's not relevant'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same pause prompt as S32_040 0000-0005."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slightly garbled negative ('not thrown away into the bag'); the sense is that the bin's contents were already gathered into the bag, so the bin is empty (see 0027-0028)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

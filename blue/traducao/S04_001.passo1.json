@@ -1,0 +1,488 @@
+{
+ "summary": "Bar Kasumi interior, night of June 10 (some boxes say 'daytime', branch-dependent). Jinguji, a fugitive, finds calm with the Amanuma sisters. Boxes: greetings, the sisters' background (bar inherited after parents died in a car accident), Kasumi hands him a Marlboro, cigarette-echo boxes, then item reactions (business card, photo, matchbook of Django, tape of Eddie, origami, canned coffee, records, bags, watches, netsuke, lighters, found objects, whiskies), bottle exchange for coins, targets (shelf, bottle, Kasumi, Manami with the nabe riddle and the password, jukebox with an engraved word, cards, darts, glass of Camus cognac).",
+ "tone_profile": "Warm, quiet, intimate; Kasumi polite and gentle (desu/masu, 'Mr. Jinguji'), Manami cheeky and teasing, calling him 'mister'. Jinguji relaxed with them, dry and self-mocking; gentle teasing, no melodrama. Whisky talk is real connoisseur talk. The bar is a refuge amid the manhunt.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "warm, relieved",
+   "pacing_hint": "greeting, sisters introduced, Marlboro handed over"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0180",
+   "mood": "mixed",
+   "pacing_hint": "smoking echoes and Kasumi's soft concern; do not tie echo boxes to each other"
+  },
+  {
+   "start_line_id": "0181",
+   "end_line_id": "0365",
+   "mood": "light, playful",
+   "pacing_hint": "show-an-item chats, 3-6 short exchanges each; Manami teases, Kasumi gentle"
+  },
+  {
+   "start_line_id": "0366",
+   "end_line_id": "0466",
+   "mood": "courteous, practical",
+   "pacing_hint": "bottle exchange menu, Kasumi explains coin prices"
+  },
+  {
+   "start_line_id": "0467",
+   "end_line_id": "0620",
+   "mood": "relaxed, boozy",
+   "pacing_hint": "targets and drinking scenes; whisky trivia from Kasumi"
+  },
+  {
+   "start_line_id": "0621",
+   "end_line_id": "0731",
+   "mood": "caring, playful",
+   "pacing_hint": "Kasumi worries about his health; Manami's riddle"
+  },
+  {
+   "start_line_id": "0732",
+   "end_line_id": "0836",
+   "mood": "idle, content",
+   "pacing_hint": "jukebox, cards, darts, cognac; drifts into drink"
+  }
+ ],
+ "invariants": [
+  "Kasumi Amanuma (owner, 25) and her younger sister Manami (22): parents died in a traffic accident, the bar is their keepsake (0006-0007, 0623).",
+  "Kasumi speaks politely and says 'Mr. Jinguji'; Manami calls him Jinguji or teasing 'mister' (おじさん); Manami calls Kasumi 'Sis'. Jinguji calls them Kasumi and Manami.",
+  "Kasumi keeps Marlboros under the counter for him: 'only about you' (0015-0018).",
+  "The bar is the place he visits most (0005); he had not come much recently (0009).",
+  "Bottle exchange prices: Japanese 100 coins, Canadian 500, American 1000, Irish 2000, Scotch 3000 (0382-0383, 0402-0445); {v} = his current coin count. Bottles can be kept at the bar or taken home; a bottle he already owns cannot be taken the same way.",
+  "Password boxes must be copied letter by letter in plain ASCII capitals: KIOB (0713, bonus after solving the nabe riddle) and ESBK (0744, engraved on the jukebox). Do not explain them.",
+  "Nabe riddle (0694): 'Which nabe dish is it said you must not eat?' Right answer 寄せ鍋 (yose-nabe: よせ also = 'stop it, don't'). Wrong: kimchi nabe, kiritanpo nabe, chanko nabe.",
+  "Camus is his usual cognac (0796); Scotch is called the Rolls-Royce of single malts (0591).",
+  "He picked up an ordinary string, a 100-yen lighter and a ring in Central Park and has a deja vu that he picked up the same before (0328, 0332, 0336). The ring is a woman's.",
+  "He lived in the United States as a rookie, broke and busy (0348-0354); do not move this to another country.",
+  "The watch boxes conflict (digital 0268 vs hand-wound 0275): keep each as written; do not reconcile.",
+  "Jinguji is on the run from the police; none of the bar talk should mention it unless the box does."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kasumi and Manami (天沼)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Introduces the bar's family background for new players."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Antique decor and pretty sisters explain why he is a regular; light joke."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite service speech",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The first line has no closing quote in the source; the speech continues in the next box."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Only when it comes to you': she watches him closely; light flirtation."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She worries about his heavy smoking and is unsure it is her place to say."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "鎮静剤 = sedative",
+   "subtext": "Her kindness calms him better than medicine."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "きも〜い = 'gross/creepy'",
+   "subtext": "Photo of someone tied to the job (the target); do not say whose. Jinguji's reply: 'That's harsh.'"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reacts to a small handmade-looking object (origami); the item is not named here. Jinguji dodges: 'Well, you know...'. Keep the object unnamed."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami/Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A record of an idol from 20 years ago: he jokes about fandom; 'No comment' = ノーコメント. Do not link to Eddie's record."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ソノシート = flexi disc (thin vinyl sheet record); generation gap joke",
+   "subtext": null
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "レコードのおじさん = 'record guy/uncle': old like his records",
+   "subtext": "He is as old as his records; Jinguji amused."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "緩衝材 = padding/cushioning",
+   "subtext": "A laptop-style bag; Kasumi asks where the PC is and he goes quiet. Do not say what is inside."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "隅に置けない = 'you're not as plain as you look' (quiet ladies' man)",
+   "subtext": "A woman's bag; she jumps to a girlfriend; Kasumi probes, Jinguji deflects."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Famous Italian brand'; do not name a real brand."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her silent glare; Jinguji answers 'Don't make that scary face' (0265)."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A digital watch from ~20 years ago; he goes silent."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "手巻き = hand-wound; 自動巻き = automatic; クォーツ = quartz",
+   "subtext": "Conflicts with the digital watch of 0268; separate item/branch."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "teasing, mock-shocked",
+   "register_shift": null,
+   "idiom_or_pun": "成金趣味 = nouveau-riche (flashy) taste",
+   "subtext": "A pricey watch: she is joking."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "根付 = netsuke: toggle on inro/tobacco pouch; 印籠 = inro (small lacquered case)",
+   "subtext": "He compares it to a modern keychain; netsuke here: crab, monkey trainer, dragon."
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The dragon netsuke: awe; item kept unnamed in these boxes."
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami/Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ローラータイプライター is ローラータイプ (roller type) + ライター (lighter), NOT a typewriter",
+   "subtext": "A gas lighter with a thumb roller; originally for cigars (0324). Translator trap."
+  },
+  {
+   "line_id": "0318",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "WWII-era black lighter made of a substitute material for one year; 'older than anyone here'."
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deja vu: he thinks he picked up the same object before. Do not explain; same text for string, lighter, ring."
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can hold its own against the original': Japanese whisky is good."
+  },
+  {
+   "line_id": "0346",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Canada was once British, so whisky making makes sense."
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ペーペー = greenhorn",
+   "subtext": "His rookie years in America, drinking cheap booze as a nightcap."
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irish whisky has no peat smoke: lighter body."
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Until the 19th century whisky was drunk clear/unaged."
+  },
+  {
+   "line_id": "0375",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already owns every bottle (and so none can be given); 0376 he thinks he must drink or give them away."
+  },
+  {
+   "line_id": "0393",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ボトルキープ = bottle keep (kept at the bar)",
+   "subtext": null
+  },
+  {
+   "line_id": "0489",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, concerned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Drinking already in the daytime?' only in the daytime branch; do not force night/day elsewhere."
+  },
+  {
+   "line_id": "0494",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Japanese whisky resembles Scotch because the founders studied in Scotland."
+  },
+  {
+   "line_id": "0505",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Was lost in thought; a reused fixed line, not a Kirino line."
+  },
+  {
+   "line_id": "0513",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself, muttering",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You've got a lot to learn': Manami cannot taste the difference; Manami hears something and asks (0514)."
+  },
+  {
+   "line_id": "0546",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After the Revolutionary War taxes on whisky pushed distillers west; Jinguji guesses corn became the main grain."
+  },
+  {
+   "line_id": "0591",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "シングル・モルトのロールスロイス = the Rolls-Royce of single malts",
+   "subtext": "Jinguji invites her to share it."
+  },
+  {
+   "line_id": "0609",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He forgot a glass of vegetable juice/coffee/booze he ordered; the drink depends on the branch."
+  },
+  {
+   "line_id": "0636",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You can live without knowing': refers to something he cannot tell her; keep it unspecific."
+  },
+  {
+   "line_id": "0638",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As expected of you!' praise for a small thing; the thing is not named."
+  },
+  {
+   "line_id": "0694",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "cheeky",
+   "register_shift": null,
+   "idiom_or_pun": "寄せ鍋 (yose-nabe): よせ also means 'stop it / don't'; answer = Yose-nabe",
+   "subtext": "Riddle: the nabe you are told not to eat because yose = 'don't'. Wrong answers keep the same grammatical form. Needs an English pun; keep the answer and the position."
+  },
+  {
+   "line_id": "0713",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "cheeky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Password KIOB inside a colour mark; copy exactly. She says it is a secret."
+  },
+  {
+   "line_id": "0721",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You like riddles like a child.'"
+  },
+  {
+   "line_id": "0742",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He breaks off mid-word ('CD chan...') as he spots the carving; keep the interruption."
+  },
+  {
+   "line_id": "0744",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Password ESBK carved in the jukebox wall; he guesses a prank but it nags him (0745)."
+  },
+  {
+   "line_id": "0763",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "インディアンポーカー = Indian poker (card held to the forehead)",
+   "subtext": null
+  },
+  {
+   "line_id": "0796",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "カミュ = Camus cognac",
+   "subtext": "His drink; he knows he uses it as an excuse."
+  },
+  {
+   "line_id": "0834",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gently cuts him off after several glasses."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

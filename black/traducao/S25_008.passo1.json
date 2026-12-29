@@ -1,0 +1,60 @@
+{
+ "summary": "Deduction board on the apartment: the staffing agency found Takehiko his home; his wife Mitsuki signed the lease, so she lied about not knowing him; Takehiko had nothing while homeless, yet 200,000+ yen was paid in cash, so someone else supplied it.",
+ "tone_profile": "Jinguji's private thinking: dry, clipped, self-checking. Past-case facts as 'I was told'; deductions in plain present; wrong picks answered with a mild self-rebuke.",
+ "beats": [
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0012",
+   "mood": "analytic",
+   "pacing_hint": "who found him a home"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0026",
+   "mood": "analytic",
+   "pacing_hint": "who signed the lease; Mitsuki's lie; open questions"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0037",
+   "mood": "analytic",
+   "pacing_hint": "where the deposit money came from"
+  }
+ ],
+ "invariants": [
+  "Right answers: staffing agency person found the home; Mitsuki (separated wife) signed the lease; Takehiko was penniless.",
+  "Mitsuki lied by claiming not to know Takehiko; she must have known his job.",
+  "Move-in cost (deposit etc.) was over 200,000 yen in cash; someone covered it, maybe Mitsuki, maybe not.",
+  "Date of meeting, marriage and living together is still unknown; the family register can answer it, via Fumie Kitagawa."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "別居している妻 = wife living apart",
+   "subtext": "Legally wife, not living with him."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "２０数万 = twenty-some man, i.e. over 200,000 yen",
+   "subtext": "Do not confuse with the wrong pick '200,000 yen' (２０万): that is Takehiko's alleged cash on hand, not the amount needed."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "それとも・・・ = 'or someone else'",
+   "subtext": "Leave the alternative unnamed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

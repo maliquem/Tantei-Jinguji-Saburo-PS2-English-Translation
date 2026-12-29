@@ -1,0 +1,51 @@
+{
+ "summary": "Night, rain: Jinguji arrives at Shinjuku Station West Exit. Opening line, cigarette-buying variants (low on money / buys a pack of Marlboros), the repeated post-visit thought boxes shared with S11_032, and target descriptions (traffic circle, taxi stand, highway bus stop). Only a few boxes lack English.",
+ "tone_profile": "Rainy-night noir, tired, observant, tone of short urban description.",
+ "beats": [
+  {
+   "start_line_id": "S11_034_0000",
+   "end_line_id": "S11_034_0012",
+   "mood": "irritated, damp",
+   "pacing_hint": "one line, then smoking-supply branches"
+  },
+  {
+   "start_line_id": "S11_034_0013",
+   "end_line_id": "S11_034_0097",
+   "mood": "reflective",
+   "pacing_hint": "same thought boxes as S11_032, must read identically"
+  },
+  {
+   "start_line_id": "S11_034_0178",
+   "end_line_id": "S11_034_0187",
+   "mood": "contemplative, urban",
+   "pacing_hint": "short descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "Setting: Shinjuku Station West Exit at night in heavy rain.",
+  "Branch where Jinguji has no money for cigarettes: he can't even buy a pack; otherwise he buys Marlboros (red pack) at a machine.",
+  "The thought boxes 0013-0097 are the same as S11_032/0016-0100 and must keep the same English.",
+  "The cigarette lines (pack empty / lit a cigarette) follow the series fixed phrases."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_034_0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "容赦なく降りしきる = rain that keeps pouring without mercy",
+   "subtext": "he is irritated by the rain"
+  },
+  {
+   "line_id": "S11_034_0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それほどまでに = to that extent; a conclusion from the crowds in 0180"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

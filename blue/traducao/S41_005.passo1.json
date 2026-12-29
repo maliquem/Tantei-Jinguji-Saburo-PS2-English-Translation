@@ -1,0 +1,371 @@
+{
+ "summary": "Interrogation scene at the footbridge, rainy daytime: Jinguji tries to get Ren Asahina to tell why Aiko hates her grandfather Eddie. Non-linear verb menu (Smoke / Ask / Talk / Soothe / Praise / Threaten / Items / Look / Move). Asahina's willingness is tracked in four states (caso 0 shut tight, 1 wavering mildly, 2 wavering, 3 close to breaking) plus a 'se' branch where he is tired and sends Jinguji away to come back later. Wrong moves (suspecting Aiko aloud, threatening, offering money, over-praising) make him shut Jinguji out; right moves (explaining honestly why he cannot tell if Aiko did it, playing Eddie's tape, showing the record, appealing to a miracle) push him to the edge of telling. Nothing about the feud itself is revealed here.",
+ "tone_profile": "Quiet, rain-dim, tense and sad. Asahina: mellow, informal, gentle, pained and guarded; Jinguji: patient, dry, a little guilty when he pushes too hard. Narration (past tense) mostly reports Asahina's reactions and Jinguji's self-assessment of the move he just made.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "tense, hesitant",
+   "pacing_hint": "short state-based reaction lines and cigarette business; Asahina keeps silent"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0102",
+   "mood": "guarded, hurt",
+   "pacing_hint": "Ask: repeated question, repeated refusal; tired-out ending; Asahina talks about his admiration for Eddie"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0283",
+   "mood": "earnest, probing",
+   "pacing_hint": "Talk: choices about Aiko; Jinguji's long honest reasoning for 'I can't tell'; slower, full sentences"
+  },
+  {
+   "start_line_id": "0284",
+   "end_line_id": "0389",
+   "mood": "apologetic, awkward",
+   "pacing_hint": "Soothe / Praise / Threaten: small exchanges, each ending in rejection or gentle thanks"
+  },
+  {
+   "start_line_id": "0390",
+   "end_line_id": "0598",
+   "mood": "emotional, wavering",
+   "pacing_hint": "Items: Eddie's tape, the record, money; Asahina is moved by Eddie's voice and by the idea of a miracle; money offers are insulting"
+  },
+  {
+   "start_line_id": "0599",
+   "end_line_id": "0633",
+   "mood": "quiet, melancholy",
+   "pacing_hint": "Look and Move: atmosphere (rain, dark daytime), leaving under the footbridge"
+  }
+ ],
+ "invariants": [
+  "The cause of the feud between Aiko and Eddie is NOT revealed in this block. Asahina knows it, refuses to say it ('it isn't mine to tell; Eddie probably wouldn't want it'), and only gets close to telling. Do not hint at what it is.",
+  "Asahina does not give in anywhere in this block; the 'close to breaking' lines (0058, 0414, 0440, 0480 ...) say Jinguji needs one more push, not that he has decided.",
+  "Jinguji suspects Aiko in the 'I suspect her' branch (0122) and is rejected for it; in the 'not suspect' branch Asahina thanks him; in the 'I can't tell' branch Jinguji lists reasons: she hates Kuki, who is charged as the offender; she was Genda's counselor and they were close like father and daughter; she has a record and has served time, but not for murder; she has an alibi (a videotape proving she was elsewhere at the time of death); she has acted strangely since the incident, worse every day. Same facts in the 100 and 200 branches.",
+  "Jinguji's conclusion: she has something like a motive but there is no proof she did it; the key thing he does not know is what kind of person Aiko is, which is why he needs the feud explained. 'Blue Over the Blue' is the unfinished song on the record; Aiko may know the finished version.",
+  "兄貴 in Asahina's mouth (0086, 0094, 0462 and copies) is his own older brother Takayuki ('Taka'), not a yakuza boss: the record is 'my brother and Eddie's record'.",
+  "Money branch: Jinguji only offers amounts he really has; Asahina is offended at any amount ('Do I look like a beggar?') and refuses. The 'no money' lines are Jinguji not having that amount, not a refusal.",
+  "'The tired' branch (se): Asahina is worn out by the long talk and asks Jinguji to come back later; this is polite, not anger.",
+  "Place: under the footbridge in the park, rain, dim even in the daytime; nobody else is around.",
+  "Jinguji calls him Ren (漣さん), Asahina calls Jinguji 'Detective' (探偵さん) and Aiko by her given name (藍子ちゃん, 'Aiko')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (thinking to himself)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Should I find out what caused the rift between Aiko and Eddie…' Jinguji weighing whether he must know; not a spoken line."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "informal, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "俺なんか (a nobody like me)",
+   "subtext": "Self-deprecating: he feels he has no right to speak for Eddie and Aiko."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "informal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No closing bracket: the speech continues in the next box (0022). 'I'm a bit tired from all this talk' is his polite way to end the conversation."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "元来た道を引き返す (turn back the way I came)",
+   "subtext": "Walking back along the path he came by, i.e. leaving the footbridge area."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He turns his eyes away: a complete refusal to deal with Jinguji for now. Shared by many copies; keep it identical."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nothing more can be done right now; 'let it rest and come back' is a plan, not defeat."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "informal",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴",
+   "subtext": "His older brother Takayuki (Taka), rival of Ren and the other sax man on the pirate record. 'Unlike my brother, Eddie was liked by everyone.' Not a boss."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What should I tell him about Aiko?' Menu question; choices 0109 (work), 0113 (her delinquent past), 0117 (her involvement in the murder)."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "informal, shocked",
+   "register_shift": "gentle to anxious",
+   "idiom_or_pun": null,
+   "subtext": "'Do you think Aiko is the culprit?' Turns on Jinguji's ambiguous report; he asks twice, softer the second time."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Honestly, yes, I suspect her. I don't know how she did it, but nobody else could have.' Deliberately harsh choice that gets him thrown out; not his considered view."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I honestly don't know (whether she is the culprit).' 0141 quotes his words 'わからない' back; keep the same wording in both places."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'And…' = he adds another reason; the menu lists each reason as a choice; the sentence 'And…' links back to the previous point."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "加害者とされている九鬼",
+   "subtext": "Kuki is the one charged with the crime (the 'offender' in the case), not necessarily guilty; Aiko hates him badly."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Genda and Aiko",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "親子のように (like father and child)",
+   "subtext": "Genda is the victim; they were so close that people thought of them as parent and child. Reason she could not have killed him, and also a reason to be suspicious of her if the crime was staged."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "陥れる (frame)",
+   "subtext": "'Even to frame a man she hates' = Kuki. Jinguji wonders whether she could kill someone close to her to do it. He has not decided."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Label is a dash but the line opens with 「: it is Jinguji speaking (copy of 0166). Translate as his spoken line."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong nameplate (朝比奈) on 0238 and 0239: the text is Jinguji's narration ('I'd not only failed to get my view across, I'd made him think worse of me'). Translate as narration, no quotes."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Apology for pressing him when he clearly dislikes it; Asahina answers that the fault is his."
+  },
+  {
+   "line_id": "0308",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "小ぎれい / もったいない",
+   "subtext": "Compliment that Asahina is neat and intelligent and 'wasted' living on the street; Asahina hears it as sarcasm. 'こんな生活' = living homeless."
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're kind: staying so stubbornly silent for Eddie's sake.' Praise backfires because it reminds him of what he is holding back."
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "sincere",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Praise of his sax is sincere; Jinguji admits he knows little about jazz. Asahina thanks him but says no amount of praise will make him talk."
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "とにかく",
+   "subtext": "'Anyway, I can only make him understand my position.' Do not render とにかく as a stock 'Anyway'."
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ラチが明かない",
+   "subtext": "'This is going nowhere, so I decided on forceful measures.' He then threatens to make Asahina talk; Asahina calls him out and is disgusted."
+  },
+  {
+   "line_id": "0398",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He plays the tape of Eddie's scat (recorded at the hospital) on the tape recorder. Two choices: scat (Eddie's voice, wordless singing) or playing (instrumental of 'Blue Over the Blue')."
+  },
+  {
+   "line_id": "0404",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "informal, moved",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even now Eddie keeps thinking of Aiko… keeps apologizing to her.' Hints that Eddie wronged Aiko or feels guilty, but does not say how."
+  },
+  {
+   "line_id": "0407",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "informal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Confirms he knows why Aiko hates Eddie; asks, if he tells, will Jinguji save Aiko in Eddie's place. Still conditional, not a decision."
+  },
+  {
+   "line_id": "0411",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "informal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I see…' with a missing closing bracket; continues into the silence of 0412."
+  },
+  {
+   "line_id": "0462",
+   "resolved_subject": "Asahina",
+   "addressee": "Jinguji",
+   "register_level": "informal",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴とエディのレコード",
+   "subtext": "The pirate record 'Eddie featuring Taka': his brother's and Eddie's record; it holds the unfinished 'Blue Over the Blue'."
+  },
+  {
+   "line_id": "0466",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "persuasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Aiko probably knows the complete song; if we can open her heart…' Argument that saving Aiko leads to finding the song."
+  },
+  {
+   "line_id": "0519",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": "奇跡",
+   "subtext": "Wants everyone to play the song for Eddie, with his granddaughter there; a miracle might happen. Asahina agrees he would like that."
+  },
+  {
+   "line_id": "0535",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "物乞い",
+   "subtext": "Pressing money into the hand of a homeless man is an insult; 'Do I look like a beggar?'"
+  },
+  {
+   "line_id": "0579",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ORIGINAL ERROR: in the 100,000-yen branch the narration says 1万円札 (a 10,000-yen note, copy of 0565). It is filled automatically from 0565; flag for the coordinator, do not rewrite here."
+  },
+  {
+   "line_id": "0607",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have no idea what the cause of the rift between Aiko and Eddie is, but it must be something heavy.' He prepares himself to take it in."
+  },
+  {
+   "line_id": "0624",
+   "resolved_subject": "Jinguji",
+   "addressee": "Asahina",
+   "register_level": "polite excuse",
+   "register_shift": null,
+   "idiom_or_pun": "ちょっと用を思い出した",
+   "subtext": "A face-saving excuse ('just remembered something I have to do'); he will come back later."
+  },
+  {
+   "line_id": "0633",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice 'Don't leave'; ready-made English 'Hold Off'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

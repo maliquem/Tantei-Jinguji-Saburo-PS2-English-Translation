@@ -1,0 +1,893 @@
+{
+ "summary": "Jinguji's recurring visits to the SO-WHAT rehearsal studio White Road while he hunts for the missing parts of Eddie's song 'Blue Over the Blue'. Mostly free-roam boxes: no-smoking self-talk, the day's investigation plan, showing items (card, matchbook, magazine, tape, records, whisky) to Shiohama, Kirino and Hidari, and ask-about topics (Eddie, Sawaguchi) with tips on handling the touchy critic Sawaguchi.",
+ "tone_profile": "Warm, courteous bar-room-like scenes: SO-WHAT's old men chat in plain casual speech, Jinguji answers politely (client register) and in short dry narration. Light humor around Shiohama (beer man, forgetful, glib) with Hidari scolding him; undertone of urgency because Eddie is in a coma.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "warm",
+   "pacing_hint": "short arrival, greeting from Shiohama"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0015",
+   "mood": "dry, self-mocking",
+   "pacing_hint": "one-or-two-line no-smoking variants"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0080",
+   "mood": "focused, planning",
+   "pacing_hint": "state-dependent monologue variants (plans for the day, Sawaguchi, the other Eddie fan)"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0123",
+   "mood": "restrained",
+   "pacing_hint": "smoking restraint and 'not yet' refusals to show a card"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0204",
+   "mood": "friendly, light",
+   "pacing_hint": "item-by-item small talk, 4-6 boxes each"
+  },
+  {
+   "start_line_id": "0205",
+   "end_line_id": "0218",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts and choices"
+  },
+  {
+   "start_line_id": "0219",
+   "end_line_id": "0230",
+   "mood": "gentle, reflective",
+   "pacing_hint": "narration about the room and Shiohama"
+  },
+  {
+   "start_line_id": "0231",
+   "end_line_id": "0314",
+   "mood": "warm, hopeful",
+   "pacing_hint": "talk with each member; ask-about branches"
+  },
+  {
+   "start_line_id": "0315",
+   "end_line_id": "0328",
+   "mood": "calm",
+   "pacing_hint": "instruments, tape deck, listen menu"
+  }
+ ],
+ "invariants": [
+  "Studio is non-smoking: Jinguji never lights a cigarette in White Road.",
+  "Jinguji has no real contacts in the music industry; he plans to visit TOKYO JAZZ FM (director Tsutsumi, arranged through SO-WHAT) and Sawaguchi, the critic who lives behind the Defense Agency in Ichigaya.",
+  "There is another Eddie fan (a yakuza-type man with a cruiser in Hayama); Jinguji links yakuza + 'Apocalypse' to something he hopes is coincidence. Do not name the Pale Horse.",
+  "Jinguji secretly records Sawaguchi's tape; Sawaguchi must not know.",
+  "Tips for Sawaguchi: argue in logical order, never repeat or ask twice, stay sincere, praise his critiques; he is impatient, hysterical when annoyed, but friendly in good mood. Shiohama and Hidari have met him (Shiohama once, in person).",
+  "Eddie is still unconscious, still singing the same tune; the band wants him to hear 'Blue Over the Blue'.",
+  "SO-WHAT members: Shiohama (ワシ, beer man), Kirino (あたし = male), Hidari (俺, whisky man). They all call Jinguji 探偵さん = Detective.",
+  "Shiohama already has Jinguji's card (so Jinguji apologises when he offers it again); the 'our office' card (0148) is SO-WHAT's contact, not Jinguji's.",
+  "Same English for the place/target and menu words in every White Road, park and station block of this group."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly, casual",
+   "register_shift": null,
+   "idiom_or_pun": "「お疲れさん」 = friendly 'good work / thanks for coming', not 'you look tired'",
+   "subtext": "「探偵さん」 = 'Detective' (fixed address)."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (self-talk)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「煙草は吸えない」: the studio does not allow smoking; he waits it out. Same situation in 0004-0015: nothing is lit."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「とにかく今日も」 = 'so, today again' (not 'Anyway')",
+   "subtext": "Another day of the song hunt; no rest."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「昨日の聞き込みの感じだと」 = judging from yesterday's canvassing; SO-WHAT is fairly well known. 「ようだ」 is an inference, not 'it seems'."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「これと言った知り合いはいない」 = no acquaintance worth mentioning in the music business."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ジャズ専門の放送局のようだ」: guesses from the name that it is an all-jazz station."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「音楽ディレクターの堤」 = Tsutsumi, music director at TOKYO JAZZ FM; no sound of doubt, he will hear out everything he can."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「評論家という名前には、いやな予感がする」: the word 'critic' gives him a bad feeling, yet Sawaguchi is a key informant on Eddie."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「もう一人のエディのファンの男」 = the other Eddie fan, not yet named; he worries about him."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, ominous",
+   "register_shift": null,
+   "idiom_or_pun": "「黙示録」 = Revelation / Apocalypse (name of the man's yacht)",
+   "subtext": "Yakuza plus the Book of Revelation echoes what the men in black said after Gamou's death; he only 'wants to think' it is coincidence. Keep vague."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「防衛庁裏のマンション」 = apartment building behind the Defense Agency (period name), Ichigaya; Sawaguchi's home."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「商売柄」 = in my line of work",
+   "subtext": "He has met plenty of incomprehensible people; Sawaguchi is no surprise."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「一癖も二癖もある男」 = a man with more than one quirk; a tough customer",
+   "subtext": "About Sawaguchi."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「もちろんこいつには内緒で」: 'this guy' = Sawaguchi; Jinguji will record the tape's sound without telling him."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「備えあれば、憂いなし」 = proverb: be prepared and you have nothing to worry about",
+   "subtext": "He brought a recorder from the office (0052 'that thing')."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「口を開くきっかけ」 = what gets Sawaguchi talking",
+   "subtext": "He needs to know how to handle Sawaguchi; see Shiohama's tips (0255-0263)."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「急がば回れ」 = more haste, less speed (proverb, fixed term)",
+   "subtext": "Go the long way: ask music people about Sawaguchi first."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "SO-WHAT",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ＳＯ―ＷＨＡＴが連絡を取ってくれるはず」: the band will contact Tsutsumi for him."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「余韻に浸りながら」 = basking in the afterglow",
+   "subtext": "Of the song he has just heard SO-WHAT play."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ヤクザ風の男」 = a man who looks yakuza-type, not confirmed; 「目星は付いている」 = he has a lead for tomorrow (Hayama)."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「奇妙な符号の一致」 = strange matching of signs (yakuza + Apocalypse)",
+   "subtext": "A hunch only; do not explain it."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "「諦めが悪い」 = bad at giving up",
+   "subtext": "His hand went to the pocket again."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「記憶力を無くしてしまったのだろうか」: joking that he has lost his memory because he keeps reaching for a cigarette."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「それが俺のポリシーだ」: general rule, so present tense."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「名刺を渡すのは話をしてからでも遅くない」: refusal to hand over a card before talking; card-specific."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「こんなもの」 stands for whatever item is selected (12 items); keep it generic ('this'). Rhetorical question: pointless to show it to strangers."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT members",
+   "register_level": "polite (client register)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hands out his business card; 「これをどうぞ」 = 'Here you are'."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "「御丁寧に」 = how thoughtful/proper of you",
+   "subtext": "Pleasantly surprised at the formality."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Kirino (man)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「あたしにもですか？」: Kirino says あたし but is a man (decided)."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「そこが事務所になります」: pointing at the address on the card, 'that is my office'. Quote stays open into 0129."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「緊急の場合は携帯に」 = verb dropped: in an emergency call my cell",
+   "subtext": "「平時は留守番電話をチェックしています」 = I normally check the answering machine."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly, old-style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ワシは前に名刺をもらったよ」: he already has a card; Kirino and Hidari agree (0132-0133), Jinguji apologises (0134)."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「最近では珍しくジャズの生演奏が聴ける」: these days it is rare to hear live jazz; the Django matchbook."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "「お声がかかる」 = get invited/booked to play",
+   "subtext": "「ジジィ」 = self-mocking 'old geezers'; Hidari mutters 'Shio-san' in mild reproach (0141) and Shiohama laughs it off as a joke (0142)."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「それこそテープ一本、楽譜一枚もね」 = not even a single tape or sheet of music",
+   "subtext": "「これ」 = the item Jinguji shows (unnamed), their only clue to the song."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「うちの事務所の連絡先」 = SO-WHAT's own office contact (the card of 0149), not Jinguji's."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「礼を言うのは早すぎませんか」: gentle negative question, 'isn't it a bit early to thank me?'."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「今月号のかい」 asks if the magazine is this month's issue."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「バックナンバー」 = back issue."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「捜査上の資料として」 = as reference material for the investigation; he got it from an acquaintance."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji (self-talk)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「今使っても仕方がない」: 仕方がない here = 'no point', not 'can't be helped'",
+   "subtext": "The tape is blank: 「何も録音されてはいない」."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Shiohama",
+   "addressee": "Kirino, Hidari",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「エディ、こんなレコード出してたんだ」: Eddie put out a record like this; he is amazed. Record borrowed from an acquaintance."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Kirino",
+   "addressee": "Shiohama, Hidari",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「一般流通したものじゃないんじゃないか」: double negative = probably not a commercially distributed record."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「知り合いから借りてきた物」: the record is borrowed, not bought."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ワシらと知り合う前に作ったものだとしても」: even if made before they met Eddie; no closing quote, continues in 0171 (a privately made record given to a few friends)."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ＳＯ―ＷＨＡＴ結成前の物」: from before SO-WHAT was formed, so no help for the missing part."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ジャズの勉強をしようと思って」: he bought it at an acquaintance's shop to study jazz."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「もってこいの一枚」 = just the right record",
+   "subtext": "Praises the purchase."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「ビール党」 = a beer man (党 = camp, not a political party)",
+   "subtext": "Whisky item shown; Shiohama grumbles."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「日本のウィスキーばかり飲んでいた」: his generation drank only Japanese whisky."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「相当強そう」 = they look like heavy drinkers (strong with alcohol)",
+   "subtext": "Said after each whisky item."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "「洋酒なんていかんいかん」 = foreign liquor? no good, no good",
+   "subtext": "「日本人ならビール」: a real Japanese drinks beer. Kirino answers that beer is foreign too (0190); Hidari says carbonation is hard on an old stomach (0192)."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「目がない」 = can't resist",
+   "subtext": "Hidari gets unusually excited about Irish whisky (Kirino remarks on it in 0195)."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「知り合いのバーで貰った物」: given to him at an acquaintance's bar (do not name the bar)."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「お目にかかれない」 = rarely seen",
+   "subtext": "「ビンテージボトル」 = vintage bottle; the wooden box makes it a collector's piece."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji (self-talk)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「電波の状態が悪い」: bad signal inside the studio, so he cannot use the phone."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite-casual",
+   "register_shift": "uses 俺 with them",
+   "idiom_or_pun": null,
+   "subtext": "Farewell: 'Well, I'll be going.'"
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「頑張っとくれよ」 = old-style 'do your best'",
+   "subtext": "Sends him off."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Jinguji describing Shiohama",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「希望の光を見るような目」: Shiohama looks at him as if seeing a ray of hope."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Jinguji describing Shiohama",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「リーダー的存在」 = the leader type",
+   "subtext": "In Eddie's absence the 彼 = Shiohama is the leader figure."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji describing Shiohama",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「ややお調子者」 = a bit of a joker",
+   "subtext": "Yet he tries to pull everyone together."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「曲の方は」 = how is the song (hunt) going."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "俺達 instead of his usual ワシ",
+   "idiom_or_pun": "「ちと」 = a little",
+   "subtext": "'We practise late today, so bring it any time.' 「持って来とくれ」 = old-style request."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「無理を言っちゃいけない」: scolds Shiohama for making unreasonable demands on the detective."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Shiohama",
+   "addressee": "Kirino",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「桐さん」 = nickname for Kirino",
+   "subtext": "Agrees loudly with Kirino's praise of Jinguji."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji (self-addressed)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「何について聞こう」 = 'What should I ask about?' The linked hint with 'we' comes from the bonus cases (Jinguji talking to the player) and does not fit here."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「エディの事」 = 'About Eddie' (so the choice at 0251, Sawaguchi's topic, is 'About Sawaguchi')."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「例の曲をまだ歌い続けている」: Eddie in his coma keeps singing that song."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「聴かせられればなあ」 = if only we could make him hear it",
+   "subtext": "Wish that Eddie could hear the finished 'Blue Over the Blue'."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ジャズ評論家の澤口忠雄」 = Tadao Sawaguchi, jazz critic."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「変わり者」 = an eccentric",
+   "subtext": "He has met and talked with him once."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「せっかちというか短気」 = impatient, or rather short-tempered",
+   "subtext": "「根はそう悪い人間じゃない」 = not a bad guy at heart."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「寄り道」 = digression",
+   "subtext": "Shiohama rambles and Sawaguchi was visibly annoyed (「ムッと」)."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「二度同じ事を言われたり、聞かれたりするのを基本的に嫌がる」: hates being told or asked the same thing twice."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「ヒステリー」 = hysterical",
+   "subtext": "「機嫌のいい時は結構人当たりがいい」: quite affable when in a good mood."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「可愛げ」 = a likeable side",
+   "subtext": "「評論をほめてやったら」: Shiohama praised his critique and Sawaguchi beamed."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「素直な態度で接する」: deal with him honestly and plainly."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Jinguji describing Kirino",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「無愛想」 = unfriendly-looking, curt",
+   "subtext": "Warm once he talks."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「最近、雨が多いようだから」: it has been raining a lot lately (rainy season); do not catch a cold."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "アンタ",
+   "idiom_or_pun": null,
+   "subtext": "「アンタだけが頼りなんだから」: 'you are our only hope'."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「イマイチ締まらん」 = not quite tight",
+   "subtext": "「テナーがいないと」: without the tenor (Eddie) the ensemble lacks bite."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Kirino (man)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「あたしは会った事がない」: he has never met Sawaguchi; sends him to Shiohama."
+  },
+  {
+   "line_id": "0288",
+   "resolved_subject": "Jinguji describing Hidari",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「いい年の大人にも関わらず」: despite being a grown man his age he is as eager as a child (the 彼 is Hidari)."
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hidari",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「残りのパートを探す事ができるかもしれません」: only a maybe; the song is found in parts. Do not promise."
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「やけに早い」 = surprisingly fast",
+   "subtext": "Gushes about Jinguji."
+  },
+  {
+   "line_id": "0297",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「たまらない」 = irresistible",
+   "subtext": "Teasing praise of Jinguji's modesty; Jinguji is embarrassed (0298-0299)."
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "self-correction after 0305",
+   "idiom_or_pun": "「いや、でも」 = no, but...",
+   "subtext": "He first says Eddie is unchanged, then admits he is definitely getting worse; hurry up and play him the song."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「対談」 = a magazine interview/dialogue",
+   "subtext": "Shiohama met Sawaguchi once through a magazine talk."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Jinguji describing SO-WHAT",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「手足のように扱う」 = handle as if they were their own limbs",
+   "subtext": "Admiring the band."
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「そうだ」 = he was told: by SO-WHAT's arrangement he may listen to 'Blue Over the Blue' whenever he likes."
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Jinguji (self-addressed)",
+   "addressee": null,
+   "register_level": "menu prompt",
+   "register_shift": null,
+   "idiom_or_pun": "「演奏してもらった」 = the song they played for me (SO-WHAT played the pieced-together tune)",
+   "subtext": "Choices: Listen / Stop the Song / Hold Off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

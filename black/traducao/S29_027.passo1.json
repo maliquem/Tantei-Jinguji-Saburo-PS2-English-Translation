@@ -1,0 +1,36 @@
+{
+ "summary": "Greeting from the president of Work Jam thanking buyers and promising to cherish the series taken over from Data East.",
+ "tone_profile": "Polite corporate greeting, warm and sincere.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "grateful, earnest",
+   "pacing_hint": "short pages"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0006",
+   "mood": "menu",
+   "pacing_hint": "button labels"
+  }
+ ],
+ "invariants": [
+  "Speaker is the company president (Work Jam), addressing players",
+  "Series was handed over (baton) from Data East to Work Jam",
+  "Title of the revived series: Detective Saburo Jinguji",
+  "Ends with a request that players support the series"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Work Jam president",
+   "addressee": "the player/buyer",
+   "register_level": "formal keigo",
+   "register_shift": null,
+   "idiom_or_pun": "ワークジャム新生 = Work Jam's fresh restart of the series",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

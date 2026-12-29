@@ -1,0 +1,74 @@
+{
+ "summary": "Hazuki's room seen from a distance: Small Desk (reuse), Vanity, Drawer, Study Desk. The vanity cannot be examined from here; the drawer's contents have already been checked.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, practical",
+   "pacing_hint": "shared end-of-search prompt: 'I guess I've checked it all' / 'still some left' / End or Continue"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0017",
+   "mood": "practical",
+   "pacing_hint": "small desk reused; vanity needs a closer look"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0025",
+   "mood": "calm, finished",
+   "pacing_hint": "side table with three drawers; nothing more to check"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0028",
+   "mood": "empty",
+   "pacing_hint": "study desk targets with no text"
+  }
+ ],
+ "invariants": [
+  "The vanity is a small desk with a three-panel mirror and a cupboard in front (0013); he cannot examine it from here (0014).",
+  "The white side table has three drawers; he has already examined the useful things and need not search again (0019-0020).",
+  "Study Desk 0026-0028 have no text of their own."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared prompt, same in S22_038-S22_054: variant 0000 'It seems I've checked everything', variant 0001 'there may be more, but the main leads are in'; then 'Shall we end the search?' with End / Continue."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrowed (the desk-drawer key); he locks the drawer again and puts the key back where it was. He had borrowed it earlier in the search, with the family's knowledge.",
+   "subtext": "Do not say he stole it."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三面鏡 = three-panel (triple) mirror.",
+   "subtext": null
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The useful things' = whatever could be a lead; he is done with this drawer."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

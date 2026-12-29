@@ -1,0 +1,51 @@
+{
+ "summary": "Main office room, window side: windows, table, bookshelf, picture windows.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "neutral",
+   "pacing_hint": "window with blinds"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0010",
+   "mood": "warm",
+   "pacing_hint": "table"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0014",
+   "mood": "wry",
+   "pacing_hint": "overloaded shelf"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0018",
+   "mood": "neutral",
+   "pacing_hint": "fixed windows"
+  }
+ ],
+ "invariants": [
+  "Fixed (non-opening) windows over 3 m high; cleaners wash the outside."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "はめ殺し = fixed pane that does not open",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

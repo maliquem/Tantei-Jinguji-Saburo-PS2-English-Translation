@@ -1,0 +1,162 @@
+{
+ "summary": "Deduction board on the Lifeboat: after which event Aiko began acting strange (Genda's death), who was with her that night (nobody, the clients all skipped), whether the clients came back afterwards (none did), and what Aiko did about it (nothing, though she normally drags absentees in).",
+ "tone_profile": "Jinguji's inner monologue, methodical; wrong answers get 'So it's not X' reasoning; the right ones end on a puzzled question.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "Calm, taking stock",
+   "pacing_hint": "Fixed opener"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0022",
+   "mood": "Reasoning",
+   "pacing_hint": "Which event; wrong answers dismissed on timing"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0043",
+   "mood": "Suspicious",
+   "pacing_hint": "Who was with Aiko that night; nobody turned up"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0079",
+   "mood": "Uneasy",
+   "pacing_hint": "Did the clients come back; seven choices"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0097",
+   "mood": "Puzzled",
+   "pacing_hint": "Aiko's inaction is out of character"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0099",
+   "mood": "Technical",
+   "pacing_hint": "Dummy board text"
+  }
+ ],
+ "invariants": [
+  "Per Sai and Mika, Aiko began acting strange after Genda's death, from the very day he died. Not after the attack on Jinguji, Gamou's death (over a week ago, she never knew him) or Eddie's collapse (long ago).",
+  "Genda had been in counseling at the Lifeboat until recently.",
+  "The night Genda died (the night before last) Aiko was working at the Lifeboat; nobody was with her: the clients due that night (Chau, Saiga, Yabunaka as examples) were absent without notice. 'Nobody' is the right choice.",
+  "Afterwards NONE of the clients came back to the Lifeboat (right choice); they also keep skipping counseling without notice.",
+  "Choice list for the second question: everyone / all but Chau / all but Takashina / all but Saiga / all but Yabunaka / all but Emiko / nobody. The five clients are Chau, Takashina, Saiga, Yabunaka, Emiko.",
+  "Aiko did nothing about the absentees, though normally she brings them in by force (right choice); wrong: contacted them, showed up at their workplaces, dragged them in.",
+  "Jinguji concludes something happened to Aiko and to Chau and the others alike; he does NOT guess what (do not reveal the staged scene)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Sai and Mika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Their account' (崔や美加の話だと)."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (choice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺が襲われた事 = the time I was attacked (by the five clients).",
+   "subtext": "Jinguji is the one attacked; choice is first person."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was shocked in her own way by the attack, but it is not the cause."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Sai or Mika",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She said' = someone at the Lifeboat said so."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一昨日の夜 = the night before last.",
+   "subtext": "Keep 'night before last' even if timeline contradictions exist."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "a Lifeboat person (Sai or Mika)",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Was due at the Lifeboat but skipped without a word'; Jinguji concludes that person was not with Aiko."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The right answer: she was alone that night. Phrase as a quiet realization (ending ・・・)."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そろいもそろって集団欠席 = the whole lot absent at once, a mass no-show.",
+   "subtext": "Suspicious coincidence, not an accusation yet."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-doubt: 'was that really so?' It leads to the 'think it over again' line, so it must not read as a confirmation."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "周達 = Chau and the others (travado).",
+   "subtext": "Choices: contacted them / showed up at their workplaces / dragged them in by force / did nothing."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "力ずくでも連れてくる = brings them in by force if needed.",
+   "subtext": "Normal behavior for her; this time she did nothing at all. 0096: Chau and the others keep skipping counseling without notice."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = dummy text.",
+   "subtext": "Translate 'Dummy'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

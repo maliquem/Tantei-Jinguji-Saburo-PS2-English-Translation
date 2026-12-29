@@ -1,0 +1,30 @@
+{
+ "summary": "Notice that the title screen has been changed; entering the password again restores the original; the changed screen lasts until the power is switched off.",
+ "tone_profile": "Short polite system notice in desu/masu.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "neutral, informational",
+   "pacing_hint": "Heading then three short sentences."
+  }
+ ],
+ "invariants": [
+  "The title screen has changed.",
+  "Entering the password again returns to the original title screen.",
+  "The changed screen stays set until the power is turned off (console power).",
+  "Heading framed by ■ with {c2}."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "the changed title screen",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "電源が切られるまでの間 = until the power is cut",
+   "subtext": "Not saved; resets when the console is switched off."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

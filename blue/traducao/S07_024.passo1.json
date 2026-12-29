@@ -1,0 +1,143 @@
+{
+ "summary": "Shinjuku Station West Exit rotary in the rain: vending-machine cigarette variants (with and without money), smoking musings (the unspoken rule of indifference in this city), items, move choices, and targets: surroundings, station building, rotary.",
+ "tone_profile": "Urban, rain-dulled, observational; Jinguji reflects on himself as a loner among busy civilians.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "weary",
+   "pacing_hint": "arrival; buying cigarettes variants"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0077",
+   "mood": "routine",
+   "pacing_hint": "copied planning lines"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0090",
+   "mood": "reflective",
+   "pacing_hint": "smoking musings, one 4-box thought"
+  },
+  {
+   "start_line_id": "0091",
+   "end_line_id": "0151",
+   "mood": "neutral",
+   "pacing_hint": "items and moves"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0168",
+   "mood": "gloomy",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "A vending machine is nearby here; Jinguji can buy Marlboro (the money branch).",
+  "Jinguji chose Shinjuku as his home because of the mutual indifference of its people (0090).",
+  "Move choices: Shinjuku Central Park, Yodobashi Police Station, skyscraper cluster."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「雨によって、沈んだ情景」: a scene dulled by the rain."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ジッポを弾く固い金属音」: the hard metal click of flipping the Zippo, drowned out by traffic."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「カタギ」 = civilian (fixed)",
+   "subtext": "He feels the gap between himself and the busy civilians."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "「暇人」 = an idler",
+   "subtext": "0086 corrects it: he is not idle at all."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「互いに無関心である事」, 「それがこの街での、暗黙のルールだ」: mutual indifference is the unwritten rule; present tense (general truth)."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "「勧誘」 = a solicitation (sales or cult pitch)",
+   "subtext": "Break the rule and people take you for a busybody or a recruiter."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "「住みか」 = abode, haunt",
+   "subtext": "He does not lament it; he settled in Shinjuku precisely for the comfort of that indifference."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ホームレスの人達は地下に逃げ込んでいる」: the homeless have taken refuge underground."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「ビアガーデン」 = rooftop beer garden",
+   "subtext": "Seasonal; more tempting to salarymen than Kabukicho's neon."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「正月の初売り」 = New Year's first sale",
+   "subtext": "The queues grow every year."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「高速バス」 = highway/express buses to places around Japan."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

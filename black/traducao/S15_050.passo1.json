@@ -1,0 +1,165 @@
+{
+ "summary": "Li, wounded, talks to Jinguji and explains why he killed on Wang's orders: Wang lost his right leg shielding Li in a special-forces accident, and Li swore to be his leg. Wang shot Li and died smiling. Li leaves to finish something; Jinguji fears the worst.",
+ "tone_profile": "Tired, spare, elegiac. Li flat but now unusually talkative; Jinguji quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "'why didn't you use the gun'; Li wounded",
+   "pacing_hint": "low, halting"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0052",
+   "mood": "Li's confession about Wang",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0061",
+   "mood": "Li leaves; Jinguji's dread",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0100",
+   "mood": "smoke, area lines",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Li did not kill Touko Himuro; he says he would not kill so cruelly. He warned Jinguji on his own account.",
+  "Wang's leg: a special-forces accident during training; Wang lost the right leg shielding Li and also lost his military life. (Another scene says it was to protect Li in the war; keep the lines as written.)",
+  "Wang shot Li, perhaps wanting Li to kill him, and died smiling after years without a smile. Wang phoned Reika before he died and said the Iwabe-gumi was finished.",
+  "Li has 'unfinished business', unnamed; Jinguji fears he means to kill himself or another."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "flat, curt",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Why didn't you use the gun?' Li also didn't use his weapon."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": "none",
+   "idiom_or_pun": "貴様",
+   "subtext": "Contemptuous 'you', not hostile now."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": "none",
+   "idiom_or_pun": "貴様らしいな",
+   "subtext": "'That's just like you.' Grudging respect."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Li",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Did you warn me on your own?' = Li's earlier warning to back off."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "flat",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Not that you listened.' Dry."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Li",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Realizes the gunshot earlier hit Li."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "flat",
+   "register_shift": "none",
+   "idiom_or_pun": "とどめを刺す: finish me off",
+   "subtext": "Invites Jinguji to kill him."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "flat",
+   "register_shift": "none",
+   "idiom_or_pun": "龍京の… 王の足",
+   "subtext": "Li corrects himself from first name to 'Wang'."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "Li",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Reika also said Wang 'felt dangerous'."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "Li",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Wang had wanted to die for a long time?'"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "flat",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Wang shot him so Li would kill him: suicide by proxy. Keep it a guess ('probably')."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "flat",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Reika had been looking for that smile all along."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Li",
+   "addressee": "Jinguji",
+   "register_level": "flat",
+   "register_shift": "none",
+   "idiom_or_pun": "トドメを刺す: finish it",
+   "subtext": "Unnamed target: Iwabe? himself? keep vague."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "narration",
+   "addressee": "N",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "元ホームレス",
+   "subtext": "'A former homeless man', not a name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

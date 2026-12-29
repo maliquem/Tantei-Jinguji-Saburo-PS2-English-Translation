@@ -1,0 +1,28 @@
+{
+ "summary": "Abe's room: the visitor sofa set matches the director's, spotless; a steel office shelf like the one in the director's office.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "flat, observant",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Same sofa set as the director's office (0006); not a speck on the leather (0007), so Nanami may have cleaned it.",
+  "Shelf: same kind of steel shelf as in the director's office; contents cannot be seen from here (0009)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "奈々美が掃除したのだろうか = guess that Nanami cleaned",
+   "subtext": "speculation, not a fact"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

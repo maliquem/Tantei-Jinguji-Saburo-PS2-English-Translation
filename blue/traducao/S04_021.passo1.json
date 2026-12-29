@@ -1,0 +1,487 @@
+{
+ "summary": "Jazz Club Django, Shinjuku Gyoen. Branches mix two times: tailing Gamou (before the murder) and hiding as a fugitive (after it). Short narration pools for smoking, tailing and being hunted, then the SO-WHAT old men: they approach Jinguji, trade cards and small talk over items (matchbook, tape, Eddie's pirate record, whiskies, beer), introduce themselves and ask him to find Eddie's unfinished song; Eddie (Masakuni Edo, tenor, bandleader) is in a coma at Seihokudai General Hospital in Ichigaya and the band folds if he dies. Jinguji accepts, but only after the Gamou job. Eddie's only kin: a grandchild nobody has seen.",
+ "tone_profile": "Dry noir narration, self-mocking, tense when fugitive; warm, rambling, slightly comic banter from three old jazzmen (Shiohama jokes and bosses, Kirino blunt, Hidari dry); quiet and sad when Eddie is discussed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "curious, polite",
+   "pacing_hint": "three old musicians call Jinguji by name; he does not know why they know him"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0157",
+   "mood": "restless, dry, anxious when fugitive",
+   "pacing_hint": "interchangeable 2-box thought pools: empty pack, tailing routine, Django mood, running from the police; each box must stand alone"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0267",
+   "mood": "genial, bantering",
+   "pacing_hint": "business card, matchbook, tape, record, magazine and whisky/beer reactions; one-liners with Shiohama as the running joke (beer only)"
+  },
+  {
+   "start_line_id": "0268",
+   "end_line_id": "0290",
+   "mood": "neutral",
+   "pacing_hint": "menu prompts, Save prompt, short looks around the club and at the old men"
+  },
+  {
+   "start_line_id": "0291",
+   "end_line_id": "0349",
+   "mood": "warm, formal",
+   "pacing_hint": "introductions, Jinguji accepts the song search, toast, scat tape, band office phone number"
+  },
+  {
+   "start_line_id": "0350",
+   "end_line_id": "0399",
+   "mood": "sombre, gentle",
+   "pacing_hint": "question menu: the job, Eddie, his family (double suicide of son and wife, grandchild unknown), the song"
+  },
+  {
+   "start_line_id": "0400",
+   "end_line_id": "0414",
+   "mood": "earnest",
+   "pacing_hint": "Kirino and Hidari plead; Jinguji resolves to help"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Boxes are non-sequential: each branch, thought and item reaction stands on its own; no 'again' or 'as I said'.",
+  "The three are Shiohama (drums, fat man, calls himself ワシ), Kirino (bass, man, あたし, right) and Hidari (piano, 俺, left). 0292-0295 are labelled by appearance (fat man, man on the right, man on the left) before names are given.",
+  "Eddie = Masakuni Edo, tenor sax, bandleader of SO-WHAT; collapsed last month; in a coma for a week at Seihokudai General Hospital, Ichigaya; 'it's dangerous'; if he dies SO-WHAT disbands.",
+  "The task: find Eddie's song. Nobody has the whole song. Eddie hums one phrase over and over, sometimes unconscious. The band has one scat tape recorded at the hospital. They searched his room: not one tape, not one sheet. Idea: if they play the full song for him he might come round. Motto: jazz makes miracles.",
+  "Eddie's family: alone for almost 20 years (Hidari); his son and wife died in an unhappy way, a shinju (Kirino/Hidari); estranged from relatives since; a grandchild existed but the band never met them or heard of them, and they never visited. Say nothing more: no names, no who-killed-whom.",
+  "Jinguji accepts willingly but states he has a current job (Gamou) and will move after it is settled. Shiohama/Kirino/Hidari agree.",
+  "Shiohama only drinks beer; Hidari only whisky (Bruichladdich 15); Kirino takes what Jinguji takes. The whisky chatter reacts to items Jinguji shows: Japanese, Canadian, Irish, and a boxed vintage bottle.",
+  "Jinguji has already given each of them a business card in some branches (0188-0191): they remember. The matchbook is from Django. The scat tape is nearly unplayable (bad storage). Eddie's pirate record was lent to Jinguji by an acquaintance; the band has never seen it, so it was a private pressing made before SO-WHAT.",
+  "The owner of a Shinjuku venue told the band Jinguji is a reliable detective (0323-0324); no name.",
+  "Gamou is not moving while they drink (0326). Jinguji is a fugitive in the 'after' branches: police everywhere, he cannot go to the office or to Meiji-gumi, and he is called a murder suspect.",
+  "Keep Hidari's, Kirino's and Shiohama's lines clearly different: Shiohama rambles and jokes, Kirino blunt, Hidari clipped and dry."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "one of the old jazzmen (unnamed)",
+   "addressee": "Jinguji",
+   "register_level": "polite, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "神宮寺さん・・・ですな = 'You are Mr. Jinguji, aren't you?' Voice label is just 声; do not give a name."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "野良犬 = stray dog; 飼い主 = owner",
+   "subtext": "Jinguji sees Gamou as a stray dog yapping to look tough, as if looking for its master (the Meiji-gumi boss). The ゴロ in 0017 = petty shakedown for no reason, same route every day."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "几帳面と言うか単純と言うか",
+   "subtext": "Gamou is either methodical or just simple: either way his routine makes the tailing easy."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの男 = the man who left with Gamou by taxi; they only seem to have met briefly. Do not identify him."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fugitive thoughts after waking next to Gamou's body: he wants a cigarette to steady himself but forces himself to remember what happened. 紫煙 = smoke, literary."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot ask the Meiji-gumi for help, since they are tied to the case; he also avoids friends until he knows who framed him (ハメる = set up, frame)."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "軽快なスイング、滾るリズム",
+   "subtext": "Light swing and a boiling rhythm; a smoke in a club like this tastes better. Real jazz language, not fancy."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He holds back the card until after the talk. The 'show it to a stranger' lines (0159-0182) are the same refusal repeated for every item."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "polite (私-register with strangers)",
+   "register_shift": null,
+   "idiom_or_pun": "これをどうぞ",
+   "subtext": "Hands over his business card. Shiohama: 御丁寧 = how polite of you. Kirino: 'you're giving me one too?'."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん = Detective",
+   "subtext": "They already have his card; Jinguji apologises for offering it twice."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Shiohama",
+   "addressee": "Hidari",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "ジジィ; 塩さん",
+   "subtext": "Self-mocking: 'grandpas like us still get called.' Hidari winces at the self-insult ('Shio...'); Shiohama says he is kidding. 塩さん = Shio."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うちの事務所 = the band's own office/management; the number reaches someone who knows where they are."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お願いします = 'Please do.' The ≈ Imaizumi help line is a different voice: keep Kirino polite but blunt, not yakuza."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The magazine is a back issue he got from an acquaintance as research material (捜査上の資料); he does not read it monthly."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Shiohama",
+   "addressee": "the others",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "アドリブ",
+   "subtext": "The tape has almost nothing but improvised scat; bad sound but they can still hear it. Jinguji says storage damage makes it unplayable beyond this part."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Kirino",
+   "addressee": "the others",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一般流通",
+   "subtext": "Not a commercial release: never sold in shops. Shiohama concludes it was privately pressed and handed to a few friends."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He bought a classic jazz record at an acquaintance's shop to study jazz: a harmless cover story: he wants to learn about jazz."
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "ビール党",
+   "subtext": "ビール党 = beer-party man; whisky chat only gets him to push beer. Running gag."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Kirino",
+   "addressee": "Shiohama",
+   "register_level": "blunt, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Beer is a foreign drink too, so Shiohama's 'real Japanese drinks beer' makes no sense; he waves it off."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Hidari",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "炭酸は胃にきつい年",
+   "subtext": "At his age carbonation is hard on the stomach, so whisky."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "awed",
+   "register_shift": null,
+   "idiom_or_pun": "ビンテージボトル",
+   "subtext": "Hidari, usually dry, is in awe: a collectors' vintage bottle in a wooden box, hardly ever on the market."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "太った男 / 右の男 / 左の男",
+   "subtext": "Pre-name labels by appearance; 左の男 = 'man on the left' (his name, Hidari, also means left but the box does not play on it)."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "worried, polite",
+   "register_shift": null,
+   "idiom_or_pun": "とんでもない依頼",
+   "subtext": "Asks whether the request is outrageous; Jinguji says not at all. 0305-0306: he has far worse jobs he would rather choose among; 'I'd like to see a miracle too.'"
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "にわかファン",
+   "subtext": "Calls himself a johnny-come-lately fan of SO-WHAT (a fan since tonight)."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "スキャット",
+   "subtext": "Recorded at the hospital: Eddie singing wordless scat in his sleep; 'song' is a stretch."
+  },
+  {
+   "line_id": "0323",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The owner (of a Shinjuku venue) told us you are a trustworthy detective.' No name for the owner."
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "polite",
+   "register_shift": "relaxes",
+   "idiom_or_pun": "役得",
+   "subtext": "Invites them to drink with him; 役得 = a perk of the job (taking a drink while waiting for Gamou to move)."
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "また仕切る",
+   "subtext": "Shiohama bosses the order again; 'bad habit, Shio.'"
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": "ザッツ・ＯＫ",
+   "subtext": "'That's OK! Jazz needs no reasoning.' Keep the jokey English."
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": "serious",
+   "register_shift": null,
+   "idiom_or_pun": "アンド・・・エディに",
+   "subtext": "A second toast, to Eddie, which only the three give; Jinguji does not know Eddie yet and asks (0340)."
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You have probably noticed...': Eddie is the one missing from the stage. Jinguji guesses 'the sax player?'"
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Jinguji",
+   "addressee": "the three",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "メドが立つ",
+   "subtext": "He has a job on hand (Gamou) and will move on Eddie's matter only when that job is settled."
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "かえって失礼だ",
+   "subtext": "Shiohama gushes too much; that is rude to Jinguji in turn."
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu prompt 'What shall I ask about?' The ≈ line is a bonus-case voice ('we'); here it is Jinguji alone, so 'I'. Menu choices: the job, Eddie, Eddie's family, the song (each Title Case, short)."
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "先走る",
+   "subtext": "'You're jumping ahead again; that tells him nothing.' Kirino adds: not even a first-rate detective could work from that."
+  },
+  {
+   "line_id": "0361",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, sad",
+   "register_shift": null,
+   "idiom_or_pun": "屈指のテナー",
+   "subtext": "Eddie = Masakuni Edo, one of the best tenors around, collapsed last month. 倒れちまって = 'went down on us'."
+  },
+  {
+   "line_id": "0362",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hospital: Seihokudai General Hospital, Ichigaya; 'in a bad way'; unconscious for a week."
+  },
+  {
+   "line_id": "0363",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "blunt, old man's speech",
+   "register_shift": null,
+   "idiom_or_pun": "おらん",
+   "subtext": "'Because of Eddie there is us. There's nobody like him, as a man or a jazzman.' Dialect-ish おらん = 'doesn't exist'; write plain."
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "解散ですわ",
+   "subtext": "'It's the end of SO-WHAT.' Keep the band name SO-WHAT."
+  },
+  {
+   "line_id": "0374",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "careful",
+   "register_shift": null,
+   "idiom_or_pun": "少々不幸な亡くなり方",
+   "subtext": "Euphemism: 'died in a rather unfortunate way'; 0377 Hidari says 心中 (suicide of more than one person, a family or couple). Keep it neutral: no who-killed-whom."
+  },
+  {
+   "line_id": "0380",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "old man's speech (ワシら)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hidari normally says 俺; here ワシら in an aging, flat voice. Do not change who speaks; keep it dry."
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "厳密には",
+   "subtext": "Strictly speaking they cannot say it is Eddie's song; Hidari insists it is, by the way the notes are stacked (音の重ね方, voicing)."
+  },
+  {
+   "line_id": "0389",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reports what Eddie said earlier when asked about it: 'It's an old song, I don't remember it well.' The first sentence is the others asking 'isn't that a good song?'. Subject = Eddie, unnamed."
+  },
+  {
+   "line_id": "0392",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "口ずさんどる",
+   "subtext": "Eddie hums the same phrase over and over, sometimes without regaining consciousness (a vague 'they say')."
+  },
+  {
+   "line_id": "0396",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "quiet",
+   "register_shift": null,
+   "idiom_or_pun": "ジャズは奇跡を起こす",
+   "subtext": "Band motto: 'Jazz makes miracles.' Echoes Jinguji's 'I'd like to see a miracle too' (0041/0306)."
+  },
+  {
+   "line_id": "0406",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "earnest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Would you do us this favour, Detective?' Kirino's stare is serious."
+  },
+  {
+   "line_id": "0407",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "俺などで",
+   "subtext": "Humble: 'if someone like me can be of help to these men.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

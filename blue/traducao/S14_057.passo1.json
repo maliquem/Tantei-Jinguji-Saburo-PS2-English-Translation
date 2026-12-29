@@ -1,0 +1,63 @@
+{
+ "summary": "Hanazono Shrine at night, free-roam block. Arrival, no cigarettes and no vending machine nearby, Look Around targets: surroundings, shrine, torii, komainu, plus the usual map and save boxes. All look-at boxes are quiet atmosphere: dark, silent, a little eerie, strangely calming.",
+ "tone_profile": "Slow, quiet, introspective noir; short sentences about silence, darkness, old culture worth keeping; a hint of unease that turns into calm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "hushed",
+   "pacing_hint": "arrival at the dark shrine; empty pack"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0148",
+   "mood": "contemplative, uneasy then calm",
+   "pacing_hint": "each target 2-3 short boxes; tone moves from eerie to restful"
+  }
+ ],
+ "invariants": [
+  "Night. Jinguji is alone at the shrine behind the Lifeboat; no people in the look-at boxes.",
+  "Sunday antique market on the shrine grounds is hearsay (らしい): 'I'd heard…'.",
+  "Place names: Hanazono Shrine, torii, komainu (no translation of komainu in the text).",
+  "Fixed lines keep the same English: 'My pack was empty…', 'No vending machine in sight, either…'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘妙に俺を安堵感が包み込む’ = a strange sense of relief wraps around me",
+   "subtext": "he feels peace but has no time to stay"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘この不安な気持ちは、むしろ安らぎに似ている’ = this unease is closer to peace",
+   "subtext": "paradox: city man finds the silence uneasy and yet soothing"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘この場をすぐに、立ち去りたい気分’ = a mood of wanting to leave at once",
+   "subtext": "the same place later feels too calm for him (0136)"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘迫力がある’ = it has presence, commanding",
+   "subtext": "komainu at night up close, darkness adds to it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

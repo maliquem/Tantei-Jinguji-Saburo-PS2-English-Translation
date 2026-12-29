@@ -1,0 +1,36 @@
+{
+ "summary": "Night outside Ninomiya General Hospital. Jinguji weighs going in (outpatient hours are over), the usual smoking asides, a save prompt, and remarks about the cold. Options: Go In (declined), Akio Ninomiya's House, Cancel.",
+ "tone_profile": "Dry, tired first person; cold, short observations; menu text neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0037",
+   "mood": "quiet, wintry",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0050",
+   "mood": "bleak",
+   "pacing_hint": "two short boxes about the cold"
+  }
+ ],
+ "invariants": [
+  "It is night; outpatient hours are over, so entering is not an option.",
+  "Target for the other trip: Akio Ninomiya's House (the director's home), he has no real business there.",
+  "Save prompt Yes / No; Cancel closes the destination menu.",
+  "His breath is white in the pitch-black dark."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No particular business at the house; he just goes to look."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

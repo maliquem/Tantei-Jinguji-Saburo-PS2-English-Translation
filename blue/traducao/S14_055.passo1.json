@@ -1,0 +1,175 @@
+{
+ "summary": "Lifeboat conference room, free-roam block. Boxes: arrival (Aiko present or room empty), no smoking, Look Around, and the main talk with Aiko. Choice 'About Four Days Ago': Jinguji asks if the five were with Aiko that night; she hides behind confidentiality; he asks why only she never paid into Kuki's Tokyo Shinjuku Bank account; the five burst in; Youko storms in and says SHE was the one in counseling that night, 11 pm to 2 am, with a video, so everyone is cleared. She asks what a detective even is; he cannot answer.",
+ "tone_profile": "Tense interrogation turning into an emotional blow. Jinguji: polite but pressing with Aiko, then curt and tired with the group. Aiko: clipped, hoarse, guarded. Youko: usually gentle, here sharp and near tears, still polite (desu/masu). Narration short, bruised.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "quiet, wary",
+   "pacing_hint": "arrival; Aiko stiffens when she sees him, or the room is empty"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0141",
+   "mood": "resolved, uneasy",
+   "pacing_hint": "look-at boxes about Aiko, 2-3 short lines each"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0171",
+   "mood": "pressing, cold",
+   "pacing_hint": "Q and A with long silences (…); he turns the screw, then the account question lands"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0180",
+   "mood": "confrontational",
+   "pacing_hint": "door opens, five silent stares, he says it is time for the truth"
+  },
+  {
+   "start_line_id": "0181",
+   "end_line_id": "0210",
+   "mood": "shock, hurt, emotional",
+   "pacing_hint": "Youko's outburst, his silence, closing reflection"
+  }
+ ],
+ "invariants": [
+  "The night in question is four days ago. Youko says the counseling she received ran from 11 pm to 2 am and that a video of it exists; she consents so that Aiko hands it over; police may check it.",
+  "Aiko will not say where the five were or who can vouch for them: she cites confidentiality (a counselor's duty). The Lifeboat runs 24 hours a day, 365 days a year (its policy), with psychodrama counseling.",
+  "Jinguji points out that the five other clients paid into Kuki's account at Tokyo Shinjuku Bank and Aiko did not; her name is not on the account list. Her reaction ('What account?') is the first real one.",
+  "Jinguji has a rough guess about the account list but does not state it. He says he knows all of them hated Kuki.",
+  "He tells Aiko she may also come under suspicion of murder, like the other five. Do not hint who killed Genda or that the alibi is false.",
+  "Youko calls him Boss; he calls her Youko with the friendly 君 dropped. Youko means Kuki by 'that man' (あんな人) without naming him.",
+  "A line that ends without 」 continues in the next box (0159-0160, 0162-0163, 0166-0167, 0175-0180, 0187-0188, 0192-0194, 0197-0199, 0201-0203, 0205-0206): open quotes in each box, close only in the last.",
+  "Fixed lines keep the same English: 'I couldn't smoke in here…' and 'Cancel', 'Save your investigation up to here?'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0150",
+   "resolved_subject": "menu choice",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "‘４日前の事’ = About Four Days Ago (the 〈X〉の事 rule: 'About X', no period)",
+   "subtext": null
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "‘守秘義務ってわけですか？’ = so it is confidentiality, then?",
+   "subtext": "he says it as a counselor's professional duty and half mocks the dodge"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite, skeptical",
+   "register_shift": null,
+   "idiom_or_pun": "‘夜中にカウンセリングですか？’ = counseling in the middle of the night?",
+   "subtext": "he doubts the story: odd hour, and with a crowd"
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "‘あの時は周さんの・・・’ trails off",
+   "subtext": "refers to the psychodrama session about Chau he was shown earlier; the sentence is cut off on purpose and continues in 0160"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite but blunt",
+   "register_shift": null,
+   "idiom_or_pun": "‘他の五人と同じように’ = like the other five",
+   "subtext": "the five are Chau, Saiga, Takashina, Yabunaka, Asou; Aiko is the sixth, and a suspect too"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "‘九鬼警視の口座には振り込んでいなかった’ = had not transferred money into Superintendent Kuki's account",
+   "subtext": "implies the other five paid Kuki regularly (extortion), a fact he has already worked out"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘まともな反応’ = a proper, genuine reaction",
+   "subtext": "her surprise at the word 'account' looks real: she may not know about it"
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": "the five (他の連中)",
+   "register_level": "casual, firm",
+   "register_shift": "drops the polite style he used with Aiko",
+   "idiom_or_pun": "‘聞き耳を立てていた’ = had your ears pressed to the door",
+   "subtext": "he knew they were listening outside"
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": "all six of them",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "‘九鬼を憎んでいた’ = hated Kuki",
+   "subtext": "no title for Kuki here; a sympathetic 'no wonder' follows"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji (先生 = Boss)",
+   "register_level": "polite but sharp",
+   "register_shift": "gentle Youko turns angry",
+   "idiom_or_pun": "‘そんなに知りたければ、教えてあげます’ = if you want to know that badly, I'll tell you",
+   "subtext": "she steps in to shield Aiko and the five"
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Youko",
+   "addressee": "Aiko",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "‘私、承諾するから、藍子さん、渡して’ = I give my consent, Aiko, hand it over",
+   "subtext": "Youko as the counseled person consents to release the video, which is confidential; Aiko was refusing"
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, accusing",
+   "register_shift": null,
+   "idiom_or_pun": "‘警察でもないのに、弁護士でもないのに’ = you are neither police nor a lawyer",
+   "subtext": "in 0199 'that man' is Kuki: why help someone like that"
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, shouting",
+   "register_shift": null,
+   "idiom_or_pun": "‘探偵って何なんですか！？’ = what even is a detective?",
+   "subtext": "the question echoes in his head later (S14_002)"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘欠けているものの正体’ = the true nature of what I was missing",
+   "subtext": "not being able to answer is itself the thing he lacks"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

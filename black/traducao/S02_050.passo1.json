@@ -1,0 +1,131 @@
+{
+ "summary": "Shinjuku Station restroom area. Hazuki has fled into the women's restroom; Jinguji waits outside, embarrassed, under strange looks. She asks sarcastically if he'll follow her in and tells him to wait if he wants to talk. He decides to call Youko.",
+ "tone_profile": "Tense, wry, embarrassed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "tense, wry",
+   "pacing_hint": "stock refusals: no smoking, no phone, no notebook"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0038",
+   "mood": "embarrassed, observant",
+   "pacing_hint": "the restroom entrances"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0044",
+   "mood": "tense, comic",
+   "pacing_hint": "exchange with Hazuki through the door"
+  }
+ ],
+ "invariants": [
+  "Hazuki is inside the women's restroom and he is waiting outside (0006, 0029).",
+  "He does not smoke because it is a no-smoking area (0001).",
+  "He decides to phone Youko in case Hazuki barricades herself in (0044)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is walking fast as if fleeing."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He must phone Youko, but not now."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見つけたはいいが = 'finding her is fine, but...'",
+   "subtext": "Found her, but now he has a problem."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stale smell typical of public restrooms."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Passers-by give him odd looks; he is being misunderstood."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まさか・・・",
+   "subtext": "Ambiguous: a faint thought that he might have to go in, or that she may slip away; keep it open."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is trying to get away from him."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, flustered, defensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sarcastic: 'Are you going to follow me into the restroom?'"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She won't talk until he waits outside; she is stalling."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He can't very well forbid her to go."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "籠城 = barricading oneself in; 一応 = just in case",
+   "subtext": "He will phone Youko as a precaution; narration uses plain 洋子."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

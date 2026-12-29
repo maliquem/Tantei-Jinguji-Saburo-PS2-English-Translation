@@ -1,0 +1,44 @@
+{
+ "summary": "Warehouse IH-3: he opens it and finds nothing; it is not Yoshii's number. Pallets and wall number are described.",
+ "tone_profile": "Frustrated, urgent.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "urgent",
+   "pacing_hint": "reused menu"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0052",
+   "mood": "frustrated, observant",
+   "pacing_hint": "short boxes per target"
+  }
+ ],
+ "invariants": [
+  "The wall reads IH-3 and he checks it against the number Yoshii gave (0050-0052). The warehouse is empty; time wasted (0041-0044).",
+  "Keep IH-3 exactly as written; do not unify with other warehouse numbers (source contradiction, keep).",
+  "Choices: entrance, south, east, cancel (0019-0028)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "確か = 'if I remember right'; Yoshii's number differs from IH-3"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": "年期が入っている = well worn / aged",
+   "subtext": "empty pallets reused many times"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

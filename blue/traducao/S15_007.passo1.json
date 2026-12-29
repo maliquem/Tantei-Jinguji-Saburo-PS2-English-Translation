@@ -1,0 +1,69 @@
+{
+ "summary": "South Exit Vision (big-screen plaza). Arrival: he meant to go to Aoyama's building but drifted here, or he is looking for a destination. Cigarette purchases, copies of S15_000 reactions, map menu (White Road, Aoyama's House, Cancel), Look Around: surroundings (crowds, escalators, familiar faces) and the monitor (a giant screen; young people fill waiting time with cell phones), buildings and towers.",
+ "tone_profile": "Urban, dry, idle; light observation of crowds and screens; one thought of being seen as a shady type.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "drifting",
+   "pacing_hint": "arrival; buying a pack"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0137",
+   "mood": "idle",
+   "pacing_hint": "smoke by the screen; map menu"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0166",
+   "mood": "observant",
+   "pacing_hint": "targets: surroundings, monitor, skyline"
+  }
+ ],
+ "invariants": [
+  "It has not rained for a few days (0139) as written: keep it; S14_058 earlier mentions rain (contradiction in the original, leave both).",
+  "Menu labels: White Road, Aoyama's House, Cancel (same as S15_005).",
+  "Cell phones: it is the early 2000s; people fill waiting time with phones.",
+  "Building boom around the plaza has settled; the towers are tall (0164-0166)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘道を逸れて’ = strayed from the route",
+   "subtext": "he intended to go to Aoyama's apartment and ended up at the plaza by habit"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘行き場所を探しながら’ = looking for somewhere to go",
+   "subtext": "aimless, still unsure of the next step"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘ここ数日雨が降っていない’ = it has not rained these past few days",
+   "subtext": "so the crowds are bigger; the date contradiction with S14_058 stays"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘携帯電話で埋め合わせている’ = fill up (the waiting time) with their cell phones",
+   "subtext": "mild generational comment"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

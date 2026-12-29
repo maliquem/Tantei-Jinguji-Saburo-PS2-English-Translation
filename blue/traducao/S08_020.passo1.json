@@ -1,0 +1,113 @@
+{
+ "summary": "In front of the FM station building (Tsutsumi's workplace, TOKYO JAZZ FM, 34th floor, Nishi-Shinjuku). He may be here on purpose (to see Tsutsumi) or by wandering, and decides the melody was not heard here. Smoking lines, shared recap thoughts (= S08_015), thoughts about skyscrapers as giants and a Tower of Babel in the mist. Map choices (go inside, Central Park, Yodobashi, West Exit); going in is pointless while Tsutsumi is recording. Descriptions: surroundings, tenant plate (34th floor), the huge building, the underground parking entrance.",
+ "tone_profile": "Dry, wry, slightly awed; a touch of biblical grandeur in the Babel thoughts; otherwise plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "uncertain",
+   "pacing_hint": "Arrival; second variant: not here, back to square one"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0064",
+   "mood": "idle",
+   "pacing_hint": "Smoking, shared recap thoughts, skyscrapers as giants"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0132",
+   "mood": "neutral",
+   "pacing_hint": "Map choices and save prompt"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0150",
+   "mood": "observant",
+   "pacing_hint": "Descriptions: surroundings, plate, building, parking"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. Tsutsumi (堤) works at the FM station; Jinguji does not meet him in this block.",
+  "The station is TOKYO JAZZ FM (copy as in the glossary even though the original mixes full-width capitals and lower-case zz), on the 34th floor.",
+  "Boxes 0016-0055 are the shared recap thoughts (= S08_015/0022-0061).",
+  "Map labels used here: Central Park, Yodobashi (Station), Shinjuku West Exit, Go Inside, Somewhere Else; the FM building choice (ＦＭ局ビル前) is labeled in S08_018/S08_019 too: same English everywhere.",
+  "Mist (薄いガス) means haze/mist, not gas."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "subtext": "「ここに来たかったのではないはず」: he came here without a real aim; he is lost in his search for where he heard the melody."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「振り出しに戻った」 = back to square one",
+   "subtext": "He has concluded he did not hear the sax here."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「巨人が見下ろしている錯覚」",
+   "subtext": "Standing here he sometimes feels giants look down at passersby."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「人間の計り知れない力の象徴」",
+   "subtext": "He looks up at the skyscrapers while following the smoke with his eyes."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「薄いガス」 = thin mist/haze",
+   "subtext": "The tops of the buildings are hidden."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「バベルの塔」 = the Tower of Babel; 「天罰」 = divine punishment",
+   "subtext": "Like the Tower just before heaven strikes it. A biblical image; keep it short and dry."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "subtext": "Goes into the building."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "「今入っても堤には会えないはず」: Tsutsumi is recording a show, so going in now is pointless; he will look elsewhere."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「プレート」 = the tenant directory plate (not a licence plate)",
+   "subtext": "Target label for the plate listing the tenants."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「３４階」 and 『ＴＯＫＹＯ　ＪＡｚｚ　ＦＭ』",
+   "subtext": "Sure enough, the 34th-floor entry reads TOKYO JAZZ FM."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "subtext": "Hearsay (という話だ): a station that specializes in jazz."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "subtext": "Besides the FM station the building holds banks, trading companies and more."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "subtext": "Shinjuku has little land, so most buildings have underground parking."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

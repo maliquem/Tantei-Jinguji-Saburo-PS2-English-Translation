@@ -1,0 +1,18 @@
+{
+ "summary": "Outside Seihokudai General Hospital (Eddie's hospital), day. Unready: arrival (0000, 0001) and the Blood Bus description (0146).",
+ "tone_profile": "Impatient, worried.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0150",
+   "mood": "worried",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Place: in front of the hospital where Eddie is; he is impatient to find the song before Eddie dies.",
+  "0001: he returns, holding back his impatience."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,59 @@
+{
+ "summary": "Menu hub of the quiz: Kumano asks whether Jinguji wants to look at the cipher, the map or the photos again, or give the answer. Choosing a photo asks which of four (upper left/right, lower left/right) or cancel.",
+ "tone_profile": "Patient, jovial menu chatter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "jovial",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0033",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0036",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "The photos shown first are reduced; enlarged ones are available and must be viewed at least once.",
+  "Jinguji must tell Kumano when he has the answer (I Got It!).",
+  "Menu texts (See the Cipher, See the Map, See the Photos, Upper Left, Upper Right, Lower Left, Lower Right, Never Mind, I Got It!) are fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "縮小版 = reduced-size version",
+   "subtext": "Photos are shown small first."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "わかったら、わかったと言う = say so once you know",
+   "subtext": "Calls him Jinguji."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "ちょっと待っとくれ = hold on a moment",
+   "subtext": "Old-fashioned."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,265 @@
+{
+ "summary": "Yodobashi Forensics: Miyoshi admits she nearly missed something, distracted by the outward cause of death. The tumor was cancer, spread through almost the whole body: Genda had little time left. Jinguji realizes that if Genda knew, the murder theory is in doubt. The knife's cowhide handle matches the card case stolen from Kuki with his wallet; Tokyo Shinjuku Bank filed a hacking complaint. Jinguji thinks 'that man' did it and asks Miyoshi to have Kuma get the landlord to open the room. Follow-ups, PC target.",
+ "tone_profile": "Lab-quiet and tightening; Miyoshi bright but rattled; Jinguji's realization lands in short beats.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "serious",
+   "pacing_hint": "arrival; no smoking near Miyoshi"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0167",
+   "mood": "realization",
+   "pacing_hint": "tumor = cancer; slow; 0166 the turn"
+  },
+  {
+   "start_line_id": "0168",
+   "end_line_id": "0179",
+   "mood": "pieces falling",
+   "pacing_hint": "knife, card case, bank hacking, request to Kuma"
+  },
+  {
+   "start_line_id": "0180",
+   "end_line_id": "0202",
+   "mood": "warm, brisk",
+   "pacing_hint": "Miyoshi follow-ups by stage"
+  },
+  {
+   "start_line_id": "0203",
+   "end_line_id": "0210",
+   "mood": "dry",
+   "pacing_hint": "PC target"
+  }
+ ],
+ "invariants": [
+  "The tumor (腫殤 = 腫瘍) was malignant, from cancer cells, spread through almost the whole body (0161-0163).",
+  "Genda had little time to live even before he was 'killed' (0164).",
+  "0166 is Jinguji's hypothesis only: if Genda knew, the murder view becomes doubtful. Do not say 'suicide'.",
+  "The knife handle is cowhide, the same as Kuki's business card case; the card case was stolen (pickpocketed, 掏られた) in town before the incident, together with his wallet (0168-0171).",
+  "Tokyo Shinjuku Bank, where Kuki's account was, filed a hacking complaint (0174-0175).",
+  "0177 'that man' stays unnamed.",
+  "Jinguji asks Miyoshi to tell Kuma to contact the landlord so he can enter the room (0178); his own private inquiry, Yodobashi not involved (0182).",
+  "Genda's apartment is in Nishi-Shinjuku (0181)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "unusually serious",
+   "idiom_or_pun": null,
+   "subtext": "外的な死因に気をとられて: she focused on the external cause (the stab wound) and nearly missed the internal finding."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He's not fool enough to smoke in this situation."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "腫殤 = tumor (typo)."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "the tumor",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "癌細胞 = cancer cells: it was cancer."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "the cancer",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "転移 = metastasized; Miyoshi trails off, Jinguji completes."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Genda",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ホトケ = the deceased (police slang)",
+   "subtext": "He corrects himself to the full name: Teruyoshi Genda was already dying before he was killed."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Genda",
+   "addressee": "Miyoshi",
+   "register_level": "excited",
+   "register_shift": "thinking aloud",
+   "idiom_or_pun": null,
+   "subtext": "If Genda knew it himself, the idea that it was murder becomes doubtful. Stop there."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "まさか: the unspoken thought; keep it unspoken."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "the knife handle",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "柄の牛革 = the cowhide on the handle; 九鬼警視 = Superintendent Kuki."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Kuki",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "掏られた = pickpocketed",
+   "subtext": "The card case came in a set with his wallet; Kuki said both were stolen in town before the incident."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "小耳に挟んだ = overheard",
+   "subtext": "Heard it in Criminal Investigations."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "the bank",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "被害届 = filed a complaint as a victim of hacking."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの男 = 'that man': someone Jinguji already suspects; never name him."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さん = Kuma; he wants Kuma to get the landlord to let him into the room."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, knowing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She saw it coming; quote runs to 0181."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ガイシャ = the victim (police jargon)",
+   "subtext": null
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He keeps Yodobashi (and Miyoshi) out of it officially."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊野さん = Inspector Kumano (Miyoshi's address)."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "らしくなってきました = starting to act like yourself",
+   "subtext": "He had been off his game (S17_031); she notices he is back."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her quirk: she'll analyze it if it's interesting."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quote runs to 0190."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thought he'd already gone to the victim's apartment."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "polite, mildly scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You took notes earlier'; quote runs to 0195 (check your notebook)."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano has been told; the apartment is open to him any time."
+  }
+ ],
+ "model_used": "claude-opus"
+}

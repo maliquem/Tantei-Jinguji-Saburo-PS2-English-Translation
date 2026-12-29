@@ -1,0 +1,34 @@
+{
+ "summary": "Office inventory, part 3: window (Kabukicho night view, blinds), oil heater, bookshelf. The shelf has a one-time guidebook scene: he picks a guidebook, searches music and broadcasting, and finds TOKYO JAZZ FM, a jazz FM station on the 34th floor of a Shinjuku West Exit skyscraper, near the office. He decides to start there.",
+ "tone_profile": "Dry, self-mocking inner narration by Jinguji alone in his messy office; short plain sentences; wistful about Youko and the four empty months.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "Menu: return to the investigation? Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0023",
+   "mood": "dry, wistful",
+   "pacing_hint": "The guidebook is a one-time lead; other boxes are reflections"
+  }
+ ],
+ "invariants": [
+  "TOKYO JAZZ FM: jazz FM station, 34th floor of a high-rise at Shinjuku West Exit, not far from the office.",
+  "He needs music expertise next, so he starts with such places."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "キリのも is a typo/garble: books he read once and never touched again."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

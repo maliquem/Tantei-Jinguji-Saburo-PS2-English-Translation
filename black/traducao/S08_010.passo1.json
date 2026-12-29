@@ -1,0 +1,45 @@
+{
+ "summary": "Evening: Kuma leaves, promising to help within limits. Youko asks if Jinguji spent the day on that matter; he says the new facts support what he told Kuma and the woman's information was correct.",
+ "tone_profile": "Quiet, mutual loyalty; Kuma gruff-kind, Youko concerned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "quiet, grave",
+   "pacing_hint": "short exchanges, no speeches"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0019",
+   "mood": "placeholder",
+   "pacing_hint": "dummy text"
+  }
+ ],
+ "invariants": [
+  "Kuma will do what he can but his position limits him (0002-0003).",
+  "Jinguji says new facts came up and what he told Kuma is right (0010).",
+  "That means the woman's information was correct (0011-0012). Youko still wonders who she is (0013); he does not know (0014).",
+  "0017 and 0019 are Dummy test text; 0018 target is 'Dummy'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kuma",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot do much given his position (立場上)."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He confirms rather than celebrates; the results are grim."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

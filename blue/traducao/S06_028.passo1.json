@@ -1,0 +1,75 @@
+{
+ "summary": "West exit of Shinjuku Station (evening/rain). Variants: broke and cannot buy cigarettes (0001-0003) or buys his usual Marlboro from a vending machine (0004-0011); smoking asides about the crowd and the city's rule of mutual indifference; ready inventory memos; menus; targets: surroundings, station building, rotary, express bus stop.",
+ "tone_profile": "Dry noir, people-watching; short past-tense sentences; a lonely man at home in an indifferent city.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "wry",
+   "pacing_hint": "arrival; money / no money variants for a pack"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0122",
+   "mood": "reflective",
+   "pacing_hint": "smoking asides about the crowd; ready boxes"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0146",
+   "mood": "neutral",
+   "pacing_hint": "inventory memos, menus, two destinations"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0168",
+   "mood": "atmospheric",
+   "pacing_hint": "targets: surroundings, station building, rotary, bus stop"
+  }
+ ],
+ "invariants": [
+  "Two exclusive branches: no money for a pack (0001-0003: 'I didn't even have enough for cigarettes') versus buying 'the usual' Marlboro, red pack (0004-0011).",
+  "Mutual indifference is the city's unwritten rule; breaking it reads as meddling or a sales pitch; he does not mourn it and chose this town because it suits him (0088-0090).",
+  "No homeless people in sight today (0152). Taxi lines at the rotary at last train time; express buses already gone (0166).",
+  "Destinations: Shinjuku Central Park and Yodobashi Police Station (menu); station labels keep the Japanese hierarchy: Shinjuku Station West Exit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "カタギ = civilians, ordinary working people (contrast with his own sideline life)",
+   "subtext": null
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He looks like an idler among rushing people but insists he is not idle (0086)."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Mutual indifference' is a rule everyone follows and he likes."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "不景気 = recession; taxis still crowded."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,97 @@
+{
+ "summary": "Outside the office building in the rain (Jinguji narrates). Cigarette routine, then a long set of state-of-the-case thoughts: Aiko Hibino is Eddie's granddaughter at the Lifeboat near Hanazono Shrine (he suspects she is the woman he knows); the Lifeboat helps ex-offenders; Aiko rejected him; he wants to ask Kuma about her record from three years ago but avoids Yodobashi Station because of Kuki, so he leaves a message with Karasuhama. Vending machine and the rest are ready.",
+ "tone_profile": "Dry, tired noir, rainy melancholy; short thoughts; caution about Kuki's police.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "rainy, resigned",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0058",
+   "mood": "reflective recap, planning",
+   "pacing_hint": "thought pairs; each branch stands alone"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0158",
+   "mood": "dry, routine",
+   "pacing_hint": "cigarette and vending-machine lines"
+  }
+ ],
+ "invariants": [
+  "Aiko Hibino (藍子), Eddie's granddaughter, is at the Lifeboat (NPO helping former offenders) behind Hanazono Shrine at the edge of Kabukicho.",
+  "Aiko reacted with strong rejection when Jinguji brought it up; he touched a sore spot.",
+  "Aiko has a criminal record from three years ago (前科).",
+  "Kuki's arrival has changed Yodobashi Station; Jinguji avoids it and relies on Karasuhama to pass messages to Kuma.",
+  "Jinguji could not reach Kuma directly."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "SO-WHAT members told him about Aiko; 'someone I can think of' = a woman he has met (he later confirms she is Aiko); do not name her as Aiko in 0020."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "a woman other than Aiko, unnamed (Lifeboat staff)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「足止め」 = keeping her from leaving.",
+   "subtext": "he intends to question the woman; keep 'she' neutral."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration, sour",
+   "register_shift": null,
+   "idiom_or_pun": "「陰湿な男」: a spiteful, underhanded man.",
+   "subtext": "Kuki would make a scene if he spotted Jinguji with his friend."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'best friend' = Kuma (Kumano), a police inspector."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "熊さん = Kuma; the message will go through a go-between (Karasuhama)."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Karasuhama",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'the earnest cop who loves Shinjuku' is Karasuhama; do not name him in this line."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "the officers at Yodobashi Station",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「よそよそしい」: cold, distant, standoffish.",
+   "subtext": "Kuki's arrival soured the atmosphere."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

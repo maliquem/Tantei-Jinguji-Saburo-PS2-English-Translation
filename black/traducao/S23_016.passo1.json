@@ -1,0 +1,81 @@
+{
+ "summary": "Kumano's bonus case 2, investigation menu at the hot-spring inn. The rude investigator describes each spot: dressing areas, scene, inn, pine tree, inn roof (snow-melting system), construction site (4 workers together all day), open-air bath, bathtubs, a single set of footprints along the back path, the hedge.",
+ "tone_profile": "Deadpan, insolent investigator versus huffing Kumano; informational and comic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "deadpan",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0043",
+   "mood": "informative, sardonic",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0060",
+   "mood": "sardonic, procedural",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Women's changing room (left) was refurbished; men's (right) is a shabby building with knotholes; dressing rooms were locked at the time, a few people came and went.",
+  "Waterworks construction next to the women's changing room for 3 days; 4 workers always together; snow around shows they did not approach the scene.",
+  "The victim died under snow from the men's changing room roof.",
+  "Inn roof: snow-melting system (switch heats the roof); most local buildings have one; the changing rooms had one too but it was switched off (as far as the investigator knows).",
+  "One set of footprints from the inn's staff entrance behind the hedge to the scene: the victim's; no one used the passage to the changing rooms.",
+  "The hedge is a little over 1 m high.",
+  "Baths are drained (men's and women's)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite but sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He explains with open boredom."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "investigator",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "引っ掛かるヤツ = a guy who grates on one",
+   "subtext": null
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Kumano",
+   "addressee": "investigator",
+   "register_level": "familiar, exasperated",
+   "register_shift": null,
+   "idiom_or_pun": "イチイチ刺がある = barbed at every turn",
+   "subtext": null
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "investigator",
+   "addressee": "Kumano",
+   "register_level": "polite",
+   "register_shift": "sarcastic",
+   "idiom_or_pun": null,
+   "subtext": "Jab at Kumano: he loves the bath but nobody is there."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Kumano",
+   "addressee": "investigator",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why did he avoid the route to the changing rooms?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

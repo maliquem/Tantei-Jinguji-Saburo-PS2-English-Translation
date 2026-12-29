@@ -1,0 +1,59 @@
+{
+ "summary": "Bright corner of the park by the steps to the Metropolitan Government Building, with the ground, the building and the stairs described. Shared smoking/job thoughts, menus (entrance, south, west).",
+ "tone_profile": "Wet, dark, quietly depressed; light self-mockery at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "bright but empty",
+   "pacing_hint": "lit corner"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0138",
+   "mood": "wry, calm",
+   "pacing_hint": "shared thoughts"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0151",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0172",
+   "mood": "melancholy",
+   "pacing_hint": "puddles, building, stairs, 'getting old' joke"
+  }
+ ],
+ "invariants": [
+  "0172 'Is it age?': a 32-year-old joking; do not make him old.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0159",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reflections in puddles: 'like two worlds'; keep as image."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even climbing the stairs is a chore… maybe I'm just getting old.' He is 32."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

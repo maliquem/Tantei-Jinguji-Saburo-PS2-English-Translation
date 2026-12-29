@@ -1,0 +1,81 @@
+{
+ "summary": "In front of Yodobashi Police Station, where he asks himself why he came. He can't smoke here, can't go in yet, and decides to leave. Look-around texts on the station and its entrance.",
+ "tone_profile": "Dry, slightly ironic about the police; wary. Short, self-aware.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0062",
+   "mood": "wary, self-mocking",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0073",
+   "mood": "dry, observant",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "He cannot be detained until what he has to do is done (0054): 'until then' is explicit.",
+  "He leaves because staying is dangerous (0056, 0058).",
+  "Same cherry-blossom crest / hard-nosed detective jokes as the original; nothing more.",
+  "Boxes 0002-0003 already translated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A wry question: why is he here at all?"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "身柄を拘束 = be taken into custody",
+   "subtext": "He must stay free for now; do not say why."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まずい = unwise, dangerous",
+   "subtext": "Lingering near the station is risky."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さすがに = 'at least here'",
+   "subtext": "Even the Iwabe-gumi would not show up at a police station."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "桜の代紋 = the cherry-blossom crest (police emblem; 代紋 is normally yakuza crest language)",
+   "subtext": "A quiet joke: the police have a 'family crest' too."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鬼刑事 = demon-hard detective",
+   "subtext": "Understated humour."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

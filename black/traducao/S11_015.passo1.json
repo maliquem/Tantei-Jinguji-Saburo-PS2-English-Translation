@@ -1,0 +1,18 @@
+{
+ "summary": "Imaizumi's room in the Meiji-gumi office: Shinto altar, cardboard box, a view down on Kabukicho. Nearly everything is stock text or already translated; only the stock smoking and menu lines and one object line are shown.",
+ "tone_profile": "Dry, neutral room narration; plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "neutral, functional",
+   "pacing_hint": "stock smoking and menu text, then one box per target"
+  }
+ ],
+ "invariants": [
+  "This is Imaizumi's room (今泉の部屋), part of the Kanto Meiji-gumi office. Nothing new to protect here.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

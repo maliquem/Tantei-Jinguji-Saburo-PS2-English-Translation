@@ -1,0 +1,174 @@
+{
+ "summary": "Satin Doll, Tokiwa's jazz bar (Jinguji narrates). Tokiwa recognizes him. Jinguji handles the cigarette routine, recaps the Eddie-song lead (Hayama cruiser, Toba, pegasus, SO-WHAT, Asahina), then shows Tokiwa his items one by one for small talk (card, matchbook, tape, score, magazine, record, whisky bottles). Tokiwa knows nothing of an Eddie record or of 'Taka'. Menus, bar description, Tokiwa's profile.",
+ "tone_profile": "Warm, courteous bar talk; Jinguji dry and polite (私-level with Tokiwa); narration reflective, wary about Toba.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "quiet welcome",
+   "pacing_hint": "slow, two short lines"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0017",
+   "mood": "dry comic",
+   "pacing_hint": "short; cigarette routine"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0059",
+   "mood": "reflective, uneasy about Toba",
+   "pacing_hint": "short thought pairs; each branch stands alone"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0089",
+   "mood": "neutral",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0159",
+   "mood": "friendly, polite chat",
+   "pacing_hint": "short exchanges, one topic per item"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0174",
+   "mood": "neutral menu",
+   "pacing_hint": "flat"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0194",
+   "mood": "appreciative, calm",
+   "pacing_hint": "slow descriptive"
+  },
+  {
+   "start_line_id": "0195",
+   "end_line_id": "0210",
+   "mood": "polite probing, mild letdown",
+   "pacing_hint": "short Q and A"
+  }
+ ],
+ "invariants": [
+  "Tokiwa is the owner of the jazz bar Satin Doll (narrator also calls him 'manager'); he is old, kindly, speaks politely.",
+  "Tokiwa has never heard of a record with Eddie's song and does not know anyone called Taka: he gives no lead.",
+  "Jinguji never names Toba to Tokiwa; he says 'an acquaintance' (知り合い).",
+  "Tokiwa lent the score (楽譜); Jinguji will return it after the job; Tokiwa says there is no hurry.",
+  "The Eddie fan with a cruiser at Hayama Marina is the clue from Tsutsumi; the boat is APOCALYPSE; Jinguji already met Toba and got a bootleg record.",
+  "Whisky facts: Japanese whisky is young so no rare bottles; Irish uses no peat smoke; American is often corn-based; the 1940 bottle is a rare bottle; Jinguji will not open it.",
+  "Jinguji is broke in some branches and cannot buy cigarettes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Tokiwa (owner)",
+   "addressee": "Jinguji",
+   "register_level": "polite, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "label says 店長 but it is Tokiwa; he is offering the ashtray."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji, about men like Tokiwa who love jazz",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'a place to rest' means the bar itself; gratitude to jazz lovers."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji, about the Eddie fan (Toba)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「カタギじゃない」: not a civilian = probably yakuza; use the decided 'civilian' sense or 'ordinary folk' in narration.",
+   "subtext": "Jinguji deduces the man may be yakuza from the cruiser."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Tsutsumi said it earlier",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the 'saying' is Tsutsumi's tip about the Eddie fan with a cruiser."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Imaizumi called him; Imaizumi's men tail Toba, so Imaizumi knows Jinguji met Toba."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'recently heard' = Asahina's sax melody under the overpass; he recognizes the melody the SO-WHAT members played."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Maeda told it",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asahina's past: rival brother of Taka; Jinguji hopes Asahina can help."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, rueful",
+   "register_shift": null,
+   "idiom_or_pun": "「一杯一杯」: at full capacity (one piano fills the room); also echoes 'a glass at a time'.",
+   "subtext": "his bar is too small for live bands."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Tokiwa",
+   "addressee": "Jinguji",
+   "register_level": "polite, explaining",
+   "register_shift": null,
+   "idiom_or_pun": "「香をつける」: add the smoky scent of peat.",
+   "subtext": "Irish whisky is made without peat smoke."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he lacks the nerve to open such an expensive bottle; he got it from 'an acquaintance's shop' (vague on purpose)."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「行き着け」 is a typo for 行きつけ (regular haunt).",
+   "subtext": "Bar Kasumi is his regular bar; this one feels different."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": "Tokiwa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『フューチャリング・タカ』 is the label text on the record: 'featuring Taka'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

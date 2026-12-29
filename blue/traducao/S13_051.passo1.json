@@ -1,0 +1,65 @@
+{
+ "summary": "Day, entrance hall of Chau's apartment building. Cigarette states, thoughts, items, save prompt; targets: surroundings, back hall (needs unlocking), automatic door, intercom; room menu (403, 402, 405): 403 no answer, 402 a woman who mistakes him for a salesman, 405 no one home.",
+ "tone_profile": "Dry, procedural; one annoyed neighbor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0075",
+   "mood": "flat",
+   "pacing_hint": "entrance; no smoking; thoughts"
+  },
+  {
+   "start_line_id": "0076",
+   "end_line_id": "0095",
+   "mood": "neutral",
+   "pacing_hint": "items, menu, save prompt"
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0112",
+   "mood": "dry, watchful",
+   "pacing_hint": "targets: surroundings, back hall, door, intercom"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0128",
+   "mood": "procedural",
+   "pacing_hint": "room buttons: 403, 402, 405; a woman's voice rejects him"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Chau's room is 403; he used this intercom yesterday (0109).",
+  "Room labels: ４０３号室, ４０２号室, ４０５号室 = 'Room 403', 'Room 402', 'Room 405' in plain digits. The speaker '女性の声' at 0121, 0123 is an unseen woman on the intercom.",
+  "Jinguji asks the neighbor about 'Chau next door' and she cuts him off thinking he is a salesman (0122-0123)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ライフボートかもかもしれない」 = typo for 「かもしれない」 ('or maybe the Lifeboat')",
+   "subtext": "guessing where Chau is: school, work or the Lifeboat"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "the woman in 402",
+   "register_level": "polite, to a stranger",
+   "register_shift": "from his usual rough speech to polite",
+   "idiom_or_pun": "「お隣の周さん」 = the Chau next door (Mr. Chau)",
+   "subtext": "the sentence is cut off by her answer; use 'Chau' as in the term list for the neighbor"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "the woman in 402",
+   "addressee": "Jinguji",
+   "register_level": "blunt, annoyed",
+   "register_shift": null,
+   "idiom_or_pun": "「セールスならお断りよ」 = if you're a salesman, no thanks",
+   "subtext": "she brushes him off before he finishes; do not make her a friendly neighbor"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

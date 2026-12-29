@@ -1,0 +1,33 @@
+{
+ "summary": "Chou (the homeless man) appears in the misty park. Mostly prepared exchanges about the weather, cold risk and health; Chou calls Jinguji 'kid'. Targets are ground, benches etc.",
+ "tone_profile": "Friendly, slow, a little paternal from Chou (drawn-out endings); Jinguji casual and warm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0343",
+   "mood": "hazy, quiet",
+   "pacing_hint": "park description, long prepared section"
+  },
+  {
+   "start_line_id": "0344",
+   "end_line_id": "0357",
+   "mood": "gentle",
+   "pacing_hint": "short caring exchange"
+  }
+ ],
+ "invariants": [
+  "Chou calls him 兄ちゃん (kid) and Jinguji calls him 長さん (Chou)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0346",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'How've you been, Chou?' — brief check-in."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

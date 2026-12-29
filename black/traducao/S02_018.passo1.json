@@ -1,0 +1,201 @@
+{
+ "summary": "Smile Mart interior. Two clerks: Kisae Ota (the girl who has seen the photo) and Kanazawa (a young man with an earring who flirts with Jinguji). Items and targets, then two routes with Kanazawa: call the girl his sister (Kanazawa agrees, flirting) or his girlfriend (Kanazawa calls him a pervert and refuses). Kisae is handled in S02_019.",
+ "tone_profile": "Dry noir with comic relief: Kanazawa's drawling, camp flirting versus Jinguji's exhausted patience.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0034",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text and stock reactions"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0066",
+   "mood": "observant, dry",
+   "pacing_hint": "one or two boxes per target"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0091",
+   "mood": "comic, wary",
+   "pacing_hint": "Kisae and Kanazawa introduced, he sizes them up"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0119",
+   "mood": "flirty, cooperative",
+   "pacing_hint": "long exchange, Kanazawa fawns"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0134",
+   "mood": "cold, dismissive",
+   "pacing_hint": "Kanazawa turns hostile, Jinguji gives up"
+  }
+ ],
+ "invariants": [
+  "Two clerks: Kisae Ota (the girl from yesterday) and Kanazawa (male, looks about 25, earring in the right ear); he learns Kanazawa's name from the name tag (0002).",
+  "The cell phone has no signal inside the shop (0012-0015).",
+  "Kanazawa's 'I don't remember women's faces' (0026, 0129) is a running joke with a 'memory' pun in the original.",
+  "Sister route (0100-0119): Kanazawa says he has seen the girl, she is a regular who likes the shop's tea banana mousse (0105-0106), agrees to phone, and offers his own number (declined).",
+  "Girlfriend route (0120-0134): Kanazawa calls him a pervert, refuses to help, and Jinguji cannot leave a number (0132-0133).",
+  "SMMT (0051) is a four-letter password on a microwave: ASCII, never explain it; Jinguji guesses it is a maker's name.",
+  "Kanazawa is attracted to Jinguji (0055-0059, 0093)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心証を損ねる = leave a bad impression",
+   "subtext": "stock refusal to smoke here"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp, drawling polite",
+   "register_shift": null,
+   "idiom_or_pun": "記憶容量（メモリー）= 'memory capacity' with the English gloss メモリー",
+   "subtext": "joke: wasting memory on women's faces"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昨日の女 = Kisae, the girl from yesterday",
+   "subtext": "she has not noticed him yet"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そっち系 = of that persuasion (gay)",
+   "subtext": "dry, not hostile"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp, flirty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "already showing interest in Jinguji"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp, flirty",
+   "register_shift": null,
+   "idiom_or_pun": "♥ = a heart mark in the text",
+   "subtext": "a come-on"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "dry horror: he seems to be Kanazawa's type"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フリーター = part-timer with no career",
+   "subtext": "he guesses her age as about twenty"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "slangy, giggly",
+   "register_shift": null,
+   "idiom_or_pun": "オジサン = mister/old guy; ヤッバーイ = 'oh my god'-style slang",
+   "subtext": "she jokes that he is stalking her"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp, flirty",
+   "register_shift": null,
+   "idiom_or_pun": "外にいきましょうか = shall we step outside",
+   "subtext": "a come-on"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp",
+   "register_shift": null,
+   "idiom_or_pun": "あなたの何なんですか = what is she to you",
+   "subtext": "checking whether Jinguji is available"
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "praises him as a caring brother, with a heart"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp",
+   "register_shift": null,
+   "idiom_or_pun": "出会いに努力を惜しんじゃいけません = never spare effort for an encounter",
+   "subtext": "a come-on said with a straight face"
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp",
+   "register_shift": null,
+   "idiom_or_pun": "ゆっくり親しくなっていきましょう = let's get close slowly",
+   "subtext": "more flirting"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "contemptuous",
+   "register_shift": "drops the flirting",
+   "idiom_or_pun": null,
+   "subtext": "ロリコン = lolicon, a man attracted to young girls (sensitive); 趣味ワル〜イ = bad taste"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "camp, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "callback to 0026: remembering a woman's face takes effort"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the other clerk is Kisae, whom he cannot face again today"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

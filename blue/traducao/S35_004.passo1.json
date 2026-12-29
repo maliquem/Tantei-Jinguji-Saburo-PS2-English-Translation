@@ -1,0 +1,100 @@
+{
+ "summary": "Deduction board on Aiko's background: how long she has worked at the Lifeboat (3 months), when she left prison (3 years ago), and what she told Mika about her family (parents dead, no relatives), which Jinguji knows is a lie because Eddie is her grandfather.",
+ "tone_profile": "Jinguji's dry inner monologue; suspicious but fair about Aiko; wrong answers rejected with 'No, ...' or 'Hm?' and the fixed 'think it over again' line.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "Calm, taking stock",
+   "pacing_hint": "Fixed opener"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0018",
+   "mood": "Impressed, wary",
+   "pacing_hint": "Duration at the Lifeboat; the right reply praises how fast she won trust"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0037",
+   "mood": "Probing",
+   "pacing_hint": "Prison dates; right reply asks why she works there"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0054",
+   "mood": "Uneasy",
+   "pacing_hint": "Her family story vs the truth; ends on the question why she lies"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0056",
+   "mood": "Technical",
+   "pacing_hint": "Dummy board text"
+  }
+ ],
+ "invariants": [
+  "Aiko has worked at the Lifeboat for 3 months; the clients trust her completely already.",
+  "Aiko was in prison until 3 years ago; the cause is unknown to Jinguji.",
+  "Aiko told Mika her parents are dead and she has no relatives (the right choice). The four choices are all combinations of parents alive/dead x relatives none/alive and must stay distinguishable.",
+  "Her parents really are dead, but Eddie, her grandfather, is alive: so she lied. Why she denies Eddie stays an open question.",
+  "Wrong dates (1, 2 or 4 years): 1 and 2 are too recent, 4 is too long ago."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Trust of everyone at the Lifeboat' = the staff and clients; she is both competent and empathic toward ex-offenders (らしい: hearsay from Sai and Mika)."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ただ事じゃない = no small matter.",
+   "subtext": "Prison sentence means a serious crime; do not name the crime."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji (wondering)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Atone for her crimes / support fellow offenders' is his guess, not a fact. 0037: or maybe another reason."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Aiko (to Mika)",
+   "addressee": "Mika",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "肉親 vs 親類 vs 両親: close family vs relatives vs parents; 健在 = alive and well, 他界 = passed away.",
+   "subtext": "Four choices: 'Parents alive, no relatives' / 'Parents dead, no relatives' / 'Parents alive, relatives alive' / 'Parents dead, relatives alive'. Keep the pairs parallel (same grammar)."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "祖父にあたるエディ = Eddie, who is her grandfather.",
+   "subtext": "Jinguji knows Eddie is her grandfather; Aiko denies it."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = dummy text.",
+   "subtext": "Translate 'Dummy'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,88 @@
+{
+ "summary": "In front of White Road (SO-WHAT's rehearsal studio, quiet area, rainy). Key thought box: Jinguji pieces together the song title and the granddaughter's name. He realizes 'Blue' (the nickname) is hidden in 'Blue Over the Blue', and that 藍より青し (the blue that surpasses the indigo) gives the 藍 of Aiko. He wonders whether Aiko might be visiting Eddie and decides to phone the hospital. Targets: surroundings, building, sign, car (idle).",
+ "tone_profile": "Rainy, reflective, a click of insight. Quiet confidence of a detective assembling pieces; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0111",
+   "mood": "damp, waiting",
+   "pacing_hint": "arrival, cigarettes, recaps"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0123",
+   "mood": "insight building",
+   "pacing_hint": "a list of thoughts in short boxes, last box lands the 藍 link"
+  },
+  {
+   "start_line_id": "0124",
+   "end_line_id": "0155",
+   "mood": "calm, atmospheric",
+   "pacing_hint": "menus and target descriptions"
+  }
+ ],
+ "invariants": [
+  "The song's title hides the granddaughter's name: 'Blue Over the Blue' = 藍より青し; the 藍 (indigo) is the 藍 of Aiko.",
+  "Eddie's fan was Toba; the record Toba gave him was played by Asahina's brother (Taka).",
+  "Asahina (Ren) still seems to be hiding something.",
+  "Imaizumi warned him about Toba; he still expects to meet Toba again.",
+  "He decides to confirm with the hospital whether Aiko visits Eddie."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「曲名に隠されたエディの孫の名前」: the title 'Blue Over the Blue' hides the granddaughter's name; the name is 'Blue' (ブルー), the nickname Eddie used",
+   "subtext": "He finally sees that 'Blue' is her, and that the second 'blue' needs the proverb. Setup for 0120; in English let the title carry the hidden name."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「ブルー・・・/藍より青しの藍で、藍子か・・・」: 藍より青し = the blue (青) that comes from indigo (藍) is bluer than the indigo; 藍 is the ai- of Aiko. Title 'Blue Over the Blue' = the blue over (beyond) the indigo",
+   "subtext": "KEY pun. Pass 2 must make the English chain work: Blue / bluer than indigo / indigo / Aiko (藍 = indigo, ai-ko). Keep 'indigo' distinct from 'blue' (藍 vs 青). Do not add explanation beyond the one thought; the narrator is working it out in one breath."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe Aiko comes to visit Eddie in hospital' is a guess; hence he will call the hospital (0122)."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The Eddie fan' = Toba (underboss of the Boso Kuroshio-kai); Imaizumi's warning is 0115."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Asahina's older brother' played with Eddie on the record Toba gave him (Ren's brother Taka, per earlier scenes)."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As if invited' into the studio; he walks in slowly."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

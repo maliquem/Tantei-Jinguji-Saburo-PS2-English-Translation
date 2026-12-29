@@ -1,0 +1,119 @@
+{
+ "summary": "Evening of June 21 back at the office. The cat sleeps or scolds him. Variants: after Gouzou's briefing he thinks about the MO disk and the abducted Imaizumi and plans to ask a specialist; before that, the phone rings and Gouzou calls him in, sounding unlike himself. Room, window, table, phone and cat descriptions.",
+ "tone_profile": "Calm night office, then taut: dry, lonely, tender toward the cat; Gouzou's call is rough and clipped; Jinguji answers in short polite-casual lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "tender, then anxious",
+   "pacing_hint": "cat beats then worried thoughts about Imaizumi and the MO"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0071",
+   "mood": "routine, then resolute",
+   "pacing_hint": "cigarette variants, shared reflections"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0164",
+   "mood": "melancholic, wry",
+   "pacing_hint": "short musings on room, window neon, table, ringing phone"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0178",
+   "mood": "tense, formal then alarmed",
+   "pacing_hint": "rapid phone dialogue, Gouzou barking, Jinguji unsettled by his tone"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0184",
+   "mood": "wry, tender",
+   "pacing_hint": "three short musings on the cat"
+  }
+ ],
+ "invariants": [
+  "Gouzou says he is Fuurin Gouzou, calls Jinguji 神の字 (Kami), and orders him to the mansion immediately; Jinguji asks if it is a job and Gouzou says 'you can take it that way'.",
+  "Jinguji notices it is not Gouzou's usual voice; something enormous may have happened.",
+  "After the briefing: Imaizumi was abducted by The Pale Horse; Jinguji has an MO disk and will try an acquaintance in that field tomorrow.",
+  "The cat has no name and is getting chubby.",
+  "SO-WHAT's business card and Sawaguchi's address memo (Ichigaya, near the Defense Agency, from Tsutsumi) are item descriptions already translated.",
+  "The office feels larger and quiet since Youko left (she is only 'she')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "‘あの今泉’ = even Imaizumi",
+   "subtext": "disbelief that a tough man was taken"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "‘その方面の奴’ = someone in that field",
+   "subtext": "a computer expert to open the MO; do not name him"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘彼女がいた時’ = when she was here",
+   "subtext": "‘彼女’ is Youko; the office felt smaller with her"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough, commanding",
+   "register_shift": null,
+   "idiom_or_pun": "‘神の字’ = Kami (Gouzou's name for him)",
+   "subtext": "the speaker label 男の声 is only because he has not yet been named; he names himself in the same box"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "‘関東明治組のトップから、直接とは’ — the head of the family phoning him directly is rare"
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "‘四の五の言ってねぇで’ = stop making excuses",
+   "subtext": "impatient order"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "‘そう取ってくれていい’ = you may take it as such",
+   "subtext": "it is a job, but he does not say more"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "‘いつもの声じゃなかった’ = not his usual voice",
+   "subtext": "alarm"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

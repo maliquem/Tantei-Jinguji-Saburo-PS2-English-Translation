@@ -1,0 +1,60 @@
+{
+ "summary": "The second-floor hallway of the hospital, quiet and empty. Menu text, a choice between the elevator, the nurses' station and the lounge, and remarks on the clean floor and the wards.",
+ "tone_profile": "Dry, quiet noir; plain, one thought per box.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "quiet, mild",
+   "pacing_hint": "short narration"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0041",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0050",
+   "mood": "observational",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "The nurses' station for Cardiovascular Surgery is further along this hallway (0035).",
+  "The lounge is also on this floor (0037).",
+  "The elevator goes to the floors above, but he needs none of them (0033, 0049).",
+  "No smoking and no phone in the hospital (0002-0003, 0012)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is on the second floor with no particular business in this stretch"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "異空間: a place apart",
+   "subtext": "a hospital feels like another world"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "narration",
+   "addressee": "reader",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "wards and exam rooms line the hallway"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

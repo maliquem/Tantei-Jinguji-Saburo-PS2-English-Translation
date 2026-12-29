@@ -1,0 +1,61 @@
+{
+ "summary": "Map menu: confirm whether to stop moving, go back to the office, or visit Ninomiya Hospital or Ninomiya's house. Narrates reasons for declining.",
+ "tone_profile": "Plain first-person narration and menu text, short, dry, lightly self-talking; choices are fixed labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "neutral, functional",
+   "pacing_hint": "short prompts"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0023",
+   "mood": "tentative, practical",
+   "pacing_hint": "ask, then go or don't go"
+  }
+ ],
+ "invariants": [
+  "Choices Hold Off / Go Somewhere Else are fixed labels (0001, 0003): the question 0000 must lead into them.",
+  "Hospital = Ninomiya General Hospital; house = Akio Ninomiya's house (二宮院長の家). Both stay available as targets."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain self-question",
+   "register_shift": null,
+   "idiom_or_pun": "移動をやめるか？",
+   "subtext": "'Cancel the move?' (stay put) or go elsewhere; the Hold Off choice means 'stay and search here more' (0002), the other means 'pick another place'."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今日 = late in the day; this line forces the return to the office when it is too late to continue. 'Too late to keep at it today.'"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "まだいいな",
+   "subtext": "まだ = 'not yet / no need yet', not 'still fine'. Declines for now but does not rule out going later; avoid 'For now'."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": "plain self-question",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "二宮院長の家 = the director's house (home), the same place as the 二宮彰男宅 target."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

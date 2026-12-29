@@ -1,0 +1,163 @@
+{
+ "summary": "Free-roam spot on Yasukuni Street at the edge of Kabukicho (targets: surroundings, Yasukuni Street, building, movie theater). Mostly Jinguji's solitary thoughts: out-of-cigarettes variants, a set of smoke reflections chosen by story state (Meiji-gumi, the Pale Horse, Eddie's song, Kuki's case, Aoyama and the MO disk), item/menu boxes, and target descriptions. Jinguji holds the MO disk Aoyama is decoding.",
+ "tone_profile": "Dry, tired first-person noir narration in the past tense; short sentences, smoker's detail, self-mocking. Reflection boxes are brooding but resolved; target boxes are idle city observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "restless, anonymous city",
+   "pacing_hint": "two-box establishing shot: traffic, crowd flowing toward Kabukicho"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0013",
+   "mood": "wry, mundane",
+   "pacing_hint": "short variants: empty pack, buy one, light up"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0054",
+   "mood": "brooding, resolved",
+   "pacing_hint": "independent 1-3 box reflections picked by story state; each stands alone"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0120",
+   "mood": "idle, detached",
+   "pacing_hint": "smoking filler, item and menu prompts"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0145",
+   "mood": "idle observation",
+   "pacing_hint": "three 2-3 box looks per target, any order"
+  }
+ ],
+ "invariants": [
+  "Jinguji holds the MO disk; Aoyama (a 14-year-old hacker) is decoding it and wants an Epos 3260BL watch as payment. The watch is a real model name: keep it identical in 0050, 0051, 0053.",
+  "Imaizumi is back safe in the Meiji-gumi and the MO did not have to go to Toba. Jinguji will not report to the Meiji-gumi yet and plans to settle things with the Pale Horse his own way.",
+  "Still open: Eddie's song, the truth about the Kuki murder case, the Meiji-gumi job, Lifeboat. Youko's testimony killed his lead on the Lifeboat people. Keep this vague, no new facts.",
+  "Marlboro in a red pack; Zippo. Only the cigarette-buying and lighting boxes repeat across places; keep the same narrator voice.",
+  "Yasukuni Street = Yasukuni Street; Kabukicho and Koma Theatre as in the glossary."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'今回は改めてヤクザである事を思い知らされた': this case (Imaizumi's kidnapping and the MO) reminded him again that they are yakuza; not betrayal, a clear line between his world and theirs."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "探偵の行き方 is the author's slip for 生き方 (way of life)",
+   "subtext": "Mirror image: he cannot grasp the yakuza way of life, and they cannot grasp a detective's."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "自分の器 = his own capacity (a vessel's size)",
+   "subtext": "He is admitting he takes on more than one man can handle."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'洋子君の証言で、手がかりも潰えてしまった': Youko's testimony (the video that gave the Lifeboat people an alibi) closed the lead. He still suspects the Lifeboat people; no proof."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'この淀橋署' sits in a shared reflection box: it means he expects to come back to the police later, not that he is standing at the station."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aoyama (in thought)",
+   "register_level": "sullen",
+   "register_shift": null,
+   "idiom_or_pun": "ご所望の = 'the one requested', a stiff word used with irony",
+   "subtext": "He is annoyed at the errand; the watch is the price Aoyama set. 『エポスの３２６０ＢＬ』 is a product name in quotes."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aoyama (in thought)",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'子供の癖に生意気な': grumbling, a bit grudging respect for the kid."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ジッポを弾く = flick open the Zippo lid with a hard click",
+   "subtext": null
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Indifference between strangers is the town's unwritten rule; he chose Shinjuku as home because it suits him."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "常時点灯 = headlights kept on all the time",
+   "subtext": "Describing how dark it gets even before evening; taxis and delivery trucks run lights all day."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "informative",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ここから東へ向かうと青梅街道と名前を変える': the original has the directions backwards (Yasukuni Street runs east to the shrine; Ome Kaido begins to the west). Translate by the correct geography."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ハイブリットカー is a typo for ハイブリッドカー (hybrid car)",
+   "subtext": null
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence continues in 0137: illegal shops swap only the signboard so police cannot trace them."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

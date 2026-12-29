@@ -1,0 +1,126 @@
+{
+ "summary": "Morning of Feb 8 at the office. After the mysterious woman leaves, Jinguji decides to go to Ninomiya General Hospital to check her story, tells Youko only part of it, and phones Director Ninomiya to ask him to pull the death records of three men.",
+ "tone_profile": "Dry first-person noir. Youko warm and worried; Ninomiya courteous and puzzled; Jinguji clipped and tense under the politeness.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "calm, easy start",
+   "pacing_hint": "short narration; the good mood is about to break"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0063",
+   "mood": "uneasy, curious",
+   "pacing_hint": "Youko probes, Jinguji answers little; smoking filler stays light"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0124",
+   "mood": "routine menus",
+   "pacing_hint": "one line each"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0148",
+   "mood": "tense, formal",
+   "pacing_hint": "phone call; short polite exchanges, Ninomiya puzzled but willing"
+  }
+ ],
+ "invariants": [
+  "Date card: February 8, Jinguji Detective Agency.",
+  "The woman who just left is unknown to both Jinguji and Youko; do not name or characterize her beyond 'that woman'.",
+  "Jinguji tells Youko only that they talked about a dead acquaintance (0010) and that the woman raised matters concerning Ninomiya General Hospital (0023).",
+  "He goes to the hospital to corroborate the woman's story (0021), not because anyone hired him.",
+  "He is not sure she was lying: her story was too real to dismiss (0017). She may know about Takehiko Kitagawa (0013).",
+  "Phone: Jinguji asks Ninomiya to check whether three men ever came in by ambulance and to show their death certificates: Souma Shouji, Naitou Kazuhiko, Hirata Masaru (0139-0144).",
+  "All three died of acute respiratory failure or heart failure (0144). He gives no reason yet: 'I'll explain later' (0146).",
+  "Ninomiya says the visit is welcome and he will wait at the hospital (0147).",
+  "Smoking and empty-pack lines are small, wry and keep the series wording; the 'I lit a cigarette' family stays identical wherever it recurs.",
+  "Jinguji's running thought in the pre-hospital smoking lines: he must go to Ninomiya General Hospital and check what the woman said; he has a bad feeling and wants the truth fast."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "死んだ知人 is deliberately vague: whose acquaintance is not stated; in context the woman's dead acquaintances, so do not make them his.",
+   "subtext": "He is dodging; Youko notices it is unusual for him."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders whether the woman came to him knowing about Takehiko Kitagawa; the sentence is open-ended."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Believing her is not the point; he cannot call it a lie."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual with an employee",
+   "register_shift": null,
+   "idiom_or_pun": "裏付けを取る = get corroboration / confirm with evidence.",
+   "subtext": null
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "a woman (unnamed)",
+   "addressee": "Jinguji",
+   "register_level": "polite phone voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Switchboard or household voice answering 'Ninomiya's'; do not specify role."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "warm, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ninomiya is back to normal and a little relieved; the daughter case is closed."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": "'It feels like a long time' although only a few days have passed.",
+   "subtext": null
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite with a client-like tone",
+   "register_shift": null,
+   "idiom_or_pun": "以前、救急で運ばれた方 = people brought in by ambulance at some time before, not on one particular day.",
+   "subtext": "He asks for names to be checked without saying why."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He agrees without understanding, trusting Jinguji."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,134 @@
+{
+ "summary": "In front of Ninomiya General Hospital, Higashi-Shinjuku side: Jinguji recalls his own stay there and heads for Director Ninomiya's house, which is just behind it; later he comes back, meets the sense of being watched, and notices a woman who looks at him and leaves. Smoking lines, menu text, and idle remarks follow.",
+ "tone_profile": "Dry first-person noir, understated; a faint unease about the watcher, kept vague and unresolved.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, reminiscent",
+   "pacing_hint": "short narration, one thought per box"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0025",
+   "mood": "restless, uneasy",
+   "pacing_hint": "smoking asides with a watcher motif"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0070",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0089",
+   "mood": "observational, then uneasy",
+   "pacing_hint": "two short boxes per target; the woman at the end"
+  }
+ ],
+ "invariants": [
+  "The director of this hospital is his client for this case (0001).",
+  "Director Ninomiya's house is right behind the hospital; he said he'd wait at home (0002, 0014, 0062).",
+  "Jinguji was hospitalised here half a year ago after a minor injury during an investigation; he is not sure of the cause (0004).",
+  "Karako closes early, so he must hurry (0007).",
+  "He feels someone looking at him and cannot tell where from (0009, 0017, 0057). Do not say who or what.",
+  "The woman who looks his way is unidentified and silent (0085-0089). Keep it vague: no name, no age, no description beyond 'woman'.",
+  "The director told him to go to the nurses' station and talk to the nurse (0019).",
+  "The visitor pass is Jinguji's way into the hospital (0055).",
+  "The director is the second generation, and the previous director must have been capable (0079)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "だったんだか: 'was it...?'",
+   "subtext": "he is not sure of the cause; trailing, uncertain tone"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "東新宿 is where Karako is; he still has to go there"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "箱は空だが: the pack is empty, but...",
+   "subtext": "he drops it because he feels watched; do not use the usual empty-pack follow-up"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "言われた通り: as he said",
+   "subtext": "Ninomiya told him to go to the nurses' station for the story"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "いい加減にしておこう: enough already",
+   "subtext": "he has had enough cigarettes"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "変わり映えのしない名前: an unchanged name",
+   "subtext": "dry joke at his own expense: his name never changes"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the pass means he can come and go freely here"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "雑然とした中に身を置いている: used to clutter",
+   "subtext": "he lives in a cluttered office, so tidy rooms feel uneasy"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sky is a January sky, though February is about to start; spring is a month away: he does not believe it"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "気のせいか: just my imagination?",
+   "subtext": "a doubt left hanging"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

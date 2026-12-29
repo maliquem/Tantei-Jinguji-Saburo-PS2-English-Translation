@@ -1,0 +1,119 @@
+{
+ "summary": "Central Park south side, rainy. Cigarette and park variants copied from S07_019, then items and menus; targets include the walkway toward the Metropolitan Government Building (where he finds a keychain the first time), street lamps and buildings.",
+ "tone_profile": "Rain, loneliness, calm. Narration personifies lamps and the building.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "quiet",
+   "pacing_hint": "two openers"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0129",
+   "mood": "routine",
+   "pacing_hint": "copied smoking, planning, item lines"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0150",
+   "mood": "neutral",
+   "pacing_hint": "menus and move choices"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0174",
+   "mood": "melancholy",
+   "pacing_hint": "targets, with a short keychain discovery"
+  }
+ ],
+ "invariants": [
+  "In the walkway (通路) target, first time only: he finds a keychain and 'gets a keychain' (0160-0162); later it is described plainly (0163-0164).",
+  "Keychains are what Chou collects; they matter later.",
+  "The Metropolitan Government Building is the 都庁 term (fixed)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「歩道橋下」 = Under the Footbridge (move choice); 0146 narrates going down to the bottom of the footbridge."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「タイルを叩く雨音」: rain drumming on the paving tiles."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「新宿のシンボルである都庁」: the Metropolitan Government Building is Shinjuku's symbol."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「存在を誇示しているようだ」: it looks as if it is showing off to the buildings around it, though it is just an administrative office."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「おや？何か落ちているな」: surprise at something lying on the ground; then the keychain (0161)."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "narration (system)",
+   "addressee": null,
+   "register_level": "system message",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「キーホルダーを手に入れた」: item-pickup line, 'Got a keychain.'"
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「無くてはならないものの一つになった感がある」: it has become one of Shinjuku's indispensable things."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「彼らの出番」 = the lamps' turn (personified)",
+   "subtext": "It is not yet time for them to light up."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「存在の善し悪しは別として」 = whether they are good or bad aside",
+   "subtext": "Buildings as symbols of prosperity."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

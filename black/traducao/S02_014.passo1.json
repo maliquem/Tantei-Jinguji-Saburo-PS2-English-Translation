@@ -1,0 +1,18 @@
+{
+ "summary": "Manga Castle seen from outside: approach screen to the manga cafe. Nearly all boxes are stock (pack empty, lighting up, choices, notebook, save). Only new content: a Manga Castle clerk is there, and he will try talking to the clerk.",
+ "tone_profile": "Dry first-person noir, very short, functional.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0041",
+   "mood": "wry, functional",
+   "pacing_hint": "one line per box, stock phrases"
+  }
+ ],
+ "invariants": [
+  "The pack is empty and the register sells cigarettes (0001); stock phrases must read exactly as everywhere else.",
+  "Only unique content: a Manga Castle clerk is present and he wants to talk to the clerk (0040-0041)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

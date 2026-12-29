@@ -1,0 +1,133 @@
+{
+ "summary": "Jinguji in his study (and the rest of the office as a free-roam hub): smokes, restocks Marlboros from the drawer, and muses. Reusable thought-boxes recap the case: he is hunting Eddie's song, now close to the core; the band told him Eddie's granddaughter is Aiko; he suspects the Lifeboat woman is her; Aiko reacted violently to his probing; Kuki's presence has made Yodobashi cold, so he plans to send a message to Kuma through Officer Karasuhama. Target boxes (room, desk, file shelf, newspapers) are idle reflection: night room is calming, old files handwritten and a mess, newspapers pile up and shoo away subscription salesmen.",
+ "tone_profile": "Dry, tired first-person noir. Short self-mocking asides. Quiet comfort of the office. Past tense for narration; present only for general thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "quiet, smoky",
+   "pacing_hint": "short boxes; smoking routine"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0053",
+   "mood": "pensive, tracking the case",
+   "pacing_hint": "case-recap thoughts, each branch stands alone"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0142",
+   "mood": "idle, wry",
+   "pacing_hint": "short target descriptions"
+  }
+ ],
+ "invariants": [
+  "Jinguji is looking for Eddie's song; the band told him Eddie's granddaughter is Aiko.",
+  "Aiko Hibino works at the Lifeboat, near Hanazono Shrine at the edge of Kabukicho; she had a prior conviction three years ago.",
+  "Aiko reacted with strong rejection when he touched her past; he blames himself for pressing too hard.",
+  "Kuki (the 'creepy man') made Yodobashi cold; Jinguji avoids the station and relies on Karasuhama to carry a message to Kuma.",
+  "Do not name who killed Gamou or reveal anything about Aiko's secrets."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue, plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The band members told me' = SO-WHAT. Aiko is named only by sound here; the kanji comes later."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "the person he would call (Aiko, at the Lifeboat)",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「確認だけなら電話で事足りる」: he only needs to confirm she is the woman he met, so a call is enough; visiting would bother her."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji; 'that woman' = Aiko Hibino of the Lifeboat",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He suspected it already ('as expected')."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Aiko (the one reacting; 0029 asks why she shows such rejection)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「触れてはいけない傷」 = emotional wound, a sore spot; not a physical scar",
+   "subtext": "Aiko recoiled when he probed her family/past; do not say what the wound is."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "unnamed woman, not Aiko (probably Lifeboat staff; text does not say who)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'She won't reject me' contrasts with Aiko; keep her unnamed. 0036 is him excusing himself for detaining her."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'After what just happened' = the run-in with Kuki at Yodobashi; calling Kuma is less trouble than showing up."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「最高の友人」: the best friend = Kuma (Inspector Kumano), not named",
+   "subtext": "He has a friend who can tell him about Aiko's record."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「例の陰湿な男」 = that sly, nasty man = Kuki",
+   "subtext": "If Kuki spotted him, he'd make a scene and drag his friend into trouble."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Officer Karasuhama",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The earnest cop who loves Shinjuku' = Karasuhama, who is usually at his post near Alta."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "people at Yodobashi (the officers)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Distant' = cold since Kuki arrived (0047)."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「新聞勧誘を高確率で追い払える」: he uses the pile of newspapers as a prop to shoo off subscription salesmen",
+   "subtext": "Dry joke; keep it deadpan."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,59 @@
+{
+ "summary": "Kabukicho, Ichibangai, in the rain with crowds (first visit by day, then a return). Cigarette variants, shared thought boxes, menu texts, and targets: shops, signs, and Garandou (antique shop, an old building out of place; a twin shop used to be in Nakano). Texture: busy, ever-changing town.",
+ "tone_profile": "Observational city noir with wry self-awareness.",
+ "beats": [
+  {
+   "start_line_id": "S11_038_0000",
+   "end_line_id": "S11_038_0013",
+   "mood": "busy, damp",
+   "pacing_hint": "arrival boxes, then cigarette variants"
+  },
+  {
+   "start_line_id": "S11_038_0100",
+   "end_line_id": "S11_038_0172",
+   "mood": "wry, observant",
+   "pacing_hint": "short town-description boxes"
+  },
+  {
+   "start_line_id": "S11_038_0173",
+   "end_line_id": "S11_038_0191",
+   "mood": "curious",
+   "pacing_hint": "shops/signs/Garandou targets"
+  }
+ ],
+ "invariants": [
+  "Setting is Shinjuku Kabukicho (Ichibangai); rain but crowded.",
+  "Garandou is an antique shop; the sign says Garandou; there is an identical shop in Nakano.",
+  "Shared cigarette lines follow the fixed series phrases."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_038_0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "新陳代謝 = metabolism",
+   "subtext": "shops turning over compared to people sweating, a body renewing itself; the cycle speed is part of Kabukicho's charm"
+  },
+  {
+   "line_id": "S11_038_0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "看板を研究する事ではない = he is not here to study signs; he has no time to gawk"
+  },
+  {
+   "line_id": "S11_038_0191",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "同じ店が中野にあった = he knows the Nakano twin; past tense: it used to be there"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

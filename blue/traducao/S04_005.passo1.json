@@ -1,0 +1,133 @@
+{
+ "summary": "Entrance to Shinjuku Central Park at night in the rain, June 10. Jinguji arrives either to search for Gamou or hiding from people. Contents: out-of-cigarettes variants (no vending machine here), cigarette echoes (shared), smoke reflections, memo, phone, a where-to-go menu (park south/west/north, Yodobashi Police Station, Gamou's apartment, Shinjuku West Exit) with refusals for the dangerous ones, and targets: surroundings, plaza, sky (rainy season), buildings (searchlight metaphors).",
+ "tone_profile": "Noir, lonely, rain; hunted. The sky and buildings give literary, metaphorical musings. Dry and a little bitter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "searching / hiding",
+   "pacing_hint": "arrival variants"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0017",
+   "mood": "dry, frustrated",
+   "pacing_hint": "five 'no cigarettes' variants"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0080",
+   "mood": "mixed",
+   "pacing_hint": "cigarette echoes shared with S04_000; alternatives"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0129",
+   "mood": "quiet, nocturnal",
+   "pacing_hint": "smoking in the dark, then the unreal feeling"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0212",
+   "mood": "cautious",
+   "pacing_hint": "stop-smoking variants, memo, phone, menu with refusals"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0261",
+   "mood": "bleak, poetic",
+   "pacing_hint": "targets; sky and buildings lyrical; ends on a flat note"
+  }
+ ],
+ "invariants": [
+  "Park has many ashtrays but no vending machine (0013).",
+  "'The feel of that pistol is still in my hand' (0246): he held the gun at the scene (the frame). Keep, do not name who put it there.",
+  "Gamou's apartment is near the park (0231); the map refusal says police already reached it (0205) and Yodobashi police station is too risky (0203): keep those two refusals aligned with the fixed map lines.",
+  "'Rainy season': he wonders when it will end (0238).",
+  "Zippo: his lighter sound echoes in the quiet (0082)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No cigarettes sold in the park; resigns himself to the park air."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "見放される = to be abandoned",
+   "subtext": "Even cigarettes have abandoned him."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I wish people's hearts could blend in like smoke': longing for belonging."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou is not the sort to stroll in a park in the rain; easy deduction."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "梅雨 = rainy season",
+   "subtext": null
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A detective hunted for murder in the rain: too much like a movie, therefore unreal."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": "脱走者 = escapee",
+   "subtext": "Buildings as a prison watchtower with searchlights."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Buildings in the mist as a wall of waves in a storm that swallows everything at sea."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": "明滅 = blinking aircraft warning light on the buildings",
+   "subtext": "He wonders if it will guide his own course; 0261: unlikely."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

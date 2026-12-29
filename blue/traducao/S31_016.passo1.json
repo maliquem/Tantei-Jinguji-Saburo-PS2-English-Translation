@@ -1,0 +1,232 @@
+{
+ "summary": "Same phone menu, late stage in the Kuki case. Office with Youko's greeting. Yodobashi: Miyoshi or Kobayashi's favour gag. Meiji-gumi: the nameless loud member, one more call where Jinguji feels he knows him but can't place him. Bar, Django as before. SO-WHAT office: the band has not started rehearsal yet, or has started at White Road. Hospital as before. Lifeboat: an unfamiliar woman answers; Aiko and Mika/Sai are out; or nobody answers. Hasegawa: if Jinguji has got Kuki to talk, he says the case may end soon (very hush); otherwise nothing yet, or 'maybe tomorrow'. Naoki: thanks and banter as in S31_015, with a polite register slip. Last box: contact name.",
+ "tone_profile": "Dry, tired, with the first hint of hope: Jinguji tells Hasegawa that the case may soon end. Elsewhere comic and resigned.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "wry, hollow",
+   "pacing_hint": "Youko's voice on the machine"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0067",
+   "mood": "comic, resigned",
+   "pacing_hint": "Miyoshi; Kobayashi's favours"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0151",
+   "mood": "comic, exasperated",
+   "pacing_hint": "thug shouts; Jinguji deflates; ends on a nagging sense of recognition"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0208",
+   "mood": "warm, easy",
+   "pacing_hint": "same as before"
+  },
+  {
+   "start_line_id": "0209",
+   "end_line_id": "0247",
+   "mood": "routine, flat",
+   "pacing_hint": "SO-WHAT office: rehearsal not yet started or started"
+  },
+  {
+   "start_line_id": "0248",
+   "end_line_id": "0313",
+   "mood": "polite, subdued",
+   "pacing_hint": "hospital"
+  },
+  {
+   "start_line_id": "0314",
+   "end_line_id": "0337",
+   "mood": "puzzled, low-key",
+   "pacing_hint": "unknown staff; nobody answers"
+  },
+  {
+   "start_line_id": "0338",
+   "end_line_id": "0387",
+   "mood": "quiet, hopeful",
+   "pacing_hint": "Hasegawa: Jinguji says the case may end soon; or nothing yet; or tomorrow"
+  },
+  {
+   "start_line_id": "0388",
+   "end_line_id": "0406",
+   "mood": "boyish, brisk",
+   "pacing_hint": "Naoki thanked"
+  },
+  {
+   "start_line_id": "0407",
+   "end_line_id": "0407",
+   "mood": "neutral",
+   "pacing_hint": "contact name"
+  }
+ ],
+ "invariants": [
+  "Unlabelled boxes are Jinguji's own thoughts or narration; most are short present-tense thoughts about whether to dial (direct thought: present tense is fine) or short past/reaction beats. Each box or branch must stand alone: no 'again' unless the original says it (S31_011/0029 'just called', 0288 'call again').",
+  "Menu structure: phone-contact targets 1 office, 2 Yodobashi Station, 3 Kanto Meiji-gumi, 4 Bar Kasumi, 5 Django, 6 SO-WHAT office, 7 Seihokudai General Hospital, 8 Lifeboat, 9 Hasegawa, 10 Naoki Aoyama, 11 Sai Kazuo. The last one or two boxes of a block are bare contact-list names (not speech). Branches are by time of day and by earlier calls: 'no need to call, I'm already there' boxes are for when he is at that place.",
+  "Jinguji says Imaizumi's name bare (今泉); Mizuno calls Imaizumi 兄貴 = 'Boss' (no 'aniki'). Jinguji addresses Kobayashi as 小林さん = 'Kobayashi', Kumano as 熊さん = 'Kuma', Miyoshi bare, Kasumi and Manami bare, Sai as 崔さん = 'Sai' (polite verbs), Hasegawa and hospital staff politely.",
+  "Hasegawa branch 'se' (0348-0357): Jinguji says things are finally becoming clear and he has made Kuki talk; Hasegawa asks for details; Jinguji defers (he has to go); 'this case may end soon… finally'. Do not state what Kuki said, who is guilty, or how Genda died. Branch 'senão': 'nothing new' or 'maybe something tomorrow, I'll call you tomorrow'.",
+  "Lifeboat unfamiliar staff voice (0317-0330): asks for Hibino (Aiko) by surname, 'Hibino is away from her seat', Hanamura (Mika) and Sai are out; Jinguji narrates he is used to Mika or the director picking up and that there may be staff he doesn't know. 花村 (Hanamura) = Mika's surname, used by Jinguji only here.",
+  "SO-WHAT office: in one branch the band has not started rehearsal at White Road and the receptionist can't say when (today only); in the other branch rehearsal has begun.",
+  "The loud Meiji-gumi member is still nameless; Jinguji feels he knows him (0150) but does not name him; do not resolve.",
+  "Naoki: the analysis is finished; Naoki's polite slip (0395 'いいんですよ') differs from S31_015 casual."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Childish again.'"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "ドツキまわす = smack around",
+   "subtext": null
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "テキトーにあしらう = brush off",
+   "subtext": null
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "今日という今日は = this time for sure",
+   "subtext": "Cut off."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He feels he knows him without placing him; leave unresolved."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "SO-WHAT office woman",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rehearsal not started yet."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "SO-WHAT office receptionist",
+   "addressee": "Jinguji",
+   "register_level": "polite, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Label is 受付 here (the same office woman); she can't say when they will start today."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo 話 for 電話: read as 'call'."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Jinguji",
+   "addressee": "unknown woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He uses Aiko's surname Hibino with a stranger."
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "unknown woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, business",
+   "register_shift": null,
+   "idiom_or_pun": "日比野の方 = 'Hibino' without honorific (inside-staff humility toward outsider)",
+   "subtext": null
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Jinguji",
+   "addressee": "unknown woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hanamura (Mika) or Sai."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is used to Mika or the director answering."
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite, quiet",
+   "register_shift": null,
+   "idiom_or_pun": "口を割らせる = make someone talk; typo よくやく = ようやく",
+   "subtext": "Read as 'I've finally got somewhere. I made Kuki talk.'"
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite, careful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The case may end soon; keep it hopeful but vague."
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe something tomorrow'; he will call tomorrow."
+  },
+  {
+   "line_id": "0395",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "polite-casual",
+   "register_shift": "Naoki uses です here ('いいんですよ'), unlike S31_015's casual",
+   "idiom_or_pun": null,
+   "subtext": "Same banter, slightly different."
+  },
+  {
+   "line_id": "0406",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No point calling without a reason."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

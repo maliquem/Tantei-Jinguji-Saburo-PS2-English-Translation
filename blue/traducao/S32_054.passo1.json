@@ -1,0 +1,51 @@
+{
+ "summary": "Door (closed by the intruders), light switch, trash bags (gathered in front of the fridge), fridge (huge for one person; he watched Gamou for several days and saw only takeout and eating out; the room feels unlived-in), microwave (rarely used; fits Gamou being given this place right after release).",
+ "tone_profile": "Tense, hushed, clinical: Jinguji alone in the dark with the body, thinking like a detective; short sentences, dry understatement, unease under the calm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "tense",
+   "pacing_hint": "menu"
+  }
+ ],
+ "invariants": [
+  "Setting: Gamou's apartment, dark, rainy night. Jinguji was knocked out, woke beside Gamou's body, and is searching before calling the police. He will not turn on the light and wants to leave no traces.",
+  "Gamou is dead (shot with a pistol); who did it and why stay unknown. Jinguji does not know why he himself was left alive. Do not guess the culprit.",
+  "The people who hit Gamou and Jinguji left and shut the door behind them; the door was open when Jinguji came in.",
+  "Same object = same English name in every box and every block (targets shared across S32_040-064).",
+  "Jinguji had been watching Gamou for several days; Gamou mostly ate out.",
+  "Gamou was given this apartment right after getting out of prison (inference; keep it hedged).",
+  "His own office has no microwave."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same pause prompt as S32_040 0000-0005."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ここ数日観察してみた限り' = judging from several days of surveillance."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あてがわれた' = was assigned/provided; a hedged inference, probably by the organization."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

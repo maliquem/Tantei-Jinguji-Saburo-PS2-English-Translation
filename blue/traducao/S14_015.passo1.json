@@ -1,0 +1,60 @@
+{
+ "summary": "Jinguji comes to the White Road sound studio (second floor) under a moody sky; no vending machine nearby for cigarettes; shared reflections; menu replies; sign and parked kei car descriptions.",
+ "tone_profile": "Dry, observational; short musings with a hint of self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0061",
+   "mood": "mild annoyance, resolve",
+   "pacing_hint": "arrival, no vending machine, shared reflections"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0117",
+   "mood": "decisive",
+   "pacing_hint": "menu replies"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0145",
+   "mood": "idle, wry",
+   "pacing_hint": "short musings on the building, the sign and a parked kei car"
+  }
+ ],
+ "invariants": [
+  "White Road is a sound studio on the second floor of a multi-tenant building.",
+  "There is no place nearby to buy cigarettes.",
+  "A one-box kei car is parked there, about the size of the old Mini (the classic car; not Jinguji's car).",
+  "A yellow sign with the studio logo stands above a flower bed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘機嫌の悪い空’ = a sulking sky",
+   "subtext": "personification of looming rain"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘ワンボックスタイプ’ = one-box van; ‘昔のミニ’ = the classic Mini",
+   "subtext": "size comparison only"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘自分の車’ = his own car",
+   "subtext": "he has neglected it; no model is stated"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

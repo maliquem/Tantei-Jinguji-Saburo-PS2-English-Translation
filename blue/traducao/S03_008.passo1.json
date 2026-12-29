@@ -1,0 +1,60 @@
+{
+ "summary": "Outside Shinjuku Station in the rain. First visit: he has just received 1,000,000 yen (from the lottery) and thinks money opens doors. Smoking boxes vary by whether he is broke. Targets: station, road (Koshu Kaido), lottery booth, surroundings. Menu: Other Places / Lottery Booth / In Front of South Exit Vision.",
+ "tone_profile": "Rainy city color; wry amazement at luck; crowds seen with detached fondness.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "amazed, relieved",
+   "pacing_hint": "0006-0009 about the 1,000,000 yen windfall"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0132",
+   "mood": "habitual",
+   "pacing_hint": "smoking boxes, menu boilerplate"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0158",
+   "mood": "observational city portrait",
+   "pacing_hint": "umbrellas, traffic"
+  }
+ ],
+ "invariants": [
+  "He is carrying the 1,000,000 yen he just received (lottery); the narrator says money settles many things and will be a strong weapon for the investigation.",
+  "If broke (se): no money to buy a pack; otherwise he buys Marlboros from the vending machine.",
+  "甲州街道 = National Route 20, parallel to the Chuo Expressway.",
+  "His own car is asleep in a dark garage because of the rain (0144)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reference to S03_009/S02: he just received the prize money."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "カタが付く",
+   "subtext": "'Money settles a great many things in this world.'"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Source typo '浴びずられずに' = 浴びられずに."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

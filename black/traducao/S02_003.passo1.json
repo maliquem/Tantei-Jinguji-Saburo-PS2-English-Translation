@@ -1,0 +1,57 @@
+{
+ "summary": "Idle visit to the reception room, the best-looking room in the agency, decorated entirely by Youko. Branch texts on smoking where it does not feel right, the usual menus and items, and look targets (room, glass table, leather sofa).",
+ "tone_profile": "Plain, quiet, slightly self-mocking narration; small appreciation of Youko's taste. One or two short boxes per target.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "calm",
+   "pacing_hint": "short opening"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "wry, restless",
+   "pacing_hint": "smoking asides about not feeling at ease here"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0041",
+   "mood": "neutral, functional",
+   "pacing_hint": "item texts, menus, save prompt"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0057",
+   "mood": "quietly appreciative",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "Youko did all the decor of the reception room, leaving Jinguji little say (0043, 0044).",
+  "It is a room for clients; Jinguji does not go in without business (0009, 0045); he feels ill at ease there (0046).",
+  "The spare cigarettes are in the main room, not here (0003, 0004).",
+  "The ashtray is spotless and he rarely uses it (0051, 0052); the glass table is always polished (0049, 0050); the sofa is leather and unstained (0054, 0055)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0050",
+   "resolved_subject": "Youko (cleans it faithfully)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭が下がる: I bow my head to her / I take my hat off",
+   "subtext": null
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恐れ多くて: too awed to use it",
+   "subtext": "His own reluctance is part of why the ashtray stays clean."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

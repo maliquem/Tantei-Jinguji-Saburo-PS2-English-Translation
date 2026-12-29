@@ -1,0 +1,61 @@
+{
+ "summary": "Office inventory, part 1: address book, photos, papers, service coupon, missing-person notices, newspaper clippings, all on a cork board and wall. Tone: Jinguji describes clutter and half-regrets (the fingerprint copy Youko disliked).",
+ "tone_profile": "Dry, self-mocking inner narration by Jinguji alone in his messy office; short plain sentences; wistful about Youko and the four empty months.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "Menu: return to the investigation? Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0045",
+   "mood": "dry, idle",
+   "pacing_hint": "Each target has two short readings; repeated targets reuse the same boxes"
+  }
+ ],
+ "invariants": [
+  "Pinned items: address book, photos of past cases, papers, a Kabukicho service coupon (old evidence), missing-person notices, newspaper clippings.",
+  "The coupon is old evidence from a non-criminal case, not Jinguji's own."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "the address book",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Buried under newer papers; he keeps everything in his head and in his notebook anyway."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He used to pin an enlarged fingerprint copy there; Youko did not like it."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Joke: the service coupon is evidence from an old case (blood of a victim on the edge), not a souvenir; it never became a criminal case, so police did not take it."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Defensive joke: it is work, not a hobby."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

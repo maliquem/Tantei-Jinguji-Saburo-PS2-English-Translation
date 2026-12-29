@@ -1,0 +1,204 @@
+{
+ "summary": "Outside Jazz Club Django in Shinjuku Gyoen district (the last stop of the tailing night). Opening: the club is found by its music; caso 1 = back to the job after parting with the old jazzmen, Gamou also left the man and took a taxi, drunk. Shared echoes, menu (the memo, the match 'dropped by Gamou', go in / elsewhere), examine boxes (surroundings, sign, entrance, a 24h convenience store, a road, buildings, the program board). Password EDYY on the entrance. Narrator Jinguji.",
+ "tone_profile": "Drawn by the music: a break from the grim fugitive tone. Warm, quiet, dry; Jinguji is a jazz fan. Ends with the SO-WHAT program board and a small joke about the band's name.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "expectant",
+   "pacing_hint": "two-line opener, then cigarette routine"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0160",
+   "mood": "reflective, bleak",
+   "pacing_hint": "shared echoes (most ready); two new lines about the music"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0181",
+   "mood": "neutral, warm",
+   "pacing_hint": "menu: memo/match items, call refusal, go-in prompts"
+  },
+  {
+   "start_line_id": "0182",
+   "end_line_id": "0237",
+   "mood": "calm, observant",
+   "pacing_hint": "examine targets: the area, sign, entrance, shop, road, buildings, the program board"
+  }
+ ],
+ "invariants": [
+  "Gamou is thought to be inside Django (0001); he dropped the matchbook of this shop (0163).",
+  "caso 1 (0002-0004): Gamou split from the man and took a taxi, very drunk; Jinguji follows by taxi: this sets up the apartment scene. The old jazzmen are the SO-WHAT men from the club.",
+  "The sign 『ＪＡｚｚ　ＣＬＵＢ　ＤＪＡＮＧＯ』 uses the same design as the matchbook; write in plain ASCII, same text as the matchbook ('Jazz Club Django' style), no full-width letters.",
+  "Password {c2}ＥＤＹＹ{c0} appears faintly on the entrance (0207): copy EDYY letter by letter in ASCII capitals, never explain it.",
+  "0237: the band name SO-WHAT is taken from the Miles Davis tune 'So What' (the song title in quotation marks, the band in capitals).",
+  "The 'enter' option: already inside (0174) or just go in (0173); the other-places option (0176-0177): Gamou went inside, no need to look elsewhere, and 'I can take a break even on the job'.",
+  "The 24h convenience store (0215-0221) is not important: Jinguji has no time to shop."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I found the shop right away; good music was coming out.'"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "オールドジャズメン",
+   "subtext": "'Old jazzmen' = the elderly SO-WHAT members who hired him."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou left the man he had met and took a taxi; he looked quite drunk."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "心臓がリズムをとってしまう",
+   "subtext": "His heart keeps time with the music leaking out; jazz fan's wry confession."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Next time I have no job, I'll stop by'; promise to himself."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "item description",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The matchbook of this shop that Gamou dropped."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No reason to phone anyone: 'Right now I'll concentrate on following Gamou.'"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "仕事中だが一休みできる",
+   "subtext": "A selfish wink: 'I'm on the job, but I get a break too.'"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Past Meiji Avenue the town changes: calm streets near Shinjuku Gyoen."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "慣れというのも恐ろしい",
+   "subtext": "He finds a quiet block eerie because he is used to Kabukicho."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "the sign",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Written like the matchbook; keep identical wording as the matchbook box."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Jazz club' does not fit Gamou's image at all; Jinguji doubts it."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'Well, in I go'; avoid 'for now'."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji guesses Gamou came to meet someone; does not know who."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Faint letters on the entrance, in the alphabet: EDYY in {c2}. 'What could it mean?'"
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "雨の似合う街",
+   "subtext": "'A town that suits the rain'; mild wry pleasure."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Past Meiji Avenue on the Yotsuya side night ends early; Kabukicho is just starting."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "マイルスの曲名から付けたバンド名",
+   "subtext": "The band name comes from Miles's tune 'So What'; no joke beyond Jinguji's nod. Miles = Miles Davis, not 'Mile'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

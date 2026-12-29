@@ -1,0 +1,27 @@
+{
+ "summary": "Alta building crowd; weekday. Unready: Monitor target (weekday lunch crowd) boxes.",
+ "tone_profile": "City, wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0146",
+   "mood": "busy",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Place: In Front of Alta; the Alta screen is Shinjuku's landmark monitor; Alto Music's sign stands out."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0139",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "平日の昼時 = weekday lunchtime",
+   "subtext": "A small crowd gathers under the screen at lunch on weekdays (the Alta screen's noon show tradition)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

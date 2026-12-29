@@ -1,0 +1,191 @@
+{
+ "summary": "Lifeboat office. Sai (所長, director) is in and friendly; Jinguji hands over his card (Sai had it already; a joke about waiting for Sai's card), talks brochure (Sai wants him to see the work in the field, not read about it), and shows bottles of whisky (Sai wants a sip; Mika forbids him drink; Jinguji honors the promise). He keeps the memo from Imaizumi about Gamou's haunts (now pointless). Look-around descriptions: office, window, desk, bookshelf, Sai. Clues: a memo with GUID on the desk and a foreign book with YANK on the spine (both for later passwords). A second variant has no one present. Sai also says 'Hey there, Detective!' and cheerfully assumes Jinguji came to see Aiko again.",
+ "tone_profile": "Sai is booming, jovial, easygoing, with comic hints at his drinking and his reliance on Mika. Jinguji is polite (私 with Sai, desu/masu), dry, a bit amused. Narration is calm and observant, with a small dig at his own messy desk.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0072",
+   "mood": "friendly",
+   "pacing_hint": "arrival; smoking lines and shared self-talk, mostly copies"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0114",
+   "mood": "comic, warm",
+   "pacing_hint": "item exchanges; Sai's banter in short boxes"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0136",
+   "mood": "neutral",
+   "pacing_hint": "memo, menu and save prompt"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0175",
+   "mood": "quiet, observational",
+   "pacing_hint": "look-around descriptions in two to three boxes each"
+  },
+  {
+   "start_line_id": "0176",
+   "end_line_id": "0182",
+   "mood": "cheerful",
+   "pacing_hint": "greeting and brush-off"
+  }
+ ],
+ "invariants": [
+  "Sai is the director (所長 = Director); Jinguji addresses him as Director in speech; Sai calls Jinguji 'Detective'.",
+  "Mika has told Jinguji firmly not to let Sai drink; Sai usually drinks in secret because Mika scolds him; Jinguji keeps his promise (0097-0099).",
+  "Sai already has Jinguji's card from before (0081), but Jinguji hands it over again by mistake; and in 0077 Jinguji asks for Sai's card instead.",
+  "The memo in 0115 is the list of Gamou's haunts Imaizumi gave; with Gamou dead it is useless.",
+  "{c2}GUID{c0} (0161) and {c2}YANK{c0} (0171): copy letter by letter in ASCII capitals, keep the {c2}…{c0} marks once each; Jinguji does not know what they mean.",
+  "NPO = nonprofit funded by dues and donations, not selling goods (0149)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite, awkward",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After handing over his own card, Jinguji waits for Sai's; Sai misreads the silence. Comic beat: Sai laughs at himself in 0078."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual with a teasing polite ending",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I already got a card from you before.' 0083 'You're more scatterbrained than you look' (おっちょこちょい = careless, scatterbrained)."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0086-0088 and 0090-0091 are speeches broken across boxes; the quote stays open at the end of 0086 and 0087, close it only at the last box. 'Volunteer group that does that sort of thing' = what the brochure describes."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「百聞は一見にしかず」",
+   "subtext": "'Seeing is believing' (hearing a hundred times is not worth seeing once). Use an English equivalent; the point: tour the place rather than read the leaflet."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「いける口」",
+   "subtext": "'Do you drink?' (a man who can hold his liquor)."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "polite, conspiratorial",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mika would scold him, so he drinks in secret; it also hints he has had trouble with drink."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, hearty",
+   "register_shift": null,
+   "idiom_or_pun": "「アメリカン」",
+   "subtext": "A bottle of American whiskey; the exact brand is not named; keep 'American' vague (bourbon would add detail)."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "joking",
+   "register_shift": null,
+   "idiom_or_pun": "「エチルやメチルは無理」",
+   "subtext": "Joke: he will drink any alcohol except industrial ethyl alcohol or methyl alcohol (methanol, poisonous). Convey with 'rubbing alcohol or wood alcohol'; do not give a chemistry lesson."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "「折り紙付き」",
+   "subtext": "Idiom: 'guaranteed quality'. Not the origami of the Pegasus motif; do not mention paper folding."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm not giving you any, you know.' Sai answers 'Detective... you're stingy.'"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "hearty",
+   "register_shift": null,
+   "idiom_or_pun": "「ウィスキーの王様」",
+   "subtext": "A top-shelf bottle; Sai calls it the king of whiskies. 0111-0112: Jinguji repeats 'King...', says it is surely good but he lacks courage to open it (kept for a special occasion)."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "{c2}ＧＵＩＤ{c0}",
+   "subtext": "0160-0161 is one sentence across boxes: 'as I peeked ... there was a memo reading GUID'. He does not know the meaning."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Counseling originated in America, hence many books are in English (洋書 = foreign books)."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "{c2}ＹＡＮＫ{c0}",
+   "subtext": "The spine reads YANK; he plans to ask Mika (美加) about it; no explanation."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "「藍子君」",
+   "subtext": "'Here to see Aiko again today?'; 君 is Sai's friendly address, no suffix in English."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'There's nothing I can do for you, but keep at it.' Ambiguous: it may be cheerful encouragement about Aiko or the case; do not make it romantic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

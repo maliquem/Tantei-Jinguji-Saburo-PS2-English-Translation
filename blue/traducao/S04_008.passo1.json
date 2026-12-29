@@ -1,0 +1,117 @@
+{
+ "summary": "Central Park, north side. Same shared structure (tailing and fugitive states, smoking lines, menus). Own targets: Surroundings, Ground (wet asphalt, puddle reflection), Metropolitan Government Building (dark, wall-like, giant), Stairs (sirens, being cornered, his unfit legs).",
+ "tone_profile": "Dry, melancholy noir narration in the rain; self-deprecating notes about age and unhealthy habits; watching for police.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "watchful",
+   "pacing_hint": "arrival; one or two lines"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0016",
+   "mood": "wry",
+   "pacing_hint": "empty pack lines; 0014-0016 are darker, give up on cigarettes"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0177",
+   "mood": "weary, hunted",
+   "pacing_hint": "same shared thoughts as other park boxes"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0188",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0189",
+   "end_line_id": "0229",
+   "mood": "bleak, imaginative",
+   "pacing_hint": "look-at targets: ground, the building, stairs; vivid but short"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Fugitive state (case 1) vs pre-murder tailing (case 0).",
+  "0015-0016: crumples the empty pack and puts it back in his pocket; 'a man abandoned by luck' (運に見放された男) can't even smoke.",
+  "Tokyo Metropolitan Government Building at night is dark because it is a public office, unlike commercial skyscrapers (0212).",
+  "Two staircases face the stairs location; he fears a pincer (0228)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "運に見放された男",
+   "subtext": "A man abandoned by luck; does not even get to smoke."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji's reflection",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The puddle distorts his face; '酷いものだ' = He looks awful."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Jinguji's shadow in the puddle",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "はかないもの",
+   "subtext": "Rain ripples make his reflection waver as if his very existence is fragile."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "the Tokyo Metropolitan Government Building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "お役所",
+   "subtext": "Government office: lights out early, unlike the commercial towers."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "the Government Building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "歌舞伎町や淀橋署とは対照的に",
+   "subtext": "Contrast with Kabukicho and Yodobashi Station, which stay lit at night."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "the Government Building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "小人の俺を捕まえようとする巨人",
+   "subtext": "Jinguji as a tiny person about to be caught by a giant."
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "日頃の不摂生のツケが回ってきた",
+   "subtext": "His bad habits now catch up with him: climbing stairs is getting hard. Humor, not a medical hint."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "police",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders how many cops will come to arrest him: one, two, or enough to fill the stairs."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,81 @@
+{
+ "summary": "Outside Yodobashi Police Station, at night. Jinguji thinks about the many puzzles of the case as he arrives, has no cigarettes and no peace to smoke in front of police, and goes through the usual recap and plan boxes. Descriptions: edgy air since a Superintendent from this station is under arrest; Jinguji was held here a whole day as a suspect; the automatic doors seem to reject him.",
+ "tone_profile": "Dry, heavy, slightly bitter narration. Wary of the building that held him; sympathy for Kuma.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "heavy, distracted",
+   "pacing_hint": "arrival (or leaving) at night; 'Now, what next…'"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0013",
+   "mood": "mildly irritated",
+   "pacing_hint": "out of cigarettes; no peace to smoke among cops"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0102",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0173",
+   "mood": "neutral",
+   "pacing_hint": "move menu (Go Inside, Central Park, West Exit, Asou's apartment), save prompt"
+  },
+  {
+   "start_line_id": "0174",
+   "end_line_id": "0186",
+   "mood": "tense, sour",
+   "pacing_hint": "descriptions: tension in the air, the station that held him, the doors that seem to turn him away"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "Yodobashi Police Station covers Kabukicho and Nishi-Shinjuku; Kuma and other acquaintances work here.",
+  "Jinguji was held here as a murder suspect (Gamou's killing) for 'a whole day' (0182); the original contradicts other 'half a day' wording elsewhere, keep this as written.",
+  "The arrested officer is Kuki, a Superintendent; 0176-0177 say the atmosphere will stay tense until the culprit is caught."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "puzzles of the case occupy him so much that he walked here without meaning to"
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あの事件 = the Gamou killing and its aftermath",
+   "subtext": "tension like at the time of the incident"
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "まる１日 = a full day; 拘留 = detained",
+   "subtext": "held as a suspect for Gamou's killing"
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "the automatic doors",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "拒んでいる = refusing him",
+   "subtext": "he feels shut out because he was once a suspect here"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

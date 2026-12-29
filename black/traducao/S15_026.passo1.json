@@ -1,0 +1,49 @@
+{
+ "summary": "Outside the hotel, morning of Feb 15: no trace of last night's snow, cold; he scans for Iwabe-gumi (none), buys a pack, thinks of Youko. He has checked out and will not return.",
+ "tone_profile": "Dry, cold, alert.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "alert",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0015",
+   "mood": "routine",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0052",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  }
+ ],
+ "invariants": [
+  "He has already checked out.",
+  "Plans: meet Mitsuki, go to Night Hag."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "まともに起き上がれる",
+   "subtext": "Is Youko even well enough to sit up properly? Restrained concern."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He spent one night there; no attachment."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

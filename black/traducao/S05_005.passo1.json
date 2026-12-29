@@ -1,0 +1,58 @@
+{
+ "summary": "Jinguji comes back to the agency, earlier than expected, and tells Youko the investigation is over; he is tired and will rest in the study; she can go home. Youko is left worried. Smoking and menu lines (no street targets, save prompt), then a 'talk to Youko' target.",
+ "tone_profile": "Heavy, withdrawn Jinguji; Youko worried and gentle; very few words.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "cold, closed-off return; Youko concerned",
+   "pacing_hint": "slow, many silences"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0045",
+   "mood": "menu and smoking filler",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0047",
+   "mood": "quiet",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Jinguji says the investigation is over ('もう終わった') and sends Youko home for the day; he will rest in the study. He does not explain.",
+  "Youko calls him 'Boss' and asks how the investigation went."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "the investigation",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's over' is vague: it may mean he is giving up; do not clarify."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "上 = 'up there'",
+   "subtext": "He will rest in the study (S05_006 shows him there); keep the place light."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You can go home': a dismissal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

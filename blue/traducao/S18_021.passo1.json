@@ -1,0 +1,42 @@
+{
+ "summary": "Under the footbridge on the south side of Central Park, where Jinguji hid the night he fled from Gamou's body. Arrival, smoking with the shared progress thoughts, menus, and rainy targets (surroundings, walkway, streetlight, sky). Most boxes ready.",
+ "tone_profile": "Gloomy, rain-soaked, introspective; memory of being hunted. Past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0105",
+   "mood": "quiet",
+   "pacing_hint": "arrival, smoking, shared thoughts, menus"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0125",
+   "mood": "oppressive, lonely",
+   "pacing_hint": "slow descriptions"
+  }
+ ],
+ "invariants": [
+  "'That time' (あの時) = the night he fled through the park after waking next to Gamou's body; do not explain more than the text."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0107",
+   "resolved_subject": "sadness, loneliness, silence",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Personified: sadness, solitude and silence 'always lie' in this scene. A habitual truth, present tense allowed."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "追い詰めてられて is a typo (= 'had been cornered'): looking back, he realizes how cornered he had been mentally then."
+  }
+ ],
+ "model_used": "claude-opus"
+}

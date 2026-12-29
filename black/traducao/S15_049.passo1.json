@@ -1,0 +1,98 @@
+{
+ "summary": "Yoshii holds Mitsuki at gunpoint (or knife; the weapon is not specified) and demands his stolen gun back; Jinguji hands it over. The earlier scene (S15_046 caso 1) shows Mitsuki and Yoshii set the trap, and Jinguji had emptied the gun.",
+ "tone_profile": "Hot, threatening; Yoshii crude and boastful, Jinguji cold and contemptuous.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "hostage standoff; Jinguji gives up the gun",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0054",
+   "mood": "smoke and area lines",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Yoshii's phone-tapping let him hear Jinguji and Mitsuki's plans. He knows Jinguji needs Mitsuki as a witness.",
+  "Jinguji took Yoshii's gun earlier and Yoshii was knocked out and seen by his juniors; Jinguji says he doesn't have it with him, then hands it over. The gun is unloaded (S15_046).",
+  "Do not say whether Mitsuki's fear is staged; the text keeps it open."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Yoshii",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Stupid woman, didn't know her phone was tapped': he is speaking about Mitsuki in front of her."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Yoshii",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "ボロクソ: totally humiliated",
+   "subtext": "He lists what Jinguji did to him: stole the gun, took the woman."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Yoshii",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "舎弟: underlings; 気ぃ失ってる: knocked out",
+   "subtext": "Even his men saw him out cold."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yoshii",
+   "register_level": "cold",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Don't blame me for you being pathetic.' Insult, not a plea."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Yoshii",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "待ってやる: I'll wait",
+   "subtext": "He pauses the killing to deal with Jinguji first."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Yoshii",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "可愛がってやる: I'll work you over",
+   "subtext": "Menacing irony."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yoshii",
+   "register_level": "flat",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Sorry, I don't have it right now': a bluff or stall; he then gives it, so he must have had it."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": "Yoshii",
+   "register_level": "contemptuous",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Fine. You really are pathetic.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

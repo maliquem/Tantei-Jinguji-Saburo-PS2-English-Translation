@@ -1,0 +1,65 @@
+{
+ "summary": "Kabukicho by day and rain, also reached when leaving Garandou. Buying cigarettes in the empty-pack variants, smoking in the crowd, destinations (In Front of Koma Theatre, Garandou), and surroundings, shops, signboards and the antique shop Garandou as a target.",
+ "tone_profile": "Busy, familiar, wry; a man who knows these streets by heart.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "lively, familiar",
+   "pacing_hint": "arrival; or return from Garandou"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0122",
+   "mood": "dry, reflective",
+   "pacing_hint": "buying a pack, smoking and plan variants"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0149",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0177",
+   "mood": "observant, light",
+   "pacing_hint": "surroundings, shops, signs, Garandou"
+  }
+ ],
+ "invariants": [
+  "It is raining but Kabukicho is full of people.",
+  "The shop Garandou is an old antique shop; a same-named shop used to be in Nakano.",
+  "Destination labels: In Front of Koma Theatre, Garandou, Somewhere Else, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「喧躁」",
+   "subtext": "Typo for 喧騒 (hubbub): translate as noise of the crowd."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looking at signs all day is not his job: 'my aim is not to study signboards'."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「同じ店が中野にあった」",
+   "subtext": "A shop of the same name stood in Nakano before; he wonders what became of it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,36 @@
+{
+ "summary": "Evening at the West Exit. Wandering state; smoking thoughts repeat S11_014. Move menu: construction site, Central Park, Yodobashi Police Station. Station and rotary texts are ready.",
+ "tone_profile": "Dry, restless.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0062",
+   "mood": "restless, neutral",
+   "pacing_hint": "mostly ready"
+  }
+ ],
+ "invariants": [
+  "Same summons-doubt lines as S11_014. Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "寄ってみる = drop by and see",
+   "subtext": "plain past action; same as the ready 0045 line, no 'decided to'"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "向かう = head for",
+   "subtext": "keep parallel with ready 'I headed for Shinjuku Station's West Exit.' (S11_040 0043)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

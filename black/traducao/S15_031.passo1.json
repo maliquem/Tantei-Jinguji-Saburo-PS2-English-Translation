@@ -1,0 +1,269 @@
+{
+ "summary": "At a computer, Jinguji downloads Touko's evidence file: a report accusing Ninomiya General Hospital and the Iwabe-gumi of insurance murders, with a photo of Iwabe and Abe at the Night Hag and a photo of Fumie pressing Abe about her son. He also learns the file builds on research by Touko's late ex-lover Shiono. A prompt asks him to download; saying no only sends him back. After a vending-machine purchase, the screen and street target lines follow.",
+ "tone_profile": "The article is an exposé: formal, blunt, controlled anger in written style. Narration around it: stunned, quiet, then resolute; short and dry. Jinguji's remarks about Touko are tender under the noir surface.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "stunned, curious",
+   "pacing_hint": "short reactions between document lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0042",
+   "mood": "grave, accusatory",
+   "pacing_hint": "article text in full formal prose; his thoughts interrupt briefly"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0050",
+   "mood": "resolved",
+   "pacing_hint": "choice and reaction"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0089",
+   "mood": "functional",
+   "pacing_hint": "vending, target texts"
+  }
+ ],
+ "invariants": [
+  "The 『…』 frame is the displayed document text; it opens in each box and closes only at the end. Li's reported words at 0036 are also in 『』 but they are speech.",
+  "Date reference: 一昨年11月12日 = 'the year before last, on November 12' (0003). Four victims with respiratory or heart failure and peculiar conditions (0003-0004).",
+  "Photo 1: Iwabe and Abe inside Night Hag (0007-0009); photo 2: Fumie (left) and Dr. Susumu Abe, ex-vice director (right, deceased) (0014). Fumie questioned Abe in tears about her son Takehiko's death; she did not yet know the truth at that time (0015-0018).",
+  "The sham marriage / insurance / doctor accomplice scheme (0029) is stated as the report's conclusion: 'is thought to be continuing' (0028). Keep 'thought to' hedging.",
+  "The file is built from material gathered by the late Yuuichi Shiono, supplemented with Touko Himuro's own evidence (0031). Touko's death was confirmed by Jinguji himself (0024).",
+  "Who sent the mail to his phone is unknown to him here (0025); the explanation comes in S15_032. Do not hint at it.",
+  "0035-0038: Li once said to him 'If you're holding anything, it won't do you any good'; he now realises it meant this file.",
+  "'Don't Download' (0044-0046): he refuses to refuse; the game sends him back to the prompt, so the box reads as his reason for downloading, not a real choice.",
+  "Smoking, vending and screen/street boxes are standard: 'I was out of cigarettes', 'a pack of my usual', 'Cars and people never stopped coming and going here.' stay as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the screen / the story",
+   "addressee": "Jinguji (thinking)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The display changes: he is looking at a new screen."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "the document title",
+   "addressee": "Jinguji (reading)",
+   "register_level": "official, legal",
+   "register_shift": null,
+   "idiom_or_pun": "告発書 = a written accusation (formal complaint)",
+   "subtext": "Title of the document; quote marks follow the display convention."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the document",
+   "addressee": "reader",
+   "register_level": "formal written",
+   "register_shift": null,
+   "idiom_or_pun": "一昨年 = the year before last; 特異な条件 = unusual conditions",
+   "subtext": "Facts and date as written."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Touko's name appears as the author; he feels the loss quietly."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed photo: Iwabe and Abe."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "癒着 = collusion, too-cosy ties; 薬物の横流し = diverting drugs (glossary: diverting drugs)",
+   "subtext": "The two charges: drug diversion and insurance murder."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The photo was taken inside the club he left minutes ago, which proves it."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "How did she get such a photo? The answer is in the next scene."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fumie was mentioned earlier by Touko; he recognises the story."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "the document",
+   "addressee": "reader",
+   "register_level": "formal written",
+   "register_shift": null,
+   "idiom_or_pun": "元副院長 = former vice director; 故人 = the deceased",
+   "subtext": "Photo caption; names and roles exactly as given."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "the document",
+   "addressee": "reader",
+   "register_level": "formal written",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At the moment of the photo Fumie does not know the truth."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "the document",
+   "addressee": "reader",
+   "register_level": "formal written, angry",
+   "register_shift": null,
+   "idiom_or_pun": "医師の特権を乱用 = abusing the privileges of a doctor",
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He saw her dead; so who wrote this and who sent the mail?"
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "the document",
+   "addressee": "reader",
+   "register_level": "formal written",
+   "register_shift": null,
+   "idiom_or_pun": "と考えられる = 'is thought to'",
+   "subtext": "Hedging."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "the document",
+   "addressee": "reader",
+   "register_level": "formal written",
+   "register_shift": null,
+   "idiom_or_pun": "妻名義 = in the wife's name; 結託 = in league with",
+   "subtext": null
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "the document",
+   "addressee": "reader",
+   "register_level": "formal written",
+   "register_shift": null,
+   "idiom_or_pun": "故＜塩野祐一＞: the angle brackets mark names",
+   "subtext": "Credits Shiono posthumously."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shiono, whom Touko told him about; killed by the Iwabe-gumi."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Li had warned him earlier."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Li (reported)",
+   "addressee": "Jinguji",
+   "register_level": "cold, menacing",
+   "register_shift": null,
+   "idiom_or_pun": "お前のためにならない = it won't be good for you (veiled threat)",
+   "subtext": "Quoted from an earlier scene."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He now understands what Li meant by 'something you're holding'."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "the document",
+   "addressee": "reader",
+   "register_level": "formal written",
+   "register_shift": null,
+   "idiom_or_pun": "糸口 = a thread to pull; 壊滅 = destruction",
+   "subtext": null
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "the system",
+   "addressee": "Jinguji (reading)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prompt: you can download everything shown."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The whole refusal line shows he cannot waste what she died for."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm not running away': the real answer to 'Don't Download'."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A small surprise; the next scene begins."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

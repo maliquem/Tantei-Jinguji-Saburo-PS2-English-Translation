@@ -1,0 +1,83 @@
+{
+ "summary": "Jinguji in front of Alto Music in the evening rain; cigarette variants, choices (go inside, Alta-mae, cancel), then description of the area, the shop sign, the entrance and posters. Only description and Jinguji's thoughts.",
+ "tone_profile": "Dry, slightly tired; the 'old man' self-joke; wry on the Alta/Alto name.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "drizzly, night falling",
+   "pacing_hint": "short scene setting"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0117",
+   "mood": "wry cigarette variants",
+   "pacing_hint": "repeated thoughts"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0139",
+   "mood": "neutral menus",
+   "pacing_hint": "fixed phrases; two exits"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0162",
+   "mood": "observational, bemused",
+   "pacing_hint": "shop description, sign pun, guitar tag, DVD poster"
+  }
+ ],
+ "invariants": [
+  "Shop is called Alto Music (楽器のアルト), in front of Alta (アルタ前); keep the Alta/Alto echo (0146).",
+  "The guitar tag reads ASK (copy letters, no explanation) (0155).",
+  "The poster is for a recent animated film that was a worldwide hit (not named)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "デモ曲 = demo track (shop BGM)",
+   "subtext": "he enjoys the cigarette with the shop's demo music as BGM"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アルタ前にあるアルト = 'the Alto in front of Alta'",
+   "subtext": "pun based on the similar names; keep the confusion in English (Alta/Alto)"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オジサン = mister (middle-aged man)",
+   "subtext": "he feels he has joined the uncle crowd"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＡＳＫ = price tag text",
+   "subtext": "he wonders if the guitar has a story; the tag means probably 'ask' (price on request) but the text does not say"
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the film was a global hit and often in the news; do not name it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

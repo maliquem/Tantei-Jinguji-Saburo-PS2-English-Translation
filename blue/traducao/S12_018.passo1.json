@@ -1,0 +1,145 @@
+{
+ "summary": "At the door of Takashina's room in Naitou-sou (ground floor), Jinguji tries to talk to him again: knocks, calls, tries the bell (cable cut), inspects mailbox, doorknob and window, and smokes while waiting. Takashina answers only from inside (shouting that he is sleeping). The block also repeats the group's free-roam thought boxes and ends with save/move menus.",
+ "tone_profile": "Dry, patient noir narration; wry about the shabby building; Takashina's voice gruff and muffled.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "wry, determined",
+   "pacing_hint": "arrival at the door"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0113",
+   "mood": "tired, reflective",
+   "pacing_hint": "smoking beats about the room, the door and the lack of a place to throw the butt"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0164",
+   "mood": "neutral",
+   "pacing_hint": "menus: go back, save"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0190",
+   "mood": "dry, stubborn",
+   "pacing_hint": "door targets and knocking"
+  },
+  {
+   "start_line_id": "0191",
+   "end_line_id": "0230",
+   "mood": "dry, minor humor",
+   "pacing_hint": "bell, mailbox, doorknob, window"
+  }
+ ],
+ "invariants": [
+  "The apartment is called 内藤荘 (Naitou-sou); the first box has the typo 内籐荘; use one spelling.",
+  "Jinguji was coldly turned away earlier and is trying again; Takashina is inside and refusing to open.",
+  "The bell cable is cut (断線); the mailbox has no newspapers or flyers, which means he hasn't been away long.",
+  "Jinguji will not force or pick the lock; he only considers it.",
+  "Takashina's voice from inside: 'Shut up!', 'I'm sleeping!', 'Let me sleep!'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "内籐荘 is a typo of the spelling in 0002",
+   "subtext": "Translate as the same name used in 0002."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "無碍もなく is a slip for a standard word meaning flatly/coldly",
+   "subtext": "He was brushed off earlier."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "お似合い = fits him perfectly",
+   "subtext": "Gentle insult toward Takashina's dump."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ウラがある = something fishy behind it",
+   "subtext": "If Takashina lived in a luxury condo, he'd be suspicious."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "携帯灰皿 = portable ashtray; he is careful not to litter, 'especially in my line of work'."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina (behind the door)",
+   "register_level": "plain, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji uses ending forms: 'You're in there, aren't you?'"
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Takashina's voice from inside",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "寝てるんだ = 'I'm sleeping!' (at this hour, after drinking)."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "証にもなる = it also serves as proof",
+   "subtext": "Empty mailbox (no flyers) = he hasn't been gone long; the resident is home."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "ピッキング = lock-picking",
+   "subtext": "He knows how but won't do it now."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": "窃盗団 = burglar gang",
+   "subtext": "No gang would target a place like this."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "鍵 and 格子 = lock and bars on the window: not worth trying."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

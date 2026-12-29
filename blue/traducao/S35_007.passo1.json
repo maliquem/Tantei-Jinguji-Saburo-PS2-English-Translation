@@ -1,0 +1,198 @@
+{
+ "summary": "Deduction board on The Pale Horse and Kuki: the goal on Toba's MO disk (Heisei Restoration), what Kuki supplied from police storage (pistols), whom Kuki had been hounding (Aiko), and why (she was getting married).",
+ "tone_profile": "Jinguji's dry monologue; skeptical of the account evidence (a cunning villain would not leave a traceable bank account); sympathetic to Aiko.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "Calm, taking stock",
+   "pacing_hint": "Fixed opener"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0022",
+   "mood": "Grave, then doubtful",
+   "pacing_hint": "The MO plan: Heisei Restoration; ends doubting it can be done"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0046",
+   "mood": "Analytical",
+   "pacing_hint": "What Kuki supplied; pistols, for self-defense only"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0089",
+   "mood": "Suspicious of the bank account",
+   "pacing_hint": "Seven choices, wrong ones share one reply"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0108",
+   "mood": "Grim sympathy",
+   "pacing_hint": "Why Aiko was targeted: her marriage"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0110",
+   "mood": "Technical",
+   "pacing_hint": "Dummy board text"
+  }
+ ],
+ "invariants": [
+  "The MO disk Aoyama decoded holds The Pale Horse's plan: underbosses of the main organizations nationwide, linked across groups and in secret, to fight rising foreign crime syndicates; sweep out the old leaders who rotted the world and rebuild it with a new force: the Heisei Restoration (not Meiji, Taisho, Showa).",
+  "Toba built and commands The Pale Horse.",
+  "Kuki and The Pale Horse had a shared interest: Kuki supplied pistols from the police storage (right choice; not drugs, bombs or counterfeit bills). Pistols can only be self-defense against such huge enemies.",
+  "Kuki had lately been messing only with Aiko (right choice); wrong: Chau, Takashina, Saiga, Yabunaka, Emiko, Genda.",
+  "The account found at Kuki's arrest received money from several people; Jinguji suspects it is a plant (a cunning crook would not create a traceable account). It was NOT a money motive (Kuki said so).",
+  "Reason he targeted Aiko = she was getting married (結婚; not just engaged 婚約, not a trip, not savings). She recovered from every threat, so he kept on and on; he did things that earn her hatred.",
+  "Do not reveal who framed Kuki or the staged scene."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鳥羽のＭＯディスク = the MO disk (Toba's), copy ＭＯ as MO.",
+   "subtext": "Aoyama (a 14-year-old hacker) decoded it."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (choice)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "維新 = restoration; Meiji/Taisho/Showa/Heisei are era names. 平成維新 = Heisei Restoration (travado).",
+   "subtext": "Wrong replies: the word 'restoration' rings a bell but this is not that era. Keep 'era' idea: it is now the Heisei era."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Toba and the underbosses",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "若頭クラス = underboss-level men; 横断的かつ秘密裏 = cutting across groups, in secret.",
+   "subtext": "Setup to resist rising foreign crime syndicates (外国人犯罪組織)."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "The Pale Horse",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The old leadership that rotted the world' is the MO's grandiose language."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubts the restoration can really happen."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察の倉庫 = police storage / evidence room.",
+   "subtext": "Kuki supplied weapons from seized goods; the text says only 'something'."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "円ではなくドルレートで交渉を望む相手 = counterparties who negotiate in dollars, not yen.",
+   "subtext": "Counterfeit bills would hurt smugglers a bit, but only once."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "太刀打ちできない = no match for.",
+   "subtext": "Pistols only for self-defense (0046)."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "九鬼を擁護するわけではないが = not that I'm defending Kuki.",
+   "subtext": "The account that surfaced at Kuki's arrest smells wrong to him: it is the foreshadowing, keep suspicion, no explanation."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "九鬼の好奇心を満たすだけの諦めの悪さ = stubborn enough to keep Kuki's interest/amusement alive.",
+   "subtext": "She did not give in, which made Kuki keep going; hearsay (らしい)."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ユスッていた = was blackmailing/shaking her down (written ユスッて).",
+   "subtext": "Choices: Trip / Marriage / Savings / Engagement. 結婚 vs 婚約 must be distinct in English ('Getting married' vs 'Getting engaged')."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speculation: Aiko's plan to run from Kuki was discovered? Then rejected in 0097: a shakedown would not keep her from traveling."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki himself said it was not money-driven."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "そう = 'Well, ...' here, NOT a confirmation: this is the wrong 婚約 answer, 'something close to that'.",
+   "subtext": "Do not write 'Yes'/'That's right' here; it is a near miss ('Close ...')."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He did things that made it only natural she'd hate him.' Do not hint who killed Genda."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = dummy text.",
+   "subtext": "Translate 'Dummy'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,53 @@
+{
+ "summary": "Reception room (応接室), the agency's client room. No spare cigarettes here. Targets: room, table, painting, plant. He thinks about a painting someone ('she') bought and a dying plant he neglects.",
+ "tone_profile": "Melancholy, restrained; objects carry absence. Dry self-reproach.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0109",
+   "mood": "habitual, slightly guilty about smoking in the guest room",
+   "pacing_hint": "mostly echoes"
+  },
+  {
+   "start_line_id": "0110",
+   "end_line_id": "0134",
+   "mood": "wistful, tender toward objects",
+   "pacing_hint": "short, spaced ellipses; the painting boxes carry the weight"
+  }
+ ],
+ "invariants": [
+  "This is the only decent room in the agency (clean but dusty); it is the client room.",
+  "The painting was bought 'by her' (彼女) to calm clients; today it is a memento, good and bad. Do not name her.",
+  "No spare packs are kept here: main room or study."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0124",
+   "resolved_subject": "彼女 (unnamed; implied Youko)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep her unnamed; the reason she is gone is never stated."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Traces of people don't vanish easily unless you try to erase them': a quiet statement about her absence."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": "the plant",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The plant cannot live without help: he feels guilt and it reads as a parallel to himself/the office. Stay literal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,417 @@
+{
+ "summary": "Feb 10 night, at a quiet jazz bar with Touko. She praises his progress; her own lead (a man at Takehiko Kitagawa's insurer) is tight-lipped and she is working him short of anything beyond a kiss. They compare notes and exchange the two photos (South Exit man; man at Mitsuki's Okubo apartment); Touko goes silent at the photos and says it's nothing. Menus: today's results, how the insurance scheme works (spouse as beneficiary, stand-in for medical, mail and phone through the wife's address, targets without relatives), why she hates the culprits, her inability to love, her dead lover (an ex-cop turned insurance investigator run down by a truck), her resolve, and why she loved him only after his death (an unfinished proposal letter found in his room).",
+ "tone_profile": "Smoky, sensual, late-night and confessional. Touko: fast, ironic, cynical, with a sudden raw drop; Jinguji: terse, dry, sympathetic. Restrained, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "banter, professional",
+   "pacing_hint": "quick, teasing"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0086",
+   "mood": "smoking talk, photos, menus",
+   "pacing_hint": "mixed: banter then silences at the photos"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0119",
+   "mood": "bar description, Touko's trembling and hatred",
+   "pacing_hint": "slow, atmospheric"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0137",
+   "mood": "analysis of the scheme, drunk ending",
+   "pacing_hint": "brisk then winding down"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0200",
+   "mood": "insurance explanation",
+   "pacing_hint": "expository but spoken, one step per box"
+  },
+  {
+   "start_line_id": "0201",
+   "end_line_id": "0231",
+   "mood": "inability to love, sparring",
+   "pacing_hint": "flirty then raw"
+  },
+  {
+   "start_line_id": "0232",
+   "end_line_id": "0270",
+   "mood": "the lover, the loss",
+   "pacing_hint": "slow, quiet"
+  },
+  {
+   "start_line_id": "0271",
+   "end_line_id": "0322",
+   "mood": "resolve and why she cannot love",
+   "pacing_hint": "measured, bitter"
+  },
+  {
+   "start_line_id": "0323",
+   "end_line_id": "0351",
+   "mood": "the unfinished letter, regret",
+   "pacing_hint": "slow, tender, silences"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "Touko told him yesterday (Feb 9) about leaving the publisher; the dead insurance investigator in that story was her lover.",
+  "The scheme: individual life insurance makes non-family beneficiaries hard, so a spouse is arranged; a stand-in can pass the medical (sex and age match, no identity check); insurer contact by mail/phone is routed to the wife's apartment; the culprits choose people without relatives so no family causes trouble or reduces their share.",
+  "Amount rule: large sums trigger an intent check by the agent; it is usually skipped unless the insured sum exceeds 100 million yen (0151 says 掛け金, 0186 just '1億'; keep both consistent).",
+  "A real earlier case: only 5 million out of 20 million went to the culprit beneficiary.",
+  "Her lover: ex-cop turned insurance investigator; he looked into Mr. Naitou (policy about one year old; sudden death; several insurers, total over 100 million yen); he was deliberately run down; police closed it as an accident; the truck driver turned himself in claiming he dozed off, professional negligence; the beneficiary wife vanished right after being paid.",
+  "She says she approached him to use him for her work and only loved him after his death, when she found an unfinished proposal letter in his room.",
+  "Photos: two men; the South Exit man and the Okubo man at Mitsuki's apartment; Touko's reaction (silence, then 'nothing') is unexplained; do not hint she recognizes anyone.",
+  "Jinguji says tomorrow he expects to learn the Okubo man's name and address through the car's plate; the owner may not be the man himself.",
+  "Touko says 私 (not あたし) once, at 0229; at 0345 Jinguji says 透子 (given name) for the first time, deliberately; keep both small shifts visible."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "北川武彦の保険会社の奴 = a man at Takehiko's insurer",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "キスまで = she gives him nothing beyond a kiss",
+   "subtext": "she is playing the man for information"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お盛んだな = dry jab, 'busy lady'",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "本望だ = 'suits me' / welcome death by smoke",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "へビー = typo for ヘビー; heavy smoker",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the man who said '健康に悪い' to her is the dead lover (0026 calls it his last words, 遺言)"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gives his card 'just in case'; 0044 she already has one"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "deflection, she hides her reaction to the photos"
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "美月られた is a typo for 彩られた (colored/lit by)",
+   "subtext": null
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "武者震い = excited trembling before a fight",
+   "subtext": "'kill them' is legal/social, clarified at 0111"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "配偶者 = spouse",
+   "subtext": null
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, venomous",
+   "register_shift": null,
+   "idiom_or_pun": "'rotten souls should have rotten brains' = better if they were stupid",
+   "subtext": null
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "車のナンバー = the license plate of the car at Mitsuki's apartment",
+   "subtext": null
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "掛け金 (premium) used loosely for the insured sum; see invariants",
+   "subtext": null
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'only the beneficiary gets paid, no?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "子供にも = children of the insured can be paid too",
+   "subtext": null
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "犯人 singular at 0199 = the mastermind, kept vague",
+   "subtext": null
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "flirty",
+   "register_shift": null,
+   "idiom_or_pun": "寝物語 = pillow talk",
+   "subtext": null
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "食い殺される = devoured alive (predator imagery)",
+   "subtext": "he declines, dry"
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "stung that he answered instantly"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a flippant 'I'll find someone else tonight'"
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'can't, not won't' (できない)",
+   "subtext": "he reads her correctly"
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "恋愛不能症 = inability to love, 'a little cheap as a name'",
+   "subtext": null
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "switches to 私 for herself once",
+   "idiom_or_pun": null,
+   "subtext": "a quiet moment of sincerity"
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "彼女 = the woman in his life (Youko, unspoken); do not name her",
+   "subtext": "she reads his love life"
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "'you can't lie when it matters'",
+   "subtext": null
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "愛せない vs 愛されない = unable to love vs unloved",
+   "subtext": null
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reveals the dead investigator was her lover"
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "だから、記事に…？ left unfinished; stay as elliptical as the Japanese",
+   "subtext": null
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "業務上過失致死 = (professional/occupational) negligent homicide; 'out in two years'",
+   "subtext": null
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "罪を引っ被る = take the blame for someone else",
+   "subtext": "the driver may be a stand-in"
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "グル = in cahoots; 'the wife' = the wife in her lover's old case, not Mitsuki",
+   "subtext": null
+  },
+  {
+   "line_id": "0300",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'you loved him'"
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm in love with a dead man'"
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "欠落/冷め切っている = something missing in her; cold from the start",
+   "subtext": null
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "真摯 = sincerely (furigana given)",
+   "subtext": null
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "casual",
+   "register_shift": "uses her given name 透子 for the first time",
+   "idiom_or_pun": null,
+   "subtext": "intimate, unplanned"
+  },
+  {
+   "line_id": "0346",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "refuses pity"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

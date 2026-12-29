@@ -1,0 +1,89 @@
+{
+ "summary": "Inside Yodobashi Police Station, later version of S06_034 with the same Kumano, Miyoshi and Kobayashi scenes (almost all already filled in) and different smoking asides: Jinguji is warm inside while Takehiko died alone in the cold, and hopes his end held a happy dream. New lines are mostly narration and a few Miyoshi lines.",
+ "tone_profile": "As S06_034: comic farce with Kumano and Kobayashi, Miyoshi bright and odd; the new smoking asides are sober and tender.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0055",
+   "mood": "comic, teasing",
+   "pacing_hint": "same as S06_034: Kumano's act, the coupon, the frog"
+  },
+  {
+   "start_line_id": "0056",
+   "end_line_id": "0104",
+   "mood": "warm, boisterous",
+   "pacing_hint": "Miyoshi, Kobayashi and the wrong-number call, as S06_034"
+  },
+  {
+   "start_line_id": "0105",
+   "end_line_id": "0132",
+   "mood": "wry, then tender and sober",
+   "pacing_hint": "smoking asides; 0111-0117 are the heart of the block"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0172",
+   "mood": "neutral, functional",
+   "pacing_hint": "item and menu texts"
+  },
+  {
+   "start_line_id": "0173",
+   "end_line_id": "0195",
+   "mood": "light, teasing, a little morbid",
+   "pacing_hint": "Miyoshi target: quick banter"
+  }
+ ],
+ "invariants": [
+  "Same facts as S06_034: birthday, shoulder-massage coupon NKYS, the frog Gin, the wrong-number calls for Kusabi (2, asterisk, 4).",
+  "0112: Takehiko Kitagawa died alone in the cold outside (as the original says); do not add where or how. 0116: Jinguji wants to believe his last moments held a happy dream, not loneliness or fear.",
+  "The Miyoshi lines here differ slightly from S06_034 in punctuation only (0130, 0181, 0183, 0127); keep the same voice and facts."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The station is warm; he almost forgets the cold outside, which leads to Takehiko dying in it."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Takehiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Died alone in the cold outside': keep the original's picture; no hospital, no place named."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cheerful permission to smoke in the station."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, odd",
+   "register_shift": null,
+   "idiom_or_pun": "Good clinical cases: he is the case.",
+   "subtext": "A dark joke on studying smoking's effect on the body."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, indignant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Breaks off at 'much younger than you...' as in S06_034."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

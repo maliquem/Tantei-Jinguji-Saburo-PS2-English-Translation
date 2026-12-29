@@ -1,0 +1,181 @@
+{
+ "summary": "Under the footbridge in Central Park. Jinguji, a fugitive, meets Ren Asahina (sax player, close to 60, wants no contact with police) after sirens stop. Ren knows of him through Maeda and says 'call me Ren'. Short talk: Ren returned to Shinjuku after 25 years; Jinguji jokes about fugitives; Ren tells him to run and disappears in the rain. Includes shared smoking and fugitive lines, menus, targets Surroundings, Passage, Streetlight, Man, Asahina, Sky.",
+ "tone_profile": "Noir, rainy night; weary understated dialogue; Ren easy, mellow, a bit dry and with a slight dialect (とる); Jinguji courteous and casual.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "wary",
+   "pacing_hint": "arrival; he notices someone watching him"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0166",
+   "mood": "hunted",
+   "pacing_hint": "shared smoking and fugitive lines; 0081-0082 is where Ren lingers in his mind"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0207",
+   "mood": "tense",
+   "pacing_hint": "giving the card is not appropriate yet; leaving; menus"
+  },
+  {
+   "start_line_id": "0208",
+   "end_line_id": "0246",
+   "mood": "urgent",
+   "pacing_hint": "look at surroundings; passages; streetlight; the stranger"
+  },
+  {
+   "start_line_id": "0247",
+   "end_line_id": "0273",
+   "mood": "quiet, spare",
+   "pacing_hint": "the Ren dialogue: slow, with pauses; the sirens stop and his warning is sudden"
+  },
+  {
+   "start_line_id": "0274",
+   "end_line_id": "0277",
+   "mood": "bleak",
+   "pacing_hint": "sky lines"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. First scene in which the stranger speaks: he introduces himself as Ren Asahina (朝比奈漣, reading れん).",
+  "0247: the man calls Jinguji 'Detective' (探偵さん): he already knows who Jinguji is, from Maeda (前田から聞いてるよ).",
+  "0249: Ren says to call him Ren; full name Asahina Ren.",
+  "0256: Ren has been away from Shinjuku for 25 years and came back recently (0258); he moved from place to place.",
+  "0267: Ren dislikes the police and does not want to get involved (with Jinguji, he corrects himself, with police).",
+  "0271: Ren leaves silently in the rain; Jinguji uses 'Ren' (漣さん), the narration 漣さん.",
+  "Ren carries an old, well-worn sax (0252, 0254) and looks about Chou's age (0253).",
+  "Do not reveal Ren's connection to Eddie's band or his brother; it is not in this block."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "a man under the footbridge",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone is looking at him; unknown man (the tab shows '男' until he introduces himself)."
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "the man (Ren)",
+   "addressee": "Jinguji",
+   "register_level": "casual, older man",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん",
+   "subtext": "Calls him Detective, knows him by Maeda's description; だろ、あんた = casual, slightly blunt."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Ren",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "漣（れん）・・・とでも呼んでくれ",
+   "subtext": "Call me Ren, or so; he gives the reading (れん) of 漣, so keep Ren, no honorific."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren",
+   "register_level": "casual, polite enough",
+   "register_shift": null,
+   "idiom_or_pun": "漣さん",
+   "subtext": "Jinguji calls him Ren with さん; in English just 'Ren'. 'You don't see you around here much.'"
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Ren",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "２５年ぶり",
+   "subtext": "It has been 25 years since he was in Shinjuku; answers Jinguji's 'around here' (0257 '新宿が？' = Shinjuku, you mean?)."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren",
+   "register_level": "casual, wry",
+   "register_shift": null,
+   "idiom_or_pun": "こんな迷惑な逃亡者もいなかったし",
+   "subtext": "Joke: there weren't any troublesome fugitives like me back then, either…? A dry quip on the city he left."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Ren",
+   "addressee": "Jinguji",
+   "register_level": "older man, slight dialect",
+   "register_shift": null,
+   "idiom_or_pun": "あふれとったよ",
+   "subtext": "No, they were everywhere, all over town: the city has always been full of people on the run. Slight rural/old style (-とった) can be a plain, mellow older voice in English; no accent spelling."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Ren",
+   "addressee": "Jinguji",
+   "register_level": "urgent, blunt",
+   "register_shift": "from mellow to sharp",
+   "idiom_or_pun": "逃げろ！",
+   "subtext": "The sirens stop; he warns Jinguji at once: Run!"
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Ren",
+   "addressee": "Jinguji",
+   "register_level": "casual, heartfelt",
+   "register_shift": null,
+   "idiom_or_pun": "あんた・・・じゃなくて、警察にな",
+   "subtext": "He first says he does not want to get involved with 'you', then corrects himself: 'with the police'. The slip is kind; he hates the police, not Jinguji."
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ren",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "すまない",
+   "subtext": "Sorry, for dragging him into this."
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Ren",
+   "addressee": "Jinguji",
+   "register_level": "silent",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Said with a beat of silence, then he leaves in the rain."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ren had said he dislikes the police; Jinguji wonders whether something happened in his past."
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "６０近い",
+   "subtext": "Close to 60 by looks; the real age (65) is on the profile file and not stated here."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "長さん",
+   "subtext": "About Chou's generation (Chou is the homeless man in the park)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

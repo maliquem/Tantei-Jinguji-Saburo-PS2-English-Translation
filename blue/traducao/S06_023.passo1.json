@@ -1,0 +1,304 @@
+{
+ "summary": "Shinjuku Central Park, entrance (night, drizzle, fog), the day after Gamou's death; the SO-WHAT / Eddie's-song job is just starting. Many state variants: empty pack (no vending machine in the park), lighting up with a different thought per story state (morning-after gloom, hospital in Ichigaya, music basics, Alto Music, Satin Doll, White Road, tape recorder), the ready 'Well... Now what' set, then Chou the homeless man (card, four netsuke, keychain gifts that end in the password GOAI), the map/move menu, targets (surroundings, plaza, sky, buildings, Chou) and Chou small talk. Many boxes are copies.",
+ "tone_profile": "Dry, tired first-person noir narration in past tense; rain, fog, empty park; self-mocking. Chou: slow, kind, forgetful, drawn-out endings, plain street speech; Jinguji gentle and casual with him.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "gloomy",
+   "pacing_hint": "arrival at the park; empty-pack variants"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0120",
+   "mood": "reflective, wry",
+   "pacing_hint": "smoking asides, each tied to a story state; short two-box thoughts; ready fixed boxes at the end"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0153",
+   "mood": "warm, gentle comedy",
+   "pacing_hint": "Chou and the business card, then the four netsuke; slow back-and-forth"
+  },
+  {
+   "start_line_id": "0154",
+   "end_line_id": "0314",
+   "mood": "warm, comic",
+   "pacing_hint": "keychain gift branches: same exchange repeated, only the keychain line changes"
+  },
+  {
+   "start_line_id": "0315",
+   "end_line_id": "0338",
+   "mood": "neutral",
+   "pacing_hint": "menus: notebook, phone, where to go, save"
+  },
+  {
+   "start_line_id": "0339",
+   "end_line_id": "0367",
+   "mood": "atmospheric, lonely",
+   "pacing_hint": "look-at targets: three variants each, one to three boxes"
+  },
+  {
+   "start_line_id": "0368",
+   "end_line_id": "0385",
+   "mood": "friendly, quiet",
+   "pacing_hint": "Chou small talk in the rain"
+  }
+ ],
+ "invariants": [
+  "Narrator and hero is Jinguji (first person, past tense). Chou calls him 'kid' (兄ちゃん) and forgets his name every time; Jinguji must prompt it (0163) before Chou says it (0164).",
+  "The password {c2}GOAI{c0} (ＧＯＡＩ) is given only in the branch where the player gives Chou the keychain, as thanks (0170-0171, same text in every copy). Copy it letter by letter in ASCII, keep both color tags, never explain it. If the player refuses to give the keychain, no password.",
+  "Chou's keychain boxes differ per item: sparkly item (0202), meat (0179), eyeball (0225), bullet (0248), dog plush (0271), car (0294); after each he says he does not have that one (0157-type line). Do not merge or swap them. Chou stutters on the first sound of the item name (に-肉, め-目玉, て-鉄砲, い-犬, く-車) in the item boxes.",
+  "Four different netsuke, never mixed up: see-no-evil monkey from Nikko Toshogu (見ザル), crab, monkey trainer, dragon.",
+  "Chou already has one of Jinguji's cards in the repeat branch (0128): Jinguji apologizes for giving a second one.",
+  "Park is Shinjuku Central Park in Nishi-Shinjuku: no cigarette vending machine inside; there are plenty of ashtrays. Boxes are time- and weather-specific (night/drizzle here); do not blend with the daytime blocks.",
+  "Story-state boxes (0014-0079) must stay as vague as the original about 'yesterday's business' (Gamou's murder) and the unnamed woman staring at Eddie; no names or conclusions added.",
+  "Map choices (0324-0334) are place names and must match the other park blocks; 他の場所へ is a short 'somewhere else' choice."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "weather personified: the sky 'spoiled its mood' again",
+   "subtext": "'again' = back at the park after the earlier visit."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "昨日の一件 = Gamou's death and being framed; keep it as vague as the Japanese."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "楽器のアルト = the music shop Alto Music (the Alta/Alto gag works in English)",
+   "subtext": null
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "連絡先は例の場所 = SO-WHAT's contact point (their office); 'that place' left unnamed on purpose."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": "turns cold after the upbeat 0054",
+   "idiom_or_pun": null,
+   "subtext": "昨晩の事 = the night of Gamou's murder; the chill breaks his good mood."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "下手な考え休むに似たり = poor thinking is no better than resting; English needs an equivalent saying, do not translate word for word",
+   "subtext": "stop brooding, go to White Road."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "worst day yesterday, best day today: the contrast is the point, keep both."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoke blends into any scenery; he wishes people's hearts could do the same (blend in, be accepted)."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gives his card: come to me if you are ever in trouble. Chou answers 'thanks, kid'."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy, slow",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou remembers receiving the card (an earlier gift) but not the man's name."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "見ザル = see-no-evil monkey (one of the three wise monkeys, Nikko Toshogu)",
+   "subtext": "Chou reads the netsuke aloud; Jinguji fills in where it comes from."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": "0152-0153 turn serious and old-fashioned (大事にしんさい, a Chugoku-dialect 'take good care of it')",
+   "idiom_or_pun": null,
+   "subtext": "Seeing fine craftsmanship (openwork carving, ink inlay) Chou suddenly sounds like a man who knows his things; Jinguji notices (0151). Hint of a past, never explained."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy, old man",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is it a person?' = he cannot tell what the keychain is; 0157 '俺ぁ、持ってない奴だよぉ' = he does not own this one (he collects)."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers it lightly; Chou refuses politely (0160) out of embarrassment, not dislike."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou is groping for the name; Jinguji supplies it (0163); 0164 Chou calls him by name: warmth."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない-type phrase",
+   "subtext": "He means 'it's no use to me', not 'it can't be helped'."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'so many keychains' branch: he has already been given several, so he feels he owes something; hence the tip."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "他の場所へ = a short 'elsewhere' choice that opens the list of places; keep it brief."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "重い足取り = heavy steps; he does not want to go to the police station (Kuki)."
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": "副都心 = Shinjuku sub-center (the skyscraper district)",
+   "subtext": null
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fairy-tale witch's forest image; keep it as a simile."
+  },
+  {
+   "line_id": "0349",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The owners' (主) of the blue plastic sheets are the homeless people living in the park, away looking for shelter; they are not named as homeless here."
+  },
+  {
+   "line_id": "0352",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "秋の空 = the saying that autumn skies (and a woman's heart) change quickly; here it is June and the sky changes anyway",
+   "subtext": "Needs an English saying about quick-changing weather/moods; the quoted 'autumn' wit must survive."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "東京広しといえど = 'big as Tokyo is'",
+   "subtext": null
+  },
+  {
+   "line_id": "0362",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, fond",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Chou's bad memory is a running joke; Jinguji likes him and has used him as an informant before (0363)."
+  },
+  {
+   "line_id": "0366",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Some people look down on the homeless; Jinguji does not and says so without preaching. Keep the contrast, no softening."
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "rough, slow",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who're you?' = he has forgotten Jinguji again; 0371 he remembers once told."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

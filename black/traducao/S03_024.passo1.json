@@ -1,0 +1,449 @@
+{
+ "summary": "Hospital, 5th floor, Director Ninomiya's office. Jinguji arrives early; Ninomiya is not ready and sends him away, then hands over the spare key to the Vice Director's Office. Jinguji and Ninomiya compare Vice Director Abe's night-duty days with the drug-delivery days (they match except Jan 26), agree to search Abe's office tonight, and Ninomiya checks Takehiko Kitagawa's chart (nothing suspicious; Dr. Fujisaki treated him). Also stock item, menu and target texts, and smoking asides. Boxes are reached in many orders by branch.",
+ "tone_profile": "Quiet, procedural detective talk. Ninomiya: formal, measured, increasingly resolved and cooperative. Jinguji: polite with a client, dry narration. Targets are short factual remarks.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0071",
+   "mood": "tense, polite; Ninomiya flustered at first",
+   "pacing_hint": "short exchanges through the door, then key handover"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0148",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text, one line each; room and person targets are two short boxes"
+  },
+  {
+   "start_line_id": "0149",
+   "end_line_id": "0213",
+   "mood": "focused, conspiratorial, growing trust",
+   "pacing_hint": "longer explanatory speeches split over several boxes; Ninomiya explains, Jinguji draws conclusions"
+  },
+  {
+   "start_line_id": "0214",
+   "end_line_id": "0302",
+   "mood": "serious, cooperative",
+   "pacing_hint": "same talk repeated in different branch orders; keep identical wording where the Japanese is identical"
+  },
+  {
+   "start_line_id": "0303",
+   "end_line_id": "0346",
+   "mood": "reassuring, slightly deflating",
+   "pacing_hint": "Ninomiya reports the chart check, then both settle plans for tonight"
+  },
+  {
+   "start_line_id": "0347",
+   "end_line_id": "0367",
+   "mood": "dry, analytical",
+   "pacing_hint": "target remarks on schedules; short narration, one question to Ninomiya"
+  }
+ ],
+ "invariants": [
+  "Ninomiya General Hospital, 5th floor: the Director's Office and the Vice Director's Office are on the same floor. Jinguji goes back down to the 2nd floor by elevator between visits.",
+  "0003, 0058-0063: the 'thing' Ninomiya has not yet prepared (0003, 例のもの) stays unnamed; later he hands over the tagged spare key to the Vice Director's Office, tells Jinguji to enter by the back door, which will be left unlocked.",
+  "Abe's night-duty days: Jan 15, Jan 26, Jan 29, Feb 2 (0348). Drug deliveries: Jan 15 Kitazawa, Jan 29 Sakata, Feb 2 Fushino (0362). Jan 26 matches no delivery (0157, 0168-0172).",
+  "Jan 29 is also the day Hazuki witnessed the crime (0159, 犯行 unspecified).",
+  "Jinguji's theory (0160, hedged with 'probably'): Abe steals drugs on delivery days; stealing the same day nobody but the person in charge can tell how many came in. Ninomiya (0162-0165): deliveries only top up shortages, quantities vary, and the person in charge at delivery is an office worker who almost never enters the drug storeroom.",
+  "Jan 26: Ninomiya cannot say why Abe took night duty (0169-0170). Jinguji lets it go for now; he does not call it innocent, only that it probably was not for a crime (0325-0326).",
+  "Plan: Jinguji will stake out the hospital tonight and search the Vice Director's Office. Ninomiya agrees, will cooperate, and asks to be told if decisive evidence turns up because he wants to talk to Abe himself (0214-0217).",
+  "Vice Director's Office safe (0198-0210): no spare key exists; double lock (key plus PIN); only Abe knows it; Abe strongly wanted the safe there and chose it; Ninomiya had proposed a key type so others could open it in an emergency; Abe changes the PIN about once a week; he once forgot it and the maker had to open it; after being told not to change it so often, Abe said he would write it down from now on (a clue: a written note may exist).",
+  "Takehiko Kitagawa: brought by ambulance to the hospital late on Jan 26; in cardiopulmonary arrest on arrival; resuscitation over two hours failed; cause recorded as respiratory failure; he was found collapsed in a park near the hospital. Treated by Dr. Fujisaki, who was also on duty that night, not by Abe. Abe explained the death to the mother because Fujisaki is his assistant (Ninomiya's guess).",
+  "The mother (Fumie) doubts her son's death and has heard bad rumors about Abe (0233-0236). Jinguji himself finds Abe a little suspicious (0237). Ninomiya will explain to her himself after getting her contact from reception; Jinguji will also contact her later (0335-0338).",
+  "Ninomiya says Fujisaki dislikes Abe, is an excellent doctor and a good young man, and would not cover for him (0312-0315). Jinguji has to take Fujisaki's word (0328), not that he fully verified it.",
+  "Head Nurse Takagi: night shifts about twice a week, not overlapping Abe's duty days; she may not be involved in the thefts (0350-0356).",
+  "Do not reveal the real cause of Takehiko's death or Abe's role: the 'respiratory failure' explanation is Ninomiya's plain-words version (0322-0323), kept as written.",
+  "Tonight: Jinguji will phone Ninomiya once when night falls and spends the time until then at the office (0342-0343).",
+  "Key item texts (spare key, card, pass, notebook, cell phone) are shared stock texts; the cell phone cannot be used inside the hospital (0086), the desk phone can be used if offered (0085)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji, speaking at the door of the director's office",
+   "addressee": "Ninomiya (voice behind the door)",
+   "register_level": "polite, client",
+   "register_shift": "Jinguji says 私 with strangers; here still polite to the client",
+   "idiom_or_pun": null,
+   "subtext": "he has come early; Ninomiya sounds flustered"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "例のもの = 'the thing' agreed earlier; left unnamed",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": "courteous face-saving: blames himself for being early",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ready text is a generic farewell at the door; 0012 says he 'left the office', so treat 0000-0010 as an exchange that ends with him stepping away"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji knocking and calling the doctor by name",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "it is a door-call, not a greeting; 二宮の声 in 0021 is Ninomiya answering from inside"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "returns here after 0036; the silence means Ninomiya is out, probably checking the chart he asked for"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "nothing left to ask Ninomiya until night"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "will put up with no cigarette while talking with the director"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "smoking seems allowed here; he declines for now"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is to come in by the back door because the key to it will be left open"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "重複する = fall on the same day",
+   "subtext": null
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯行 is the thing Hazuki saw; do not specify beyond 'the crime'"
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "多分 hedges the inference; 盗みを働いている is his theory of a habit, not proof"
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "担当者以外 = anyone other than the staff member who receives the delivery"
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "定量 = a fixed standard amount (deliveries are not fixed)",
+   "subtext": null
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "first time it strikes him that Abe's Jan 26 duty is odd"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, addressing him as a doctor",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今夜も = tonight too, like the other duty nights"
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, warmer",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "now an ally: 'I'll help, so let's do our best'"
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "覚悟を決める = he has made up his mind to expose his own vice director"
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the ≈ line (Kasumi's) is only a form hint; here it is Ninomiya asking what is wrong"
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "家捜し = ransack / go through someone's rooms",
+   "subtext": null
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "assumption: stolen drugs are hidden in the Vice Director's Office for the time being"
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その鍵 = the safe's own key, not the room key"
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "ダブルロック = key plus PIN",
+   "subtext": null
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Ninomiya (told Abe)",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "subject of 言った is Ninomiya, speaking to Abe: write the PIN on paper and hand it over; Abe insisted that defeats the purpose"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Ninomiya (to Abe), then Abe",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abe's reply that he would note the number down is a clue; keep it plain"
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "subtext: he will help precisely because it concerns Abe"
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Jinguji (その方 = Takehiko's mother)",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "it is the mother who heard the bad rumors about Abe"
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "typo in the original (暗証番号式の金庫を選んだもの): intended 'He's also the one who chose the PIN-type safe' (cf. 0203)"
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "診た = treated; not Abe who treated him"
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "きっとそのせい = his guess why Abe, not Fujisaki, spoke to the family"
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "結託 = collude",
+   "subtext": null
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "もったいない = too good for him",
+   "subtext": null
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, confidential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ここだけの話 = between us"
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Ninomiya quoting the chart",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『呼吸不全』 is the recorded cause, quoted"
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, simplifying for a layman",
+   "register_shift": null,
+   "idiom_or_pun": "心臓マヒ = 'heart failure' in lay terms",
+   "subtext": null
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "tentative: nothing criminal about the Jan 26 duty 'at least as far as this goes'"
+  },
+  {
+   "line_id": "0328",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "reluctant acceptance: he can only trust Fujisaki's word"
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the mother had asked Jinguji to look into suspicious points"
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he will get her contact from the reception desk"
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the rest of the work is for night"
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "2人のスケジュール = Abe's and Head Nurse Takagi's"
+  },
+  {
+   "line_id": "0366",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "搬入しない月は1回もしません: in months a company does not deliver it does not deliver even once; frequency just varies by company"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

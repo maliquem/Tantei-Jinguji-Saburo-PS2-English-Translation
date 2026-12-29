@@ -1,0 +1,92 @@
+{
+ "summary": "Phone menu, third set: same contacts as S31_001, the day after Kuma's strange call. Jinguji phones Yodobashi Station about Kuma: Kobayashi dodges and hints Kuma has trouble; Miyoshi says he's out; then a short report to Imaizumi (Gamou shakes down shops; today he will check police information), and the Bar Kasumi calls. Filler self-talk and contact list at the end.",
+ "tone_profile": "Dry noir; slight worry about Kuma; Kobayashi evasive; yakuza lines polite and rough-edged; bar calls warm and teasing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "idle, wry",
+   "pacing_hint": "short self-talk"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0063",
+   "mood": "uneasy",
+   "pacing_hint": "calls about Kuma; Kobayashi cut short"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0098",
+   "mood": "business",
+   "pacing_hint": "Mizuno and Imaizumi"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0182",
+   "mood": "warm, teasing",
+   "pacing_hint": "Bar Kasumi calls"
+  },
+  {
+   "start_line_id": "0183",
+   "end_line_id": "0189",
+   "mood": "neutral",
+   "pacing_hint": "target names"
+  }
+ ],
+ "invariants": [
+  "0017: he calls the station because of how Kuma sounded yesterday (S31_001 call).",
+  "Kobayashi (0023-0038): Kuma is out; he admits only that Kuma 'has a hard time'; he starts to add something ('And...') then says it's nothing; ends with his usual 'I'm busy' (俺様).",
+  "Miyoshi (0043-0061): Kuma is not there; she shrugs off his worry; she is 'busy today'.",
+  "Imaizumi (0072-0096): Jinguji repeats that Gamou squeezes shops using the gang's name; today he will check police files and report later.",
+  "Mizuno (0067): speaks softly on the line, calls Jinguji 'Mr. Jinguji' and passes him to Imaizumi.",
+  "Kasumi/Manami lines match S31_001; 0110/0138: Kasumi says she'll wait for him; 0124/0151: Jinguji answers 'Yeah... see you'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes Kobayashi by voice."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Kuma has his troubles too' = he doesn't explain; hint of something going on."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "hesitant",
+   "register_shift": "starts then drops",
+   "idiom_or_pun": null,
+   "subtext": "He begins to say more ('and...') and then says it's nothing; keep it unfinished."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, rough-edged",
+   "register_shift": null,
+   "idiom_or_pun": "ありやした (rough polite)",
+   "subtext": "Slightly rougher than S31_001's 'ありましたか' but still courteous."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "tired",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ",
+   "subtext": "A sigh at the news, not agreement: 'Good grief... I see.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

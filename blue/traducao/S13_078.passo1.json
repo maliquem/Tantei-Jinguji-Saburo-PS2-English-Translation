@@ -1,0 +1,53 @@
+{
+ "summary": "Hanazono Shrine grounds at night: darkness, shrine, torii, komainu; reminder he has something to do tonight; menu to go to the Lifeboat or Yabunaka's house.",
+ "tone_profile": "Dark, hushed, atmospheric; small cultural asides.",
+ "beats": [
+  {
+   "start_line_id": "S13_078_0000",
+   "end_line_id": "S13_078_0123",
+   "mood": "arrival in darkness, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_078_0124",
+   "end_line_id": "S13_078_0142",
+   "mood": "silent night, unease",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "It is night; the grounds are dark and silent; an antique market is held there on Sundays.",
+  "Jinguji has an errand tonight (Takashina) and notes it again.",
+  "Choices: Somewhere Else, Lifeboat (behind the shrine), Yabunaka's House, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_078_0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「やらねばならぬ事があったはずだが？」",
+   "subtext": "He must go meet Takashina tonight; self-nudge, not a new task."
+  },
+  {
+   "line_id": "S13_078_0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「熊野神社」",
+   "subtext": "A real Tokyo shrine (Kumano Shrine); not related to Inspector Kumano."
+  },
+  {
+   "line_id": "S13_078_0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「阿吽（あうん）」",
+   "subtext": "Open mouth and closed mouth pair, like the Nio guardians; the translation must keep the a-un idea."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

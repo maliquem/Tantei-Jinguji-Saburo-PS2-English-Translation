@@ -1,0 +1,40 @@
+{
+ "summary": "Shinjuku Station South Exit, Feb 15: vending-machine pack, checking for Iwabe-gumi tails, the station and the big screen. The cheerful commercials ring hollow against his mood.",
+ "tone_profile": "Dry, observing, a little bitter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0059",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0073",
+   "mood": "observing",
+   "pacing_hint": "dry"
+  }
+ ],
+ "invariants": [
+  "No sign of the Iwabe-gumi; hard to be sure in the crowd; nobody seems to be tailing him.",
+  "Screen: bright, sanitized images."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "空々しい",
+   "subtext": "Hollow cheerfulness: the images feel false next to what he is carrying. Dry, not sarcastic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

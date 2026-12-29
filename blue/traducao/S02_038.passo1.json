@@ -1,0 +1,102 @@
+{
+ "summary": "In front of the mahjong parlor Toutensou on City Hall Street in daytime; closed. Smoking while looking at the shuttered, daytime Kabukicho; menus (King, Pink Angels, Koma Theatre, Kabukicho); descriptions of the surroundings, the faded signboard and the empty building.",
+ "tone_profile": "Rainy daytime, drained and drab; tired comedy of shops asleep.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "expectant",
+   "pacing_hint": "arrival; buying a pack"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0086",
+   "mood": "wry",
+   "pacing_hint": "shared thoughts"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0138",
+   "mood": "empty, wistful",
+   "pacing_hint": "daytime Kabukicho; ready boxes"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0156",
+   "mood": "neutral",
+   "pacing_hint": "menus; shop closed"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0178",
+   "mood": "drab",
+   "pacing_hint": "description"
+  }
+ ],
+ "invariants": [
+  "Toutensou is closed (preparing): 'Go in' is refused with 'The shop doesn't seem open yet'. No Gamou here in this block.",
+  "Toutensou: no kana given, common reading.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Will Gamou be here?': a hopeful question, no answer."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bars, cabarets, mahjong parlors, game centers show their real face only after dark."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "宴の後の孤独感",
+   "subtext": "'The loneliness after a feast': morning-after emptiness."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "滑稽",
+   "subtext": "The downtown by daytime looks comical; wry, not cruel."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Atmosphere set by the manager's policy or the regulars; unclear which."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Suspicious darkness spreads inside, because of the weather."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

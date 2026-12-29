@@ -1,0 +1,69 @@
+{
+ "summary": "Free-roam map hub: Jinguji in Kabukicho at dusk/night (after Garandou or arriving fresh). Opening mood lines, a 'moving on' menu (Garandou, King, In Front of Koma Theatre, Chau's house) and examine-targets: Surroundings, Shops, Signs, Passersby, plus Chou chatting in the park. Many boxes already prepared; the visible new ones are atmosphere lines about the crowds, the shops and the signs.",
+ "tone_profile": "Dry noir city-watching; short observational sentences, a little poetic about the neon and human desire, never judgmental. Past tense for narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "restless, a rare warmth",
+   "pacing_hint": "short, arriving"
+  },
+  {
+   "start_line_id": "0306",
+   "end_line_id": "0318",
+   "mood": "neutral",
+   "pacing_hint": "menu: place choices and save prompt"
+  },
+  {
+   "start_line_id": "0319",
+   "end_line_id": "0370",
+   "mood": "contemplative",
+   "pacing_hint": "three-line observations per target, then Chou's friendly chat"
+  }
+ ],
+ "invariants": [
+  "The place labels and 'I decided to head for X' answers must match the other map blocks of this group (Garandou, King, In Front of Koma Theatre, Chau's house). The Chau place label is the same in S13_055/0117 and S13_059/1034.",
+  "Jinguji is walking to Chau's apartment building (a mansion-type building, apartment 403 in this group), not to a house.",
+  "The 'pack is empty / no money for cigarettes' lines are prepared; keep the same voice for any new cigarette line.",
+  "Chou calls Jinguji 'kid'; Jinguji calls him 'Chou'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kabukicho looks the same, only his heart is different: for the first time in a long while he is fired up (the case is moving, he has a plan for Takashina). Not a happy mood, a determined one."
+  },
+  {
+   "line_id": "0330",
+   "resolved_subject": "narrator, general truth",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "the town's darkness is 'the color of human desire'",
+   "subtext": "He does not condemn it: for the people who live here that darkness is the proof that they are alive."
+  },
+  {
+   "line_id": "0333",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain, slightly lyrical",
+   "register_shift": null,
+   "idiom_or_pun": "signs bloom like flowers of light that feed on people's desire",
+   "subtext": "Metaphor continues across 0333 and 0334; keep the flower image in both boxes."
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Destination is Chau's apartment building (the 'mansion'), per the choice just made."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

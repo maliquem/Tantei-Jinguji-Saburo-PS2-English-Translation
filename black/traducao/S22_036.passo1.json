@@ -1,0 +1,23 @@
+{
+ "summary": "Lighting target three times: the light hung from the second floor and was there before they moved in; Youko likes it.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "plain, mildly appreciative",
+   "pacing_hint": "first box is new text; the rest reuse S22_025"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0014",
+   "mood": "repeat",
+   "pacing_hint": "reused boxes"
+  }
+ ],
+ "invariants": [
+  "The light hangs from the second floor (0001); it was fitted when they rented the unit (0004); Youko likes it (0002)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

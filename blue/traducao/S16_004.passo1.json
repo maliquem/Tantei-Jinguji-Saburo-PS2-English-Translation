@@ -1,0 +1,51 @@
+{
+ "summary": "Bar Kasumi. Kasumi and Manami; Manami's riddles return: the hot-pot riddle (寄せ鍋, ready boxes 0584-0624) and the glasses riddle (0625-0647); jukebox, drinks and games (mostly ready).",
+ "tone_profile": "Warm, playful break from the thriller. Manami teases, Kasumi defends him ('you're tired'), Jinguji plays along dryly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0544",
+   "mood": "warm",
+   "pacing_hint": "mostly ready boxes"
+  },
+  {
+   "start_line_id": "0584",
+   "end_line_id": "0647",
+   "mood": "playful",
+   "pacing_hint": "riddle, answer menu, reactions"
+  },
+  {
+   "start_line_id": "0648",
+   "end_line_id": "0752",
+   "mood": "relaxed",
+   "pacing_hint": "jukebox, drinks; ready"
+  }
+ ],
+ "invariants": [
+  "Hot-pot riddle (lot decision): question 0590 = “Which hot pot do people beg you not to eat?”; right answer 0604 (the 寄せ鍋 slot) = 'Oden Hot Pot' (sounds like 'Oh, don't!'); wrong 0592 'Kimchi Hot Pot', 0598 'Kiritanpo Hot Pot', 0616 'Chanko Hot Pot'. Same as S04_001 and S13_009; never explain the pun.",
+  "Glasses riddle 0627: the Japanese differs from S13_009 by one word (見える物 vs 見えるの), so it is not marked ready; copy S13_009's English exactly: “What can't be seen on people who see just fine, but is plain to see on people who don't?” Choices Glasses (first), Airplane, Ghost as in S13_009.",
+  "0647 is the same line as 0634 with a different line break: same English.",
+  "Manami calls him 'Jinguji'; Kasumi 'Mr. Jinguji'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0542",
+   "resolved_subject": "Kasumi",
+   "addressee": "Kasumi",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": "探偵並みの観察力 = a detective's eye",
+   "subtext": "She noticed his wrinkled shirt; he compliments her, lightly self-mocking."
+  },
+  {
+   "line_id": "0633",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "むむ = grumbling 'Hmph…'",
+   "subtext": "Annoyed he solved it; the line continues in 0634 (open quote, no close)."
+  }
+ ],
+ "model_used": "claude-opus"
+}

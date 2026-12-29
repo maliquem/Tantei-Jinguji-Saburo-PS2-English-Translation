@@ -1,0 +1,114 @@
+{
+ "summary": "Outside Pink Angels, in heavier rain after Jinguji came out (he was thrown out earlier and cannot go back at once). Shared hub pattern, then a stretch where Jinguji pulls his thoughts together: Gamou collects money but does not pay it to the gang or spend it; the matchbook shop (Django) is not among his haunts and must be checked; more people are harassed; the police might come after the Meiji-gumi; he should call Kuma at Yodobashi Police Station for official information. Menus lead to King, Toutensou, In Front of Koma Theatre, Kabukicho or back inside Pink Angels. Targets: surroundings, the club, its tasteless sign, a rusty bicycle.",
+ "tone_profile": "Dry noir narration; the middle part is a clear, logical recap in short thought boxes; weather and neon as before.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "glaring, wet",
+   "pacing_hint": "opening: the club's light; or leaving in heavier rain; then 'time to sum up'"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0101",
+   "mood": "wry, thoughtful",
+   "pacing_hint": "shared state thoughts and smoking boxes, independent"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0144",
+   "mood": "neutral",
+   "pacing_hint": "ready-made prompts and menus"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0159",
+   "mood": "focused, deductive",
+   "pacing_hint": "a recap in 11 short boxes: questions about Gamou's money, then the decision to call Kuma"
+  },
+  {
+   "start_line_id": "0160",
+   "end_line_id": "0178",
+   "mood": "neutral",
+   "pacing_hint": "destination menus; the Pink Angels re-entry refusals"
+  },
+  {
+   "start_line_id": "0179",
+   "end_line_id": "0204",
+   "mood": "descriptive",
+   "pacing_hint": "targets: customers coming and going, the pink exterior, the sign, the bicycle"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Location: in front of Pink Angels (hostess club behind Koma Theatre), heavy rain.",
+  "Recap facts, no new facts: Gamou is gathering money but it does not reach the gang and he does not seem to spend it; nobody can tell why. The Django matchbook shop is outside his known haunts and worth investigating. More people are being harassed. The police might focus on the Meiji-gumi.",
+  "Jinguji decides to call Kuma at Yodobashi Police Station for official information; he has no official info yet.",
+  "Re-entering Pink Angels: right after being thrown out it is better to wait; after he has heard everything he needs, there is no need to go back."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブックマッチの店 = the club whose matchbook he found (Jazz Club Django)",
+   "subtext": "Not among Gamou's known haunts."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "詠がせて = typo for 泳がせて (let him run loose while being watched)",
+   "subtext": "Translate as the intended 'keep tailing him a bit longer without moving in', not as a poem."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目をつけられる = to get on the police's radar",
+   "subtext": "Gamou's behavior could put the Meiji-gumi itself under police scrutiny."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "街の情報 vs 公式情報 = street information vs official information",
+   "subtext": "Kuma is the police source."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "追い出されたばかり = just been thrown out",
+   "subtext": "Momoi's club threw him out earlier; do not say how in this block."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "羽振りがいい = doing well",
+   "subtext": "The club looks prosperous; it takes work and tricks to keep customers in this district."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A rusty bicycle in front of the shop: probably an employee's; if stolen, no complaint."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

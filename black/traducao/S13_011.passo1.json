@@ -1,0 +1,78 @@
+{
+ "summary": "Jinguji phones Kumano: come to my office now, bring two ambulances, the door will be unlocked, then he hangs up and leaves. Short pain/breath beats. Remaining boxes (prepared) are office search lines: cigarettes, bookshelf.",
+ "tone_profile": "Clipped, urgent, apologetic with Kumano; Kumano loud then alarmed. Jinguji hurt and out of breath.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "urgent, strained",
+   "pacing_hint": "fast call dialogue"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0017",
+   "mood": "pain, resolve",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0019",
+   "mood": "routine",
+   "pacing_hint": "prepared"
+  }
+ ],
+ "invariants": [
+  "Jinguji asks Kumano to come to his office and to send two ambulances; he says the injured person is not himself (俺じゃない).",
+  "He will leave the door unlocked, tells Kumano to come in on his own, and leaves 'the rest' to him.",
+  "He refuses to waste time at the police now; he hangs up on Kumano mid-protest.",
+  "Kumano calls him 'Jinguji' (神宮寺君); Jinguji calls him 'Kuma'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "飲みの誘い: an invitation to go drinking",
+   "subtext": "Light joke before he senses trouble."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Starts with 'No…' and trails off: he cannot yet say it."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "俺じゃない: the wounded are others, not himself; leave who unstated."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Come in on your own': Kumano is trusted with the office."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": null,
+   "register_shift": "Gruff to apologetic: 本当に、すまない.",
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

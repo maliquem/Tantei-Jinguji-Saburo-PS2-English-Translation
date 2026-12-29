@@ -1,0 +1,86 @@
+{
+ "summary": "Night, in front of Takashina's apartment; Jinguji comes to check whether he is in. If the room is dark, Takashina has left for the fight place. Same pack/vending/smoking variants and thoughts; menu; descriptions of the apartment at night (even older, shabby), the stairs, the surroundings (old residential area, a second-floor window lit but quiet), the window.",
+ "tone_profile": "Dry, wary, quiet night with chill; anticipation before the fight.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "expectant",
+   "pacing_hint": "arrival to check; the room is empty so he has already gone to the fight"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0126",
+   "mood": "flat, wry",
+   "pacing_hint": "pack variants, duplicates, menu; ready boxes"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0149",
+   "mood": "quiet, cold",
+   "pacing_hint": "apartment at night, stairs, surroundings, window"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Takashina lives on the ground floor; Jinguji uses the evening visit to see if he is at home.",
+  "If he is not in the room, he reasons Takashina has already gone to the meeting place (0001-0002).",
+  "No light leaks from Takashina's window; a window on the second floor is lit but the place feels uninhabited (0142)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he came just to verify"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「この時間に部屋にいない」 = not in his room at this hour",
+   "subtext": "he is out because he has already gone to the place of the fight"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「あの場所」 = that place (Koma Theatre front)",
+   "subtext": null
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Takashina's apartment",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "it looks even older at night"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rent in Shinjuku twice the countryside rate even for a shabby place; shared toilets cost much less"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "surroundings",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "light in a second-floor window but silent; he'll check the front of the room"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

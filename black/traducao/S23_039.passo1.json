@@ -1,0 +1,62 @@
+{
+ "summary": "Kumano shows the map of the Shinjuku area; selecting a district gives a short comment. The nine names are fixed terms.",
+ "tone_profile": "Chatty local-guide trivia in Kumano's voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0023",
+   "mood": "chatty",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Districts: Nishi-Shinjuku (business district, symbolized by the Metropolitan Government Building), Kabukicho ('our field'; name from plans to build a Kabuki theater there), Okubo (famous residential area, historic, livable), Higashi-Shinjuku (Jinguji's turf), Waseda (the student town of Tokyo), Akebonobashi (once home of a certain TV station, now moved to Odaiba), Kagurazaka (historic, many publishers, would-be editors during job-hunting season), Yotsuya (home of Oiwa Inari of the Yotsuya Ghost Story; a plateau surrounded by four valleys, as the name says), Iidabashi (hub of the Yamanote Line with many JR and subway lines).",
+  "Do not name the TV station.",
+  "Keep district names identical to the terms list; the cipher scenes (S23_044-052) rely on them."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji / Youko",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "〜なんて説明は今更不要かの = no need to explain, I suppose",
+   "subtext": "Self-aware aside."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "庭 = turf, stomping ground",
+   "subtext": "Jinguji's neighborhood."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "四ツ谷 = four valleys; 文字通り = literally",
+   "subtext": "Pun on the name; keep the literal sense."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "へソ = navel (typo for ヘソ)",
+   "subtext": "Iidabashi sits at the navel of the Yamanote Line."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

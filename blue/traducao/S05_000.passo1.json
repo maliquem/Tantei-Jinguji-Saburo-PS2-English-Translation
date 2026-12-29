@@ -1,0 +1,124 @@
+{
+ "summary": "Morning of 6/11 in the back alley behind Jinguji's office building. He has lost his refuge, thinks over the gun he left at the scene (his prints, Kuki), worries about dragging Kuma in, and waits. Kumano appears, silent and stern; Jinguji cannot meet his eyes. Kumano asks why he ran. Short free-look lines on the items, targets (surroundings, office building, building, Kumano).",
+ "tone_profile": "Exhausted, hollow, resigned noir narration; rain turned to drizzle. Tense, understated confrontation with an old friend who is now also a cop.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "empty, tired",
+   "pacing_hint": "dawn card, no cigarette, items worthless now"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0035",
+   "mood": "cornered, thinking",
+   "pacing_hint": "puts the pieces together: gun left behind, Kuki, Kuma"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0059",
+   "mood": "wistful",
+   "pacing_hint": "a year in this building; the world across the road is far away"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0080",
+   "mood": "heavy, silent",
+   "pacing_hint": "Kumano walks up; two friends, cop and suspect; 'why did you run?'"
+  }
+ ],
+ "invariants": [
+  "0000: the first line is a day card (June 11 / back alley behind Jinguji Detective Agency) plus 'Morning had come.' Keep {a2} {c2} {xfe03} {c0} marks once each.",
+  "Gamou is dead (0009): the Imaizumi memo is now meaningless.",
+  "0023-0026: Jinguji left the murder weapon in the room; he expects Kuki to match his prints first; his prints are all over the gun and Kuki will not believe him.",
+  "0027: staying around would get Kuma in trouble; hiding might be wiser. 0031: the one who shows up is Kuma.",
+  "0037, 0046: he moved into this building a year ago and never used this alley before.",
+  "0051: the 'partner' at the office (相棒) is the stray cat; he worries about it.",
+  "0053: he never made it back to the office.",
+  "0074-0078: Kumano asks 'Why did you run?'; Jinguji stays silent; Kumano says Jinguji need not have thought of him (i.e. he should not have run to spare Kumano trouble)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'in the end I too had lost my place'",
+   "subtext": "he has nowhere to go; 'too' echoes Gamou's fate"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'let me at least...'",
+   "subtext": "avoid 'For now'; a plain 'Let me sort my head out'"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji / Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'knowing Kuki' = given what Kuki is like",
+   "subtext": "he blames himself for leaving the gun"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "the police / Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "subject omitted: 'someone should be turning up about now'",
+   "subtext": "revealed in 0031 as Kuma"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "the stray cat (相棒)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'partner at the office'",
+   "subtext": "the cat is Jinguji's buddy"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji / Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'best friend after so many years... now cop and suspect'",
+   "subtext": "friendship against duty"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly, hurt",
+   "register_shift": "shouts at 0076",
+   "idiom_or_pun": null,
+   "subtext": "he wants the reason Jinguji ran"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "gruff, ワシ",
+   "register_shift": null,
+   "idiom_or_pun": "'as for me... you needn't have worried'",
+   "subtext": "he saw that Jinguji ran to keep him out of it"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Kumano (sees through Jinguji)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "お見通しだ = 'he sees right through me'",
+   "subtext": "Kumano already understood his reason"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

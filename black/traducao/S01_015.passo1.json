@@ -1,0 +1,41 @@
+{
+ "summary": "Short follow-up scene inside Manga Castle: smoking asides (empty pack, lighting up with counters 1st/2nd/3rd time), item texts, 'where to go' prompt, and idle remarks.",
+ "tone_profile": "Terse, dry narration; menu text plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry",
+   "pacing_hint": "smoke asides"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0031",
+   "mood": "functional",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0041",
+   "mood": "neutral",
+   "pacing_hint": "one short remark per target"
+  }
+ ],
+ "invariants": [
+  "0001: cigarettes can be bought at the register.",
+  "0003/0005/0007: counters 'First time.', 'Second time.', 'Third time.' belong to lighting up in the shop.",
+  "0041: he plans to talk to the clerk."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "１回目 etc. are counters, probably debug or reminder text for how many times he has lit up; keep as 'First time.' / 'Second time.' / 'Third time.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

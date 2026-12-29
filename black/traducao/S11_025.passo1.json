@@ -1,0 +1,36 @@
+{
+ "summary": "Night in a bar interior (window onto neon Shinjuku, liquor shelf). Wandering state; smoking thoughts repeat S11_014. Window and shelf texts are ready except two lines.",
+ "tone_profile": "Dry, observational, a little wistful.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0046",
+   "mood": "restless, wry",
+   "pacing_hint": "mostly ready"
+  }
+ ],
+ "invariants": [
+  "Same summons-doubt lines as S11_014. Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "彩られた = colored (by the neon)",
+   "subtext": "dreamlike night view; the next ready box (0040) says it feels unreal; keep that link"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "目移りする = the eye jumps from one thing to the next, unable to settle",
+   "subtext": "wry; there are so many bottles that he can't pick or stop looking"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

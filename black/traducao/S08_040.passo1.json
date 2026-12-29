@@ -1,0 +1,260 @@
+{
+ "summary": "Jinguji in Director Ninomiya's office at the hospital, after the informant woman told him about insurance murders. He questions Ninomiya about how drugs are detected and about the four drugs Abe diverted (Halcion, mepivacaine, morphine, vecuronium bromide), and realizes Kitagawa's death fits vecuronium. Later: the death certificates of three earlier victims, all signed by Abe Susumu, and the plan to talk to Fujisaki. Then the certificate fields as targets.",
+ "tone_profile": "Clinical, measured Q&A. Ninomiya explains like a doctor to a layman, formal and patient. Jinguji is terse, probing, quietly alarmed. Narration is dry and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "tense, formal",
+   "pacing_hint": "greeting, notebook and item texts, then the choice of what to ask"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0092",
+   "mood": "explanatory, grim",
+   "pacing_hint": "Ninomiya lectures in short boxes; Jinguji asks one question at a time"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0136",
+   "mood": "dawning horror",
+   "pacing_hint": "narration ruling out drugs, then the vecuronium questions build to the realization"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0225",
+   "mood": "urgent, shaken",
+   "pacing_hint": "certificate scene: shock, deduction, Ninomiya's growing fear; Jinguji holds back names"
+  },
+  {
+   "start_line_id": "0226",
+   "end_line_id": "0248",
+   "mood": "clipped, observant",
+   "pacing_hint": "one or two narration boxes per certificate field"
+  }
+ ],
+ "invariants": [
+  "Detection: each drug needs its own test; some drugs vanish from the body within hours; cremation (Japan cremates) ends all chance; after cremation only things like arsenic can be found.",
+  "Drugs Abe took out of the hospital, as Ninomiya recalls them: Halcion, mepivacaine, morphine, vecuronium bromide. Fixed names; 'Morphine' is the same drug as モルヒネ, Ninomiya says the usual hospital painkiller is fentanyl.",
+  "Mepivacaine = local anesthetic, cannot realistically kill (shock or poisoning at most). Morphine can kill but leaves proof (pinpoint pupils). Halcion = sleeping pill, pill form only, nobody dies of it alone, and stomach contents showed nothing.",
+  "Vecuronium bromide = muscle relaxant; stops breathing within 2 minutes (intercostal muscles and diaphragm). Jinguji realizes this is the weapon; Ninomiya confirms Kitagawa's symptoms match exactly and no relaxant test was ever run.",
+  "Jinguji names Kitagawa's widow Mitsuki as the one who rushed the funeral (cremation), unprompted, and then covers with 'nothing'.",
+  "Death certificates of three earlier victims, shown after the informant woman's claim: all are signed by Abe Susumu as attending physician. Cause of death acute respiratory failure and heart failure, no external injury, found around here, all at night. Dates: March, June and October of last year; with Takehiko Kitagawa roughly three-month gaps. Police attended each time, probably called by paramedics.",
+  "Takehiko's certificate is the same in every respect except the physician; even so, Abe was on night duty that day.",
+  "Abe is dead by now (suicide): Ninomiya says it feels like seeing a ghost; the diverting-drugs case and Abe's suicide are considered closed by the police.",
+  "Jinguji does NOT name a culprit: 'someone asked Abe to do it', a still unknown accomplice does the injecting, motive is the insurance payout.",
+  "Fujisaki is Abe's assistant doctor; Ninomiya will call him by extension and Jinguji waits at the nurses' station on the 2nd floor.",
+  "Ninomiya is Dr. Ninomiya when Jinguji speaks to him as a doctor, Director Ninomiya in narration; Ninomiya calls Jinguji Mr. Jinguji, Fujisaki and Abe by bare name.",
+  "Several boxes exist in variants (caso) reused as the player repeats a topic: no 'again' or 'as I said' unless the original has it."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Ninomiya, behind the door",
+   "addressee": "Jinguji",
+   "register_level": "formal, used to authority",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The line is spoken off screen; 二宮の声 = Ninomiya's voice."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoking is allowed here but he declines out of respect for the director; do not use the stock 'Not right now'."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji, muttering to himself",
+   "addressee": "himself (Ninomiya overhears)",
+   "register_level": "low, bitter",
+   "register_shift": "bitter, drops polite tone for the woman",
+   "idiom_or_pun": "あの美月という女 = 'that Mitsuki woman', disdainful",
+   "subtext": "Realizing Mitsuki hurried the cremation on purpose to destroy evidence; Ninomiya's 0047 shows he caught the mutter."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows Halcion is a sleeping pill and 'that much he understands', i.e. he is a layman about the rest."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji (spoken aloud despite the missing speaker tag)",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plain box with quote marks: it is a spoken line, so keep the quotes."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, explaining",
+   "register_shift": null,
+   "idiom_or_pun": "神経を破壊する = literally 'destroy the nerve', a deliberate nerve block",
+   "subtext": "Technical gloss for a layman; keep it plain and a little blunt."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "麻薬常習者 = drug addicts, who also hide needle marks in odd places; he draws the parallel to a killer hiding injections."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The question is hypothetical and probing; he does not yet say why he asks."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji (to himself)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "これか = 'so this is it'",
+   "subtext": "Realization that vecuronium matches Kitagawa's death."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, alarmed",
+   "register_shift": "breaks off",
+   "idiom_or_pun": "まさか = 'surely you don't mean...'",
+   "subtext": "He guesses the implication half a second before saying it."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "very polite, hedged",
+   "register_shift": null,
+   "idiom_or_pun": "逆にお聞きします = 'let me ask you the other way round'",
+   "subtext": "He answers a question with a question to avoid accusing; 'suppose it were so' is hypothetical."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "Ninomiya",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They have not met in person for several days; the diverting case and Abe's suicide have 'settled down for now'."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "うちに救急で = brought by ambulance to our hospital; the 'people you mentioned' are the earlier victims Jinguji asked him to check."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの女 = the informant woman (unnamed), NOT Mitsuki. Her claim proved true."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "幽霊を見たような = 'as if I saw a ghost'",
+   "subtext": "Abe is dead, yet his name is on every certificate."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "違うのは担当医師だけ: Takehiko's certificate differs only in the physician. 0187 それも = 'even that (difference)'; Abe still had night duty that day."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "とりあえず here is a mild 'in the meantime'; avoid the 'for now' cliche."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fujisaki's account: Abe took night duty in order to attend (and certify) all of them including Takehiko. In Takehiko's case an accident prevented it, 'a simple mix-up'. Keep the cause vague."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite, cautious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "誰かに頼まれた: someone asked Abe to do it. Unknown person; keep 'someone'."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Accomplice reasoning: Abe waited at the hospital, so someone else gave the injections."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Does not answer whether he will investigate; trailing off."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Echo line; Ninomiya's own speech in a different case, same tone."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Question to himself: was Abe on night duty on every one of these dates?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

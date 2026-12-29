@@ -1,0 +1,60 @@
+{
+ "summary": "File of Aiko Hibino: 30, born May 2, blood type O; counselor at the NPO Shinjuku Lifeboat; usually uses her mother's maiden name; cheerful, dependable older-sister type; a former delinquent inspired by a counselor, taught herself English, went alone to the US and took counselor training; adored by the Lifeboat's incorrigible regulars, and in fact a heavy drinker.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Warm, with a joke at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "header",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0007",
+   "mood": "warm, backstory",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0011",
+   "mood": "comic closer",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Name: Aiko Hibino. Occupation: counselor, NPO 'Shinjuku Lifeboat'. Age 30; May 2; O.",
+  "0003: she usually goes by her mother's old surname; do not say which name that is.",
+  "Past: a born delinquent with many juvenile-guidance records; inspired by a psychological counselor she met at a rehabilitation facility; self-taught English; trained in the US (0005-0007). Nothing here says she is Eddie's granddaughter: add nothing.",
+  "0008: the 'incorrigible bunch' of the Lifeboat love her; she sometimes goes out drinking with them; in fact a very heavy drinker."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頼れるお姉さん = dependable older-sister type",
+   "subtext": "the file says cheerful, unlike her cold manner in the story; keep as written"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "補導歴 = record of police juvenile guidance",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懲りない面々 = incorrigible bunch; 酒豪 = heavy drinker",
+   "subtext": "実は = 'in fact': ending joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

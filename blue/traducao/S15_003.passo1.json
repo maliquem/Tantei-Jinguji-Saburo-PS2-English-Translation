@@ -1,0 +1,45 @@
+{
+ "summary": "The reception room in the office (June 22). Arrival, no spare cigarettes in this room (they are in the workroom and the study), copies of S15_000 reactions, a hesitation to smoke in a guest room, and something living (the ready line says water it, probably a plant) he feels sorry for neglecting: 'Sorry…', 'Maybe I'd at least water it later… If I didn't forget.'",
+ "tone_profile": "Dry, self-mocking, lazy; domestic detail; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "casual",
+   "pacing_hint": "arrival; no cigarettes here"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0148",
+   "mood": "idle, guilty about neglect",
+   "pacing_hint": "room description, a neglected thing he promises to water"
+  }
+ ],
+ "invariants": [
+  "The reception room is for guests; he hesitates to make it smell of smoke (0071).",
+  "No spare cigarettes are kept here: the workroom and the study have them. 'workroom' = 仕事場 (the main office room).",
+  "Boxes 0008-0069 are copies of S15_000 reactions (same English).",
+  "Fixed lines: 'I lit a cigarette.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘ここに特に用はないはずだが’ = I shouldn't have any particular business here",
+   "subtext": "he drifts in out of habit"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘仕事場か、書斎に取りに行くしかない’ = I'd have to fetch them from the workroom or the study",
+   "subtext": "仕事場 = where the desk and phone are; keep the same English as in the other office blocks"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

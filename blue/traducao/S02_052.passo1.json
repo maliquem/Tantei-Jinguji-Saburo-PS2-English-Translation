@@ -1,0 +1,86 @@
+{
+ "summary": "Yasukuni Street, the broad avenue that cuts Shinjuku in two, by day. Cigarette lines, traffic, buildings, movie theaters; destination menu (only In Front of Alta). Jinguji narrates in past tense with idle remarks on cars, taxis, movies and the city's habit of indifference.",
+ "tone_profile": "Detached, lonely, wry; the city's indifference is something he has chosen.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0100",
+   "mood": "weary, detached",
+   "pacing_hint": "arrival, copies of job reflections, smoke while cars rush past"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0152",
+   "mood": "neutral",
+   "pacing_hint": "menus and ready boxes"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0174",
+   "mood": "idle, nostalgic",
+   "pacing_hint": "look-at-target flavor text"
+  }
+ ],
+ "invariants": [
+  "0097-0099: the unwritten rule of this city is mutual indifference; stepping out of it is read as meddling or a sales pitch; Jinguji chose this city as home because that suits him.",
+  "0090: he feels the gap between himself and the hard-working civilians (カタギ = ordinary people, not yakuza).",
+  "Time of day: daylight (company cars). The night version is S02_054."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This broad avenue I had long since got used to, the one that splits Shinjuku in two.'"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "the lighter",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "ジッポを弾く = flicking open a Zippo",
+   "subtext": "Hard metal click swallowed by the noise."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "カタギ",
+   "subtext": "A civilian who works busily versus a drifter; the gap hits him."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "informational",
+   "register_shift": null,
+   "idiom_or_pun": "軽油燃料のトラック = diesel trucks",
+   "subtext": "A law now tightly regulates diesel trucks over car pollution; the era's detail, so keep it general."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "informational",
+   "register_shift": null,
+   "idiom_or_pun": "ハイブリット (typo) = hybrid cars",
+   "subtext": "Companies are switching from ordinary cars to hybrids."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "栄枯盛衰 = rise and fall",
+   "subtext": "The tenants of the buildings embody the saying."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

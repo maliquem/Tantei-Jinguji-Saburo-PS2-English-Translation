@@ -1,0 +1,128 @@
+{
+ "summary": "Back in the interrogation room, Kumano walks in and ends Kuki's grilling. Opening: Jinguji sees Kuma, feels both relief and unease; Kuki mutters that an interruption came. Optional boxes mirror S03_017 (cigarette denial, bribe-item exchanges). Key scene 0140-0167: Kumano politely tells Superintendent Kuki to ease off ('This is an interrogation room. He is not a suspect'); Kuki says he will respect Kumano's standing once only, calls detectives without a license stray dogs, orders Kumano to stop seeing 'that parasite'; Kuki leaves the box; Kumano apologizes to Jinguji, saying he should have told him yesterday not to visit the station, defends Kuki weakly, asks what Jinguji wanted to tell him on the phone yesterday; Jinguji brushes it off and agrees to leave.",
+ "tone_profile": "Awkward, restrained warmth between old friends under an overbearing superior; Kuma rueful and old-fashioned (ワシ, じゃ, おる), Kuki pompous, Jinguji deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "relief and unease",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0127",
+   "mood": "stifled, hostile",
+   "pacing_hint": "smoking denial and bribe-item variants, same as S03_017"
+  },
+  {
+   "start_line_id": "0128",
+   "end_line_id": "0139",
+   "mood": "observational",
+   "pacing_hint": "target descriptions of Kuki and Kumano"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0149",
+   "mood": "tense",
+   "pacing_hint": "Kumano stops Kuki; Kuki's orders"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0167",
+   "mood": "rueful, warm, awkward",
+   "pacing_hint": "Kuma apologizes; Jinguji gives up and leaves"
+  }
+ ],
+ "invariants": [
+  "Kumano calls Kuki 九鬼警視 = Superintendent Kuki and uses polite です; Kuki calls him 熊野警部 = Inspector Kumano and 君 ('you', condescending 〜たまえ).",
+  "Kuki's order: Kumano must stop dealing with Jinguji ('that parasite'), as a direct command from a superior (上司命令).",
+  "Kuki says 免許のない日本の探偵 (Japanese detectives have no license) are stray dogs and city parasites like yakuza; keep the claim about the lack of a license.",
+  "Kumano says he should have told Jinguji yesterday to stay away from the station; Jinguji had said on the phone that he wanted to talk about something (話したい事), which he now drops. Do not reveal what it was.",
+  "Kuma calls Jinguji 'Jinguji' (神宮寺君); Jinguji calls him 'Kuma'.",
+  "The speaker 九鬼 in 0141-0146 mixes threat and mockery; 'once, not twice' is the same phrase as S03_017 0226-0227."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "irritated",
+   "register_shift": null,
+   "idiom_or_pun": "チッ = tsk",
+   "subtext": "Annoyed that he was interrupted before he finished with Jinguji."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "公私に渡って = in both work and private life",
+   "subtext": "Old friends; 'a good friend now' (今は良き親友)."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Kumano",
+   "addressee": "Kuki",
+   "register_level": "polite to a superior, firm",
+   "register_shift": null,
+   "idiom_or_pun": "もうそのあたりで = 'that's enough'",
+   "subtext": "He steps in with 'This is an interview room; he's not a suspect'."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Kuki",
+   "addressee": "Kumano",
+   "register_level": "condescending superior",
+   "register_shift": null,
+   "idiom_or_pun": "君の顔を立てる = save your face / defer to you; 覚えておきたまえ",
+   "subtext": "A grudging concession; 'once, not twice' (same pattern as 0227)."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Kuki",
+   "addressee": "Kumano",
+   "register_level": "contemptuous",
+   "register_shift": null,
+   "idiom_or_pun": "野良犬 = stray dog; ダニ = parasite",
+   "subtext": "'Unlicensed Japanese detectives are strays, like yakuza, parasites of the same city.'"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "かばうわけじゃないが = 'not that I'm defending him'",
+   "subtext": "He excuses Kuki as zealous; 行き過ぎてはおる = 'he goes too far, mind'."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "眩いた is a typo for 呟いた (muttered)",
+   "subtext": "Kuma muttered it as if convincing himself."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whatever he wanted to say yesterday, he drops it; do not invent the topic."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "お互いのために",
+   "subtext": "'It's better for both of us' = Kuma is also being watched."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

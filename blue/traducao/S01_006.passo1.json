@@ -1,0 +1,114 @@
+{
+ "summary": "At Bar Kasumi with Manami, who is tipsy and sings the praises of an Irish whisky. Noticing Jinguji has gone quiet, she demands to know what he is thinking; a choice of four answers: Manami, Kasumi, work, or nothing. Each gets a different tease. Ends with the two of them finishing the bottle.",
+ "tone_profile": "Light, flirty, teasing banter; Manami is quick and sing-song; Jinguji dry and deflecting.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "cheerful",
+   "pacing_hint": "Manami on the whisky"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0022",
+   "mood": "teasing, pushy",
+   "pacing_hint": "she presses him on his silence"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0061",
+   "mood": "playful",
+   "pacing_hint": "four answers and their tease"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0065",
+   "mood": "wry",
+   "pacing_hint": "finishing the bottle; dummy text"
+  }
+ ],
+ "invariants": [
+  "Manami calls him 神宮寺さん (not 'mister' except as tease), is tipsy; says she doesn't work at a bar for nothing (0006).",
+  "The whisky is from Ireland, 'birthplace of whisky' (0003).",
+  "Choice 1 (まなみの事): she is flustered and thinks he was thinking of her; he then says she has 'grown old' because she now understands the taste of liquor, she is let down (0035-0037).",
+  "Choice 2 (かすみの事): he says he was worried that Kasumi must work alone since Manami is drunk; Manami protests that drinking is her job.",
+  "Choice 3 (仕事の事): he was thinking about work; she tells him not to bring it here.",
+  "Choice 4 (何も考えていない): she backs off and says he has worries he can't share; he notes she is quick to step back; she says she can be considerate.",
+  "0062: they empty the whole bottle together; he leaves tipsy. 0063-0065 are test text ('Dummy')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She notes that he sometimes drifts into his own world."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "女の勘をあなどっちゃダメよ = don't underestimate a woman's intuition",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "deadpan",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You've gotten old' is a joke setup; the compliment is that she now understands whisky. Keep it a deadpan tease, not an insult."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "sulky-playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She had hoped he was thinking about her romantically."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing: because she is drunk, Kasumi has to work alone. (お姉ちゃん in 0045 = sis.)"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Drinking with the customer is part of the job.'"
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She guesses he has troubles he can't tell anyone and lets it go."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "light",
+   "idiom_or_pun": null,
+   "subtext": "He notes she gave up unusually easily."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

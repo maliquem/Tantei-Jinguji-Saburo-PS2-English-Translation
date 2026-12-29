@@ -1,0 +1,241 @@
+{
+ "summary": "Inside White Road with SO-WHAT (Shiohama, Kirino, Hidari). Jinguji bursts in and tells them Aiko has gone missing; none of them knows where she is. Each old man reacts and pleads with him to save her, in Eddie's place. Kirino says Eddie would know, which turns Jinguji toward someone else who knows Aiko's past (Ren). No smoking or phone inside. Targets: surroundings, instruments, the three men, the tape deck with “Blue Over the Blue”.",
+ "tone_profile": "Tense and heartfelt. The old men are shaken, plain, pleading; no bickering humour here. Jinguji is polite with them and keeps his fear inside.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "abrupt",
+   "pacing_hint": "entry; 0002 is a later visit (Hidari asks if he found her)"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0141",
+   "mood": "neutral to urgent",
+   "pacing_hint": "no-smoking lines, shared monologue (= S19_005), menus, surroundings"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0165",
+   "mood": "shock, pleading",
+   "pacing_hint": "Shiohama; 0150-0159 the telling, read in sequence"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0187",
+   "mood": "anguish",
+   "pacing_hint": "Kirino; 0184-0186 points to someone who knows her past"
+  },
+  {
+   "start_line_id": "0188",
+   "end_line_id": "0213",
+   "mood": "anguish, lament",
+   "pacing_hint": "Hidari; 0210-0211 one speech"
+  },
+  {
+   "start_line_id": "0214",
+   "end_line_id": "0222",
+   "mood": "quiet",
+   "pacing_hint": "deck and listening menu"
+  }
+ ],
+ "invariants": [
+  "None of SO-WHAT knows where Aiko is.",
+  "They know Aiko is Eddie's granddaughter; Eddie is in a coma and cannot help.",
+  "Aiko left a note; 0148 and 0213 are Jinguji's loose paraphrases of it (Sai read it to him), different from the exact phrase in S19_005/0050: translate each as written, do not force them to match.",
+  "メモ in 0141, 0148, 0213 = Aiko's farewell note, not any other memo.",
+  "Who else knows Aiko's past (0186) points to Ren without naming him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "they (SO-WHAT)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "飛び込むようにして = practically bursting in",
+   "subtext": null
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "藍子ちゃんは？ = what about Aiko? (did you find her?)",
+   "subtext": "Later visit; hope and dread."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一刻を争う = every second counts",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "メモの場所 = the place in her note",
+   "subtext": null
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is startled by Jinguji's panic."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "the place in the note",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "書いてあったという = the note was supposed to say; 『自分を見つめ直す場所』 = 'a place to take a hard look at herself'",
+   "subtext": "Loose paraphrase, keep in quotes as written."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いきさつ = how it had happened",
+   "subtext": null
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "we (SO-WHAT)",
+   "addressee": "Jinguji",
+   "register_level": "elderly, warm",
+   "register_shift": null,
+   "idiom_or_pun": "ワシらは何も・・・ = we don't know a thing…",
+   "subtext": "Apology; trails off."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "we (Kirino)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ああ、すまないが・・・ = Yeah, sorry, but…",
+   "subtext": "He is apologising that he cannot help; the ≈ hint ('Yeah, if you don't mind…') does not fit here."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "参った = I was stumped",
+   "subtext": null
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "your feelings",
+   "addressee": "Shiohama",
+   "register_level": "polite to an elder",
+   "register_shift": null,
+   "idiom_or_pun": "その気持ちだけで充分 = the thought alone is plenty",
+   "subtext": null
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "I (Shiohama)",
+   "addressee": "Jinguji",
+   "register_level": "pleading",
+   "register_shift": null,
+   "idiom_or_pun": "エディに替わって = in Eddie's place",
+   "subtext": "Eddie cannot ask, so he asks for him."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Kirino",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "細い目を一段と細くして = narrowing his narrow eyes even further",
+   "subtext": null
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "they",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has never seen them look like this."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eddie would know where she is, but he is in a coma."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "someone besides Eddie",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leads to Ren; do not name him."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Hidari",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "苦悩の皺が増えている = new lines of anguish on his wrinkled face",
+   "subtext": null
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "you (save her)",
+   "addressee": "Jinguji",
+   "register_level": "pleading, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "後生だから = I'm begging you",
+   "subtext": "エディの孫 = Eddie's granddaughter (Jinguji knows she is Aiko)."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "pleading",
+   "register_shift": null,
+   "idiom_or_pun": "手遅れになる前に = before it's too late",
+   "subtext": "Euphemism; keep."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "I (Hidari)",
+   "addressee": "Jinguji, then Eddie",
+   "register_level": "casual, grieving",
+   "register_shift": "turns to address the absent Eddie in 0211",
+   "idiom_or_pun": "こんな時にこそ = now of all times",
+   "subtext": "One speech with 0211: Eddie is needed now and is in a coma; reproach out of love."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "someone who might know",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『振り返る場所』 = 'a place to look back'",
+   "subtext": "Another loose paraphrase of the note; keep as written, in quotes."
+  }
+ ],
+ "model_used": "claude-opus"
+}

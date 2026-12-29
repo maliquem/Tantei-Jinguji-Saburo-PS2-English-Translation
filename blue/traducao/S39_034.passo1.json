@@ -1,0 +1,115 @@
+{
+ "summary": "Bonus menu: 'About the Subtitles'. Tokiwa, owner of the jazz bar Satin Doll, tells the origins of the jazz numbers used as chapter titles: Round Midnight, Misty, Bags' Groove, Take the 'A' Train, Straight No Chaser. Then he takes his leave. Menu: back to start / quit.",
+ "tone_profile": "Warm, formal, courteous bar-owner storytelling (desu/masu); a connoisseur's soft pride, no slang.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "welcoming",
+   "pacing_hint": "title card; Tokiwa greets and states the topic: stories behind the chapter-title jazz numbers"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0009",
+   "mood": "informative",
+   "pacing_hint": "Round Midnight: composition, first recording, title change"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0012",
+   "mood": "romantic anecdote",
+   "pacing_hint": "Misty: Erroll Garner legend"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0017",
+   "mood": "amused",
+   "pacing_hint": "Bags' Groove: the nickname story"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0021",
+   "mood": "informative",
+   "pacing_hint": "Take the A Train: Duke Ellington, Harlem"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0025",
+   "mood": "wry",
+   "pacing_hint": "Straight No Chaser: meaning of chaser, bar tip"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0031",
+   "mood": "gentle farewell",
+   "pacing_hint": "goodbye, invitation to search the other songs yourself, closing card, menu"
+  }
+ ],
+ "invariants": [
+  "Speaker: Tokiwa, owner of the bar Satin Doll ('the owner of this shop'); he speaks to the player and refers to Jinguji ('as Jinguji searched around in the game').",
+  "Headings (0004, 0010, 0013, 0018, 0022) are song titles in full-width capitals: ROUND MIDNIGHT, MISTY, BAGS' GROOVE (the original has a comma; intended Bags' Groove), TAKE THE 'A' TRAIN, STRAIGHT NO CHASER. Real titles in their usual English spelling; same case style for all five and matching the chapter titles elsewhere in the game.",
+  "Round Midnight: composed by Monk; first recorded by Cootie Williams's band, which is why Williams's name entered the composer credit (it happens with jazz standards); the original title was 'Round About Midnight'; lyricist Bernie Hanighen dropped 'About' when fitting the words.",
+  "Misty: Erroll Garner, who could not write music, looked at the mist (a sea of clouds?) from a plane and the melody came; legend says he rushed into a Chicago hotel, borrowed a piano and finished it. It is a legend: keep 'it is said'.",
+  "Bags' Groove: album under Miles Davis's name, 1954. 'Bags' = nickname of Milt Jackson, meaning the bags (dark circles) under the eyes (kuma). Milt arrived at a session hungover with clear bags under his eyes; fellow musicians loved it and it became his nickname.",
+  "Take the 'A' Train: Duke Ellington Orchestra's opening theme; the A train is the New York subway on Eighth Avenue, running north-south through Manhattan; Harlem lies north of Central Park, center of New York's Black community, with many meccas of Black music along that line.",
+  "Straight No Chaser: 'Give it to me straight, I don't need water'; a chaser literally means pursuer; at a bar it is the water drunk after straight whisky, on the rocks or a strong cocktail; warning: 'chaser' does not simply mean water, so be careful when you want water at a bar.",
+  "Tokiwa leaves (0026) and asks the player to find the meaning of the other songs yourself."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Tokiwa",
+   "addressee": "the player (a customer)",
+   "register_level": "Bar-owner greeting: 'Welcome. I am Tokiwa, the owner of this shop.'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "譜面の書けない = who could not write music; 雲海 = sea of clouds, with a question mark: the writer is unsure if mist or clouds.",
+   "subtext": "Told as a legend, not fact."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "隈 (kuma) = dark circle under the eye; the English word is 'bags'. Explain it as bags under the eyes; no kuma/Kuma pun.",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ストレートでくれ、水はいらない = 'Straight, I don't need water': the title's meaning, said wistfully ('how cool it would be to say that').",
+   "subtext": "Tokiwa admires the line."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "polite warning",
+   "register_shift": null,
+   "idiom_or_pun": "チェイサー = chaser; 'chaser = water' is only the usual case; when you want water, ask for water.",
+   "subtext": null
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji (in the game)",
+   "addressee": "the player",
+   "register_level": "神宮寺さん: polite third person, 'as Mr. Jinguji searched around'.",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

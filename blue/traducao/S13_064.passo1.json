@@ -1,0 +1,50 @@
+{
+ "summary": "On Yasukuni Street, the broad avenue that cuts Shinjuku in two. Move menu includes In Front of Alta and Saiga's house. Targets: Surroundings (endless traffic, midnight jams), Movie Theater (his student-days memories, popcorn), and others hidden. Mostly city-trivia observations.",
+ "tone_profile": "Dry and chatty; slightly nostalgic about movies; small complaints about modern life.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "familiar, flat",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0125",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0147",
+   "mood": "wry",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "Map labels: In Front of Alta, Saiga's house; 0121 is the same decision as S13_063/0118 with 'I decided' wording.",
+  "Time of year context: Tokyo's diesel regulations (about 2003) are mentioned in the present perfect as recent news.",
+  "Yasukuni Street divides Shinjuku (north/south)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0128",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Beyond just never stopping, at midnight it turns into a huge traffic jam."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "New releases hit video/DVD quickly, so more people watch at home; 0144 (prepared) gives his opinion."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

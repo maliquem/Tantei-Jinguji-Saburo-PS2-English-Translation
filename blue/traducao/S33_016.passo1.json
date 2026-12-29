@@ -1,0 +1,50 @@
+{
+ "summary": "Quiz on the third photo: Kumano asks what Sachi and Hiyoko ate as their second plate (six sushi choices each), then senses something off in the photo; two choices lead to the same continuation.",
+ "tone_profile": "Quizzical, uneasy; old-man speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "quiz",
+   "pacing_hint": "two six-way choices"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0020",
+   "mood": "uneasy",
+   "pacing_hint": "something is off"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0023",
+   "mood": "test",
+   "pacing_hint": "Dummy"
+  }
+ ],
+ "invariants": [
+  "Choice labels are the six sushi names: fatty tuna, conger eel, salmon roe, egg, cucumber roll, salmon; same labels in every quiz box.",
+  "Question asks which plate each ate as their 2nd plate.",
+  "'Something is off about this photo' is Kumano's hunch: it matters for later."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'2枚目に食べた' = second plate eaten, not second photo."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "とりあえず = 'let's push on for now'; avoid 'For now'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

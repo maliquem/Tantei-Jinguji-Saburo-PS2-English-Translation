@@ -1,0 +1,102 @@
+{
+ "summary": "Outside Director Ninomiya's house. He hardly has a reason to be here. Smoking gag with the client's house; choices; he rings the intercom, a woman answers: the master is out at work; she offers to call the hospital and will pass on that he came. Remarks on the house and the car.",
+ "tone_profile": "Dry noir; polite exchange over the intercom.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "wry, self-doubting",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0048",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0059",
+   "mood": "polite, flat",
+   "pacing_hint": "intercom exchange"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0067",
+   "mood": "quiet, observant",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "No vending machine nearby; he cannot buy cigarettes here (0002).",
+  "A woman's voice answers the intercom: the master is out at work (0053); the text does not say who she is.",
+  "Jinguji gives his name and agency (0051) and asks for Dr. Ninomiya (0052).",
+  "The house is in an expensive area (0062)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Did he have any reason to come? He arrived without one."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic: how suspicious a smoking man in front of someone's house looks."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手が勝手に = 'my hand moves on its own'",
+   "subtext": "Jokes about his addiction."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Woman's voice",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Identity not stated; keep her 'a woman'."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "Woman",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Introduces himself politely (私/申します)."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Woman's voice",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "旦那様 = 'the master of the house'",
+   "subtext": "Servant-like tone, but her role is not stated."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He realizes he had no real reason to call."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

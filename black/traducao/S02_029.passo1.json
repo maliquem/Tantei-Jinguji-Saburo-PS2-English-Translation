@@ -1,0 +1,39 @@
+{
+ "summary": "Inside the Smile Mart. He has no cigarettes and buys a pack here, with a smoking counter joke; item and menu text; targets for counter, microwave and clerk.",
+ "tone_profile": "Dry, wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "wry",
+   "pacing_hint": "pack empty, counting lights"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0036",
+   "mood": "neutral",
+   "pacing_hint": "stock lines"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0042",
+   "mood": "observant",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "He buys a pack of cigarettes in this shop (0001)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Running count of how many times he lights up here (First time, then later boxes presumably Second time...); keep the gag."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,118 @@
+{
+ "summary": "South Exit Vision (the big video screen), evening. Opening description of the monitor's light on the wet road, cigarette variants copied from earlier blocks, the same item and menu boxes, and map choices to Shinjuku Station South Exit or White Road, then descriptions of surroundings, the monitor, the station and the buildings.",
+ "tone_profile": "Same dry noir narration as S07_015; slightly more lyrical for the neon and the wet road. First person.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "visual, lyrical",
+   "pacing_hint": "two-box opening"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0122",
+   "mood": "routine",
+   "pacing_hint": "cigarette and planning variants"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0149",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0177",
+   "mood": "wistful",
+   "pacing_hint": "target descriptions"
+  }
+ ],
+ "invariants": [
+  "Choices: Shinjuku Station South Exit and White Road are the destinations; White Road is the studio of SO-WHAT.",
+  "Place names in the choices match the map labels (South Exit Vision, White Road)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「色の洪水」 = flood of color",
+   "subtext": "The giant monitor's light spills onto the wet road."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「映りの悪いモニター」 = a monitor with a poor picture",
+   "subtext": "The road itself looks like a bad screen."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「新宿駅南口」 = Shinjuku Station South Exit (choice); 0143 narrates that he walks toward the South Exit."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「足を止めてまで見上げる人は少ない」: few people stop to look up on rainy days."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wistful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「最初の映像が映し出されたのは」: recalls the day the monitor first lit up."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「お構いなし」 = indifferent",
+   "subtext": "The monitor does not care whether anyone watches."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「通勤というものを経験した事のない俺」: he has never had a commute (he works for himself), not 'never had a job'."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「一体どれだけの確率で起こり得るのだろう」: what are the odds of bumping into an acquaintance here."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「閉塞感や圧迫感」 = claustrophobic and oppressive feeling",
+   "subtext": "Buildings crowd him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

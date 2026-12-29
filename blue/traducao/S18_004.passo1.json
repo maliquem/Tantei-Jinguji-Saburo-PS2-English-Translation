@@ -1,0 +1,246 @@
+{
+ "summary": "Bar Kasumi in the daytime, outside business hours. Introduction of the bar and the Amanuma sisters, coin games, jukebox. Kasumi, unusually, pours him 'the usual' at midday on the house and asks advice for 'a friend' who can't confess her feelings: plainly herself, about Jinguji, who doesn't notice. Branches by his answers. Manami arrives; Kasumi, flustered, hushes it; Manami calls Jinguji dense.",
+ "tone_profile": "Soft, warm, bittersweet comedy. Kasumi polite and hesitant, trailing off; Jinguji kind and oblivious; Manami bright, teasing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "warm",
+   "pacing_hint": "arrival variants; separate branches"
+  },
+  {
+   "start_line_id": "0713",
+   "end_line_id": "0773",
+   "mood": "tender, awkward",
+   "pacing_hint": "Kasumi's 'friend' talk; pauses matter; branches by choices"
+  },
+  {
+   "start_line_id": "0774",
+   "end_line_id": "0782",
+   "mood": "gentle",
+   "pacing_hint": "another drink?"
+  },
+  {
+   "start_line_id": "0805",
+   "end_line_id": "0814",
+   "mood": "comic",
+   "pacing_hint": "Kasumi flustered, Manami teases"
+  }
+ ],
+ "invariants": [
+  "The bar is a keepsake of the sisters' parents, who died in a traffic accident.",
+  "Kasumi's 'friend' is never revealed as herself in the text; keep the disguise (her 'friend', 'that person', 'the one they like').",
+  "Jinguji does not realize Kasumi means herself; Manami does (0814).",
+  "Kasumi offers the drink on the house (0715); it is daytime (昼から)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Variant of 0003 for when Manami is not there ('she doesn't seem to be in right now'); the original's 0003 says both are present: translate each as written."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Answer to 'It's been a while': 'Yes, it has…' (the ≈ hint does not fit)."
+  },
+  {
+   "line_id": "0543",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi and Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leaving line."
+  },
+  {
+   "line_id": "0714",
+   "resolved_subject": "Kasumi",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "昼から酒をすすめる: unusual for her to offer drink at midday; first sign something is up."
+  },
+  {
+   "line_id": "0715",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, playful",
+   "register_shift": null,
+   "idiom_or_pun": "私のおごり = my treat",
+   "subtext": "Teasing to cover nerves."
+  },
+  {
+   "line_id": "0717",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "私の知り合い: the classic 'a friend of mine'; it is herself."
+  },
+  {
+   "line_id": "0719",
+   "resolved_subject": "the 'friend'",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The quote runs to 0720; the person they like is not gendered: avoid 'he/him' for the beloved if possible."
+  },
+  {
+   "line_id": "0721",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice prompt: 'What should I say?'"
+  },
+  {
+   "line_id": "0722",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice = Jinguji's answer: they should confess. Short sentence with a period."
+  },
+  {
+   "line_id": "0727",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What if it were you?': the near-confession; Jinguji takes it as hypothetical."
+  },
+  {
+   "line_id": "0729",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: things would get awkward."
+  },
+  {
+   "line_id": "0732",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: it wouldn't (get awkward)."
+  },
+  {
+   "line_id": "0734",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unknowingly kind: he'd be glad. Continues 0733's open quote."
+  },
+  {
+   "line_id": "0736",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "gentle",
+   "register_shift": null,
+   "idiom_or_pun": "その時はその時さ = cross that bridge then",
+   "subtext": "At least you can move on."
+  },
+  {
+   "line_id": "0742",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あっ: startled out of her thoughts."
+  },
+  {
+   "line_id": "0746",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "私の方こそ: 'No, thank you'; double meaning, his answer helped her."
+  },
+  {
+   "line_id": "0748",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: wait and see / watch her (say nothing)."
+  },
+  {
+   "line_id": "0753",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: no need to force it."
+  },
+  {
+   "line_id": "0765",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She drops the subject now that Manami is there."
+  },
+  {
+   "line_id": "0770",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unwitting irony: 'tell your friend to hang in there'. Continues 0769's quote."
+  },
+  {
+   "line_id": "0807",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cuts in with a refill so Jinguji won't tell Manami."
+  },
+  {
+   "line_id": "0810",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "おねえちゃん = Sis."
+  },
+  {
+   "line_id": "0814",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "鈍い = dense, clueless (about feelings)",
+   "subtext": "Manami has guessed what is going on."
+  }
+ ],
+ "model_used": "claude-opus"
+}

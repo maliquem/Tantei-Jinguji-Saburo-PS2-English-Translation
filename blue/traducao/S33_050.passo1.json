@@ -1,0 +1,74 @@
+{
+ "summary": "Free investigation menu in the school: Building A, Building B, gymnasium, schoolyard, advertising balloon. Clues: a student on the stairs saw her coming down at about 7:10 (not 7:05) and heard the service elevator running; the shortcut across the construction yard is impossible; the detour is 40 minutes each way; the balloon was torn and found on the ground; the oxygen cylinders were empty.",
+ "tone_profile": "Jinguji's dry inner narration in quote marks, short descriptive sentences; the student speaks plain and slightly gossipy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "choosing",
+   "pacing_hint": "menu: keep investigating or deduce"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0037",
+   "mood": "interviewing",
+   "pacing_hint": "student dialogue by topic"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0067",
+   "mood": "observing",
+   "pacing_hint": "short place descriptions"
+  }
+ ],
+ "invariants": [
+  "Each target keeps the same English everywhere: Building A, Building B, Gymnasium, Schoolyard, Advertising Balloon; same as in the quiz options of S33_051.",
+  "A and B normally take about 5 minutes on foot; with the construction yard closed it is 40 minutes each way (0040-0042).",
+  "The student working on the stairs saw her come down at about 7:10 (clock on the stairs) (0034-0036); that is 5 minutes later than her claim of 7:05 at the teachers' room. Key clue.",
+  "The student also heard the service elevator running (0016); it connects floors 1-4 of Building A.",
+  "B is quiet; nobody can confirm when she arrived there; no secret passage.",
+  "Gymnasium: three entrances, all locked at the time of the theft; connected to A by a corridor.",
+  "Schoolyard: construction closes it entirely (exposed gas pipes, holes, large construction curtains).",
+  "Balloon: rented from an event company a few days earlier, stored on the Building A rooftop stairs, found in the schoolyard with a hole; helium to come on the day with the rental company's manager; on the roof there were only the balloon and two empty oxygen cylinders (another event's).",
+  "The 'investigate more / deduce' menu is at the start; the choice 'Deduce' leads to S33_051."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (label says 少年)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Speaker label is wrong: 'ふむ・・・他に何かないかな？' is Jinguji prompting the boy; translate as Jinguji."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "少年",
+   "addressee": "Jinguji",
+   "register_level": "casual teen",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'夜中' = late at night; the elevator ran after hours."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "職員／生徒共に常駐する教室がない",
+   "subtext": "'No classroom where staff or students are stationed': B is almost unused."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'へリウム' is written with ヘ/へ mixed; read it as helium."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

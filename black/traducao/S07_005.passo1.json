@@ -1,0 +1,23 @@
+{
+ "summary": "A street scene outside the agency area: out of cigarettes, Jinguji buys a pack at a vending machine. Menu texts and descriptions of the buildings nearby. Nearly all lines are already translated.",
+ "tone_profile": "Dry, descriptive, short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "wry, functional",
+   "pacing_hint": "smoking branches and menus"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0038",
+   "mood": "reflective",
+   "pacing_hint": "buildings full of mixed tenants"
+  }
+ ],
+ "invariants": [
+  "The area around the office is full of mixed-tenant buildings."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

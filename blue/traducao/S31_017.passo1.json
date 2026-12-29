@@ -1,0 +1,471 @@
+{
+ "summary": "Phone menu, part 2 (mid-case, Genda apartment phase, Aiko not yet confronted). Jinguji calls by target: his own empty office (Youko's voice on the machine), Yodobashi (Miyoshi, Kobayashi), the Meiji-gumi (Mizuno, then a cold Imaizumi), Bar Kasumi, Django, the SO-WHAT office, the hospital (Shimizu or Ishigami), the Lifeboat (Aiko or Sai), Hasegawa, Naoki, plus refusals when he is already at the place or called just before. Key branch: Miyoshi gives the heart height (130 cm for a 175 cm body) and handle diameter (2 cm), which let Jinguji see the whole case. Another branch: Jinguji tells Aiko he knows everything, including Genda's terminal cancer, and will come over.",
+ "tone_profile": "Dry, lonely, self-mocking narration; comic phone banter with Miyoshi (sleepy, bossy) and Kobayashi (favor-counting); polite warmth with Kasumi, teasing Manami; cold yakuza courtesy from Imaizumi; gentle worry with Shimizu, Ishigami and Sai; tense, controlled confrontation with Aiko.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "empty, wry",
+   "pacing_hint": "Yes/No menu, then Jinguji dials his own office out of habit and hears Youko's old message; short beats with trailing dots"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0077",
+   "mood": "comic, then charged",
+   "pacing_hint": "Miyoshi calls: scolding comedy, then the heart-height exchange builds fast to 'the whole picture is clear'; keep the numbers crisp"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0131",
+   "mood": "weary, comic",
+   "pacing_hint": "Miyoshi half asleep (sentences trail off); Kobayashi barks and tallies favors; refusals at the end are one-liners"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0147",
+   "mood": "cold, resigned",
+   "pacing_hint": "Meiji-gumi: Mizuno is flustered, Imaizumi clipped and closed; ends on Jinguji's bitter aside"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0206",
+   "mood": "warm, relaxed",
+   "pacing_hint": "Bar Kasumi: Kasumi gentle, Manami quick and teasing; each call ends with a promise to drop by"
+  },
+  {
+   "start_line_id": "0207",
+   "end_line_id": "0234",
+   "mood": "neutral, informative",
+   "pacing_hint": "Django master is chatty; the SO-WHAT office answer is brief and polite"
+  },
+  {
+   "start_line_id": "0235",
+   "end_line_id": "0301",
+   "mood": "anxious, subdued",
+   "pacing_hint": "Hospital: reception, then Shimizu or Ishigami, short worried exchanges about Eddie"
+  },
+  {
+   "start_line_id": "0302",
+   "end_line_id": "0336",
+   "mood": "tense, then worried",
+   "pacing_hint": "Aiko call is clipped and heavy, long silences; Sai call is gruff and uneasy"
+  },
+  {
+   "start_line_id": "0337",
+   "end_line_id": "0371",
+   "mood": "measured, guarded",
+   "pacing_hint": "Hasegawa: formal; Jinguji says little and promises nothing"
+  },
+  {
+   "start_line_id": "0372",
+   "end_line_id": "0392",
+   "mood": "light",
+   "pacing_hint": "Naoki: cocky, teasing; last line is a bare menu label"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Calls are non-sequential: each branch stands alone.",
+  "Youko's recorded voice answers at the office: Jinguji has not changed the message (0013). Youko is not in the office at this point.",
+  "Miyoshi: the body is 175 cm tall, heart height 130 cm; the dent seen earlier is where the heart was when he stood; the murder weapon's handle is 2 cm across (0059-0070). Keep all three numbers exact. What Jinguji asks Miyoshi to do afterward is not said (0073-0077): do not invent it.",
+  "In 0035-0039 Jinguji first guesses the reminder is about the cat food, then realizes it is something else he forgot (a summons to the station). The real reason is never stated.",
+  "Imaizumi has gone cold and back to the organization: he says he has nothing to discuss (0143).",
+  "Kobayashi keeps a tally of favors for a month of free drinks (0116-0126); 'plus one' is a running gag.",
+  "Django: SO-WHAT has no gig booked for a while. SO-WHAT's office: the band is rehearsing at White Road.",
+  "Eddie (Masakuni Edo) is critical; Shimizu is his nurse, Ishigami his doctor. Shimizu asks about 'the song' Jinguji is looking for.",
+  "Aiko call (0306-0316): Jinguji says he will come over and she should wait together with Chau and the others; he says he has figured it all out and that Genda had terminal cancer; she gasps and then agrees to wait. Do not add what she or the others did.",
+  "Sai senses something heavy Aiko is carrying alone; he does not know what it is.",
+  "Hasegawa branch: Jinguji says he has finally seen the suspicious parts, has no proof yet, and that Kuki may walk out before long.",
+  "Naoki: the analysis was finished earlier; he hints at a better gift next time and says he is about to get busy.",
+  "Boxes ending without a closing quote continue into the next box in the same speech (e.g. 0009-0011, 0030-0031, 0060-0063)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is calling his own office knowing nobody is there since Youko left; the habit hurts. 0013 'I still hadn't changed it' = he never replaced her greeting on the machine."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Youko (recorded)",
+   "addressee": "caller",
+   "register_level": "formal answering machine",
+   "register_shift": null,
+   "idiom_or_pun": "cut-off '発信音の後・・・' = 'after the tone…'",
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いや、むしろそう思いたい",
+   "subtext": "'Habit' is the explanation he would rather believe than admit he misses her."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is reminding him of something he promised (an overdue visit to the station); he misreads it as the cat-food errand and is surprised she knows. Keep the thing forgotten unspecified."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "shouting, bossy",
+   "register_shift": "polite to barked orders",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Miyoshi (female voice, tired and grumpy)",
+   "addressee": "Jinguji",
+   "register_level": "terse",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "いい事教えてあげましょうか",
+   "subtext": "Sarcastic: 'want some friendly advice?' followed by an order to stop calling and come in."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ホトケさん = police slang for the body (Genda)",
+   "subtext": "Use 'the body'; no religious flavor."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'あのくぼみ' = the dent seen at the scene, not on the body; its height matches the heart height when he stood."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He explains his theory to Miyoshi and asks a favor; neither the theory nor the favor is shown."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, exhausted",
+   "register_shift": null,
+   "idiom_or_pun": "進展は・・・進展はないで・・・す",
+   "subtext": "Dropping off mid-sentence; 0105 ふぁーい = a sleepy 'yes'. Convey with trailing words, not spelled slurring."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You'll collapse' (もたんぞ): a plain warning, no joke."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "loud, vulgar, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opens with a boast about the answering voice; 0114 ちぃっ = a tsk of disappointment that Jinguji needs nothing."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "貸しを作る / 俺様 / カカカ",
+   "subtext": "He wants to stack up favors so he drinks free for about a month. 俺様 = his bragging 'I'; カカカ = his laugh (render as a laugh, not letters)."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "プラス１",
+   "subtext": "Adds one to the favor tally because Jinguji wasted his time."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A nudge from the game: before anything else he should call Miyoshi (the heart-height question). Keep it as his own thought."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Mizuno",
+   "addressee": "Jinguji",
+   "register_level": "regional yakuza, polite",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = Imaizumi",
+   "subtext": "Mizuno means Imaizumi, his boss; use 'Boss' (no 'aniki')."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "散々だったな",
+   "subtext": "A nod to the rough way their job ended; Imaizumi shuts it down at once."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "yakuza polite (ありやせん)",
+   "register_shift": "from loose and friendly to closed and formal",
+   "idiom_or_pun": null,
+   "subtext": "He is back inside the organization and has no more to say; 0147 Jinguji's bitter aside: 'in the end he's a yakuza too'."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0150 and 0151 are alternative thoughts (dialing vs 'haven't been in a while'); each stands on its own."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Should I have said something funny?': she is joking because he asked an open question."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'朝は' = earlier today; he bothered her then. Keep it vague."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "忘れ物？ / 夜も来てね",
+   "subtext": "She thinks he may have left something at the bar; '夜も' = 'tonight too', as he was in earlier."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり暇なんだ / 『やっぱり』が余計だが",
+   "subtext": "'So you're idle too, huh' and his reply that the 'too/as expected' was uncalled for: keep the tiny quarrel over one word."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Django master",
+   "addressee": "Jinguji",
+   "register_level": "polite, salesy",
+   "register_shift": null,
+   "idiom_or_pun": "要請はしている",
+   "subtext": "'We keep asking them to play, but the schedules never match.'"
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "a woman at the SO-WHAT office",
+   "addressee": "Jinguji",
+   "register_level": "formal business",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Office SO-WHAT is the band's management desk; 0230 asks if they are at White Road (the rehearsal studio) again today."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Jinguji",
+   "addressee": "receptionist",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'担当看護師' = the nurse in charge of Masakuni Edo (Eddie). In 0250 先生 for Ishigami is a doctor's title: 'Dr. Ishigami' reads naturally."
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "曲 = the song of Eddie that Jinguji is hunting",
+   "subtext": "'For Eddie's sake, please': she is counting on him."
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Ishigami",
+   "addressee": "Jinguji",
+   "register_level": "polite, clinical",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No change: still critical."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'そう、ライフボートだ': the sudden realization that this is where he must go; hard, decided tone."
+  },
+  {
+   "line_id": "0307",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko (female voice, recognized)",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes her voice without being told."
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "周達 = Chau and the others",
+   "subtext": "'Wait for me there together with Chau and the others': he knows the five are involved but says nothing more."
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hear Genda had terminal cancer': a quiet trap; her '！！' shows she knew. Do not state her guilt."
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal-cold",
+   "register_shift": "ええ、そうね (a soft, resigned note) then back to polite 'I'll be waiting'",
+   "idiom_or_pun": null,
+   "subtext": "Long silence in 0314, then she gives in."
+  },
+  {
+   "line_id": "0323",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He introduces himself as 'the detective, Jinguji'."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'やはり、藍子の様子が…' = 'So it's Aiko's state, as I thought'; he calls her bare 'Aiko' to Sai."
+  },
+  {
+   "line_id": "0330",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She seems to be carrying something big by herself; it hurts to watch. 0332 he calls her 藍子君 (= 'Aiko' in English)."
+  },
+  {
+   "line_id": "0349",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ようやく怪しい部分が見えてきました' = 'I can finally see the suspicious parts'."
+  },
+  {
+   "line_id": "0353",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "出てしまう",
+   "subtext": "'出てしまう' carries a note of regret: Kuki walking out is not something Jinguji likes, but it follows from the truth. Keep ironic."
+  },
+  {
+   "line_id": "0368",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "Means 'once I have proof I'll tell you': do not use 'for now'."
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite, cocky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The analysis should be done already': the MO disk decoding."
+  },
+  {
+   "line_id": "0380",
+   "resolved_subject": "Naoki",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hints he wants a better gift than the watch last time, and likes being bought things even though he is richer; Jinguji uses お前 to him."
+  },
+  {
+   "line_id": "0392",
+   "resolved_subject": "menu",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bare menu label: the full name 崔和雄 = Kazuo Sai (given name first)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

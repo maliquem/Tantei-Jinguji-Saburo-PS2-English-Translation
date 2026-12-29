@@ -1,0 +1,83 @@
+{
+ "summary": "Hazuki's room: Poster, Bed, Display Shelf. A poster of a recent small-cinema film; a stuffed toy by the pillow; aroma oils and candles that explain the sweet smell in the room.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, practical",
+   "pacing_hint": "shared end-of-search prompt: 'I guess I've checked it all' / 'still some left' / End or Continue"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0010",
+   "mood": "wry, slightly amused",
+   "pacing_hint": "poster: guessing what the heroine meant to her"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0022",
+   "mood": "gently amused",
+   "pacing_hint": "bed: still a child at heart"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0034",
+   "mood": "curious, then pleased",
+   "pacing_hint": "display shelf: the source of the smell"
+  }
+ ],
+ "invariants": [
+  "The poster is for a film shown recently at a single small cinema (単館上映): a heroine tossed by sad fate who lives strongly. He guesses Hazuki identified with her (0009-0010). The same film's program appears in S22_044.",
+  "The bed has a shelf over the headboard; a stuffed toy sits at the pillow (0012-0013).",
+  "The sweet smell in the room comes from aroma oils and candles on the display shelf (0024-0025)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared prompt, same in S22_038-S22_054: variant 0000 'It seems I've checked everything', variant 0001 'there may be more, but the main leads are in'; then 'Shall we end the search?' with End / Continue."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrowed (the desk-drawer key); he locks the drawer again and puts the key back where it was. He had borrowed it earlier in the search, with the family's knowledge.",
+   "subtext": "Do not say he stole it."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "…ってクチか = 'so that's the type she is' (guessing her taste); casual, a little teasing.",
+   "subtext": "Speculation only."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鎮座 = sits there solemnly (humorous), of the stuffed toy.",
+   "subtext": null
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "競演 = 'vying/performing together' as of actors; the scents compete with one another.",
+   "subtext": "Slightly cloying: too much sweet smell."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

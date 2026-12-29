@@ -1,0 +1,78 @@
+{
+ "summary": "On the cruiser: a partitioned space ('?') and the galley entrance, each with 'look? Yes/No' (ready); the cabin stairs lead down into the dark; below is a bedroom with an enormous bed; the windows show only sky and gulls, and nobody can see him from outside.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "wary",
+   "pacing_hint": "menu, prompts"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0024",
+   "mood": "curious",
+   "pacing_hint": "stairs and bedroom"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0044",
+   "mood": "calm",
+   "pacing_hint": "window, sky, gulls"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "Stairs lead down toward the hull bottom; the bedroom has a bed filling the room; nothing remarkable otherwise (after going down).",
+  "'Not right now.' (0010, 0016) is the series fixed phrase."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Series fixed phrase for declining: 'Not right now.'"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Before going down: too dark to see the bottom of the stairs."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "To know what is below, he has to go down."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After visiting: the bedroom below, with a gigantic bed."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From here nobody outside can see him, but he cannot enjoy the view either."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

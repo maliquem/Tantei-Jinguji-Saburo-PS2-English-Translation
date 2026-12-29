@@ -1,0 +1,53 @@
+{
+ "summary": "Pawnshop menus: Jinguji tries to sell items (or buy back, S42_002) and the old manager answers. S42_002 is the BUY branch: the player wants to buy, the manager has nothing for sale.",
+ "tone_profile": "Dry, short, mercantile; the manager is a gruff old shopkeeper (わし-type endings), Jinguji narrates in plain short sentences.",
+ "beats": [
+  {
+   "start_line_id": "S42_002/0000",
+   "end_line_id": "S42_002/0007",
+   "mood": "neutral",
+   "pacing_hint": "cancel prompt, empty stock, Dummy"
+  },
+  {
+   "start_line_id": "S42_002/0008",
+   "end_line_id": "S42_002/0485",
+   "mood": "same item list as S42_000/001",
+   "pacing_hint": "identical item boxes, mostly prefilled"
+  }
+ ],
+ "invariants": [
+  "Buy branch of the pawnshop: only 0000 (ask to stop buying), 0003 (manager: nothing for sale now, come back) and 0004 (narration: no choice, give up) are new; the item boxes repeat S42_000/S42_001 and come prefilled.",
+  "Item names, descriptions and branch lines must match S42_000 exactly.",
+  "Keep 'Dummy' for 0005 and 0007."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shall I stop buying?' (はい/いいえ)"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "old shopkeeper, firm and a little apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has no stock to sell now; invites the player to return"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方がない = he accepts it",
+   "subtext": "not 'It can't be helped'; write what an American would say (e.g. nothing to do but give up)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

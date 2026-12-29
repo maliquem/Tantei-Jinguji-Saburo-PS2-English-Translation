@@ -1,0 +1,71 @@
+{
+ "summary": "Study (office): finding spare cigarettes, notebook and item texts, and a news broadcast with two stories: a diet-product ad scandal and a celebrity love triangle.",
+ "tone_profile": "Dry, idle. News copy in flat announcer register with a tabloid edge.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0062",
+   "mood": "idle, routine",
+   "pacing_hint": "one line per box"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0069",
+   "mood": "wry",
+   "pacing_hint": "anchor reads a consumer scandal; the joke is the 'kilo' excuse"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0077",
+   "mood": "absurd, bored",
+   "pacing_hint": "gossip item; Jinguji's dry reaction"
+  }
+ ],
+ "invariants": [
+  "The story of the Eest company's Diet Fever: seaweed-based, ad claims 100 kg lost in a day, physically impossible (0066).",
+  "Their excuse: 'kilo' means not kilograms but kilometers' worth of calories burned (0067-0068). Keep that logic visible in English.",
+  "Gossip item: Shousuke Tojima, 27, caught in a rumored meeting with Mika Kunimura; his older brother Keisuke Tojima is Kunimura's ex-husband (0071-0074).",
+  "Shousuke says Keisuke stepped aside for him, but he actually wanted to win his brother back and had not been after Kunimura (0073-0074).",
+  "0076 is Jinguji's flat 'what on earth is this'.",
+  "Smoking and empty-pack lines are small, wry and keep the series wording; the 'I lit a cigarette' family stays identical wherever it recurs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He turns on the news without saying whether it is TV or radio; keep neutral."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "announcer",
+   "addressee": "viewers",
+   "register_level": "news register",
+   "register_shift": null,
+   "idiom_or_pun": "キロ: kilo as kilogram vs kilometer; the whole excuse rests on that double meaning.",
+   "subtext": null
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "announcer",
+   "addressee": "viewers",
+   "register_level": "news register",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Names: 章助 younger, 啓助 older brother and Kunimura's ex-husband (元夫). The reading of 章 and the name 国村美夏 are unconfirmed; use glossary forms."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "announcer",
+   "addressee": "viewers",
+   "register_level": "tabloid register",
+   "register_shift": null,
+   "idiom_or_pun": "横恋慕 = unrequited/improper love for someone attached; here he says it was NOT that.",
+   "subtext": "Shock value: he wanted his brother back (not a woman)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

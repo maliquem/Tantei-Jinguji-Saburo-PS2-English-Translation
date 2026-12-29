@@ -1,0 +1,79 @@
+{
+ "summary": "Files of Kasumi Amanuma (25, Mar 28, A, owner of Bar Kasumi) and Manami Amanuma (22, Oct 11, O, bar staff): sisters running their late father's bar after their parents died in a car accident; Kasumi gets drunk on one sip of beer; Manami is bright and strong with drink, grateful to her sister but cannot say thanks, sometimes doubts her calling.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "gentle, humorous",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0017",
+   "mood": "bright, affectionate",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0020",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Kasumi Amanuma: owner, Bar Kasumi. Manami Amanuma: Bar Kasumi staff.",
+  "Kasumi 25, Mar 28, A. Manami 22, Oct 11, O.",
+  "Bar Kasumi in Kabukicho was their father's; parents died in a traffic accident; Kasumi, then a college student, took over (0006). Manami was in high school when they died (0013); Kasumi quit university to work and paid Manami's school costs so she finished high school and went to junior college (0014).",
+  "Manami graduated junior college the year before last (0012); she feels grateful but cannot thank her sister plainly (0015).",
+  "Kasumi studies daily how to hold her liquor and has found nothing effective (0009); Manami holds hers well (0016) and sometimes wavers when she sees friends working as ordinary OLs (0017)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "当時 = at the time of the accident"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一口飲んだだけでも = even a single sip",
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一昨年 = the year before last; 短大 = junior college",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "indebted but unable to say thanks"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＯＬ = office lady, an ordinary office worker",
+   "subtext": "天職 = calling, against envy of friends"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

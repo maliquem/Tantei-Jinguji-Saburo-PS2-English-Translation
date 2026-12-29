@@ -1,0 +1,18 @@
+{
+ "summary": "A day-card: the date and the office name, centered by the game.",
+ "tone_profile": "Plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "neutral",
+   "pacing_hint": "single card"
+  }
+ ],
+ "invariants": [
+  "Day-card format: one English line per Japanese line, no leading spaces: {c2}February 12{c0}\\n{c2}Jinguji Detective Agency{c0}.",
+  "0001 is a target name 'Room' (ready)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

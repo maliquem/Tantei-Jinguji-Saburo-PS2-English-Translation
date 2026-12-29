@@ -1,0 +1,50 @@
+{
+ "summary": "Hazuki's desk area: books (a one-hour free coupon for Manga Castle tucked among notebooks), pen stand, clock, a university-entrance guide next to a fashion magazine, and a math notebook.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "interested, explanatory",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0125",
+   "mood": "stock",
+   "pacing_hint": "menu and repeats"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0140",
+   "mood": "wry, reflective",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Manga Castle: a manga cafe at Shinjuku East Exit; coupon for one free hour; most such places have free drinks, open 24 hours, about 300 to 500 yen an hour, and some people sleep there (0003-0007, 0019-0020). He has never been in one.",
+  "Hazuki is 16, first-year high school (0133); she keeps a university entrance guide beside a fashion magazine.",
+  "Pen stand: bright colored pens in one version, plain adult-looking pens in the other; each box stands alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual narration",
+   "register_shift": "none",
+   "idiom_or_pun": "気持ちはわからなくもない = I can see the appeal",
+   "subtext": "cheaper than a decent hotel; wry"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": "none",
+   "idiom_or_pun": "もう何年も口に出さなかったそんな言葉 = words he has not said in years",
+   "subtext": "self-mockery about school math"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

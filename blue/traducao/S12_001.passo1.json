@@ -1,0 +1,110 @@
+{
+ "summary": "Morning of June 19 in the office: TV sports news, the cat, cigarette variants, thoughts on whom to question, a self-quiz about who paid Kuki (the common factor: the Lifeboat), a choice of whom to ask, the cat 'answering' in its sleep, then map and look-around menus.",
+ "tone_profile": "Dry, tired morning-after narration; small comedy from the cat and the sports news.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "wry",
+   "pacing_hint": "day card, news joke, cat"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0113",
+   "mood": "pensive",
+   "pacing_hint": "smoking and plan variants"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0220",
+   "mood": "thoughtful then playful",
+   "pacing_hint": "deduction quiz with prompts, cat answers"
+  },
+  {
+   "start_line_id": "0221",
+   "end_line_id": "0266",
+   "mood": "idle",
+   "pacing_hint": "menus and look-around"
+  }
+ ],
+ "invariants": [
+  "The day card reads June 19 and 'Jinguji Detective Agency' (0000).",
+  "In the quiz, the common thread is the Lifeboat: everyone listed received counseling there (0188-0189); Jinguji suspects the Lifeboat itself is unrelated to Kuki but the five clients are worth checking.",
+  "Sai is the last resort (0203); Youko will not easily tell him (0206); Mika is the best bet (0210-0211); Kuma is too busy with the Kuki case (0213)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "TV anchor",
+   "addressee": null,
+   "register_level": "news voice",
+   "register_shift": null,
+   "idiom_or_pun": "'Worst decision, Takei is sent down to the minors.'",
+   "subtext": "A throwaway sports item (a Japanese baseball player in the majors, name 武井). Keep it short and neutral."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "PUN-ish (word repeat): the anchor says 「最悪」 (worst) and Jinguji replies 「俺も、最悪だが」 (I'm at my worst too). Mechanism: repeated word. Role: gag (self-mocking) with a serious second half: 'things are definitely starting to move'.",
+   "subtext": "In English, echo 'worst' in both lines (the anchor's 'worst decision', his 'worst, too'). Then 0003 'You agree, right?' is spoken to the cat."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opens the self-quiz: 'Who were the people paying Kuki?' Same choices recur in 0168-0174 and 0176-0181."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do these people have in common?' Wrong picks (police, sex) get 'No, not that' (0186/0191); the right answer is the Lifeboat (0188)."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「カウンセリングを受けている」 = receiving counseling; the sheet's term 患者 is not used in this block, say 'clients' of the Lifeboat."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko told him to stay away from Aiko, so she will not talk easily even out of old loyalty."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "dry, amused",
+   "register_shift": null,
+   "idiom_or_pun": "JOKE (cat 'answers'): the cat mews in its sleep right after a correct pick, and Jinguji says 「正解って事か？」 ('Is that the right answer?').",
+   "subtext": "Pure gag, keep 'Mew…' as is; 0220 'it really seems to understand human words'."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "Scare quotes on 「そこ」 ('there').",
+   "subtext": "The cat lounges in a spot Jinguji would rather it avoided; likely Youko's seat or his own bed, but the text does not name it, so keep 'there' in quotes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

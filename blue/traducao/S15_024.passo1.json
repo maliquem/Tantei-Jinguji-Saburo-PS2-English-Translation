@@ -1,0 +1,41 @@
+{
+ "summary": "In front of Koma Theatre. Shared smoking/recap/menu boxes (cigarette machine nearby) and descriptions of the crowds, the cinemas, the huge movie billboards, the people waiting.",
+ "tone_profile": "Observational and a little wistful; Jinguji enjoys watching the human flow but is not in the mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral",
+   "pacing_hint": "arrival and cigarette machine"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0138",
+   "mood": "idle, wry",
+   "pacing_hint": "smoking self-talk, recaps, menus"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0163",
+   "mood": "wistful, easy",
+   "pacing_hint": "two- or three-box observations of the plaza"
+  }
+ ],
+ "invariants": [
+  "The area around Koma Theatre is full of cinemas; crowds come on dry days.",
+  "No rain today, but the sky is murky; it may rain again.",
+  "Jinguji likes watching the stream of people."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'休みを取っている' = quite a few people have taken time off; sets up 0163 ('this openness is nice, but under this sky...')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

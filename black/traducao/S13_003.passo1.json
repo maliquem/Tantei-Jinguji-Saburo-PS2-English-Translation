@@ -1,0 +1,149 @@
+{
+ "summary": "Imaizumi visits Jinguji at the office, tense. Jinguji asks to smoke, then puts it out because the matter is serious. Imaizumi asks him to come at once to see Gouzou: Gouzou has something to say. Imaizumi hints that Gouzou has delayed this out of personal feeling, and now has decided to cut it off. The rest is stock and descriptive: items, menu, tables, sofa.",
+ "tone_profile": "Wary, taut. Imaizumi: courteous yakuza, grave, with a musical softness. Jinguji: dry, guarded. Descriptions have a faint dry humour (the clean ashtray, the sofa that makes the office feel like a yakuza office).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "tense, polite",
+   "pacing_hint": "short exchanges; smoking gestures as small stage business"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0045",
+   "mood": "neutral, functional",
+   "pacing_hint": "item and menu texts, one box each"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0065",
+   "mood": "wry, watchful",
+   "pacing_hint": "two or three short boxes per target"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0083",
+   "mood": "grave, evasive",
+   "pacing_hint": "short lines; 0076-0079 hangs on a pause and a half-explanation"
+  }
+ ],
+ "invariants": [
+  "Imaizumi is an underboss of the Kanto Meiji-gumi and Gouzou's right-hand man (懐刀, 'the blade he keeps at his side'); Gouzou is the gang's boss (0063).",
+  "Imaizumi does not say what Gouzou wants; Jinguji learns only that Gouzou wants to talk (0069-0071). Do not reveal the attack.",
+  "Imaizumi should have phoned first and apologises (0067); Jinguji waves it off (0068).",
+  "'This time it was late, for the old man' (0074) means Gouzou held back out of personal feeling and decided to cut it off (0077). Keep it as vague as the original; Jinguji does not understand (0078).",
+  "Youko is in the office and speaks to Jinguji when he leaves (0040-0041).",
+  "In the Cancel branch the prompts stay stock; in the Notebook branch 'Not right now.' is the fixed phrase (0019)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "構わないか",
+   "subtext": "Asks leave to smoke; Imaizumi lets him (0005)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He waited until Jinguji lit up; a firm hint to put attention on him. Jinguji was absent-minded (0010)."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He decides not to smoke: this is not a story to hear with a cigarette."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "にらまれた",
+   "subtext": "Imaizumi glared (silently) when Jinguji reached for the phone: the stage action is Imaizumi's stare, not Jinguji's."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry: Imaizumi would not come just for tea; better brace."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザ事務所",
+   "subtext": "A joke: Imaizumi sitting there makes the agency feel like a yakuza office."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懐刀",
+   "subtext": "The kana after Gouzou's name give his reading: Fuurin Gouzou. 'Trusted right-hand man'."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "遊びに来た",
+   "subtext": "'You didn't come to chat, did you?'"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "very polite, with アタシ",
+   "register_shift": null,
+   "idiom_or_pun": "おやっさん",
+   "subtext": "Imaizumi calls Gouzou 'the old man'; his request is courteous but not optional."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "遅かったくらい / おやっさんにしては",
+   "subtext": "In reply to 'Gouzou is always sudden': this time, for him, it was late. Gouzou hesitated."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "the old man",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "私情を断つ",
+   "subtext": "'Cut off private feeling': deliberately open-ended. Do not say what the feeling or decision is."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "訳のわからない独り言",
+   "subtext": "'I muttered nonsense; ask the old man yourself': he will say no more."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,75 @@
+{
+ "summary": "The reception room again, a second entry variant: cigarette-stash lines, items, then look-around targets: table, painting, plant.",
+ "tone_profile": "Dry, quiet, a little sad.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "passing visit",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0138",
+   "mood": "idle and items",
+   "pacing_hint": "two-line patterns"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0155",
+   "mood": "absence in small objects",
+   "pacing_hint": "brief melancholy"
+  }
+ ],
+ "invariants": [
+  "Same facts as the first reception-room block (S07_003): the painting and the plant carry the absent assistant's traces; do not state why she left."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "客用の部屋 = the room for guests",
+   "subtext": "he hesitates to smoke here"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "彼女 = she (Youko, implied)",
+   "subtext": "leave her unnamed in the box"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "人がいた痕跡 = traces of someone who was here",
+   "subtext": null
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "落ち着くどころか = 'far from calming'",
+   "subtext": null
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": "the plant",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "すまん = 'sorry' said to the plant",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

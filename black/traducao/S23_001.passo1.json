@@ -1,0 +1,73 @@
+{
+ "summary": "Bonus mystery 1: told by Jinguji to the player (speaker plate 神宮寺, not first-person narration). Suspect cards, then a Kumano-Jinguji exchange. Suspect 1: Sanae Kuroda, soccer club manager, Akai's ex; says she was on a ski trip in her own car, alone, originally planned with Akai, inn already booked. Suspect 2: Riho Shirakawa, tennis circle, Akai's ex; says she was on a date with a man who picked her up, 'Suzuki or something', no first name, no contact since. Both have photo alibis. Last three boxes dummy.",
+ "tone_profile": "Suspect statements: natural, a little defensive. Kumano: bluff. Jinguji: dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "statements, wary",
+   "pacing_hint": "suspect cards with quotes"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0027",
+   "mood": "chat, bluff and dry",
+   "pacing_hint": "quick exchange then dummy"
+  }
+ ],
+ "invariants": [
+  "Kuroda: Akai's ex-girlfriend and manager of the K University soccer club; she skied alone on Dec 25; the trip had been planned with Akai; she drove her own car; the lodging was already booked; she has no witness.",
+  "Shirakawa: Akai's ex from the K University tennis circle; on Dec 25 she was on a date with a man who approached her; she remembers only 'Suzuki'; they told each other nothing about themselves; she has not seen him since.",
+  "Neither alibi has a witness; each has a photo.",
+  "Jinguji says 'また写真か' because an earlier case also hinged on a photo; Kumano says this case is different.",
+  "Boxes 0025-0027 are 'Dummy'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kuroda",
+   "addressee": "police",
+   "register_level": "polite, a little nervous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Shirakawa",
+   "addressee": "police",
+   "register_level": "casual, a bit brazen",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Shirakawa",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鈴木とか言ったかしら = 'Suzuki or something'; a very common surname",
+   "subtext": "an unfindable witness"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "また写真か = not another photo",
+   "subtext": "running joke about earlier photo cases"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the alibi is shaky: no witness found"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

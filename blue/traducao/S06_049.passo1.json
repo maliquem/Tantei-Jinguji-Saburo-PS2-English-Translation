@@ -1,0 +1,93 @@
+{
+ "summary": "Outside the jazz bar Satin Doll after his visit (and on arrival), in the rain; cigarette variants; menu to go in or return to Yasukuni Street; descriptions of the surroundings, the door, the sign and the poster wall.",
+ "tone_profile": "Quiet, rain on a back street, jazz leaking out; warm and a little melancholy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm, hopeful",
+   "pacing_hint": "short; in the exit version he decides to take the sheet music to SO-WHAT"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0050",
+   "mood": "wry cigarette variants",
+   "pacing_hint": "repeats; two special lines about soft sound and warm light"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0073",
+   "mood": "menus",
+   "pacing_hint": "fixed phrases; enter or leave"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0091",
+   "mood": "observational, atmospheric",
+   "pacing_hint": "quiet back street, soundproof oak door, tiny neon sign, torn posters"
+  }
+ ],
+ "invariants": [
+  "After this visit he has the sheet music (borrowed) to deliver to SO-WHAT (0002).",
+  "Satin Doll is on a side street off Yasukuni Street, quiet, with a heavy black oak door, a plain neon sign and old band posters.",
+  "If he already has what he needs, he won't go back in (0067).",
+  "Gamou is dead (0052)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'them' = SO-WHAT; the sheet music is Eddie's, borrowed from the manager"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "soft sound and warm light on the night road"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "music heals; the first sign of calm after a rough few days"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "customers' chatter faint from inside, not the street"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "you can't tell what the place is from outside"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "posters torn or soggy; unknown how long they've been up"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

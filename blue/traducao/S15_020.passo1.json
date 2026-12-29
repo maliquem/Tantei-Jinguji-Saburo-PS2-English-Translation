@@ -1,0 +1,245 @@
+{
+ "summary": "Shinjuku Station West Exit, where the homeless Maeda usually stays. Jinguji can pay him for help (10,000 or 5,000 yen and more), then ask about Imaizumi, the Meiji-gumi, the Lifeboat, Kuki and The Pale Horse. Maeda knows nothing about the kidnapping or The Pale Horse and points Jinguji to Chou in Central Park or Kabukicho. Descriptions of the station crowd and of Maeda.",
+ "tone_profile": "Polite, gently ironic talk with Maeda (cultivated, desu/masu); narration observant, a little sad about the crowd and Maeda's chosen life.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "weary",
+   "pacing_hint": "arrival; Maeda present or gone"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0217",
+   "mood": "idle, wry",
+   "pacing_hint": "money/cigarette branches, smoking, recaps, menus"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0240",
+   "mood": "quiet, observant",
+   "pacing_hint": "descriptions of the crowd and Maeda"
+  },
+  {
+   "start_line_id": "0241",
+   "end_line_id": "0288",
+   "mood": "polite, warm",
+   "pacing_hint": "Maeda's greeting, parting hint to ask Chou, payment choices"
+  },
+  {
+   "start_line_id": "0289",
+   "end_line_id": "0337",
+   "mood": "measured, wry",
+   "pacing_hint": "topics; short answers; narration summing up"
+  }
+ ],
+ "invariants": [
+  "Maeda says Chou can be found in Central Park or Kabukicho; he sends regards if Jinguji meets him.",
+  "Maeda does not know about Imaizumi's kidnapping; the matter stays inside the Meiji-gumi.",
+  "Four months ago (February) a Meiji-gumi incident threw Kabukicho into disorder; members later came to apologize and left sake bottles; the Meiji-gumi is a necessary evil, neither state nor police.",
+  "Payment choices are 10,000 yen or 5,000 yen (and others); Maeda will spend it on treating an injured friend who was hassled by drunks.",
+  "Maeda reads the newspaper daily; he knows Kuki only as the superintendent suspected of murder; he has never heard of The Pale Horse (guesses a Biblical reference).",
+  "Maeda calls Jinguji 神宮寺さん ('Mr. Jinguji'); Jinguji calls him Maeda."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Good, he's here': relief at finding Maeda at his usual spot."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where his wallet is nearly empty; he cannot even afford a pack."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "People in the flow glance at him because he is talking with a homeless man."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lost the delicacy to care about such stares long ago."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "飄々 = nonchalant, unfazed; オドオド = timid",
+   "subtext": "Most homeless people look nervous; Maeda does not."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda chose to be homeless of his own will; do not add the ex-professor rumor."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, cultivated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reads Jinguji's face as troubled and offers to talk."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Suggests asking Chou if he needs more information."
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He laughs because he understands the reluctance (Chou is forgetful) but says Chou may know more than he does."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice of payment follows: 10,000 yen and 5,000 yen (menu labels 10,000 Yen / 5,000 Yen)."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual, generous",
+   "register_shift": null,
+   "idiom_or_pun": "調査協力費 = fee for helping the investigation",
+   "subtext": "A pretext so Maeda can accept without feeling like charity."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A friend was hurt by drunks; the money will cover treatment."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "As expected, Maeda too is unaware of the kidnapping; it is purely a Meiji-gumi matter."
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "振舞って = to treat people to food or drink",
+   "subtext": "Imaizumi sometimes treats them and is popular among the homeless."
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A big incident in February; Kabukicho was in an uproar; members came to apologize."
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, quoting yakuza",
+   "register_shift": "quotes a rough yakuza line",
+   "idiom_or_pun": null,
+   "subtext": "The member said sorry for the trouble and left bottles."
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd not want to be friends, but we'd be in trouble without them.'"
+  },
+  {
+   "line_id": "0317",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": "おっさん = old guy",
+   "subtext": "Heard that Jinguji fought Takashina and wishes he had seen it."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Many people from places like that end up among the homeless: society is cold to those who committed crimes."
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He reads the newspaper cover to cover daily but only knows what the papers say."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, curious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Guesses it is the one from the Bible; Jinguji denies (0333)."
+  },
+  {
+   "line_id": "0335",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "裏の新宿 / 表の情報 = back side / front side",
+   "subtext": "Neither Maeda (the back side of Shinjuku) nor Kobayashi (the front side) has heard of The Pale Horse."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

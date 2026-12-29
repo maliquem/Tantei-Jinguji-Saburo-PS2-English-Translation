@@ -1,0 +1,48 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Desk drawers. Top drawer: nothing for the case, no time to waste. Middle drawer: a matchbook from a hostess/sex-trade place: 'Night Hag' on the 1st floor of the JK Building in Kabukicho; Iwabe may frequent it. Bottom drawer: locked; he first wants a key, then pries it open with the screwdriver (something startles him). Five repeated copies of each state.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0164",
+   "mood": "tense, escalating",
+   "pacing_hint": "short, clipped; ellipses to build suspense"
+  }
+ ],
+ "invariants": [
+  "The matchbook is from Night Hag, JK Building 1F, Kabukicho (locked names), possibly Iwabe's haunt.",
+  "The bottom drawer is locked; he pries it with the screwdriver taken from the toolbox, or has no tool or key.",
+  "Choice texts: Open / Hold Off / Pry Open (locked words).",
+  "0060 '！？' is a startled reaction; keep it unexplained."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "水商売 = nightlife trade; 風俗店 = adult entertainment shop; 御用達 = regular haunt",
+   "subtext": "no explicit gang link yet; stay tentative (かもしれん)"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "inner thought, angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "resolves to pry the drawer open; the sudden ！？ cuts him off"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "inner thought, resolved",
+   "register_shift": null,
+   "idiom_or_pun": "ブチ壊してでも = even if I smash it",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

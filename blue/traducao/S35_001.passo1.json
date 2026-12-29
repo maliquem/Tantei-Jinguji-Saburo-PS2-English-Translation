@@ -1,0 +1,166 @@
+{
+ "summary": "Deduction screen 2: why did this happen. Questions: what killed Gamou (answer: pistol), what the bloody dying message said (answer: 6-8), what Jinguji did with the pistol (answer: left it at Gamou's apartment). Wrong options each get a short monologue; the right ones get a confirming one. The gun left at the scene means Jinguji's prints will be checked first and Kuma will be in trouble.",
+ "tone_profile": "Jinguji worried, self-critical; concise; the last line is a sigh ('I blew it').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "uneasy",
+   "pacing_hint": "intro: framed for sure"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0023",
+   "mood": "puzzling",
+   "pacing_hint": "weapon: knife, pistol, blunt object, drug"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0040",
+   "mood": "puzzling",
+   "pacing_hint": "dying message: 6-8 and decoys"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0064",
+   "mood": "regretful",
+   "pacing_hint": "where the gun went: left at the scene"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0066",
+   "mood": "functional",
+   "pacing_hint": "dummy placeholders"
+  }
+ ],
+ "invariants": [
+  "Answers: pistol; dying message 6-8 (６―８); the gun was left behind at Gamou's apartment.",
+  "Jinguji was knocked out in Gamou's room while Gamou was killed; a sound woke him (the gunshot); 0010 says a knife stab does not connect to that sound.",
+  "Gamou wrote the message in his own blood; wrong options: knife (stab in the belly from the front), blunt object (no head injury), poison/drug (vomited blood is improbable).",
+  "The killer used a gun even though other weapons would avoid reports of gunshots: it was clearly done to frame Jinguji.",
+  "Dying message decoys: 7-2, 8-6, 5-5 (full-width digits and the long dash ―). 0037 'it feels off' for 5-5. 0040: 6-8 might be a code; he has no idea what number it is.",
+  "Gun options: threw it away while escaping (no memory), handed it to Asahina (he had no gun left when he met Asahina), still has it (it is gone), left it behind (correct).",
+  "If the weapon is found at the scene and the victim is identified as a Meiji-gumi member, his fingerprints would be checked first and his friend Kuma would get into trouble.",
+  "Branch headers (e.g. '[número 11 > ６―８]' above the text '７―２') are mislabeled in the original: the text under them follows the actual chosen option; the labels are only structural."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ハメられた = set up, framed.",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "一突き = a single stab.",
+   "subtext": "Question mark: he is testing the idea."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sound that woke him was a gunshot, so a knife does not fit."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "通報 = report to police.",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "罪を擦り付ける = to pin the crime on someone.",
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ダイイングメッセージ = dying message.",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The header says 6-8 but the text is 7-2; see invariants."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Later stage; he already half-suspects it is a code."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Handing the weapon to Asahina would only make sense if he meant to frame Asahina."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looks in his hand: nothing."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "目に見えている = it's plain to see (what will happen).",
+   "subtext": null
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His friendship with Kuma will cause trouble for Kuma."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "やっちまった = I've blown it (casual, rueful).",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

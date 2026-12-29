@@ -1,0 +1,412 @@
+{
+ "summary": "Jinguji questions Nanami, a nursing student, in the smoking lounge of the cardiovascular ward. She is hiding that she spoke to Hazuki by phone; he draws it out by appealing to her loyalty to the Director and Hazuki's own interests. Branching hub: self-menus (notebook, phone, card, photo, pass, smoking) and topic menus (Hazuki, running away, other).",
+ "tone_profile": "Dry noir narration; Jinguji gentle and patient with a nervous young nurse, then quietly pressing. Nanami warm, hesitant, blurts the truth. Smoking lines wry and different each time.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "polite, slightly awkward",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0020",
+   "mood": "wry, smoker's humor (lounge, pack, willpower)",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0058",
+   "mood": "neutral item menus, light humor on the card",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0111",
+   "mood": "friendly questioning about Hazuki's character and friends; touching about her father",
+   "pacing_hint": "easy"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0253",
+   "mood": "factual; Nanami evasive on the phone calls",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0254",
+   "end_line_id": "0306",
+   "mood": "pressure; Nanami cracks and admits Hazuki talked to her",
+   "pacing_hint": "slow build, then quick"
+  },
+  {
+   "start_line_id": "0307",
+   "end_line_id": "0343",
+   "mood": "menu/system, scene description",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0344",
+   "end_line_id": "0385",
+   "mood": "relief and trust; Jinguji explains how he knew",
+   "pacing_hint": "warm, unhurried"
+  }
+ ],
+ "invariants": [
+  "Hazuki's friends are all students (same high school or middle-school classmates); no boyfriend; no friend living alone (as far as Nanami knows).",
+  "Hazuki never sleeps over at friends' houses, out of concern for her father (a widower who raised her alone); friends do sleep over at hers. She turned down an Izu hot-spring trip with the nurses for this reason.",
+  "Hazuki does not have a part-time job (father forbids it) and would not hide one.",
+  "Karako is a variety/import-goods shop in Higashi-Shinjuku, a bit from the station, closes early; Hazuki goes often. Jinguji says he only knows of it from a receipt in her room.",
+  "Nanami heard of the running away from the Director last night, when he came to her room in a panic; Hazuki told her nothing beforehand.",
+  "Nanami says she phoned Hazuki about 10 pm last night and about 8 am today (1-2 minutes each); Hazuki answered, said she was safe, staying at friends' houses, gave no names. Hazuki has never called her. Calls for about five hours now go to 'out of range or powered off'.",
+  "Nanami first hides that she talked to Hazuki; she lets slip she tried to persuade her to come home ('I did!'), then admits she called her herself. She will not say what Hazuki said (kept for later); she insists she was not told where Hazuki is or why she left.",
+  "Jinguji's argument: Hazuki's school is a strict girls' school (juvenile custody could ruin her), the Director is worn down, patients cannot wait.",
+  "Nanami is a nursing assistant studying to become a registered nurse, with the Director paying for school; she is from out of town and sees him as her 'Tokyo father'.",
+  "At the end Nanami will report to the Director herself; Jinguji gives her his card; he knew she was hiding the call 'from her eyes'.",
+  "Smoking is allowed only in this lounge. The card item description and the notebook items keep the exact terms from the glossary."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is looking for the nurses' station and may have taken a wrong turn; the lounge comes next."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Nanami; the Director phoned and asked her to cooperate",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "院長先生 = the Director (she says it as a title, not 'Dr.')."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": "あたしなんかで = self-deprecating 'someone like me'",
+   "subtext": "Nervous and eager to help."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Smoking in a hospital feels special; he decides to go easy so he doesn't bother people."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: he had just resolved to stop (from the line before) and lit up anyway. Repeats the lounge joke, not a new decision."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even though smoking is allowed, it would be rude to smoke in front of Nanami while she is helping."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "人としてのマナー",
+   "subtext": "Common courtesy, not just a hospital rule."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "from flustered to explaining",
+   "idiom_or_pun": null,
+   "subtext": "Box has no closing quote in the Japanese because it continues into 0033; keep it as one speech."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Nanami (reads the card)",
+   "addressee": null,
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She reads 'Jinguji ... Detective Agency' aloud. Sets the card scene in the item menu, after she gets it."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Contacting classmates risks exposing the running away; he cannot approach them directly."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He uses Hazuki's full name, 二宮葉月さん, as courtesy to an outsider; in English 'Hazuki' is enough."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'little sister' is actually the one looking after her (Hazuki is younger but more capable). Mild humor, then worry in 0064."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Typo: stray closing bracket after the speaker name '奈々美」'; speaker is Nanami."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "the nurses (group), Hazuki invited",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nanami says Hazuki was invited as a friend of the nurses; she turned it down to avoid leaving her father alone overnight."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji (silent)",
+   "addressee": null,
+   "register_level": "n/a",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence; he is moved by what Hazuki does for her father."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same request as 0076, slightly shorter: just say what you feel."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "True: a receipt was found in her room, so he is not lying; he plays it down to avoid steering Nanami."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "the Director (told Nanami)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "院長先生 then 二宮先生 in the same line: she means one person, the Director. Jinguji's narration confirms this matches what Ninomiya told him."
+  },
+  {
+   "line_id": "0209",
+   "resolved_subject": "Nanami (silent)",
+   "addressee": null,
+   "register_level": "n/a",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence, because she did get a call/answer from Hazuki and is avoiding saying so; a lie by omission begins here."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ないと思います",
+   "subtext": "Reluctant acceptance, not 'it can't be helped': she accepts he may bring Hazuki back by force."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Hazuki (what she said), reported by Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At this stage Nanami says she called Hazuki; 'she told me she was staying at friends' houses'."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Since just now' (さっきから) means she has kept dialing for about five hours (confirmed 0250), not in the last minutes."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "the Director",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She praises the Director sincerely."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Nanami (the Director is the Tokyo father)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "東京のお父さん",
+   "subtext": "'Tokyo father': like a father in Tokyo, since her real family is in the countryside."
+  },
+  {
+   "line_id": "0272",
+   "resolved_subject": "Jinguji says 'the Director is suffering'",
+   "addressee": "Nanami",
+   "register_level": "casual, pressing",
+   "register_shift": "from gentle to pointed",
+   "idiom_or_pun": null,
+   "subtext": "He appeals to her motive for becoming a nurse (helping people who suffer) and her debt to the Director."
+  },
+  {
+   "line_id": "0276",
+   "resolved_subject": "Nanami (why did she not stop it)",
+   "addressee": "Nanami",
+   "register_level": "casual, pointed",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The two' = the Director and Hazuki."
+  },
+  {
+   "line_id": "0279",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "flustered",
+   "idiom_or_pun": null,
+   "subtext": "'I did! I told her to come back soon—' She slips: persuading Hazuki implies she spoke to her; the 'あ・・・' is her realizing."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She corrects herself: she placed the call herself, after the Director told her."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "口止めされてる",
+   "subtext": "Hazuki asked her to keep quiet about what was said; Nanami is loyal to her friend."
+  },
+  {
+   "line_id": "0292",
+   "resolved_subject": "Hazuki (hypothetical)",
+   "addressee": "Nanami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "補導",
+   "subtext": "Picked up for juvenile custody. The strict school is the stakes."
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Nanami (her silence)",
+   "addressee": "Nanami",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her keeping quiet only prolongs the running away and helps nobody."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "へビー (typo for ヘビー)",
+   "subtext": "'Heavy smoker' = the lounge is a sanctuary for them."
+  },
+  {
+   "line_id": "0346",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Observation clue: she keeps looking away and her face is stiff, which tells him she's holding back."
+  },
+  {
+   "line_id": "0349",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "胸のつかえが取れた",
+   "subtext": "After confessing, she looks relieved: 'a weight off her chest'."
+  },
+  {
+   "line_id": "0356",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": "half to herself",
+   "idiom_or_pun": "べらべら喋っちゃって",
+   "subtext": "'Blabbing so much'; she worries what Hazuki will say."
+  },
+  {
+   "line_id": "0361",
+   "resolved_subject": "the Director (if he collapsed from worry)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 here = the Director, not Jinguji."
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She asks how he knew she had hidden that she spoke with Hazuki."
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": "casual, warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'二宮院長達' = the Director and his people (staff, family circle) trust her."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

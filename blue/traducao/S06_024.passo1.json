@@ -1,0 +1,57 @@
+{
+ "summary": "Central Park, south side (night, drizzle). Same empty-pack and smoking variants as the entrance block (copies), then item notes about what is in the notebook/inventory (Imaizumi's memo on Gamou's haunts, matchbook of Jazz Club Django, SO-WHAT's card, Tsutsumi's memo with Sawaguchi's address; all ready), menus, and targets: surroundings, walkway, street lamps, buildings.",
+ "tone_profile": "Dry noir narration, rain and loneliness, past tense, short and wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0119",
+   "mood": "gloomy, wry",
+   "pacing_hint": "arrival then smoking asides (copies of S06_023); ready boxes"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0124",
+   "mood": "flat",
+   "pacing_hint": "inventory memos; first box ready"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0145",
+   "mood": "neutral",
+   "pacing_hint": "menus; walk-on lines for each destination, one is the slope down to the footbridge underpass"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0170",
+   "mood": "atmospheric",
+   "pacing_hint": "look-at targets, two-box variants"
+  }
+ ],
+ "invariants": [
+  "Memo from Imaizumi (0120) listing Gamou's haunts: now that Gamou is dead it means nothing (0121).",
+  "Walk-on line 0141: he goes down the slope to the underpass below the footbridge (歩道橋下).",
+  "Walkway target (0153): the Tokyo Metropolitan Government Building (都庁) stands some tens of meters beyond this walkway.",
+  "Ready English boxes (smoking, inventory, menus) stay exactly as given."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou is dead, so the job that produced the memo is over; flat, no grief."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "切ない = pathetic and bittersweet at once",
+   "subtext": "Nothing sadder than falling alone in a place like this."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

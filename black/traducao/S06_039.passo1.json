@@ -1,0 +1,30 @@
+{
+ "summary": "The stairs on the west side of the park, with the skyscrapers of West Shinjuku beyond. Smoking asides, item and menu text, short movement lines, and observations about the stairs and the trees.",
+ "tone_profile": "Dry, quiet noir narration; urban scenery, light musing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0031",
+   "mood": "quiet, wry",
+   "pacing_hint": "stock asides, one or two short boxes each"
+  },
+  {
+   "start_line_id": "0032",
+   "end_line_id": "0040",
+   "mood": "neutral, functional",
+   "pacing_hint": "destination menu, one line each"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0054",
+   "mood": "observant, mildly wistful",
+   "pacing_hint": "targets: two or three short boxes each"
+  }
+ ],
+ "invariants": [
+  "The scene is on the west side of the park; skyscrapers of West Shinjuku stand beyond the stairs (0000).",
+  "Destination names match the choices: Park Entrance; Park, South Side; Park, West Side."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

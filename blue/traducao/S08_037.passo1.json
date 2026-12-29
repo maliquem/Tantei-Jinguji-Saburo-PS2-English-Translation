@@ -1,0 +1,69 @@
+{
+ "summary": "Standing before the APOCALYPSE at its mooring (first and later visits). Jinguji confirms the name on the hull, notes the white streamlined cruiser, hears gulls and waves, finds a ladder like a tennis umpire's chair and decides whether to climb aboard. He cannot smoke here. Menus and surroundings.",
+ "tone_profile": "Dry noir, tense and quiet; small ironies (a white ship named Apocalypse).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "tense discovery",
+   "pacing_hint": "short exclamations then quiet"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0036",
+   "mood": "neutral menu / hesitation",
+   "pacing_hint": "flat"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0058",
+   "mood": "wary, observant, ominous beauty",
+   "pacing_hint": "slow descriptive"
+  }
+ ],
+ "invariants": [
+  "The cruiser is the APOCALYPSE (『ＡＰＯＣＡＬＹＰＳＥ』), white hull, name in blue letters; Jinguji is sure it is the right boat.",
+  "No one seems to be on board.",
+  "Boarding is by a ladder; Jinguji checks that nobody is around before climbing.",
+  "He cannot (or should not) smoke here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is about to trespass on someone's boat, so no smoking (no leaving a trace)."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "waves on the hull",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「コプッ」: onomatopoeia, a comically hollow thunk.",
+   "subtext": "'a silly sound'."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "'Revelation' (黙示録) is the meaning of the name APOCALYPSE.",
+   "subtext": "the white hull and blue lettering almost make him forget the name's meaning."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「テニスで審判が使うような梯子」: the tall chair ladder of a tennis umpire.",
+   "subtext": "high ladder leaning against the hull."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

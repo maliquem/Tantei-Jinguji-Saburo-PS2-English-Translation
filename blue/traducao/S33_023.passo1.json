@@ -1,0 +1,37 @@
+{
+ "summary": "Sushi case, photo 2: Sara's second plate is 100 yen; timestamps 19:57:48 and 19:58:23; nothing in the manager's shadow in the second view; Uchida's and Hiyoko's first plates are 100 yen.",
+ "tone_profile": "Dry descriptive observations; clipped, factual.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0024",
+   "mood": "Matter-of-fact",
+   "pacing_hint": "Evidence reports; many lines prefilled"
+  }
+ ],
+ "invariants": [
+  "Timestamps: 19:57:48 (prefilled) then 19:58:23. Sara 2nd plate 100 yen; Uchida first plate 100 yen; Hiyoko first plate 100 yen.",
+  "The second manager view shows nothing in his shadow."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "佐良が２枚目に食べた: 'Sara's second plate' (second plate eaten), not photo number."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No plate visible in manager's shadow: contrasts with 0016 (150-yen plate seen)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

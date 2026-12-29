@@ -1,0 +1,100 @@
+{
+ "summary": "Bar Kasumi, another visit with the same ready content as S13_004. Visible parts: Kasumi and Manami targets; Kasumi remarks on his wrinkled shirt (0538-0543); and Manami's two riddle sessions. Session 1 (0555-0594): 'Which hot pot do people beg you not to eat?' (0561); choices Kimchi, Kiritanpo, Oden (right, 0575), Chanko; she mocks wrong answers, Kasumi consoles him. Session 2 (0596-0622): the glasses riddle (0598); choices glasses (right), ghost, airplane, back.",
+ "tone_profile": "Warm and comic: Manami sing-song, childish, competitive; Kasumi polite, kindly teasing; Jinguji amused and resigned ('Good grief…').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0377",
+   "mood": "warm",
+   "pacing_hint": "greeting, cigarettes, item banter, bottle exchange (ready)"
+  },
+  {
+   "start_line_id": "0378",
+   "end_line_id": "0546",
+   "mood": "cosy",
+   "pacing_hint": "targets and Kasumi chat"
+  },
+  {
+   "start_line_id": "0547",
+   "end_line_id": "0552",
+   "mood": "light",
+   "pacing_hint": "Manami target"
+  },
+  {
+   "start_line_id": "0553",
+   "end_line_id": "0622",
+   "mood": "playful, comic",
+   "pacing_hint": "two riddle rounds with right and wrong replies"
+  },
+  {
+   "start_line_id": "0623",
+   "end_line_id": "0727",
+   "mood": "relaxed",
+   "pacing_hint": "jukebox, cards, darts, drinks (ready)"
+  }
+ ],
+ "invariants": [
+  "Riddle 1 (0561), recreated in English per decision: question 'Which hot pot do people beg you not to eat?'; right answer Oden Hot Pot (sounds like 'Oh, don't!', 0575, ready); wrong: Kimchi Hot Pot, Kiritanpo Hot Pot, Chanko Hot Pot (0563, 0569, 0587). Wrong-answer replies repeat: 0564-0568 = 0570-0574 = 0588-0592. The pun is never explained in the text; Jinguji only says the question was easy (0578).",
+  "Riddle 2 (0598) answer: glasses (メガネ). Wrong picks: ghost (幽霊, Manami: 'not that kind of real, it's a riddle', 0607), airplane (飛行機), back (背中); the latter two get 0610-0613 / 0616-0619 (copies). The English riddle must keep glasses as the answer, ghost as a plausible but wrong guess, and allow airplane and back as clear misses.",
+  "Kasumi's refrain: 'Mr. Jinguji must be tired' after wrong answers (0568, 0613). Keep the same sentence in all copies.",
+  "Manami: 'I'm hooked on riddles' (0555) and 'Riddle time!' (0559); Jinguji: 'Still a kid' (0556, ready), Kasumi later calls him a kid for liking them (0585).",
+  "Jinguji is in a hurry about the case but keeps the bar chat friendly; 0545-0546: he won't drink now, 'am I fretting too much about them?'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0561",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "playful, childish",
+   "register_shift": null,
+   "idiom_or_pun": "yosenabe (the answer in 0575, a mixed hot pot) hides よせ = 'stop it / don't'. Mechanism: SOUND (homophone of a command). Role: GAG (a riddle that has nothing to do with the case). The wrong answers (kimchi, kiritanpo, chanko) are real hot pots so the right one is a mild surprise.",
+   "subtext": "English rebuild fixed by decision: 'Which hot pot do people beg you not to eat?' / 'Oden Hot Pot' ('Oh, don't!'). Do not add a line that explains the pun."
+  },
+  {
+   "line_id": "0562",
+   "resolved_subject": "narration (prompt)",
+   "addressee": "the player",
+   "register_level": "menu prompt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'My answer?' introduces the four choices."
+  },
+  {
+   "line_id": "0576",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Praise for the right answer; 0578: he says the question was just easy."
+  },
+  {
+   "line_id": "0598",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "見える人には見えなくて、見えない人には見える = 'what is not seen by those who can see, but is seen by those who cannot'. Mechanism: DOUBLE MEANING of 見える (can see / be visible, show up on someone). Answer megane: those with good sight do not wear them; those with poor sight do. Role: GAG.",
+   "subtext": "A classic Japanese riddle; the English needs the same shape and the same answer (glasses)."
+  },
+  {
+   "line_id": "0607",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual, mock-offended",
+   "register_shift": null,
+   "idiom_or_pun": "そんなリアルな話じゃないの！ = 'it's not that kind of realistic story, it's a riddle!'",
+   "subtext": "Ghost is the over-literal wrong answer; Kasumi's Hee hee (0606) shows she finds it funny."
+  },
+  {
+   "line_id": "0613",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Consoling him because he must be tired; the same sentence as 0568."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

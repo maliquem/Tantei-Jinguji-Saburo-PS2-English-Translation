@@ -1,0 +1,59 @@
+{
+ "summary": "Office kitchen corner inventory: small fridge (beer, snacks, ice only), rubbish, empty cans, sink full of unwashed dishes, near-empty dish rack, trash bags, toilet door, bucket and mop, study door (soundproof; Youko used to get annoyed when he did not answer), water heater that will not light. Each target has two variants.",
+ "tone_profile": "Dry, self-mocking first-person inventory of the messy office; wry and lonely, never sentimental out loud. Short plain statements about objects; habits and thoughts in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0048",
+   "mood": "wry",
+   "pacing_hint": "menu: short object descriptions, two variants per target; each box stands alone"
+  }
+ ],
+ "invariants": [
+  "Office = Jinguji's own detective office (agency, 6th floor, also his home). Youko is his former assistant, gone for months; he calls her Youko (洋子君). Where the text says only 'she' or 'the woman who used to be my assistant', keep her unnamed.",
+  "He drinks mostly beer these days (cans, bottles, snacks) and rarely cleans; rubbish piles up with nobody to take it out. Keep the self-mocking admission, no moralizing.",
+  "Same object = same English name in every box and every block (targets are shared across S32_021-039).",
+  "Fridge: beer, snacks, ice in the freezer; he eats most meals out.",
+  "Water heater: the gas won't light, maybe just a dead battery.",
+  "Study door is soundproof; he has missed being called and annoyed Youko several times."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "調査 = the case he is working on; 戻る = stop poking at the furniture and get back to it. Pause prompt copied in every block; same English everywhere."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ツマミ = snacks that go with drinks.",
+   "subtext": "Self-mockery: a poor fridge, 'poor for my own sake'."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He means to gather the cans to throw out, yet they are scattered around the whole room: intent versus reality."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's displeasure is remembered lightly; a slight ache."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

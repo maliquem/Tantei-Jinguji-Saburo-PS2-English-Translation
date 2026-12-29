@@ -1,0 +1,74 @@
+{
+ "summary": "Day, outside Chau's apartment building at the edge of Kabukicho, a new, upscale building with auto-lock. First visit (0000-0001), return (0002-0004) or when nothing new turned up (0005). Cigarette states, thoughts, items, menu (Go Inside, King, Kabukicho, In Front of Koma Theatre); targets: surroundings, building (a guide who belongs to no gang can afford this), entrance (no resident manager), parking lot.",
+ "tone_profile": "Dry detective's eye: judging a man by where he lives; mild suspicion of Chau's wealth.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "watchful",
+   "pacing_hint": "arrival; checking whether Chau is in"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0101",
+   "mood": "focused",
+   "pacing_hint": "no-cigarette and smoking states, thoughts"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0128",
+   "mood": "neutral",
+   "pacing_hint": "items, menu, save prompt"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0150",
+   "mood": "suspicious, dry",
+   "pacing_hint": "targets: surroundings, building, entrance, parking lot"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Chau lives in apartment 403 of an upscale auto-lock building; the narrator finds it out of line for a young foreign worker (0066).",
+  "Chau is a guide in Kabukicho who belongs to no gang (0137); the narrator finds him mysterious. Do not call him a yakuza.",
+  "The narrator calls a parking lot at a building like this a real luxury (0146-0147); the cars parked are ordinary domestic compacts (0148)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji about Chau",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「今はどうだか知らないが」 = whatever his situation is now",
+   "subtext": "Chau earned enough at some point to live here; he is now a Lifeboat client"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「十億」 = one billion yen (¥1,000,000,000)",
+   "subtext": "bubble-era prices for luxury apartments in this area"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji about Chau",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ガイド」 = a street guide/tout in Kabukicho; 「どこの組にも属さない」 = belongs to no gang",
+   "subtext": "'組' = a yakuza-type group; the text does not say 'yakuza' here"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「商売がやりづらくなった」 = it has made my line of work a little harder",
+   "subtext": "the trade is detective work: tailing and getting into buildings"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,83 @@
+{
+ "summary": "In front of the Lifeboat. Emiko Asou is outside; Jinguji asks about Aiko, mentioning that Kuki told him. She answers with a tired, dejected 'I'm worn out' and walks off. Other boxes: entrance, notice board and Emiko targets, and the building description.",
+ "tone_profile": "Rainy, subdued. Emiko is not giggly here: quiet, tired. Narration muses on Shinjuku's wounded people.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "quiet, wet",
+   "pacing_hint": "entry variants; he stands in front of the Lifeboat soaked"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0262",
+   "mood": "dry, idle",
+   "pacing_hint": "smoking, items, menus, building; branches separate"
+  },
+  {
+   "start_line_id": "0263",
+   "end_line_id": "0280",
+   "mood": "sad, observant",
+   "pacing_hint": "entrance, notice board, Emiko targets"
+  },
+  {
+   "start_line_id": "0281",
+   "end_line_id": "0289",
+   "mood": "dejected",
+   "pacing_hint": "Emiko's short talk; she leaves"
+  }
+ ],
+ "invariants": [
+  "Emiko Asou has a habit of stealing; Jinguji knows it and is wary.",
+  "Jinguji says he heard from Kuki, naturally about Aiko.",
+  "Emiko is worn out; she says nothing about what she did and walks away."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "雨に濡れたスーツを気にする事もなく: he is too lost in thought to mind his soaked suit"
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "a first-time visitor",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "typo in the original",
+   "idiom_or_pun": null,
+   "subtext": "躇躊: typo for 躊躇; the intended word is 'hesitate'"
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Emiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "盗癖があった: she is a habitual thief (pickpocket)"
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Jinguji",
+   "addressee": "Emiko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "九鬼から、話は聞いた: Kuki told him; the subject of the talk is Aiko"
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Emiko",
+   "addressee": "Jinguji",
+   "register_level": "casual, subdued",
+   "register_shift": "no slang, no giggle",
+   "idiom_or_pun": null,
+   "subtext": "もう疲れちゃった: she is tired of everything; unsaid reason"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

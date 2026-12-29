@@ -1,0 +1,70 @@
+{
+ "summary": "Work-area search: Table (empty), Table Lamp, Youko's Desk, Door (study), Map (Shinjuku Ward), Whiteboard (the month's schedule).",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "plain",
+   "pacing_hint": "lamp reused"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0021",
+   "mood": "plain, wry",
+   "pacing_hint": "desk and door reuse, one new line about being called"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0026",
+   "mood": "practical",
+   "pacing_hint": "map used for tailing meetings"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0031",
+   "mood": "mildly dreading, then dry",
+   "pacing_hint": "whiteboard: schedule is light now, dreads it full"
+  }
+ ],
+ "invariants": [
+  "The Map covers Shinjuku Ward; used when discussing tailing (尾行) jobs (0023-0025).",
+  "The Whiteboard holds this month's schedule; right now nothing besides the case in hand (0028-0031)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0022",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地図 target = 'Map'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "真っ黒に埋め尽くされている = filled solid with writing; headache when busy. Do not take it as 'black' literally.",
+   "subtext": null
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "何千分の一 = a scale of 1:several thousand, vague; do not give a specific number.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

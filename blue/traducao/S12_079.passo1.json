@@ -1,0 +1,129 @@
+{
+ "summary": "Night at Hanazono Shrine, June 19. A cigarette is either missing or lit; most boxes are progress-dependent musings: Lifeboat attack, Eddie's change, Kuki's arrest, Genda tied to Lifeboat, how to get Sai talking, tracking Chau and Takashina, Maeda's tips, Chau's provocative laugh. The rest is menus and target descriptions of the shrine (surroundings, shrine, torii, komainu).",
+ "tone_profile": "Quiet, tired, reflective noir; plain past tense for narration, present for direct thought. The night shrine is calm and a little eerie.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "quiet",
+   "pacing_hint": "arrival at the dark shrine"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0013",
+   "mood": "flat",
+   "pacing_hint": "cigarette fillers"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0099",
+   "mood": "pensive, determined",
+   "pacing_hint": "short two-to-three-box musings, one per branch; many repeat in other blocks"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0166",
+   "mood": "flat",
+   "pacing_hint": "smoking remarks, map and save menus"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0188",
+   "mood": "calm, eerie",
+   "pacing_hint": "target descriptions: surroundings, shrine, torii, komainu"
+  }
+ ],
+ "invariants": [
+  "Day: this is the evening of the day after Genda's body was found; 一昨日の夜 (0057) = the night before last, when Takashina skipped his punching-bag gig and Chau skipped guiding. That absence is a clue; keep it exactly.",
+  "The five: Chau, Takashina, Yabunaka, Asou, Saiga (0047). Jinguji has their addresses (0049) and plans to visit one at a time. They are suspected of covering for each other (嘘, 口裏) but nothing else; do not reveal why.",
+  "Genda is described as 'the man Kuki is said to have killed' (0017, 0020): keep 'said to / is accused', never a flat statement, and never hint at suicide.",
+  "The 'familiar person' who is also Lifeboat-related (0051, 0053) is Youko, who is named only at 0054; keep the trailing dots at 0051 and 0053.",
+  "Chau studies at a Japanese-language school and can be met in front of it after class (0095); Chau said recently that he has become kind to homeless people (0097), so Jinguji looks for a homeless acquaintance other than Maeda (0099), i.e. Chou (0064).",
+  "Takashina works as a 殴られ屋 (a man paid to be punched) in front of the Koma Theater, at Hanazono Shrine or in Central Park (0061); Chau works as a Kabukicho guide for Club Domingo (0065-0070). Pick one English term for 殴られ屋 and use it everywhere in the group.",
+  "A shrine antique market is held on Sundays (0170); 阿吽 (a-un) explains why komainu come in pairs (0186)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "殺したとされる = 'is said to have killed'",
+   "subtext": "Hearsay framing; he does not yet believe or doubt it."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At the police station Kuki and the five met at the entrance; 'that look' (that look) is left unowned in the original (Kuki's and/or theirs). Do not choose."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド = Kabukicho street guide (touts customers to shops); 殴られ屋 = a man paid to be punched",
+   "subtext": "Both are street trades; English needs short, vivid terms and the same ones every time."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "歌舞伎町の番人 = 'the watchman of Kabukicho' (epithet for Yodobashi police)",
+   "subtext": "Light irony; Mechanism: epithet. Role: flavor."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = 'Youko' (he adds 君)",
+   "subtext": "He half remembers that Mika told him where Youko is; she too counts as Lifeboat-related."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日の夜 = the night before last",
+   "subtext": "Both men were absent that night; he relishes what excuses they will give."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "Chou",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is his memory all right...?' concerns Chou after the beating he took. Keep it a worry, not a fact."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "火を付けてくれた = 'set something alight in me'",
+   "subtext": "Chau's provoking laugh woke an old drive; the same fire image returns in S13_000/0015 (switch) and S13_001/0001 (smouldering)."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "阿吽（あうん） = a-un: the open-mouthed and closed-mouthed pair (first and last sounds); same as the Nio guardian statues. Mechanism: WRITING (reading in brackets). Role: flavor, not a clue.",
+   "subtext": "Use 'a-un' with a short gloss; 仁王像 are the guardian statues with fierce faces (0187: a charm against evil)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,95 @@
+{
+ "summary": "In front of Shinjuku Alta (the big video screen), still crowded at night. Vending machine and smoking lines, shared recap thoughts (= S08_015), smoke drifting before the giant monitor. Map choices (Alto Music, Yasukuni Street), save prompt. Descriptions: the crowd that never thins, the crossing, the Alta screen (news, volunteer-made videos), the Alto Music building.",
+ "tone_profile": "Dry, observational, city-at-night; short, fond about Shinjuku's never-sleeping crowd.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "busy",
+   "pacing_hint": "Arrival; the search for the sound"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0060",
+   "mood": "idle",
+   "pacing_hint": "Vending machine, shared recap thoughts, smoke before the monitor"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0134",
+   "mood": "neutral",
+   "pacing_hint": "Choices, save, descriptions"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense.",
+  "Boxes 0014-0053 are the shared recap thoughts (= S08_015/0022-0061).",
+  "The shop is 'Alto Music' (楽器のアルト), next to Alta: Alta/Alto gag stays (S06_042).",
+  "Map labels: In Front of Alta, Alto Music (楽器のアルト), Yasukuni Street."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「あの音」 = that sound (the melody he is chasing)",
+   "subtext": "He came here looking for it."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「時間から取り残された」 = left behind by time",
+   "subtext": "Staring at the screen he feels cut off from the world."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「楽器のアルト」 = the music shop Alto Music",
+   "subtext": "He heads there."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ＯＬ風」 = office-lady type",
+   "subtext": "A woman checking her phone, waiting for her boyfriend."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "subtext": "Shinjuku accepts every kind of person."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「不夜城」 = the city that never sleeps"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「アルタビジョン」 = the Alta screen",
+   "subtext": "The most famous monitor in Japan, probably."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "subtext": "At weekday noon a crowd gathers in front of it (a TV show, unnamed)."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「有志」 = volunteers",
+   "subtext": "Groups chip in money to air hobby videos."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "subtext": "'Alto Music' stands out among the signs by its size."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「平日だというのに」 = even though it's a weekday",
+   "subtext": "The area is lively."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

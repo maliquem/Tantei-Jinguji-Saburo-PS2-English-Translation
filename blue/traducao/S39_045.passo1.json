@@ -1,0 +1,93 @@
+{
+ "summary": "Bonus menu: 'About Drinks'. Kasumi, the owner of Bar Kasumi, talks about the drinks the regulars like: Camus (Jinguji's 'usual'), Denki Bran (Inspector Kumano's), and shandy gaff (Youko's). Closes with a reminder that drinking starts at 20. Menu: Back, Quit.",
+ "tone_profile": "Gentle, calm, courteous hostess (desu/masu), unhurried, like a bartender explaining; a light, warm closing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "welcoming",
+   "pacing_hint": "title card, welcome to Bar Kasumi, topic: drinks the customers like"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "informative, calm",
+   "pacing_hint": "Camus cognac"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0012",
+   "mood": "informative, charming",
+   "pacing_hint": "Denki Bran: inventor, bar in Asakusa, ingredients, why 'denki'"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0015",
+   "mood": "relaxed",
+   "pacing_hint": "shandy gaff"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0021",
+   "mood": "warm, gentle",
+   "pacing_hint": "find your own favorite, age reminder, goodbye, closing card, menu"
+  }
+ ],
+ "invariants": [
+  "Speaker: Kasumi, owner of Bar Kasumi. She calls Jinguji 'Mr. Jinguji', Kumano 'Inspector Kumano', Youko 'Youko' (no suffix).",
+  "Camus: a cognac brand and Jinguji's 'usual' order. Cognac is brandy from the region along the Charente river in southwestern France, north of the Bordeaux district. Camus cognac is described as full-bodied and crisp and dry.",
+  "Denki Bran: a cocktail made in Meiji 15 (1882) by Kamiya Denbei (神谷殿兵衛; the original spells his name wrongly, intended 神谷伝兵衛; she calls him a Taisho-era businessman, keep Taisho as in the game); the bar he founded still runs in Asakusa and serves it today. Ingredients: brandy, gin, dry vermouth, white curacao and wine; recipe secret. Why 'denki' (electric): in the age of Civilization and Enlightenment, naming fashionable (haikara, advanced) things 'denki-something' was the trend; it was then called 'Denki Brandy'.",
+  "Shandy gaff: a cocktail of beer and ginger ale, basic ratio 1:1, change the ratio with your mood for a different taste. It is Youko's drink.",
+  "Age reminder: drinking only after turning 20 (the Japanese legal age at the time of the game; keep 20).",
+  "0000 and 0019 are the same title card (color marks {c2}/{c0}); 0020 and 0021 are the menu: Back, Quit (labels copied from 037 and 033).",
+  "The speech runs over several boxes: open the quote in each box, close only in the last (0018)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Kasumi",
+   "addressee": "the player",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの = 'the usual', what Jinguji says when he orders",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "お飲みになる = honorific for Inspector Kumano's drinking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kamiya Denbei",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "大正時代の実業家で...明治１５年に作った = a Taisho-era businessman who made it in Meiji 15: the era clash is in the original; translate as written (bible: keep Taisho).",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "電気〜と名付ける = naming things 'denki-...' (electric-); ハイカラ = high collar, fashionable and modern; 文明開化 = Civilization and Enlightenment.",
+   "subtext": "Explain 'electric' only once; keep 'Denki Bran' as the drink's name."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "Trailing 'ah,' then a gentle reminder; light teasing tone.",
+   "idiom_or_pun": "お酒は２０歳を過ぎてから = alcohol only after you are past 20 (the Japanese age limit).",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

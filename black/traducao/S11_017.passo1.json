@@ -1,0 +1,127 @@
+{
+ "summary": "Day. Shinjuku Station, South Exit, crowded as usual. First appearance of the group's smoking thoughts: Jinguji must show Imaizumi yesterday's photos, and he reasons that the Iwabe-gumi is in the insurance murders, probably the stabbings, and is posing as the Meiji-gumi. Notebook menu, then a big screen target (mostly ready).",
+ "tone_profile": "Dry, purposeful, short sentences. Determination with a note of disgust.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "determined, wry",
+   "pacing_hint": "smoking thoughts in one-box beats; cases 0-2 are independent branches"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0073",
+   "mood": "functional menu text; ready descriptions",
+   "pacing_hint": "one box per target"
+  }
+ ],
+ "invariants": [
+  "These smoking-thought lines (0004-0019) are reused word for word in S11_018-020, 026-032 (as '='). Translate once, carefully: the group depends on them.",
+  "奴ら is 'them' (the Iwabe-gumi, only implied); 明治組の名をかたる = they use the Meiji-gumi's name to cover themselves (0018).",
+  "Hedges are original: おそらく, 多分, 間違いなさそう. Keep the same strength. Do not say Iwabe-gumi killed anyone.",
+  "Imaizumi is the one to be shown the photos; the photos are from yesterday.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "photos taken yesterday that Imaizumi has to see; 昨日 = yesterday"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "奴ら = those people, them; deliberately vague",
+   "subtext": "a hope, not a plan; 手掛かり = lead"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "正体を明かす = expose who they really are, unmask",
+   "subtext": "着実に = steadily; the group is hiding its identity"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "身を引き締める = brace oneself, tighten up",
+   "subtext": "self-address, short"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he turns the names over: the group and its boss"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "一枚噛む = have a hand in it; とやら = this so-called",
+   "subtext": "a likelihood stated firmly (間違いなさそう), about insurance murder"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "例の = that (known) case",
+   "subtext": "おそらく = probably; the stabbing case is only suspected; do not state the culprit"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "refers to an earlier scene: Imaizumi's reaction"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "刺殺された事件 = the case of the Meiji-gumi member who was stabbed",
+   "subtext": "多分 = probably; Jinguji infers what Imaizumi believes"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "名をかたる = pass oneself off under someone's name, use it falsely",
+   "subtext": "they do wrong and also pose as the Meiji-gumi; he is disgusted"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "タチが悪い = vicious, nasty, malicious",
+   "subtext": "ようだ is an inference from the facts, not a vague 'seems'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,352 @@
+{
+ "summary": "Yodobashi forensics room with Miyoshi, after Kuki's arrest. Jinguji asks if Kuki is guilty; she deflects (she only supplies data). Many optional item-showing exchanges (card, MO disk, netsuke, lighter, dog tag, nazar, bullet, keychain, Mini Cooper, cord, 100-yen lighter, ring) are comic banter. Real clues: the knife (cowhide handle, handmade, Kuki's prints), photo 1 (feet too close to the wall) and photo 2 (knife nearly perpendicular to the back), the 6-mat apartment layout, and a gap of only about 20 cm for the killer to stand.",
+ "tone_profile": "Light, teasing banter between Jinguji and sleepy, quirky Miyoshi, with a serious, quiet deduction beat in the clue sections.",
+ "beats": [
+  {
+   "start_line_id": "S11_033_0000",
+   "end_line_id": "S11_033_0017",
+   "mood": "tired greeting, tentative",
+   "pacing_hint": "short exchange; Miyoshi evades"
+  },
+  {
+   "start_line_id": "S11_033_0036",
+   "end_line_id": "S11_033_0159",
+   "mood": "playful, deadpan",
+   "pacing_hint": "each item is its own mini-scene with a punchline on the last line"
+  },
+  {
+   "start_line_id": "S11_033_0173",
+   "end_line_id": "S11_033_0188",
+   "mood": "analytical",
+   "pacing_hint": "measured, clipped lab talk"
+  },
+  {
+   "start_line_id": "S11_033_0189",
+   "end_line_id": "S11_033_0234",
+   "mood": "sharpening suspicion, then deflation",
+   "pacing_hint": "photo clue menus, then Jinguji and Miyoshi reason; ends on 'not enough proof'"
+  },
+  {
+   "start_line_id": "S11_033_0235",
+   "end_line_id": "S11_033_0283",
+   "mood": "mild, informal",
+   "pacing_hint": "target descriptions, question menu answers, lab surroundings"
+  }
+ ],
+ "invariants": [
+  "Miyoshi is a woman, forensics at Yodobashi; she says watashi; she calls him Mr. Jinguji (神宮寺さん); he calls her Miyoshi (no honorific).",
+  "Miyoshi's job is to provide data for judging, not to say guilty or not (シロかクロか).",
+  "Jinguji accepted Kuki's job (Kuki is his client now).",
+  "The knife has a cowhide handle, probably handmade; the print on it is Kuki's, 'no mistake'; prints are hard to lift from leather; it is the decisive evidence for now.",
+  "Photo 1: the corpse's feet are right near the wall although he was stabbed from behind. Angle, trousers and socks are not suspicious.",
+  "Photo 2: the knife stands almost perpendicular in the back near the heart. Only the knife angle is suspicious; its position, the clothes and the head are not.",
+  "Jinguji's point: a perpendicular knife means a horizontal thrust, but a thrust should come slightly from above given Kuki's height; he cannot rule out rigor mortis shifting the body, so no firm conclusion; not enough to clear Kuki.",
+  "Apartment: one 6-mat room, a half-mat kitchen, no bath, shared toilet; body against a wall of the six-mat room.",
+  "Near-instant death (knife tip reached the heart); the space where the killer would stand is only about 20 cm.",
+  "Jinguji's MO disk is copy-protected; Miyoshi says she could break it but has no time; he later got it opened by an acquaintance in about a day.",
+  "Netsuke: 見ザル (from Toshogu), crab, monkey trainer, dragon; Miyoshi collects netsuke; she asks for 'Bokusatsu' lighter; he can give or refuse.",
+  "The ring, the cord and the 100-yen lighter were all picked up (found) by Jinguji, not bought; the ring is not for a fiancee.",
+  "Youko's PC has only word-processing and accounting software (0273).",
+  "Miyoshi's mail is full of emoji (絵文字)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_033_0003",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "裏から = by the back way",
+   "subtext": "she is also dodging the press; 捕まったら = if caught by reporters, what would they ask"
+  },
+  {
+   "line_id": "S11_033_0005",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she knows he took Kuki's job as his client"
+  },
+  {
+   "line_id": "S11_033_0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "シロか、クロか = innocent or guilty (white or black)",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_033_0042",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "絵文字 = emoji / pictograph characters",
+   "subtext": "he finds her mail hard to read"
+  },
+  {
+   "line_id": "S11_033_0049",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それは・・・？ = 'What is that?' (about the disk he holds out), not 'what do you mean'; the ≈ hint from Aiko does not fit"
+  },
+  {
+   "line_id": "S11_033_0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ＭＯ",
+   "subtext": "keep as MO (magneto-optical disk); letter by letter"
+  },
+  {
+   "line_id": "S11_033_0064",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "プロテクト解除勝負 = contest of breaking the protection; 不戦敗 = loss by default",
+   "subtext": "playful rivalry with the unnamed acquaintance who opened the MO"
+  },
+  {
+   "line_id": "S11_033_0069",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "見ザル = see-no-evil monkey; 0071 asks about the hear- and speak-no-evil ones",
+   "subtext": "Jinguji's netsuke is the see-no-evil monkey from Toshogu; hear and speak ones are missing"
+  },
+  {
+   "line_id": "S11_033_0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "江戸時代に作られた = made in the Edo period, so no mammoth netsuke; Miyoshi's mammoth wish is a quirk"
+  },
+  {
+   "line_id": "S11_033_0080",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "あさっての方向 = looking off in another direction",
+   "subtext": "the carved monkey looks away while taking food from the trainer; 0081 'too realistic'"
+  },
+  {
+   "line_id": "S11_033_0087",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ボクサツ君 = Murder Dog Bokusatsu (decided title); the name echoes the word for beating to death",
+   "subtext": "an ugly cult character she loves; Jinguji finds it unpleasant"
+  },
+  {
+   "line_id": "S11_033_0102",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the item is back after he gave one earlier; she now says 'trends change' and she has outgrown it"
+  },
+  {
+   "line_id": "S11_033_0112",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": "ツッコミ = comic retort; どの部位だよ！ = which cut of meat is that?!",
+   "subtext": "the item is a cartoon-style meat that cannot exist; she loves it for that; 0109 Jinguji thought she was angry because of her silence"
+  },
+  {
+   "line_id": "S11_033_0116",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she hoped for his personal data; Jinguji is wary (0117 'what are you going to do?')"
+  },
+  {
+   "line_id": "S11_033_0124",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "邪視 = evil eye; nazar boncuk is a Turkish blue-eye charm",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_033_0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "火薬と炸薬 = gunpowder and the charge",
+   "subtext": "the bullet is a live-looking round with powder removed"
+  },
+  {
+   "line_id": "S11_033_0128",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "薬莢にも穴 = the casing has a hole too; 残念です because she wanted a real bullet; Jinguji picks up the dark undertone (0129)"
+  },
+  {
+   "line_id": "S11_033_0140",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "joke: her parents worry about pedestrians and other cars, not about her"
+  },
+  {
+   "line_id": "S11_033_0147",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "凶器かもしれません = might have been a weapon; dark joke offering to test it"
+  },
+  {
+   "line_id": "S11_033_0152",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "放火 = arson; same dark joke as 0147"
+  },
+  {
+   "line_id": "S11_033_0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he found the ring; not engaged. 0158 she says the recipient wouldn't know it was found; 0159 'surprisingly practical'"
+  },
+  {
+   "line_id": "S11_033_0180",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "cowhide (named in the next box)",
+   "subtext": "handle covered in leather; Kuki's wallet is leather (known in other scenes), do not mention here"
+  },
+  {
+   "line_id": "S11_033_0186",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "決定的証拠 = the print on the handle is the decisive evidence against Kuki"
+  },
+  {
+   "line_id": "S11_033_0196",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "壁のすぐ間近 = right against the wall; stabbed from behind but there would be no room for the killer to stand behind"
+  },
+  {
+   "line_id": "S11_033_0204",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "rigor mortis (in 0203)",
+   "subtext": "Miyoshi objects the body could have moved; he concedes there is no proof it did not"
+  },
+  {
+   "line_id": "S11_033_0216",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "垂直 = perpendicular to the back",
+   "subtext": "a knife perpendicular to the back means a horizontal thrust; the unfinished thought in 0217 sets up the contradiction in 0224"
+  },
+  {
+   "line_id": "S11_033_0226",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "斜め上から = from slightly above; he accounts for the height difference between the victim and Kuki and still finds it odd"
+  },
+  {
+   "line_id": "S11_033_0232",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "捜査の専門家 = an investigation specialist",
+   "subtext": "person not named; likely Kumano, but the text does not say"
+  },
+  {
+   "line_id": "S11_033_0241",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "借金の相談 = asking for a loan",
+   "subtext": "teasing hint that he is broke"
+  },
+  {
+   "line_id": "S11_033_0261",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, police slang",
+   "register_shift": null,
+   "idiom_or_pun": "ホトケさん = the body (police slang)",
+   "subtext": null
+  },
+  {
+   "line_id": "S11_033_0265",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "犯人の立つスペース = space where the killer would stand; about 20 cm, too narrow for the stab angle"
+  },
+  {
+   "line_id": "S11_033_0273",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is spoken of in the present office context (she used that PC); do not reveal why she left"
+  },
+  {
+   "line_id": "S11_033_0283",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "贅沢な探偵 = a spoiled/lucky detective",
+   "subtext": "self-mocking: few private eyes get to walk into a forensics lab"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

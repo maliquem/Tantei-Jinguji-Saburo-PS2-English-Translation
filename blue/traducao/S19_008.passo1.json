@@ -1,0 +1,140 @@
+{
+ "summary": "Outside White Road, SO-WHAT's rehearsal studio. Arrival and leaving lines vary by state: before the Lifeboat he wandered here; during the search he comes to ask SO-WHAT about Aiko; after Ren's clue he knows this is not the studio. Smoking (no machine nearby) with the shared monologue, menus, targets: surroundings, building, sign, car.",
+ "tone_profile": "Rain feels cold; melancholy, warm memory of SO-WHAT's music; self-reproach on detours.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "urgent, self-reproach",
+   "pacing_hint": "state branches, each read alone"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0139",
+   "mood": "neutral",
+   "pacing_hint": "smoking (0027-0079 = S19_005), menus"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0161",
+   "mood": "melancholy, tender",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "SO-WHAT's members do not know where Aiko is (0005, 0011).",
+  "Once Ren has told him (0006-0007, 0013, 0131), Aiko is probably at Bird in Ichigaya, not at White Road.",
+  "0008 and 0129 belong to the state before the Lifeboat: no mention of the disappearance."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "なぜか = for some reason, without meaning to",
+   "subtext": "With 0001: he should not be dawdling (pre-Lifeboat state)."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "they (SO-WHAT)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They already told him they know nothing."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "今度こそ = this time for sure",
+   "subtext": "Pre-Lifeboat state."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He left without asking them anything; self-reproach."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Aiko's whereabouts",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "という = so I'd been told (by Ren)",
+   "subtext": "Hearsay: 'likely' Bird, not certain."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一段抜かし = two steps at a time; スーツの裾 = the wet hem of my suit trousers",
+   "subtext": null
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ren already gave the clue; no need to go in."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "today's rain",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cold in feeling, not in temperature: his fear."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "time here",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "With 0143: here time runs as usual, while near the station people rushed to escape the rain."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "the building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Usually calm, today lonely: his mood."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "their smiles",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Their smiles take shape in his head and start to play music."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "the white kei car",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "愛らしく = endearing",
+   "subtext": "Cat simile: quiet echo of the stray cat at his office."
+  }
+ ],
+ "model_used": "claude-opus"
+}

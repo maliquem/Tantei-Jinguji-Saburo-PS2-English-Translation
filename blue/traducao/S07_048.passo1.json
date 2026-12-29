@@ -1,0 +1,197 @@
+{
+ "summary": "At Sawaguchi's apartment in Ichigaya (Day 6/13-ish, rainy). Non-linear: opening lines (Sawaguchi plays Eddie's unreleased take; 'Blue Over the Blue' is on it), no-smoking refusals, Jinguji's planning monologues for the Eddie hunt (visit TOKYO JAZZ FM / Tsutsumi / Sawaguchi), item-use banter with the vain, campy critic Sawaguchi (he covets everything: tape, score, album, ring, watch, whisky), notebook/save menus, and room-object descriptions (audio gear, records, posters).",
+ "tone_profile": "Dry, wry first-person Jinguji (past tense narration, present only in direct thought); polite, slightly sycophantic with Sawaguchi to keep him talking; Sawaguchi theatrical, fussy, imperious, greedy for collectibles; comic. Thoughts carry no quotes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "relieved, wry",
+   "pacing_hint": "short exchange then a sigh line"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0016",
+   "mood": "restrained",
+   "pacing_hint": "no-smoking refusal variants (fixed, already done)"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0096",
+   "mood": "resolute, tired",
+   "pacing_hint": "short monologues, each branch stands alone; day-planning and Eddie-hunt recap"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0217",
+   "mood": "comic",
+   "pacing_hint": "item shown to Sawaguchi, he covets it, Jinguji deflects politely; each item is its own short bit"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0226",
+   "mood": "neutral",
+   "pacing_hint": "menus: notebook look/don't, can't use now, save yes/no"
+  },
+  {
+   "start_line_id": "0227",
+   "end_line_id": "0263",
+   "mood": "dry, observant",
+   "pacing_hint": "look-at descriptions: Sawaguchi, tape incomplete, audio gear, records, posters"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. Branches are not read in sequence; each box must stand alone.",
+  "Sawaguchi is a man with theatrical, campy speech (decided); Jinguji says 'Mr. Sawaguchi' (澤口さん) in speech, 'Sawaguchi' in thought.",
+  "Sawaguchi's tape of Eddie is damaged and incomplete: the improvisation is mostly audible, the theme only a little (0231-0235). Jinguji secretly records it on his own recorder (0150-0158) and must not reveal his real aim/identity to Sawaguchi (0115-0116, in prepared lines).",
+  "Jinguji never sells or gives Sawaguchi anything: the items are on loan or not his (tape 0129, score 0145, album 0167).",
+  "Tsutsumi is the director at TOKYO JAZZ FM (west Shinjuku high-rise); the 'other Eddie fan' with a cruiser at Hayama is the lead for tomorrow, and Jinguji is uneasy about 'yakuza' + 'Apocalypse' (the boat) being a coincidence.",
+  "Eddie's song = 'Blue Over the Blue'; scat in 0126 is the phrase from the tape."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「やれやれ」 = series phrase 'Good grief'",
+   "subtext": "「調査完了」 means this stage (getting the take out of Sawaguchi) is done, not the whole case; later boxes say the tape is incomplete."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「急がば回れ」 = proverb 'more haste, less speed' (take the safe long way)",
+   "subtext": "He will go through music-industry people to learn Sawaguchi's temperament instead of pressing Sawaguchi directly."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "arrogant, camp",
+   "register_shift": null,
+   "idiom_or_pun": "「誰に口きいてるのよ、アンタ」 = 'who do you think you're talking to?'",
+   "subtext": "Sawaguchi bluffs: he has never been to the shop (0123 confirms)."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From Sawaguchi's wording he concludes Sawaguchi has never actually been there."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sawaguchi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'これ' he shows is the recording of Eddie's scat (not a score)."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "imperious",
+   "register_shift": null,
+   "idiom_or_pun": "「気が利かない」 = you're not very considerate/sharp",
+   "subtext": "He wants Jinguji to claim he lost the borrowed tape and hand it over."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "camp, excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eddie is famous precisely for leaving no written scores, so an Eddie score is a stunning find."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "camp",
+   "register_shift": null,
+   "idiom_or_pun": "cut-off 'もしかして・・・あた' = 'is it for me?' (あたし)",
+   "subtext": "Sawaguchi fishes for the bag as a gift; Jinguji panics at 0179, and 0180 is the complaint at being cut off. Keep the cut-off."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sawaguchi",
+   "register_level": "polite, self-deprecating",
+   "register_shift": null,
+   "idiom_or_pun": "「成金趣味」 = nouveau-riche taste",
+   "subtext": "He says the watch is gaudy; Sawaguchi loves money (0188)."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sawaguchi",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The platinum item is something he found (the ring), not his; Sawaguchi tries to grab it (0193)."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "camp, chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He drinks too much and was warned by his doctor; 0207 repeats it to Jinguji."
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "incredulous, rude",
+   "register_shift": null,
+   "idiom_or_pun": "「どこの何様よ」 = 'who the hell are you?'",
+   "subtext": "0215-0216: it was a gift, which Sawaguchi finds implausible."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "casual, camp",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'堤の奴' blames Tsutsumi and his station for the sloppy storage; the tape is worn out."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "wary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I won't sell it': he fears Jinguji wants to buy; Jinguji only wants to listen. 0240: Jinguji doesn't trust his own ears."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry joke: the neighbors would be miserable if Sawaguchi plays at a proper jazz volume nightly."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「マニアと呼ばれる所以」 = why he is called a maniac/otaku",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

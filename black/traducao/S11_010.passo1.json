@@ -1,0 +1,108 @@
+{
+ "summary": "Office at 10 p.m. Youko notices Jinguji is distracted; he sends her home. Alone, he thinks of Touko's words, decides to go to Kasumi, then a mail arrives: 'I'm at Central Park. Come right away. Touko'. He can't stop thinking about it. Menu and target boxes of the office.",
+ "tone_profile": "Quiet, uneasy, tender toward Youko, edgy about Touko; terse.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "soft then tense",
+   "pacing_hint": "short polite exchanges, then a drop into silence"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0079",
+   "mood": "wry, restless",
+   "pacing_hint": "smoking asides; menu"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0095",
+   "mood": "uneasy",
+   "pacing_hint": "one image per target"
+  }
+ ],
+ "invariants": [
+  "0013: it is ten o'clock.",
+  "0015: Touko's remembered line: in the end no one is necessary to me, I can't need anyone.",
+  "0017: he was going to go to Bar Kasumi (the bar's name is in quotes) before the mail came.",
+  "0049: the mail text: 'I'm at Central Park. Come right away. Touko'; he is bitter: what is she saying now (0051).",
+  "0070-0072: he goes out because of it: Central Park, come right away, Touko.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "worried he's lost in thought"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いつもの事だろう = 'that's normal for me'; dry deflection"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "friendly boss",
+   "register_shift": null,
+   "idiom_or_pun": "上がって構わない = you can knock off for the day",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "失礼させていただく = I'll take my leave"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Touko (remembered speech)",
+   "addressee": "Jinguji",
+   "register_level": "casual, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "所詮 = 'in the end'; about herself, left open"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『かすみ』 = the bar Kasumi"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "the mail, sent by Touko",
+   "addressee": "Jinguji",
+   "register_level": "terse text-message style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the sender's name closes the text"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今更 = 'now, of all times'; she dropped him earlier that day"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,115 @@
+{
+ "summary": "Shinjuku Station South Exit (ticket gates, lottery stand, overpass), night of June 10. Jinguji arrives either tracking Gamou or running from sirens and hiding in the crowd. Contents: cigarette echoes (shared), crowd and neon reflections on Shinjuku at night, memo, phone, where-to-go menu (lottery stand, South Exit Vision), and targets: station, road, lottery stand (where he won a million yen), overpass over Koshu Kaido.",
+ "tone_profile": "Noir, tired, observant of the night crowd; hunted but dry. A little wry about the lottery win.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "hunted, quick",
+   "pacing_hint": "arrival; three variants"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0078",
+   "mood": "mixed",
+   "pacing_hint": "cigarette echoes shared with S04_000; alternatives, not sequence"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0102",
+   "mood": "reflective, urban",
+   "pacing_hint": "crowd, faces of the street, the unreal world"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0164",
+   "mood": "weary",
+   "pacing_hint": "same smoke boxes as S04_000"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0193",
+   "mood": "cautious",
+   "pacing_hint": "memo, phone, menu"
+  },
+  {
+   "start_line_id": "0194",
+   "end_line_id": "0233",
+   "mood": "watchful, rain-damp",
+   "pacing_hint": "targets in 2-3 boxes each; leave soon"
+  }
+ ],
+ "invariants": [
+  "Gamou's apartment is in West Shinjuku and he took a taxi; the station is a poor bet (0196, 0218 in S04_004).",
+  "Jinguji won 1,000,000 yen on a scratch lottery at this stand; the stand is closed in the evening (0215-0218).",
+  "The police will soon close in; he cannot stay at the gates, which empty near the last train (0200).",
+  "He thinks about buying a ticket and leaving but there is nowhere but Shinjuku (0203-0204).",
+  "Overpass above Koshu Kaido (甲州街道) is blurred by rain (0230)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Escape route matters more than finding a cigarette vending machine."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Shinjuku's night air has its own smell'; 0083: only he feels this, wry."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only the faces change in the stream of people: why he never tires of the city."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "愛車 = beloved car",
+   "subtext": "He has not driven his car lately; it is offhand, not a plan."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Umbrellas hide him from the road; still not safe for long."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "庶民の夢 = the common people's dream",
+   "subtext": "The lottery booth as a dream shop."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary",
+   "register_shift": null,
+   "idiom_or_pun": "渡りたくても渡れない虹の橋 = a rainbow bridge you can't cross",
+   "subtext": "The overpass looks unreachable in the rain mist."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

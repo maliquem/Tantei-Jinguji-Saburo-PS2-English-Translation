@@ -1,0 +1,35 @@
+{
+ "summary": "Her phone charger: the AC adapter cord has been unplugged, only the cradle/socket stays. He explains how phone charging works and concludes she took the cord with her while away.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "deducing, explanatory",
+   "pacing_hint": "a few sentences laid out as a small lecture"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0041",
+   "mood": "stock",
+   "pacing_hint": "menu and repeats"
+  }
+ ],
+ "invariants": [
+  "The cord is missing, so she took it with her on the run (0006, 0020).",
+  "Battery: if fully charged and lightly used, about a week; with frequent use, two or three days (0007). This only says how long she can last without charging.",
+  "The 'socket' is the stand/cradle the phone sits on; the cord plugs into the phone directly for travel (0003-0005)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (explaining to himself)",
+   "addressee": null,
+   "register_level": "matter-of-fact",
+   "register_shift": "none",
+   "idiom_or_pun": "ソケット = the charging cradle/stand; あれ = that cradle",
+   "subtext": "he is reasoning, not talking to anyone"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

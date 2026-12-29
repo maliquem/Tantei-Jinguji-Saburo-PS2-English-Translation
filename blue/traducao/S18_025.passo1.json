@@ -1,0 +1,66 @@
+{
+ "summary": "Outside Seihokudai General Hospital in Ichigaya, where Eddie lies: arrival and a hurried-exit variant, smoking (no money / vending machine), shared progress thoughts, move menu, and targets (surroundings, hospital, blood donation bus).",
+ "tone_profile": "Subdued, rain-muffled; small social observations. Past tense; general facts in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "tense / urgent",
+   "pacing_hint": "two arrival variants"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0107",
+   "mood": "neutral",
+   "pacing_hint": "smoking, shared thoughts, menus"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0137",
+   "mood": "quiet",
+   "pacing_hint": "descriptions"
+  }
+ ],
+ "invariants": [
+  "Hospital name: Seihokudai General Hospital (in speech and narration)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Exit variant: holding down his impatience, he rushed out of the hospital. The reason is not given here; don't invent one."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continues in 0114: rain since morning has swallowed every other sound."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "the hospital",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "総合病院の名に恥じない = worthy of the name 'general hospital'; 'this hospital never sleeps'."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "the blood donation bus",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "のぼり = the banners/flags advertising the blood drive have been taken down; the bus is just parked."
+  }
+ ],
+ "model_used": "claude-opus"
+}

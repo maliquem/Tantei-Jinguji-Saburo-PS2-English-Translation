@@ -1,0 +1,49 @@
+{
+ "summary": "Hazuki's vanity drawers: Top Drawer, Middle Drawer, Bottom Drawer, each shown several times. First look: a hesitant peek; second look: only cosmetics, or the key borrowed from the bottom drawer.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "delicate, hesitant",
+   "pacing_hint": "peek into the top drawer: cosmetics only"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0017",
+   "mood": "delicate, hesitant",
+   "pacing_hint": "middle drawer: same"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0026",
+   "mood": "practical",
+   "pacing_hint": "bottom drawer: the key already taken; no need to open"
+  }
+ ],
+ "invariants": [
+  "Top and middle drawers hold only cosmetics (0002, 0011); no need to open them again.",
+  "He has already borrowed the key that was in the bottom drawer (0020); this is the key relocked/returned in the shared end-of-search text. He asks permission-like ('let me take a peek') rather than prying."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "self-talk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Women often keep important things in places like this': polite pretext, mildly apologetic: 'Let me have a peek…'."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "借りている = I'm borrowing it (the key); not 'took' or 'stole'. Matches 拝借 in the end-of-search text.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

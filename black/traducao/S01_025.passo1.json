@@ -1,0 +1,79 @@
+{
+ "summary": "The hospital lobby. His next step is the nurses' station on the second floor to talk to Nanami Sugihara. Smoking and phone are refused in a hospital; menu text; idle remarks on the crowd and the reception. A choice leads him up to the second floor or out.",
+ "tone_profile": "Dry noir, manners-conscious; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "dutiful, mild",
+   "pacing_hint": "short narration"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0040",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0049",
+   "mood": "observational",
+   "pacing_hint": "two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "Nanami Sugihara, a nurse, is at the nurses' station of Cardiovascular Surgery on the second floor (0000, 0048).",
+  "He does not smoke or use the phone in the hospital: manners (0003-0004, 0013).",
+  "The elevator at the back of the hall goes to the second floor (0034, 0048).",
+  "Outpatients are being called over the announcements (0002).",
+  "The hospital is crowded, perhaps because of a flu going round (0042)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず: first of all",
+   "subtext": "he sets the next step: avoid 'For now'"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "常識知らず: ignorant of common sense",
+   "subtext": "he's not so rude as to smoke here"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "人としてのマナー: manners as a person",
+   "subtext": "not just a rule, a decency"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "という話だから: so I hear",
+   "subtext": "he heard there's a flu going round"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "頑張って欲しいものだ: I hope they do well",
+   "subtext": "a friendly wish for the busy staff"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

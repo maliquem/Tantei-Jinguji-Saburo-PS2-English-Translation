@@ -1,0 +1,149 @@
+{
+ "summary": "South Exit at 6 pm. Jinguji waits for Kishi while smoking. Youko phones: Mitsuki Kitagawa has returned home with a man matching the manager's description of her boyfriend. He cannot tell which man is Kishi, so he asks Youko to call SV Staff, cancel, and get Kishi's mobile number if she can. She cancels through the agency; a man at the exit reacts to the cancellation and Jinguji confirms he is Kishi and heads to Youko.",
+ "tone_profile": "Stakeout tension under the noise of the crowd; clipped, practical phone exchanges; Jinguji dry and attentive.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "waiting, scanning the crowd",
+   "pacing_hint": "short, tense thoughts"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0093",
+   "mood": "phone/items; Youko's calls",
+   "pacing_hint": "quick dialogue, clipped"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0121",
+   "mood": "crowd and night description",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0143",
+   "mood": "watching the man, confirmation",
+   "pacing_hint": "short observational beats"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "Man at the exit: long-ish hair, a bit flashy, sharp edgy look, about 30; he keeps checking his watch; matches Yokoyama's description; he reacts to the cancellation message, so Jinguji concludes he is Kishi Kazunori.",
+  "Youko reports that Mitsuki Kitagawa came home with a man whose description matches the building manager's account of her boyfriend; Jinguji will head there.",
+  "Jinguji asks Youko to phone the number from yesterday (SV Staff) and have them tell Kishi that the appointment is off for today, and to try to get Kishi's mobile number.",
+  "Youko could not get the mobile number, so she had SV Staff relay the message to Kishi: something urgent came up, cannot come.",
+  "Jinguji photographs the man at the exit (camera)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'features match' = features given earlier"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "横山が言っていた特徴 = the description Yokoyama gave of Kishi",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まだか… = waiting for the call, not for Kishi",
+   "subtext": "遅いな likewise"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "む、電話… 来たか = the phone rings; the call he was waiting for",
+   "subtext": null
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual boss, 君",
+   "register_shift": null,
+   "idiom_or_pun": "ちょうどいい = 'good timing'; he lets her speak first",
+   "subtext": null
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "交際男性 = the man she is seeing; 管理人さん = building manager/caretaker, who described him earlier",
+   "subtext": null
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "昨日の番号 = the number she called yesterday (SV Staff); 今日は行けなくなった = the person who made the appointment cannot come",
+   "subtext": null
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "SV Staff refused to give the mobile number"
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he will watch the man's reaction"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he photographs the man he suspects is Kishi"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ドタキャン = last-minute cancellation (slang), Youko's message reaching the man",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あいつ = the man at the exit, now confirmed as Kishi Kazunori",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

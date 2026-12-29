@@ -1,0 +1,130 @@
+{
+ "summary": "2 Feb morning at the agency: Hazuki is ready to go home, thanks Youko, and Jinguji leaves with her for the director's house. A later branch: back at the office, Youko asks how it went; he says they reconciled and that he has a new job (diversion of drugs) from the director, which he must do alone; and teases about why he keeps hanging around the office.",
+ "tone_profile": "Warm, domestic, a little teasing between Jinguji and Youko; Youko polite and gently pointed.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "warm",
+   "pacing_hint": "day card then a polite send-off"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0042",
+   "mood": "wry",
+   "pacing_hint": "smoking lines and the fan joke"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0094",
+   "mood": "routine",
+   "pacing_hint": "item and menu text"
+  },
+  {
+   "start_line_id": "0095",
+   "end_line_id": "0125",
+   "mood": "gently teasing",
+   "pacing_hint": "Youko asks for news; slow, polite; ends on his silence"
+  }
+ ],
+ "invariants": [
+  "Day card text 2月2日 and the agency name: 'February 2' and 'Jinguji Detective Agency' each on its own line (no leading spaces).",
+  "Jinguji goes with Hazuki to Director Ninomiya's house; Youko wishes Hazuki luck.",
+  "Reconciliation went well; the new job is from Director Ninomiya (diversion of drugs); Youko had heard of it 'yesterday' (kept as written).",
+  "Youko is not to be involved: the nature of the investigation calls for working alone.",
+  "The vice director's office key is for use at night; Youko urges him to be careful."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "(card)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Day card: text appears with many full-width spaces for centering; do not keep spaces."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is surprised she is already ready."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants to go home quickly; a sign she is ready to reconcile."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "Hazuki",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "頑張ってね = 'hang in there' (about facing her father)",
+   "subtext": "Encouragement, not about studying."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "察しはついている = you have probably guessed",
+   "subtext": "He is giving the good news lightly."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まるくおさまった = settled smoothly",
+   "subtext": null
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "横流し = diversion of drugs",
+   "subtext": "'Yesterday' is as written (contradiction kept)."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "単独調査 = solo investigation",
+   "subtext": "He politely declines her help."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "teasing polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She half-jokes that he doesn't want to work; he rebuts."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pointed question: why does he stay at the office all the time?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

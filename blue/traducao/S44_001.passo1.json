@@ -1,0 +1,18 @@
+{
+ "summary": "Copy of S44_000 (the same lottery booth dialogue); only the 'Yeah, thanks.' boxes come prefilled.",
+ "tone_profile": "Same as S44_000.",
+ "beats": [
+  {
+   "start_line_id": "S44_001/0000",
+   "end_line_id": "S44_001/0077",
+   "mood": "same as S44_000",
+   "pacing_hint": "all boxes equal to S44_000"
+  }
+ ],
+ "invariants": [
+  "Every box equals the same-numbered S44_000 box; translate identically (the file is filled from S44_000).",
+  "Same price, prize and slang rules as S44_000."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

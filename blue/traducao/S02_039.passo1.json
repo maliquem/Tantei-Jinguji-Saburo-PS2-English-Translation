@@ -1,0 +1,93 @@
+{
+ "summary": "In front of the hostess club Pink Angels in daytime; Jinguji is reluctant to come to such a place for work. Shuttered; return at night. Menus (King, Toutensou, Koma Theatre, Kabukicho), descriptions of the surroundings, the shop, tasteless signboards and a rusty bicycle; back to focusing on Gamou.",
+ "tone_profile": "Drab daytime Kabukicho; dry humor about a hostess club by day.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "reluctant, wry",
+   "pacing_hint": "arrival; buying a pack"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0087",
+   "mood": "wry",
+   "pacing_hint": "shared thoughts"
+  },
+  {
+   "start_line_id": "0088",
+   "end_line_id": "0139",
+   "mood": "empty, wistful",
+   "pacing_hint": "daytime smoking; ready boxes"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0157",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0183",
+   "mood": "dry",
+   "pacing_hint": "description; come back at night"
+  }
+ ],
+ "invariants": [
+  "Pink Angels is closed by day; 'Go in' refused as 'the shop doesn't seem open yet' (shared with Toutensou 0144).",
+  "He will come back at night: a plan, nothing happens here.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Though it's work, I feel some resistance going to such a place': a hostess club."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Of course it's closed by day; I hadn't expected much.'"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A shuttered shop looks run down; at night it will 'betray my impression'."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Signs here have no taste; fine, they do tell the shop's name."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A rusty bicycle left outside could be stolen: 'no right to complain'; employee's or abandoned, unclear."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

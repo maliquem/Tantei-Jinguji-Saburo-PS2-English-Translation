@@ -1,0 +1,329 @@
+{
+ "summary": "Cardiovascular Surgery floor, nurses' station. Jinguji first sees Abe browbeating Nanami over a paperwork errand she never got. Later visits: Nanami is glad Hazuki is home; she feels guilty about the runaway; he probes whether she told Fumie Kitagawa about him (she did not; she mentions a grandchild who came with Fumie and is oddly relieved he missed them). Many smoking/transition lines about his plan to sneak into the Vice Director's Office tonight. Also item, move and target menus.",
+ "tone_profile": "Dry, tired noir narration in past tense; Nanami nervous, polite, a little guilty; Abe curt, arrogant, bullying. Smoking lines short and wry; hospital is no-smoking so they turn into 'can't light up, so...'.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "tense, first sight of Abe",
+   "pacing_hint": "quick, clipped Abe lines; Nanami hesitant"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0036",
+   "mood": "routine",
+   "pacing_hint": "short checks on whether Nanami is at her post"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0117",
+   "mood": "wry, planning",
+   "pacing_hint": "one-to-three-line smoking/transition notes; plan builds toward tonight"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0169",
+   "mood": "neutral UI",
+   "pacing_hint": "menus, item blurbs, Nanami warnings about phones"
+  },
+  {
+   "start_line_id": "0170",
+   "end_line_id": "0194",
+   "mood": "quiet",
+   "pacing_hint": "short target descriptions"
+  },
+  {
+   "start_line_id": "0195",
+   "end_line_id": "0209",
+   "mood": "guilty, tender",
+   "pacing_hint": "Nanami apologetic; Jinguji reassures"
+  },
+  {
+   "start_line_id": "0210",
+   "end_line_id": "0240",
+   "mood": "uneasy, probing",
+   "pacing_hint": "question and denial; slight comic slip at the end"
+  },
+  {
+   "start_line_id": "0241",
+   "end_line_id": "0251",
+   "mood": "light",
+   "pacing_hint": "observation of the ward"
+  }
+ ],
+ "invariants": [
+  "The man in 0000-0013 is Abe; he is called only 'the man' until Nanami says 'Dr. Abe' (0002). Jinguji realizes at 0003.",
+  "Abe claims he asked Nanami for papers earlier; Nanami says he asked nothing (0004-0009). He is bluffing and bullying her.",
+  "Plan: sneak into the Vice Director's Office (5th floor) tonight; needs Director Ninomiya's permission and the spare key (0067-0069, 0078).",
+  "Hospital rules: no smoking outside the lounge; cell phones must be off on this floor (pacemakers); Cardiovascular Surgery.",
+  "Fumie Kitagawa claimed a nurse told her about Jinguji. Nanami denies telling anyone (0219-0223). Only Nanami and the Ninomiyas know he is a detective; do not solve who it was.",
+  "A grandchild (gender not stated) came with Fumie; Jinguji did not meet them; Nanami is relieved and brushes it off. Keep it unexplained.",
+  "Nanami does not tell Hazuki that Abe refused treatment; Jinguji shows no suspicion of drugs to her.",
+  "BYPL (plate in the ward room) copied as is, with {c2}.",
+  "Hazuki is home; Jinguji returned her safely; Nanami heard it from Hazuki by phone (0025)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Abe, not yet named",
+   "addressee": "Nanami",
+   "register_level": "curt superior",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sugihara' with -kun to a junior: use the surname, no honorific."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Abe",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He pins an errand on her that he never gave; power play, not a real request."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Abe",
+   "addressee": "Nanami",
+   "register_level": "threatening, impatient",
+   "register_shift": null,
+   "idiom_or_pun": "'don't tell me you haven't...' (まさか~じゃないだろうな)",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Abe",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sarcastic: 'so I'm the one who's mistaken?'"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "命運を尽きさせる = bring Abe down / end his run of luck. Do not say kill or arrest; keep it as ruining him."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Hazuki (phoned Nanami); Jinguji (brought her back)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "帰して下さった = honorific 'was kind enough to bring her home'",
+   "subtext": "Nanami heard it from Hazuki by phone earlier."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has been too worried to sleep; light, grateful."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Abe's moves tonight' = Abe's night duty and what he does on it. Keep it vague, no mention of drugs."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "先生 here = Director Ninomiya (he must lend the spare key)."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'new job' is Fumie Kitagawa's request, taken in the middle of the Abe/hospital investigation."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Fumie (claimed)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "看護婦という supposedly: Fumie said a nurse told her. Identity unknown; do not imply Nanami."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": null,
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Switching a phone off in a hospital is basic manners."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cardiovascular Surgery: pacemakers and life-support equipment."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "reproachful but polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is dismayed that he ignored the rule ('how could you...')."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already gave her a card; mild teasing and hint she'd like another."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見せる = show the key to Nanami; he must not tip her off about tonight."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "根はろくでもない = rotten at the core; judgement from one glimpse."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She feels responsible: she told Hazuki about Abe, and Hazuki quarreled with her father."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Nanami",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The story about Abe' = how Abe scolded Nanami (see S03_022 0183)."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "院長先生 = Director Ninomiya, Hazuki's father."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Not only that' = Hazuki's tailing of Abe is the other cause, which he does not mention here."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Agreeing that Abe is a problem, but unwilling to say so in the open."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Over there' = the lounge; she wants privacy."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "北川さん = Fumie Kitagawa; he met her in the lobby."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あのおばあさん = Fumie; Nanami met her just before."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Only business talk' = she and Fumie spoke only about practical matters."
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お孫さん = Fumie's grandchild, gender not stated. Keep neutral."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Relief that he did not meet them, unexplained; she covers it as a mutter (ひとり言)."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "male patients",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nanami is popular with patients; Jinguji understands why."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

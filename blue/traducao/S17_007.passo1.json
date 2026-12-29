@@ -1,0 +1,370 @@
+{
+ "summary": "South Exit Vision (big screen). Jinguji arrives, buys cigarettes or not, thinks over the case (same variants as S17_005), then Youko appears (a woman's voice calls 'Boss?'). Menu: ask about Aiko or about Youko. Youko asks him to stop digging into Aiko; he explains the second job (finding Eddie's song for his bandmates, Eddie dying, Aiko hates her grandfather); he says he must know Aiko to clear or confirm his doubts; Youko is scared he will corner Aiko, he says she cannot be left to walk to the cliff edge alone. She is shopping for her move to New York next month. Also move menu, save prompt, and target descriptions (surroundings, monitor, station, buildings, Youko).",
+ "tone_profile": "Quiet and tense with Youko: polite, hurting, trailing-off sentences from her (desu/masu, 先生 = Boss), calm firmness from Jinguji. Narration dry and observational for the plaza. The Youko dialogue is the emotional center of the scene: restraint, no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "searching; sudden surprise",
+   "pacing_hint": "short; ends on Youko's voice"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0118",
+   "mood": "brooding, determined",
+   "pacing_hint": "same thought branches as S17_005"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0207",
+   "mood": "reflective, resolute",
+   "pacing_hint": "cigarette and thoughts; Youko's worry for Aiko; he decides to find SO-WHAT"
+  },
+  {
+   "start_line_id": "0208",
+   "end_line_id": "0253",
+   "mood": "observational",
+   "pacing_hint": "move menu and plaza descriptions; the Youko target is tinged with melancholy"
+  },
+  {
+   "start_line_id": "0254",
+   "end_line_id": "0303",
+   "mood": "tense, tender, strained",
+   "pacing_hint": "she pleads, he holds his ground; slow pauses; she leaves into the umbrellas"
+  },
+  {
+   "start_line_id": "0304",
+   "end_line_id": "0350",
+   "mood": "careful, wary",
+   "pacing_hint": "topic menu: Aiko or Youko; polite probing, her fear of him cornering Aiko"
+  }
+ ],
+ "invariants": [
+  "Youko does not know about Eddie until now: 'I've never heard that story' (0279). She knows about Aiko's marriage and Kuki's interference (0315) and cannot forgive it.",
+  "Jinguji got the marriage story from Kuki himself, pressed 'just now' (0313).",
+  "Jinguji will not stop investigating Aiko (0318-0319); he says he cannot suspect someone he does not know (0322).",
+  "The 'other job' (0272, 0324): finding Eddie's song for his bandmates. Eddie is unconscious and not expected to live long (0277).",
+  "Youko says Aiko's own state is getting worse by the day (0331-0334); she believes Aiko has done nothing she should feel guilty about (0335). Keep the wording exactly as vague as the original; do not hint at the truth.",
+  "Youko leaves for New York next month (0348); she is shopping to prepare.",
+  "Youko calls him 'Boss' (先生), he calls her `洋子君` = 'Youko'. She says `藍子さん` = 'Aiko'.",
+  "Kuki is called `九鬼警視` by Youko (Superintendent Kuki); his trial is near (0260)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "a woman (Youko, revealed in 0005)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`先生・・・？` she calls him Boss, hesitantly. Label 女性の声 = 'A woman's voice'."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`洋子君の藍子を心配する気持ちは痛いほどによくわかる` he understands very well how worried Youko is about Aiko."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hiding a wound does not heal it; facing the truth, even if it hurts, might. This is his reasoning for pressing on."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "SO-WHAT members",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`藍子の藍から取った` the title is taken from the 藍 (indigo) in Aiko's name.",
+   "subtext": "Say briefly that the 藍 in her name means indigo; keep “Blue Over the Blue”."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの再会 refers to his earlier unexpected reunion with Youko; do not name the earlier scene."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`その目に、心なしか迷いがあるように見える` her eyes seem unsure, or he imagines it."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "`ひどく慌てていらっしゃる` honorific; she is worried about how frantic he looks",
+   "subtext": null
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`ムキになりすぎ` getting too worked up",
+   "subtext": "He concedes a little."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`残されている時間は少ない` Eddie is dying and the trial is near; two clocks."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "`九鬼警視の裁判` Superintendent Kuki's trial",
+   "subtext": "She guesses the first meaning; 0261 he says the other job matters more."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "`もう・・・いいじゃないですか`",
+   "subtext": "She argues that the videotape already cleared doubts about Genda (the tape she brought earlier). Keep it neutral; do not hint at its truth."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`ともども` together with",
+   "subtext": "He still doubts Aiko and the Lifeboat members, all of them."
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`君` informal 'you' for Youko",
+   "subtext": null
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "`守秘義務` = confidentiality obligation",
+   "subtext": "She says she is an outsider who understands he cannot simply tell her; she asks anyway."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`彼女のおじいさん` = her grandfather (Eddie)",
+   "subtext": "He breaks confidentiality gently, since the client is the band, not Aiko."
+  },
+  {
+   "line_id": "0278",
+   "resolved_subject": "Eddie (hums)",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`彼女を想って歌を口ずさみ続けている`",
+   "subtext": "Even unconscious, Eddie keeps humming a song thinking of her (Aiko)."
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`足踏み状態` stuck, marking time",
+   "subtext": "Aiko probably knows the complete song, but will not talk."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, quiet",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`孫娘の隣で` he wants Eddie to hear the song with his granddaughter beside him."
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`先生らしいですね` that's so like you; 0285 変わってないです you haven't changed: warm, a little sad."
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`変わったさ。君が感じ取っていた通り` he agrees she had sensed he changed. Do not say when or why."
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, quiet",
+   "register_shift": null,
+   "idiom_or_pun": "`『探偵』である` 'being a detective' in quote marks",
+   "subtext": "The job is for himself too: to stay a detective."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`周達` = Chau and the others",
+   "subtext": "He thinks Aiko may be with the Lifeboat five; 0295 Youko says she is alone outside work these days."
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, reserved",
+   "register_shift": null,
+   "idiom_or_pun": "`伝えるだけでしたら`",
+   "subtext": "'If it's only passing on a message': she will do no more."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`傘の群` a crowd/cluster of umbrellas",
+   "subtext": null
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`彼女の結婚の話` Aiko's marriage; `九鬼に邪魔されている` Kuki is interfering with it."
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`もちろん知っています。だから許せないんです` she knows and that is why she cannot forgive what Kuki is doing (subject Kuki; unspoken)."
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`よく知りもしないのに疑う事などできない` he cannot even suspect someone he does not know: knowing her is the way to clear or confirm doubts."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`もう一つの依頼` = the other job (Eddie's song)",
+   "subtext": null
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The ready text is tagged to a cop in another scene; here the speaker is Youko. `でも・・・` trails off."
+  },
+  {
+   "line_id": "0335",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "`後ろめたい事なんてなにもない` nothing to feel guilty about",
+   "subtext": "She says she believes it. Keep exactly that; do not strengthen or weaken."
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`崖っぷち` cliff edge",
+   "subtext": "Leaving Aiko alone could push her over the edge."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "`踏み込まなければ、人には触れられない`",
+   "subtext": "You cannot reach a person without stepping in; he appeals to her as a former detective's assistant (0340)."
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`もう私には何も答えられません` ends the talk."
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`ニューヨークに行くための、か` he already knows about her move."
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`来月にはもう発ちます` she leaves next month; the story is still June."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

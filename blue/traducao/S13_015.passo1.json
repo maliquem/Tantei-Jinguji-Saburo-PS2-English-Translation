@@ -1,0 +1,603 @@
+{
+ "summary": "Day of the fight (Lifeboat investigation, second day). Jinguji at Takashina's apartment, then, in a morning scene, Togashi shows up beside him and Takashina stumbles out drunk. Jinguji challenges the ex-pro boxer: book tonight's three-round 'punching-bag service' at 8 p.m. in front of Koma Theatre; if Jinguji knocks him down even once, Takashina must answer his questions. Most boxes are state-dependent inner thoughts (smoking states, how the Lifeboat interviews went, no-cigarettes variants), item reactions shown to Togashi (whisky bottles, business card), menus and target descriptions of the apartment and weather.",
+ "tone_profile": "Dry first-person noir; rising fighting spirit under the cynicism; Togashi needling and ironic; Takashina curt, drunk and rough; short sentences; rainy-season gloom.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "flat, wry",
+   "pacing_hint": "arrival and no-cigarette / lighting-up variants; very short"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0059",
+   "mood": "focused, rising resolve",
+   "pacing_hint": "inner thoughts by branch: yesterday's talk with Chau, the five Lifeboat members, picking Takashina as the weak spot"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0113",
+   "mood": "wary, thoughtful",
+   "pacing_hint": "thoughts about Togashi and Takashina while smoking; many boxes are ready-made"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0165",
+   "mood": "needling banter",
+   "pacing_hint": "item reactions: Jinguji shows a memo, matchbook, card or whisky bottle; Togashi teases and warns, Jinguji deflects dryly"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0206",
+   "mood": "neutral",
+   "pacing_hint": "menus and descriptions of the old apartment, stairs and weather"
+  },
+  {
+   "start_line_id": "0207",
+   "end_line_id": "0241",
+   "mood": "tense, competitive",
+   "pacing_hint": "Togashi's jackal eyes; Togashi and Jinguji wait; Takashina appears; Togashi warns Jinguji and walks off"
+  },
+  {
+   "start_line_id": "0242",
+   "end_line_id": "0271",
+   "mood": "charged, defiant",
+   "pacing_hint": "the challenge: Jinguji stays calm, Takashina stonewalls, silence, then he goes back inside"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Boxes in different branches are not read in sequence; each stands alone.",
+  "The fight is tonight at 8 p.m. in front of Koma Theatre: three rounds of Takashina's 'punching-bag service' (殴られ屋). Jinguji does not ask for one punch to land but for one knockdown (ダウン); if he gets it, Takashina answers his questions.",
+  "Takashina does not accept in this scene: he stonewalls and goes back into his room without answering (0271). Jinguji assumes the challenge stands.",
+  "Yesterday Takashina said he would talk if Jinguji could land a punch; Jinguji reminds him (0252-0253). Jinguji boxed as an amateur in college and is a smoker out of shape.",
+  "Togashi is Jinguji's shadow, a man the player has met at Yodobashi reception; Jinguji already guesses who he is (internal affairs) and says so (0121). Togashi never names himself here.",
+  "Togashi warns that the owner of the origami (the Pale Horse) will burn Jinguji, and calls Gamou a pitiful moth (0136-0139). Do not explain who the owner is.",
+  "The five Lifeboat clients are Chau, Takashina, Saiga, Asou and Yabunaka; Jinguji thinks they have coordinated their stories and that one slip is enough to break them.",
+  "Chau's words yesterday lit a spark in Jinguji (0016-0017). The jackal-eyes remark refers to Togashi at the Yodobashi reception desk.",
+  "Gamou is dead; Imaizumi's memo is worthless now (0115). The pack-empty/vending machine/smoking variants must stay interchangeable.",
+  "Rain has not fallen for the moment but looks imminent (S13_015/0202-0206 set the weather mood)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Chau's words yesterday (S12 meeting); Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「スイッチを入れてくれた」 = flipped a switch in me (woke his drive), not literal",
+   "subtext": "gratitude to Chau for provoking him back into fighting form"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji thinking about the Lifeboat members",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「嘘で塗り固めた」 = plastered over with lies; 「付け込む隙」 = an opening to exploit",
+   "subtext": null
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "the five Lifeboat members",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「口裏を合わせている」 = have their stories lined up",
+   "subtext": "warns himself not to be fooled by surface words"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Saiga",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「下手な嘘」 = clumsy lie",
+   "subtext": "Saiga is the weak liar but all five are in on it"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Chau (not at his own apartment)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「居留守」 = pretending to be out while at home",
+   "subtext": "he suspects Chau may have been home; waiting is pointless"
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「口を割らせれば」 = make one of them talk",
+   "subtext": "only one of the five needs to crack"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "all five members",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「予防線を張っている」 = laying down defensive lines",
+   "subtext": null
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Asou and Yabunaka",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「芝居」 = act/performance, the staged talk at Lifeboat",
+   "subtext": "he can still see through that level of acting"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ほころび」 = a seam coming undone: one slip in their story",
+   "subtext": "five liars make a slip easier to find, which is their weakness"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Takashina vs Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "drunken ex-pro against an amateur handicapped by smoking and poor stamina; he half-jokes it could be an even match"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「直情的」 = acts on impulse, hot-headed",
+   "subtext": "target chosen: the most direct of the five is the weak spot"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if his guess is right (Togashi is a cop from internal affairs), Togashi will not be an enemy, but his superior attitude annoys him; do not name the guess"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Takashina (yesterday's words)",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「パンチ、一回でも」 = 'even one punch', echoing Takashina's yesterday challenge",
+   "subtext": "pride of a former pro"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「優男」 = soft-looking, handsome man; 「場数を踏んでいる」 = much experienced in rough situations",
+   "subtext": "his slight crouch means he is always ready for a fight"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji, giving his card to the man",
+   "addressee": "Togashi (label may show a generic man)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「一応、礼儀として」 = as a matter of courtesy",
+   "subtext": null
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he knows roughly who the man is (Togashi never gave a card or a name)"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, mocking",
+   "register_shift": null,
+   "idiom_or_pun": "「流石は優秀な探偵さん」 = ironic: 'so you are a smart detective'",
+   "subtext": "he does not give his card; he implies Jinguji already knows"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji has already handed him a card once; he is needling Jinguji's memory"
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, sharp",
+   "register_shift": "he addresses Jinguji as あんた while calling him 探偵さん",
+   "idiom_or_pun": null,
+   "subtext": "he is checking how much Jinguji has figured out"
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "loses his composure; switches from teasing to お前",
+   "idiom_or_pun": "「出る幕」 = occasion/role to step in: 'this is not your place'",
+   "subtext": "warning Jinguji off; detective should stay a detective"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「取り乱す」 = lose composure",
+   "subtext": "Togashi is usually cool; Jinguji notes his agitation"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, cold",
+   "register_shift": null,
+   "idiom_or_pun": "「火傷じゃすまない」 = a burn will not be the end of it (fire metaphor continues in 0137-0139)",
+   "subtext": "'the owner of that origami' means the blue Pegasus origami owner (the Pale Horse); do not identify him"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「火遊び」 = playing with fire; fire as an attraction",
+   "subtext": "he won't back off; picks up Togashi's fire metaphor"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Gamou",
+   "addressee": "Jinguji",
+   "register_level": "casual, cold",
+   "register_shift": null,
+   "idiom_or_pun": "「哀れな蛾」 = poor moth drawn to the flame; the moth is Gamou",
+   "subtext": "Gamou died after getting too close to whoever owns the origami"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「高給取り」 = a high earner",
+   "subtext": "gentle jab at Togashi's elite salary"
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "status does not decide what one drinks; even the US president drinks cola"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Canadian whisky: he hasn't had it in a while"
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「酒がないと眠れない」 = cannot sleep without drink",
+   "subtext": "insomnia from his work; Jinguji guesses 'comes with the job'"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, guarded",
+   "register_shift": null,
+   "idiom_or_pun": "「身のため」 = in your own interest",
+   "subtext": "he refuses to say what his job is and hints Jinguji might guess wrong"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "アメリカン here is American whisky (bourbon type); say 'American whisky' without naming a brand"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, wistful",
+   "register_shift": null,
+   "idiom_or_pun": "「苦いばっかりで甘くない」 = all bitter, nothing sweet",
+   "subtext": "youth remembered as bitter"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "bottle looks expensive; asks if detective work pays that well"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「人望」 = popularity/trust; 「もてる」 = popular with women",
+   "subtext": "either well-liked or a ladies' man"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "Togashi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「しがない貧乏探偵」 = a humble, poor detective",
+   "subtext": "self-mocking"
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rare bottle is not his money (the one who pays), so he is lucky; apologetic joke"
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, skeptical",
+   "register_shift": null,
+   "idiom_or_pun": "「酔狂」 = eccentric, whimsical",
+   "subtext": "he doubts anyone would just give such a bottle away"
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu text",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he cannot leave until the business with Takashina is settled; this is the 'Somewhere Else' refusal"
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Takashina's apartment",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「時代が止まった」 = time has stopped here",
+   "subtext": "an old 40-year building among new ones"
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ジャッカルの目」 = jackal's eyes",
+   "subtext": "the look Jinguji saw at the Yodobashi reception; Togashi's prey is unknown"
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「顔に何か付いてるか」 = do I have something on my face?",
+   "subtext": null
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're early, Detective'; Jinguji replies 'So are you'"
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「嘘をつけ」 = don't lie",
+   "subtext": "he says Jinguji's eyes are completely different from yesterday: the fighting spirit"
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「お出まし」 = (the person) makes an appearance, with slight irony",
+   "subtext": "Takashina is coming out"
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual-polite",
+   "register_shift": "uses 高品さん here, then drops the さん in 0248 to challenge him",
+   "idiom_or_pun": "「朝飯」 = breakfast; it is morning",
+   "subtext": "opens lightly to approach a drunk man"
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Takashina",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the man next to Jinguji is Togashi; Takashina assumes he is Jinguji's partner"
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「つれない奴」 = a cold fellow",
+   "subtext": "mock hurt at being denied as Jinguji's partner"
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual, serious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "if Takashina really lands one, Jinguji could die; Jinguji answers 'So?'"
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「学生時代の血が蘇って」 = his student-days (boxing) blood came back",
+   "subtext": "Togashi read Jinguji's change of look"
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「健闘を祈る」 = I wish you a good fight",
+   "subtext": "mild sarcasm"
+  },
+  {
+   "line_id": "0240",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina (in his head)",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「吐いてもらう」 = make him spit it out (confess)",
+   "subtext": "he will make Takashina talk tonight"
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「一杯引っかけて」 = had a drink",
+   "subtext": "drinking since morning; his eyes still shine"
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「千鳥足」 = zigzag, staggering drunk walk",
+   "subtext": null
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, blunt",
+   "register_shift": "drops さん and addresses him bare",
+   "idiom_or_pun": "「酒は抜いといてくれないか」 = please be sober",
+   "subtext": "he wants a fair fight with him sober"
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he boxed in college (amateur); tells him as a warning"
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「殴られ屋」 = the 'get punched' business: Takashina earns money by letting people punch him; 「スリー・ラウンド」 = three rounds",
+   "subtext": "he books a session for tonight"
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「一発とは言わない」 = I won't ask for even one punch (the bar was one punch; he raises it to a knockdown)",
+   "subtext": "sentence breaks off at ・・・ and continues in 0260"
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Togashi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Are you serious?' It cuts off in 0259."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual, provoking",
+   "register_shift": null,
+   "idiom_or_pun": "「先に誘ったのはあんた」 = you were the one who invited first",
+   "subtext": "'Are you running?'"
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「拳を封印しても」 = even if you seal your fists",
+   "subtext": "the body doesn't forget; Takashina still a boxer"
+  },
+  {
+   "line_id": "0269",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takashina",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "time: 8 p.m.; place: in front of Koma Theatre (the 'waiting' is Jinguji's)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

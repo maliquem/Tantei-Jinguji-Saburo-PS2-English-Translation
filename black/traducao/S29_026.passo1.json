@@ -1,0 +1,54 @@
+{
+ "summary": "Bonus-menu page listing four fan/official websites for the Jinguji series, with menu buttons Back to the Start and Finish.",
+ "tone_profile": "Plain, friendly menu text; informational, no narrator voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "neutral, informational",
+   "pacing_hint": "page by page; each site has a URL page then a description page"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0012",
+   "mood": "menu",
+   "pacing_hint": "button labels"
+  }
+ ],
+ "invariants": [
+  "URLs are full-width in Japanese; write them in plain ASCII, unchanged (www.workjam.com/jinguuji etc.), never translate them",
+  "Four sites: official series page (Work Jam), fan site by 'Fuurin-kazan' (風林火山, uses Fuurin as handle), Katsuya Terada's site (original character designer), Hikaru Takahashi's site (character designer since At Dream's End)",
+  "Each URL page and its description page share the same site title",
+  "0011 and 0012 use the fixed button wording Back to the Start / Finish"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "the fan site author, handle 風林火山",
+   "addressee": null,
+   "register_level": "polite/neutral",
+   "register_shift": null,
+   "idiom_or_pun": "風林火山 is a four-character handle (Furin-kazan, from Sun Tzu/Takeda banner); 風林 in the glossary is its short form",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Hikaru Takahashi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "『夢の終わりに』 = the series entry At Dream's End; his work covers the series from that title on"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "site title",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "丁稚君手習い絵草紙 = playful old-style title ('apprentice boy's practice picture-book'); the title is a name, a free but short English rendering or romanization is a translator call",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

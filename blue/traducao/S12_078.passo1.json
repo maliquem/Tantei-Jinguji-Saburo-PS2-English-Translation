@@ -1,0 +1,113 @@
+{
+ "summary": "Daytime, June 19. Jinguji reaches Yabunaka's flat (Heights Saitou) and finds two big young men lying in wait outside the door. He bluffs them with a low growl and a cop-style 'let's talk somewhere else'; they take him for a cop and run. He judges Yabunaka unlikely to come back. The rest is no-smoking filler, item and map menus, and target descriptions (surroundings, door, electric meter, window, the young men).",
+ "tone_profile": "Narration: dry, watchful, past tense. The two punks: rough street talk, threats. Jinguji drops into a menacing growl for 0118-0121, then back to wry narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "tense",
+   "pacing_hint": "short; a voice behind him, two big men looking down at him"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0076",
+   "mood": "flat",
+   "pacing_hint": "no-smoking fillers, item and map prompts; mostly ready boxes"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0106",
+   "mood": "watchful, dry",
+   "pacing_hint": "target descriptions, each a few short lines"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0126",
+   "mood": "tense, then comic exit",
+   "pacing_hint": "fast alternating lines; the bluff lands at 0118-0122; closing 0125-0126 is dry"
+  }
+ ],
+ "invariants": [
+  "The two young men (右の男 / 左の男) are lying in wait for Yabunaka with violent intent (0115-0117); they are not his friends (0020). Do not say who they are or what they want beyond that.",
+  "Jinguji never says he is a cop; he only talks like one (0118-0121) and the men conclude it themselves (デコスケ, 0122).",
+  "Yabunaka has a prior murder conviction (殺しのマエ, 0118). Jinguji says it as a probe ('are you connected to that?') and the men do not confirm. The 少年法 line (0117) only hints that the law shielded him: say 'whatever the Juvenile Act says', never state his age then.",
+  "Full name Kenichi Yabunaka (0113). The door is locked (0070) and the intercom is not worth pressing (0087).",
+  "Right man calls him おじさん (0108) = 'mister'; later both call him オヤジ (0120) = 'old man': keep the drop into insult.",
+  "Smoking is not allowed here: cigarette fillers are already fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the young men (unseen voice)",
+   "addressee": "Jinguji",
+   "register_level": "rough street",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hey, you...' from behind; the next line (0002) shows a pair of big men looking down at him. Do not give a number before 0002."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "right man",
+   "addressee": "Jinguji",
+   "register_level": "rough, slangy",
+   "register_shift": null,
+   "idiom_or_pun": "おじさん = 'mister' (youths addressing an older man)",
+   "subtext": "A probe: do you live here? Mildly insolent."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": "the young men",
+   "register_level": "casual, dry",
+   "register_shift": null,
+   "idiom_or_pun": "待ち合わせ (waiting to meet someone) vs 待ち伏せ (lying in wait, an ambush). Mechanism: WRITING/SOUND, two compounds that share 待ち. Role: CLUE wrapped in a dry quip (tells us these men are ambushing Yabunaka), not a stand-alone gag.",
+   "subtext": "Keep the contrast waiting-to-meet / waiting-to-jump-him; do not turn it into an explanation."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "right man",
+   "addressee": "Jinguji",
+   "register_level": "rough, threatening",
+   "register_shift": null,
+   "idiom_or_pun": "一緒に死ぬか、あいつと = 'want to die along with him?'",
+   "subtext": "A genuine threat against Yabunaka and anyone with him; fits the ambush."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "left man",
+   "addressee": "Jinguji (about Yabunaka)",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "少年法だか何だか知らねーが = 'Juvenile Act or whatever'",
+   "subtext": "They will not let Yabunaka off even if the law protected him. Do not state that he was a minor."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "addressee": "the young men",
+   "register_level": "gruff, probing",
+   "register_shift": "drops to a growl (0119)",
+   "idiom_or_pun": "殺しのマエ = a murder record (マエ = 前科, prior conviction)",
+   "subtext": "He is fishing for the link between them and Yabunaka's old crime (revenge?). Trailing dots show him thinking aloud."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "the young men",
+   "register_level": "cop-like",
+   "register_shift": null,
+   "idiom_or_pun": "場所変えて、ゆっくり聞こうか？ = 'shall we take this elsewhere and talk it over?'",
+   "subtext": "A bluff, the classic police invitation; it is what makes left man shout \"cop!\" in the next box."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "left man",
+   "addressee": "his mate",
+   "register_level": "slang",
+   "register_shift": null,
+   "idiom_or_pun": "デコスケ = old street slang for police (derogatory)",
+   "subtext": "Panic. Mechanism: slang. Role: shows the bluff worked."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

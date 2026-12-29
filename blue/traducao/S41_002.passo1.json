@@ -1,0 +1,990 @@
+{
+ "summary": "Interview scene at Toyama's one-man formwork workshop. Jinguji, posing as a cop, tries to get Aiko Hibino's past out of Toyama, her hostile old friend. The player picks a target and verb (Smoke, Ask, Praise, Stay Silent, Calm Down, Threaten, Items, Look, Move). Toyama's mood moves through four states (case 0 furious, 1 suspicious, 2 bored/irritated, 3 almost won over) and a timer ('se' branches) ends the talk when he walks off. Most bad moves end with him kicking lumber and Jinguji leaving to try again later. Boxes are branches, not a sequence.",
+ "tone_profile": "Rough, gruff street comedy. Toyama: blunt, swearing, proud, loyal to Aiko, hates cops. Jinguji: dry, self-mocking narration in the past tense ('Not smart of me...'); polite, slightly stiff when speaking to Toyama. Short boxes, many repeated mood-feedback lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wary, tense",
+   "pacing_hint": "short opening; the narration after each reply tells the player how Toyama feels"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0048",
+   "mood": "tense, comic",
+   "pacing_hint": "Smoke: lighting up in a lumber shop; Toyama snaps, then the timer cases walk him off"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0171",
+   "mood": "guarded, then softening",
+   "pacing_hint": "Ask about Aiko: silence, then the choice tree (her past; interest / trouble / can't say) with truth, lies and a retraction"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0271",
+   "mood": "irritated, grudging",
+   "pacing_hint": "Ask about Toyama himself and about his time: small talk he refuses, then two choices (keep it short / dig in)"
+  },
+  {
+   "start_line_id": "0272",
+   "end_line_id": "0348",
+   "mood": "prickly, comic",
+   "pacing_hint": "Praise: flattery about his coveralls, looks, leadership, age, and then Aiko; each backfires a little differently"
+  },
+  {
+   "start_line_id": "0349",
+   "end_line_id": "0428",
+   "mood": "awkward, then conciliatory",
+   "pacing_hint": "Stay Silent (Toyama cracks first), then Calm Down (apology; the best case wins him over)"
+  },
+  {
+   "start_line_id": "0429",
+   "end_line_id": "0437",
+   "mood": "explosive",
+   "pacing_hint": "Threaten: Jinguji bluffs, Toyama blows up"
+  },
+  {
+   "start_line_id": "0438",
+   "end_line_id": "0545",
+   "mood": "comic, bluffing",
+   "pacing_hint": "Items: Jinguji keeps up the cop act and tries offering money (100 / 1,000 / 10,000 / 100,000 yen); Toyama takes it as an insult or a bribe; if Jinguji lacks the money, he gives up"
+  },
+  {
+   "start_line_id": "0546",
+   "end_line_id": "0578",
+   "mood": "observant",
+   "pacing_hint": "Look: Jinguji's read of Toyama's mood; the empty, dusty workshop"
+  },
+  {
+   "start_line_id": "0579",
+   "end_line_id": "0592",
+   "mood": "dismissive",
+   "pacing_hint": "Move: Jinguji leaves politely; Toyama's last words depend on his mood"
+  }
+ ],
+ "invariants": [
+  "Toyama thinks Jinguji is a cop (マッポ, 刑事). Jinguji never says he is a private detective in this scene and decides not to hand over his business card (0439-0440). He never says he is not a cop either.",
+  "Jinguji's claims 'I personally am interested in her' (0067) and 'she has caused trouble again' (0077) are lies or bluffs. In 0098 he retracts the earlier claim ('forget what I said, it was a lie'). In 0129 he repeats the retracted claim and Toyama calls it out (0130).",
+  "Toyama will not talk if he thinks Jinguji is a threat to Aiko (0071, 0314-0315, 0322). He already knows her past and says she has long since paid for her crime (0065). He talks only if he believes it will not hurt her (0147-0148).",
+  "Toyama owns the workshop and works alone: 'president and only employee' (0225). If he is taken in, work stops and the place goes under (0413). No one else is there (0565).",
+  "The workshop is full of lumber and wood dust: smoking is forbidden (0018, 0029, 0034) and Jinguji has no cigarettes in the 'no cigarettes' case (0015).",
+  "Toyama refuses money in every case: 100 yen (0445), 1,000 yen (0469), 10,000 yen (0498, 0506), 100,000 yen (0520, 0528). If Jinguji does not have the amount, he gives up (0463-0465, 0487-0489, 0510-0511, 0532-0533).",
+  "The timer: 'もうこんな時間か' means Toyama has run out of patience and leaves the floor; each of four mood cases has its own exit (0039-0046 and copies). After that Jinguji leaves (0047-0048).",
+  "Jinguji's pretended identity is a bluff: 'It's better to bluff a little with this type' (0439).",
+  "Amounts of money are in yen and spelled out: 100 yen, 1,000 yen, 10,000 yen, 100,000 yen.",
+  "Menu verbs (alvo): タバコ吸う, 聞く, ほめる, 黙る, なだめる, 脅す, 持ち物, 見る, 移動; sub-menus and choices keep the same English everywhere they repeat. 0592 is already fixed as 'Hold Off'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narrating, thinking)",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I have to get information about Aiko Hibino out of this man too.' 'too' (も) means he has asked others before."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "silent glare",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A wordless stare written as '…'. Keep as an ellipsis; copies (0052, 0055, 0068 and others) reuse it."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji (taken for a cop)",
+   "register_level": "rude, street",
+   "register_shift": null,
+   "idiom_or_pun": "マッポ = street slang for cops (like 'the fuzz', 'pigs'); mildly insulting",
+   "subtext": "He says he has nothing to tell cops. Not a technical word: use rough slang that a young blue-collar American would use (cops, not 'police officers')."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Toyama",
+   "addressee": "himself, muttering",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is undecided whether to talk. Not a refusal: 'Hmm, what to do.'"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'One more push should do it.' Toyama has relaxed."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu target. 'Smoke' (short; target limit ~10 glyphs). Not 'Smoke a cigarette' ."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has no cigarettes on him. Not 'there's no smoking'."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "'Nothing to do about it; forget it for now.' Do not write 'It can't be helped'."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't light up here! Can't you see the lumber around you? What if there's a fire?' Open quote; the closing quote is missing in the data (and in similar boxes 0070-0071, 0092, 0130); the speech goes on in the next box."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Toyama",
+   "addressee": "himself and Jinguji",
+   "register_level": "very rude, explosive",
+   "register_shift": null,
+   "idiom_or_pun": "胸くそ悪ぃ = 'this makes me sick'",
+   "subtext": "The standard blow-up line, repeated everywhere. 'Damn it, I can't stand this! I'm done dealing with cops!' Repeats ~25 times: keep the same English each time."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "火に油を注ぐ = add fuel to the fire",
+   "subtext": "Whatever he does now only makes it worse. Dry self-reproach."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない",
+   "subtext": "'Better come back when Toyama has cooled off.' Not 'It can't be helped'."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Cut it out! Can't you see what's around you?'"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji (taken for a cop)",
+   "register_level": "sarcastic, rude",
+   "register_shift": null,
+   "idiom_or_pun": "暇そうだな、あんた = 'You must have time on your hands'",
+   "subtext": "He mocks him for acting idle, then reminds him: no open flames here, to be exact."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "sulky, rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm holding off too, so you hold off too' (implies he smokes and is not allowed to). Sawdust could catch fire."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Toyama",
+   "addressee": "himself",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Is it that time already?' Triggers the timer exits. The box has no closing quote because the speech goes on into the case boxes."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "WRONG SPEAKER LABEL: the speaker is 戸山 but the text is Jinguji's thought, no quotation marks. Translate as narration/thought with no quotes. Same for 0048 (narration: 'I had no choice but to leave Toyama's workshop') and all their copies (0170-0171, 0213-0214, 0310-0311, 0347-0348, 0382-0383, 0427-0428, 0544-0545, 0562-0563, 0577-0578)."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu questions: 'About Aiko' (0050), 'About Toyama' (0172), 'About the Time' (0215). Short; question limit ~27 characters."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual, measured",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'd like you to tell me about Aiko Hibino.' 日比野藍子さん = Ms. Hibino / Aiko Hibino. Full name, a polite way to say it; he calls her '-san' because he poses as a stranger."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, wary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do you want me to say about Aiko?' He calls her 藍子 by first name: close friend."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choices: 'Aiko Now' / 'Aiko's Past' / 'I'm interested in her' / 'She caused trouble' / 'Can't say why'. These are player choices that become Jinguji's lines; use short phrases, Title Case, <= 30 characters."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He barely keeps in touch with her these days: 'Ask someone else.' Not an act: he truly knows little about her present."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's not that I don't know it…' (he knows her past) then 0064: 'But why should I answer that now, of all times?' Open quotes in 0063, 0064 and 0065: one speech across three boxes."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": "罪を償う = to pay for a crime; served her sentence",
+   "subtext": "'Aiko paid for it a long time ago. So why?' Fact: she did time (or paid for her crime) long ago. Do not specify what the crime was."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A LIE (personal interest in her, as a pretext). 'I'm personally interested in her, so I've been looking into her.' The scene reads it as a romantic/personal interest; do not clarify."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "very rude",
+   "register_shift": null,
+   "idiom_or_pun": "職権乱用 = abuse of authority; ボケ = idiot",
+   "subtext": "'Like hell I will, idiot! Using your badge for personal business!' He assumes a cop is misusing his position to get close to a woman."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "very rude, threatening",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Listen. Don't use dirty tricks to get close to Aiko. Not if you don't want me to kill you.' A figure of speech (threat), not literal."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "また問題を起こしてくれて = 'has gone and caused trouble again' (ironic)",
+   "subtext": "A BLUFF/LIE (retracted in 0098). 'Again' means she had trouble before, which Toyama knows."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "casual, stunned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're kidding. Aiko, again?' Shock, not anger. 0080's wordless reaction is ≈ Jinguji's '…' and must stay '…'."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm afraid so.' (Lying; guilty tone.) Do not make it a bare 'Yes.'"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, firm",
+   "register_shift": null,
+   "idiom_or_pun": "ダチ = buddy, pal; 売る = sell out",
+   "subtext": "'Sorry, but I can't help. I'm not in the habit of selling out an old friend.' The old friend is Aiko."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Go home. Now. No matter what the cops do to me, I won't say a word.'"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "公にする = make public",
+   "subtext": "'Sorry, I can't say why. It's not something we can make public yet.' A police-style evasion."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassurance: it does not directly concern her; she will not be harmed if he talks. 'I guarantee it.' The reassurance is a half-truth."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "マッポらしい口上 = 'typical cop spiel'",
+   "subtext": "Two boxes: 'Hmph. Typical cop talk.' then 0093 'Well, I'll believe you, for now. But Aiko's story… what to do.' Open quote in 0092 and 0093 continues."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Toyama (his gaze)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He glances between his unfinished work and Jinguji's face: deciding whether to talk."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm not helping with anything fishy.' This comes after Jinguji said 'I'm interested in her' in an earlier turn: Toyama suspects the personal-interest line."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "RETRACTION: 'Forget what I told you earlier. It was a lie.' Mind the previous turn: the lie was the personal-interest story or the trouble story, whichever the player chose."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, confused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Huh? Then why are you looking into Aiko?'"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So, I really am interested in her…' (repeating the lie after retracting it: a blunder). Toyama's reaction 0113: 'You're persistent! I said no!'"
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "very rude",
+   "register_shift": null,
+   "idiom_or_pun": "しつけえ = persistent, annoying",
+   "subtext": "'You never give up, do you, you jerk? I said I won't!'"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, blunt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This copy differs from 0083 by one word (なにされようと vs 何されようと): translate like 0083 with the same English."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "angry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Huh? You just said that wasn't it! What's with you?' Jinguji took back the 'trouble' claim a moment ago, then repeated it (0129)."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, resigned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You want to hear about Aiko's past, right? I get it…' He has decided to talk, reluctantly."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, serious",
+   "register_shift": null,
+   "idiom_or_pun": "ヤバい事になる = get into trouble",
+   "subtext": "'You swear Aiko won't be in trouble if I talk?' Condition for talking."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do you do here, Toyama?' 戸山さん used: 'Mr. Toyama' is acceptable (polite probing) or just 'Toyama'. Keep the same form in 0224."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'How's work? Going well?' Small talk to warm him up."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "very rude",
+   "register_shift": null,
+   "idiom_or_pun": "つけ上がる = get cocky",
+   "subtext": "'I don't have time for your chitchat! Give a cop an inch and he takes a mile.' 0183 continues the speech."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "茶飲み話 = tea-time chat, idle chatter",
+   "subtext": "'Why do I have to answer that? I'm not into having tea and chatting with cops.'"
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "舌の根も渇かねえうちに = 'before the words are even cold'",
+   "subtext": "'Didn't YOU say earlier you wouldn't waste his time with idle talk (the promise to keep it short)? And here you are chatting.' Subject of 言ってなかったか is Jinguji (あんた)."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "時間は大丈夫か = 'Do you have time? Can you spare the time?'",
+   "subtext": "NOT 'What time is it?' It asks whether Toyama has time for a talk. Same in 0219 (今、時間は？ = 'Got a minute now?') and 0222. Toyama's answers (0217, 0220, 0223) are about his availability: 0217 'I don't have time', 0220 'It's not that I don't have any'."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, sarcastic, proud",
+   "register_shift": null,
+   "idiom_or_pun": "猫の額 = 'cat's forehead': a tiny space/plot; 社長兼たった一人の社員 = 'the president and the one and only employee'",
+   "subtext": "Self-deprecating humor: his workshop is tiny, he is boss and sole worker. Use an English idiom for tiny (a 'hole in the wall' / 'postage stamp'), but avoid the word 'cat' only if the English needs it; the cat in the glossary is not relevant."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I see. Then…' leads into the two choices (0227, 0233). Open quote in 0226 and in 0242; the choice follows."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choices: 'Keep It Short' / 'Stay As Long As It Takes' (30 characters). Jinguji's lines 0228 and 0234 repeat the choice in full sentences. 0228 'I'll keep it as short as I can. I'll keep the interruption to a minimum.' 0234 'I'll stay as long as it takes. I'm not leaving until I've heard everything.' The second is a pushy line that infuriates Toyama (0235: 'You said it!')."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toyama's attitude says 'as it should be', but he looks at Jinguji again instead of looking away: progress."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't you need to get back to work soon?' This is a polite worry; Toyama takes it as a hint (0257 'If I can go back, I will'); 0258 Jinguji: 'That's not what I meant…'. 'Do you need to get back to work?' must not sound like a dismissal."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "つなぎ = coveralls/jumpsuit (work overalls)",
+   "subtext": "Compliment: 'Nice coveralls. They suit you.' Toyama takes it as flattery (世辞)."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Good-looking guy. You must be popular.' Toyama: 'I'm not! Sorry about that! Are you rubbing it in?' Sensitive point: his love life."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "very rude",
+   "register_shift": null,
+   "idiom_or_pun": "なめんじゃねえぞ = 'don't mess with me'",
+   "subtext": "'You think flattering me will make me talk?'"
+  },
+  {
+   "line_id": "0287",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "人望 = popularity/trust among people",
+   "subtext": "Praise: 'You look like someone people trust. A natural leader.' Toyama: 'No need to force yourself. We're both getting tired.'"
+  },
+  {
+   "line_id": "0294",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Running a company at your age. Impressive.' (社長 = owner/president of a company.) Toyama: 'It's a micro company (超零細)... cops' flattery is always fishy.'"
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Ms. Hibino is quite a beauty. Don't you think so?' Toyama's reaction 0314-0315 is protective: 'You're not planning something against Aiko, are you? If you do, I'll make you pay.'"
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "very rude, threatening",
+   "register_shift": null,
+   "idiom_or_pun": "タダじゃおかねえ = 'I won't let you off easy'",
+   "subtext": "A threat. 'Remember that!'"
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": "スケベ心 = lecherous intentions",
+   "subtext": "'You don't have your eye on Aiko, do you?' Jinguji: 'Of course not…'. Toyama: 'Yeah, right. Sounds fishy.'"
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, weary",
+   "register_shift": null,
+   "idiom_or_pun": "いろんな意味でな = 'in more ways than one'",
+   "subtext": "'Sure, Aiko is a good-looking woman. But she's not one you should mess with. In more ways than one.' Hints that she is dangerous/off-limits without saying why."
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "silence",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silent treatment: three lines of ellipses growing longer in 0351-0352 (both speakers). Keep each box an ellipsis; the lengths grow (12, 15/18, 15/18/21 dots in the original); in English just keep them visibly growing, within one box if needed."
+  },
+  {
+   "line_id": "0353",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, giving in",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Say something. I'll talk to you a little…' He cracks first (根負け)."
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't just go quiet on me. Say something.'"
+  },
+  {
+   "line_id": "0365",
+   "resolved_subject": "Toyama",
+   "addressee": "himself",
+   "register_level": "yawn",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A yawn: 'Haaah…'."
+  },
+  {
+   "line_id": "0370",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can I get back to work soon?' Jinguji: 'No, that would be a problem…'. Toyama: 'Then say something.'"
+  },
+  {
+   "line_id": "0385",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If I did something to offend you, I'm sorry. I apologize.' Calming him down. (なだめる = soothe, placate; as a target use 'Calm Down'.)"
+  },
+  {
+   "line_id": "0400",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji said 'sorry to bother you at work'. Toyama: 'Damn right it's bad. So are you going to leave quietly?' Jinguji: 'No, I can't do that…' Toyama: 'Tch.'"
+  },
+  {
+   "line_id": "0410",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "gruff, softening",
+   "register_shift": "Becomes friendly: from here Toyama speaks more casually and says だんな (0412) = 'mister/sir'",
+   "idiom_or_pun": "頭下げんなよ = 'don't bow your head / no need to grovel'",
+   "subtext": "Five boxes of one speech (0410-0414); open quotes in each, the last closes. 'Don't grovel, it's embarrassing. I see you're considerate, even to a nobody like me. For a cop you're not bad.'"
+  },
+  {
+   "line_id": "0412",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "だんな = sir/mister (ironic or respectful, here half-joking)",
+   "subtext": "'Keep it short, sir. Like I said, I run this place alone.' Use 'mister' or 'pal'; not 'boss' (the glossary 'boss' is for Chau)."
+  },
+  {
+   "line_id": "0413",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "引っ張られる = to be hauled in (to the station)",
+   "subtext": "'If I'm taken in, work stops and this place goes under, just like that.' Toyama is ready to talk if it is short."
+  },
+  {
+   "line_id": "0414",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "ヤバイ話 = shady stuff; 昔話 = old stories",
+   "subtext": "'I might say some shady things, but let's call them old stories. Let that slide.' Jinguji: 'Sure, I promise.'"
+  },
+  {
+   "line_id": "0416",
+   "resolved_subject": "Toyama's manner / Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is finally relieved at Toyama's unexpectedly friendly tone. 'At last' (ようやく) is real relief."
+  },
+  {
+   "line_id": "0430",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "menacing, curt",
+   "register_shift": "drops 戸山さん for bare 戸山",
+   "idiom_or_pun": "ひねり潰す = crush like a bug",
+   "subtext": "A bluff in a 'cop' voice (ドスをきかせた声 = menacing voice in 0431): 'Toyama, you don't care what happens to this workshop? It'd be easy for me to crush a place like this.' Jinguji does not use '-san'; Toyama replies 'ordinary citizen' (一般市民) and 'bring it on'."
+  },
+  {
+   "line_id": "0433",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "furious",
+   "register_shift": null,
+   "idiom_or_pun": "上等じゃねえか = 'fine, bring it on'; やれるもんならやってみろ = 'go ahead and try'",
+   "subtext": "'You'd threaten an ordinary citizen? Bring it on! Try it if you can!'"
+  },
+  {
+   "line_id": "0439",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "ハッタリ = bluff",
+   "subtext": "'With a type like this it's better to bluff a bit.' Not about money yet."
+  },
+  {
+   "line_id": "0440",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "刑事のフリ = pretending to be a (police) detective",
+   "subtext": "'If I hand over my business card it'll be harder to get him talking. Better to stay a cop.' 刑事 here = police detective, not 'private detective'. Use 'cop'/'police detective'. 名刺 = business card."
+  },
+  {
+   "line_id": "0441",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "いくら = 'how much' here (the glossary entry 'salmon roe' is wrong for this block)",
+   "subtext": "'How much should I give Toyama?' Then the amount choices (0442, 0466, 0490, 0512): 100 yen, 1,000 yen, 10,000 yen, 100,000 yen, and 'Never Mind'/'Forget It' (やめる, 0534; not 'Quit')."
+  },
+  {
+   "line_id": "0444",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": "なんとかならないか = 'can't we work something out?'",
+   "subtext": "A bribe offer with a tone of a cop asking a favor: 'Can't you do something with this?' Not: 'Please take this.'"
+  },
+  {
+   "line_id": "0445",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "very rude",
+   "register_shift": null,
+   "idiom_or_pun": "なるわけねえだろ、クソがっ = 'Like hell that'd do anything, damn it'",
+   "subtext": "Reaction to any amount in the 'furious' case (case 0)."
+  },
+  {
+   "line_id": "0451",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "quiet, menacing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Hey… are you making fun of me? You are, aren't you? Definitely.' Quiet and dangerous (0452)."
+  },
+  {
+   "line_id": "0455",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "cold, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "貧乏人 = poor man; 金に飛びつく = jump at money",
+   "subtext": "'Do I look that poor, like I'd jump at that kind of money? I see…' Insult at the small sum."
+  },
+  {
+   "line_id": "0459",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "weary, rude",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I don't want it. Put your hand away.'"
+  },
+  {
+   "line_id": "0463",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I dug through my change purse to hand it to Toyama. But…' (が・・・ = but…). Next box: he doesn't even have 100 yen: 'Nothing... not even a hundred yen... what a mess.' He gives up."
+  },
+  {
+   "line_id": "0498",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "furious",
+   "register_shift": null,
+   "idiom_or_pun": "このクズ野郎 = you scum",
+   "subtext": "'Are you kidding? Cops don't do that! You piece of scum!' The bribe is seen as unlawful, not as an insult for being small. (Glossary: クズ = scum is Kuki's insult but the word is the same here.)"
+  },
+  {
+   "line_id": "0502",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "買収 = bribery",
+   "subtext": "'A bribe, huh. You're one rotten cop.' Quiet disgust."
+  },
+  {
+   "line_id": "0506",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "weary, proud",
+   "register_shift": null,
+   "idiom_or_pun": "汚ねぇ金 = dirty money",
+   "subtext": "'I'm not so hard up that I'd jump at dirty money like that.' Not poor, not tempted."
+  },
+  {
+   "line_id": "0532",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Did I have a hundred thousand?' A wry second look into the wallet; then 'no, I didn't. Better give up on this.'"
+  },
+  {
+   "line_id": "0548",
+   "resolved_subject": "Jinguji (observing Toyama)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "狂犬 = mad dog",
+   "subtext": "Look: 'Toyama is glaring at me like a mad dog… one more drop of oil and he'd explode.' Each of four cases describes the mood."
+  },
+  {
+   "line_id": "0550",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I can see how he's always treated the police.' (He has had bad run-ins with cops before.)"
+  },
+  {
+   "line_id": "0565",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No one's here besides us.' Next box: no machine noise; an almost eerie quiet."
+  },
+  {
+   "line_id": "0567",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sawdust everywhere; 'it would be rough for people with dust allergies.'"
+  },
+  {
+   "line_id": "0579",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Menu: 移動 = 'Move' (target); 0580 is the prompt 'Stop talking and leave?'; 0581 choice 出る = 'Leave'; 0592 やめておく = Hold Off (ready)."
+  },
+  {
+   "line_id": "0582",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "ラチが明かない = getting nowhere",
+   "subtext": "'Talking like this gets us nowhere. Better to pull back and come again later.'"
+  },
+  {
+   "line_id": "0583",
+   "resolved_subject": "Jinguji",
+   "addressee": "Toyama",
+   "register_level": "polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An excuse: 'Sorry, I just remembered something. I'll come back later.' He does not mention Aiko."
+  },
+  {
+   "line_id": "0584",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji (leaving)",
+   "register_level": "very rude",
+   "register_shift": null,
+   "idiom_or_pun": "なめてんじゃねえぞ = 'don't mess with me'",
+   "subtext": "'What the hell was that about? Don't screw with me!' Jinguji hears it at his back (0585)."
+  },
+  {
+   "line_id": "0586",
+   "resolved_subject": "Toyama",
+   "addressee": "Jinguji",
+   "register_level": "rude, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Four endings by mood: 0584 furious; 0586 'Oh, is that so? Then get lost. Don't come back.'; 0588 'Huh… fine, whatever. Man, wasted time on a pain.'; 0590 casual: 'Is that so? Well, cops are busy too, I guess.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

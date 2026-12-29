@@ -1,0 +1,40 @@
+{
+ "summary": "The south-exit ticket gate of Shinjuku Station on Koshu Kaido, June 20. Fillers, thought branches, map choices (White Road, Takashina's house, Somewhere Else), and target descriptions: station, road, lottery booth, surroundings. The lottery booth gets the jokes ('the secret to winning is: first, buy a ticket', 0145).",
+ "tone_profile": "Urban, dry, mildly sardonic about crowds and construction.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "dingy",
+   "pacing_hint": "arrival amid exhaust"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0127",
+   "mood": "resolute",
+   "pacing_hint": "fillers, thought branches, items, menus"
+  },
+  {
+   "start_line_id": "0128",
+   "end_line_id": "0152",
+   "mood": "wry",
+   "pacing_hint": "targets: station, road, lottery booth, surroundings"
+  }
+ ],
+ "invariants": [
+  "The gate is one of the most crowded in the station (0151).",
+  "Koshu Kaido and a south-exit expansion project (0139): real places."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration, dry",
+   "register_shift": null,
+   "idiom_or_pun": "『まず買う事』 = 'step one: buy a ticket'",
+   "subtext": "Mocks magazine winners' 'secrets'. Mechanism: none. Role: GAG."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

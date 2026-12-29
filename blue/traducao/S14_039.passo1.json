@@ -1,0 +1,17 @@
+{
+ "summary": "Kabukicho by day, crowd (not raining). Unready: arrival, a few lines about the weather, and the shop lines in the targets. Mostly ready.",
+ "tone_profile": "City at day, wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0155",
+   "mood": "lively, wry",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Place: Kabukicho; target shops include Garandou (an old shop once in Nakano)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

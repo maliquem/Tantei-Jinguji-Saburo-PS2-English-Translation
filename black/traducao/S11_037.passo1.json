@@ -1,0 +1,105 @@
+{
+ "summary": "Night, park plaza. Same search and deduction (repeated from S11_036). Calling her phone works: he hears her phone ring nearby and shouts her name. Trees and streetlight targets are mostly ready.",
+ "tone_profile": "Tense, urgent. Short and sharp when he shouts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "tense, analytical",
+   "pacing_hint": "repeats S11_036 reasoning ('=')"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0070",
+   "mood": "functional, then urgent",
+   "pacing_hint": "call branch: 0041-0045 build to a shout"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0088",
+   "mood": "tense",
+   "pacing_hint": "one box per beat"
+  }
+ ],
+ "invariants": [
+  "The smoking-thought reasoning repeats S11_036 ('=').",
+  "In the call branch he hears her phone ring (0042-0043). He shouts 'Touko!' repeatedly (0044-0045): he uses her given name when he panics, not Himuro.",
+  "Trees (0081-0084): from where he stands he can't tell if she is there; going into the bushes would take too long.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he calls her name to himself; not yet panicked"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he realizes the sound is her phone; exclamation, not a question"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko (not present, unseen)",
+   "register_level": "urgent, rough shouting",
+   "register_shift": "given name in a shout; he normally addresses her as Himuro",
+   "idiom_or_pun": "どこだっ = where are you?!",
+   "subtext": "raw fear; the shout builds from 0044 to 0045"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": "shouting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a final shout of her name; short"
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he can't tell from here; ここから = from this distance"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "thinks of going into the bushes, then drops it in 0083"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "efficiency again, same as 0016"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same thought, shorter, for the branch where he's already seen it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,95 @@
+{
+ "summary": "Outside White Road, the music studio (SO-WHAT's rehearsal place, near the south exit, second floor). Jinguji's excited mind brought him here, or he leaves feeling his muscles loosened by the old men's smiles before the fight. Pack variants, reflections, menus; targets: surroundings (quiet, unlike the station), building (guitar-logo sign, ground-floor parking, studio on the second floor), sign, and a kei car.",
+ "tone_profile": "Calm, warm, slightly melancholy; the quiet jazz-musician corner of Shinjuku.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "pensive",
+   "pacing_hint": "arrival; or after visiting, muscles relaxed by their smiles"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0124",
+   "mood": "flat, wry",
+   "pacing_hint": "pack states, day-2 thoughts (duplicates), ready boxes, menus"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0146",
+   "mood": "quiet, descriptive",
+   "pacing_hint": "quiet surroundings, building, sign, car"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). White Road is a studio where the old SO-WHAT members rehearse; the studio is on the second floor above a ground-floor parking area.",
+  "0001 only occurs after visiting the studio: the old men's smiles have loosened his tension before the fight with Takashina.",
+  "0145: the kei car is a one-box van about the size of 'the old Mini'; the Mini is Jinguji's own car (no maintenance); no brand is implied for the van."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「高ぶった心」 = his excited, worked-up mind",
+   "subtext": "he arrived without realizing it"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji; the old men of SO-WHAT",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「ほどけた」 = loosened/unknotted",
+   "subtext": "he is tense because of the fight with Takashina; their smiles relax his muscles"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "choice 中に入る = go into the studio"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "surroundings",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「夜の帳」 = the veil of night",
+   "subtext": "even quieter than daytime; noise seems absorbed"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "the building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "nothing outside shows a studio is inside except the sign"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "the building",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the studio is on the 2nd floor; other floors are probably other tenants (guess)"
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「車上荒らし」 = car break-in thief",
+   "subtext": "he won't stare at others' cars to avoid being taken for a thief"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

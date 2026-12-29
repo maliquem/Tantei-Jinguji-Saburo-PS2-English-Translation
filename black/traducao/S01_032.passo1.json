@@ -1,0 +1,123 @@
+{
+ "summary": "Jinguji stands in front of the Ninomiya General Hospital after dark. The outpatient desk is closed and entering would draw attention, so he considers other places. Mostly stock smoking asides, item texts and idle remarks about the cold and the building.",
+ "tone_profile": "Dry, first-person, self-mocking about smoking; quiet night mood. Menu and item texts neutral.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "wry, chilly",
+   "pacing_hint": "one thought per box"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0049",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one box each"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0060",
+   "mood": "quiet, observational",
+   "pacing_hint": "one or two short boxes per target"
+  }
+ ],
+ "invariants": [
+  "The outpatient hours are over and the hospital is closed; going in at this hour might draw attention, so he does not (0043).",
+  "The option 二宮彰男宅 leads to the director's house, which is just behind the hospital (0045).",
+  "The exterior was recently repaired; Jinguji remembers being here before when it was shabbier (0055-0056).",
+  "He buys a pack at a vending machine near here (0004)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "イヤに = unusually",
+   "subtext": "He blames the wind for the sting"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He worries about 二宮葉月 catching a cold; the full name is narration, not a title"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "堂に入る = become polished at",
+   "subtext": "A self-mocking joke about his smoking technique"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecation: nothing to be praised for"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders if the building itself makes it feel colder"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人間としてのマナー = basic manners as a human being",
+   "subtext": "Wry exaggeration"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遠慮しておこう = better hold off",
+   "subtext": "Polite reluctance in narration, not a refusal to anyone"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slightly too late for a visit; the narration shows he knows it"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "雑然とした中に身を置いている者 = someone who lives amid clutter",
+   "subtext": "Self-mockery about his messy surroundings"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "都心 = in the city",
+   "subtext": "Loose; the hospital is in Meidaimae, Setagaya, so do not insist on 'central'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

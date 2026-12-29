@@ -1,0 +1,49 @@
+{
+ "summary": "Outside Studio Bird in Ichigaya once Jinguji knows where Aiko is: arrival, the shared smoking monologue (= S19_023), move menu ('Go Inside': into the studio full of Aiko's memories), and generic street targets (crowds, shops, sign, Garandou) carried over from a street template.",
+ "tone_profile": "Urgent, terse; one tender line at the door.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "urgent",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0115",
+   "mood": "urgent",
+   "pacing_hint": "smoking, shared monologue, menus"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0127",
+   "mood": "flat",
+   "pacing_hint": "street targets, one-liners"
+  }
+ ],
+ "invariants": [
+  "Studio Bird is where “Blue Over the Blue” was made; Aiko is inside.",
+  "Garandou appears as a target from the template: translate as written, no explanation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0111",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "藍子の思い出が詰まった = packed with Aiko's memories",
+   "subtext": "Her family's memories: grandfather and father recorded here."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's Garandou.' Follows the ready 0126."
+  }
+ ],
+ "model_used": "claude-opus"
+}

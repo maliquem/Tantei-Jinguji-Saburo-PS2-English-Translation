@@ -1,0 +1,83 @@
+{
+ "summary": "Jinguji arrives at the Shinjuku Station West Exit bus terminal, thinking how to handle Toyama. Cigarette-buying variants (one where he has no money), the same state-dependent reflections as S10_012 (copies), then descriptions of the surroundings, station building, traffic circle and highway buses.",
+ "tone_profile": "Dry noir narration, short sentences, light self-irony, busy city sounds after the rain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "overcast, thoughtful",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "wry",
+   "pacing_hint": "quick, variants"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0054",
+   "mood": "brooding (copies of S10_012)",
+   "pacing_hint": "short boxes"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0120",
+   "mood": "idle, functional",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0145",
+   "mood": "observational, quietly hopeful after the rain",
+   "pacing_hint": "slow"
+  }
+ ],
+ "invariants": [
+  "Location: Shinjuku Station West Exit, in front of the bus terminal; sky is gloomy at the start, the rain has stopped.",
+  "0000 and 0001 are alternates for the same moment; 0001 says he is thinking how to deal with Toyama.",
+  "0002-0004: one variant where he has no money for a pack; other variants: he buys his usual red-pack Marlboros at a nearby vending machine.",
+  "0013-0053 repeat the S10_012 reflections.",
+  "Rotary: taxi stand and parking underground, local buses above ground, highway bus terminal a bit farther away (0135-0136).",
+  "0126: if the weather holds, the homeless people will be back soon."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「煙草を買う程度のお金も持ち合わせていなかった」 = he did not have even enough money for a pack",
+   "subtext": "State variant (broke); 0004 まいったな is wry, not tragic."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「いつもの赤いパッケージ」 = the usual red pack (Marlboro)",
+   "subtext": null
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「早く傘から解放されたい」 = wants to be free of umbrellas",
+   "subtext": "Wish for the rainy season to end."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「少なくとも雨よりかはマシ」 = at least better than rain",
+   "subtext": "Relief at noise instead of rain; keep modest."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

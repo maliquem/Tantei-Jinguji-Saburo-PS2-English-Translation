@@ -1,0 +1,92 @@
+{
+ "summary": "Hospital elevator hall, 2nd floor, and the elevator itself. Smoking/transition lines repeat those of the nurses' station and lounge. Menus for moving to the Director's Office, Vice Director's Office (5th floor), nurses' station, lounge, hallway or downstairs; Up/Down buttons; short descriptions of the elevator and buttons.",
+ "tone_profile": "Dry and wry, past tense; mostly short housekeeping notes. Light idle musing about a movie.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0097",
+   "mood": "wry, planning",
+   "pacing_hint": "short transition lines mirroring earlier scenes"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0136",
+   "mood": "neutral UI",
+   "pacing_hint": "menus and item blurbs"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0147",
+   "mood": "idle",
+   "pacing_hint": "short target descriptions"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0164",
+   "mood": "neutral UI",
+   "pacing_hint": "button and floor menus"
+  }
+ ],
+ "invariants": [
+  "Director's Office and Vice Director's Office are both on the 5th floor; elevator runs from the 1st to the 5th floor.",
+  "He has already heard enough from Director Ninomiya, so returning is pointless once that is done (0125, 0151).",
+  "Same strands as S03_021/S03_022: plan to sneak into the Vice Director's Office tonight; nurse who told Fumie about him; Takehiko Kitagawa's chart."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0044",
+   "resolved_subject": "Director Ninomiya",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I hope he's in his room'; prepared 0045 uses 'they', check consistency."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Would like a smoke but the place makes it impossible."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Checking the location of the Vice Director's Office in advance for tonight."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Vague memory of a movie set in an elevator; no title given. Do not invent one."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wheelchair-height control panel."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Where on the 5th floor?' menu: Director's Office or Vice Director's Office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

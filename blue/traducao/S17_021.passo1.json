@@ -1,0 +1,28 @@
+{
+ "summary": "In front of the Koma Theatre in the rain; nearly all boxes ready. Unready: a stray thought about a movie poster, and the 'not now' note.",
+ "tone_profile": "Dry, brief, wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0197",
+   "mood": "dry, idle",
+   "pacing_hint": "smoking thoughts, menu boxes and passerby targets; branches separate"
+  }
+ ],
+ "invariants": [
+  "He is at the front of Koma Theatre.",
+  "He has no cash for cigarettes in the first smoking branch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いかん、いかん: he scolds himself for getting distracted by a movie poster"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

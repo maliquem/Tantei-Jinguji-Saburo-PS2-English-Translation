@@ -1,0 +1,171 @@
+{
+ "summary": "Inside the antique shop Garandou (owner Kankichi Hanada, old and folksy). Jinguji shows his card and recalls the Eiji Hosokawa case; the owner explains what he buys and at what price for each item (record, flexi disc, bag, watch, netsuke, lighter, wallet, ring, whisky, cord), refuses stolen goods, hints that a keychain could please someone, and, if Jinguji has collected enough items, gives the password MISY. Descriptions of the shop, antiques, record rack, display shelf and the owner.",
+ "tone_profile": "Old, warm, gruff shopkeeper (じゃ/おる/お主); Jinguji speaks plainly, almost casually, to him (an old acquaintance), unlike his polite register with Tsutsumi. Light humor about swords next to designer bags and price tags.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "warm",
+   "pacing_hint": "entering; the owner's greeting"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0097",
+   "mood": "dry",
+   "pacing_hint": "no-smoking variants"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0132",
+   "mood": "friendly, gruff",
+   "pacing_hint": "card, Eiji Hosokawa, machines, records"
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0301",
+   "mood": "businesslike, comic",
+   "pacing_hint": "appraisal lines per item, 2-8 boxes each"
+  },
+  {
+   "start_line_id": "0302",
+   "end_line_id": "0318",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0319",
+   "end_line_id": "0358",
+   "mood": "wry, curious",
+   "pacing_hint": "shop, antiques, owner, password scene, record rack, display shelf"
+  }
+ ],
+ "invariants": [
+  "The owner is the manager (店長) Kankichi Hanada, old; he already has Jinguji's card. He knew Jinguji through the old Eiji Hosokawa case and 'Eiji and his son still visit'.",
+  "The shop buys items at half the purchase price and refuses stolen goods ('I'll hand you to the police').",
+  "Keychain hint: this kind of item is wanted by certain people; giving it away might bring something good (Chou later).",
+  "The ring is platinum, women's; without an appraisal certificate or proof of purchase he won't buy it.",
+  "Password: {c2}MISY{c0} (letters copied, never explained). Jinguji asks what it means; the owner says 'work it out yourself'.",
+  "Jinguji's watch / netsuke / ring / whisky etc. are the same item names as in other blocks of the group (glossary).",
+  "Garandou is a pawn and antique shop (Kabukicho) whose owner wears sunglasses (0328)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "the owner",
+   "register_level": "plain/casual",
+   "register_shift": "casual to an old man he knows",
+   "idiom_or_pun": null,
+   "subtext": "Keep casual, not the polite Tsutsumi register."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": "the owner",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「細川英二さんの一件」",
+   "subtext": "'The Eiji Hosokawa matter': an earlier case of Jinguji's from the series; do not explain."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned, gruff",
+   "register_shift": null,
+   "idiom_or_pun": "「お主」 = archaic 'you'",
+   "subtext": "He suddenly remembers: 'You're that detective from back then!'"
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "「懇意にして貰っておって」",
+   "subtext": "Eiji is still on friendly terms and visits with his son."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "「仕事に影響がでるんじゃないか」",
+   "subtext": "He warns that selling his work machine would hurt Jinguji's job."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "stern",
+   "register_shift": null,
+   "idiom_or_pun": "「警察に突き出す」 = 'hand you over to the police'",
+   "subtext": "A warning about stolen goods; ironic given Jinguji's situation."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "「何かいい事があるかもしれんぞ」",
+   "subtext": "A hint to give the keychain to someone who wants it."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "gruff humor",
+   "register_shift": null,
+   "idiom_or_pun": "「私が金を貰いたいくらいじゃわい」",
+   "subtext": "About the cord: 'I should be paid to take it'."
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "「鑑定書もなく」 = no appraisal certificate",
+   "subtext": "Without proof of purchase it might be stolen property."
+  },
+  {
+   "line_id": "0336",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "「持ち物」",
+   "subtext": "持ち物 = Jinguji's belongings: in 0334 the owner praises how complete his set is (よくそこまで揃えた); no more explanation."
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "the owner",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "「合い言葉」 = password",
+   "subtext": "Copy {c2}MISY{c0} letter by letter."
+  },
+  {
+   "line_id": "0323",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「ブランドバッグは骨董品とは言わないだろう」",
+   "subtext": "Designer bags are not antiques."
+  },
+  {
+   "line_id": "0355",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "comic",
+   "register_shift": null,
+   "idiom_or_pun": "「一、十、百、千、万、十万、百万」",
+   "subtext": "He counts the zeros on the price tag up to a million yen; in English count naturally (one, ten, hundred, thousand…)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,38 @@
+{
+ "summary": "Nitta Auto Repair is shuttered for the night. Jinguji can choose where to go next: Mitsuki's apartment or Takehiko's (Shimizusou). Surroundings and sign descriptions.",
+ "tone_profile": "Dry, observant, evening.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0056",
+   "mood": "closed-for-the-night",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Business hours are over; the shutter is down.",
+  "No vending machine nearby for cigarettes.",
+  "Mitsuki lives at Sun Royal Okubo; Takehiko lived at Shimizusou."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "サンロイヤル大久保 is Mitsuki's building"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "という = hearsay: he has not seen the place as Takehiko's home beyond what he was told; keep a light 'supposedly'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

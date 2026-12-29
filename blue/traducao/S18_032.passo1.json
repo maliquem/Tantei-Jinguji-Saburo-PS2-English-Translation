@@ -1,0 +1,168 @@
+{
+ "summary": "The Lifeboat conference room. Empty-room variant; a later variant with Mika alone, red-eyed ('Such idiots…'); and the confrontation: Aiko and the group wait in silence, resigned, their hostility gone. Jinguji had hoped his deduction was wrong. Aiko, voice trembling, asks what he wants to tell them; he says it: 'The victim… no, Teruyoshi Genda killed himself. And you all knew it.'",
+ "tone_profile": "Heavy, hushed, restrained; the revelation spoken plainly and quietly, no triumph. Mika's line is grief, not anger. Past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "hushed",
+   "pacing_hint": "arrival variants: empty room / facing them / Mika alone"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0130",
+   "mood": "neutral",
+   "pacing_hint": "smoking, shared thoughts, menus"
+  },
+  {
+   "start_line_id": "0131",
+   "end_line_id": "0161",
+   "mood": "bleak, then oppressive when the group is there",
+   "pacing_hint": "room descriptions; caso 1 versions have the group present"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0173",
+   "mood": "sad",
+   "pacing_hint": "Mika, short lines"
+  },
+  {
+   "start_line_id": "0174",
+   "end_line_id": "0180",
+   "mood": "dread, self-doubt",
+   "pacing_hint": "his reluctant certainty"
+  },
+  {
+   "start_line_id": "0181",
+   "end_line_id": "0185",
+   "mood": "revelation",
+   "pacing_hint": "long silence, Aiko's prompt, his resolve, then one plain sentence"
+  }
+ ],
+ "invariants": [
+  "0185: Genda's death was suicide and the group knew it. Jinguji corrects himself from 'the victim' to Genda's full name: keep the correction.",
+  "Jinguji does this for Aiko and the others, not for Kuki (0180).",
+  "Mika was not part of the plan; she grieves for her friends (0170, and S18_034/0044).",
+  "The group no longer shows the hostility they had toward Jinguji until yesterday (0141)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "藍子達の待つ = Aiko and the others were waiting for him (he had called ahead). Continues in 0003: 'and faced them'."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Later variant: only Mika is left, head bowed (after the others have gone with the police)."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "everyone gathered",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Resigned, sad faces: they already sense what he will say."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "the group",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "昨日まであった俺への敵意 = the hostility they showed him up to yesterday is gone."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji (guess)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "以前見たカウンセリング = the counseling session he saw earlier (on the video / at the Lifeboat)."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "仲間 = her friends/comrades at the Lifeboat. Her honesty makes her care more than most."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Mika",
+   "addressee": "nobody (about her friends)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ホントにバカ = 'Such idiots, really…' aimed at Aiko and the group out of love, not at Jinguji."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Target label 藍子達 = Aiko and the others; must fit the target limit (~14 letters), e.g. a short label like 'Aiko's Group'."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "All the way here he kept trying to prove his own deduction wrong; he didn't want it to be true."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "the group",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "覚悟ができた = they've braced themselves for what's coming."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女達 = Aiko and her group (mixed group, named after her). He tells himself this is for them, not for Kuki."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お話というのは… = 'What you wanted to tell us…' She asked for it; her voice shakes (0183)."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Genda",
+   "addressee": "Aiko and the group (君達)",
+   "register_level": "plain",
+   "register_shift": "quiet, firm",
+   "idiom_or_pun": null,
+   "subtext": "被害者・・・いや = he stops himself: a suicide is no 'victim'. Plain statement, no accusation: 'And you all knew it.'"
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,325 @@
+{
+ "summary": "Seihokudai General Hospital lobby, day, first part of the Eddie job. Jinguji comes to see Eddie's attending doctor; nurse Shimizu (a fan of SO-WHAT) meets him, takes him to see Eddie and then to Dr. Ishigami. Most boxes are non-sequential branches: smoking-refusal asides (shared with the other scenes of the group), Shimizu's chat when he shows an item (matchbook, tape, sheet music, jazz magazine, records, bag, ring), item descriptions, menus, and flavor text for lobby targets.",
+ "tone_profile": "Dry first-person noir narration, short self-mocking asides about not smoking; Shimizu warm, chatty, polite, a little starstruck; Jinguji polite with her.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "quiet, wary",
+   "pacing_hint": "arrival in the lobby; looks for Shimizu on a return visit; she is waiting for him in the last branch"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0101",
+   "mood": "idle, wry",
+   "pacing_hint": "one or two short boxes each; refusals to smoke in a hospital plus reflections; no plot, each variant stands alone"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0177",
+   "mood": "light, warm banter",
+   "pacing_hint": "Shimizu reacts to each item Jinguji shows; short exchanges, some gentle comedy (card repeat, star-struck fan, bag and ring misunderstandings)"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0200",
+   "mood": "neutral",
+   "pacing_hint": "item descriptions, notebook and phone prompts, menus, save prompt"
+  },
+  {
+   "start_line_id": "0201",
+   "end_line_id": "0233",
+   "mood": "observational",
+   "pacing_hint": "lobby targets (surroundings, display board, reception); at the reception Shimizu is called and introduces herself"
+  },
+  {
+   "start_line_id": "0234",
+   "end_line_id": "0270",
+   "mood": "warm, hopeful",
+   "pacing_hint": "Shimizu: appearance, her fandom, offer to help; Jinguji asks to see Eddie first; after the doctor's talk, the jazz-miracle exchange"
+  },
+  {
+   "start_line_id": "0271",
+   "end_line_id": "0277",
+   "mood": "neutral",
+   "pacing_hint": "internal-medicine exam room flavor text"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Boxes of different branches are not read in sequence; each stands on its own.",
+  "Hospital = Seihokudai General Hospital (Ichigaya). Both spellings in the text (西北大学総合病院, 西北大総合病院) are the same hospital. Eddie = Masakuni Edo, in a coma here.",
+  "Shimizu is Eddie's nurse (ward nurse) and a fan of SO-WHAT. She has already received Jinguji's business card once (0105).",
+  "The woman who stared at Eddie with a frozen face (0030-0031) is unnamed; do not name or characterize her.",
+  "'Yesterday's incident' (0021, 0069, 0073) and 'last night' (0060): keep vague, no named event.",
+  "Jinguji does not smoke in the hospital; the smoking boxes mean it is not allowed here, he is not out of cigarettes.",
+  "The matchbook is from Jazz Club Django, where SO-WHAT play live (Shimizu's 'that shop', 0109-0111).",
+  "The tape holds Eddie's scat recorded in the ICU while he was unconscious (0117-0119); the other tape is blank (0136) or damaged (0138-0141).",
+  "The ring is a woman's ring Jinguji found, not a wedding ring; Jinguji is single (0170). Keep the finder/loser of the ring gender-neutral (0175-0176).",
+  "The motto 'jazz works miracles' (0267) must read the same as in S06_039 0254 and 0196.",
+  "Eddie's phrase and the song search are the client's job (SO-WHAT); nothing here names the song."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He already knows Shimizu from an earlier visit and hopes to run into her; she is not in the lobby."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence cut off on purpose: he starts to light up, then remembers (0018). Prefilled English stops at 'I lit a...'."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "目覚めの一服 = the first cigarette after waking",
+   "subtext": "The cigarette tastes bad because of the previous day's events; shared box, also used outside the hospital."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "an unnamed woman at Eddie's bedside",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Frozen expression; Jinguji wonders who she is. Keep her unnamed and without gender-specific detail beyond 'woman'."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "所長 = head of the agency",
+   "subtext": "She reads the card and notes he is the head; light flattery, not a title he uses."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, chatty",
+   "register_shift": null,
+   "idiom_or_pun": "名刺は何枚頂いても困りません = one can never have too many cards",
+   "subtext": "She waves off his embarrassment at handing a second card."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That shop' is Jazz Club Django on the matchbook; the line is cut off after 'shop'."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "SO-WHAT play live there and she has gone several times: first sign she is a fan."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'ICU' is the intensive care unit (uppercase ASCII); 'なんでも' = 'apparently', he is passing on what he was told."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eddie should be unconscious, so the recording puzzles her; she calls him 'Eddie' like a fan."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Shimizu",
+   "addressee": "herself / Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "出待ち = waiting at the stage door for a band",
+   "subtext": "Starstruck: she jokes she might wait outside for the band. The line trails off."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ミーハー = starstruck fan",
+   "subtext": "He refuses to show the client's contact card and teases her gently."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "捜査 = investigation (used loosely, he is not police)",
+   "subtext": "He borrowed the magazine from someone and does not say who."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, excited",
+   "register_shift": "stammering, breathless",
+   "idiom_or_pun": "幻のレコード = legendary, nearly unobtainable record",
+   "subtext": "She has recognized Eddie's rare record; it is borrowed (0148), so he will not play it."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This is a different record, one Jinguji bought to study jazz; do not mix it with the rare record of 0144."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She assumes the bag is a present for a woman."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "jokey",
+   "register_shift": null,
+   "idiom_or_pun": "私にはエディという人が = I already have Eddie",
+   "subtext": "Fan joke: she is devoted to Eddie, so she is not hitting on Jinguji. Not a real romance."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He bought the bag at an acquaintance's shop and does not know it is a name brand."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She guesses he takes his (wedding) ring off while working; he is not married, so this is a misunderstanding."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'落とした方' = whoever lost it, gender unmarked in Japanese; stay neutral."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He agrees: 'That's right…' / 'You're right…'. The prefilled English ('Yes, he did…') is wrong for this box (wrong sentence and gender); fix in pass 2 if it can be overridden."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Phone menu refusal: using a cell phone in a hospital is not a good idea."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch before meeting the doctor: he does not even know yet which doctor handles Eddie, so he cannot pick a doctors' room."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "reception staff (off-screen)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Names of pharmaceutical companies are called out for company reps (non-patient visitors); he notes they are names he has heard before."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "the nurse who answers the page",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First box is labelled 'nurse' because Jinguji has not yet been told her name; she is Shimizu from 0227. In the following boxes 看護師 and 清水 are the same person."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ふくよか = full-figured",
+   "subtext": "Kind remark about a plump build suggesting a gentle personality; keep it affectionate, not mocking."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": "slips into casual 俺 for one phrase, then back to desu/masu",
+   "idiom_or_pun": null,
+   "subtext": "'Me too, though I only just became a fan': warm moment of common ground."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "self-correction",
+   "idiom_or_pun": null,
+   "subtext": "She says 'Eddie' like a fan, then corrects to 'Mr. Edo' (the formal patient name), embarrassed. 0255 repeats the same slip-and-correction from Jinguji."
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ジャズが起こす奇跡 = the miracle jazz can work (the band's motto)",
+   "subtext": "He promises to try to wake Eddie with the song; same motto as S06_039 0254."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

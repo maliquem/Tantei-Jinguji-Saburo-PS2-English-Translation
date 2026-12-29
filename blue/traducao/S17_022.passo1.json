@@ -1,0 +1,112 @@
+{
+ "summary": "In front of Seihokudai General Hospital in Ichigaya. In the first branch Jinguji, mulling over what Shimizu told him, steps outside and sees Aiko walking in the rain with no umbrella; at 'Aiko...?' she bolts. He follows by Mini along Yasukuni Street; she has taken a taxi toward Shinjuku. Rest are target descriptions (surroundings, hospital, entrance, blood bus) and menus.",
+ "tone_profile": "Urgent, rainy, restrained; narration turns to idle musing on hospitals and illness when he lingers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "sudden, tense",
+   "pacing_hint": "the chance meeting: Aiko recognized, Aiko flees"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0162",
+   "mood": "dry, restless",
+   "pacing_hint": "smoking thoughts; branches separate"
+  },
+  {
+   "start_line_id": "0163",
+   "end_line_id": "0356",
+   "mood": "urgent",
+   "pacing_hint": "item remarks and menus; every refusal says chase Aiko first; 0342-0348 the car chase in the rain"
+  },
+  {
+   "start_line_id": "0357",
+   "end_line_id": "0418",
+   "mood": "idle, reflective",
+   "pacing_hint": "target descriptions; each has an 'in a hurry' variant"
+  }
+ ],
+ "invariants": [
+  "Aiko has visited Eddie several times.",
+  "At 'Aiko...?' she turns and runs into the rain; she then takes a taxi toward Shinjuku and Jinguji follows in his own car along Yasukuni Street.",
+  "Aiko did not go into the hospital.",
+  "Jinguji wonders why she ran from him and from Eddie.",
+  "Gamou is dead, so the memo about his haunts is useless now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "清水に聞いた話を、反復しつつ: he replays Shimizu's account of the visitor in his head as he walks out"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aiko",
+   "register_level": "tentative, casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "藍子・・・か？: not sure it is her at first; first time he calls her by given name to her face"
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "typo",
+   "idiom_or_pun": null,
+   "subtext": "機を取られている暇: typo for 気を取られている暇; no time to be distracted by belongings"
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "誰に電話をかけるというのだ: rhetorical; nobody to call at a time like this"
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "愛車 = his Mini, parked on the street"
+  },
+  {
+   "line_id": "0347",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "なぜ、俺の前から逃げた。なぜ、エディの前から逃げた: two linked questions; she fled from Jinguji and also from Eddie (never entering the hospital)"
+  },
+  {
+   "line_id": "0351",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "藍子が向かったのは、病院ではない: warns the player that Aiko did not go in; the other branch has him go in anyway"
+  },
+  {
+   "line_id": "0389",
+   "resolved_subject": "people in general",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "rhetorical question and its answer: nobody is free of illness"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

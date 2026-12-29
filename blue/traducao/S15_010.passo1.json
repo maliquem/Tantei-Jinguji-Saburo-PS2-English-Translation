@@ -1,0 +1,88 @@
+{
+ "summary": "In front of Aoyama's apartment building in Yoyogi (near the Shinjuku side of Yoyogi Park). Arrival variants (avant-garde design; he already asked for the MO analysis and is impatiently back; leaving and unsure why), cigarette boxes, copies of S15_000 reactions, map menu (Go Inside, Shinjuku South Exit, South Exit Vision, Cancel), Look Around: surroundings, apartments (a translucent panel that mirrors the street), lobby (glass), entrance (auto-lock panel outside, a mailbox too chic). A mail arrives (0150).",
+ "tone_profile": "Observational, dry; a little envy of the high-tech fortress; impatience; short sentences with cloudy mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "impatient",
+   "pacing_hint": "arrival or return; asks himself why he came back"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0141",
+   "mood": "idle, a bit gloomy",
+   "pacing_hint": "smoke; menu; low clouds"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0163",
+   "mood": "curious",
+   "pacing_hint": "building design details; the incoming mail"
+  }
+ ],
+ "invariants": [
+  "The building has an auto-lock and a glass lobby; the panel is outside under a roof; the mailbox looks too chic for the building.",
+  "He already asked Aoyama to analyze the MO disk (0002): he is only waiting; do not add what Aoyama found.",
+  "0150: he gets an email on his cell phone while looking at the panel; the ready line is 'Hm? Looked like I'd gotten mail…'.",
+  "Menu labels: 'Go Inside' (ready), 'Shinjuku South Exit' and 'South Exit Vision' (ready; the 'headed for' sentences follow).",
+  "The target ‘エントランス’ (lobby, glass-walled) and the target ‘入口’ (door, ready 'Entrance') appear together: they need different English labels."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘噂には聞いていたが’ = I'd heard rumors, but",
+   "subtext": "a modern, cutting-edge design; first visit variant"
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘先程解析を依頼したはずなのに’ = I'd just asked him to analyze it",
+   "subtext": "he is impatient and wonders if he is in a hurry"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘なぜ、俺は出てきたのか・・・’ = why did I come out…",
+   "subtext": "he left after meeting Aoyama but second-guesses it"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘セキュリティーに守られた現代の要塞’ = a modern fortress guarded by security",
+   "subtext": "wry comment on the building"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "target",
+   "register_shift": null,
+   "idiom_or_pun": "‘エントランス’ = lobby/entrance hall (katakana)",
+   "subtext": "label only: do not use 'Entrance' (it is 入口)"
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘雨の日の来客にとっては’ = for visitors on a rainy day",
+   "subtext": "operating panel outside is inconvenient when raining"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

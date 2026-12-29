@@ -1,0 +1,44 @@
+{
+ "summary": "In front of the giant screen at the South Exit of Shinjuku Station (South Exit Vision). Rain, giant monitor, crowds. Targets: surroundings, monitor, station, buildings. Menu: Other Places / Shinjuku Station South Exit / Cancel.",
+ "tone_profile": "Melancholy city ambience; wry; small flash of a familiar face.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0107",
+   "mood": "ambient, habitual",
+   "pacing_hint": "0059-0062 smoke drifting under the screen"
+  },
+  {
+   "start_line_id": "0108",
+   "end_line_id": "0146",
+   "mood": "observational",
+   "pacing_hint": "2-3 box targets"
+  }
+ ],
+ "invariants": [
+  "The location label is 'South Exit Vision'; the station stairs lead up to the South Exit gates.",
+  "0121-0123: he fancied he saw a familiar face under an umbrella and dismisses it; do not identify anyone.",
+  "Station use as written: tens of thousands... '数十万人' a day (keep as written)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Watching images nobody watches, he feels left behind by time."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Musing: what are the odds of bumping into an acquaintance here; foreshadows 0121 but is only musing."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

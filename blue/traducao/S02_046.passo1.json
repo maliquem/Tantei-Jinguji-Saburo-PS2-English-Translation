@@ -1,0 +1,306 @@
+{
+ "summary": "Pink Angels hostess club (Kabukicho, behind Koma Theatre), free-roam block. Jinguji (narrator, past tense) tails Gamou's haunts for Imaizumi's background check. Branch lines: entering (first visit a nameless man who looks like the manager; later Momoi himself, hostile, then fawning), many reflective cigarette/cash lines (he is sometimes broke, sometimes buys a pack), Momoi's account of how Gamou muscled in and bled the club, show-an-item reactions, save/menu text, scenery, shelf, men's bruised faces, and the ask-about menu.",
+ "tone_profile": "Dry, tired, self-mocking first-person narration in short sentences. Momoi: slangy, cocky when cornered ('てめぇ', 'ッス'), then oily and fawning ('旦那', 'へへ'). Nameless man: stock doorman patter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wary",
+   "pacing_hint": "short, tense; Momoi's attitude shifts with each visit (hostile, irritated, fawning, nervous)"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0101",
+   "mood": "reflective, wry",
+   "pacing_hint": "one-or-two-line asides; many branches repeat in other blocks"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0146",
+   "mood": "idle, tactical",
+   "pacing_hint": "smoke-and-wait lines; ready boxes in the middle"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0201",
+   "mood": "tense, then resigned",
+   "pacing_hint": "item reactions, Momoi's account of Gamou, leaving"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0241",
+   "mood": "dry observation",
+   "pacing_hint": "look-at-target flavor text"
+  },
+  {
+   "start_line_id": "0242",
+   "end_line_id": "0264",
+   "mood": "evasive",
+   "pacing_hint": "ask-about menu; Momoi stonewalls"
+  }
+ ],
+ "invariants": [
+  "Until 0231-0233 Jinguji does not know the man is Momoi: boxes labeled 男 stay 'the man' / unnamed in narration (0000 'a guy who looked like the manager'); boxes labeled 桃井 use the name or none. Do not leak the name early.",
+  "Gamou is alive in this block; no hint of his death. The job is a background check for Imaizumi; Jinguji is looking for Gamou's haunts (King game cafe, Toutensou mahjong parlor, Pink Angels, his apartment in Nishi-Shinjuku).",
+  "Momoi's account (0172-0187): the club has always been under Meiji-gumi protection; recently a customer made trouble, they called Meiji-gumi, Gamou ('that man') came and has since drained them like a parasite, paying more than they ever paid the gang, hitting them if they refuse. Momoi does not know why Gamou wants the money.",
+  "0156-0158: the 'shop' Jinguji shows is not Pink Angels (Momoi says there is no such place nearby); it is the Django matchbook. 0159-0162: the item is Jinguji's wallet; Momoi eyes it greedily.",
+  "0092-0096: Jinguji deduces he needs someone who knows Momoi's character: neighbors, local yakuza, patrol cops (this sets up Karasuhama in S02_053).",
+  "The nameless man's bruise and Momoi's bruise: Jinguji suspects Gamou hit them (the mahjong parlor manager has the same kind of mark).",
+  "Cigarette lines: pack empty (sometimes no money to buy one), Marlboro, red pack; 0012-0014 he stops his hand because Momoi is in a foul mood. Keep these consistent with the ready 'I lit a cigarette.' / 'The pack was empty…' wording."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji; a man who only looks like the manager (らしき = guess)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First visit; Jinguji does not yet know the man is Momoi."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "the nameless man",
+   "addressee": "Jinguji",
+   "register_level": "casual-rude",
+   "register_shift": "polite doorman patter (0001) to annoyed recognition",
+   "idiom_or_pun": null,
+   "subtext": "さっきの = the one from before: he recognizes Jinguji from an earlier visit."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "冷やかし = browsing/window-shopping without paying (customer who only looks)",
+   "subtext": "He says: don't come in just to waste our time again."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "rude slang (てめぇ)",
+   "register_shift": "hostile first, 0008 irritated 'あんた', 0009 fawning 旦那, 0010 nervous",
+   "idiom_or_pun": null,
+   "subtext": "His tone tracks how many times Jinguji has leaned on him; 0007 says his eyes were murderous."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "fawning",
+   "register_shift": null,
+   "idiom_or_pun": "旦那 = 'sir' (bar-staff flattery)",
+   "subtext": "さっき = the earlier exchange; he now apologizes to buy peace."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He looked for coins; he is too broke even for a pack of cigarettes."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": "ナリで飯食ってる (earn your living on your looks) + 同じ穴のムジナ (same sort of crook / birds of a feather)",
+   "subtext": "He wonders whether the yakuza life is just selling an image; he is the same kind of person, yet in his current rumpled state his looks would not earn a yen."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": "久しぶり vs 一週間ぶり",
+   "subtext": "First job in a week, and it comes from yakuza; he thinks he looks like their errand boy (使いっ走り)."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": "仕事があるうちが華 = while there is work, that's the best of it",
+   "subtext": "Wry acceptance."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Boss Gouzou knows and approves, and yet the job is to be presented as Imaizumi's own request, not the gang's: that smells like something behind it."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou did dirty work for the gang and the boss, came back from prison expecting a welcome, and found someone younger above him; he was too loyal, felt betrayed, and that made him a stray (野良)."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": "破門状が回って破門になる",
+   "subtext": "Expulsion is still hypothetical (an expulsion notice circulating); he pities Gamou but thinks keeping his life is enough."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "ambiguous: a stray dog whose owner took off its collar (Gamou, matching 0075-0076; or Jinguji himself)",
+   "addressee": null,
+   "register_level": "metaphor",
+   "register_shift": null,
+   "idiom_or_pun": "飼い主 owner / 首輪 collar / 野良犬 stray",
+   "subtext": "Do not name the dog; keep it a free-standing image."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": "飼い犬 vs 野良犬",
+   "subtext": "Gamou no longer trusts the gang but still thinks he is its pet dog, not realizing he is already a stray."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yakuza, detective, police: much alike; Kuma would be angry to hear it."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The earlier phone call: Kuma sounded distant, as if hiding something. Only a hunch; no cause is known yet."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "salesy slang",
+   "register_shift": null,
+   "idiom_or_pun": "写真を見る = looking at photos of girls (hostess menu)",
+   "subtext": "Deliberately mistakes the photo of Gamou for a girl catalogue: 'the customer picks the girl from photos, not me'. 神宮寺 is addressed as お客さん."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この男 = the man in the photo (Gamou), asked as if it is certain Gamou has been here."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": "Momoi",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この店 = the club on the Django matchbook, not Pink Angels."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "the man / Momoi",
+   "addressee": "Jinguji",
+   "register_level": "oily slang",
+   "register_shift": null,
+   "idiom_or_pun": "もらえるものなら何でも = anything you're willing to give",
+   "subtext": "He says it to the wallet Jinguji holds out; 0160 says he licked his lips at it. A hint of taking a bribe."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "nervous slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Since when?' then 'recently'; 0175 clarifies Jinguji means since when the gang has been involved."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Momoi (あの人 = Gamou)",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He avoids the name in 0177 and says 'that man'; 0185 then calls him 蒲生のオッサン (old Gamou)."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Gamou (implied)",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "寄生虫 = parasite (plain insult here; not Kuki's ダニ)",
+   "subtext": "He has been sponging off the club ever since."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji (muttered)",
+   "register_level": "rude",
+   "register_shift": "0191 polite-casual, 0192 sneering aside",
+   "idiom_or_pun": "冷やかし = browsers who won't spend",
+   "subtext": "Complaining as Jinguji leaves."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "the nameless man",
+   "addressee": "Jinguji",
+   "register_level": "pushy patter",
+   "register_shift": null,
+   "idiom_or_pun": "カワイコちゃん = cutie-pies",
+   "subtext": "He answers a question about the bruise by steering Jinguji toward the girls."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "pushy patter",
+   "register_shift": null,
+   "idiom_or_pun": "ポッキリ価格 = flat price, no extras; マジで = seriously",
+   "subtext": "Sales pitch."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Jinguji (self-addressed)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not the bonus-case 'we'; he is deciding what to ask Momoi."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "Momoi",
+   "addressee": "Jinguji",
+   "register_level": "mock-formal",
+   "register_shift": "formal わたくし/務めさせていただいております, vs 0261 curt",
+   "idiom_or_pun": null,
+   "subtext": "He is courteous only when Jinguji sounds like a customer; he switches to a snap when he thinks he is just being grilled."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,50 @@
+{
+ "summary": "In front of Koma Theatre, daytime variant (no rain). Smoking asides (copies), ready boxes and memos, menus (only Kabukicho), targets: surroundings, buildings (cinemas), movie signs, people around.",
+ "tone_profile": "Lively daytime city narration, dry and past tense, a little wistful about not having time for movies.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0120",
+   "mood": "neutral",
+   "pacing_hint": "arrival; ready boxes (copies)"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0141",
+   "mood": "neutral",
+   "pacing_hint": "inventory memos; menus; one destination"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0166",
+   "mood": "lively",
+   "pacing_hint": "targets: surroundings, buildings, signs, people"
+  }
+ ],
+ "invariants": [
+  "Daytime, no rain; many people (0143-0144). Movie theaters cluster here and the Koma Theatre stages productions (0164).",
+  "Fans gather when cast greetings are on (0163).",
+  "Jinguji would like to watch movies all day but cannot now (0153, 0160)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "おいしいエリア = a prime area (for movie fans)",
+   "subtext": null
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "舞台挨拶 = cast greeting at the theater",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

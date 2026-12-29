@@ -1,0 +1,73 @@
+{
+ "summary": "Day, Sakura Street in front of the game cafe King. First arrival (0000) or second (0001-0002). Cigarette-purchase branches; smoking states; thoughts; items; menu (In Front of Koma Theatre, Chau's apartment); targets: surroundings (seedy back street), game cafe (illegal-looking gambling, underground casino rumors), signs, passersby.",
+ "tone_profile": "Dry, cynical about the street and its 'desires'; narrator keeps his distance.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "flat",
+   "pacing_hint": "arrival; cigarette purchase branches"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0101",
+   "mood": "focused",
+   "pacing_hint": "thoughts and smoking states"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0126",
+   "mood": "neutral",
+   "pacing_hint": "items, menu, save prompt"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0151",
+   "mood": "cynical, observant",
+   "pacing_hint": "targets: surroundings, game cafe, signs, passersby"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. King is the game cafe where Gamou's matchbook was found (term list). Map labels: コマ劇場前 'In Front of Koma Theatre' (ready), 周耀明宅 as in S13_047.",
+  "Ichibangai and Center Street are Kabukicho's 'front streets'; Sakura Street and Azuma Street are the back streets (0130)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「表通り」 = the front street; 「裏通り」 = the back street",
+   "subtext": "the two are two faces of the same Kabukicho"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「摘発」 = being busted by a police crackdown",
+   "subtext": "such shops survive crackdowns because customers keep coming"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「地下カジノ」 = underground casinos; the narrator says it is only rumor (0138)",
+   "subtext": null
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「百店は下らない」 = no fewer than a hundred shops, legal and illegal",
+   "subtext": "0140 doubts who counted them"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,168 @@
+{
+ "summary": "Kabukicho hub (Ichibangai/main street) with several modes: the opening of the night of June 10 (date card, Gamou leaves his usual route by taxi across Meiji Avenue), the tailing and fugitive echoes, a hint about the Django matchbook (a Gamou clue) and item texts for the SO-WHAT card and Sawaguchi's memo, then examine boxes for the Garandou antique shop, Yasukuni Street, buildings, shops and signs. Narrator Jinguji.",
+ "tone_profile": "Dry noir with a crowd/neon backdrop; opener is a clipped day-card plus a hook line. Later boxes reflective, a little self-mocking (he is a murder suspect in a crowd).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "foreboding, clipped",
+   "pacing_hint": "date card (two card lines then narration), taxi break from routine, then crowd scenes"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0169",
+   "mood": "tense, bleak",
+   "pacing_hint": "shared echoes (all ready or equal to earlier boxes), night descriptions"
+  },
+  {
+   "start_line_id": "0170",
+   "end_line_id": "0219",
+   "mood": "neutral to urgent",
+   "pacing_hint": "item texts, the matchbook lead (the only plot beat), menu choices with Garandou option"
+  },
+  {
+   "start_line_id": "0220",
+   "end_line_id": "0275",
+   "mood": "observant, wry",
+   "pacing_hint": "examine targets: crowd, shops, signs, Garandou, Yasukuni Street, buildings"
+  }
+ ],
+ "invariants": [
+  "0001 is a day card: two card lines ({a2}{c2} spaces, {xfe03}) 'June 10' and 'Kabukicho', then normal narration; the card lines keep the marks, one English line per Japanese line, no leading spaces (METODO).",
+  "Gamou changed his routine after midnight on June 10: he took a taxi out of his territory, across Meiji Avenue; first time by car; for days he had only shaken people down in Kabukicho.",
+  "The matchbook (0172-0177): dropped by Gamou, reads Jazz Club Django, the address on the back is Shinjuku Gyoen; the taxi's direction fits; Jinguji takes a taxi to Django.",
+  "0178 and 0179 already have English; 0178/0179 and the memo items stay consistent with other blocks.",
+  "Garandou (ガラン堂) is an antique shop in Kabukicho (it used to have a twin in Nakano, 0258); Jinguji wants to visit but not now (0203, 0215); label stays 'Garandou'.",
+  "不夜城 = the city that never sleeps (0267, 0273); but some buildings go dark at night (0267-0270).",
+  "0229-0230: self-mocking about being a murder suspect in the crowd."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "野良犬",
+   "subtext": "Same stray-dog image; 'the next day and the day after' = his repeated route (same wording as S04_015/0017-0018)."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two card lines (date, place) then the story beat: 'but late that night Gamou changed course'."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'His own territory' = Kabukicho; he left it by taxi, passing Meiji Avenue."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gamou has already left the jazz club; Jinguji is back in Kabukicho, still looking. Timeline is loose."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Kabukicho at night",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "夜こそがアイデンティティー",
+   "subtext": "Night is the town's identity; nobody can deny that."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "item description",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Matchbook dropped by Gamou; he deduces the Django from the taxi's direction. The exclamation 'Shinjuku Gyoen!' is his realization."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'For now' = 'the thing to do first'; avoid the stock 'for now'."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He personally would like to go into the antique shop, but not tonight; light humor."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "self-mocking",
+   "idiom_or_pun": null,
+   "subtext": "'If they knew the man here is a murder suspect...'; then 'I'm getting too self-pitying'."
+  },
+  {
+   "line_id": "0239",
+   "resolved_subject": "the scene",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "テレビで見る外国の戦争",
+   "subtext": "The street feels unreal to him, like a foreign war seen on TV."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "観光客に間違われないだろうか",
+   "subtext": "Staring at signs could make him look like a tourist; 0247 says 'rather sad', 0251 repeats with a slightly different word (悲しい vs 切ない): same joke, keep the two nearly equal."
+  },
+  {
+   "line_id": "0260",
+   "resolved_subject": "the antique shop",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "何でも屋",
+   "subtext": "The shop would never shelter him; it is not a jack-of-all-trades business."
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "the buildings",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不夜城",
+   "subtext": "Even in the 'city that never sleeps' some buildings go dark; not every shop is a bar, karaoke place or sex business."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Taxi use is said to be down because of the recession, but not in Shinjuku."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,24 @@
+{
+ "summary": "Central Park (trees and skyscraper view), cigarettes out, no vending machine.",
+ "tone_profile": "Dry first-person noir: short sentences, tired, self-mocking about smoking. Menu and item texts neutral and plain; target remarks quiet and observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "wry, restless",
+   "pacing_hint": "one thought per box, very short; smoking asides vary with story state"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0041",
+   "mood": "observational, idle",
+   "pacing_hint": "menu text one line each; target remarks two short boxes"
+  }
+ ],
+ "invariants": [
+  "Stock phrases stay identical wherever they recur (empty pack, I lit a cigarette, Not right now, Save your investigation up to here?).",
+  "Button words (Look / Don't Look, Yes / No, Cancel, Go Out, Go In, Go Elsewhere) are locked glossary terms."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

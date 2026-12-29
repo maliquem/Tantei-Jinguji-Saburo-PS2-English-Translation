@@ -1,0 +1,59 @@
+{
+ "summary": "Night. Jinguji is outside his office building in the rain after the bar, with a smoke and branch thoughts, a choice of where to go (Bar Kasumi, keep going), and look-around texts for the surroundings, office building, neighboring buildings and the vending machine (coffee only cold; he may not have 100 yen).",
+ "tone_profile": "Lonely noir: rain, dark street, a glowing vending machine. Dry, short, self-mocking. Mostly the same fixed boxes as S11_000.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "quiet, wet",
+   "pacing_hint": "short boxes, night atmosphere"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0165",
+   "mood": "routine",
+   "pacing_hint": "cigarette branches and fixed phrases, menu prompts"
+  },
+  {
+   "start_line_id": "0166",
+   "end_line_id": "0204",
+   "mood": "idle, wry",
+   "pacing_hint": "look-around musings about the dark, empty street"
+  }
+ ],
+ "invariants": [
+  "It is night and raining; the building looks like a ruin because no office lights are on.",
+  "Jinguji lives on the 6th floor of this building.",
+  "The vending machine sells only cold drinks; hot coffee must be made in the office. 100 yen for a can of black coffee, and he may have none."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "闇から降りしきる雨",
+   "subtext": "Rain falling out of the dark."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "６階に住んではいる",
+   "subtext": "He lives there (6th floor), a wry aside: the office is his home."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "自分で作るしかない",
+   "subtext": "No hot coffee in the machine, so he'll brew his own."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

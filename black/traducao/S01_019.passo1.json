@@ -1,0 +1,114 @@
+{
+ "summary": "Jinguji walks into Smile Mart, a convenience store, to ask about Hazuki. One young woman clerk (nameplate: Ota) is on duty. Mostly stock menu and item texts, then idle remarks on the store, then he opens a conversation with Ota.",
+ "tone_profile": "Dry first-person noir, short sentences. Menu texts neutral. Ota talks like a nineties club kid: drawn out, giggly, easily bored.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "wary, observational",
+   "pacing_hint": "short narration, one thought per box"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0038",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text, one line each"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0054",
+   "mood": "idle, wry",
+   "pacing_hint": "two short boxes per target"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0058",
+   "mood": "casual, a little awkward",
+   "pacing_hint": "quick exchange; Ota answers breezily"
+  }
+ ],
+ "invariants": [
+  "Hazuki's running away is secret: he does not use his business card here (0020) because showing who he is would only make people wary.",
+  "The cell phone has no signal in this shop (0014, 0017); he would not want to use it here anyway.",
+  "The job this time is to find Hazuki Ninomiya (0023).",
+  "Ota is the only clerk on duty; he guesses she is about twenty and a typical part-timer (0053), and feels he has seen her somewhere before (0054). That is his impression only.",
+  "Ota's nameplate reads Ota (0002).",
+  "The space at the back for eating and drinking may be what draws Hazuki here (0004, 0041): a guess, not a fact.",
+  "Stock phrases stay identical wherever they recur: Not right now; Look / Don't Look; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a guess, hedged with もしかしたら: he does not know Hazuki comes here"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "心証を損ねる: make a bad impression",
+   "subtext": "he refuses to use the menu item because it could put the clerk off"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he won't show the card: revealing he is a detective could make people guarded"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "仕事中のところ悪いが: sorry to bother you at work",
+   "subtext": "a polite aside to the clerk he is about to approach"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji (observing Ota)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "ハタチ: about twenty; フリーター: a part-timer drifting between jobs",
+   "subtext": "slightly dismissive first impression, which Ota will overturn"
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "vague déjà vu; do not say whom he saw her with"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": "starts surprised, then teasing",
+   "idiom_or_pun": null,
+   "subtext": "ってゆうか is her habit of tacking on a doubt; she asks whether this will be a long talk"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ota",
+   "register_level": "casual-polite, adult to a young stranger",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "asks for only a little of her time"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

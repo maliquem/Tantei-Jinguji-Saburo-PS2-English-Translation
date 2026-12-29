@@ -1,0 +1,78 @@
+{
+ "summary": "Study (書斎). Opening card: June 8, Jinguji Detective Agency. The cat's meowing wakes Jinguji in his chair; he takes a pack from the desk drawer, smokes, and muses. Targets: room, desk, file shelf, newspapers. Exit menu 'Leave the room'.",
+ "tone_profile": "Quiet morning noir; tired, dry; comfort in a cluttered private room.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "groggy wake-up, rueful",
+   "pacing_hint": "date card first; slow ellipses"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0114",
+   "mood": "habitual, settled",
+   "pacing_hint": "smoking boxes; many echo S03_001"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0154",
+   "mood": "wry, nostalgic, a little sad",
+   "pacing_hint": "targets in two or three short boxes"
+  }
+ ],
+ "invariants": [
+  "Opening card: {a2}{c2} + {xfe03}６月８日 and 神宮寺探偵事務所 (date June 8; two centered lines). Keep marks.",
+  "Spare packs are in the desk drawer here; main room cabinet elsewhere.",
+  "The study smells of ink; the desk is wooden and well used; the file shelf holds past case files (the agency's 'treasure').",
+  "0002's speaker 声 = the cat, heard before he is fully awake."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "the cat",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ご所望",
+   "subtext": "Formal word for 'wants' used jokingly: the cat demands breakfast like a patron."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma frowns every time he sees the desk and tells him to tidy it."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Memories at the desk were painful and gentle at once; no cases are named."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Handwritten notes: he adds that his own are nearly all handwritten, 'analog and sloppy, beyond saving' (self-mockery)."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新聞勧誘を高確率で追い払える",
+   "subtext": "Dry joke: the best non-reading use of newspapers is that they let you shake off newspaper salesmen most of the time; the logic is left implicit. Keep it deadpan."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

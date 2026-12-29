@@ -1,0 +1,83 @@
+{
+ "summary": "In front of Alta at dusk, Feb 15. He thinks of Touko and the others and vows not to waste their wish; the phone rings: Mitsuki, undecided, asks to meet in Central Park by the stairs near the Metropolitan Government Building. He takes Yoshii's gun as a precaution. The ringing phone blocks the menu items.",
+ "tone_profile": "Tired, resolute, then alert; the call is hushed and tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "somber, resolute",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0011",
+   "mood": "urgent",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0027",
+   "mood": "tense call",
+   "pacing_hint": "quick back-and-forth"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0060",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  }
+ ],
+ "invariants": [
+  "Mitsuki calls; still hesitant but wants to meet now in Central Park, by the stairs near the Metropolitan Government Building.",
+  "It could be a trap; he takes the gun he took from Yoshii.",
+  "He had already approached Mitsuki earlier; she was to decide whether to cooperate."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko and the others",
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "お前達",
+   "subtext": "'You' is plural: Touko and the other dead. Vow: their feelings will not be wasted."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "美月",
+   "addressee": "神宮寺",
+   "register_level": "polite, nervous",
+   "register_shift": "uses あたし (informal) instead of 私",
+   "idiom_or_pun": null,
+   "subtext": "Soft and hesitant; she gives her first name only."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "神宮寺",
+   "addressee": "美月",
+   "register_level": "casual, direct",
+   "register_shift": null,
+   "idiom_or_pun": "協力",
+   "subtext": "'Ready to help?' (to give him information against the Iwabe-gumi)."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "美月",
+   "addressee": "神宮寺",
+   "register_level": "hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off; she is still undecided."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recalls the gun he took from Yoshii; 0027 only shows he checks it (unfinished)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

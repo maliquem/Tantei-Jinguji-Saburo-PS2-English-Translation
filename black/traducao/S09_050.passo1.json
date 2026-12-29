@@ -1,0 +1,17 @@
+{
+ "summary": "At Mitsuki's door: Jinguji cannot smoke here and uses the intercom rather than the door; travel menu.",
+ "tone_profile": "Cautious, brief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "cautious",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "He will not smoke in this situation (0000)."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

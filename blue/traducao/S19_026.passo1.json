@@ -1,0 +1,57 @@
+{
+ "summary": "In Front of Alta in the rain, during the search: opening image of the rain-blurred Alta screen; smoking with the shared monologue (= S19_023); move to Yasukuni Street at a run; rain and traffic targets (mostly ready).",
+ "tone_profile": "Grey, dreamlike, hurried.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "dreamlike",
+   "pacing_hint": "single opening image"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0121",
+   "mood": "urgent",
+   "pacing_hint": "smoking, monologue, menus"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0148",
+   "mood": "wry",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "The Alta screen = the big video screen on the Alta Building."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the Alta screen",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "雨に滲んで = bleeding/blurred in the rain; 夢の中の一場面 = a scene from a dream",
+   "subtext": "Unreality of the search."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "走り出した = broke into a run (urgency)."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "you (general) / I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "嫌というほど雨水をかぶる = get drenched by passing cars",
+   "subtext": "Wry; ends with a note to himself to be careful."
+  }
+ ],
+ "model_used": "claude-opus"
+}

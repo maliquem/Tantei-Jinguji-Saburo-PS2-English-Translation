@@ -1,0 +1,169 @@
+{
+ "summary": "Lobby of Yodobashi Police Station. Variant 0: Miyoshi recognizes Jinguji, then asks if he knows the word YDBS (found in a memo at some case); he doesn't, and she leaves. Variant 1: no familiar faces. Smoking thoughts repeat S11_017. Descriptions of the counter, notices and surroundings.",
+ "tone_profile": "Jinguji casual, a bit awkward at the station. Miyoshi polite but odd, with sudden bright curiosity and deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "friendly, brisk, quietly curious",
+   "pacing_hint": "short back-and-forth; Miyoshi drives it"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0065",
+   "mood": "neutral, functional",
+   "pacing_hint": "stock smoking and menu text"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0077",
+   "mood": "uneasy, wry",
+   "pacing_hint": "two boxes per target"
+  }
+ ],
+ "invariants": [
+  "YDBS is a four-letter code from a memo: keep {c2}YDBS{c0}, letters exactly as written in ASCII capitals; never explain or translate it. Miyoshi does not know what it means and says so (0008-0012).",
+  "The memo comes from 'a certain case' (とある事件): she does not say which one. Do not name any case.",
+  "Miyoshi calls him Mr. Jinguji; he calls her by name or nothing. Jinguji says 'Kuma' in narration.",
+  "0000 is a woman's voice before she appears; the speaker is Miyoshi, but 0001-0002 show he doesn't see her at first.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Miyoshi (unseen at first)",
+   "addressee": "Jinguji",
+   "register_level": "polite, bright",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she already knows his name; the speaker label is a generic 'woman's voice'"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "どうも = a casual hello",
+   "subtext": "friendly, curious about why he's here"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "立ち寄る = drop by",
+   "subtext": "he doesn't give a reason; he is just walking in; his question is small talk"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, deadpan",
+   "register_shift": null,
+   "idiom_or_pun": "この格好を見ていただければ = if you look at my outfit (her work gear)",
+   "subtext": "mild, odd politeness: 'as you can see'; not sarcastic"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, sudden enthusiasm",
+   "register_shift": null,
+   "idiom_or_pun": "あ、そうだ = oh, right, just remembered",
+   "subtext": "she suddenly switches to what she really wants to ask"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "ＹＤＢＳ = four-letter code in color mark {c2}",
+   "subtext": "she asks as if it were a word; no explanation; copy the letters"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "echoes the code with a puzzled pause; honest not-knowing"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, small disappointment",
+   "register_shift": null,
+   "idiom_or_pun": "神宮寺さんでも = even you",
+   "subtext": "she credits him with knowing odd things"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "blunt question"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, chatty",
+   "register_shift": null,
+   "idiom_or_pun": "とある事件 = a certain case; さっぱり = no idea at all",
+   "subtext": "she keeps the case vague; ただ一体 = but what on earth it stands for"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "案外 = for all we know, quite possibly",
+   "subtext": "he jokes it may be just a doodle; dry"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, trailing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she agrees but is not convinced; the dots mean she is already thinking again"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "気長に = at leisure, patiently",
+   "subtext": "light closing; polite leave-taking"
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "奥の方へ = she vanishes into the back; keep past tense, no commentary"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "肩身が狭い = feel small, out of place, self-conscious",
+   "subtext": "he feels like an outsider in a police station; wry"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

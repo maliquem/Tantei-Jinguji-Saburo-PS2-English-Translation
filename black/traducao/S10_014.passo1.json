@@ -1,0 +1,52 @@
+{
+ "summary": "Outside the Kanto Meiji-gumi office at night: the shutter is down, so no visit. Shared smoking and menu boxes, targets about the quiet street, the office and the building.",
+ "tone_profile": "Dry, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "wry, sparse",
+   "pacing_hint": "shared smoking boxes"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0050",
+   "mood": "observant",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere.",
+  "The office is shut for the night; he must come back tomorrow (0032)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "closed for the night, no chance of a visit"
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "事務所 = his own agency",
+   "subtext": "walks back"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "猫の子１匹 = not a single living soul",
+   "subtext": "quiet, comic exaggeration"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,27 @@
+{
+ "summary": "Yasukuni Street scenery by day and night with smoke lines; the 'rise and fall' remark about the buildings. Mostly already translated.",
+ "tone_profile": "Dry, reflective narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0103",
+   "mood": "observational, wistful",
+   "pacing_hint": "one image per box"
+  }
+ ],
+ "invariants": [
+  "Ready boxes stay as translated."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0103",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "internal",
+   "register_shift": null,
+   "idiom_or_pun": "栄枯盛衰 = rise and fall, fortunes waxing and waning",
+   "subtext": "the buildings embody it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,71 @@
+{
+ "summary": "Reception room search: the Picture, the Table Lamp (shown several times, identical) and a hidden password. Looking at the picture a third time finds tiny letters MGSP.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0007",
+   "mood": "idle appreciative",
+   "pacing_hint": "two boxes per target"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0011",
+   "mood": "same as before",
+   "pacing_hint": "exact repeats of 0004-0007"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0015",
+   "mood": "curious, mildly startled",
+   "pacing_hint": "fragmentary: 'Hm…', 'what's this', password, guess"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0035",
+   "mood": "calm, domestic",
+   "pacing_hint": "lamp descriptions; same text repeated per visit"
+  }
+ ],
+ "invariants": [
+  "The abstract picture (butterfly-wing motif) was bought by Youko for the reception room; Jinguji does not know art but likes it (0005).",
+  "Hidden text in the picture: {c2}MGSP{c0} (0014) is a bonus-menu password, copy letter by letter in ASCII capitals; he thinks it may be the artist's signature, written very small (0015).",
+  "The Table Lamp is for the reception room and lit at night; Youko bought it (0018)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＭＧＳＰ is a password: write MGSP in plain ASCII, never explain it. Keep the {c2}…{c0} marks around it.",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji, guessing",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not know it is a code; reads it as an artist's signature."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko (洋子 buys the picture)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

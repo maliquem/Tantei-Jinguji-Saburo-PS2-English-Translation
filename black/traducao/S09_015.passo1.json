@@ -1,0 +1,23 @@
+{
+ "summary": "A short scene in a Kabukicho room whose only unready text is the opening spare-pack beat and one view-from-the-window line about a cardboard box.",
+ "tone_profile": "Plain, quick; physical description.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "routine",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0036",
+   "mood": "idle",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "The view from the window looks down on Kabukicho."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

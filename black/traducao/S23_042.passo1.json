@@ -1,0 +1,62 @@
+{
+ "summary": "Photo 3 of the quiz, a train station: kiosk, ticket gate, police box, fast food, ticket machine, bicycle, each with Kumano's comment, ending in a rant about an abandoned bicycle.",
+ "tone_profile": "Chatty old cop; the last item is outrage played for laughs.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "functional",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0024",
+   "mood": "chatty, grumbling",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0025",
+   "end_line_id": "0028",
+   "mood": "outraged, comic",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Kiosk: a typical station kiosk; the clerk has a friendly smile.",
+  "Ticket gate: automatic, now unremarkable.",
+  "Police box: an officer standing idle; Kumano says young cops should work harder.",
+  "Fast food: a fast-food shop in the middle of a campaign; characters 'seem familiar' but never mind.",
+  "Ticket machine: button type, touch-panel types are increasing.",
+  "Bicycle: abandoned bicycle parked right in front of the police box; Kumano is furious."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "grumbling",
+   "register_shift": null,
+   "idiom_or_pun": "若い者がいかんぞ = young folks are no good",
+   "subtext": "Comic."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "どこかで見たようなキャラクター = characters I've seen somewhere",
+   "subtext": "A wink; keep vague."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "furious",
+   "register_shift": null,
+   "idiom_or_pun": "警察をなめとるのか = do they take the police for a joke?",
+   "subtext": "派出所 = police box."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

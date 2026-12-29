@@ -1,0 +1,46 @@
+{
+ "summary": "Inside Garandou, repeat visit. Same shop talk, pawn replies and password branch as S06_032 (copies), with a fresh arrival line and fresh descriptions of the manager (an eccentric old man you never get used to, but certainly a good person).",
+ "tone_profile": "Warm and amused; familiar shop; dry, past-tense narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0317",
+   "mood": "familiar",
+   "pacing_hint": "arrival, shop talk, pawn replies, menus: mostly copies of S06_032 with the same line numbers"
+  },
+  {
+   "start_line_id": "0318",
+   "end_line_id": "0326",
+   "mood": "amused",
+   "pacing_hint": "surroundings, antiques (copies)"
+  },
+  {
+   "start_line_id": "0327",
+   "end_line_id": "0331",
+   "mood": "fond",
+   "pacing_hint": "manager target, new lines"
+  },
+  {
+   "start_line_id": "0332",
+   "end_line_id": "0359",
+   "mood": "playful",
+   "pacing_hint": "manager talk with MISY, record rack, display case (copies, ids shifted by 3)"
+  }
+ ],
+ "invariants": [
+  "Same rules as S06_032: password {c2}MISY{c0}, pawn rules, the hint for the keychains, no smoking in the shop.",
+  "Manager target (0328-0331): 'a rather... no, very unusual old man' whose strong look you never get used to, but it is his flavor; lively for his age because he owns his shop; certainly a good person. Keep the fond tone, no insult."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0329",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": "味 = character, flavor",
+   "subtext": "'That intensity never gets familiar' but suits him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,88 @@
+{
+ "summary": "Files of Gouzou Fuurin (70, Dec 29, O, Kanto Meiji-gumi boss), Naohisa Imaizumi (34, Jun 13, A, underboss) and Shunsaku Mizuno (27, Jan 31, O, member): Gouzou the old-school boss with a code against drugs and guns and a joke about the 'outskirts' of Kabukicho; Imaizumi the right-hand man who trusts Jinguji; Mizuno the Okayama delinquent who begged three days in the rain and now cooks and pets a puppy.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Respectful toward the yakuza code, gentle jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "respectful, dry",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0018",
+   "mood": "admiring",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0029",
+   "mood": "affectionate, comic",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Gouzou Fuurin: boss, Kanto Meiji-gumi. Naohisa Imaizumi: underboss (若頭), Kanto Meiji-gumi. Shunsaku Mizuno: member, Kanto Meiji-gumi.",
+  "Gouzou 70; Dec 29; O. Imaizumi 34; Jun 13; A. Mizuno 27; Jan 31; O.",
+  "Gouzou: his gang does not bother civilians and bans drugs and guns (0003); built his fortune from the postwar black market (0006); background mysterious (0007); mansion on the 'edge' of Kabukicho, and where that edge is stays a mystery (0008); has known Jinguji for years, meets him over cases (0009).",
+  "Imaizumi: Gouzou's right-hand man (懐刀); keeps the old code but senses the times (0013-0014); said to be next boss, shows no ambition, supports Gouzou (0016); single, lives in a mansion in Okubo with several younger gangsters (0017); trusts Jinguji fully and looks up to him like an older brother (0018). No 'aniki'.",
+  "Mizuno: from Okayama; a notorious delinquent from middle school; humbled in Tokyo; asked to join by kneeling three days and nights in the rain (0025); lives with a mistress, cooks, loves a puppy (0026)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Gouzou's gang",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "素人衆 = civilians; ご法度 = strictly forbidden",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "任侠道 = the chivalrous way of the yakuza",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "'edge' (外れ) repeated: a deadpan joke about a mansion at the 'edge' of Kabukicho",
+   "subtext": "narrator's comic reflection"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懐刀 = trusted right-hand man (hidden blade)",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "兄貴分 = older-brother figure",
+   "subtext": "use 'brother'; no 'aniki'"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Mizuno",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "語り草 = a tale still told",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

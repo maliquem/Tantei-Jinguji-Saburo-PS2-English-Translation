@@ -1,0 +1,39 @@
+{
+ "summary": "Reception room search, mostly reused text: Table, Sofa, Table Lamp, Picture, Lighting (hanging from the second floor), Houseplant.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0021",
+   "mood": "plain, reused",
+   "pacing_hint": "furnishing descriptions, copies of earlier boxes"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0030",
+   "mood": "light appreciation",
+   "pacing_hint": "Lighting was already in the tenancy; Youko likes it, he does not mind it"
+  }
+ ],
+ "invariants": [
+  "The light fixture hangs from the second floor and was there before they moved in; Youko likes it, he thinks it is not bad (0023-0026). The office has two floors (a void above the stairs, see S22_034)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0026",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "テナント here = the rented unit; the light came with the premises (the agency rents the place).",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

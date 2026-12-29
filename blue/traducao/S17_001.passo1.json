@@ -1,0 +1,323 @@
+{
+ "summary": "Jinguji returns to the office on the evening of June 24: date card, the phone ringing, the cat, the university hospital result about Genda's tumor, a long list of questions to put to Kuki, the answering machine (Aiko calls: she will meet him at Hanazono Shrine at 8 tonight if he promises to stop pursuing her) and Hasegawa's call (Kuki wants a visit). Also cigarette variants, items, menus, and descriptions of the room, window, phone and cat.",
+ "tone_profile": "Tired, rainy, domestic; dry first-person narration in the past tense; the office is his refuge; Aiko's message is formal, cold and clipped; Hasegawa courteous.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "abrupt, jolting",
+   "pacing_hint": "date card, then the phone pulls him out of the sound of waves"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0009",
+   "mood": "gentle, wry",
+   "pacing_hint": "the cat: asleep, or scolding him"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0014",
+   "mood": "curious, uneasy",
+   "pacing_hint": "tumor result, the lit answering-machine lamp"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0164",
+   "mood": "wry, settled",
+   "pacing_hint": "cigarette variants, shared reflections (0026-0121), items, the office's smell"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0189",
+   "mood": "sharpening",
+   "pacing_hint": "item notes and a list of what he must ask Kuki"
+  },
+  {
+   "start_line_id": "0190",
+   "end_line_id": "0235",
+   "mood": "idle",
+   "pacing_hint": "menus and the target descriptions (room, window, phone)"
+  },
+  {
+   "start_line_id": "0236",
+   "end_line_id": "0248",
+   "mood": "tense, surprised",
+   "pacing_hint": "Aiko's message in six boxes, then his decision"
+  },
+  {
+   "start_line_id": "0249",
+   "end_line_id": "0259",
+   "mood": "businesslike",
+   "pacing_hint": "short phone talk with Hasegawa, then his thoughts"
+  },
+  {
+   "start_line_id": "0260",
+   "end_line_id": "0268",
+   "mood": "affectionate, wry",
+   "pacing_hint": "the cat as company"
+  }
+ ],
+ "invariants": [
+  "Date: June 24. Date card format: first two lines centered and in color; third line 電話・・・ is plain. Keep the codes {a2}{c2}{xfe03}{c0} on each colored line and write the lines without leading spaces.",
+  "Aiko's message: recorded June 24 at 4:35 pm; she apologizes for running away, says she heard about his search from Youko, will give him a little time tonight at 8 at Hanazono Shrine, and asks that he stop following her in return.",
+  "Hasegawa (lawyer, Kuki's court-appointed defender) relays that Superintendent Kuki wants Jinguji to come to the detention house; Jinguji says yes. He also wants to question Kuki.",
+  "Youko's videotape proved the Lifeboat people's alibi for the time of Genda's death; Jinguji still does not believe they are innocent and does not know why. Keep it as stated, no revelation.",
+  "The cat has no name and no stated sex: 'it'. Jinguji lives alone now in the office.",
+  "Genda's tumor: university hospital's test result; Miyoshi will explain tomorrow."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "date card",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'６月２４日' = June 24; lines 1-2 are colored and centered; 電話・・・ follows as a plain line."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "波音 = sound of the waves",
+   "subtext": "The ring of the phone wipes out the sound of the sea from Hayama that was still in his ears."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "the cat",
+   "addressee": "Jinguji",
+   "register_level": "comic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'どうやら怒られたようだ': the cat's meow reads as a scolding for the noisy footsteps."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'大学病院からの検査結果': the result (test) came from the university hospital, not necessarily Seihokudai."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "腫殤 is a typo for 腫瘍 (tumor)",
+   "subtext": "A tumor was found in Genda's body; what that means he does not know yet."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "留守電 = answering machine",
+   "subtext": null
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hands off to the phone: an important call might be coming; he lets cigarettes wait."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "固定電話 = landline",
+   "subtext": "It is the landline ringing, not his cell phone."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'『蒼ざめた馬』の事だな': first on his list for Kuki; Kuki said they would do something big, and he was right."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why did Kuki know about the Pale Horse when the police did not? Keep as an open question."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'洋子君のビデオテープによって': Youko's videotape gave Aiko and the others an alibi for the time Genda was killed."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "シロ = innocent (white)",
+   "subtext": "'彼らがシロだとは思えない': he cannot believe they are clean; he states no proof."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuki, hated by all of them, might break the deadlock; 'ironic' that he needs him."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "呼び起こす = wake up (Eddie, from the coma)",
+   "subtext": null
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'事務所に俺一人しかいない今': alone in the office now (Youko is gone); without the phone there is no work."
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'己の存在を誇示するように鳴っている': the phone rings as if showing off."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "answering machine",
+   "addressee": null,
+   "register_level": "flat recorded voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Date and time read out: June 24, 4:35 pm."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Label is just 声 (voice) before Jinguji recognizes her in 0239; keep the unlabeled voice."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, cold",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'洋子さんからいろいろと聞きました': Youko told her about his search for her."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, clipped",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'少しの間でしたら構いません': \"I can spare a short while\"."
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, firm",
+   "register_shift": null,
+   "idiom_or_pun": "付きまとう = to tail, pester, follow around",
+   "subtext": "In return he must stop pestering her for good, whatever the reason."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Come only if he can promise."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "courteous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'弁護士の長谷川です': the lawyer Hasegawa."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "formal, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "伝言 = relay a message",
+   "subtext": "He relays that Superintendent Kuki wants to see Jinguji."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'拘置所に面会に来いと？': he guesses Kuki wants a visit at the detention house."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "せかし = just pushing him (催促)",
+   "subtext": "Probably just Kuki hurrying him, since he has been busy with the Pale Horse."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "こいつ = this one (the cat)",
+   "subtext": "Sex unknown; 'it'."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "肝が据わっている = nerves of steel",
+   "subtext": "The cat does not stir at the ringing: dull or fearless."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

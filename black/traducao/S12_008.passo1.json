@@ -1,0 +1,28 @@
+{
+ "summary": "Jinguji in the office at night. Target 'Man' is a figure that turns out to be Youko. Smoking lines count lighting up (1st, 2nd, 3rd time). All other text is ready.",
+ "tone_profile": "Dry, quiet. A startled beat at the end.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0035",
+   "mood": "neutral, then startled",
+   "pacing_hint": "stock and ready text; 0034 is the beat"
+  }
+ ],
+ "invariants": [
+  "0034 reads 洋子君だ。＜ええ！？ : the ＜ and ええ！？ look like a stage-direction leftover or a reaction (Eh!?). Do not lose the surprise; render as 'It's Youko. What!?' and flag if wrong.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "＜ええ！？ = unexplained reaction mark followed by 'eh!?'",
+   "subtext": "uncertain: either Jinguji's own startled reaction or a leftover; keep one short exclamation"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

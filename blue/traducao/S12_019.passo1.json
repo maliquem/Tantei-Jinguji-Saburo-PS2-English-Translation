@@ -1,0 +1,56 @@
+{
+ "summary": "Shinjuku Station South Exit area at dusk (the rain has stopped, for once). Free-roam thought boxes, smoking boxes (vending machine, no money case), map choices (White Road, Takashina's house, cancel), save menu, and the bustle/crowd remarks around the station.",
+ "tone_profile": "Dry, observant city narration; faintly weary; gentle irony about people relieved to be without umbrellas.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "gloomy, quiet",
+   "pacing_hint": "arrival at dusk, buying cigarettes"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0102",
+   "mood": "observant",
+   "pacing_hint": "smoking reflections"
+  },
+  {
+   "start_line_id": "0164",
+   "end_line_id": "0169",
+   "mood": "neutral",
+   "pacing_hint": "map choices and save"
+  },
+  {
+   "start_line_id": "0195",
+   "end_line_id": "0197",
+   "mood": "wry",
+   "pacing_hint": "crowd and sky remarks"
+  }
+ ],
+ "invariants": [
+  "Dusk (日は落ち); it is the first dry day in a while but the sky is still heavy.",
+  "The map choices are White Road and Takashina's house (高品輝夫宅 = 'Takashina's House' as a map label).",
+  "Jinguji has money trouble in one branch: cannot afford a pack of cigarettes (ready box)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どんより = heavy, overcast feeling, even though it is dry."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji (map label)",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "高品輝夫宅 = Takashina's House (map place label, fixed); 0167 'I headed for Takashina's apartment'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

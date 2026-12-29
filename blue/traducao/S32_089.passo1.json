@@ -1,0 +1,81 @@
+{
+ "summary": "Cruiser: speakers, stereo, record player, CDs, records. The record is an Eddie live album (Live: Edo 'Eddie' Masakuni featuring Taka), about twenty years old; the back lists 'BLUE, OVER THE BLUE or...' and nothing else, no label logo: seemingly an unofficial release. He asks what 'or...' means and who Taka is.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "idle",
+   "pacing_hint": "audio equipment"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0037",
+   "mood": "excited, intrigued",
+   "pacing_hint": "Eddie record"
+  },
+  {
+   "start_line_id": "0038",
+   "end_line_id": "0041",
+   "mood": "puzzled",
+   "pacing_hint": "questions"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "Record title: 『ライブ　江戸“エディ”正国　フューチャリング　タカ』 (Live: Edo 'Eddie' Masakuni featuring Taka).",
+  "Back-cover title: 『ＢＬＵＥ，ＯＶＥＲ　ＴＨＥ　ＢＬＵＥ　ないしは・・・』 = 'BLUE, OVER THE BLUE, or...' trailing off. Keep the 'or...' idea and the trailing dots.",
+  "Recorded at a live show about twenty years ago; only the track list and the date of the show are printed; no company logo; seems unofficial.",
+  "Jinguji recognizes Eddie from the jacket photo; he does not know who Taka is.",
+  "This stereo plays CD and MD (no cassette deck, S32_080)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plays CD and MD; small but classy."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recognizes the man on the jacket as Eddie."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ないしは = 'or' (as in an alternate title)",
+   "subtext": "Possible clue; not explained here."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ないしは・・・ = 'or...'",
+   "subtext": "He asks what it means."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unofficial pressing suspected."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,118 @@
+{
+ "summary": "Morning of February 5 at the agency. Jinguji has chain-smoked all night in the study; Youko arrives and sees something is wrong; he brushes her off. His thoughts circle an unnamed man ('that guy'): who is he, why was he at the hospital, is he tied to the drug diversion, are Hazuki and the Director in danger. He tells himself the job is done (found Hazuki, got proof of Abe's theft). He asks Youko to keep writing the report; she reminds him he said he'd look into the rest alone; he says it is settled.",
+ "tone_profile": "Gloomy, irritable, self-reproaching; the narration is short and clipped; Youko careful and worried; the clock and the weather mirror his mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "tired morning, ashtray full; Youko spots his state",
+   "pacing_hint": "slow, clipped"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0029",
+   "mood": "irritable smoking beats",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0030",
+   "end_line_id": "0056",
+   "mood": "menus and the brooding on the mystery man",
+   "pacing_hint": "short, tense"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0083",
+   "mood": "restless room descriptions; stilted talk with Youko",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0087",
+   "mood": "nothing to say",
+   "pacing_hint": "very short"
+  }
+ ],
+ "invariants": [
+  "Date card: February 5, Jinguji Detective Agency.",
+  "Jinguji's reasoning (0052): the job he was hired for is done; he found Hazuki and got the evidence of Abe's theft.",
+  "'That guy' (あいつ / あの男) stays unnamed and unexplained; do not say who he is.",
+  "Youko recalls he said he would look into the rest personally; Jinguji answers it is over, everything is settled.",
+  "He tells Youko to keep writing the report."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "紫煙 = 'purple smoke', literary word for tobacco smoke",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "徹夜 = pulled an all-nighter",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Nothing' while obviously something is wrong."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "見透かす = see right through",
+   "subtext": "She noticed his irritation."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "the unnamed man",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Who is he...?' keep vague; the link to the drug diversion is only a suspicion."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "紫煙をくゆらす = let the smoke curl",
+   "subtext": null
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He offers help while doing nothing himself: reversed roles, shows he is adrift."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She does not believe him; her next lines are formal acceptance."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

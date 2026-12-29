@@ -1,0 +1,60 @@
+{
+ "summary": "Deduction board: Jinguji phoned Mitsuki at 1 PM. A whistling kettle sounded behind her, so she was boiling water and will not go out right away; her 'I'm about to leave' was a lie to keep him from coming.",
+ "tone_profile": "Jinguji's private thinking: dry, clipped, self-checking. Past-case facts as 'I was told'; deductions in plain present; wrong picks answered with a mild self-rebuke.",
+ "beats": [
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "analytic",
+   "pacing_hint": "what struck him on the call"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0022",
+   "mood": "analytic",
+   "pacing_hint": "which sound; kettle"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0030",
+   "mood": "resolved",
+   "pacing_hint": "she is not going out"
+  }
+ ],
+ "invariants": [
+  "Right answers: a sound; kettle (笛吹ケトル, whistling kettle); she is not going out right away.",
+  "No voice other than Mitsuki's was heard.",
+  "Time now is 1 PM: late for a day job, early for night work.",
+  "She said she was going out to keep him from visiting; she intends to stay home for a while."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Believing she is going to work' is a concession; 'ちょっと' sense that the hour fits neither a day nor a night job."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "つっけんどん = curt, brusque",
+   "subtext": "Her curtness was not worth noting."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "やかん = kettle; 笛吹ケトル = whistling kettle",
+   "subtext": "Keep both words as one idea: the kettle whistle, the sound of boiling water."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

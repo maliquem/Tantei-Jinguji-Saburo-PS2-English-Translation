@@ -1,0 +1,255 @@
+{
+ "summary": "In the agency's reception room Jinguji receives Fumie Kitagawa for her second visit. She reports on the cold wife, the columbarium and a photo of Takehiko; he asks about the wife's address, Takehiko's job, birthday, wife and grandchild. Menu items and smoking lines wrap around this, and she leaves asking him to look after Takehiko.",
+ "tone_profile": "Quiet, formal, slightly awkward. Fumie is slow, apologetic and dignified; Jinguji is courteous and gentle with a client. Narration is dry and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "calm, expectant",
+   "pacing_hint": "short; arrival and greetings"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0032",
+   "mood": "wry, awkward",
+   "pacing_hint": "short smoking lines; client in the room"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0063",
+   "mood": "neutral",
+   "pacing_hint": "menu text; keep short"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0146",
+   "mood": "sad, restrained",
+   "pacing_hint": "slow; Fumie's answers run long and trail off"
+  },
+  {
+   "start_line_id": "0147",
+   "end_line_id": "0190",
+   "mood": "calm",
+   "pacing_hint": "short narration describing room and Fumie"
+  },
+  {
+   "start_line_id": "0191",
+   "end_line_id": "0208",
+   "mood": "formal, hopeful",
+   "pacing_hint": "polite closing exchange; she bows out"
+  }
+ ],
+ "invariants": [
+  "Fumie is the client; Takehiko is her dead son. She does not yet know how he lived.",
+  "She was told the wife's address at the hospital: Sun Royal Okubo, Okubo 2-chome. Wife's name Mitsuki Kitagawa (美しい月: 'beautiful moon').",
+  "Takehiko worked at Urakawa Trading, Industrial Projects Dept., assistant section chief; joined straight out of university; was the company's rising star.",
+  "He vanished about two years ago at this time of year; the company told Fumie he submitted a resignation (辞表).",
+  "Birthday: November 3. Photo taken two years ago at New Year when he visited home and gave the relatives' children New Year money.",
+  "He built Fumie a fine house about three years ago with his savings.",
+  "The wife was cold on the phone; Fumie only got the location of the grave, which turned out to be a columbarium.",
+  "Fumie has one grandchild (younger daughter's); Jinguji heard she had come to the hospital with her. Her first denial then correction is unresolved.",
+  "Jinguji borrows the photo until the investigation ends. The job: find out how Takehiko lived during the two years he was missing.",
+  "Smoking: he does not smoke in front of her if it bothers her (she coughs)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Fumie (arriving visitor)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko senses the visitor has come."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "very polite, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thanking him for the phone call earlier today."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie (narration)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is hesitant to enter; he has to coax her in."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Even though the room is part of the office, smoking here feels off."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Leaving the client to fetch cigarettes would be rude, so he holds off."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks he glanced at his phone out of urgency and offers to step out."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She declines the business card: she already has his contact details."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "武彦の妻だとかいう人 = 'this person who claims to be Takehiko's wife'",
+   "subtext": "Fumie is wary and does not fully accept the wife; keep the faint distrust."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "納骨堂 = columbarium (urn niche), not a grave plot",
+   "subtext": "She expected a grave and found a columbarium; disappointment."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks whether Takehiko lived with his wife at that address."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She only now realises that a married couple would live together; she never thought of it."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kana reading given in the original; the next line has her explain the kanji."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "美月 = 'beautiful' + 'moon'",
+   "subtext": "She spells the name by kanji meaning; render as the characters' meaning."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "課長補佐 = assistant section chief",
+   "subtext": null
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The company said he resigned; Jinguji later says he was forced out (original contradiction, keep)."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "In hindsight she thinks the earlier phone call was a farewell in disguise."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She blames herself: was she too frail a mother to confide in."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plausible reason for asking the birthday; not a hint of a clue."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "小耳にはさんだ = 'I happened to hear'",
+   "subtext": "He knows she went to the hospital with the grandchild; he does not say from whom."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She starts to deny it, then corrects herself in 0143: flustered, perhaps unsure why he knows."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Re-confirms the job: Takehiko's whereabouts and life during the missing period."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "very polite, pleading",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A mother's emotional appeal; keep the repetition."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

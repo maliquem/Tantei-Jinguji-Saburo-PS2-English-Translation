@@ -1,0 +1,481 @@
+{
+ "summary": "Ending, February 16 at Yodobashi Station. Jinguji's closing reflection on Li Zongyi and the case, then a scolding from Kumano and a status report: insurance-murder investigation under way, stabbing case likely to go unsolved. Ninomiya and Hazuki appear; Ninomiya is taking responsibility; Jinguji goes quiet.",
+ "tone_profile": "Elegiac and restrained noir narration at the start (ellipses, no melodrama); then warm, funny banter with Kumano (bluster, sheepish end); then gentle, humane sadness. Hazuki light and affectionate; Ninomiya dignified, relieved.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "heavy, introspective, unresolved",
+   "pacing_hint": "slow; ellipses; the last box deliberately unfinished"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0014",
+   "mood": "comic, affectionate friction",
+   "pacing_hint": "date card first, then quick call-and-response"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0036",
+   "mood": "serious then bittersweet",
+   "pacing_hint": "Kumano explains in several boxes; quote continues across boxes"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0058",
+   "mood": "light, warm, bittersweet",
+   "pacing_hint": "Hazuki breezy, Ninomiya formal; Jinguji short answers"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0100",
+   "mood": "functional",
+   "pacing_hint": "ready stock lines and one greeting"
+  }
+ ],
+ "invariants": [
+  "Nobody names the stabber except Jinguji's own thoughts (0002: Li Zongyi); Kumano says only that the 連続刺殺事件 will probably end unsolved (0028); do not add that Li did it in Kumano's lines.",
+  "Most of the culprit group no longer lives (0022); keep the euphemism 'no longer in this world', do not say 'dead' or 'killed'.",
+  "Evidence: the voice of the caller who reported (通報者) matches the voiceprint of a surviving Iwabe-gumi member (0024-0025); Kumano kept the recording at Jinguji's earlier request.",
+  "The investigation began thanks to the evidence Jinguji entrusted to Mitsuki Kitagawa and her testimony (0019).",
+  "Insurance case terms: 連続保険金殺人事件 (Kumano) and 保険金連続殺人事件 (Hazuki) are the same case: use one English term ('serial insurance murder case').",
+  "Kumano wants Jinguji to pay for the drink tonight (0035).",
+  "Ninomiya, not Hazuki, is the one being questioned (0041); he says he must take responsibility for letting 'that man' go unchecked (0044).",
+  "Date card 0007 is two lines with 45 leading spaces in Japanese: February 16 / Yodobashi Police Station, Shinjuku, Metropolitan Police Department, each line in {c2}…{c0}."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "多大な犠牲 = a heavy toll; many people died. Quiet, no triumph."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "『終わった』",
+   "subtext": "The quoted word is a thought: his only certain feeling is that it is over. He cannot judge right from wrong; ties to the story theme (no one white or black)."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji; 奴 = Li Zongyi",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "嘘になる",
+   "subtext": "'To say my hatred is gone would be a lie': hatred is not erased. He is not forgiving Li; the next boxes add that the feeling stays with him."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "戒め = a warning to himself",
+   "subtext": "自分への戒め = a reminder to himself (guilt, vigilance), not a punishment imposed by others. 'carry it along with a reminder to myself'. Do not make it explicit what he blames himself for."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If we had met another way: wistful, almost sympathetic toward Li. Keep the 'now, strangely, I long for it' feeling; do not say 'friends'."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "俺はきっと…… trails off unfinished. Leave it unfinished in English: do not complete the thought."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Narration card",
+   "addressee": null,
+   "register_level": "title card",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Day card: two lines, no leading spaces in English, colour marks around each line. February 16 (2月16日) and the full police station title."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "まったく、君って奴は…",
+   "subtext": "'Honestly, you…' = exasperated fondness. Kumano addresses him as 君 (not 'you!' in anger)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual with a friend",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sincere apology between friends."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, bluster",
+   "register_shift": null,
+   "idiom_or_pun": "悪かったで済めば、警察はいらんわ",
+   "subtext": "Proverb-like jibe: 'If saying sorry were enough, there'd be no need for police.' Kumano's ～わ; keep the old-cop proverb flavour."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Embarrassed at being scolded in the open: people are watching in the station."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, bluster",
+   "register_shift": null,
+   "idiom_or_pun": "ネチネチといたぶる",
+   "subtext": "Threatens to nag/torment him for about a year as punishment for making him insomniac. Comic, affectionate, not a real threat."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, bluster",
+   "register_shift": null,
+   "idiom_or_pun": "鬼の熊野",
+   "subtext": "'Demon Kumano' is his station nickname (the tough demon-inspector). Keep it as a title, he speaks of himself in the third person."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry: this will be a rough few days/weeks. Do not use 'For now'."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quote stays open: it continues in 0017; Jinguji brushes off the lecture for later."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls him 熊さん: 'Kuma'. Asks about the case afterwards (その後)."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, official",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "託した = entrusted. 'the evidence you entrusted to Mitsuki Kitagawa': full name used by Kumano as an official; keep Kitagawa (on paper). 捜査が開始された = the investigation started (it was not under way before)."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks if a resolution is already in sight; he suspects the answer is bleak."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "この世に残っていない",
+   "subtext": "Euphemism for dead; both men feel the weight. The silence after it (0023) is Jinguji's."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "通報者 = the person who phoned in the tip; 声紋 = voiceprint. Matches a surviving Iwabe-gumi member. 以前、君に頼まれて = a favour Jinguji asked earlier."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "そっちの方の実行犯",
+   "subtext": "'the perpetrator on that side', i.e. the insurance-murder side, not the stabbings. 無事、捕まりそう = will likely be caught without incident."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "イモづる式",
+   "subtext": "Idiom: like pulling a sweet potato vine, one catch leads to the next. 'be rounded up one after another'. 岩辺組以外の関係者 = associates outside Iwabe-gumi."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quiet relief that the culprits on that side will face justice: 'Good…' in a low voice, not cheering."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, rueful",
+   "register_shift": null,
+   "idiom_or_pun": "お宮入り",
+   "subtext": "'Will probably end up unsolved' (だろう = probable, not final). Do not say who the stabber was."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassuring himself and Kumano: no more victims, so maybe that is enough. 良しとしても、いいんじゃないか = 'maybe we can let that be good enough?'"
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, tender",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "君が無事、戻って来た: Jinguji came back alive and unhurt; this is Kumano's real feeling under the bluster. これ以上の事はない = 'nothing better than that'."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Moved; thanks in a low voice after a long pause."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, jovial",
+   "register_shift": null,
+   "idiom_or_pun": "オゴリ",
+   "subtext": "オゴリ = treat; Jinguji pays. Kumano's habit of cadging a drink (and Kobayashi's 'you owe me dinner')."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Gladly.' Warm, lets himself be taken for a drink."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Hazuki (voice offscreen)",
+   "addressee": "Jinguji",
+   "register_level": "casual, bright",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "葉月の声 = a voice heard before she appears. She is casual and cheerful; per the address table she says 'mister' at first, then plain Jinguji, and by this scene it is just 'Jinguji'."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki then Ninomiya",
+   "register_level": "casual, then polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "二宮先生 = Dr. Ninomiya (he was Jinguji's doctor), not Director."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "その節はどうも",
+   "subtext": "'Thank you for back then' (for the earlier help); set phrase of courtesy, not 'at that time'. Calls him Mr. Jinguji."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Polite: why are you here today? Not 'what's the matter'."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, young",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "事情聴取 = being questioned by police; 'Dad' only (もちろん、お父さんだけ): she came along but is not being questioned herself. Light, teasing tone."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いろいろ大変だったでしょう: 'You've been through a lot', sympathy, not a question."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "あの男",
+   "subtext": "'That man' is not named; keep it as vague as the Japanese. 野放し = let run loose unchecked. 責任は、取らなければなりません = 'must take responsibility' (resignation, not blame-shifting)."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, calm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "元々、覚悟はできていた = 'I was prepared for it all along'. 大丈夫ですよ comforts Jinguji."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "膿（うみ）",
+   "subtext": "Metaphor: draining the pus, purging the rot. The furigana (うみ) is in the original; English just needs 'pus'/'rot' as a metaphor."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Hazuki",
+   "addressee": "Ninomiya",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "カッコいい",
+   "subtext": "'Cool' as admiration of her father, sincere: not mocking."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Hazuki",
+   "register_level": "affectionate, flustered",
+   "register_shift": "formal father to doting father",
+   "idiom_or_pun": null,
+   "subtext": "Caught off guard by praise from his daughter; のろけ-like pleasure. 本当か = 'really?'"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Hazuki",
+   "register_level": "affectionate",
+   "register_shift": null,
+   "idiom_or_pun": "いや、まいったな",
+   "subtext": "Embarrassed, bashful: 'Well, I'm flattered / you've got me'."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "出る幕がない",
+   "subtext": "Idiom: no role for me here; 'nothing left for me to do'. Mild bittersweet, not bitter."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Excuses himself (私はこれで = 'I'll be going now'). Addresses him as Dr. Ninomiya."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "お世話になりました",
+   "subtext": "Client thanks the detective: 'Thank you for everything', not 'I was looked after'."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, young",
+   "register_shift": null,
+   "idiom_or_pun": "遊びに行かせてもらう",
+   "subtext": "'I'll drop by (the office) to hang out soon'. Playful; 'let me' is a manner of speaking."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Say hi to Youko for me.' 洋子さん = Youko (without -san)."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "…ああ: a beat of hesitation before 'Yeah'. He takes the greeting without comment; do not add what he thinks."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Greeting: やあ, 熊さん → 'Hey, Kuma.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,198 @@
+{
+ "summary": "Inside White Road. Jinguji walks in without realizing it and wonders if he is scared of the Takashina fight. No smoking inside. The old SO-WHAT men (Shiohama, Kirino, Hidari) notice his tension and offer encouragement without knowing about the fight; they are not asked for help. There is a tape deck on which he can listen to 'Blue Over the Blue' that the band played for him; a menu to listen, stop, or hold off; and a 'Go Out' exit to Takashina's place.",
+ "tone_profile": "Warm, gently humorous old-men banter; Jinguji polite and a little shy; calm studio atmosphere that contrasts with his nerves.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "uneasy",
+   "pacing_hint": "two short boxes: he entered without noticing; maybe he is afraid"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0200",
+   "mood": "flat",
+   "pacing_hint": "no-smoking variants, ready boxes and the menu"
+  },
+  {
+   "start_line_id": "0201",
+   "end_line_id": "0204",
+   "mood": "awed, calm",
+   "pacing_hint": "instruments and the studio atmosphere"
+  },
+  {
+   "start_line_id": "0205",
+   "end_line_id": "0235",
+   "mood": "warm, teasing",
+   "pacing_hint": "the old men's short lines; Kirino jokes against Shiohama's big talk"
+  },
+  {
+   "start_line_id": "0236",
+   "end_line_id": "0244",
+   "mood": "quiet",
+   "pacing_hint": "the deck and the Listen / Stop the Song / Hold Off menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). He speaks politely to the old men; they call him 'Detective'.",
+  "The old men do not know about the Takashina fight; Shiohama and Hidari say they would help if they could, and Kirino jokes that if they had that power they would not have asked the detective for help (about finding Eddie's song).",
+  "Kirino speaks as a man (あたし); Shiohama says ワシ.",
+  "The deck plays 'Blue Over the Blue' (the tape/performance they gave him); it is not the original recording of Eddie's phrase."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「無意識のうちに」 = without realizing it",
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「怯えている」 = frightened of",
+   "subtext": "he asks himself whether the Takashina fight scares him"
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, old-man friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he sees Jinguji tense; Jinguji denies it politely"
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「力になれる」 = be of help",
+   "subtext": "offer of help, no idea what for"
+  },
+  {
+   "line_id": "0214",
+   "resolved_subject": "Kirino",
+   "addressee": "Shiohama",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "「大風呂敷」 = boasting, over-promising (the line has a typo for 大風呂敷を広げるな)",
+   "subtext": "if they had such power they wouldn't have asked the detective for this job"
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Kirino",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "intimidating looks but gentle air"
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": "「ほどほどに」 = in moderation",
+   "subtext": "reads Jinguji's tension as someone about to do something rash"
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he guesses a fight; it startles Jinguji (0222)"
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "あたし is a male old-man pronoun",
+   "idiom_or_pun": "「１０年若ければ」 = if I were ten years younger",
+   "subtext": "would help in the fight; use plain I"
+  },
+  {
+   "line_id": "0224",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirino",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "politely declines"
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sorry I can't be of use'; the ready English reading is a fragment"
+  },
+  {
+   "line_id": "0233",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "「冥土のみやげ」 = a souvenir for the afterlife: he wants to hear Eddie's song before he dies",
+   "subtext": "gallows humor of an old man"
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Kirino",
+   "addressee": "Hidari",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "such talk would give the detective trouble sleeping (kidding)"
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Hidari",
+   "addressee": "Kirino",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sorry about that'"
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "SO-WHAT",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「配慮」 = consideration/arrangement",
+   "subtext": "the band lets him play the song any time he likes here"
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": "「演奏してもらった」 = the band played it for him",
+   "subtext": null
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu choice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "choice offered only while the song is playing"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

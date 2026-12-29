@@ -1,0 +1,151 @@
+{
+ "summary": "Same shop, same menu and item texts, then the real conversation with Ota. Shown Hazuki's photo, she assumes the girl is Jinguji's girlfriend and rattles on about herself until he gives up and leaves. If he opens with small talk instead she flirts, then he gives up. Either way he plans to return when another clerk is on duty.",
+ "tone_profile": "Comic and slightly exasperated. Ota is all giggly teen chatter; Jinguji is dry, defensive and wearily polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0043",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text; the photo scene is a longer comic exchange"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0054",
+   "mood": "idle, wry",
+   "pacing_hint": "two short boxes per target"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0071",
+   "mood": "awkward, mildly irritated",
+   "pacing_hint": "quick back-and-forth, Ota talks past him"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0092",
+   "mood": "wary, tactical",
+   "pacing_hint": "he weighs two approaches; Ota keeps derailing him"
+  }
+ ],
+ "invariants": [
+  "Hazuki's running away must not be revealed: the photo is shown without saying why he is looking for her (0020, 0039).",
+  "Ota takes the girl in the photo for Jinguji's girlfriend; he denies it (0021-0024). She also notes the photo was taken abroad (0025).",
+  "Jinguji gets nothing useful out of Ota here; he decides to come back when another clerk is on duty (0027, 0089).",
+  "He tells Ota nothing about the case and she never says she has seen Hazuki.",
+  "The investigation will probably continue tomorrow (0028, 0090).",
+  "Ota has a boyfriend who loses his temper easily (0083).",
+  "Jinguji feels he has met Ota before (0057, 0067-0068). That is his impression only.",
+  "Hazuki's notebook: the schedule page mentions Manga Castle and Karako; the address page holds only classmates (0037, 0039)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0021",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "オジサン: mister (a bit rude, not meant kindly); カノジョ: girlfriend",
+   "subtext": "she is delighted and scandalised: she reads it as the old guy with a schoolgirl"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "ノロケ: bragging about one's love life",
+   "subtext": "she thinks he is showing off a young girlfriend; the type who brags about dating schoolgirls"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "イヤミ: a snide boast; バリバリ: totally, really",
+   "subtext": "she is jealous she has never been abroad; she reads the photo as flaunting"
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "聞いちゃいない: she isn't listening",
+   "subtext": "self-obsessed, in his view: ordinary conversation is impossible"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "ヤバイお付き合い: dodgy relationship",
+   "subtext": "hints at compensated dating as a joke; do not make it explicit"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offended: he showed off and left without a point"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "超VIPっぽい: totally VIP-looking",
+   "subtext": "the hospital pass looks fancy to her; she has no idea what it is"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "「キミ」だって: he said 'kimi'",
+   "subtext": "she is laughing at how stiff and old-fashioned his 'you' sounds"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "ベタベタなナンパ: a corny pickup line",
+   "subtext": "she takes 'have we met?' as a pickup line"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "from experience this type is self-absorbed and drags everything back to herself"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "ナイショで: secretly; 遊ぶ: hang out / fool around",
+   "subtext": "she is half-joking about cheating on her boyfriend"
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Ota",
+   "addressee": "Jinguji",
+   "register_level": "very casual teen slang",
+   "register_shift": null,
+   "idiom_or_pun": "シカトぶっこく: to ignore someone rudely",
+   "subtext": "she is annoyed that he went silent"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

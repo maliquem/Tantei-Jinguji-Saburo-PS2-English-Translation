@@ -1,0 +1,101 @@
+{
+ "summary": "Jinguji in front of Alta at night in the rainy season; cigarette and plan branches, then a choice to go to Alto Music or Yasukuni Street. Targets: surroundings, intersection, Alta Vision monitor, building.",
+ "tone_profile": "Neon-lit Shinjuku night, dry and slightly poetic; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "busy night",
+   "pacing_hint": "one image: crowds do not thin at night"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0118",
+   "mood": "wry; neon reflection when smoking",
+   "pacing_hint": "cigarette variants and neon musings"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0141",
+   "mood": "neutral menus",
+   "pacing_hint": "fixed phrases"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0164",
+   "mood": "observational, rain-weary",
+   "pacing_hint": "umbrellas, crossing, giant screen, the Alto sign"
+  }
+ ],
+ "invariants": [
+  "It is night but the street is as busy as day; rainy season (rain is falling).",
+  "The shop 'Alto Music' sign dominates the buildings; it is a weekday.",
+  "Gamou is dead (0120)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アイデンティティー = identity",
+   "subtext": "night is the city's identity"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "光と音の二重奏 = duet of light and sound",
+   "subtext": "it drowns out the idea that it is night"
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "so bright it can no longer be called night"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "umbrellas look like a theme park"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sympathy for people forced out in the humid rain; he is one too"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "original typo へッドライト = ヘッドライト",
+   "subtext": "headlights scatter in rain, beautiful until the horns"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アルタビジョン = Alta Vision (giant screen), a Shinjuku landmark",
+   "subtext": "people use the area under it as a meeting spot"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

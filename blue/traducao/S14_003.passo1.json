@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji in the office's guest room (the reception room): no spare cigarettes kept here, a reluctance to smoke in a guest room, then the table, glass top, ashtray and a wilting thing he promises to water. Mostly shared smoking-state reflections.",
+ "tone_profile": "Quiet, self-deprecating domestic noir; small lazy confessions about neatness; plain short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "mildly annoyed, practical",
+   "pacing_hint": "two-box variations: the pack is empty, spares are in the workroom or study"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0055",
+   "mood": "reflective, then considerate",
+   "pacing_hint": "shared reflections, then a scruple about smoking in a guest room"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0137",
+   "mood": "lazy, dry, affectionate",
+   "pacing_hint": "short musings per target: table, ashtray, glass versus wood, the thing he must water"
+  }
+ ],
+ "invariants": [
+  "This is a guest room; he hesitates to make it smell of cigarettes.",
+  "No spare cigarettes are kept in this room; spares are in the workroom and the study.",
+  "The ashtray holds no butts; he keeps this room clean without thinking and could slip and use it.",
+  "The glass table shows stains; coffee rings; he considers a wooden one.",
+  "He promises to water the withered thing; its state is his fault."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘客用の部屋’ = the guest room (reception room)",
+   "subtext": "courtesy even to an empty room"
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘うっかり、この灰皿を使いかねない’ = might carelessly use this ashtray",
+   "subtext": "self-aware smoker; mild alarm"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘後で水でもやっておくか’ = water it later",
+   "subtext": "the target label is 絵 (painting) but the boxes are about something he waters (a plant); the ready boxes already read as a plant, keep that"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

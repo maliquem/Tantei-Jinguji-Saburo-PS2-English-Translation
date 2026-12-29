@@ -1,0 +1,77 @@
+{
+ "summary": "Evening at the south exit of Shinjuku Station. Jinguji wanders there with a vague sense that he is supposed to be somewhere tonight (the 8 p.m. fight). Smoking/vending-machine variants (including a no-money version), reflections on the five Lifeboat members, the move menu, and target descriptions: Shinjuku Station crowds, the road (Koshu Kaido), the lottery booth (closed in the evening; a link to his million-yen win), the surroundings.",
+ "tone_profile": "Quiet, reflective, a little tense; urban rainy-season evening.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "restless, flat",
+   "pacing_hint": "arrival and the pack/vending machine variants"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0126",
+   "mood": "focused",
+   "pacing_hint": "day-2 reflections (duplicates) and ready boxes; menus"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0155",
+   "mood": "neutral, descriptive",
+   "pacing_hint": "menus; station, road, lottery booth and surroundings"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). Time is evening, before the 8 p.m. fight in front of Koma Theatre; 0001-0002 say he vaguely knows he has somewhere to be tonight.",
+  "The lottery booth is closed for the evening; 0147 refers to the million yen he won there earlier (the scratch lottery).",
+  "In the no-money variant (0003-0005) he has too little cash for a pack of cigarettes: not a refusal because of no machine."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has an appointment tonight (the fight) but his feet brought him to the south exit"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has temporarily forgotten where to go; the answer is the fight in 0002 ('That is...' cut off)"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "choice: 高品輝夫宅 = Takashina's house; use 'Takashina's House' (map label)"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Koshu Kaido",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「テールランプ」 = taillights (red dots of cars)",
+   "subtext": null
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "lottery booth",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「庶民の夢」 = the dreams of ordinary people",
+   "subtext": "light irony about the dream shop"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

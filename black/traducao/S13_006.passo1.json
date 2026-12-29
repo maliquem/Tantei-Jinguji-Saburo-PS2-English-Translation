@@ -1,0 +1,98 @@
+{
+ "summary": "Jinguji and Imaizumi reach Gouzou's mansion. The gate is open and the usual gatekeeper is not there; a man lies face down on the paving, dead of a stab wound in the neck. Imaizumi runs inside shouting for the old man; Jinguji calls after him. Stock lines follow: smoking, items, the phone (call the police), targets (surroundings, body, mansion).",
+ "tone_profile": "Dread and hurry; short clipped narration, little humour. Imaizumi's courtesy cracks as he breaks. Menu texts plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "alarmed, breaking",
+   "pacing_hint": "fast, short lines; Imaizumi runs off at 0017"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0058",
+   "mood": "urgent, functional",
+   "pacing_hint": "stock texts, one or two short boxes each"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0074",
+   "mood": "grim, observant",
+   "pacing_hint": "two or three short boxes per target"
+  }
+ ],
+ "invariants": [
+  "The gate is always manned by a gatekeeper; today it is open and unattended (0001-0002).",
+  "A man lies face down on the stone paving with a puncture wound in the neck; he smells of blood; Jinguji thinks of the serial stabbing case (0013, 0065-0066). Do not identify the dead man here.",
+  "He seems to have died almost instantly (0068).",
+  "Jinguji assumes Gouzou is the target (0027).",
+  "The phone is for calling the police (0025); once done, 'the police have been told' (0034).",
+  "Stock texts: Not right now / Save your investigation up to here? are fixed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "gatekeeper (unstated)",
+   "addressee": "Imaizumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "門番を立たせて",
+   "subtext": "'Doesn't Gouzou always have someone standing guard there?'"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "血臭",
+   "subtext": "The man gave off a smell of blood: a body, not just an injured man."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Gouzou",
+   "register_level": "panicked",
+   "register_shift": "from polite to raw",
+   "idiom_or_pun": "おやっさん",
+   "subtext": "'Boss!': the courtesy is gone, he runs in."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where he has already checked the body: now straight to Gouzou."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かけるべき場所",
+   "subtext": "'The place to call is obvious': the police."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "連続刺殺事件の犯人",
+   "subtext": "The neck wound matches the serial stabbing; 'is the killer here?' stays a question."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "the dead man",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "絶命",
+   "subtext": "Died at once; 'it's lucky he didn't suffer much'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

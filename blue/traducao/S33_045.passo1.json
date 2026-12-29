@@ -1,0 +1,44 @@
+{
+ "summary": "After her win Youko laughs again and brags; Kumano, aghast, says that was cruel. She finishes with the 'password of justice', one letter in color, which the player must remember (a letter of the title-screen password).",
+ "tone_profile": "Comic, triumphant. Kumano's grumble is old-man fatherly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "boastful, with Kumano's reaction",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0004",
+   "mood": "winking at the player",
+   "pacing_hint": "one box with the letter in color"
+  }
+ ],
+ "invariants": [
+  "The password letter is C, in color: {c2}Ｃ{c0} becomes {c2}C{c0}, plain ASCII, not explained or translated. Keep the marks.",
+  "0000 is identical to S33_042 0005 (the same laugh).",
+  "Kumano's line is a reaction to how harshly she beat them: 'That's cruel; you didn't have to go this far.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Kumano",
+   "addressee": "Youko",
+   "register_level": "old-fashioned, fatherly (のう)",
+   "register_shift": null,
+   "idiom_or_pun": "ムゴイ = cruel/brutal",
+   "subtext": "Kumano appears for the gag; he is shocked, not angry."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "the player",
+   "register_level": "bold",
+   "register_shift": null,
+   "idiom_or_pun": "正義の合い言葉 = 'the password of justice'",
+   "subtext": "A fourth-wall wink: the letter is a password for the bonus menu."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,112 @@
+{
+ "summary": "In front of Yodobashi Police Station, in the rain. Look-around boxes (surroundings, the station, entrance, riot shield), menus, and smoking copies. One branch: Miyoshi said to come tomorrow, so he goes back to the office.",
+ "tone_profile": "Wary, dry; the station's weight and his memory of being held there.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "gloomy",
+   "pacing_hint": "arrival or leaving, separate branches"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0179",
+   "mood": "reflective",
+   "pacing_hint": "smoking boxes ('=' copies) and menus"
+  },
+  {
+   "start_line_id": "0180",
+   "end_line_id": "0210",
+   "mood": "tense, wry",
+   "pacing_hint": "look-around boxes"
+  }
+ ],
+ "invariants": [
+  "0171: Miyoshi told him to come tomorrow; today he goes back to the office.",
+  "0200: 'that time' = his detention at Yodobashi after Gamou's murder; do not explain more."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "久しぶりの雨 = rain after a dry spell",
+   "subtext": "Odd in a month of rain, but keep as written."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "the rain",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It started again after he came out."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was told to come tomorrow (by Miyoshi)."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A building nobody wants to enter probably suits the police fine."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "passers-by",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "気の持ちよう = it's all in how you look at it",
+   "subtext": "The station's unchanged bustle almost cheers him: rain or not, attitude decides."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "However often he goes in, he never gets used to it."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "the entrance",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No officer posted; not rare, but they seem busy today."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "あの時の記憶 = the memory of that time (his detention)",
+   "subtext": "The door feels cold and heavy; the memory lingers where he doesn't notice."
+  }
+ ],
+ "model_used": "claude-opus"
+}

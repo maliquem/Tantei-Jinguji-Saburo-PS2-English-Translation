@@ -1,0 +1,49 @@
+{
+ "summary": "Jinguji in the reception room: warm light from the window, no spare cigarettes here (they are in the main office), smoking asides about the photos for Imaizumi. Target texts about the room, which Youko decorated, and the leather sofa.",
+ "tone_profile": "Dry, mildly fond of Youko.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0058",
+   "mood": "calm, wry",
+   "pacing_hint": "short boxes, one object per target"
+  }
+ ],
+ "invariants": [
+  "0003/0004: the spare packs are kept in the main work room, not here.",
+  "0043-0045: the reception room is the best-kept room of the agency; Youko did all the decor and barely let him have a say.",
+  "0046: he doesn't go into this room unless there is business.",
+  "Smoking asides repeat across shared variants (= boxes): the same Japanese must get the same English.",
+  "Menu, item, choice and save-prompt boxes are stock texts: keep the glossary and series wording, and never add 'now', 'already' or 'again'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0043",
+   "resolved_subject": "the room",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "整った = well arranged"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "visits only when there is a reason"
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "色合い = color scheme (the sofa); 結構 = 'quite'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

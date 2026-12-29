@@ -1,0 +1,78 @@
+{
+ "summary": "Profiles of Boss Gouzou Fuurin and underboss Naohisa Imaizumi of the Kanto Meiji-gumi.",
+ "tone_profile": "Respectful, slightly mythic for Gouzou with a dry joke; crisp and admiring for Imaizumi.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "respectful, dry joke",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0019",
+   "mood": "crisp, admiring",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0021",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Gouzou: 70, Dec 29, blood O; boss of the Kanto Meiji-gumi; does not trouble civilians and bans both drugs and guns; a rare living practitioner of the yakuza code of honor; powerful but never greedy or forcing turf; built his fortune from the postwar black market; origins and family a mystery; his mansion is on the 'edge' of Kabukicho.",
+  "Imaizumi: 34, Jun 13, blood A; underboss of the Kanto Meiji-gumi; Gouzou's right-hand man; honors old codes but reads the times; talked of as next boss, uninterested, devoted to supporting Gouzou; single, lives with several younger men in a mansion in Okubo; since a case, trusts Jinguji fully and looks up to him like an older brother."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "素人衆 = civilians (カタギ); ご法度 = strictly forbidden; 任侠道 = the chivalrous code of the yakuza",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "narration (Gouzou's mansion)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "外れ = 'on the edge of Kabukicho': the joke is that nobody knows where the 'edge' is",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "懐刀 = trusted right-hand man",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Mansion is 'in Okubo' (not stated to be Gouzou's); 舎弟 = younger brothers in the gang",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Imaizumi toward Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "兄貴分 = an older-brother figure; write 'like an older brother', never 'aniki'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

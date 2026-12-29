@@ -1,0 +1,62 @@
+{
+ "summary": "PS2 memory card system messages for checking, formatting, saving, loading, copying and deleting save data, with Yes/No choices; some boxes repeat others.",
+ "tone_profile": "Neutral system text: short, plain, polite; no character voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "procedural",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0050",
+   "mood": "procedural",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0074",
+   "mood": "warning",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "The card is always 'memory card (PS2)'; slots are 'memory card slot 1/2' (0006, 0007, 0057, 0058).",
+  "Numbers stay: 7 KB (0008, 0071), 6 KB (0016), 95 KB (0051, 0055, 0059, 0063).",
+  "'Do not remove the card' warning on every in-progress message (0003, 0014, 0022, 0031, 0041, 0048).",
+  "Game title in 0004 and 0025: 『探偵 神宮寺三郎 KIND OF BLUE』 = Tantei Jinguji Saburo: Kind of Blue (full-width letters become plain ASCII).",
+  "0024, 0027, 0043, 0049: data 'may have been lost' (possibility, not certainty). 0032, 0070: data 'may be corrupted'.",
+  "Yes/No (⇒) and = boxes are filled automatically."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "system",
+   "register_shift": null,
+   "idiom_or_pun": "the title is in 『』 brackets",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "以上 = at least that much free space"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'not initialized' = the card has not been formatted"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

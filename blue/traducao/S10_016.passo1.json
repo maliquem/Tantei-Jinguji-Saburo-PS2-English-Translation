@@ -1,0 +1,188 @@
+{
+ "summary": "Night at Yodobashi Station after the Lifeboat five attacked Jinguji. Kobayashi welcomes him; Aiko and the five are at reception, Aiko takes all responsibility and offers treatment costs, and they glare at Kuki, who threatens Jinguji. Then Kobayashi's briefing: the five say nothing until Aiko arrives, Jinguji will not press charges and gets to talk with them with Kobayashi present. Also item banter (copies of S10_014), menus, surroundings, and Kobayashi's answers to three questions.",
+ "tone_profile": "Tense, tired, terse noir. Aiko is formal and cold; Kuki is arrogant and menacing; Kobayashi is rough but worried.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "relief, wry",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0019",
+   "mood": "tense, uneasy; hatred in the room; unexplained apparition at the end",
+   "pacing_hint": "short, charged boxes"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0108",
+   "mood": "wry (cigarette variants, copies)",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0212",
+   "mood": "teasing banter about items (copies of S10_014)",
+   "pacing_hint": "short exchanges"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0224",
+   "mood": "functional; Jinguji reasons about the attack",
+   "pacing_hint": "terse"
+  },
+  {
+   "start_line_id": "0225",
+   "end_line_id": "0242",
+   "mood": "night, busy, left out",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0243",
+   "end_line_id": "0269",
+   "mood": "puzzled, guarded, protective",
+   "pacing_hint": "dialogue, tight"
+  },
+  {
+   "start_line_id": "0270",
+   "end_line_id": "0291",
+   "mood": "probing",
+   "pacing_hint": "short Q and A"
+  }
+ ],
+ "invariants": [
+  "Jinguji suffers no serious injury; he goes to Yodobashi with Kobayashi (0000), which is not an arrest.",
+  "The attackers are caught in the act (傷害の現行犯) and cannot be released at once, even with a guarantor (0252).",
+  "Aiko (日比野藍子, Kobayashi calls her 'Hibino Aiko', then 'Aiko-san') comes as guarantor; she says all responsibility is hers and offers to pay for treatment; she protects Chau and the others by standing in front of them (0003-0006).",
+  "Their burning gaze is aimed at Kuki alone (0011-0013); Kuki's farewell threat to Jinguji: next time he will take his time squeezing him.",
+  "0015: Jinguji senses they are more than acquaintances of Kuki; no explanation is given.",
+  "0019: at the station entrance Jinguji sees something that has appeared and vanished many times before, now solid and real; the box does not say what or who (keep unnamed).",
+  "Jinguji deduces (0218-0221): they attacked him to stop his investigation into Aiko's past, which she dislikes.",
+  "The five refuse to talk until Aiko arrives (0248); Aiko told Kobayashi on the phone to tell them to say nothing until she arrives (0285).",
+  "Jinguji will not sue them; he says he understands why they attacked him; when she comes she will stop them from talking, as they protected her (0258-0266).",
+  "Kobayashi allows Jinguji to talk to them, but only with himself present (0269).",
+  "0217 is the 'Not right now…' phrase with a trailing ellipsis, a separate variant from the standard fixed phrase.",
+  "0243 and the following variants of Kobayashi's questions are alternatives (cases), not a sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, cold",
+   "register_shift": null,
+   "idiom_or_pun": "「責任は、全て私にあります」 = all responsibility lies with me",
+   "subtext": "She takes the blame to shield the five."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "formal, polite",
+   "register_shift": null,
+   "idiom_or_pun": "「治療費はこちらで」 = we will cover the medical costs",
+   "subtext": "Cold professionalism, not warmth."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Chau and the others",
+   "addressee": null,
+   "register_level": "silent",
+   "register_shift": null,
+   "idiom_or_pun": "Speaker label 周達 = Chau and the others",
+   "subtext": "A silent group glare."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji",
+   "register_level": "arrogant, threatening",
+   "register_shift": null,
+   "idiom_or_pun": "「ゆっくりシメてやる」 = I'll take my time to squeeze/work you over",
+   "subtext": "A threat of rough treatment; Kuki calls him 探偵 (detective), no name."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「何度となく立ち現れては消えた幻が確かな現実感をまとって存在していた」 = an illusion that kept appearing and fading now stood there with real presence",
+   "subtext": "Do not identify the person or thing."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「彼女」 = Aiko; her disapproval of his search is the reason for the attack."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, direct",
+   "register_shift": null,
+   "idiom_or_pun": "「日比野藍子という女は、あいつらの何だ？」 = what is this woman to them?",
+   "subtext": "Kobayashi is unaware of Aiko's role."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, procedural",
+   "register_shift": null,
+   "idiom_or_pun": "「右から左へ釈放」 = release them just like that",
+   "subtext": null
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "「どんな山に足をつっこんでいるんだ」 = 山 is the original's typo for ヤマ (a case/job), as in 0255",
+   "subtext": "Same meaning as 0255: what kind of trouble he is stepping into."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": "plain, firm",
+   "register_shift": null,
+   "idiom_or_pun": "「訴えるつもりはない」 = no intention to press charges",
+   "subtext": "A decision against the usual procedure."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Aiko will protect them; they protected her",
+   "addressee": "Kobayashi",
+   "register_level": "plain, quiet",
+   "register_shift": null,
+   "idiom_or_pun": "「連中が、彼女を守ろうとしたように」 = just as they tried to protect her",
+   "subtext": "Reveals he reads the attack as protection of Aiko; Kobayashi repeats 守る."
+  },
+  {
+   "line_id": "0275",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": "rough, amazed",
+   "register_shift": null,
+   "idiom_or_pun": "「いったい、お前何をしたんだ？」 = what on earth did you do to them?",
+   "subtext": null
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Aiko (reported speech)",
+   "addressee": "Kobayashi",
+   "register_level": "polite request quoted by a rough speaker",
+   "register_shift": "Kobayashi quotes her polite wording with a sneer (だとよ)",
+   "idiom_or_pun": "「私が行くまで何もしゃべらないよう伝えてください」 = please tell them not to say anything until I get there",
+   "subtext": "Kobayashi: she acts like their lawyer (0286)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

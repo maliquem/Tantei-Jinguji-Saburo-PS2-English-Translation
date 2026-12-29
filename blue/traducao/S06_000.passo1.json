@@ -1,0 +1,145 @@
+{
+ "summary": "Morning of 12 June, outside the office building (gray sky, rain stopped). Large 'walk-around' block: stage-by-stage lines for lighting a cigarette outside, reflecting on yesterday's mess and on the SO-WHAT job (Eddie's lost song), plans for the Ichigaya hospital, Alto Music, Satin Doll and White Road; the menu to go elsewhere / go inside / Bar Kasumi; targets (surroundings, building, vending machine). Jinguji has no money for cigarettes or canned coffee in some branches.",
+ "tone_profile": "Dry, flat, self-aware, past tense narration with present-tense thought. A little gloomy then lifted by the case; jokes about being broke.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "gloomy",
+   "pacing_hint": "slow; looks at the sky"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0014",
+   "mood": "wry",
+   "pacing_hint": "cigarette availability: broke vs buys a pack"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0080",
+   "mood": "resolved, businesslike",
+   "pacing_hint": "progress-aware thoughts of the case (cases 0-15 are progress stages)"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0118",
+   "mood": "neutral",
+   "pacing_hint": "outside smoke and menu boilerplate"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0143",
+   "mood": "neutral",
+   "pacing_hint": "items, phone, where to go (Bar Kasumi / go inside)"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0181",
+   "mood": "quiet, wry",
+   "pacing_hint": "target text: surroundings, building, vending machine; coin gag"
+  }
+ ],
+ "invariants": [
+  "Time: the morning after the Gamou night (12 June); 'yesterday' = Gamou's death, the arrest and interrogation. The SO-WHAT job (find Eddie's song) is next; first step is to phone them, then Seihokudai General Hospital in Ichigaya (S06_000 writes the long form 西北大学総合病院; in dialogue 西北大総合病院: same hospital, one English name).",
+  "Progress stages 0-15 in 'se > caso N' react to what has been done so far (phoned SO-WHAT, hospital, Alto Music, Satin Doll, White Road, ...). Each box must stand alone and not repeat 'again' unless the original does.",
+  "In the broke branch Jinguji has less than 100 yen: cannot buy cigarettes (0005) or canned coffee (0174); decides to search the office for money (0176). Elsewhere he buys his usual red Marlboro box from the vending machine.",
+  "Alto Music (楽器のアルト) is in front of Alta ('アルタ前にあるアルト'); the shop clerk Fuyuki gave leads to the jazz bar Satin Doll; Satin Doll's owner/manager (Tokiwa) gave the next lead: White Road, the SO-WHAT rehearsal studio near the Shinjuku South Exit (0062-0063).",
+  "0066-0067: 'if yesterday was the worst day, today was the best': tied to the day's jazz progress; 0069: 'recall that rhythm and sleep'.",
+  "0150-0154: Eddie = Masakuni Edo, SO-WHAT's bandleader and a top tenor, unconscious; Jinguji must find the song he hums in his coma; he will not drop the Gamou case but cannot do much now; call the client at the number given earlier.",
+  "0137-0139: Bar Kasumi: reluctant to go at daytime while working; 'I just went there' if repeated. Menu: other places / go in / Bar Kasumi / cancel.",
+  "Targets: surroundings (quiet, few people); building (a year since moving in; tenants come and go; older neighbor building; minding one's business is Kabukicho etiquette); vending machine (cold canned coffee, ten kinds, too sweet)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "目覚めの一服 = the first smoke of the morning",
+   "subtext": "'It was supposed to be bliss: but not after a night like that.'"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hospital name in narration is the long form; use the same English name as in dialogue."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That woman staring at Eddie': unidentified (it is Aiko, the granddaughter); do not name or say who."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "下手な考え休むに似たり = a poor thought is no better than rest",
+   "subtext": "Proverb: stop overthinking and go. Use an English equivalent."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If yesterday was the worst day...' the contrast with the Gamou day."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "(gap in this list: 28 boxes already translated)"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『蒲生殺し』 = the Gamou murder (title in corner quotes)",
+   "subtext": "He considers the case still open."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "バンマス = bandleader; 屈指のテナー = one of the finest tenors",
+   "subtext": "Eddie in a coma: urgency."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今泉からの依頼を終わらせた以上",
+   "subtext": "Imaizumi's job is over, so Jinguji is free to rush."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あろう事か = of all things",
+   "subtext": "Humor: he does not even have 100 yen."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

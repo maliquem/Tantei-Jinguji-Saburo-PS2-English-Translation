@@ -1,0 +1,103 @@
+{
+ "summary": "The study in the office (June 22). Arrival, spare cigarettes in the desk drawer, copies of S15_000 reactions, Look Around targets (file shelf, newspapers, etc.). The file shelf scene: he searches old case files for a hacker and finds Naoki Aoyama's: a junior-high boy and genius hacker; a hacking victim had hired Jinguji, he traced him; the boy showed remorse and the client agreed, so the police were not involved; Jinguji deliberately never met him; the address is an apartment in Yoyogi near the South Exit.",
+ "tone_profile": "Cozy, wry, lightly nostalgic; old-fashioned analog detective musing about his handwritten files; short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "easy",
+   "pacing_hint": "arrival, cigarettes from the drawer"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0147",
+   "mood": "calm",
+   "pacing_hint": "ready reaction boxes and study description"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0158",
+   "mood": "focused, nostalgic",
+   "pacing_hint": "flipping files; finding the boy; reading the report"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0169",
+   "mood": "idle",
+   "pacing_hint": "file shelf and newspapers musings"
+  }
+ ],
+ "invariants": [
+  "Naoki Aoyama: junior-high student, genius hacker. A victim of his hacking hired Jinguji; Jinguji identified him; case closed without police because he showed remorse and the client wished it.",
+  "Jinguji deliberately never met him face to face then (顔を合わせなかった). Do not call it 'we met'.",
+  "Address: an apartment building in Yoyogi, right by the South Exit (the earlier lines say Minami-Shinjuku direction).",
+  "Lines 0150-0158 are the same as the office-inventory lines used elsewhere (≈ ready English): keep the wording.",
+  "Boxes 0011-0072 are copies of S15_000 reactions (same English)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘なるべく最近のものがいい’ = the more recent the better",
+   "subtext": "he runs back through the files: 半年前, ３ヶ月前, ２ヶ月前 = six months ago, three months ago, two months ago"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘・・・・・・・・・・・・いた。’ = …there he is.",
+   "subtext": "'found him'; the name follows in 0152"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘ハッキングによる被害者に依頼され’ = hired by a victim of his hacking",
+   "subtext": "explains how he knew of the boy"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘警察沙汰にする事なく’ = without it becoming a police matter",
+   "subtext": "no police; the client's wish and the boy's remorse"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘あえて最後まで彼と顔を合わせる事はしなかった’ = I deliberately never met him in person to the end",
+   "subtext": "S15_000/0020 says 知り合った (got to know); reconcile as 'knew of him'"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘南口から、すぐのところ’ = right near the South Exit",
+   "subtext": "directions for the later map choice"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘新聞勧誘を高確率で追い払える’ = can drive off newspaper-subscription salesmen at a high rate",
+   "subtext": "a wry general truth (present tense in the ready line); no explanation of the method"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

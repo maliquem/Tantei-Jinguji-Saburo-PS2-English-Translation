@@ -1,0 +1,24 @@
+{
+ "summary": "Waiting-for-the-meeting location. Alta front: same smoking branches and menus, then description of the Alta screen. All lines already translated or repeats.",
+ "tone_profile": "Dry, descriptive; keep identical to S07_010 for repeated lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "wry, purposeful",
+   "pacing_hint": "smoking branches"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0068",
+   "mood": "functional",
+   "pacing_hint": "menus and descriptions"
+  }
+ ],
+ "invariants": [
+  "Meeting with Hiiragi is at the cafe BLACK near the South Exit.",
+  "Same smoking and phone variants as S07_010."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

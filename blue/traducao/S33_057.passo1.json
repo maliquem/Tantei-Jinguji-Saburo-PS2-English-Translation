@@ -1,0 +1,154 @@
+{
+ "summary": "Seoul bonus case opens. On their last night in Seoul, Jinguji treats Youko to a barbecue dinner. Youko orders happily and a lot. The bill is 16,760,000 won; Jinguji has forgotten his wallet. Youko thinks he is joking, then realizes he is serious. The manager refuses a tab (cash only). Youko notices something.",
+ "tone_profile": "Light farce. Jinguji dry and sheepish; Youko cheerful, then wary; the manager brisk. Exaggerated sums for comedy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "Warm, relaxed thanks and an indulgent order",
+   "pacing_hint": "Chatty; the order list is a comic run"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0018",
+   "mood": "Comic panic",
+   "pacing_hint": "Fast: bill, silence, confession, refusal, 'Bam!'"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0019",
+   "mood": "Cliffhanger: Youko spots something",
+   "pacing_hint": "One line"
+  }
+ ],
+ "invariants": [
+  "Setting: Seoul, the last night of the trip; the work is finished (0000).",
+  "Jinguji is paying ('my treat'); Youko is invited to eat without holding back (0004).",
+  "Jinguji says that alone he could not have held a proper conversation; Youko's coming helped (0003). Do not add that she speaks Korean unless the text does.",
+  "Youko's order, in this order: kalbi (galbi), sirloin (roast beef cut), beef tongue, then maybe samgyetang (0006).",
+  "Total: 16,760,000 won (1,676万ウォン) (0008). Keep 'won'.",
+  "Jinguji forgot his wallet; asks Youko to cover; she thinks it a trick, then asks if he is serious; he says he is (0011-0015).",
+  "Manager: no tab; cash only, no credit cards, traveler's checks or checks (0017).",
+  "0009 prefilled: '…'. Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko is cheerful and a little formal; 'last night' is bittersweet."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual-warm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is thanking her, a rare sincere moment for Jinguji."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お礼といっちゃあ何だが = 'It's not much of a thank-you, but'. 遠慮なく = 'don't hold back'."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "サムゲタン (samgyetang, ginseng chicken soup) at the end as an afterthought",
+   "subtext": "とりあえず = 'to start with' (not 'for now'). She lists the dishes with 'and…'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Series phrase やれやれ: 'Good grief'."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "立て替える = 'cover it for now and I'll pay you back'."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, wary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その手には乗りません: 'I won't fall for that trick.' She believes he is acting."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Negative question ('you're not serious, are you?'): answer in 0015 must not be a bare 'Yes'."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いや、本気だ confirms he IS serious (answering the negative question)."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "the manager",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ツケ = running a tab / paying later; he asks the manager in a timid, wheedling voice."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "the manager",
+   "addressee": "Jinguji",
+   "register_level": "brusque",
+   "register_shift": null,
+   "idiom_or_pun": "slogan 'ニコニコ現金払い'",
+   "subtext": "いつもにこにこ現金払い plays on the shop slogan 'always cheerful cash payment' (ニコニコ現金払い). Keep a slogan-like rhythm; the manager is blunt."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ガーン = sound of shock; a one-word comic reaction."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko has noticed something (the police detective who sets off the next scene)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,79 @@
+{
+ "summary": "Profiles of Youko Misono and Inspector Kumano.",
+ "tone_profile": "Warm, lightly teasing profile prose; Kumano's entry is affectionate about his failed jokes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "warm, wry",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0020",
+   "mood": "affectionate, comic",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0022",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Youko: 26, Aug 1, blood A; Yokohama high school, then a US university majoring in foreign languages; English, French, German, Chinese 'and several more' (数ヶ国語, no number given); met Jinguji over an incident while in the US, met him again in Shinjuku.",
+  "She does the paperwork and cleaning he hates and is good at investigation too.",
+  "Kumano: 56, Nov 25, blood O; 30-year veteran of Yodobashi Station; met Jinguji through a case four years ago; never drinks within his jurisdiction; wife and one daughter; offers his subordinates as marriage candidates for his daughter."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "悲しいところ = a mock-sad note: the only use for her languages is watching foreign films without subtitles",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人情家 = warm-hearted man; 職人気質 = craftsman's stubbornness",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頑固なのである = punchline: he is stubborn about not caring that his jokes flop",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "管轄では決して酒を飲まない = never drinks in his own precinct; his personal motto",
+   "subtext": null
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Kumano; the ones put off are the subordinates he proposes",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見合い話 = arranged-meeting proposal for his daughter with a subordinate as the candidate"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

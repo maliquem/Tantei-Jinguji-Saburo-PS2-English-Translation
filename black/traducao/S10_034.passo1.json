@@ -1,0 +1,77 @@
+{
+ "summary": "Inside Yodobashi Police Station. If he comes in, a woman's voice calls him (Miyoshi), asks what brings him, and asks if he has heard the word YDBS, found on a memo in some case; he hasn't, jokes it may be a doodle; she says she'll think it over and leaves. If she isn't there, no familiar faces. Counter, notices, wanted posters.",
+ "tone_profile": "Light, mildly comic exchange with Miyoshi (polite, bright, odd). Jinguji slightly out of place among cops.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "Miyoshi appears, asks about YDBS",
+   "pacing_hint": "light, conversational"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0067",
+   "mood": "smoking, plans, menu",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0079",
+   "mood": "station description",
+   "pacing_hint": "plain, slightly wry"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "YDBS (ＹＤＢＳ, with color marks) is copied as plain ASCII, never explained; Miyoshi found it on a memo in an unspecified case and has no idea what it means; Jinguji has never heard it.",
+  "Miyoshi calls him Mr. Jinguji; he calls her Miyoshi; Kuma = Kumano (Jinguji feels uneasy here without him)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Miyoshi (女の声, voice only)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "identity revealed at 0002-0003"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "この格好 = her work uniform; she is on duty",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "keep ＹＤＢＳ with {c2}/{c0} marks, as ASCII letters",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "joke: just a doodle"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "気長に = take her time",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

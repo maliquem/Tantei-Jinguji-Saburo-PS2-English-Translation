@@ -1,0 +1,125 @@
+{
+ "summary": "Central Park, west side (payphone plaza). Same shared structure as S04_006 (fugitive and tailing states, smoking lines, menus) with its own lines: arrival gasping from the sirens, payphone lit with no Gamou in sight, targets Surroundings, Payphone, Bench, Ashtray. Payphone: thinks of calling Kuma, stops because of Kuki; a memo beside it reads COKE.",
+ "tone_profile": "Dry noir narration; rain, damp, exhaustion; mounting paranoia about sirens; a dash of dark humor about the cigarette craving.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "out of breath",
+   "pacing_hint": "two short arrival lines"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0014",
+   "mood": "wry",
+   "pacing_hint": "empty pack lines"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0161",
+   "mood": "weary, hunted",
+   "pacing_hint": "smoking and fugitive reflections; many are echoes of S04_006"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0186",
+   "mood": "neutral",
+   "pacing_hint": "memo, phone refusal, destination menu"
+  },
+  {
+   "start_line_id": "0187",
+   "end_line_id": "0215",
+   "mood": "anxious",
+   "pacing_hint": "look at surroundings and the payphone; the COKE memo is a flash of mystery dropped at once"
+  },
+  {
+   "start_line_id": "0216",
+   "end_line_id": "0240",
+   "mood": "bleak",
+   "pacing_hint": "bench and ashtray; short, rain-soaked images"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Fugitive state after the murder; the tailing state is pre-murder.",
+  "0213: the memo beside the payphone says {c2}ＣＯＫＥ{c0}. Full-width letters = copy as plain ASCII COKE, keep the color marks exactly, never explain it (bonus-menu password).",
+  "0200: Jinguji does not have Gamou's phone number because Imaizumi did not give it; calling Gamou would also make him a failed detective.",
+  "0206-0208: he considered contacting Kuma (熊さん) from the payphone but dropped it because he pictured Kuki; calling would put Kuma in a bad spot.",
+  "0209: a payphone is less traceable than a cell phone.",
+  "Sirens are getting closer; the park exits may be sealed."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the payphone light",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "公衆電話",
+   "subtext": "Only the payphone glows in the west plaza; no Gamou within its light."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "the rainy season weather",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "梅雨特有の",
+   "subtext": "Typical rainy-season rain that clings to the skin and the unpleasant humidity."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "homeless people",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ホームレス",
+   "subtext": "Not even homeless people around; probably sheltering in an underpass."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "探偵失格",
+   "subtext": "Calling Gamou's phone would disqualify him as a detective (tailing must stay unseen)."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん",
+   "subtext": "Kuma (Kumano, the Yodobashi inspector); Kuki's face flashes through his mind and cancels the idea."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "memo note",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ＣＯＫＥ",
+   "subtext": "A password; copy ASCII only, no explanation; the color tag is part of the string."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Jinguji's legs",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Personified: his overworked legs complain and ask for rest, but a hunted man has no time."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sight of the ashtray stokes his craving; fleeing is painful and so is resisting the urge."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

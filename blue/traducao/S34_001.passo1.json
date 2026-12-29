@@ -1,0 +1,596 @@
+{
+ "summary": "Jinguji's notebook (people data): system prompts (mark limit 10, close notebook, sort order) and 39 character entries. Each entry = name, age, role, then bullet notes written by Jinguji. Entries grow as the case progresses: unknown-man placeholders become names, and later bullets reveal more. Not a scene; terse file-card text.",
+ "tone_profile": "Neutral file-card notes in Jinguji's voice, clipped noun phrases, no sentence endings. Bullets start with a middle dot. Short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "functional",
+   "pacing_hint": "one-line prompts"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0107",
+   "mood": "neutral",
+   "pacing_hint": "file cards: Youko, Kumano, Imaizumi, Gouzou, Kobayashi, Kasumi, Manami, Chou, Maeda, Miyoshi"
+  },
+  {
+   "start_line_id": "0106",
+   "end_line_id": "0137",
+   "mood": "suspicious",
+   "pacing_hint": "Aiko and Toba: placeholders then names; hints of involvement, ended with question marks"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0175",
+   "mood": "tense",
+   "pacing_hint": "Kuki, Togashi, Gamou: arrest and killing facts"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0219",
+   "mood": "neutral",
+   "pacing_hint": "Asahina, SO-WHAT members"
+  },
+  {
+   "start_line_id": "0222",
+   "end_line_id": "0297",
+   "mood": "neutral",
+   "pacing_hint": "Lifeboat five and staff: counseling, crimes, frame-up of Kuki"
+  },
+  {
+   "start_line_id": "0300",
+   "end_line_id": "0366",
+   "mood": "neutral",
+   "pacing_hint": "Hasegawa, Tsutsumi, Fuyuki, Tokiwa, Sawaguchi, Ishigami, Shimizu, Naoki"
+  },
+  {
+   "start_line_id": "0369",
+   "end_line_id": "0411",
+   "mood": "neutral",
+   "pacing_hint": "Toyama, Genda, Karasuhama, Momoi"
+  }
+ ],
+ "invariants": [
+  "Format: pessoa lines = name / age / role (3 lines per entry, sometimes repeated as updated entry); grupo lines = bullets, a bullet continued on the next line starts with a full-width space and is the same sentence.",
+  "Names are family name first with a full-width space; English: given name first. Kuki = Yasutaka (保孝), Gamou = Masaru (勝), Toba = Katsuomi (克臣), Togashi = Yukihiko (之彦), Hibino Aiko, Chau = Yiu-ming (耀明), Saiga = Motoharu, Takashina = Teruo, Yabunaka = Kenichi, Emiko Asou, Sai = Kazuo, Mika Hanamura, Hasegawa = Daijirou, Tsutsumi = Eiichirou, Fuyuki = Kimio, Tokiwa = Michitaka, Sawaguchi = Tadao, Ishigami = Nobuhiko, Shimizu = Manami, Aoyama = Naoki, Toyama = Kouji, Genda = Teruyoshi, Karasuhama = Kouichirou, Momoi = Masaharu, Shiohama = Gorou, Hidari = Tatsuaki, Kirino = Akira, Edo = Masakuni, Asahina = Ren, Imaizumi = Naohisa, Gouzou Fuurin, Kobayashi = Yuusuke, Kumano = Sanzou, Youko Misono, Kasumi and Manami Amanuma, Maeda = Akihiro, Miyoshi = Shiho.",
+  "Ages as written: Youko 26, Kumano 56, Imaizumi 34 (second entry 35), Gouzou 70, Kobayashi 51, Kasumi 26 (=0013 copy; 0067 says 26 via =), Manami 22, Chou early 60s, Maeda late 30s, Miyoshi 24, Toba 30, Kuki 42, Toyama 30, Genda 58, Naoki 14, Yabunaka 23, Saiga 42, Takashina 50, Emiko 28, Chau 35, Eddie early 70s. Age ranges: 前半 = early, 半ば = mid, 後半 = late, 代 = 's.",
+  "The same person appears twice as an entry is updated: first a placeholder (謎の男, ？, 富樫？, 恵美子 alone), then the full name; do not merge or drop either.",
+  "Eddie dies watched over by Aiko (0198); Aiko is Eddie's granddaughter (0118, 0197); Aiko was in prison 3 years ago (0119); arrests since her teens (0120); engaged (0122).",
+  "Youko was dismissed about 4 months ago 'for reasons' (the reason is not given); went to New York, met Aiko there and came home with her; now receives counseling from Aiko at Shinjuku Lifeboat; offers Aiko's alibi video.",
+  "Imaizumi: asked for Gamou's background check, cancelled because Gamou died, infiltrated The Pale Horse hideout and was kidnapped, then safely rescued.",
+  "Kuki: arrested for killing Genda but denies it; sold pistols to The Pale Horse; summoned to a disciplinary hearing, arrested and dismissed. Kuki dislikes Jinguji's friendship with Kuma.",
+  "Genda: thought to have been killed by Kuki; 4 priors, arrested earlier by Kuki; stabbed in the back with a knife; attended Lifeboat; malignant tumor found at autopsy (typo 腫殤 = 腫瘍); framed Kuki via faked suicide. Keep the stage-by-stage wording of each bullet.",
+  "Toba: met Gamou at Django; 'involved in Gamou's killing?' (question mark kept); lends Eddie's record; member of The Pale Horse; aims at the Heisei Restoration with the other members; ordered the killing of Gamou, who tried to betray them.",
+  "Gamou: target of Imaizumi's job; was in prison 7 years until last month; making troubling moves; killed by someone; killed by The Pale Horse.",
+  "Ren Asahina: sax-playing homeless man; came to Shinjuku after 25 years; almost killed by his real older brother; the brother and Eddie were friends; 'actually an old friend of Eddie' (he is the friend, not the brother).",
+  "Lifeboat five (Chau, Saiga, Takashina, Emiko, Yabunaka): all received counseling at Lifeboat and conspired with Genda to frame Kuki. Saiga squandered embezzled money on a mistress; Takashina is a punching-bag-for-hire and ex-pro boxer; Emiko a habitual shoplifter, jewelry-shop clerk; Yabunaka ex-color-gang member who stabbed a rival leader to death and was sent to juvenile detention; Chau is a guide in Kabukicho and attends a Japanese-language school in Nishi-Shinjuku.",
+  "Sawaguchi: formerly a famous drummer, turned critic 3 years ago, a collector, 'apparently quite eccentric'. Tokiwa lends sheet music used at Eddie's live show at his shop 3 years ago. Tsutsumi was looked after by Eddie about 20 years ago. Toyama was picked up by the police with Aiko long ago, has gone straight, has known her since junior high.",
+  "Dedicated menu labels: 0001 close notebook? with Yes/No; 0000 marks limited to 10; 0004-0007 sort people data by order of appearance / Japanese syllabary (alphabetical) / don't sort."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "system message",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narrator)",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Prompt asking whether to close the notebook."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "５０音順 = Japanese syllabary order, the Japanese 'alphabetical'; in English use Alphabetical.",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She left the office, went to NY and met Aiko there; they returned together."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko",
+   "addressee": "Aiko",
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "カウンセリングを受けている (0019): Youko is the one receiving counseling from Aiko.",
+   "subtext": null
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Youko",
+   "addressee": "Kumano (implied)",
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The video is handed over; recipient not named in the card. Keep it open."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "若衆頭 appears here but 筆頭若頭 in the role line; glossary says junior lieutenant. Keep both as written, they are separate fields.",
+   "subtext": "The two titles are inconsistent in the original; do not harmonize."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "ターゲット of the job; アジト = hideout.",
+   "subtext": "Imaizumi infiltrated, was seized, then rescued. 0045-0048 are one bullet split in 2 lines."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "ヒゲ = mustache; 帽子 = hat; キーホルダー = keychain.",
+   "subtext": "Distinguishing features, not an item list for sale."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "趣味は鑑識という変人 = a weirdo whose hobby is forensics.",
+   "subtext": "Funny, not insulting."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubts about the Genda case; no conclusion."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "？ placeholder for a name not yet known.",
+   "subtext": "Keep the question mark."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "エディを見守っていた女 = the woman who had been watching over Eddie (at the hospital).",
+   "subtext": null
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "３年前刑務所にいた = she was in prison 3 years ago; resumo says a different version; keep as written.",
+   "subtext": "Do not explain."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "洋子のカウンセリングも担当 = she is also in charge of Youko's counseling.",
+   "subtext": null
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Toba (placeholder)",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "謎の男 = mystery man; first placeholder for Toba.",
+   "subtext": "Do not reveal the name early."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Toba",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "？ = suspicion only.",
+   "subtext": "Keep the question mark."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Toba",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "Lends Eddie's record (レコード); it is the bootleg disc, not a sale.",
+   "subtext": null
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Toba",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toba ordered Gamou's killing because Gamou was going to betray the group (裏切ろうとした)."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Kuki",
+   "addressee": "Jinguji and Kuma",
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "俺 = Jinguji writing in first person; 熊さん = Kuma.",
+   "subtext": "Kuki dislikes their friendship."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "？ = unconfirmed at this stage.",
+   "subtext": null
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "横流し = diverting seized goods to a third party (illegally selling off).",
+   "subtext": null
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "査問会 = disciplinary inquiry panel; 出頭 = ordered to appear; 懲戒免職 = dismissal as discipline.",
+   "subtext": null
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Togashi (placeholder)",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "淀橋署で出会った男 = the man met at Yodobashi Station.",
+   "subtext": null
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Togashi (placeholder)",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "「富樫」と呼ばれていた = he was addressed as 'Togashi' (by Kuma).",
+   "subtext": null
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "警告？ = a warning(?), question mark kept.",
+   "subtext": null
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Togashi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "内偵 = undercover internal investigation; 警務部 = Police Affairs Department.",
+   "subtext": "The ficha says 特殊第一課, S14_059 says 特務１課."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Gamou",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "何者かによって殺害 = killed by someone unknown; the next bullet (0175) names The Pale Horse. Two stages of the same card.",
+   "subtext": null
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Ren Asahina",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "実の兄 = his own (blood) older brother.",
+   "subtext": "He was almost killed by his brother; the brother and Eddie were friends (0184), Ren himself is Eddie's old friend (0185)."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "SO-WHAT",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "ＳＯ―ＷＨＡＴ: the band name with long dash, copied as SO-WHAT.",
+   "subtext": null
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Eddie",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "通称 = known as; エディ = Eddie.",
+   "subtext": null
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Eddie",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "Late-game bullet: died with Aiko beside him.",
+   "subtext": "Keep it as plain as the original."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "ドラム担当 = in charge of drums (plays drums).",
+   "subtext": null
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Shiohama, Hidari, Kirino",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "エディの曲探し = searching for Eddie's song; they hired Jinguji (依頼).",
+   "subtext": null
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": "Chau",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "ガイド = a street guide (touting for bars/clubs in Kabukicho).",
+   "subtext": null
+  },
+  {
+   "line_id": "0232",
+   "resolved_subject": "Chau, Saiga, Takashina, Emiko, Yabunaka",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "陥れる = to frame / set up.",
+   "subtext": "Late stage; the conspiracy is stated flatly as in the original."
+  },
+  {
+   "line_id": "0243",
+   "resolved_subject": "Saiga",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "横領した金を愛人につぎ込む = poured embezzled money into his mistress.",
+   "subtext": null
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "殴られ屋 = a man who lets customers hit him for money.",
+   "subtext": null
+  },
+  {
+   "line_id": "0267",
+   "resolved_subject": "Emiko",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "万引きの常習犯 = habitual shoplifter.",
+   "subtext": null
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Yabunaka",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "刺殺 = killed by stabbing; 少年院 = juvenile detention center.",
+   "subtext": null
+  },
+  {
+   "line_id": "0289",
+   "resolved_subject": "Sai",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "責任者 = person in charge, director.",
+   "subtext": null
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Sai",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "自らも犯罪経験有り = he has a criminal record himself.",
+   "subtext": null
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mika respects Aiko."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Hasegawa",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "国選弁護人 = court-appointed lawyer; he represents Kuki.",
+   "subtext": null
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Tsutsumi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "世話になる = to be looked after by; Eddie helped him about 20 years ago.",
+   "subtext": null
+  },
+  {
+   "line_id": "0322",
+   "resolved_subject": "Fuyuki",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "ジャズの知識が豊富 = rich in jazz knowledge.",
+   "subtext": null
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Tokiwa",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "３年前店で行われたエディのライブ = Eddie's live show at his shop three years ago.",
+   "subtext": null
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Sawaguchi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "癖のある人物らしい = apparently an eccentric type.",
+   "subtext": "Hedged: らしい = he seems / reputedly."
+  },
+  {
+   "line_id": "0355",
+   "resolved_subject": "Shimizu",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "エディの担当看護師でエディのファン = Eddie's nurse and a fan of Eddie.",
+   "subtext": null
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Naoki",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "天才ハッカー = genius hacker.",
+   "subtext": null
+  },
+  {
+   "line_id": "0365",
+   "resolved_subject": "Naoki",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "かつて引き受けた仕事で名前を知る = Jinguji learned his name from a past job he took on.",
+   "subtext": null
+  },
+  {
+   "line_id": "0375",
+   "resolved_subject": "Toyama",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "補導 = picked up by the police as a juvenile.",
+   "subtext": null
+  },
+  {
+   "line_id": "0376",
+   "resolved_subject": "Toyama",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "足を洗う = to go straight (leave crime).",
+   "subtext": null
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Genda",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "腫殤 is a typo for 腫瘍: tumor. Translate as tumor.",
+   "subtext": null
+  },
+  {
+   "line_id": "0391",
+   "resolved_subject": "Genda",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "偽装自殺 = faked suicide.",
+   "subtext": "Late stage: the final truth of the Genda case; keep literal."
+  },
+  {
+   "line_id": "0396",
+   "resolved_subject": "Karasuhama",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "東口アルタ前交番 = the police box in front of Alta (east exit).",
+   "subtext": null
+  },
+  {
+   "line_id": "0410",
+   "resolved_subject": "Momoi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "キャバクラ = hostess club.",
+   "subtext": null
+  },
+  {
+   "line_id": "0411",
+   "resolved_subject": "Momoi",
+   "addressee": null,
+   "register_level": "note style",
+   "register_shift": null,
+   "idiom_or_pun": "怨み = grudge.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

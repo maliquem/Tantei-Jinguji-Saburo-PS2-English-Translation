@@ -1,0 +1,391 @@
+{
+ "summary": "Jinguji's notebook, character section: one page per person with name, age, job line and bullet notes, for Jan 30 to Feb 16. Many people have two or three states of the same page (e.g. 'mysterious man' then Li Zongyi; 'the woman in front of the hospital' then Touko Himuro; 'Mitsuki's lover' then Yoshii Makoto), and a blank line means that field is not yet known. Also holds the close-notebook prompt, the mark limit, and the sort choices (Order of Appearance, Alphabetical Order, Keep).",
+ "tone_profile": "Clipped notebook shorthand in Jinguji's hand: noun-phrase fragments, bullets starting with a dot, no sentences with subject and no quotes. Plain, dry, with question marks for hunches (Homeless?, 20s?). Names inside {m} go into the notebook index.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "system",
+   "pacing_hint": "menu and sort prompts; 0008-0011 are empty slots"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0213",
+   "mood": "factual",
+   "pacing_hint": "pages for Youko, Kumano, Imaizumi, Gouzou, Kobayashi, Kasumi, Manami, Chou, Maeda, Miyoshi, Karasuhama, the mystery man/Li, Hazuki, Ninomiya, Nanami, Wang, Abe, the woman/Touko, Fumie, Enami"
+  },
+  {
+   "start_line_id": "0216",
+   "end_line_id": "0302",
+   "mood": "factual, darker as the case closes",
+   "pacing_hint": "Reika, Iwabe, Mitsuki and her lover/Yoshii, Hara, Nitta, the employee, Hiiragi, Aizawa"
+  },
+  {
+   "start_line_id": "0305",
+   "end_line_id": "0400",
+   "mood": "factual",
+   "pacing_hint": "landlady, Kishi, Fujisaki and the Manga Castle / Burger Burger / Smile Mart / Karako people, Yokoyama"
+  },
+  {
+   "start_line_id": "0403",
+   "end_line_id": "0427",
+   "mood": "factual, quiet",
+   "pacing_hint": "Nobu and Takehiko, last two pages"
+  }
+ ],
+ "invariants": [
+  "Cards use full-width numerals for ages; ages and facts as written: Youko 26, Kumano 56, Imaizumi 34, Gouzou 70, Kobayashi 50, Kasumi 25, Manami 22, Chou early 60s, Maeda late 30s, Miyoshi 24, Karasuhama late 30s, Hazuki 16, Ninomiya 52, Nanami 19, Takehiko 45.",
+  "Kumano is Inspector at Yodobashi Station (Shinjuku Metropolitan Police Department), Kobayashi is Assistant Inspector there; Miyoshi is a forensics officer there.",
+  "Youko's page changes: assistant at the agency, then 'former assistant' with the note 'dismissed due to circumstances'; she is a capable assistant who speaks eight languages.",
+  "Imaizumi: chief underboss of the Kanto Meiji-gumi; Gouzou: Kanto Meiji-gumi boss, an old-school yakuza who values loyalty and humanity.",
+  "The 'mysterious man' (20s?, met at Ninomiya General Hospital) becomes Li Zongyi (mid 20s, hitman, stabber of the serial case, Chinese, in Hong Kong until a few months ago, ex-special forces); the earlier page must not name him.",
+  "Wang: Iwabe-gumi member?, then Wang Longjing, Iwabe-gumi member; Chinese, calls Li by first name, uses a wheelchair, ex-special forces. Voice sheet says he limps: the page says wheelchair, keep page as written.",
+  "The woman in front of the hospital (late 20s) becomes Touko Himuro, freelance journalist, worked at a publisher until six months before; 'identity unknown' on both; she becomes a victim of the serial stabbing case.",
+  "Mitsuki's lover (mid 30s, man who appeared at her apartment) becomes Yoshii Makoto, Iwabe-gumi executive, ex-Meiji-gumi member expelled three years earlier with Iwabe; Mitsuki has long been his lover and turns herself in.",
+  "Hiiragi: 'employee of Urakawa Trading' 40s?; the page text reads 浦和 (Urawa) for the company; the glossary form is Urakawa Trading. 'Pushed the project's failure on Takehiko' is stated.",
+  "Hazuki page: Ninomiya's job target; left home last night; caught in front of Alta; she ran away out of distrust of her father; reconciled and went home.",
+  "Ninomiya page: his former doctor when Jinguji was hospitalized; scolded Hazuki over Vice Director Abe; threatened by Abe; promised to cooperate on the insurance-murder investigation.",
+  "Abe page: likely diverting drugs; threatened Ninomiya; Takagi's lover; explained Takehiko's cause of death to Fumie; arrested when the stolen drugs were thrown at him; found dead from a fall.",
+  "Takehiko page: died of acute respiratory failure; vanished two years earlier; until two years earlier assistant section chief at Urakawa Trading; separated from Mitsuki; worked at Nitta Auto Repair for a year; was homeless until a year ago.",
+  "Enami (late 20s, Kanto Meiji-gumi member, 10 years a member, recently came to the Kabukicho office, about to marry his live-in girlfriend, killed by Li); Aizawa (early 20s) was Gouzou's bodyguard and was also killed by Li.",
+  "Kishi (early 30s): Iwabe-gumi member; page says personnel section chief at SV Staff; elsewhere in the notebook he is development section chief. Keep each as written.",
+  "Marked terms: Chou, Nobu, Maeda, Kumano and Takehiko pages must use the same names as the rest of the notebook (Chou, Nobu, Kuma, Maeda, Takehiko).",
+  "Chou: hat, mustache or beard (ヒゲ), keychain; Nobu: about 50 at first page, late 50s on the later state, homeless?, Takehiko's friend, once beaten by drunks and turned misanthropic."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook prompt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'How shall I arrange the character data?' with three choices: order of appearance, 50-sound order (gojuuon, i.e. alphabetical for English), keep as is."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "card header",
+   "register_shift": null,
+   "idiom_or_pun": "御苑　洋子",
+   "subtext": "Family name first with a full-width space: Misono Youko; use the series' given-name-first order (Youko Misono)."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "事情により解雇する",
+   "subtext": "'Dismissed due to circumstances': a curt entry, no reason given; do not add one."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": "筆頭若頭",
+   "subtext": "Chief underboss (the top 若頭); line 0042 repeats the role as the head of the junior members. Use 'underboss' for 若頭 and avoid inventing a different rank for 若衆頭."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": "ママ",
+   "subtext": "The bar's madam (ママ of a bar); in 0066 she is 'owner and madam' of her regular haunt."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Chou",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "ヒゲ",
+   "subtext": "Distinguishing marks: hat, facial hair, keychain; the facial-hair word for Chou is unspecified."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Maeda",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "まとめ役",
+   "subtext": "He is the one who holds the Shinjuku-area homeless together (coordinator/leader); 'respected and tall' is in the next line."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Miyoshi",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "趣味は鑑識という変人",
+   "subtext": "A weirdo whose hobby is forensics; affectionate, comic."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Karasuhama",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Patrolman at the East Exit police box in front of Alta; the notebook says East Exit, other scenes say Shinjuku Alta; keep as written."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "the mystery man",
+   "addressee": null,
+   "register_level": "card header",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Mysterious Man', age '20s?', 'the man met at Ninomiya General Hospital'; nothing more. When the page becomes Li Zongyi (0108), the old header is replaced."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "Li",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Used to be in the army's special forces' (the same line is reused for Wang in 0167)."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "不審を抱いて",
+   "subtext": "She ran away because she began to distrust her father Ninomiya; the second line only completes 'reportedly'."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Ninomiya",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "叱責した",
+   "subtext": "He scolded Hazuki over the Vice Director Abe matter; 0141 says Abe is threatening him."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Wang",
+   "addressee": null,
+   "register_level": "card header",
+   "register_shift": null,
+   "idiom_or_pun": "組員？",
+   "subtext": "First state: just '王', Iwabe-gumi member with a question mark; the full-name page follows. In English, a single-name 'Wang' page is the earlier state."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Wang",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "車イス",
+   "subtext": "'Uses a wheelchair'; elsewhere he walks with a limp. Keep this page as written."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "the woman",
+   "addressee": null,
+   "register_level": "card header",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Woman in front of the hospital', late 20s, 'the woman seen in front of the hospital'; no name until 0187."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Touko",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep her publisher job as stated; do not hint that it is untrue."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Fumie",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "俺を訪ねた",
+   "subtext": "Written in first person: 'visited me on Touko's introduction'; this is the only 'I' (俺) in the character pages."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Enami",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Recently came to the Kabukicho office': he was not long assigned there; 0211-0212 lists his upcoming wedding; 0213 says Li killed him."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Reika",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "昔馴染み",
+   "subtext": "An old acquaintance of both Li and Wang; she is a hostess at the bar Night Hag."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Iwabe",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "武闘派",
+   "subtext": "The most militant fighter of the Meiji-gumi; expelled three years earlier together with Yoshii and others."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "かつてから恋人関係",
+   "subtext": "She has been his lover since before (and during) the sham marriage; 0243 says she turns herself in."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Mitsuki's lover",
+   "addressee": null,
+   "register_level": "card header",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First state: unnamed man (mid 30s) who appeared at Mitsuki's apartment; second state names him Yoshii Makoto."
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Hiiragi",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": "浦和商事",
+   "subtext": "Company written 浦和 here but 浦河 elsewhere (S24_001_p3 variant, listed contradiction). Use the locked name Urakawa Trading unless she decides otherwise."
+  },
+  {
+   "line_id": "0313",
+   "resolved_subject": "Kishi",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": "人事課長",
+   "subtext": "Personnel section chief at SV Staff, while the other notebook (S24_000 0166) calls him development section chief; keep each as written."
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "Kishi",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second state: Iwabe-gumi member; notes: he found Yokoyama's job, and likely did the same for Takehiko."
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Fujisaki",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "State 1: Ninomiya General Hospital, Abe's assistant; state 2 (0329): 'Ninomiya Hospital, Abe's former assistant' (short hospital name, 元)."
+  },
+  {
+   "line_id": "0336",
+   "resolved_subject": "Joujima",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "警戒心の強い、愛想のない男",
+   "subtext": "A wary, unfriendly man; same sketch as S24_000 0028."
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Yukari",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": "１０代後半",
+   "subtext": "Late teens (the character sheet says 20); keep as written."
+  },
+  {
+   "line_id": "0342",
+   "resolved_subject": "Yukari",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shy-looking but a little odd; sketch phrase, not a plot fact."
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Oota (Kisae)",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "遊び人風　言語は理解不能",
+   "subtext": "Flashy look, speech incomprehensible; she helped in a past investigation (she is the Kisae from earlier)."
+  },
+  {
+   "line_id": "0383",
+   "resolved_subject": "Karako owner",
+   "addressee": null,
+   "register_level": "card header",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Variety Shop Owner' (unnamed), late 30s, Karako manager; the sketch says a woman 'solid in many senses' (しっかりした), keep the pun open: capable, firm, well-built."
+  },
+  {
+   "line_id": "0390",
+   "resolved_subject": "Yokoyama",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": "５０代以下",
+   "subtext": "Literally 'fifties or younger': a rough guess before his age is known; the later state says early 40s."
+  },
+  {
+   "line_id": "0396",
+   "resolved_subject": "Yokoyama",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Introduced to his job in the past half year by a man named Kishi; now at a construction site near the West Exit."
+  },
+  {
+   "line_id": "0405",
+   "resolved_subject": "Nobu",
+   "addressee": null,
+   "register_level": "card line",
+   "register_shift": null,
+   "idiom_or_pun": "ホームレス？",
+   "subtext": "Question mark = not yet confirmed; state 1 'about 50', state 2 'late 50s', 'homeless' without the mark."
+  },
+  {
+   "line_id": "0412",
+   "resolved_subject": "Nobu",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "人間嫌い",
+   "subtext": "Beaten by several drunks once, since then a misanthrope."
+  },
+  {
+   "line_id": "0427",
+   "resolved_subject": "Takehiko",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Homeless until a year earlier, then at Nitta Auto Repair; the 'two years' of his disappearance include both."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

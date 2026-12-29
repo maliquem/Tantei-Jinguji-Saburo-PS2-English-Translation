@@ -1,0 +1,102 @@
+{
+ "summary": "Inside the Yodobashi Police Station lobby. Smoking is awkward (an ashtray exists); Jinguji notes he leans too much on Kuma and the others. No phone use here. Menus (go outside), then descriptions of staff, counter, notices (rewards, composite sketches, mascot posters).",
+ "tone_profile": "Dry, wary, mildly comic about bureaucracy and police PR.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "uneasy",
+   "pacing_hint": "entering; empty pack"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0085",
+   "mood": "wry",
+   "pacing_hint": "shared thoughts"
+  },
+  {
+   "start_line_id": "0086",
+   "end_line_id": "0131",
+   "mood": "self-aware",
+   "pacing_hint": "smoking in a police station; ready boxes"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0141",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0164",
+   "mood": "dry, observational",
+   "pacing_hint": "staff, counter, notices, posters"
+  }
+ ],
+ "invariants": [
+  "0134 is a refusal: he will not use the phone here.",
+  "Reward notices, composite sketches (似顔絵) and mascot posters: dry observation, no new facts.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0091",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I may be leaning on Kuma and his colleagues too much'; from outside it looks brazen."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "報奨金",
+   "subtext": "Notices offering reward money; in Japan until recently only in fiction."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Composite sketches get a higher arrest rate than photos, so the station has staff just for sketches."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人相書き",
+   "subtext": "Edo-period wanted portraits (人相書き); here 'Edo' = the era, not Eddie's surname."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一日署長",
+   "subtext": "Celebrities named 'honorary chief for a day' to promote traffic safety; keep 'one-day station chief'."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It feels like the taste of the top brass': a quiet jab."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,63 @@
+{
+ "summary": "Series introduction, third set: game 8, Innocent Black (October 2002), and menu entries for other eras. The game 8 blurb reveals the Chinese mastermind and what he did to Gouzou, Meiji-gumi members and Youko.",
+ "tone_profile": "Back-cover blurb, as S39_029-030.",
+ "beats": [
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0009",
+   "mood": "dark, suspenseful",
+   "pacing_hint": "Title, date, escalating blurb; ends on Jinguji's final showdown and the 'third era' opening note."
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0012",
+   "mood": "neutral",
+   "pacing_hint": "Menu entries."
+  }
+ ],
+ "invariants": [
+  "Title: 探偵神宮寺三郎 Innocent Black (full-width letters in the original: write Innocent Black in plain ASCII, capital I and B). Date: October 2002.",
+  "Premise: Jinguji is asked to find the runaway only daughter of a big hospital; embezzlement of drugs is revealed, then insurance-money fake murders and serial stabbings; behind all of it the yakuza Iwabe-gumi and the mysterious Chinese man who commands them; his killing technique's victims include Gouzou, Meiji-gumi members and even Youko; Jinguji leaves wounded Youko in the hospital and goes for a final showdown; the work that opened the 'third era'.",
+  "Spoiler status: this recap names the mystery Chinese man, Gouzou's fate and Youko's injury; keep exactly as written, no extra details.",
+  "Menu items 0010 and 0011 are pre-filled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "大病院の一人娘 = only daughter of a big hospital (family)",
+   "subtext": "Gender-specific: daughter."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "the case",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "薬物横領 = embezzlement of drugs/medicine; 偽装殺人 = faked murder; 保険金目当て = for the insurance money",
+   "subtext": "Chain of escalating crimes, one sentence over two boxes."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "the Chinese man",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "彼の殺人術の犠牲 = victims of his killing technique",
+   "subtext": "Typo: そして appears twice at the line join; translate once."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "blurb",
+   "register_shift": null,
+   "idiom_or_pun": "最後の勝負を挑む = challenges (him) to a last showdown",
+   "subtext": "He leaves Youko in the hospital."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

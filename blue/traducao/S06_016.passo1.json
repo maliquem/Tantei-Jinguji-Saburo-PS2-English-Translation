@@ -1,0 +1,821 @@
+{
+ "summary": "Inside White Road with SO-WHAT: drummer Shiohama (68, ワシ, beer man, calls him 'Detective'), bassist Kirino (a man who says あたし, polite to J), pianist Hidari (俺, terse, whisky man). J cannot smoke inside; he shows his card, the matchbook, Eddie's sheet music, a magazine, the tape, the record, a jazz disc and whisky bottles, each with a short reaction; the band plays 'Blue Over the Blue' for him and leaves the recording on the deck. Targets: surroundings, the three members, instruments, deck, and the playback menu.",
+ "tone_profile": "Warm, jazzy banter among old musicians who nag each other like family: Shiohama jovial and rambling, Kirino blunt but kind, Hidari dry and mellow. J is polite (client mode), dry, and genuinely moved.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "warm",
+   "pacing_hint": "J enters; Shiohama greets him"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0097",
+   "mood": "wry",
+   "pacing_hint": "no-smoking refusals, one or two boxes each"
+  },
+  {
+   "start_line_id": "0098",
+   "end_line_id": "0124",
+   "mood": "cautious",
+   "pacing_hint": "items refused before he has talked to them"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0154",
+   "mood": "polite, easy",
+   "pacing_hint": "card, matchbook, the lead item, their card"
+  },
+  {
+   "start_line_id": "0155",
+   "end_line_id": "0201",
+   "mood": "engaged, moved",
+   "pacing_hint": "sheet music and the song, magazine, tape, record, jazz disc"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0225",
+   "mood": "comic",
+   "pacing_hint": "whisky: Shiohama beer vs Hidari whisky"
+  },
+  {
+   "start_line_id": "0226",
+   "end_line_id": "0239",
+   "mood": "neutral",
+   "pacing_hint": "phone, leaving, surroundings"
+  },
+  {
+   "start_line_id": "0240",
+   "end_line_id": "0272",
+   "mood": "warm",
+   "pacing_hint": "targets Surroundings, Shiohama, Kirino, Hidari"
+  },
+  {
+   "start_line_id": "0273",
+   "end_line_id": "0286",
+   "mood": "quiet",
+   "pacing_hint": "targets Instruments, Deck; listening menu"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Speakers: 塩浜 (ワシ; calls J 探偵さん = 'Detective'), 桐野 (a man; あたし; casual with the band, polite with J), 左 (俺; short, dry). J speaks polite 私-level (clients), casually only in narration.",
+  "Nicknames: 塩さん = Shio (Hidari 0142 and Kirino 0211 to Shiohama); 桐さん = Kiri (Shiohama to Kirino, 0165); 左さん = Hidari (Kirino, 0216). No -san.",
+  "Speeches that continue in the next box (open the quote in each, close only in the last): 0129>0130, 0136>0137, 0147>0148, 0149>0150, 0160>0161, 0171>0172, 0191>0192.",
+  "Items, by branch: J's own card 0125-0131 (first time) and 0132-0135 (they say they already have one); Django matchbook 0136-0143; a lead on the song 0144-0148 (item not named in the sheet; Shiohama says it is the only lead they have, not even a tape or one sheet; do not name it); SO-WHAT's own card 0149-0154; Eddie's sheet music 0155-0174; back-number jazz magazine 0175-0179 (given by an acquaintance for the investigation); the tape 0181-0186 (bad sound, only improvisation, poorly stored, cannot be listened to further); the private-press record 0187-0192 / 0193-0196 (never sold, made before SO-WHAT, privately); a jazz disc ideal for learning jazz 0197-0201; whisky bottles 0202-0225 (Canadian 0207-0208, Irish 0215-0219, a vintage bottle in a wooden box 0220-0225; other bottle types not named).",
+  "0098-0114 and 0099/0100 refusals: 'I know nothing about these people', 'why show this to total strangers': the original treats them as strangers although they are the clients he met at Django and who already have his card (0132-0135). Decide in pass 2 how to keep it from contradicting.",
+  "Song: 0158 'あの曲' is not named; the narrator gives the title only at 0164 (『ブルー、オーバー・ザ・ブルー』 = 'Blue Over the Blue'). They play it (0165-0168) and record it; 0172 the recording is on the deck for him to hear any time (0280).",
+  "Beer vs whisky running gag: Shiohama is a beer man (0202, 0206, 0210-0212, 0219, 0225); Hidari a whisky man who loves Irish whisky (0204, 0217); Kirino drinks whisky too (0203, 0207).",
+  "0230: no phone reception in the studio. 0251: 事務所 = the band's contact office, not J's agency. Playback menu 0283-0286: 聴く / 曲を止める / やめておく (= Hold Off).",
+  "Smoking is not allowed inside; J puts the pack back (0004, 0087 ⇒)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リハーサルを終えたばかりらしい",
+   "subtext": "らしい = inference from what he sees: the band just finished rehearsing."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly, loud",
+   "register_shift": null,
+   "idiom_or_pun": "探偵さん",
+   "subtext": "'Hey, Detective!': Shiohama greets him by title, no name."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "出しかけた煙草をポケットに戻した",
+   "subtext": "He had begun to take out the pack and put it back."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煙草は吸えないが・・・・",
+   "subtext": "'I can't smoke, but…': the thought hangs, he wants one."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "おっと",
+   "subtext": "'Oops': he catches himself reaching for a cigarette."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "探偵として避けておくべきだ",
+   "subtext": "A detective should avoid drawing attention."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "この俺でも持ってはいるつもりだ",
+   "subtext": "'Even I have the patience to wait': mocks himself as a heavy smoker."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺も諦めが悪いな",
+   "subtext": "'I just can't give up, can I': he has reached for the pack again."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "記憶力を無くしてしまったのだろうか",
+   "subtext": "Mock-worry that he has lost his memory because he forgot the no-smoking rule."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それが俺のポリシーだ",
+   "subtext": "'Smoke where it is allowed': his rule, said with a straight face."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "後味が悪くなる",
+   "subtext": "Smoking against the rule would leave a bad aftertaste, in the mouth and in his conscience."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この人達の事を何も知らない",
+   "subtext": "He does not know them yet; clashes with them being his clients (see invariants)."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見ず知らずの人にこんなものを見せてどうする？",
+   "subtext": "'What is the point of showing this to people I don't know?': shared line for all items."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "これをどうぞ",
+   "subtext": "Hands over his card: 'Here you are'."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "courteous, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "これはこれは、名刺とは御丁寧に",
+   "subtext": "Old-fashioned mock formality: 'My, a card, how proper of you'."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あたしにもですか？",
+   "subtext": "Kirino is a man; あたし = plain 'I/me'. 'One for me too?'"
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "どうも・・・",
+   "subtext": "Short thanks; Hidari is terse."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "そこが事務所になります",
+   "subtext": "'That (on the card) is my office'; the speech goes on in 0130."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "緊急の場合は携帯に / 平時は留守番電話",
+   "subtext": "Emergencies: call his cell; otherwise he checks the answering machine regularly."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "前に名刺をもらったよ？",
+   "subtext": "'I already have one from you': mild teasing."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite, sheepish",
+   "register_shift": null,
+   "idiom_or_pun": "そうでしたね・・・ / どうもすみません",
+   "subtext": "He admits the mistake with a small apology."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "ですな",
+   "subtext": "Old-man ending; the matchbook shows Jazz Club Django."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "polite, mellow",
+   "register_shift": null,
+   "idiom_or_pun": "見直されてきていて",
+   "subtext": "Jazz is being rediscovered, young listeners come."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "ワシらみたいなジジィ / お声がかかる",
+   "subtext": "Even old geezers like them get booked, thanks to the revival."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "gentle rebuke",
+   "register_shift": null,
+   "idiom_or_pun": "塩さん・・・",
+   "subtext": "Hidari mildly stops Shio's joke; 塩さん = Shio."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Shiohama",
+   "addressee": "the band",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "冗談冗談！",
+   "subtext": "'Just kidding!': laughs off his own joke."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "rueful",
+   "register_shift": null,
+   "idiom_or_pun": "これ以外なくて・・・ / テープ一本、楽譜一枚もね",
+   "subtext": "'This is the only lead we have on the song, not even a single tape or a sheet.' 'This' is an item the sheet does not name."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "充分なきっかけにはなるでしょう",
+   "subtext": "'Not enough alone, but a good enough start'; the speech goes on in 0148."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あるとないとじゃ大違い",
+   "subtext": "'Having it or not makes all the difference.'"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "easy",
+   "register_shift": null,
+   "idiom_or_pun": "うちの事務所の連絡先ね",
+   "subtext": "He points at their own card in J's hands; 'our office contact'."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "easy",
+   "register_shift": null,
+   "idiom_or_pun": "なんだかんだで外に出ている事が多くて",
+   "subtext": "'One way or another we are out a lot'; contact the office and they can find us."
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "polite, blunt",
+   "register_shift": null,
+   "idiom_or_pun": "お願いします",
+   "subtext": "'Please (take care of it)' / 'We're counting on you'. Do not copy the ≈ line from Imaizumi; it is a hint only."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, curt",
+   "register_shift": null,
+   "idiom_or_pun": "よろしく頼むよ",
+   "subtext": "'Count on you'; short and dry."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "楽譜の束",
+   "subtext": "A bundle of sheet music Eddie wrote."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Hidari",
+   "addressee": "the others",
+   "register_level": "startled",
+   "register_shift": null,
+   "idiom_or_pun": "こ、これは・・・",
+   "subtext": "Stammering shock at seeing Eddie's hand."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "あの曲、ありますか？",
+   "subtext": "'Is that song in there?': the song they asked him to find, still not named."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Hidari",
+   "addressee": "the others",
+   "register_level": "mumbling",
+   "register_shift": null,
+   "idiom_or_pun": "えぇと、あの曲は・・・",
+   "subtext": "Searching through the pages; the quote stays open into 0161."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "タイトルは・・・",
+   "subtext": "He asks for the title; 0164 gives it in narration."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『ブルー、オーバー・ザ・ブルー』・・・",
+   "subtext": "The title in 『』 as read on the score: 'Blue Over the Blue'."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Shiohama",
+   "addressee": "Kirino",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "演ってみよう / 桐さん",
+   "subtext": "演る = play (musician slang); 桐さん = Kiri, nickname for Kirino."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Kirino",
+   "addressee": "Shiohama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "あいよ！",
+   "subtext": "'You got it!'"
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Kirino",
+   "addressee": "the others",
+   "register_level": "blunt",
+   "register_shift": null,
+   "idiom_or_pun": "まだまだ、これだけじゃわからないが・・・",
+   "subtext": "'We can't tell much from just this, but…'."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Hidari",
+   "addressee": "the others",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "エディらしいいい曲",
+   "subtext": "'A good song, just like Eddie'; らしい = typical of him."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "録音してある / 聞いとくれよ",
+   "subtext": "'We recorded what we just played; listen any time on that deck.' 聞いとくれ = 聞いておくれ."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう見せても無駄だろう",
+   "subtext": "No use showing the score again: this is all it can give."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "バックナンバー",
+   "subtext": "'No, this is a back number', correcting 'this month's issue'."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "捜査上の資料として",
+   "subtext": "It is research material for the case, given by an acquaintance."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Shiohama",
+   "addressee": "the others",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "音は悪いが何とか聞ける",
+   "subtext": "'The sound is bad but it can just about be heard.'"
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Hidari",
+   "addressee": "the others",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "アドリブだけって感じ",
+   "subtext": "'Sounds like nothing but ad-libbing (improvisation)'."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "保存環境が悪かった",
+   "subtext": "The tape was poorly kept and cannot be played further."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Kirino",
+   "addressee": "the others",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "一般流通したものじゃない",
+   "subtext": "'Not a commercial release': never sold in shops."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "知り合いから借りてきた",
+   "subtext": "'Borrowed from an acquaintance' (borrowed, not given)."
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Shiohama",
+   "addressee": "the others",
+   "register_level": "musing",
+   "register_shift": null,
+   "idiom_or_pun": "知らないはずはない・・・",
+   "subtext": "'If it had been sold we would know'; the quote stays open into 0192."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Shiohama",
+   "addressee": "the others",
+   "register_level": "musing",
+   "register_shift": null,
+   "idiom_or_pun": "私的に作られて",
+   "subtext": "Made privately, handed to a few acquaintances."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "regretful",
+   "register_shift": null,
+   "idiom_or_pun": "残念だけど",
+   "subtext": "He regrets that the record predates SO-WHAT, so they cannot help."
+  },
+  {
+   "line_id": "0200",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "知り合いの店",
+   "subtext": "A shop run by an acquaintance; bought to study jazz."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "warm",
+   "register_shift": null,
+   "idiom_or_pun": "もってこいの一枚",
+   "subtext": "'Just the right disc to learn what jazz is about'."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Kirino",
+   "addressee": "the others",
+   "register_level": "reminiscing",
+   "register_shift": null,
+   "idiom_or_pun": "あたしらの世代は",
+   "subtext": "'Our generation': mostly drank Japanese whisky."
+  },
+  {
+   "line_id": "0204",
+   "resolved_subject": "Hidari",
+   "addressee": "the others",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "根っからのウィスキー党",
+   "subtext": "'A whisky man to the bone'."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Jinguji",
+   "addressee": "the band",
+   "register_level": "polite, amused",
+   "register_shift": null,
+   "idiom_or_pun": "相当強そうですね・・・",
+   "subtext": "'You all look like serious drinkers'."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Shiohama",
+   "addressee": "the others",
+   "register_level": "grumbling",
+   "register_shift": null,
+   "idiom_or_pun": "かーっ！",
+   "subtext": "Exasperated sound; the beer man protests."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Shiohama",
+   "addressee": "the others",
+   "register_level": "loud",
+   "register_shift": null,
+   "idiom_or_pun": "洋酒なんていかんいかん！",
+   "subtext": "'Western liquor is no good!': beer is the real thing."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Kirino",
+   "addressee": "Shiohama",
+   "register_level": "needling",
+   "register_shift": null,
+   "idiom_or_pun": "ビールも元々海外の酒じゃないか",
+   "subtext": "'Beer came from abroad too, Shio, you make no sense.'"
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Hidari",
+   "addressee": "the others",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "炭酸は胃にきつい年",
+   "subtext": "'At my age fizz is hard on the stomach'."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "excited",
+   "register_shift": null,
+   "idiom_or_pun": "そ、それは / アイリッシュウィスキーか！？",
+   "subtext": "Stammering excitement at the Irish whisky."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Kirino",
+   "addressee": "Hidari",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "左さん",
+   "subtext": "'Hidari': unusually excited."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "Hidari",
+   "addressee": "the others",
+   "register_level": "happy",
+   "register_shift": null,
+   "idiom_or_pun": "目がないんだ",
+   "subtext": "'I can't resist it'; weakness for Irish whisky."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Shiohama",
+   "addressee": "the others",
+   "register_level": "sulking",
+   "register_shift": null,
+   "idiom_or_pun": "ワシはビール党で・・・",
+   "subtext": "Trailing protest: 'I'm a beer man…'."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Hidari",
+   "addressee": "the others",
+   "register_level": "awed",
+   "register_shift": null,
+   "idiom_or_pun": "ビンテージボトル / お目にかかれない",
+   "subtext": "A vintage bottle; seldom seen on the market."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "電波の状態が悪いので",
+   "subtext": "No reception inside; J cannot use the phone."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "挨拶をすませ",
+   "subtext": "'Said my goodbyes' and left: 挨拶 here is taking leave."
+  },
+  {
+   "line_id": "0242",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "息苦しくなく / 静寂感はない",
+   "subtext": "It is soundproof but neither stuffy nor deathly silent; warm, not a complaint."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "希望の光を見るような目",
+   "subtext": "Shiohama looks at J with hopeful eyes; the subject is Shiohama (a man)."
+  },
+  {
+   "line_id": "0249",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "リーダー的存在",
+   "subtext": "Leader figure now that Eddie is gone."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お調子者 / まとめようとする気概",
+   "subtext": "A bit of a joker, but you feel his spirit in holding everyone together."
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly",
+   "register_shift": null,
+   "idiom_or_pun": "事務所から連絡があったよ",
+   "subtext": "'The office called': 事務所 = SO-WHAT's contact office, not J's agency."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "narration (about Kirino)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一見無愛想",
+   "subtext": "At first glance unsociable; Kirino is a man, use 'he' if a pronoun is needed."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "羨ましくなってくる",
+   "subtext": "He envies Eddie for being so loved by the band."
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "Hidari",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい年の大人にも関わらず",
+   "subtext": "'Grown man of an age' yet as excited as a child."
+  },
+  {
+   "line_id": "0268",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "何かわかったんですか？",
+   "subtext": "Hidari is polite here, unlike his usual curt tone."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "聴けるそうだ",
+   "subtext": "そうだ = hearsay: he was told he may listen any time."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "演奏してもらった / 聴こうか？",
+   "subtext": "Menu prompt: 'Shall I listen to the piece they played for me?'"
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "曲を止める",
+   "subtext": "Choice label (stop the song while it plays); keep short."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

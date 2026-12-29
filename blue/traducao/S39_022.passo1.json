@@ -1,0 +1,82 @@
+{
+ "summary": "Character files, page 3: Masatoshi Edo (sax genius, Eddie's son, stabbed by his wife and bled to death, aged 36) and Kyouko Hibino (his wife, Aiko's mother, stabbed him and killed herself, aged 30). Same menu.",
+ "tone_profile": "Plain, elegiac reference prose; tragic but restrained. No melodrama; the 'line crossed' stays unexplained.",
+ "beats": [
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0007",
+   "mood": "elegiac",
+   "pacing_hint": "Rise and fall of a talent; last box is a wistful epitaph."
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0014",
+   "mood": "somber, restrained",
+   "pacing_hint": "Brief psychological sketch, then the act in two short sentences; last box closes on the child left behind."
+  }
+ ],
+ "invariants": [
+  "Masatoshi Edo: sax player, age 36 at the time, born November 5, blood type B; genius, free-spirited, moody and impulsive; married with one daughter; a poor provider who drank out every night; stabbed by his wife Kyouko; he died of blood loss and she chose suicide.",
+  "Kyouko Hibino: housewife, age 30 at the time, born March 25, blood type AB; Aiko's mother; strongly self-convinced, swung by her emotions; long endured her husband's behavior until a trigger snapped her; she had crossed a line she should never cross in her relationship with her adoptive father Masakuni (Eddie). Keep the 'line' vague exactly as in the original; never spell out what it was.",
+  "Aiko was still a small child when it happened. Kyouko used the family name Hibino (Aiko uses her mother's surname).",
+  "'Adoptive father' (養父) here is the original wording: keep it even though the notebook elsewhere calls her the son's wife.",
+  "Year/age: 当時 = at the time (they are no longer alive)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Masatoshi",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "気性にムラのある直情的な = moody and impulsive (hot-tempered, straightforward in emotion)",
+   "subtext": "Three boxes lines form one sentence run."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Masatoshi",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "甲斐性がなく = no capacity to provide for his family",
+   "subtext": "He would drink out every night and not come home."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kyouko",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "事件 = the incident",
+   "subtext": "Neutral on purpose; do not add detail."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Masatoshi",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "幻のように現れ、そして潰えた = appeared like a phantom and came to nothing",
+   "subtext": "No one like him will appear again."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kyouko",
+   "addressee": "Masakuni",
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "越えてはならない一線 = a line that must not be crossed",
+   "subtext": "Original is deliberately vague (sexual relationship implied only). 養父 = adoptive father (Eddie, Masakuni). Keep the vagueness; do not name it."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "the incident",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "終焉 = ended / came to its end",
+   "subtext": "The child Aiko was left behind."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

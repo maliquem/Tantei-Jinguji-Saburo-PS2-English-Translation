@@ -1,0 +1,152 @@
+{
+ "summary": "Bar Kasumi. Manami answers the door with 'we're not open yet', then teases Jinguji; Kasumi appears and a small 'なんだ' callback joke follows. Smoking talk reveals Jinguji is troubled by things that do not add up; Kasumi names it as uneasiness and wishes she could help. Large optional content: Kasumi practises cocktails on him (pick a base, then an ingredient: Wedding Bell, Fallen Angel, Gimlet, White Rose, Bourbonella, John Collins, New York, Irish Coffee, Olympic, Between the Sheets, Jack Rose, Alexander, Planter's, Daiquiri, XYZ, Platinum Blonde...), each with chat; Kasumi gives the password word EXDB. Manami asks his advice for a customer's love troubles (a salaryman and an older woman who turns out to be a mother of a high-schooler), with outcome follow-ups; she gives the word TJCT. The jukebox CD changer has JQBX carved on it.",
+ "tone_profile": "Warmest scene of the game: relaxed bar banter, Kasumi gentle and courteous, Manami cheeky and fast, Jinguji easy with them and quietly worn down by the case. Cocktail talk is knowledgeable but light; Manami's story is a comic soap opera.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "playful greeting, sisters teasing him",
+   "pacing_hint": "quick, light"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0038",
+   "mood": "smoking: Kasumi's care; Jinguji's unease",
+   "pacing_hint": "slower, soft"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0073",
+   "mood": "menu items and bar description",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0074",
+   "end_line_id": "0403",
+   "mood": "Kasumi and her cocktails; relaxed, knowledgeable",
+   "pacing_hint": "steady, each drink a small scene"
+  },
+  {
+   "start_line_id": "0404",
+   "end_line_id": "0595",
+   "mood": "Manami's love-advice story; comic and warm",
+   "pacing_hint": "chatty, quick"
+  },
+  {
+   "start_line_id": "0596",
+   "end_line_id": "0612",
+   "mood": "jukebox; faint curiosity",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Passwords, kept in plain ASCII capitals and in color marks: EXDB (Kasumi), TJCT (Manami), JQBX (jukebox). Never explain them.",
+  "Kasumi and Manami are sisters who run the bar they inherited from their parents (killed in a traffic accident); Kasumi is the real owner, a gentle woman who drinks very little; Manami is the hostess, drinks a lot.",
+  "Jinguji drinks Kasumi's practice cocktails for free and is a regular; Kasumi says he once lived in New York, where he drank that cocktail often: do not add more.",
+  "Cocktail and ingredient names must match the glossary and stay identical across the scene (also in the later 'make it again' lines).",
+  "Manami's story: customer asks about a coworker woman (late 20s by looks, actually late 30s with a high-school son); the advice options and later outcomes depend on what Jinguji chose; the customer finally proposes and is accepted if the advice chain went well.",
+  "The cell phone has no signal in the bar ('out of range')."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Manami",
+   "addressee": "customer (she does not yet know it is Jinguji)",
+   "register_level": "polite service",
+   "register_shift": "to casual at 0001",
+   "idiom_or_pun": null,
+   "subtext": "She uses the polite shop phrase, then drops it when she sees him."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "なーんだ = 'Oh, it's only you'",
+   "subtext": "Teasing, not rude."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "なんだはないだろう = 'What kind of greeting is that?' (picking up her なんだ)",
+   "subtext": "The word なんだ is repeated by Kasumi at 0009 as a callback."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "なんだ、いたのか = 'Oh, you were here'",
+   "subtext": "Mirror of Manami's line; Kasumi, mildly hurt, answers in 0009 that he should not say 'なんだ'. Keep the echo."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "内緒 = it's a secret",
+   "subtext": "She and Jinguji are sharing amusement at Kasumi's expense; Kasumi pouts."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "察しがいい = quick to read what someone needs",
+   "subtext": null
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Only when it comes to you' = a soft hint of affection."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A few things are bothering me': unspecified, about the case."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She supplies the word 'uneasiness' he could not find."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wistful: she wishes she could help with his work."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No signal here: cannot make calls."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

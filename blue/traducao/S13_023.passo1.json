@@ -1,0 +1,104 @@
+{
+ "summary": "Shinjuku Central Park, entrance, before the evening fight. Threatening sky; Jinguji's heart is hot and he prays it won't rain. Same pack variants (the park sells no cigarettes), thoughts, menu (Shinjuku Station West Exit, Emiko Asou's house, the Japanese-language school), and target descriptions: surroundings, plaza (he might warm up), sky, buildings.",
+ "tone_profile": "Tense, pre-fight excitement under a gloomy sky; lightly self-aware humor about praying for dry weather.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "anxious, hopeful",
+   "pacing_hint": "arrival; no rain yet"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0133",
+   "mood": "flat, wry",
+   "pacing_hint": "no-cigarette variants (park has no machine), duplicates, ready boxes, menus"
+  },
+  {
+   "start_line_id": "0134",
+   "end_line_id": "0157",
+   "mood": "fired up",
+   "pacing_hint": "surroundings, plaza warm-up, sky, buildings"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). The park is Shinjuku Central Park; he enters from the entrance. It has not rained for two days (0137: cloudy for two days), but looks about to.",
+  "He wants dry weather for the fight tonight (0136, 0140); he has not prayed against rain in decades (0153).",
+  "Park cigarette variants: the park sells no cigarettes and has many ashtrays but no machines (0012)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gloomy sky; entering the park"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the park does not sell cigarettes if he remembers right"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "choice 麻生恵美子宅 = Emiko Asou's house (a place to visit); label to be 1 line"
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "two days of cloud: the people are returning to the park"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "the sky (inner thought)",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「雨よ降るな」 = Rain, don't fall",
+   "subtext": "he wants a dry night for the fight"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ウォーミングアップ」 = warm-up",
+   "subtext": "he considers warming up in the plaza"
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「雨が降らないの事を祈った」 = typo for 雨が降らない事を祈った: prayed that it wouldn't rain",
+   "subtext": "first time in decades; a self-aware remark"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "buildings look smaller today, no longer out of reach: his confidence"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

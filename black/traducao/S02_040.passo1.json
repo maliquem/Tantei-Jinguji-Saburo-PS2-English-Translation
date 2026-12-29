@@ -1,0 +1,76 @@
+{
+ "summary": "Hospital lounge, the only place where smoking is allowed. He buys a pack and smokes, with a running gag about promising to cut down and failing. Choices; remarks on the room, sofa and table.",
+ "tone_profile": "Dry, self-mocking, relieved.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "relieved, wry",
+   "pacing_hint": "smoking gag"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0044",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0045",
+   "end_line_id": "0057",
+   "mood": "observant",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "The lounge is the only place in the hospital where smoking is allowed (0055).",
+  "He buys a pack from a vending machine here (0002)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abstaining even for a short time was hard."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tells himself to cut back and not annoy others."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Weak will; 'this time I'll really stop' (本当に, ironic)."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Punchline: he cannot quit."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "談話室 = 'conversation room'",
+   "subtext": "It is called a lounge/chat room but is very quiet: mild irony."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

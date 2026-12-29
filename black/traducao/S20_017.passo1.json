@@ -1,0 +1,103 @@
+{
+ "summary": "Late-story map menu: Jinguji is reluctant to go to the office and to Yodobashi Station; he feels he has said all he needs to to Mitsuki and wants to give her space; Nitta and Takehiko's places are done.",
+ "tone_profile": "Plain first-person narration and menu text, dry, tired and a little heavy; choices are fixed labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "heavy, reluctant",
+   "pacing_hint": "short, flat"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0056",
+   "mood": "neutral, tentative",
+   "pacing_hint": "ask, go, don't go"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0080",
+   "mood": "reluctant, decided",
+   "pacing_hint": "one or two short boxes"
+  }
+ ],
+ "invariants": [
+  "Choices Hold Off / Go Somewhere Else are fixed labels (0001, 0003): the question 0000 must lead into them.",
+  "He has told Mitsuki everything he needed to; she needs time; he will avoid contacting her for now (0064)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain self-question",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "事務所に行ってみるか？ (not 戻ろうか): going to the office is a question here, not an automatic return; tone reluctant."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "気は進まないが…",
+   "subtext": "'I don't feel like it, but…' trailing; reason not given in these boxes, so do not invent one."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "それが賢明だろう",
+   "subtext": "'That's probably wise': he approves of staying away."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "気の進まぬ気持ちで",
+   "subtext": "'Reluctantly'; a past-tense narration line (俺は…向かった), unlike the usual 事にした lines."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "そうだな…",
+   "subtext": "Talks himself out of it: no need to go there now. Avoid 'For now'."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "当面は",
+   "subtext": "当面 = for the time being / for the present; connected to Mitsuki: not a final break. 接触は控える = hold back from contacting her."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That's right.' agreement with the choice not to go."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "もういいな",
+   "subtext": "もう = already done; this place has nothing more."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

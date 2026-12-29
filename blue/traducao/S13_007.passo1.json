@@ -1,0 +1,29 @@
+{
+ "summary": "The study at a later point (copy of S13_002's study layout). Cigarette stock, thought branches, items (Imaizumi's memo, matchbook, SO-WHAT card, Tsutsumi memo), wander prompt, targets: desk, file shelf, newspapers.",
+ "tone_profile": "Cosy, wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "flat",
+   "pacing_hint": "taking a pack"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0091",
+   "mood": "resolute",
+   "pacing_hint": "thought branches, smoke remarks, items (copies)"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0135",
+   "mood": "cosy",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "Same facts as S13_002; wording of repeated boxes must match their S13_002 equivalents."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

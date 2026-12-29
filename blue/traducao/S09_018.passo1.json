@@ -1,0 +1,52 @@
+{
+ "summary": "White Road again at night: the band welcomes the rain-chilled Jinguji. Same studio options as S09_014; the band asks how Aiko is going, Jinguji answers evasively that he is managing; they say he is their only hope. Targets: Shiohama, Kirino, Hidari, tape deck.",
+ "tone_profile": "Cozy, warm after the rain; band friendly and trusting.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0217",
+   "mood": "warm welcome",
+   "pacing_hint": "routine, prepared dialogue"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0252",
+   "mood": "hopeful, slightly pressured",
+   "pacing_hint": "short check-ins from each band member"
+  }
+ ],
+ "invariants": [
+  "The band wants an update on 'Aiko' (they use 'Aiko' and ちゃん for her).",
+  "Jinguji does not reveal how his meeting with Aiko went; he says it is working out."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "warm, casual",
+   "register_shift": "calls him by name, not 'Detective'",
+   "idiom_or_pun": null,
+   "subtext": "A friendly hello; the usual 'Detective' returns later."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "「藍子ちゃんの方は？」: how is it going with Aiko",
+   "subtext": "'Aiko' only; no -chan in English."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirino",
+   "register_level": "polite, evasive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He lies a little: 'it will work out'; he does not mention her refusal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

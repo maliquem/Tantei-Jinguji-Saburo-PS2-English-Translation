@@ -1,0 +1,627 @@
+{
+ "summary": "Night of Feb 14 (White Valentine's), Jinguji alone in a business hotel room, exhausted, with the three wiretap tapes stolen from the Iwabe-gumi. Tape 1: two nervous low-level members. Tape 2: Wang Longjing orders Li Zongyi to kill Gouzou Fuurin tomorrow, slowly, at Iwabe's request; they mention Night Hag. Tape 3: Yoshii talks about frightening Mitsuki and making her take customers. He deduces Wang and Longjing are one man, Wang plans and Li kills, the Night Hag matches came from the Iwabe-gumi boss's office, Abe's 'Shinjuku N' may be the club. Plan: Mitsuki in the morning, Night Hag around noon. Then sleep.",
+ "tone_profile": "Dry, exhausted noir monologue; past-tense narrator, present only for direct thought. Tapes are spoken yakuza talk: rough and loose for the low-level men and Yoshii, cold and clipped for Wang and Li. Deductions are short self-questioning sentences that often trail off.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "weary, bitter",
+   "pacing_hint": "slow; three short lines"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0016",
+   "mood": "tired routine, smoking",
+   "pacing_hint": "short, wry"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0035",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0036",
+   "end_line_id": "0063",
+   "mood": "tension; frightened low-level thugs",
+   "pacing_hint": "fast, overlapping, slangy"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0088",
+   "mood": "cold, menacing",
+   "pacing_hint": "clipped; Wang commands, Li answers in few words"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0114",
+   "mood": "sleazy, threatening",
+   "pacing_hint": "loose, boastful"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0190",
+   "mood": "deliberate, piecing clues together",
+   "pacing_hint": "self-questioning; trailing off"
+  },
+  {
+   "start_line_id": "0191",
+   "end_line_id": "0211",
+   "mood": "menu, quiet room",
+   "pacing_hint": "short descriptions"
+  }
+ ],
+ "invariants": [
+  "Date: night of Feb 14, snow falling (White Valentine's). Jinguji has not slept for a long time. Plan for Feb 15: Mitsuki Kitagawa in the morning, Night Hag around noon.",
+  "Three tapes stolen from the Iwabe-gumi. Tape 1: two unnamed members; one fears the killing has gone too far and blames the arrival of 'that Chinese' (two men: Li and Wang). Tape 2: Wang (Li calls him Longjing) and Li (Wang calls him Zongyi). Tape 3: Yoshii and an unnamed junior.",
+  "Tape 2 facts: Wang tells Li to kill Gouzou Fuurin tomorrow, not easily, on Iwabe's request. Li calls it sick; Wang rebukes him. Li asks why Wang is not going to Night Hag today and says he should at least show his face; Wang refuses.",
+  "Tape 3 facts: Mitsuki saw the news of the attack on the Meiji-gumi and decided the Iwabe-gumi did it; it did ('it was us, wasn't it'). Yoshii hid it from her but she is sharp. He fears she will tip someone off, wants to scare her, perhaps rough her up, and is thinking of making her take customers. He has other women. Recorded about one or two days ago.",
+  "Deduction chain: Li calls him Longjing and he calls Li Zongyi (given names), so Wang of the Iwabe-gumi and Longjing may be one man, Wang Longjing. Yet Wang gives Li orders. Li is the stabber, Wang plans. A wheelchair-like sound on tape 2 leads him to guess Wang uses a wheelchair (the 'so Longjing...' stays unfinished).",
+  "Choice 'where was Night Hag written': correct answer is Matches (a matchbook in the Iwabe-gumi boss's office). Wrong: Lighter, Variety Shop, Sign, Medicine, Phone Book; all answered 'No, that's not it'.",
+  "Abe's schedule book had 'Shinjuku N' (full-width N); Jinguji only wonders if it means Night Hag.",
+  "Yesterday at the Iwabe-gumi he heard of two Chinese men, Li and Wang (read Wan). Keep Wang and Longjing as separate words until he merges them.",
+  "The hotel phone has IWCP written on it (bonus-menu code): keep IWCP in ASCII inside {c2}...{c0}, no explanation; it does not seem to mean 'front desk'.",
+  "He cannot go to the police: it would tie his hands. He is alone from here on."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "ホワイト・バレンタインデー",
+   "subtext": "Snow on Feb 14: a romantic cliche that fits nothing he is living; 'bad joke' is bitter, not playful. Do not mention Youko."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "例のもの = the wiretap tapes. せっかく盗んで来たのだから = since he went to the trouble of stealing them."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "男の声１",
+   "addressee": "男の声２",
+   "register_level": "rough, low-level yakuza",
+   "register_shift": null,
+   "idiom_or_pun": "うち / やべぇ",
+   "subtext": "うち = our gang. やべぇ = this is getting dangerous. The first man is the nervous one."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "男の声１",
+   "addressee": "男の声２",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "歯止めが利かなくなる",
+   "subtext": "Things are getting out of control; no brakes."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "男の声２",
+   "addressee": "男の声１",
+   "register_level": "rough, bullying",
+   "register_shift": null,
+   "idiom_or_pun": "イモ引く",
+   "subtext": "Idiom for backing off in fear: 'chicken out'. He accuses him of cowardice."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "男の声１",
+   "addressee": "男の声２",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "殺っちまう / パクられる",
+   "subtext": "殺っちまう = whack (slang for kill). パクられる = get collared by the cops."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "男の声２",
+   "addressee": "男の声１",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "実行犯",
+   "subtext": "The ones who actually do the killings (the two Chinese). While they are not caught, the gang is not touched."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "男の声１",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "組長 / イカレちまってる",
+   "subtext": "組長 = Iwabe (the boss). Going off the rails and fearless: reckless, not a joke."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "男の声１",
+   "addressee": "男の声２",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "あの中国人",
+   "subtext": "'That Chinese' has no number; 0055 'あの２人' says two men (Li and Wang). Write a plural, e.g. 'those two Chinese guys'."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "男の声２",
+   "addressee": "男の声１",
+   "register_level": "menacing",
+   "register_shift": null,
+   "idiom_or_pun": "裏切る",
+   "subtext": "Betray the gang by talking to the cops. The threat is left unsaid: 'you know what happens'."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "男の声２",
+   "addressee": "男の声１",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "引けねえとこまで来ちまってる",
+   "subtext": "Past the point of no return."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "男の声１",
+   "addressee": "男の声２",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Resigned agreement, flat; not enthusiastic."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He recognizes Li's voice; he has heard it before. The other voice is the second Chinese man."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『龍京』（ロンチン）",
+   "subtext": "The kana in brackets only gives the pronunciation (Longjing). Write 'Longjing' once, no gloss."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "龍京",
+   "addressee": "李",
+   "register_level": "cold, commanding",
+   "register_shift": null,
+   "idiom_or_pun": "風林豪造を殺れ",
+   "subtext": "Names Gouzou Fuurin, the old Meiji-gumi boss. 殺れ = rough order to kill. Wang uses お前 and the given name Zongyi: close, but he is giving the orders."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "李",
+   "addressee": "龍京",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": "龍京（ロンチン）",
+   "subtext": "Brackets are only a reading. Li says the name alone, as if to stop him."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "龍京",
+   "addressee": "李",
+   "register_level": "cold",
+   "register_shift": null,
+   "idiom_or_pun": "楽には殺すな",
+   "subtext": "'Don't make it easy for him' = let him suffer. It is Iwabe's wish, not Wang's: keep the 'Iwabe asked' framing, add no extra cruelty."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "李",
+   "addressee": "龍京",
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": "悪趣味",
+   "subtext": "'Sick, distasteful.' Li's only open criticism; keep it short and dry."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "龍京",
+   "addressee": "李",
+   "register_level": "sharp",
+   "register_shift": null,
+   "idiom_or_pun": "言葉を控えろ",
+   "subtext": "'Watch your tongue': badmouthing Iwabe is dangerous."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "李",
+   "addressee": null,
+   "register_level": "silence",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Pause that shows resentment. English '…' only."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "李",
+   "addressee": "龍京",
+   "register_level": "casual, probing",
+   "register_shift": null,
+   "idiom_or_pun": "『ナイトハグ』には行かないのか",
+   "subtext": "Subject of 行かない is Wang. Li asks about a place Wang normally goes to; the reason is unsaid."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "李",
+   "addressee": "龍京",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "顔くらい出してやったらどうだ？",
+   "subtext": "'Why not at least put in an appearance?' Implies someone there expects him. Do not name anyone."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "龍京",
+   "addressee": "李",
+   "register_level": "curt",
+   "register_shift": null,
+   "idiom_or_pun": "余計なお世話",
+   "subtext": "'Mind your own business.'"
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "龍京",
+   "addressee": "李",
+   "register_level": "private, curt",
+   "register_shift": "Wang normally says 私; here 俺, alone with Li",
+   "idiom_or_pun": null,
+   "subtext": "Dropping the formal pose with a friend: casual contractions, not stiff English."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "rough, boastful",
+   "register_shift": null,
+   "idiom_or_pun": "明治組襲撃",
+   "subtext": "The attack on the Meiji-gumi that the Iwabe-gumi carried out. Mitsuki saw it on the news."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "一方的に決めつける",
+   "subtext": "She decided on her own, without proof, that it was the Iwabe-gumi (and she was right, 0098)."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "男の声",
+   "addressee": "吉井",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Well, it was us, wasn't it?' Mild, matter of fact."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "勘が鋭い",
+   "subtext": "He hid it from her, but she is sharp."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "男の声",
+   "addressee": "吉井",
+   "register_level": "deferential, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "アニキ",
+   "subtext": "Junior addressing his senior. No 'aniki' (bible): use 'Mr. Yoshii' (0110 uses 吉井さん) or 'boss'."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "vulgar",
+   "register_shift": null,
+   "idiom_or_pun": "人間できちゃいねえ",
+   "subtext": "Ironic: 'I'm not man enough/decent enough to be happy with one woman.' Boast, not apology."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "タレ込む",
+   "subtext": "Rat to the police or the press."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "menacing",
+   "register_shift": null,
+   "idiom_or_pun": "脅し掛ける",
+   "subtext": "Lean on her, scare her."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "menacing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off on purpose; the junior finishes it in 0105 ('rough measures'). Yoshii only answers 'Yeah…'."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "男の声",
+   "addressee": "吉井",
+   "register_level": "slightly uneasy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A hint of protest: 'isn't that a bit much for your own woman?' Then he flatters Yoshii in 0109-0110."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "vulgar",
+   "register_shift": null,
+   "idiom_or_pun": "俺はあいつだけの男じゃねえ",
+   "subtext": "Mirror structure: she is mine, I am not only hers."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "男の声",
+   "addressee": "吉井",
+   "register_level": "flattering",
+   "register_shift": null,
+   "idiom_or_pun": "スケコマシ",
+   "subtext": "'Ladies' man, womanizer' (old slang). メロメロ = head over heels."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "cold, cruel",
+   "register_shift": null,
+   "idiom_or_pun": "客でも取らそうか",
+   "subtext": "'Put her to work with customers' = pimp her out. Blunt but not explicit; do not soften."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "吉井",
+   "addressee": "男の声",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yoshii leaves the room; the junior stays. 後よろしくな = 'You take it from here.'"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'And Li…' stays unfinished; his intent toward Li is not spelled out."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "見せしめ",
+   "subtext": "見せしめ = making an example (killing their own men as a warning). Wiretapping their own members belongs to the same control."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He weighs working with the police and rejects it (0124)."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "『王』（ワン）",
+   "subtext": "Reading gloss: Wang. Say 'Wang', no gloss."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "ファーストネーム",
+   "subtext": "They call each other by given names. Wang Longjing: Wang is the surname, Longjing the given name (Japanese order)."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "気心の知れた仲",
+   "subtext": "Close, comfortable with each other: that is why Wang giving orders looks odd."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "Plain 'Let's hear the rest.' No 'for now'."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wheelchair sound (車イス), guessed from the noise. The sentence breaks off before 'so Longjing is…'. Leave it unfinished."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "飲み屋か風俗店",
+   "subtext": "'A bar or one of the sex-trade places'. 風俗店 is ambiguous; do not choose 'strip club' or 'brothel'."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "常連",
+   "subtext": "He wonders if Longjing is a regular there."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "探りを入れる",
+   "subtext": "Quietly sound out the staff."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "新宿Ｎ",
+   "subtext": "Abe's schedule-book entry. Question only: maybe it means Night Hag."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Going at opening time risks meeting Iwabe-gumi men; the plan (0158) is about noon."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mitsuki may not be a willing part of the gang's business; he sees a way in (0169 突破口)."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Worried that Yoshii may already have started threatening Mitsuki. Unfinished at 'yesterday or the day before'."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mitsuki works as a hostess, so she is probably at work now (it is midnight: 0176)."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Assuming his name really is Wang Longjing.' Keep the hedge."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "おそらく",
+   "subtext": "Wang probably uses a wheelchair: a guess, not a fact."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "実行犯 / 計画",
+   "subtext": "The doer is Li; the planner is Wang. Still a question ('…?')."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "連続刺殺事件 / 保険金殺人",
+   "subtext": "Two crimes: the serial stabbings and the insurance murders. He wonders how far Wang is involved in each."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Countermeasures' is vague on purpose."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Going to bed 'for tomorrow'; keep it plain."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ＩＷＣＰ",
+   "subtext": "Code letters, not a word. Keep {c2}IWCP{c0}; the rest only says it does not seem to mean the front desk."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "不甲斐なさ / シンパシー",
+   "subtext": "City snow that falls and never settles: its uselessness. He feels kinship with it. Self-mocking, not poetic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,69 @@
+{
+ "summary": "Yodobashi Police Station lobby: officers rushing about, the press siege after Kuki's arrest, phones ringing, wanted posters. Arrival variants, smoking, menus, targets.",
+ "tone_profile": "Busy, tense, a little sympathetic to the worn-out staff.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "busy",
+   "pacing_hint": "arrival branches"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0115",
+   "mood": "tense",
+   "pacing_hint": "smoking, menus, targets"
+  }
+ ],
+ "invariants": [
+  "The press is laying siege to the station (Kuki's case is a scandal)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "this lobby",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This scene will never change (general truth)."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "the station staff",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "マスコミ攻勢 = the media onslaught",
+   "subtext": "Tension mixed with fatigue."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "the station staff",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Public attention is wearing out officers used to cases."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "the staff on the phones",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "職業柄仕方がない = it comes with the job; he pities them. Not 'can't be helped'."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Skeptical: in a world where people don't know their neighbors' faces, can posters catch anyone?"
+  }
+ ],
+ "model_used": "claude-opus"
+}

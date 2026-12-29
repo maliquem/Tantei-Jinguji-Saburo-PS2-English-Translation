@@ -1,0 +1,141 @@
+{
+ "summary": "Hospital lobby with nurse Shimizu. Jinguji asks about Eddie (still critical, only a lull), about Aiko (she does not know the name or face), and about the young woman visitor: the right answer is black clothes (red, blue and white get 'I don't remember', then Jinguji realizes he has it wrong). Shimizu then recalls a woman in black who often watches Eddie through the ICU glass every two or three days, and another variant mentions hair tied back.",
+ "tone_profile": "Quiet, gentle, hospital hush. Shimizu is polite, kind, wistful and a bit hurried; Jinguji is courteous.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "quiet",
+   "pacing_hint": "entry variants: Shimizu present or not; separate branches"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0257",
+   "mood": "idle, observant",
+   "pacing_hint": "smoking, menu boxes, surroundings and Shimizu targets; branches separate"
+  },
+  {
+   "start_line_id": "0258",
+   "end_line_id": "0268",
+   "mood": "polite, hurried",
+   "pacing_hint": "Shimizu variants; she leaves in 0265-0268"
+  },
+  {
+   "start_line_id": "0269",
+   "end_line_id": "0289",
+   "mood": "somber",
+   "pacing_hint": "About Eddie and About Aiko; branches separate"
+  },
+  {
+   "start_line_id": "0290",
+   "end_line_id": "0345",
+   "mood": "puzzling, then hopeful",
+   "pacing_hint": "visitor menu; colour choices; only black works; the 0321-0342 branch repeats it"
+  },
+  {
+   "start_line_id": "0346",
+   "end_line_id": "0352",
+   "mood": "gentle",
+   "pacing_hint": "About the song; cancel"
+  }
+ ],
+ "invariants": [
+  "Eddie woke once and went back to his usual state; he is still in danger.",
+  "Shimizu does not know Aiko by name or face. She does recall a young woman in black who comes every two or three days and looks at Eddie through the ICU glass; she took her for a fan. Another variant: hair tied back, seen in front of the ICU, name unknown.",
+  "Choosing red, blue or white clothes gets no recognition; Jinguji then says 'wait'.",
+  "Jinguji says the song is close but not done; Shimizu asks him to find it for Eddie."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0259",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "polite request to a nurse; she calls him 'Mr. Jinguji'"
+  },
+  {
+   "line_id": "0276",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この小康状態: a lull in Eddie's condition, not recovery; she hedges 'I should not say this myself'"
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この間、調べてもらった日比野藍子: the Aiko Hibino he had her look into earlier"
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どんな顔なのかも知らないし: she has never seen Aiko's face as Aiko"
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "a young woman",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "以前、俺がここに来た時: on a past visit he saw her; here she is Aiko, though he does not say her name"
+  },
+  {
+   "line_id": "0295",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの時の藍子の特徴は: opens the colour menu"
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "いや、まてよ: he realizes his memory is wrong and returns to the menu; shared by three wrong answers"
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "the woman in black",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見えられます: honorific 'she comes by'"
+  },
+  {
+   "line_id": "0343",
+   "resolved_subject": "Shimizu",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "後ろで髪を束ねた方: hair tied back is the new detail she supplies; she has seen her in front of the ICU"
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shimizu",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あと一歩の所までは来てはいます: he is one step from finishing the song search"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

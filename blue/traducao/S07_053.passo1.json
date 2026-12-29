@@ -1,0 +1,68 @@
+{
+ "summary": "Daytime in front of Alto Music, the instrument-and-record store beside the Alta Building. Monologue lines (cigarette outside with demo songs as BGM), map label back to Alta, then descriptions of the street, the store's sign, the entrance displays, a white-and-red guitar with an ASK price tag and a DVD poster.",
+ "tone_profile": "Dry, slightly melancholy musings on music-industry change; 'I'm an old man now' self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "observant",
+   "pacing_hint": "arrival, street crowd"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0085",
+   "mood": "relaxed",
+   "pacing_hint": "a smoke to the shop's demo music"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0164",
+   "mood": "wry",
+   "pacing_hint": "store, sign, displays, guitar, DVD poster"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The store is 楽器のアルト = Alto Music (sells instruments, CDs, DVDs, all audio items).",
+  "The guitar's tag reads ASK (copy the letters); the tag is not explained.",
+  "Jinguji calls himself an old 'mister' (オジサン) ruefully."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Whatever the format (vinyl, CD, DVD), good music is good music."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「オジサン」 = 'mister/old guy'",
+   "subtext": "Quotation marks are around the word; he is wryly joining the ranks of middle-aged men."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「ＡＳＫ」 = price tag reads ASK (price on request)",
+   "subtext": "He wonders whether the guitar has a story behind it; the joke is that the tag just says ASK. Keep letters ASK."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An unnamed animated film that was a worldwide hit; do not name a real title."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

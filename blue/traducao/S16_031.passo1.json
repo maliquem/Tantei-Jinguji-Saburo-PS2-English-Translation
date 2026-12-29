@@ -1,0 +1,65 @@
+{
+ "summary": "Inside the Lifeboat building, in the rehab room. Jinguji cannot smoke here; boxes cover the refusal variants, shared reflections, item and map menus, and a few leftover or placeholder boxes about CDs and a clerk that clearly belong to a record shop.",
+ "tone_profile": "Dry, restrained first-person narration in the past tense; courteous restraint about not smoking indoors.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "restrained, wry",
+   "pacing_hint": "arrival; cannot smoke here; short variants"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0054",
+   "mood": "brooding, resolved",
+   "pacing_hint": "shared reflections, stand-alone boxes"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0092",
+   "mood": "idle",
+   "pacing_hint": "no-smoking filler, item prompts, map menu"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0110",
+   "mood": "flat placeholder",
+   "pacing_hint": "leftover CD-shop and clerk text; keep short and literal"
+  }
+ ],
+ "invariants": [
+  "The Lifeboat is a no-smoking place; Jinguji respects it and goes without.",
+  "Back Office and Office are the two other rooms offered on the menu (lote decision: 事務室 = Back Office, オフィス = Office).",
+  "Do not invent anything for the placeholder boxes about a clerk and CDs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "リハビリルーム: the Lifeboat's rehabilitation room, a room of the NPO, not a hospital ward."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'たくさんのＣＤがある': reused record-shop text (jazz CDs, a clerk, 'It's something'); no jazz shop in a rehab room. Treat as leftover placeholder: translate literally and briefly."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "flat",
+   "register_shift": null,
+   "idiom_or_pun": "何かだ。 = dummy 'It's something.'",
+   "subtext": "Placeholder text; keep it minimal."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

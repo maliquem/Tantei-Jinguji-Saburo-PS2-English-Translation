@@ -1,0 +1,223 @@
+{
+ "summary": "Jinguji at Nitta Auto Repair (the shop where Takehiko worked for a year while missing). First he cannot make himself heard over the noise. After being brushed off by the boss (S06_021) he is approached by a plump middle-aged employee, friendly and chatty, who answers questions: Takehiko was hired a year ago on the boss's acquaintance's recommendation, got favored by the boss, was hard-working, drank with the staff, and never talked about himself. The man did not know Takehiko was missing or had a wife. Also stock smoking boxes, item and menu texts, and descriptive targets (sign, shop floor, surroundings, vacant lot).",
+ "tone_profile": "Plain, warm, a little melancholy. The employee talks like a rough, kind working man (オレ, あんた, ～よ). Jinguji answers with polite restraint and a trace of sorrow at investigating a dead man. Narration short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "loud, frustrated",
+   "pacing_hint": "short, comic: shouting over machinery"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0011",
+   "mood": "wry, then curious",
+   "pacing_hint": "narrator remark, then the employee steps in"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0068",
+   "mood": "reflective, lightly comic",
+   "pacing_hint": "smoking asides and next-step thoughts; the pack-gift exchange 0016-0023 is warm"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0110",
+   "mood": "neutral, functional",
+   "pacing_hint": "item and menu texts, one line each"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0149",
+   "mood": "warm, wistful",
+   "pacing_hint": "Q and A topics; 0119-0127 is a long speech in several boxes; 0137-0142 is the one jolt (he did not know Takehiko had vanished)"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0175",
+   "mood": "neutral",
+   "pacing_hint": "end-questioning and where-to-go menus"
+  },
+  {
+   "start_line_id": "0176",
+   "end_line_id": "0197",
+   "mood": "descriptive, idle",
+   "pacing_hint": "one or two boxes per target"
+  },
+  {
+   "start_line_id": "0198",
+   "end_line_id": "0223",
+   "mood": "kind, regretful",
+   "pacing_hint": "closing talk with the employee, who goes back inside"
+  }
+ ],
+ "invariants": [
+  "The employee is male, unnamed, middle-aged (40s to 50 or so), a heavy smoker (0064); he is not the boss. Speaker label is '男の声' first (0006), then 'employee'.",
+  "Takehiko was hired about a year ago through an acquaintance of the boss's (0113, 0119). Do NOT name or characterize the acquaintance (0120-0121, 0129).",
+  "The boss favored Takehiko: higher pay than the veterans, no complaints when he took days off (0121-0122). The staff first resented him, gave him nasty jobs, he took them without complaint, and they came around and drank with him after work (0123-0127). Keep this order.",
+  "Takehiko hardly ever talked about himself (0134, 0143). The employee did not know he was missing for two years (0138-0142) and did not know he had a wife (0208).",
+  "Jinguji is taken as an acquaintance of Takehiko's mother (0136, 0203). He does not reveal he is a detective (0102).",
+  "The funeral was family-only; the employee could not attend (0207).",
+  "Jinguji says 'Yes, well…' (0210) when asked whether he knew about the wife: evasive, not a lie.",
+  "The one-year timing matches when Takehiko moved into Shimizusou (0114).",
+  "Maeda knows the most about the homeless around Shinjuku (0068); Nobu is in Central Park (0081 elsewhere in the group). Those are the next leads.",
+  "Locked glossary words: Look / Don't Look, Call / Don't Call, Go In, Go Elsewhere, Go Out, Cancel, Finish / Don't Finish, End Questioning, Yes / No. The topic choices 0111 and 0117 are about Takehiko, who is a man: any inherited English that says 'She' is wrong and must read 'He'.",
+  "The sign reads 'Nitta Auto Repair Co., Ltd.' (0177)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "取りつくシマもなかった = there was nothing to hold on to; he was brushed off flat (the 'シマ' here is the island in the idiom 取り付く島, not 'turf')",
+   "subtext": "The glossary entry シマ = turf does not apply here."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "the employee",
+   "addressee": "Jinguji",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": "冷たくあしらう (to treat coldly)",
+   "subtext": "Sympathy for Jinguji: he saw the boss brush him off."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "the employee, about the boss",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Gruff but good at heart, so why was he like that?' The employee is puzzled by the boss's behavior: hints something is off, but he does not know."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "the employee",
+   "addressee": "Jinguji",
+   "register_level": "rough, kind",
+   "register_shift": null,
+   "idiom_or_pun": "しょうがねぇな (mock-grumble that is really kindness)",
+   "subtext": "He gives a whole pack from his stock. Not a complaint."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "the employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No need, don't mind me, I've got my own': he declines Jinguji's cigarette."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "the employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jokes that Jinguji smokes even more than he does."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Takehiko",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Topic label 'when he started working here'. The inherited English says 'She'; the subject is Takehiko, so use 'He'."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Takehiko",
+   "addressee": null,
+   "register_level": "menu",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Topic label 'how he came to be hired'. Same gender problem as 0111."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "the employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "エコヒイキ (favoritism, in katakana)",
+   "subtext": "Said with a bit of old resentment, in a fond tone now."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "the employee and his coworkers",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ほだされる (to be won over by someone's decency)",
+   "subtext": "They warmed to Takehiko in spite of themselves."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji thinking",
+   "addressee": null,
+   "register_level": "inner voice",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Clue: Takehiko and the boss share an acquaintance, and the boss favored him. Stay as vague as the Japanese."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "the employee",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm the one who ought to be asking': he turns the tables, wondering why Jinguji is asking around about Takehiko."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "the employee",
+   "addressee": null,
+   "register_level": "casual, to himself",
+   "register_shift": null,
+   "idiom_or_pun": "水くせえ (distant, not sharing troubles with friends)",
+   "subtext": "Hurt that Takehiko never confided in them."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "the employee",
+   "addressee": "Jinguji",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If your car ever breaks down, come here; I'll fix it up fine.' A friendly sign-off, not a lead."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The branch where he decides not to go into the shop: the boss's bad mood would hurt later work."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "the employee (narrator's estimate)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Age guess 'forty... no, fifty or so'; narrator corrects himself mid-thought."
+  },
+  {
+   "line_id": "0217",
+   "resolved_subject": "the employee",
+   "addressee": "Jinguji",
+   "register_level": "casual, kind",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm the one who called out to you, so don't worry about it.' Then he asks Jinguji to tell Takehiko's mother he was a good man."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

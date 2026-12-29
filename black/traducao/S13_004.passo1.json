@@ -1,0 +1,269 @@
+{
+ "summary": "Evening of 13 February, in the dark upstairs of the office-home. Enami, guarding Jinguji, chats and talks about his pregnant girlfriend Sayoko, a shop Gouzou has given him, and his plan to propose tomorrow, Valentine's Day. This is his 'last job'. Jinguji tries to send him home to her; Enami refuses. Then the lights go out, but it is the breaker, not a blackout. Enami goes down to look; Jinguji tells him not to and takes the Maglite.",
+ "tone_profile": "Warm and funny at first: Enami eager, loose, boyish; Jinguji dry and a little embarrassed. The humour fades into a cold sense of dread by the end. Menu texts plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "easy, bantering",
+   "pacing_hint": "short back-and-forth"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0071",
+   "mood": "functional, uneasy",
+   "pacing_hint": "stock smoking, item and menu texts, one box each"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0106",
+   "mood": "teasing, getting personal",
+   "pacing_hint": "quick banter about Youko and marriage; Enami talks fast"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0170",
+   "mood": "warm, hopeful, with dramatic irony",
+   "pacing_hint": "Enami speaks in longer runs; Jinguji answers in a few words"
+  },
+  {
+   "start_line_id": "0171",
+   "end_line_id": "0189",
+   "mood": "alarmed, rising dread",
+   "pacing_hint": "short and fast; Enami leaves, Jinguji is left shouting"
+  }
+ ],
+ "invariants": [
+  "Enami is a Kanto Meiji-gumi member acting as Jinguji's bodyguard; Aizawa is downstairs (0067).",
+  "Today is 13 February: tomorrow is Valentine's Day (0156).",
+  "Sayoko: Enami's girlfriend, living with him, 6 months pregnant; she has a 5-year-old son by an earlier man who ran off when he learned of the pregnancy (0114-0119). Enami wants to marry her and has not proposed yet (0098).",
+  "Enami has not told her he is a yakuza; she half suspects (0110-0112).",
+  "Gouzou has finally given Enami a small izakaya to run: enough for a family of four (0138-0140, 0153). 'Four' counts the baby.",
+  "This is his last job as a Meiji-gumi member, a job he got by asking Imaizumi (0145, 0164). He will tell her the truth tomorrow (0137).",
+  "Gouzou and the others do not know she is pregnant; Imaizumi may know he lives with a woman (0148-0150).",
+  "Jinguji says there is nothing between him and Youko, and no marriage plans (0080, 0089). Youko is not in the office now (0075).",
+  "Sayoko told him to come home tomorrow, she will have made a chocolate cake (0158). Jinguji offers to cover for him with Imaizumi; Enami refuses (0159-0166).",
+  "The lights are on outside, so it is not a blackout; the breaker, not an overload, is the cause (0176-0178). Do not name a culprit.",
+  "Enami calls Jinguji 'Mr. Jinguji', Imaizumi 'Boss' (兄貴) and Gouzou 'the old man' (おやっさん).",
+  "Jinguji takes the Maglite from the drawer and goes downstairs (0055-0057); the next block (S13_002) is downstairs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Feel free to sleep': the bodyguard fusses over his client."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "polite, eager",
+   "register_shift": null,
+   "idiom_or_pun": "切らされた",
+   "subtext": "Offers his own pack; the causative is just chatty speech for 'have you run out?'."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hurries to light his cigarette; Jinguji dislikes it (0016)."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "deferential, loose",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Go ahead, don't mind me': Jinguji declines because he doesn't want to be overheard."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴",
+   "subtext": "'Boss' = Imaizumi, who told him Youko is a looker; Jinguji is annoyed at Imaizumi (0078)."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "抱かれてもいい",
+   "subtext": "A joke; Jinguji reacts with disgust (0083)."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "結婚のご予定",
+   "subtext": "Asking about Youko; Jinguji's silence makes Enami think there is a plan (0088)."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "ケジメ",
+   "subtext": "Here 'a man's responsibility', not the yakuza finger-cutting sense."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The 'plan' is his own marriage plan (answering 0097), not yet a proposal."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Enami",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "籍入れろ",
+   "subtext": "'Hurry up and register the marriage': he scolds himself for being slow."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Sayoko (the woman)",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "水商売 / 足を洗わせた",
+   "subtext": "She worked nightlife and he made her quit; 'washed her feet' here means just quit that work."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "the earlier man",
+   "addressee": null,
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "トンズラこいた",
+   "subtext": "Slang: skipped town."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "惚れて口説き落とした",
+   "subtext": "He fell for her and won her over, 'and got the kid to take to me too'."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "認めてもらって",
+   "subtext": "'The old man finally recognized me': the shop is a mark of trust, his step up."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "半端者 / 1人前",
+   "subtext": "No longer half-baked, now a full-fledged man."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "最後の体張った仕事",
+   "subtext": "His last job putting his body on the line; he begged Imaizumi for it. Dramatic irony: do not hint at what follows."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "身重",
+   "subtext": "'The boss and the rest don't know she's expecting?'"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do you mean? Tomorrow is Valentine's': he is astonished Jinguji forgot."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Sayoko",
+   "addressee": "Enami",
+   "register_level": "reported speech",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She insisted he be home tomorrow, with a chocolate cake waiting."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "お言葉に甘えて",
+   "subtext": "He starts to accept, then retracts at 0163: 'I can't do that'."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Enami",
+   "addressee": "Jinguji",
+   "register_level": "casual, sheepish",
+   "register_shift": null,
+   "idiom_or_pun": "余計な気を遣わせちまった",
+   "subtext": "He thinks his chatter made Jinguji feel for him."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "停電か",
+   "subtext": "'A power cut?': a guess, refuted at 0176."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The load in the building is too low to trip the breaker; so it was done by hand. He does not say so."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Jinguji",
+   "addressee": "Enami (gone)",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "あの馬鹿",
+   "subtext": "Affectionate worry, not scorn."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

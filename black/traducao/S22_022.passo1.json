@@ -1,0 +1,59 @@
+{
+ "summary": "Reception room search: Window, Sofa (client's), Ashtray, Table, Sofa (his own), Houseplant. Descriptions of what he has and how Youko keeps it clean.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "calm",
+   "pacing_hint": "one-line menu labels, then short descriptions"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "trailing, undecided",
+   "pacing_hint": "0004 is a fragment: he looks up at something above"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0027",
+   "mood": "domestic, dry",
+   "pacing_hint": "two short boxes per target, one for revisit"
+  }
+ ],
+ "invariants": [
+  "Client sofa is where clients sit; Jinguji rarely uses the ashtray there because he does not want to dirty the room (0013-0014).",
+  "Glass table is polished; Youko cleans it especially carefully (0017-0018).",
+  "Houseplant is a palm-family plant; he forgot its name (0025)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'上は・・・' is a fragment: he glances at the upper part of the window and the line trails off; keep it as a trailing fragment, do not complete the thought."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "the sofa Jinguji sits on when receiving clients (not the client sofa)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "使う: he rarely uses it himself; it is for guests.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

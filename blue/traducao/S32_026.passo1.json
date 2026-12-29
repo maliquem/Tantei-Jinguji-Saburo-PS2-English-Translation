@@ -1,0 +1,49 @@
+{
+ "summary": "Office: empty glass, empty bottles (spare stock in the kitchen), the phone (moved from Youko's desk so he can answer while drinking; rings less, which is peace, though nearly all trouble comes through it), ashtray, newspapers, empty cans (the most common rubbish now), table, frame.",
+ "tone_profile": "Dry, self-mocking first-person inventory of the messy office; wry and lonely, never sentimental out loud. Short plain statements about objects; habits and thoughts in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0039",
+   "mood": "wry",
+   "pacing_hint": "menu; two variants per target"
+  }
+ ],
+ "invariants": [
+  "Office = Jinguji's own detective office (agency, 6th floor, also his home). Youko is his former assistant, gone for months; he calls her Youko (洋子君). Where the text says only 'she' or 'the woman who used to be my assistant', keep her unnamed.",
+  "He drinks mostly beer these days (cans, bottles, snacks) and rarely cleans; rubbish piles up with nobody to take it out. Keep the self-mocking admission, no moralizing.",
+  "Same object = same English name in every box and every block (targets are shared across S32_021-039).",
+  "The phone was on Youko's desk originally; he moved it to the table.",
+  "He drinks mostly beer now, but on quiet nights a glass is his company."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "調査 = the case he is working on; 戻る = stop poking at the furniture and get back to it. Pause prompt copied in every block; same English everywhere."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "相棒 here = the glass as a companion on quiet nights, NOT the cat. Do not render as 'buddy' (the cat's term).",
+   "subtext": "Beer is the habit now, but the glass keeps him company at night."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The phone rings less: peaceful, good; yet it is what brings nearly all the trouble. Dry irony."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

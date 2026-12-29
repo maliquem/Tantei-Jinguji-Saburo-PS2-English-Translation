@@ -1,0 +1,45 @@
+{
+ "summary": "Jinguji drifts to the big screen at the south exit. Cigarette variants and shared reflections, then observations of the open square between Times Square and the East Exit gates: the monitor, the station gates and buskers, and the towering buildings.",
+ "tone_profile": "Urban observation, wry and slightly wistful; short musings.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0059",
+   "mood": "tired, practical",
+   "pacing_hint": "arrival, cigarette variants, shared reflections"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0149",
+   "mood": "observant, reflective",
+   "pacing_hint": "two or three short boxes per target: surroundings, monitor, station, buildings"
+  }
+ ],
+ "invariants": [
+  "The spot lies between Times Square and the East Exit gates; people stream through at all hours.",
+  "Nobody comes here to look for someone, except people in his line of work (detectives).",
+  "The south exit gates are up the stairs; buskers play there at night.",
+  "Cell phones have replaced watching the monitor while waiting."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0128",
+   "resolved_subject": "people in the crowd",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "‘だれも誰かを捜そうとして’; 0129 adds himself as the exception"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "‘携帯電話を片手に’ = with a cell phone in hand; tone: faint nostalgia"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,285 @@
+{
+ "summary": "Lifeboat conference room, where Director Sai sits. Jinguji hands Sai a business card, shows the Lifeboat brochure, and offers a bottle of expensive whisky Sai begs for while Mika has forbidden him to drink. Also smoking refusals, shared reflections, map menu, target descriptions (surroundings, desk, whiteboard, phone, Sai) and a comic idle talk where Sai calls himself and Jinguji idlers.",
+ "tone_profile": "Light and comic (Sai booming, jokey, easygoing; Jinguji dry and polite with him), with quiet melancholy in the descriptions of the plain room.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "dim, gloomy",
+   "pacing_hint": "single establishing box: dark corridor, then Sai in the room"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0072",
+   "mood": "restrained, wry",
+   "pacing_hint": "no-smoking variants and shared reflections"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0114",
+   "mood": "comic, friendly",
+   "pacing_hint": "snappy back-and-forth: card, brochure, then the whisky"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0131",
+   "mood": "neutral",
+   "pacing_hint": "item and map menus, save prompt"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0156",
+   "mood": "idle observation",
+   "pacing_hint": "three short looks per target"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0169",
+   "mood": "absurd, comic",
+   "pacing_hint": "Sai's nonsense invitation and the idler joke"
+  }
+ ],
+ "invariants": [
+  "Sai (所長) is the Lifeboat's director: rough, joking, booming, 'Wahaha'. He calls Jinguji 'Detective'. Jinguji is polite with him (です/ます) except in the idler joke.",
+  "Mika has told Sai not to drink and told Jinguji not to let him; Sai drinks in secret when she is not there. Jinguji does not share his bottle.",
+  "Sai's past: arrests. Aiko and Mika follow him because of his cheerfulness. No new facts.",
+  "The idler joke (0166-0168): Sai treats 'I'm busy' as an insult to idlers like himself. Keep the joke's shape."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "所長 = Director (Sai)",
+   "subtext": null
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "私はこういうもので・・・ = the stock phrase for presenting a card, 'This is who I am...'",
+   "subtext": "He hands over a card; the phrase trails off."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "名刺頂けませんかね？",
+   "subtext": "He is waiting for Sai to give a card in return; Sai misread his silence."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, jokey",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'黙ってるから何かあるのかと思ったよ': he thought the silence meant something was up; the joke is on his own slowness."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji hands a card a second time; Sai: 'I already got one from you.'"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "美加ちゃん = Mika, affectionate",
+   "subtext": "Sai is bad at explanations; Mika normally does it."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "百聞は一見にしかず = 'seeing is believing' (a hundred hearings don't match one look)",
+   "subtext": "Use an English proverb that fits, do not translate it literally."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'いい物持ってるねー': he spots the whisky bottle Jinguji brought; the bottle is not named in this box."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "いける口 = someone who can hold their liquor",
+   "subtext": null
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite, regretful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mika told him not to let Sai drink; he is keeping the promise, half joking."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'アメリカンですか！': he recognizes it as an American (whiskey) and gets excited."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, boasting",
+   "register_shift": null,
+   "idiom_or_pun": "ＯＫ is full-width",
+   "subtext": "'何でもＯＫ': any alcohol is fine; the next box adds the joke that he draws the line at ethyl and methyl."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "エチルやメチル = ethyl and methyl alcohol (rubbing/industrial alcohol)",
+   "subtext": "A throwaway joke about not touching industrial alcohol; keep it as a joke."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "折り紙付き = guaranteed quality (literally 'comes with an origami certificate')",
+   "subtext": "Use 'guaranteed', not the literal origami; origami is a story motif elsewhere and must not echo here."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'探偵・・・ケチだな': 'Detective... you're stingy', playful."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, excited",
+   "register_shift": null,
+   "idiom_or_pun": "ウィスキーの王様 = 'the king of whiskies'",
+   "subtext": "The brand is not named."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has never had the nerve to open the bottle; Sai offers to open it and Jinguji declines."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Departure to the Office after a greeting; no new facts."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surrounded by buildings the window lets in almost no light, so the lights stay on all the time."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself (humorous scolding)",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'落書きをするのは良くないぞ！': a joke at his own temptation to doodle on the whiteboard."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "いりいろ is a typo for いろいろ (various)",
+   "subtext": null
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'警察に捕まった事がある': Sai was arrested in the past (fact already in play); keep matter-of-fact."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, absurd",
+   "register_shift": null,
+   "idiom_or_pun": "庭で遊ぶ = 'play in the garden/yard'",
+   "subtext": "A nonsense invitation; Jinguji's reaction (0162) shows it is silly."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "すっごい物 = 'something amazing'",
+   "subtext": "The thing is never specified; keep it vague."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "polite-casual mix",
+   "register_shift": "uses 俺 and trailing polite tone together",
+   "idiom_or_pun": null,
+   "subtext": "A polite way to leave."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "casual, mock offense",
+   "register_shift": null,
+   "idiom_or_pun": "暇人 = idler",
+   "subtext": "'暇人に対して、失礼だと思わないか！？': Sai counts himself and Jinguji as idlers, so 'I'm busy' is rude to idlers."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

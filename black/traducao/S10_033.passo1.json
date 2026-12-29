@@ -1,0 +1,36 @@
+{
+ "summary": "Yodobashi Police Station front, daytime: smoking lines, items, descriptions of the building and crest.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense, short sentences; wry about smoking; plain concrete description of place.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "arrival, intimidating",
+   "pacing_hint": "one image each"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0030",
+   "mood": "smoking, plans",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0070",
+   "mood": "menu and descriptions",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0073",
+   "mood": "crest and interior",
+   "pacing_hint": "dry"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "He would be uneasy smoking openly in front of a police station."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

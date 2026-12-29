@@ -1,0 +1,92 @@
+{
+ "summary": "Outside Shinjuku Station (south side), rain has stopped for once. Jinguji stops where he can see the lottery booth and recalls the million yen he just collected: money settles many things and will be a good weapon for the case, and he still has some luck. Cigarette lines, same story-state thoughts as S10_000, and a hub menu: lottery booth, South Exit Vision, White Road. Targets: Shinjuku Station (huge terminal, said 4 million users a day), the road (Koshu Kaido, Edo-period route, expansion work at the south exit), lottery booth, station gate.",
+ "tone_profile": "Dry, observant, city-travelogue noir; a flicker of lucky relief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "relieved, wry",
+   "pacing_hint": "no umbrellas; the million yen as a weapon"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0125",
+   "mood": "waiting",
+   "pacing_hint": "cigarette boxes and same story-state thoughts"
+  },
+  {
+   "start_line_id": "0126",
+   "end_line_id": "0136",
+   "mood": "neutral",
+   "pacing_hint": "destination menu and saving"
+  },
+  {
+   "start_line_id": "0137",
+   "end_line_id": "0162",
+   "mood": "informative",
+   "pacing_hint": "targets: station, road, lottery booth, gates; guidebook-like tone"
+  }
+ ],
+ "invariants": [
+  "He is carrying the million yen he just collected (0005, 0014).",
+  "Shinjuku Station is said to be used by 4 million people a day (0141); S10_007/0135 says 'several hundred thousand': keep each as written.",
+  "The Koshu Kaido has linked Shinshu and Edo since the Edo period (0145)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the crowd",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『傘という重荷』 = the burden of an umbrella",
+   "subtext": "Ironic: an umbrella as a burden."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『さっき受け取った１００万円』",
+   "subtext": "He just cashed the million-yen scratch-lottery prize; do not date it."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『カタが付く』 = gets settled; 『ゴマン』 = tons",
+   "subtext": "Money settles many things."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, guide-like",
+   "register_shift": null,
+   "idiom_or_pun": "『４００万人』",
+   "subtext": "The text says 4,000,000 users per day; keep the number."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration, guide-like",
+   "register_shift": null,
+   "idiom_or_pun": "『甲州街道』 = Koshu Kaido",
+   "subtext": "An Edo-period route between Edo and Shinshu; keep 'Koshu Kaido'."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『辟易していた』 = was fed up with",
+   "subtext": "He is tired of the crosswalk crowd and wants the work finished."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

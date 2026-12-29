@@ -1,0 +1,57 @@
+{
+ "summary": "Hazuki's closet and dresser. Mostly empty hangers. White coat (nothing), green coat (a small handkerchief), leather coat (movie stub for 'Silver Love', Academy Shinjuku, 1/23), the hangers (hard to tell how long she meant to stay away), a clothing-shop stamp card on the dresser.",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0071",
+   "mood": "routine search",
+   "pacing_hint": "two or three short boxes per coat"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0093",
+   "mood": "pondering",
+   "pacing_hint": "reasoning in short steps"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0181",
+   "mood": "mild interest",
+   "pacing_hint": "stamp card, then repeats"
+  }
+ ],
+ "invariants": [
+  "Hangers: she probably took hanging clothes; he cannot tell how many were there before, so no conclusion about how long she meant to be gone (0073-0076, 0092-0093); the missing phone-charger cord suggests a fair amount of clothing went along (0082).",
+  "Movie stub: 1/23, 'Silver Love', Academy Shinjuku (0035-0036); a French film, somewhat talked about; her diary says she disliked it (0040).",
+  "Stamp card: women's clothing brand store 'Fashion Square CLOVER', heavily stamped, so her regular shop; same logo as the paper bag on the bookshelf (0113).",
+  "Green coat has a small handkerchief in the pocket (0015-0016); white coat is empty."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": "none",
+   "idiom_or_pun": "カンヌでどうとか = something about Cannes; vague, he only half-remembers the buzz",
+   "subtext": "stay vague; do not state an award"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": "irony",
+   "idiom_or_pun": "お気に召さなかった = polite phrase for 'did not please her', used wryly about a teenager",
+   "subtext": "understatement after her harsh diary entry"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

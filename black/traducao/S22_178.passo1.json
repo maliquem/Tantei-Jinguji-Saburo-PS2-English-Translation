@@ -1,0 +1,37 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Park search, the pigeon area, behind the map signboard, shrubbery, this area. In one state he sees a small scribble on the map: WHLS in colour.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0077",
+   "mood": "patient, wry",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "On the guide map is a small graffito WHLS in color (c2); copy the letters as they are, do not explain.",
+  "He also finds a button, a cigarette butt, an old caramel box; none matters."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0042",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＷＨＬＳ = four-letter code, copy letter by letter in ASCII",
+   "subtext": "looks like a bonus-menu password; do not translate or explain"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the pigeon pecking pebbles mirrors his own fruitless re-searching"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

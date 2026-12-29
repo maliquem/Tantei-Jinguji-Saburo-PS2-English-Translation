@@ -1,0 +1,77 @@
+{
+ "summary": "12 June, the study (書斎) of the office. Shared smoking lines, items and menus, plus targets: room (messy, calming), desk, file shelf, newspapers, radio. Behind the radio Jinguji finds his old tape recorder and takes it for the investigation (to play the tapes he's been given, and to record the lost song).",
+ "tone_profile": "Dry domestic comfort; self-deprecating humor about mess; warm tone for the desk and old files. Past tense.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "calm",
+   "pacing_hint": "entering and re-entering the study"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0141",
+   "mood": "steady",
+   "pacing_hint": "smoking and progress lines (shared), items, menus"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0171",
+   "mood": "cozy, wry",
+   "pacing_hint": "targets: room, desk, files, newspapers"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0175",
+   "mood": "relieved, practical",
+   "pacing_hint": "finds the tape recorder behind the radio"
+  }
+ ],
+ "invariants": [
+  "Place: the study (書斎) next to the main room; Marlboro spares are stuffed in a drawer here (0007, 0012). Smoking in the study is the most relaxing (0082).",
+  "0002: Jinguji recalls the tape recorder may be in this room (stage when he first looks for one); 0172-0175: he finds it behind the radio and takes it. Marked ≈ #Jinguji (office inventory and passwords) in the sheet: the inventory text; keep consistent with S32 later.",
+  "0154: Kuma frowns at the mess every time he sees the desk. 0157: the memories of cases are 'painful but gentle'.",
+  "0161-0162: old files are mostly handwritten, newer ones typed; Jinguji's own are mostly handwritten: 'analog and sloppy, hopeless'.",
+  "0167-0168: newspapers have other uses: warding off subscription salesmen with high success.",
+  "Menu: 'Want to wander around the office?' Yes/No; 'Where shall I go?' Leave the Room/Cancel; 'I left the study' (0137)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I think there was a tape recorder in this room.'"
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I'm always making excuses to myself': wry confession about the mess."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Faint smell of ink: why the study calms him."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Painful, yet gentle': ambivalent memories of past clients."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

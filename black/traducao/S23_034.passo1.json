@@ -1,0 +1,77 @@
+{
+ "summary": "Earlier that day: Youko brings coffee while Jinguji finishes mounting the surveillance photos of the cheating husband. He summarizes the stakeout, says the photos are in time order and the job is done; Youko goes to fetch the coffee she forgot and something goes wrong, to both their cries.",
+ "tone_profile": "Relaxed office chat turning into slapstick.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "relaxed, wry",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0016",
+   "mood": "slapstick",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0019",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "The client's husband was watched all day; he came out only once, to sprinkle water in front of the house; the rest of the day he stayed inside, presumably with his mistress.",
+  "The twelve photos are now arranged in time order by Jinguji; the report is done; the photos will be attached to it.",
+  "Youko had forgotten the coffee; she hurries and something happens (a twisting or cracking sound), then both cry out. The text does not say what."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "入り浸っている = practically lives at",
+   "subtext": "Of the husband at the mistress's house."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "〜んだろう = he must have been",
+   "subtext": "Speculation, wry."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "none",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "グキイィ = sound of a joint or something twisting",
+   "subtext": "Sound effect only; the original does not say what or who."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "gasp",
+   "register_shift": null,
+   "idiom_or_pun": "ああ”っ = a guttural 'aah' (the ” is a voicing mark, not a quote)",
+   "subtext": "A shriek."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "shout",
+   "register_shift": null,
+   "idiom_or_pun": "ほげあああぁぁっ = comic shriek",
+   "subtext": "Nonsense scream."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

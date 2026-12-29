@@ -1,0 +1,243 @@
+{
+ "summary": "Yodobashi reception. Kumano sees Jinguji is pale; Jinguji tells him Aiko Hibino has gone missing and asks for police help; Kuma agrees at once, gives orders to every section and promises to call. Later visits: Kuma is out searching; he scolds Jinguji for moping and sends him out. Earlier state: back from Forensics, Jinguji heads to the Lifeboat. Smoking (police help is the smart move; Bird known), items, menus, targets: surroundings, counter, notices, Kumano.",
+ "tone_profile": "Urgent but warm. Kuma is fatherly and gruff ('wasting time', 'get going'); Jinguji grateful and tense. Ambient lines dry about police work.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "urgent, grateful",
+   "pacing_hint": "first visit, read in sequence"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0017",
+   "mood": "urgent",
+   "pacing_hint": "state branches"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0139",
+   "mood": "neutral",
+   "pacing_hint": "smoking (0029-0081 = S19_005), 0083-0086, items, menus"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0168",
+   "mood": "busy, determined",
+   "pacing_hint": "targets; caso 1 = during the search"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0182",
+   "mood": "gruff warmth",
+   "pacing_hint": "Kumano target and talk"
+  }
+ ],
+ "invariants": [
+  "Kuma does not know where Aiko is; the police start a search and he will call Jinguji.",
+  "Kuma refers to her by full name, Aiko Hibino (official tone).",
+  "0015 belongs to the state before the Lifeboat: no mention of the disappearance.",
+  "0167 is another paraphrase of the note ('a place to face her own past'), not the exact quote."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "顔色が悪い = you look pale",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "we (the police)",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No hesitation."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kuma, then I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "言うが早いか = no sooner had he said it than; 好意 = kindness",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "we (Kuma's men)",
+   "addressee": "Jinguji",
+   "register_level": "official, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He must be out running around Shinjuku."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "藍子に見つけ出さなければ = particle typo: I had to find Aiko",
+   "subtext": "Same typo in 0017."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "決意を新たにした = renewed my resolve",
+   "subtext": "Pre-Lifeboat state."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "取り返しがつかなくなる前に = before it was too late",
+   "subtext": "Euphemism."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "素直に = swallow my pride and",
+   "subtext": null
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "everyone here",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They are all working to save her."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "the officers",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "事後処理 = the cleanup",
+   "subtext": "Even with the Kuki affair to clean up, they work hard for her."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "the staff",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "With 0155: paperwork, phones, visitors; all in police uniform, but like any office."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "the officers",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Under Kuma's command they phone the police boxes."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "people today",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "隣近所の住人の顔すら知らない = don't even know their neighbours' faces",
+   "subtext": null
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "the notices",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Of course there's no poster of her."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "自分の過去と向かい合える場所 = a place where she could face her own past",
+   "subtext": "Better to ask someone who knows her past (Ren) than the police."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Kuma",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His case face; he is worried about her too."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "gruff, fatherly (ワシ, とる)",
+   "register_shift": null,
+   "idiom_or_pun": "顔に何か付いとるか = got something on my face?",
+   "subtext": null
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "gruff scolding",
+   "register_shift": null,
+   "idiom_or_pun": "落ち込んでおる暇があったら = if you've got time to mope",
+   "subtext": "Tough love."
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "thanks",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "礼など…でいい = save the thanks for when we've found her",
+   "subtext": "Answers 0176 ('Sorry for the trouble, Kuma')."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": "ボケッとしとる = standing around like a dope",
+   "subtext": null
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Kuma (scolded me)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wry."
+  }
+ ],
+ "model_used": "claude-opus"
+}

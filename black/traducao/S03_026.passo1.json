@@ -1,0 +1,215 @@
+{
+ "summary": "Outside Director Ninomiya's house in an upscale residential area. Hazuki is with Jinguji, nervous about facing her father after running away; in a later branch Ninomiya comes out and they walk part of the way together, and in others Jinguji is alone and can only ring the intercom (the housekeeper answers). Mostly narration targets (surroundings, house, car, Hazuki), smoking asides, and stock item and menu texts.",
+ "tone_profile": "Light and warm with Hazuki (cheeky, nervous), plain and dry for Jinguji's narration; Ninomiya grateful and a little emotional.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "wry, warm",
+   "pacing_hint": "Hazuki's snapped retorts against Jinguji's short narration"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0063",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text, one line each"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0107",
+   "mood": "quiet, hopeful",
+   "pacing_hint": "short target boxes, then the intercom exchange and Hazuki's resolve"
+  }
+ ],
+ "invariants": [
+  "Hazuki has come home after running away; she must persuade her father (0099) and feels ready ('覚悟、決めたから', 0104-0105).",
+  "Jinguji at 0006 credits Hazuki for waking Ninomiya up; Ninomiya agrees that she has grown up (0007-0008).",
+  "Ninomiya is at the hospital in some branches (0057, 0073); the house is empty except for the housekeeper (0074, 0083). The housekeeper calls Ninomiya 'the master' and thanks Jinguji for what he did for Hazuki (0083, 0086).",
+  "Jinguji says Hazuki's runaway case was settled well but not everything is solved, and he must aim for a real solution (0020-0022).",
+  "The neighborhood is a high-class, quiet residential area (0067-0068, 0025). Jinguji's calling card: Hazuki already has one (0045).",
+  "Boxes with ⇒ are shared stock texts; keep them identical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "途中まで = part of the way, since Ninomiya heads to the hospital",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal, grateful",
+   "register_shift": null,
+   "idiom_or_pun": "お世話になりっぱなし = he's been in Jinguji's debt all along",
+   "subtext": null
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "差し出がましい真似 = overstepping, meddling",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Ninomiya",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "目が覚める = his eyes were opened; he realized what he had been neglecting",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ninomiya",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お嬢さん = Hazuki; he gives her the credit"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, cheeky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "complaining half in joke: no smoking in front of her house"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "even now she can talk back; so he gives up on the cigarette"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, cheeky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "こっちの気も知らないで = you have no idea how I feel (nervous)"
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "家出事件 = the runaway case: the part he was hired for"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "託された = entrusted with it (by Ninomiya, and by Hazuki); real resolution means the underlying hospital matter, left vague"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どっかに電話するの？ = are you calling somebody?"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I already got one, so it's fine'"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない = resigned 'oh well'; do not translate as 'it can't be helped'",
+   "subtext": null
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "the housekeeper (女の声)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "answers the intercom; a woman, unnamed"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "housekeeper",
+   "register_level": "polite, careful with a stranger",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "私 with a stranger"
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "housekeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "旦那様 = the master of the house",
+   "subtext": null
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "housekeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お嬢様 = young lady (Hazuki)",
+   "subtext": "she knows Hazuki ran away and is grateful she is back"
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hazuki must meet and persuade her father"
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "casual, gentle",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he speaks casually with her"
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "覚悟 = she is ready to face the consequences"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

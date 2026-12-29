@@ -1,0 +1,106 @@
+{
+ "summary": "Files of Yiu-ming Chau (35, Aug 16, AB, guide), Motoharu Saiga (42, Feb 8, A, traffic guard) and Teruo Takashina (50, Jul 22, B, punching-bag man), three Lifeboat members: Chau the wealthy Chinese guide who came to Japan on a shoestring and never pays protection money; Saiga the fallen elite banker who embezzled billions for a hostess named Catherine; Takashina the ex-champion who killed a man, did seven years, and now takes punches for money.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Sympathetic, a little sardonic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "street-smart",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0018",
+   "mood": "ironic, sad",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0030",
+   "mood": "grim, wry",
+   "pacing_hint": "steady"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Chau: Yiu-ming Chau (周 耀明, furigana ちゃう いうみん; Cantonese reading), guide. Saiga: Motoharu Saiga, traffic guard. Takashina: Teruo Takashina, 'punching-bag man' (殴られ屋: paid to be hit).",
+  "Chau 35; Aug 16; AB. Saiga 42; Feb 8; A. Takashina 50; Jul 22; B.",
+  "Chau: from a well-off family in China, lived off his parents, came to Japan with little money to make it big; Japanese-language school; money gone in a year (0006); became a Kabukicho guide to earn without crime (0007); learned how yakuza work and has never paid protection money (みかじめ) (0008). 0003 'a member of Shinjuku Lifeboat' is reused in S39_014.",
+  "Saiga: elite from school to bank; for family reasons returned to his hometown (Uターン) and became a local civil servant; then fell for Catherine, a woman from a foreign pub; using hacking and his past bank-accounting job, he embezzled other people's money, 'umpteen' billion yen (ウン十億円: vague, huge); Catherine went home and lives on it; he now works day-labor as a traffic guard hoping for a job (0017).",
+  "Takashina: former Japan pro boxing champion; fell in with yakuza; beat a man to death; 7 years in prison; alcoholic; arrested after drunken brawls; sealed his fists and became a punching-bag man; hit often because of age; once beaten up by a real pro wrestler."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "furigana ちゃう いうみん = Cantonese reading: Yiu-ming Chau (decided)",
+   "subtext": null
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その実 = in fact",
+   "subtext": "smart, quick-witted, earns as a guide"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Saiga",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "Ｕターン組 = one who went back to his home region",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Saiga",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自らの欲望に目覚めた = awakened to his own desires; Catherine is a foreign hostess (外国人パブ)"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Saiga",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "以前、銀行の経理担当であったことをいいことに = taking advantage of having worked in a bank's accounting",
+   "subtext": "timeline and type of funds (公金 in S35_009) differ; keep this file's wording"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ウン十億円 = umpteen billion; keep vague",
+   "subtext": null
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人を殴り殺した = beat a man to death",
+   "subtext": null
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "殴られ屋稼業 = the punching-bag trade",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

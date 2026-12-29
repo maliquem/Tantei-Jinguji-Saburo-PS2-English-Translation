@@ -1,0 +1,27 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Big vases: waist-high, bright pattern; a noble lady walking under a flower-like parasol, garish colours.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "dry, watchful",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The vase is as tall as his waist; it shows a high-born woman walking with a parasol; the colours are showy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "花のような傘 = parasol",
+   "subtext": "'ずいぶん派手' = tacky"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

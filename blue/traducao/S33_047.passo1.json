@@ -1,0 +1,71 @@
+{
+ "summary": "At the school, the principal (the caller) introduces himself, asks Jinguji to solve a theft at once, and explains: a student at the school is the likely thief, the school wants no police to avoid a scandal, so Jinguji takes the job. The loss: the fund for class 3-4's school-festival food stall.",
+ "tone_profile": "Formal, flustered principal; Jinguji polite to a client in business register ('私'), with a flat inner remark at 0020.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "urgent, flustered",
+   "pacing_hint": "greeting, 'solve it now!', introductions"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0022",
+   "mood": "awkward confession",
+   "pacing_hint": "principal hedges, Jinguji presses, takes the job"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0031",
+   "mood": "business-like",
+   "pacing_hint": "case facts begin"
+  }
+ ],
+ "invariants": [
+  "The caller from 046 is the principal (校長). The principal's name is hidden: ○○○○（○○○○） = placeholder; the school too.",
+  "Jinguji promises confidentiality (守秘義務): a detective keeps client secrets.",
+  "The culprit seems to be a student of the school; the principal doesn't want police to avoid damaging the school's reputation (体裁).",
+  "The principal says 罪を憎んで人を憎まず ('hate the sin, not the sinner').",
+  "Stolen: the fund for goods for the class 3-4 stall (3年4組 style class name), at the school festival (文化祭) coming soon; students were staying late that day.",
+  "Jinguji's inner line 0020: 'In short, it's a matter of appearances.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "principal",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Name and reading both hidden; use the placeholder as the brief says."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "principal",
+   "addressee": "Jinguji",
+   "register_level": "self-correcting, pompous",
+   "register_shift": "'ゲフン！' = cough; then 'もとい' = 'rather' to reword",
+   "idiom_or_pun": null,
+   "subtext": "The principal nearly says the quiet part (protecting reputation), coughs, and reframes it nobly."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry inner comment",
+   "register_shift": null,
+   "idiom_or_pun": "体裁が悪い = it looks bad",
+   "subtext": "No quote marks: narration."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "principal",
+   "addressee": "Jinguji",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": "３―４ = class 3-4 (third year, class 4), not a date or score",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

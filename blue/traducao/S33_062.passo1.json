@@ -1,0 +1,91 @@
+{
+ "summary": "Failure branch after the wrong answer: Youko scolds Jinguji at length, each branch pointing to the clue he misread, with the running gag that he must be jet-lagged (he replies there is no time difference between Seoul and Tokyo). Narration closes: he spent his last morning in Korea listening to a lecture.",
+ "tone_profile": "Comic scolding. Youko exasperated and nagging (ellipsis ・・・・・・ for her grumbling); Jinguji deflated, dry. The gag lines repeat identically in every branch.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "Nagging begins; jet-lag gag",
+   "pacing_hint": "Each branch ends with the same narration line"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0073",
+   "mood": "Branches by which clue he missed",
+   "pacing_hint": "Same punchline each time; vary the scolding"
+  }
+ ],
+ "invariants": [
+  "Branch lines refer to the same facts as S33_061: Gyeongmun left first and a blue-towel person remained (Jinyeong or Taeryeong); Jinyeong entered with the necklace person (Gyeongmun or Taeryeong); Seongyeon left with the necklace person (Gyeongmun or Taeryeong); Taeryeong said the person who came in after was the yellow-towel person (Gyeongmun or Seongyeon); the only person who testifies to entering with someone is Jinyeong.",
+  "Youko's refrain: the detective even wrote a memo; 'write it down on paper and it's not hard' (0026, 0030).",
+  "Jet-lag gag: 'Maybe you've got jet lag' / 'There's no time difference between Seoul and Tokyo' / 'That's not the point!' (0003-0005). Seoul and Tokyo really have no time difference: keep the joke's logic.",
+  "Closing narration (0006, repeated by '='): 'And so I spent my last morning in Korea listening to an endless sermon.'",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "exasperated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "全て先生のせい = 'it's all your fault, Boss'."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "exasperated",
+   "register_shift": null,
+   "idiom_or_pun": "時差ボケ (jet lag)",
+   "subtext": "時差ボケ = jet lag, used as an insult for muddled thinking. She speaks fast."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Literal rejoinder: Seoul and Tokyo have no time difference."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そういう問題じゃありません = 'That's not the point!'"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: 'Didn't your teacher tell you as a kid to listen to people properly?'"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ブツブツ = muttering; a sound effect in speech."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "だったら… trails off: 'In that case…' (he starts to protest and is cut off)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

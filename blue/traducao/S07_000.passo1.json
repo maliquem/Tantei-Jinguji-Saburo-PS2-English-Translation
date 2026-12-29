@@ -1,0 +1,157 @@
+{
+ "summary": "Outside the office building in the rain, day two of the Eddie-song job. Lines depend on progress flags: finding TOKYO JAZZ FM (Tsutsumi), Sawaguchi the critic, dubbing his tape in secret, the other Eddie fan with a Hayama cruiser. Also item inspection, map choices (Bar Kasumi) and look-around targets (office building, neighbor building, drink machine).",
+ "tone_profile": "Dry rainy-morning narration by Jinguji; short thoughts, mild self-mockery.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "damp, weary opening",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0079",
+   "mood": "job planning",
+   "pacing_hint": "two-line thoughts, repeated per progress state"
+  },
+  {
+   "start_line_id": "0080",
+   "end_line_id": "0126",
+   "mood": "idle smoking and items",
+   "pacing_hint": "quiet"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0179",
+   "mood": "map choices and look-around lines",
+   "pacing_hint": "deadpan descriptive"
+  }
+ ],
+ "invariants": [
+  "TOKYO JAZZ FM is a jazz-only station on the 34th floor of a skyscraper at the Shinjuku West Exit; Tsutsumi is its music director; SO-WHAT will contact him for Jinguji.",
+  "Sawaguchi is a music critic living in a building behind the Defense Agency, Ichigaya. His tape of Eddie is tattered and incomplete; Jinguji secretly dubs it with the recorder he brought from the office (0050-0052). Sawaguchi must not know.",
+  "A second Eddie fan exists: a yakuza-type man with a cruiser in Hayama (0076). He is unnamed here. His yacht is Apocalypse; Jinguji wants the echo of the pale-horse men to be coincidence (0039-0040).",
+  "Sawaguchi's magazine piece is titled 'The Joy of Unreleased Takes!' and runs over three boxes (0123-0125): improvisation is jazz, so unreleased takes are the real jazz; collectors would trade even a parent's or lover's life for them.",
+  "The office is on the 6th floor of an unremarkable building; the next building is older; Jinguji already holds a can of coffee (0178)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "評論家という名前には、いやな予感 = the word 'critic' alone gives him a bad feeling",
+   "subtext": "dry dislike before he meets Sawaguchi"
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "もう一人のエディのファンの男 = 'the other man who is an Eddie fan'",
+   "subtext": "no name yet"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "黙示録 = Revelation / the yacht's name Apocalypse",
+   "subtext": "yakuza plus Apocalypse echoes the pale-horse men; he wants it to be chance"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "理解不能の人間 = people he cannot make sense of",
+   "subtext": "weary shrug"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こいつ = Sawaguchi, said privately and rudely",
+   "subtext": "he will copy the sound behind his back"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "備えあれば憂いなし = 'better to be prepared'",
+   "subtext": "the recorder from the office"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "急がば回れ = 'more haste, less speed' (take the roundabout way)",
+   "subtext": "he will ask music people about Sawaguchi first"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ヤクザ風の男 = a man with the look of a yakuza; unnamed",
+   "subtext": "'strange coincidence' of clues"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "magazine register",
+   "register_shift": null,
+   "idiom_or_pun": "『…』 = quoted article text that continues over 0124-0125",
+   "subtext": null
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Sawaguchi (article)",
+   "addressee": "readers",
+   "register_level": "essayistic",
+   "register_shift": null,
+   "idiom_or_pun": "即興 = improvisation; 未発表テイク = unreleased takes",
+   "subtext": "opens a quote that closes in 0125"
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Sawaguchi (article)",
+   "addressee": "readers",
+   "register_level": "hyperbolic collector prose",
+   "register_shift": null,
+   "idiom_or_pun": "親や恋人の生命と引き換えても = would trade even a parent's or lover's life",
+   "subtext": "shows his obsession"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こんな昼間から = 'in broad daylight, and on the job'",
+   "subtext": "reluctant to go drink at Bar Kasumi"
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不干渉 = non-interference between neighbors",
+   "subtext": "Kabukicho etiquette"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

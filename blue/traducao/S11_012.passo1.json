@@ -1,0 +1,96 @@
+{
+ "summary": "At the lottery booth, Jinguji deals with Kisae Oota, the booth girl. Gal slang: she calls him 'Million-Yen Mister', flirts and rejects him in one breath, blames herself for the rain, refuses to know Lifeboat and Kuki. A mysterious 'S' appears. Many puns and slang gags.",
+ "tone_profile": "Contrast: Jinguji dry and irritated; Kisae in over-the-top 2000s gal slang ('like', 'totally', 'for real'), never crude.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0030",
+   "mood": "idle, mildly intrigued",
+   "pacing_hint": "short; arrival, nickname"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0242",
+   "mood": "irritated comic",
+   "pacing_hint": "banter, she asks if he is going to confess"
+  },
+  {
+   "start_line_id": "0351",
+   "end_line_id": "0414",
+   "mood": "comic, then thoughtful",
+   "pacing_hint": "questions, her non-answers, he is tempted to buy"
+  }
+ ],
+ "invariants": [
+  "Kisae calls Jinguji 'the Million-Yen mister' (100万円のオジサン).",
+  "{c2}Ｓ{c0} (0006, 0016, 0028): a single letter S in color appears on the booth and Jinguji says 'What does it mean?': a clue/password fragment; copy as 'S' in the same color, do not explain. Mail arrives right after (0007).",
+  "Kisae does not know Lifeboat or Kuki.",
+  "Asked 'anything unusual', she answers only about the booth being cramped and hot and about the rain."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "WRITING clue: one capital letter S highlighted. ROLE: clue (password letter), not a joke.",
+   "subtext": "Keep {c2}S{c0}; do not interpret."
+  },
+  {
+   "line_id": "0235",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "告る (slang 告白する, 'to confess one's love') then 0236 turns him down. MECHANISM: slang. ROLE: gag, her presumption.",
+   "subtext": "'It's okay to confess now, I'm ready' then 'but I'm into my boyfriend, so totally impossible'. 0238 'Scared off?' 0239 he is irked."
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ノーカウント (no count) vs 0355 'What is she counting?'. MECHANISM: English loanword used as slang; Jinguji's reply picks up 'count'. ROLE: gag.",
+   "subtext": "'You come for me, so it doesn't count (as a customer)'. Keep the word 'count' in both boxes."
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior",
+   "register_shift": null,
+   "idiom_or_pun": "まんざら、はずれていない: 'not entirely off the mark', and はずれ is also a LOSING lottery ticket. MECHANISM: double sense (miss / blank ticket). ROLE: gag (dry).",
+   "subtext": "He is annoyed because her 'lonely life' remark is not totally wrong; a lottery-flavored 'miss/blank/loser' wording would keep the wink."
+  },
+  {
+   "line_id": "0367",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "雨女 ('rain woman'; a woman whose presence brings rain). MECHANISM: cultural idiom. ROLE: gag + the rain motif.",
+   "subtext": "'It rains every time I'm working, so I'm, like, a rain girl, lol'. Jinguji (0366) 'What is she talking about'."
+  },
+  {
+   "line_id": "0389",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ライフボート vs 宗教 (religion), then 0392 'never heard of it, never RIDDEN it' (乗った事もない). MECHANISM: double sense, boat literal vs organization name. ROLE: gag.",
+   "subtext": "She thinks he is recruiting for a religion/cult ('I'm not into religion'); 0392's 'never rode it' needs the boat meaning."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "アリ/ナシ (in/out; slang for acceptable/not): already ready as 'totally in, but also totally out'. ROLE: gag.",
+   "subtext": "0362 Jinguji concludes 'so it's out': keep in/out consistent."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

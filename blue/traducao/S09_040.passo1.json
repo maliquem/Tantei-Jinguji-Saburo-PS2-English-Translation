@@ -1,0 +1,43 @@
+{
+ "summary": "In front of Seihokudai General Hospital (Ichigaya), where Eddie lies: he arrives anxious, smokes out of habit, reflects on hospitals, a blood-donation bus, illness and his unhealthy life.",
+ "tone_profile": "Anxious, rainy, sober; understated dark humor on his health.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0120",
+   "mood": "restless",
+   "pacing_hint": "arrival, smoking reflections"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0150",
+   "mood": "sober",
+   "pacing_hint": "target descriptions"
+  }
+ ],
+ "invariants": [
+  "Eddie is hospitalized here; Seihokudai General Hospital in Ichigaya.",
+  "He smokes outside hospitals by habit before a smoke-free stretch."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「焦る気持ちを抑えつつ」: suppressing his impatience",
+   "subtext": "He wants the case moving."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "「吸いだめ」: smoking in advance before a no-smoking stretch",
+   "subtext": "Joke on habit: stock-up or celebratory smoke."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,160 @@
+{
+ "summary": "Smile Mart: items, targets, then Kisae. Route 1: Jinguji approaches Kisae first, she takes him for a stalker, Kanazawa chases him out. Route 2: Kisae remembers the girl as a regular who buys the tea banana mousse, Jinguji reveals he is a detective, and she agrees to phone (and to tell the other part-timers).",
+ "tone_profile": "Dry noir narration; Kisae is giggly, slangy and easily bored but turns out sharp. Kanazawa is gruff when he protects her.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0033",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0056",
+   "mood": "comic, deflating",
+   "pacing_hint": "Kisae's slang overruns him, then Kanazawa shuts it down"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0078",
+   "mood": "warm, relieved",
+   "pacing_hint": "quick dialogue, ends on a small win"
+  }
+ ],
+ "invariants": [
+  "Kisae Ota already helped Jinguji in an earlier case (0068); he knew only her first name (0069).",
+  "Route 1 (0037-0056): Kisae calls him a stalker; Kanazawa (Kei to her) threatens police and he leaves; he cannot return.",
+  "Route 2 (0057-0078): the girl is a regular who likes the tea banana mousse (0060); Kisae will ask the other part-timers too (0074).",
+  "Jinguji showed Kisae the photo yesterday (0059, 0078); he is glad he did.",
+  "No signal in the shop (0009-0012)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "vague recognition before he remembers the earlier case"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "slangy, giggly",
+   "register_shift": null,
+   "idiom_or_pun": "コクられる = to be confessed to (love)",
+   "subtext": "she thinks he is about to confess to her"
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kisae",
+   "register_level": "bewildered",
+   "register_shift": null,
+   "idiom_or_pun": "コク・・・？ = does not know the slang",
+   "subtext": "he misses the meaning"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "ウザい = annoying",
+   "subtext": "she thinks he keeps showing up for her"
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "超ストーカー = a total stalker",
+   "subtext": "teasing but sincere in the moment"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Kisae",
+   "addressee": "Kanazawa",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "ケーちゃん = Kei",
+   "subtext": "her pet name for Kanazawa"
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": "drops his camp voice",
+   "idiom_or_pun": null,
+   "subtext": "hard-edged because he is protecting her"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Kisae",
+   "addressee": "Kanazawa",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "ナイト = knight",
+   "subtext": "calls him her knight"
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Kisae",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "not flattered to be praised by a woman"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "カノジョ = she / that girl in the photo",
+   "subtext": "may sound like 'girlfriend'; it only means the girl"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": "お気に = clipped お気に入り (favorite)",
+   "subtext": "slang clipping"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she half-recognizes him from the earlier case"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "explains the déjà vu: she helped on an earlier case"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "slangy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "offers to brief the other part-timers too"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

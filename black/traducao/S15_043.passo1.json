@@ -1,0 +1,212 @@
+{
+ "summary": "Central Park at night. Depending on how he got here he is going to meet Mitsuki, who called him, or he is looking for 'him' and plans to call Reika first. He wavers about smoking and drops it. Menu, item and look-around texts follow; he can set out for Wang's room 2404.",
+ "tone_profile": "Night, cold, tense, resolved. Terse, with undercurrents of worry; smoking asides get shorter and darker.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "urgent, resolved",
+   "pacing_hint": "branches: short thoughts, then movement"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0049",
+   "mood": "functional",
+   "pacing_hint": "menu and item texts"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0072",
+   "mood": "tight",
+   "pacing_hint": "destination choices; save"
+  },
+  {
+   "start_line_id": "0073",
+   "end_line_id": "0086",
+   "mood": "uneasy, quiet",
+   "pacing_hint": "look-around texts"
+  }
+ ],
+ "invariants": [
+  "Boxes with ⇒ or = are fixed: empty pack, I lit a cigarette, Time to go, Not right now.",
+  "Mitsuki called him; her behaviour that day made him suspicious but he must go (0008-0009).",
+  "In the other branch, he must first reach 'her' (Reika) to find where 'he' is (0002-0004, 0014): do not name 'he'.",
+  "Mitsuki said she would be in Central Park (0061); he cannot turn himself in yet (0063).",
+  "The stairs near the Metropolitan Government Building (0001) are where they will meet.",
+  "He remains resolved: 0021-0022 reflect on the last few days."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Someone told him to go to the stairs by the Metropolitan Government Building; the speaker is Mitsuki in this branch."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knows exactly what he must do next."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "奴 = that guy",
+   "subtext": "Unnamed; do not identify him."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "妥当 = sensible",
+   "subtext": "He starts with 'her' = Reika."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "昼間の態度 = how she acted this afternoon",
+   "subtext": "Mitsuki was evasive earlier; he distrusts the call but cannot ignore it."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Any chance is worth betting on."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He replaces the empty pack with the Marlboros he bought on the way."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He must call Reika to find 'him'."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いよいよ = at last, here it comes",
+   "subtext": "Anticipation and dread."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks of Youko; the reason is not stated here."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紫煙 = 'violet smoke', literary for smoke",
+   "subtext": "Looking back over the last few days."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "通信記録 = phone records",
+   "subtext": "Earlier he avoided the phone so he could not be traced; now it no longer matters."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The card is useless right now."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mitsuki said she would be in Central Park."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今出頭する訳には行かない = I can't turn myself in now",
+   "subtext": "Meeting Mitsuki comes first."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The silence suits him: he does not want to hear voices."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eerie silence."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A faintly dreamlike sight in the lamplight."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Harsh contrast of bright light and dark."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

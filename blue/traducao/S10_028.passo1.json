@@ -1,0 +1,193 @@
+{
+ "summary": "Outside Toyama Formwork Industries, a small, old wooden factory in an industrial pocket of Ichigaya, when Jinguji comes to hear more from Toyama and, later, just after being thrown out. The block holds smoking boxes, the shared mood boxes, the item descriptions, the thought-summary (Aiko's past, the accident, her anger at jazz, the song), the move menu (Somewhere Else, Go Inside, Seihokudai General Hospital, Cancel), and looks at Sky, Surroundings, Sign and Factory. Jinguji finds a keychain in the factory.",
+ "tone_profile": "Plain, observant, a little weary; rainy-season complaints with gallows humor (mold on the body). The summary boxes are serious and compact. Descriptions of the factory are factual with respect for craft.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "wary, tense",
+   "pacing_hint": "arrival; the New York thought is a short fragment; sound of machines after he leaves"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0098",
+   "mood": "idle, reflective",
+   "pacing_hint": "smoking boxes and shared mood boxes, then item notes"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0129",
+   "mood": "pensive, serious",
+   "pacing_hint": "the summary boxes build step by step toward the unanswered question; the menu follows"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0164",
+   "mood": "weary, observant",
+   "pacing_hint": "look boxes in any order, short factual lines"
+  }
+ ],
+ "invariants": [
+  "Toyama has just thrown Jinguji out of the factory (0123): he cannot go in again right away (explain it with 'just got thrown out'); the factory is Toyama's alone and he is young (0157).",
+  "Summary of what Jinguji has pieced together about Aiko: she once ran with a wild crowd; an accident, for which she was not to blame, made her leave for America; there she learned how to help people who had done what she did; she hates jazz and Eddie even though she is his granddaughter; he needs to learn how to get the song out of her (0109-0117). Do not add details the lines do not give.",
+  "The sign reads (有)戸山型枠工業 and is still clean and legible (0148-0151).",
+  "The keychain Jinguji picks up in the factory is the same object he later offers Chou (0160-0162).",
+  "It is a cloudy rainy-season day (0131-0136); he has not cleaned the office lately."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "pensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ニューヨーク: after Toyama's story about Aiko in New York; a single-word fragment, keep it a fragment"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he has stepped outside after the talk and hears Toyama's machines start up again"
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ほんの少しまで = until just a little while ago",
+   "subtext": "the original is clipped; it means small factories like this were common not long ago"
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "this box says memo, while S10_021 0154 says business card: each stays as written"
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "pensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "選曲 = merely picking jazz: a friend chose the music and she lost her temper"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "pensive",
+   "register_shift": null,
+   "idiom_or_pun": "やんちゃ仲間 = her rowdy crowd (the gang of her youth)",
+   "subtext": "a cause for leaving it; unnamed here"
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "pensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "自分に責任があるわけではない: she was not at fault; the accident is not described further here"
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "pensive",
+   "register_shift": null,
+   "idiom_or_pun": "謝罪するように = as if apologizing",
+   "subtext": "to whom is not said: do not add an object"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "pensive",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he does not understand why a granddaughter hates Eddie and jazz"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "追い出され = thrown out",
+   "subtext": "he just got thrown out, so best to wait before trying again"
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "体にカビが生えてしまう = mold will grow on my body",
+   "subtext": "rainy-season gallows humor; 0136 goes on about the dirty office"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "スクールゾーン = School Zone (road marking)",
+   "subtext": "children pass here on their way home"
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "（有）= abbreviation for a limited company",
+   "subtext": "write the sign as Toyama Formwork Industries, Ltd. or keep the company name from the glossary"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "達筆 = skilled handwriting",
+   "subtext": "the sign is dusty but beautifully lettered"
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry, aphoristic",
+   "register_shift": null,
+   "idiom_or_pun": "会社の顔 = the face of a company",
+   "subtext": "a clean sign signals a good company"
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "戸山 is said to be young: he guesses he inherited it from his parents; only a guess"
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "explanatory",
+   "register_shift": null,
+   "idiom_or_pun": "型枠 = formwork, the frame that holds poured concrete",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

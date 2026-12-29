@@ -1,0 +1,23 @@
+{
+ "summary": "Guest (reception) room again, a parallel of S14_003: no spares in this room, shared smoke reflections, table, ashtray, glass versus wood, the thing to water.",
+ "tone_profile": "Quiet, self-deprecating domestic noir.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0055",
+   "mood": "routine, considerate",
+   "pacing_hint": "same as S14_003"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0137",
+   "mood": "lazy, dry",
+   "pacing_hint": "short musings per target"
+  }
+ ],
+ "invariants": [
+  "Guest room; no spares; same table, ashtray and watering thoughts as S14_003, with matching English."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

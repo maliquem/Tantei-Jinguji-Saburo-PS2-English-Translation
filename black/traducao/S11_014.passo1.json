@@ -1,0 +1,155 @@
+{
+ "summary": "Night. Jinguji stands in front of the Kanto Meiji-gumi office with its shutter down. He has no business here. His smoking thoughts show that an unnamed sender (that woman) asked him to come to Central Park and he suspects a prank. Menus, building descriptions and wrong-direction lines follow.",
+ "tone_profile": "Dry, restless, mildly irritated. Short sentences. Skepticism about the summons, with a note of respect for the woman who sent it.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "idle, aimless",
+   "pacing_hint": "two short boxes"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0014",
+   "mood": "doubtful, wry",
+   "pacing_hint": "smoking-thought lines, each a single beat"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0048",
+   "mood": "functional menu text",
+   "pacing_hint": "stock lines"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0052",
+   "mood": "self-reproach",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0060",
+   "mood": "observational",
+   "pacing_hint": "two boxes per target"
+  }
+ ],
+ "invariants": [
+  "The sender of the summons to Central Park is never named in these lines: 'that woman' (0010, 0013) is Touko. Do not write her name or call her Touko here.",
+  "The message said, in effect, 'come to Central Park' (0005). He does not know yet what it means; he half-suspects a prank (0009).",
+  "Past tense in 0013 is just narration while she is alive; do not hint that she is dead or gone.",
+  "Here 事務所 as target = the Meiji-gumi's gang office; the choice 神宮寺事務所 (0043) = his own agency; 0044 'back to the office' = his own.",
+  "The shutter is already down: Go In leads nowhere; he must come back tomorrow (ready line 0042).",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "もう = already / by now",
+   "subtext": "he finds it closed; no explicit reason he came"
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "もっとも = then again / not that",
+   "subtext": "a self-correction: he had no business here anyway; he is drifting"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "来て = the wording of the message, quoted",
+   "subtext": "quotation with か: 'Come to Central Park,' huh. He repeats it with skepticism"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "そんな場所 = a place like that (a park at night)",
+   "subtext": "the sender is not named; 人 = a person (himself), not 'people'"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "puzzling over the hour as much as the place"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "イタズラ = a prank / a gag",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "あり得るか = it could happen; with that woman, yes",
+   "subtext": "familiar exasperation toward 'that woman'; no name; the long dots are a beat of resignation"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "至って真剣 = dead serious",
+   "subtext": "he corrects himself: however much she jokes, she means business; keep past as plain narration"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "事務所 = his own office here",
+   "subtext": "restless, decides to turn back"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "game's 'wrong place' line: Central Park is the other way; mild self-scolding"
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "self-reproach"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the same mood, second time, weaker; bewildered"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

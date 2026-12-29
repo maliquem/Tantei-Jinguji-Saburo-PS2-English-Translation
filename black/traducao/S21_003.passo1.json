@@ -1,0 +1,242 @@
+{
+ "summary": "Next-day version of the phone menu, after the hospital stakeout and Abe's arrest. Youko answers the office; Jinguji teases himself into calling her from the same room and she sees through it. Kuma, half-asleep Jinguji after an all-nighter, the news of the arrest at Ninomiya General. Hazuki on her way to school; a cryptic 'see you later'. Ninomiya's household says the master is busy. Fumie asks if there is news on her son. Name labels and refusal lines.",
+ "tone_profile": "Relaxed morning-after phone talk. Warm and slightly comic with Youko; Kumano chatty; Hazuki breezy; Fumie polite and apologetic. Narration dry and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral, menu",
+   "pacing_hint": "one box each"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0017",
+   "mood": "playful, sheepish",
+   "pacing_hint": "Youko is baffled he calls her in the same room; short exchanges"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0032",
+   "mood": "playful, sheepish",
+   "pacing_hint": "same as above on her cell"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0053",
+   "mood": "tired, easy",
+   "pacing_hint": "Kumano chats about the news; Jinguji sleepy, answers short"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0070",
+   "mood": "breezy, puzzled",
+   "pacing_hint": "Hazuki rushing for the bus; narration at the end puzzled"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0080",
+   "mood": "polite, brief",
+   "pacing_hint": "household answers; master unavailable"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0120",
+   "mood": "neutral",
+   "pacing_hint": "labels"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0137",
+   "mood": "gentle, apologetic",
+   "pacing_hint": "Fumie; no news; Jinguji promises to hurry"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0140",
+   "mood": "neutral",
+   "pacing_hint": "labels"
+  }
+ ],
+ "invariants": [
+  "This is after the stakeout night: Jinguji pulled an all-nighter (0041). The hospital arrest involved the vice director (0045-0048); Kumano says the jurisdiction is not his and he heard it this morning.",
+  "Jinguji answers 'Right…' to Kumano (0049) without saying more.",
+  "Youko worries he is playing with her (0008) and he agrees to talk properly (0014); she says it's an important talk (0015).",
+  "Hazuki catches a bus and says 'see you later' as if they will meet; Jinguji is puzzled (0065-0069). Do not explain.",
+  "Ninomiya's house: the master is busy now; the woman will pass on that he called (0073-0079). Jinguji introduces himself with the agency name.",
+  "Fumie still has nothing new about her son; Jinguji is still busy with the other job and promises to finish soon (0126-0136)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, startled",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遊んでますか = 'are you goofing off?'",
+   "subtext": "She suspects he is calling just to tease."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Half joking hurt: does he dislike talking to her face to face?"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": "drops the joke, apologises",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: one more and Youko will be fed up."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual, friendly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hears the sleepiness in the voice."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "捕り物騒ぎ = arrest commotion, slightly old-fashioned cop word",
+   "subtext": null
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "管轄は違う = 'not our jurisdiction'",
+   "subtext": null
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kumano does not know Jinguji was involved; Jinguji stays silent."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足で稼ぐ = 'earn it with leg-work'",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "また後でねー = 'see you later'",
+   "subtext": "She implies they'll meet, which puzzles him."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She has hung up or cut him off."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "a woman at the Ninomiya home",
+   "addressee": "Jinguji",
+   "register_level": "polite, household",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "旦那様 = 'the master / Mr. Ninomiya'",
+   "subtext": null
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": "polite, hopeful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "抱えているお仕事 = 'the work you have on hand'",
+   "subtext": null
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Promises quick progress without giving a date."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

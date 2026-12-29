@@ -1,0 +1,37 @@
+{
+ "summary": "Sushi case, photo 3: the victim's second plate is 100 yen (timestamp 19:58:23); next view 19:59:03: a 150-yen plate behind the part-timer; Hiyoko's second plate is 150 yen.",
+ "tone_profile": "Dry descriptive observations; clipped, factual.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "Matter-of-fact",
+   "pacing_hint": "Evidence reports"
+  }
+ ],
+ "invariants": [
+  "Photo 3 is the one Kumano calls decisive in S33_019 (plate count mismatch). Timestamps 19:58:23 and 19:59:03.",
+  "Victim's 2nd plate 100 yen; Hiyoko's 2nd plate 150 yen; a 150-yen plate behind the part-timer, type unknown."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Second plate eaten by the victim, not photo 2."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Part-timer appears here as a new target; the plate behind him cannot be identified."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,40 @@
+{
+ "summary": "Jinguji's explanation, second half: using Taeryeong's and Seongyeon's testimony he narrows the time line, shows that only Jinyeong had time alone with the victim, and names Jinyeong as the culprit.",
+ "tone_profile": "Calm, assured lecture; the last line is the verdict.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "Deduction closes in",
+   "pacing_hint": "One diagram step per line; ends on the verdict"
+  }
+ ],
+ "invariants": [
+  "0000: the shaded part of the time line is impossible. 0001: so it must be this time slot; Taeryeong left last, so the line can be extended to the end.",
+  "0002-0003: Seongyeon says two people were already inside; this is the only possible time slot, earlier ones would contradict Taeryeong's statement that a yellow-towel person came in after him.",
+  "0004: Taeryeong says he left together with the yellow-towel person who came in after him.",
+  "0005-0006: the only person who had time alone with the victim is Jinyeong, so Jinyeong is the culprit.",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual, lecturing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "斜線部 = the shaded/hatched part in the diagram."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko and the detective",
+   "register_level": "casual, cocky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "わけさ = relaxed, a little cocky ('that's how it works out')."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

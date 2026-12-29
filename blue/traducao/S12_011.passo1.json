@@ -1,0 +1,76 @@
+{
+ "summary": "Morning in the office: a self-quiz on who paid Kuki (including a choice about the Lifeboat's 'patients'), choices of whom to question (Sai, Youko, Mika, Kuma, Toba), the cat 'answering' in its sleep, look-around menus.",
+ "tone_profile": "Wry, thoughtful; small cat joke.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0164",
+   "mood": "pensive",
+   "pacing_hint": "shared plan lines"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0220",
+   "mood": "analytical",
+   "pacing_hint": "quiz with choices"
+  },
+  {
+   "start_line_id": "0221",
+   "end_line_id": "0259",
+   "mood": "idle",
+   "pacing_hint": "look-around"
+  }
+ ],
+ "invariants": [
+  "The quiz answer: the people who paid Kuki share the Lifeboat (0187).",
+  "Mika is the best contact (0205-0207); Sai is last resort (0200); Kuma is too busy (0209)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「ライフボートの患者達」 and 「患者」 (0182, 0192) mean the Lifeboat's clients (people being counseled), not hospital patients. Use 'clients' consistently, as the glossary/bible does for クライアント."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "About Sai: at their first meeting Sai said he neither knows nor asks about other people's private affairs."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Toba is a distractor in the choices; Jinguji doubts Toba knows about the clients."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": "the cat",
+   "register_level": "dry, amused",
+   "register_shift": null,
+   "idiom_or_pun": "JOKE: 「正解ってか」 ('So that's the right answer?') said after the cat meows in its sleep.",
+   "subtext": "Same cat gag as S12_001/0217; keep the cat's 'Meow, meow, meow'."
+  },
+  {
+   "line_id": "0259",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Looking at this thing saps my energy; maybe I just envy it': the thing is the cat."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

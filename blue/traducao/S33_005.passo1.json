@@ -1,0 +1,58 @@
+{
+ "summary": "Close-up of the shelf (front): descriptions of poster, bowl, jar, pot, shelf back, and tiers 1 to 3, with wetness clues. Menu: look at lower tier or full scene.",
+ "tone_profile": "Matter-of-fact notes with a gently deductive edge.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "neutral",
+   "pacing_hint": "menus, shared lines"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0042",
+   "mood": "observational",
+   "pacing_hint": "each target a short clue"
+  }
+ ],
+ "invariants": [
+  "Poster says 'Fire Prevention' (火の用心); faint smell of marker pen.",
+  "Bowl: full of very cold water, covered in droplets.",
+  "Jar: big, pickles; this shelf mainly holds processed food.",
+  "Pot: empty, with a large handle; cross-section: pot leans on cutting board, board leans on a can on the right; the can above that can's top hit Umino.",
+  "Shelf back has a rod so things do not fall backward.",
+  "Tier 1: boxes of ingredients; wet near the bowl (condensation).",
+  "Tier 2: mostly canned goods; wet near the pot.",
+  "Tier 3: jars and liquor bottles; not wet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The marker smell is a clue that the poster was freshly written on or used as a note; keep ambiguous."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dependency chain pot -> cutting board -> can; use 'leaning against' not 'resting on' if ambiguous."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The top can falls and hits Umino's head."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

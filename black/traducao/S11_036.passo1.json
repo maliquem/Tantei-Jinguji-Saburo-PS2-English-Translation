@@ -1,0 +1,248 @@
+{
+ "summary": "Night, Central Park, near the entrance. Touko's message has brought Jinguji here and he searches. He reasons step by step: she mailed instead of calling, so she cannot talk; she must still have her phone. The park map and surroundings are menu text. The plan to call her phone is reached at 0079.",
+ "tone_profile": "Tense, controlled, logical. Dry short sentences. Worry shown through dots, never spoken outright.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "tense, analytical",
+   "pacing_hint": "one deduction step per box"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0054",
+   "mood": "functional menu text",
+   "pacing_hint": "stock lines; smoking branches repeat the deduction"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0071",
+   "mood": "functional",
+   "pacing_hint": "move menu and save prompt"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0084",
+   "mood": "tense, then a click of insight",
+   "pacing_hint": "short boxes; 0079 is a turn"
+  }
+ ],
+ "invariants": [
+  "Narration uses the given name Touko; no Mr./Ms. in narration.",
+  "Deduction chain, in this order: no call, so she can't talk; not out of range, since the mail got through; she is in the park (message); she has her phone unless someone took it (0004-0012). Keep it hypothetical, not a statement of fact.",
+  "She is not known to be dead at this point. No 'body' or 'victim'.",
+  "The park is large and dark; searching bushes one by one is not efficient (0014-0016).",
+  "'The mail' = the message from Touko. Keep 'mail' / 'message' consistent with the rest of the group.",
+  "Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, anxious",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he arrives at the park; narration uses the given name, Touko"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he drops the cigarette issue to think"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "イタズラでないとするなら = if it isn't a prank",
+   "subtext": "step 1 of his deduction: why mail and not a call?"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "圏外 = out of service range",
+   "subtext": "step 2: not out of range, otherwise the mail could not have been sent"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "step 3: she may be unable to speak; hypothesis, not a fact"
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "no cigarette, but he can think without one"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "危機的状況 = in danger / a critical situation",
+   "subtext": "he works from a worst-case premise; she is in danger, not dead; do not say 'killed'"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "メールの内容をそのまま信じるなら = if I take the message at face value",
+   "subtext": "the message says she is in the park"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he assumes she has her phone; ほぼ = almost certain"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "何者か = someone, some unknown person",
+   "subtext": "keep 'someone' as vague as the Japanese"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he calms himself to think"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the park is large and dark; finding her will be hard"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "漁る = rummage / search roughly",
+   "subtext": "he rules out searching every bush; the English should show the absurdity"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the 'efficient method' is the phone call he gets to at 0079"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "blocked choice: she is probably still in the park, no need to go elsewhere"
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "trailing; he looks around"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "ざっと = at a glance",
+   "subtext": "ようだな = it looks that way, a visual impression"
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "ライト = the park lights",
+   "subtext": "even with the lights he cannot see detail"
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "ラチが明かない = get nowhere, no progress",
+   "subtext": "wry self-address"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the idea is forming"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same premise as 0010, now tinged with impatience"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": "メール…メール…か = the mail… the mail, hm",
+   "subtext": "he gets the idea; keep the repetition and the beat of the dots"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the conclusion that sets up the call; 問題なさそう = looks safe to assume"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

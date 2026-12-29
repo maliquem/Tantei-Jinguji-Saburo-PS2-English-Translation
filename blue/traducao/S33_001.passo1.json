@@ -1,0 +1,53 @@
+{
+ "summary": "Jinguji narrates the Elbowar case: head chef Francois Umino found dead in a locked kitchen, apparently killed by a falling crab can; but it is murder and the culprit is Yamakawa, who has an alibi.",
+ "tone_profile": "Storyteller's dry narration to the player, a little wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0027",
+   "mood": "Dry, storytelling",
+   "pacing_hint": "Steady narration, then a tease at 0013-0017"
+  }
+ ],
+ "invariants": [
+  "Victim: Francois Umino, head chef, poached from a three-star restaurant in Paris.",
+  "Died boiling soup alone overnight; a crab can fell from a shelf and hit his head; died instantly.",
+  "Time of death: 4 a.m.; the manager and staff found him at dawn; the kitchen was locked from the inside; the staff broke the door down; no outside lock.",
+  "All windows and other doors locked from inside: a locked-room case.",
+  "Police thought it an accident.",
+  "It is actually murder; the culprit is Yamakawa, a chef and former head chef who lost the head chef post to Umino.",
+  "Yamakawa has a solid alibi: drinking at a colleague's house at 4 a.m.",
+  "After midnight, nobody but Umino was in the shop.",
+  "Narrator speaks to the player; no quotes; keep 'Francois' without ç."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "カニ缶 (crab can) 'hit directly on the head': keep the cause plain."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dark understatement: 'bad luck', hit by the corner of the can."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "憤まん",
+   "subtext": "Typo for 憤懣 (resentment)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,109 @@
+{
+ "summary": "The quiz. The detective asks the player questions about the four suspects (Gyeongmun, Jinyeong, Seongyeon, Taeryeong): who remained when Gyeongmun left, who entered with Jinyeong, who left with Seongyeon, who entered after Taeryeong, then harder ones (who was already there when Seongyeon or Taeryeong entered) and finally the culprit. The right answer is Jinyeong; the detective only now 'learns' it, then is reminded of the promise to pay.",
+ "tone_profile": "Quiz menu with comic framing; the detective is smug with the easy questions, Youko pushes for the dinner money.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "Easy warm-up questions",
+   "pacing_hint": "Menu prompts; the four names are the repeated options"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0038",
+   "mood": "Detective's taunt, then harder questions and the verdict",
+   "pacing_hint": "Short prompts; options are names or pairs"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0047",
+   "mood": "Aftermath: culprit named, bill dispute, Jinguji offers to explain",
+   "pacing_hint": "Comic; ends with the explanation lead-in"
+  }
+ ],
+ "invariants": [
+  "Four suspects, same options everywhere: Gyeongmun, Jinyeong, Seongyeon, Taeryeong (choices equal to 0001-0004). Pair options (0025-0028): Gyeongmun+Jinyeong, Gyeongmun+Taeryeong, Jinyeong+Taeryeong, Seongyeon+Taeryeong.",
+  "Questions in order: who remained when Gyeongmun left (0000); who entered together with Jinyeong (0005); who left together with Seongyeon (0010); who entered after Taeryeong (0015); who was there when Seongyeon entered (0024, pairs); who was there when Taeryeong entered (0029); the culprit (0034).",
+  "Timeline the answers imply (do not break it in the prompts): Gyeongmun and Jinyeong enter together first; Gyeongmun leaves, Jinyeong stays alone with the victim; Taeryeong enters (one person already inside: Jinyeong); Seongyeon enters (two already inside: Jinyeong, Taeryeong); Jinyeong leaves; Seongyeon and Taeryeong leave together, Taeryeong last. Waist towels: blue = Jinyeong, Taeryeong; yellow = Seongyeon. Necklaces: Gyeongmun, Taeryeong.",
+  "Culprit: Jinyeong (the only one alone with the victim). 0040 is the detective discovering it: he did not know.",
+  "0020-0022: the first four questions are easy ('anyone who reads carefully can answer; I only tested you'); from now on it takes real understanding.",
+  "Youko reminds Jinguji that the dinner bill depends on his answer (0023) and that the culprit is already arrested (0041-0043); the detective pretends it was so (0042).",
+  "0044: Jinguji will give the promised explanation (the diagrams in S33_064-065).",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the detective",
+   "addressee": "the player",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'出た' = left the sauna; the whole quiz is about who entered and left the sauna when. Use 'in/out' consistently."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "the detective",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Embarrassed silence before the taunt."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "the detective",
+   "addressee": "the group",
+   "register_level": "smug",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says the easy part was just a test of the group."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "cheerful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "夕食の代金がかかっている = the dinner bill is at stake."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "the detective",
+   "addressee": null,
+   "register_level": "surprised, covering up",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Detective reacts as though he finds out the culprit now: 'So it was Jinyeong!'"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Youko",
+   "addressee": "the detective",
+   "register_level": "teasing, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko pretends confusion: 'Didn't you say you already caught the culprit?'"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "the detective",
+   "addressee": "Youko",
+   "register_level": "flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Of course already arrested': a clumsy cover."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual-playful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "お約束の解説 = the customary explanation after a puzzle (like a detective-novel solution)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

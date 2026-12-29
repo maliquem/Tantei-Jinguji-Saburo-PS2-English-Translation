@@ -1,0 +1,55 @@
+{
+ "summary": "Inside Shimizusou's grounds: not smoking on someone else's property; run-down building, rent in line with the state of the place; the sealed newspaper slot (duct tape), the cheap door; knocking gets no answer, which he finds natural.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense, short sentences; wry about smoking; plain concrete description of place. Plain, physical.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "restraint",
+   "pacing_hint": "one line"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0025",
+   "mood": "items, menu",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0039",
+   "mood": "description of the building and door",
+   "pacing_hint": "plain, concrete"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0043",
+   "mood": "knocking, no answer",
+   "pacing_hint": "short, dry"
+  }
+ ],
+ "invariants": [
+  "No one answers because the previous tenant, Takehiko, is no longer around (dead).",
+  "Newspaper slot sealed with duct tape (ガムテープ); the target label is 'Packing Tape' in the finished menu text; keep one word for consistency."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "前の主が不在になって = the former tenant (Takehiko) is gone; a euphemism for his death, not 'went missing'",
+   "subtext": null
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ガムテープ = duct/packing tape; keep one word across target and text",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

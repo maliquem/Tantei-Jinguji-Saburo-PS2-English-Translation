@@ -1,0 +1,92 @@
+{
+ "summary": "Morning of Feb 15 in the business hotel. He wakes from a nightmare of corpses, thinks of Youko, smokes, reminds himself of the day's tasks (meet Mitsuki, go to Night Hag). Date card at the start.",
+ "tone_profile": "Raw, then restrained and self-condemning.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "panting, disoriented",
+   "pacing_hint": "short gasps"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0009",
+   "mood": "disoriented, then worried",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0020",
+   "mood": "heavy, wry",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0059",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  }
+ ],
+ "invariants": [
+  "Date card: February 15, Business Hotel (two lines, colored).",
+  "Today's tasks: meet Mitsuki Kitagawa and go to Night Hag.",
+  "The hotel phone shows IWCP (as in S14_007): code, no explanation."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": "date card",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Card: '{c2}February 15{c0}' and '{c2}Business Hotel{c0}' on two lines, no leading spaces."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "神宮寺",
+   "addressee": null,
+   "register_level": "gasping",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quote opens in 0001-0004 and closes only in 0005 (continuing gasps)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First thought on waking is Youko; do not explain."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "死体ばかり",
+   "subtext": "Nightmare of nothing but corpses. 'Will I dream it forever' = guilt."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "報い",
+   "subtext": "'That's only what I deserve.' Bitter, not self-pity."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Last one here' = last cigarette in this room, not quitting."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

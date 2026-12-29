@@ -1,0 +1,122 @@
+{
+ "summary": "Jinguji at the front of Ninomiya's house at night. He has no real reason to be here. He can call at the door by intercom; a woman answers and says the master is out at work and offers to relay his visit. Otherwise stock smoking asides, item texts and idle remarks about the quiet neighborhood, house and car.",
+ "tone_profile": "Dry, self-mocking noir; polite exchange over the intercom.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "wry, self-doubting",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0051",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one box each"
+  },
+  {
+   "start_line_id": "0052",
+   "end_line_id": "0076",
+   "mood": "quiet, observant",
+   "pacing_hint": "two short boxes per target; the intercom talk is formal"
+  }
+ ],
+ "invariants": [
+  "No vending machine nearby, so he cannot buy cigarettes here (0004).",
+  "The woman on the intercom says the master has gone out to work, offers to call the hospital, and will pass on that he called (0063-0066). She is presumably the housekeeper (the cast notes say she calls him 旦那様) but the text only says 'a woman's voice'.",
+  "Jinguji introduces himself as Jinguji of the Jinguji Detective Agency to the woman (0061)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He arrived without a reason"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic: how suspicious he would look"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手が勝手に = his hand moves on its own",
+   "subtext": "He jokes about his addiction"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "末期症状 = terminal symptom",
+   "subtext": "Self-mockery"
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Entering a client's home uninvited is rude, so he buzzes the intercom"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = for now / anyway",
+   "subtext": "He heads toward the hospital although the outpatient hours are over"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Housekeeper (inferred)",
+   "addressee": "Jinguji",
+   "register_level": "polite, formal",
+   "register_shift": null,
+   "idiom_or_pun": "どちら様 = who is calling",
+   "subtext": "She is a woman's voice only"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": "woman",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "二宮先生 = Dr. Ninomiya",
+   "subtext": "He asks for the doctor, not 'teacher'"
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Woman",
+   "addressee": "Jinguji",
+   "register_level": "very formal",
+   "register_shift": "humble",
+   "idiom_or_pun": null,
+   "subtext": "旦那様 = the master; she is a household servant"
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Woman",
+   "addressee": "Jinguji",
+   "register_level": "very formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Offers to pass on that he came"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

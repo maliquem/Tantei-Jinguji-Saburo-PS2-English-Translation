@@ -1,0 +1,57 @@
+{
+ "summary": "Night in the office workroom: the cat suddenly lively at night, neon of the town through the blinds, the town's night-owl people, and Jinguji worried he won't be able to sleep with the cat playing. Mostly prepared boxes.",
+ "tone_profile": "Dry, wry exasperation at the cat; calm appreciation for neon light.",
+ "beats": [
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0001",
+   "mood": "wry",
+   "pacing_hint": "the cat comes alive at night"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0144",
+   "mood": "dreamy",
+   "pacing_hint": "neon through the blinds"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0155",
+   "mood": "amused, annoyed",
+   "pacing_hint": "the cat's play and his sleep"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji; the cat has no name; 'this guy' (こいつ) refers to the cat in 0001/0152."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「夜になると急に元気になりやがる」 = it perks up all at once at night",
+   "subtext": "'やがる' = mild irritated fondness toward the cat."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「夜行性」 = nocturnal",
+   "subtext": "He says the people here are mostly night owls; harmless to him."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'まだ、いつなのかはわからんが' = he doesn't know when yet; the sense is that when he goes to sleep, the cat's activity will be a problem."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

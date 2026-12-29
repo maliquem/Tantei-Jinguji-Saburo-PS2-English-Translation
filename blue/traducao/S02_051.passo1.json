@@ -1,0 +1,76 @@
+{
+ "summary": "In front of Studio Alta (the Alta building) in Shinjuku, on a rainy day. Cigarette, scenery, intersection, the Alta Vision screen, buildings and signs, destination menu (only Yasukuni Street). Jinguji (narrator, past tense) grumbles mildly about the rain, umbrellas and crowds.",
+ "tone_profile": "Dry grumbling observation, damp mood; light jokes against himself ('it was just a gripe').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0098",
+   "mood": "weary",
+   "pacing_hint": "arrival, cigarette lines, smoke and crowd images"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0150",
+   "mood": "neutral",
+   "pacing_hint": "menus; ready boxes"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0175",
+   "mood": "gloomy, humorous",
+   "pacing_hint": "look-at-target flavor text about the rain"
+  }
+ ],
+ "invariants": [
+  "Setting is the Alta area at the East Exit; label 'In Front of Alta' for the map; the screen is the Alta screen (アルタビジョン), a Shinjuku landmark.",
+  "The long run of rain has ruined the weather for days (0154)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'As ever, the Alta building was wrapped in the murmur of the crowd.'"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Heavy humidity makes him feel as if he lived underwater."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "grumbling",
+   "register_shift": null,
+   "idiom_or_pun": "カッパ = raincoat",
+   "subtext": "He wishes someone would invent something handier than an umbrella or raincoat."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "grumbling",
+   "register_shift": "0170 self-mocking 'ただの愚痴'",
+   "idiom_or_pun": null,
+   "subtext": "People meeting under umbrellas get in his way; then he admits it is just a complaint."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "消費者金融 = consumer loan companies",
+   "subtext": "Loans, banks and a general music store crowd each other: that mess is what makes it Shinjuku."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

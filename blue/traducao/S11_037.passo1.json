@@ -1,0 +1,51 @@
+{
+ "summary": "Night version of the walkway under the Central Park footbridge. Same smoking variants, shared thought boxes, and targets (surroundings, walkway, streetlight, sky). Jinguji notes that Ren (漣さん) is not there, and feels the bright lamp makes him look like a cornered criminal.",
+ "tone_profile": "Dark, uncanny, self-doubting; quiet rain.",
+ "beats": [
+  {
+   "start_line_id": "S11_037_0000",
+   "end_line_id": "S11_037_0012",
+   "mood": "eerie",
+   "pacing_hint": "short arrival box, then cigarette variants"
+  },
+  {
+   "start_line_id": "S11_037_0013",
+   "end_line_id": "S11_037_0158",
+   "mood": "reflective",
+   "pacing_hint": "shared thought boxes, same English as S11_032"
+  },
+  {
+   "start_line_id": "S11_037_0159",
+   "end_line_id": "S11_037_0179",
+   "mood": "uneasy, wry",
+   "pacing_hint": "short; 0172-0174 is a small self-correction beat"
+  }
+ ],
+ "invariants": [
+  "Night, rain, under the footbridge on the south side of Central Park.",
+  "Jinguji looks for Ren (Ren Asahina) and notes he isn't here; he calls him Ren-san (漣さん), so 'Ren' in English without Mr.",
+  "The streetlight scene: the light makes him feel like a cornered criminal; he tells himself he tends to see everything darkly.",
+  "Shared thought boxes read the same as in S11_032."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_037_0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "漣さん = Ren (Asahina), the sax player he met here before",
+   "subtext": "he expected or hoped to find him; 人気はない = no one around"
+  },
+  {
+   "line_id": "S11_037_0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "追い詰められた犯人のように = like a cornered criminal",
+   "subtext": "the lamp lights him up; he recalls being a suspect and then self-corrects in 0173-0174 (0173)"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

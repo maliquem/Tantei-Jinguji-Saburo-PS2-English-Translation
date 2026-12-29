@@ -1,0 +1,50 @@
+{
+ "summary": "Outside the Jinguji Detective Agency the morning after, the usual cluttered air. Jinguji decides where to go; smoking asides, the Bar Kasumi (he was just there), the Meiji-gumi office, the save prompt, notes about the building.",
+ "tone_profile": "Dry, tired first person; flat menu text; short wry remarks about the neighborhood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "routine",
+   "pacing_hint": "opening narration"
+  },
+  {
+   "start_line_id": "0069",
+   "end_line_id": "0073",
+   "mood": "functional",
+   "pacing_hint": "menu and refusals"
+  },
+  {
+   "start_line_id": "0089",
+   "end_line_id": "0091",
+   "mood": "wry",
+   "pacing_hint": "closing remarks on the building"
+  }
+ ],
+ "invariants": [
+  "Locations in the menu: Bar Kasumi (he has just been there, so no point going back), Meiji-gumi Office (Kanto Meiji-gumi), Cancel.",
+  "Opening: the area in front of the office has its usual cluttered feel.",
+  "He likes the plain, ordinary building."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kanto Meiji-gumi is the full name; Meiji-gumi is the shorthand used elsewhere."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two-step remark: the building is ordinary; 0091 says that is exactly why he likes it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

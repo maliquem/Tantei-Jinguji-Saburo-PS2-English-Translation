@@ -1,0 +1,47 @@
+{
+ "summary": "Sushi case, photo 5: Sara returning from the toilet; 19:59:28 and 20:00:08; the part-timer took over the kitchen from the manager; a 100-yen plate in his shadow; Uchida's second plate is 150 yen and the victim's fourth is 150 yen.",
+ "tone_profile": "Dry descriptive observations; clipped, factual.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0026",
+   "mood": "Matter-of-fact",
+   "pacing_hint": "Evidence reports"
+  }
+ ],
+ "invariants": [
+  "The part-timer entered the kitchen in place of the manager after this photo; time 20:00:08.",
+  "Uchida's 2nd plate 150 yen; victim's 4th plate 150 yen; Sara's return is photographed here.",
+  "This is the photo where the vanished tuna reappears (S33_019 0019)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": "Sara",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Photo shows Sara coming back from the toilet."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'He' = the part-timer; he took over from the manager in the kitchen after this."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Uchida's second plate; counts plates eaten, not photo number."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

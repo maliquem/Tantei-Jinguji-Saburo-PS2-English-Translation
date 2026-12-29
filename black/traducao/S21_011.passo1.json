@@ -1,0 +1,181 @@
+{
+ "summary": "Phone menu (early-case variant). 'Put the phone away?' prompt, then one short call per contact target; each box is a separate branch chosen by what happened so far. Refusal lines when calling makes no sense.",
+ "tone_profile": "Dry first-person Jinguji; short, practical calls. Friendly with Youko, Kasumi, Kuma; light flirt from Manami; tense, quiet dread in the Touko search.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu prompt: Yes/No"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0028",
+   "mood": "routine",
+   "pacing_hint": "office/Youko calls and refusals; short"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0063",
+   "mood": "warm",
+   "pacing_hint": "Youko calls and refusals; brief, workmanlike"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0083",
+   "mood": "steady",
+   "pacing_hint": "Kuma call, refusals, contact name labels"
+  },
+  {
+   "start_line_id": "0084",
+   "end_line_id": "0092",
+   "mood": "brisk",
+   "pacing_hint": "Touko is busy; refusal"
+  },
+  {
+   "start_line_id": "0093",
+   "end_line_id": "0121",
+   "mood": "uneasy",
+   "pacing_hint": "calling Touko's phone in the dark; no answer; rising dread"
+  },
+  {
+   "start_line_id": "0122",
+   "end_line_id": "0183",
+   "mood": "warm",
+   "pacing_hint": "Kasumi/Manami calls, soft and personal; refusal"
+  },
+  {
+   "start_line_id": "0184",
+   "end_line_id": "0190",
+   "mood": "neutral",
+   "pacing_hint": "contact labels and refusals"
+  }
+ ],
+ "invariants": [
+  "Calls here are early/mid case: Youko is alive, at work or out shopping; Touko alive but unreachable in the dark search (0093-0121).",
+  "In 0070-0072 Jinguji has info but no hard proof yet; he promises Kuma the full story once confirmed.",
+  "0079-0080: nobody answers Kuma's line because it is late; no more meaning.",
+  "Names 0184-0190 are menu labels: 麗華 Reika, 北川文枝 Fumie Kitagawa, 北川美月 Mitsuki Kitagawa, ミカサハウス Mikasa House.",
+  "0189: Touko was already given Mikasa House; 0190: Touko already finished checking it; Jinguji stays out."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual (boss to assistant)",
+   "register_shift": null,
+   "idiom_or_pun": "もしもし、俺だよ = 'Hello, it's me' (phone opener)",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has just come from the Meiji-gumi; tells her he is heading back to the office."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Youko's recorded greeting",
+   "addressee": "caller",
+   "register_level": "formal answering-machine",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Voicemail, not Youko in person; the same greeting in 0024 cut off by the beep."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko left the office a while ago, so no one is there."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls with no real reason; he is checking she got home safe. Keep the awkward pauses."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is in a supermarket on the way home."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is holding back details until he can back them up."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kuma",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry brush-off of Kuma's praise: save it until you've heard the story."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Because Touko carries her phone, calling it and listening for the ringtone is a sound way to search."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite hostess",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gently reproaches him for not coming by for days."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She senses something is off today and trails off."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Contact 8 is wary of him; a second call would only raise their guard (person unspecified in this branch)."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Touko owns this lead; he shouldn't meddle."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

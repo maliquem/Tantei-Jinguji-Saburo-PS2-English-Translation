@@ -1,0 +1,28 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. The framed calligraphy 'Nothing ventured, nothing gained' (literally: you do not catch tiger cubs without entering the tiger's den), in fine handwriting; another tiger remark.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wry",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The saying is 虎穴に入らずんば虎子を得ず; the locked rendering is 'Nothing ventured, nothing gained'.",
+  "The wall is covered with tiger things; he wonders if this is Iwabe's taste."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "虎穴に入らずんば虎子を得ず = literally 'if you do not enter the tiger's den you will not get the cub'; also fits Jinguji sneaking into the gang's den",
+   "subtext": "the tiger theme runs through the room; the proverb caps it"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

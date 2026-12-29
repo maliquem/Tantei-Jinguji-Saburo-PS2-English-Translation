@@ -1,0 +1,211 @@
+{
+ "summary": "Deduction screen 1: Jinguji recaps what he knows. Questions: what Gamou dropped on the street (answer: the matchbook, ブックマッチ), which shop name was on it (answer: Django, ジャンゴ), who beat up the mahjong parlor owner (answer: Gamou, 蒲生), who the cabaret manager paid under threat (answer: Gamou, 蒲生). Each wrong choice has a short monologue explaining why it is wrong, then the shared line 'let me think again'. Correct answers have a short confirming monologue.",
+ "tone_profile": "Jinguji thinking aloud: dry, tired, short sentences; dismisses wrong ideas with mild irony; correct answers brief and firm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "reflective",
+   "pacing_hint": "two-line intro"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0019",
+   "mood": "puzzling",
+   "pacing_hint": "what Gamou dropped: lighter, gun, matchbook, money"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0039",
+   "mood": "puzzling",
+   "pacing_hint": "shop name on matchbook: Django"
+  },
+  {
+   "start_line_id": "0040",
+   "end_line_id": "0061",
+   "mood": "puzzling",
+   "pacing_hint": "who beat the parlor owner and why Gamou"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0082",
+   "mood": "puzzling",
+   "pacing_hint": "who the cabaret manager paid; Gamou's repeated protection demands"
+  },
+  {
+   "start_line_id": "0083",
+   "end_line_id": "0084",
+   "mood": "functional",
+   "pacing_hint": "dummy placeholder"
+  }
+ ],
+ "invariants": [
+  "Correct answers: matchbook (ブックマッチ), shop name Django (ジャンゴ), the one who beat the mahjong parlor owner = Gamou, the one the cabaret manager paid under threat = Gamou.",
+  "Wrong options: lighter, pistol, money; Bar Kasumi, King, Toutensou; punk (チンピラ), Jinguji, police. Each option label must stay identical across the choice list (dedução) and the later lines that repeat it (e.g. 0045 チンピラ).",
+  "Reason for rejecting the lighter: something with the same purpose of lighting a fire, not a lighter. Reason for rejecting money: something also made of paper. Reason for rejecting the pistol: guns are forbidden in the Kanto Meiji-gumi and dropping one on the street would be a major incident.",
+  "Django is not on the list of Gamou's haunts that Imaizumi gave Jinguji; the matchbook also shows an address to check later; Gamou does not look like a jazz fan but tastes have nothing to do with looks.",
+  "Bar Kasumi: whether Gamou ever went there, it is unrelated to this case. King (game cafe): a game cafe would not hand out matchbooks like a bar or izakaya. Toutensou: it could hand out matches, but the shop name seemed different.",
+  "Gamou extorts protection money (みかじめ) from shops by violence behind the Meiji-gumi's back; the cabaret manager's face was swollen like the mahjong parlor owner's.",
+  "Jinguji is not the one who beat the parlor owner (0049: 'what would I gain by hitting the owner?'); 0072-0074: recently few jobs, he wants money, but he never took money by violence.",
+  "Police option: corrupt cops reportedly take bribes from illegal shops and look the other way, but it is not relevant here.",
+  "Punk option: punks outside the Meiji-gumi do sometimes wreck the family's business, but here Gamou is in that role; punks surely also demand protection money, but not relevant now.",
+  "Shared lines (=): 0014, 0017 etc. repeat 'Let me think it over again' (0010); 0053 'not relevant this time'; these are filled automatically.",
+  "Branch headers [número N] are alternative paths, not a continuous order."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "まとめてみる = to sum up.",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The wrong item is described by hint: same use (lighting) but not a lighter."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "御法度 = strictly forbidden by the organization's rules.",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hint: something also made of paper (a matchbook)."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "立ち回り先 = places a person frequents (haunts).",
+   "subtext": "The matchbook seems to be from one of Gamou's haunts (to be checked)."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "居酒屋やバーじゃあるまいし = 'it's not as if it were an izakaya or bar'.",
+   "subtext": null
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The shop name is not on Imaizumi's list, which makes it a new lead."
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "narrator",
+   "addressee": "reader",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Transition: after that, Jinguji visited the mahjong parlor Gamou had gone to; the next question follows."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "シノギ = the family's racket / business; 荒らす = to muscle in on, disrupt.",
+   "subtext": "Here Gamou is the one muscling in against the family's wishes."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: he must be tired to even consider himself."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ワイロ = bribe; 悪徳警官 = corrupt cop; ～らしい = reportedly.",
+   "subtext": null
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "みかじめ = protection money; 暴力を振るい = using violence.",
+   "subtext": "Gamou hides this from his organization."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "大したシノギを与えられていない = not given any worthwhile racket.",
+   "subtext": "Explains why Gamou is hungry for money."
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "ヘタをすれば = if it goes badly; the original has ヘ for へ. Do not render the typo.",
+   "subtext": "The 'like now' means Gamou is already being watched by the organization."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "辟易 = to be fed up with; 散々な対応 = awful treatment.",
+   "subtext": null
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The cabaret manager was beaten like the parlor owner; face swollen."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "—",
+   "addressee": null,
+   "register_level": "system",
+   "register_shift": null,
+   "idiom_or_pun": "ダミー = test text of the original (translate 'Dummy').",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

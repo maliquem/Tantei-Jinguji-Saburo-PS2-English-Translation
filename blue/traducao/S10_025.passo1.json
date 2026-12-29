@@ -1,0 +1,87 @@
+{
+ "summary": "The plaza in front of Koma Theatre in Kabukicho, among young loiterers by day and crowds at night. Jinguji gets cigarettes, can pay or not, and the block includes the shared mood boxes, the move menu (Kabukicho) and looks at the Surroundings, Buildings, Signs and Passersby. Facts and musings about the plaza: cameras, the 2002-style World Cup frenzy, the town's name coming from a theater that was never built, giant movie signs.",
+ "tone_profile": "Dry, wandering city musing. Mild self-mockery ('I sound like an old man'). Light, with factual asides.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "idle, wry",
+   "pacing_hint": "arrival then cigarette business"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0116",
+   "mood": "idle",
+   "pacing_hint": "shared mood boxes, menus, prompts"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0144",
+   "mood": "musing, a little droll",
+   "pacing_hint": "look boxes in any order, short observations with a closing joke"
+  }
+ ],
+ "invariants": [
+  "The plaza is in front of Koma Theatre; the choices include Kabukicho.",
+  "The name Kabukicho comes from a kabuki theater planned after the war that never got built (0126).",
+  "Nothing here says it rains; the sky is overcast (0144).",
+  "Jinguji has not been to the movies in a long time (0135) and will not be soon (0138)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0120",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "外人 = foreigner",
+   "subtext": "a famous foreign actor came here for a promotion; no name"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "ワールドカップ = the World Cup",
+   "subtext": "he remembers the crowds; no year given"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "factual",
+   "register_shift": null,
+   "idiom_or_pun": "歌舞伎劇場を誘致 = to bring a kabuki theater here",
+   "subtext": "the plan fell through and only the name remained"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "年寄り臭い = sounds like an old man",
+   "subtext": "the joke caps the complaint about modern movie signs"
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he is too busy or too broke to see one soon; keep it vague"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "why bother looking at movie signs"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

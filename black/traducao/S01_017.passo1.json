@@ -1,0 +1,157 @@
+{
+ "summary": "At the Burger Burger counter, Jinguji asks clerk Hiroko Takanobu to alert him if Hazuki comes in. Telling her he is chasing a criminal (posing as police) fails when she asks for his police notebook. Saying he is looking for a runaway teen for her worried father succeeds: she agrees to call him, though she works only three days a week.",
+ "tone_profile": "Jinguji casual and friendly with the clerk (俺), lying badly in the failure branch. Takanobu polite, quick, sharp, sympathetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "muted, practical",
+   "pacing_hint": "clerk greeting, item texts"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0066",
+   "mood": "functional, light",
+   "pacing_hint": "item texts then counter chatter"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0089",
+   "mood": "tense, awkward",
+   "pacing_hint": "lie unravels in quick exchanges"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0109",
+   "mood": "warm, careful",
+   "pacing_hint": "practical details for contact"
+  }
+ ],
+ "invariants": [
+  "Takanobu is a part-timer, working three days a week; this week she works tomorrow and the day after (0099-0102), but tomorrow's time is uncertain (0103).",
+  "Failure branch: Jinguji claims to be a detective (刑事), Takanobu asks to see a police notebook, he has no excuse and she says to bring it (0079-0086); she now distrusts him (0088).",
+  "Success branch: he says he is a private detective (探偵) looking for a runaway high-school student whose father is worried (0091-0095); she agrees to call him; he gives his number (0105) and asks her to keep it secret, citing confidentiality (0107).",
+  "Hazuki is a regular customer (0022, 0024).",
+  "0001: he first thinks she's a high schooler, then a college student: 'Hiroko Takanobu'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the clerk (Takanobu)",
+   "addressee": "Jinguji (customer)",
+   "register_level": "stock service greeting",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reads her nameplate: 高延寛子 (たかのぶ ひろこ)."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Takanobu",
+   "addressee": "Jinguji",
+   "register_level": "very polite (customer service)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If you want to use a phone, please do so at your seat.'"
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takanobu",
+   "register_level": "casual with young woman",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takanobu",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Claiming to be after a criminal; the girl in the photo is the 'criminal': a lie."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Takanobu",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reacts shocked: the girl in the photo is a criminal?"
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Takanobu",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "刑事さん = 'are you a detective (police)?'; he says yes."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Takanobu",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "信用しない訳じゃないんですけど = 'I'm not saying I don't trust you, but…'; softener before asking for ID.",
+   "subtext": null
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Takanobu",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "警察手帳の掲示 = showing the police notebook; she knows police must show it on demand (a slightly inaccurate rule, keep it as her claim).",
+   "subtext": "Her rambling grammar is mid-thought; do not tidy into legalese."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Takanobu",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "探偵さん = 'so you're a private detective?'; casual guess."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Takanobu",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "週に３回 = three times a week; this explains why she may miss Hazuki."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Takanobu",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あさって = the day after tomorrow.",
+   "subtext": null
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": "Takanobu",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "守秘義務 = duty of confidentiality, as a detective.",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

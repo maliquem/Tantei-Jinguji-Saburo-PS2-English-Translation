@@ -1,0 +1,81 @@
+{
+ "summary": "Outside Sawaguchi's moss-stained concrete apartment building behind the Defense Agency in Ichigaya, first visit and return visit (after being thrown out). Free-roam set: smoking variants, items and menus (Go Inside, Seihokudai General Hospital), plus the building, entrance, plants and surroundings in daylight.",
+ "tone_profile": "Weary and wry: Sawaguchi is a tough opponent; the area is empty and faintly comic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "determined",
+   "pacing_hint": "first arrival, or leaving without meeting him"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0008",
+   "mood": "weary",
+   "pacing_hint": "return visit; planning"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0129",
+   "mood": "dry",
+   "pacing_hint": "smoking variants in a deserted street"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0158",
+   "mood": "neutral",
+   "pacing_hint": "items, menus, refusal to re-enter at once"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0180",
+   "mood": "observant, light",
+   "pacing_hint": "residential street, building, entrance, plants"
+  }
+ ],
+ "invariants": [
+  "Daytime ('昼間というのに').",
+  "Jinguji needs Sawaguchi's help to continue; he has just been thrown out (0151-0152): he must kill time and 'come back later'.",
+  "The building has no auto-lock and sits near the Defense Agency; do not say 'the Defense Agency' as 'Ministry'.",
+  "Menu: Go Inside, Seihokudai General Hospital, Somewhere Else, Cancel."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「苔むした澤口のマンション」",
+   "subtext": "A moss-stained old concrete building."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「追い出されたばかり」 = just thrown out",
+   "subtext": "He was just kicked out by Sawaguchi; 出直す (0152) = come back later."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "「うちの事務所が入っているビル」",
+   "subtext": "Wonders whether his own office building is waterproofed: worry about his own poor building."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「オートロック」",
+   "subtext": "This building has no auto-lock, so he can walk in easily."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

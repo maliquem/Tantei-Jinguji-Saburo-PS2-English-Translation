@@ -1,0 +1,29 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. After the intruder left: relief at not being found; he saw him open the cupboard and hide the key. Then TV (with a tiger ornament on top), reception table, Iwabe's study desk.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "relieved, then alert",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "He was almost found; the intruder left without seeing him (hence 'やれやれ').",
+  "The intruder opened the cupboard and hid its key somewhere.",
+  "The TV is by the wall; depending on state he can or cannot make out the tiger on top."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = 'Good grief' (series phrase)",
+   "subtext": "relief"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

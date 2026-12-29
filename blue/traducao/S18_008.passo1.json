@@ -1,0 +1,51 @@
+{
+ "summary": "In front of the South Exit Vision big screen: arrival variants by stage, smoking with shared thoughts, screen, gate and building targets.",
+ "tone_profile": "Dry city observation, faintly nostalgic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "purposeful",
+   "pacing_hint": "arrival branches"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0130",
+   "mood": "dry",
+   "pacing_hint": "smoking and targets"
+  }
+ ],
+ "invariants": [
+  "0003: late stage, time to go to the Lifeboat."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-reproach: wasn't he supposed to be heading to Genda's apartment?"
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "the crowd",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Continues into 0122: people pour out, open umbrellas with practiced hands and scatter."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "this area",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A spell of new openings and renovations has calmed down."
+  }
+ ],
+ "model_used": "claude-opus"
+}

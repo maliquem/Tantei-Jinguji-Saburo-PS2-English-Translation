@@ -1,0 +1,68 @@
+{
+ "summary": "Outside the Jinguji Detective Agency, after the Takehiko Kitagawa investigation is done. Smoking asides, item and menu text, short lines about going inside, whether to drop into Bar Kasumi while waiting, and the building. All that remains is to call Fumie Kitagawa and hand her the report.",
+ "tone_profile": "Dry, quiet noir narration; relieved but still weighed down; light self-mockery when he argues himself into a drink.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "wry, relieved",
+   "pacing_hint": "smoking asides; the investigation is over"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0040",
+   "mood": "neutral, functional",
+   "pacing_hint": "item and menu texts"
+  },
+  {
+   "start_line_id": "0041",
+   "end_line_id": "0067",
+   "mood": "wry, self-mocking",
+   "pacing_hint": "arguing with himself; building remarks"
+  }
+ ],
+ "invariants": [
+  "0013: the investigation is finished; the only thing left is to call Fumie Kitagawa and give her the report. 彼女 at 0014 is Fumie; he does not want to keep her or Youko waiting.",
+  "0041-0043: he is supposed to be meeting someone, yet gives in to a short visit to Bar Kasumi.",
+  "0044: he has just been to Bar Kasumi, so another visit would be a nuisance (state-dependent line)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Call' (呼ぶ) Fumie here means to summon her to the office, not to phone: the choice button is 'Call Over'."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Fumie",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Fumie Kitagawa; the other person is Youko."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "self-talk",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-argument: he is waiting for someone (Fumie), has no time for a drink; 0042 'a little, maybe'; 0043 gives in."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A building that looks like any other; he likes that about it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,88 @@
+{
+ "summary": "Gamou's apartment: the cash, the business cards and the table. Cash: two 10,000-yen bills, one 5,000 and three 1,000 (28,000 yen). Cards: shops Gamou shook down (Toutensou, Pink Angels, King and others, all in Kabukicho). Table: cash and cards left untouched. Each target ends in the same reasoning: the killer was not after money.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense; thoughts in short trailing fragments. Wry, wary, a little self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "analytic, wary",
+   "pacing_hint": "counting then deducing"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0030",
+   "mood": "dry",
+   "pacing_hint": "list of shops"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0046",
+   "mood": "analytic",
+   "pacing_hint": "table; cash untouched"
+  }
+ ],
+ "invariants": [
+  "Cash on the table: 2 x 10,000 + 5,000 + 3 x 1,000 = 28,000 yen. A later line calls it 数万円 (some tens of thousands): do not contradict.",
+  "Cards belong to shops Gamou extorted: 東天荘 Toutensou, ピンクエンジェルズ Pink Angels, キング King, plus shops Jinguji does not know. All addresses are in Kabukicho.",
+  "みかじめ = protection money Gamou went to collect from these shops.",
+  "Cash left behind = not a robbery; the killer's aim was Gamou; but Jinguji was left alive (question, not answer).",
+  "Several attackers are implied only once (0033, 連中); elsewhere 犯人 is singular or neutral. Do not fix the number."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Counting aloud: 'and...' continues in 0002 (three 1,000-yen bills)."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "物盗り = petty theft / robbery",
+   "subtext": "Reasoning that the killer was no thief."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "せびる = to shake down, scrounge from",
+   "subtext": "Contemptuous of Gamou's extortion."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "みかじめ = protection money",
+   "subtext": "'Probably cards of the shops he collected protection money from.'"
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "the attackers (plural, vague)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "連中 = that bunch",
+   "subtext": "Whoever hit Jinguji and killed Gamou; number unknown."
+  },
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cards of Gamou's haunts and some cash lay folded together on the table."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

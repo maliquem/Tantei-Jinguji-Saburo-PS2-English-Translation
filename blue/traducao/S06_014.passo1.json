@@ -1,0 +1,212 @@
+{
+ "summary": "South Exit at night in rain. Branch 1: blue-tinted light from the giant monitor and umbrellas; J searches for the studio the band named. Then shared filler, menus, targets: surroundings, monitor, station, buildings (buildings = S06_012).",
+ "tone_profile": "Moody blue noir: rain, neon and umbrellas; short lines, a little hope under the gloom.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "moody",
+   "pacing_hint": "monitor and umbrellas, everything faintly blue"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0008",
+   "mood": "searching",
+   "pacing_hint": "looking for the studio; unexpectedly not a bad mood"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0152",
+   "mood": "idle",
+   "pacing_hint": "shared filler and menus"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0160",
+   "mood": "observant",
+   "pacing_hint": "target Surroundings: neon, umbrellas hide faces, night silence"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0168",
+   "mood": "dry",
+   "pacing_hint": "target Monitor: ignored in the rain, ads repeat"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0175",
+   "mood": "tired",
+   "pacing_hint": "target Station: evening, commuters, rainy trains"
+  },
+  {
+   "start_line_id": "0176",
+   "end_line_id": "0182",
+   "mood": "wry",
+   "pacing_hint": "target Buildings (shared with S06_012)"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Rain and umbrellas; the monitor's light tints the scene blue (蒼).",
+  "0001-0002: 蒼い = blue, 蒼いモノクローム = a blue-tinted one-color world. Keep 'blue'; do not turn it into gray or pale. Echo of the blue motif of the game; not explained.",
+  "0002-0006: he is looking for the studio; 'どこにあるのやら' = where could it be. 0003 and 0005 are bare dots (⇒).",
+  "0146: map line for the Shinjuku South Exit; 'I headed for the South Exit'.",
+  "0156-0158: umbrellas hide faces, which makes finding people hard, and suits anyone who wants to stay unseen (generic, no name).",
+  "0172-0173: J has never been a commuter (通勤を経験した事のない俺): a fact about him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "蒼いフィルター / 霞んで見える",
+   "subtext": "As if seen through a blue filter, blurred. 蒼 = blue, not gray."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "蒼いモノクローム",
+   "subtext": "Blue monochrome: street and people dulled to one blue tone."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どこにあるのやら",
+   "subtext": "'Where on earth is it'; thinking aloud, mildly irritated."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "向こうの方に行ってみるか",
+   "subtext": "Plan to try a bit further on; not 'let's go'."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "乱舞する傘に反射するモニターの光",
+   "subtext": "The monitor's light bounces off umbrellas 'dancing' in the crowd."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "意外にも / 悪くない",
+   "subtext": "Surprisingly not a bad mood despite the rain; hopes the work goes smoothly (hope, not a promise)."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足を伸ばす事にした",
+   "subtext": "Map movement line; 'I headed for the South Exit'."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "現実離れした光景",
+   "subtext": "Dazzling neon against the gloomy sky looks unreal."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人探しの仕事にとって",
+   "subtext": "For people-finding work, rain is a nuisance: umbrellas hide faces."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "人から目を隠したい人物",
+   "subtext": "Anyone who wants to hide from people's eyes; generic, no particular person."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "真の静寂 / ごく稀な職種",
+   "subtext": "Only a rare kind of worker, himself included, ever sees this place truly quiet (off hours). Wry pride."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "足を止めてまで見上げる人は少ない",
+   "subtext": "In rain few stop to look up; compare S06_012/0001."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いつの日の事だったか",
+   "subtext": "He cannot recall when the first picture appeared; memory, not a fact."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見つめ続けていたものだ",
+   "subtext": "'People used to stop and stare with shining eyes': 〜ものだ = fond recollection."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お構いなし",
+   "subtext": "Personification: the screen does not care who watches."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "それが、このモニターの役目",
+   "subtext": "Flat verdict on the screen's job: repeat the program."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "想像に難くない",
+   "subtext": "He has never commuted but can easily imagine how unpleasant a train is in rain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

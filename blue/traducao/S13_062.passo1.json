@@ -1,0 +1,68 @@
+{
+ "summary": "Night outside the closed hospital. Opening: he tells himself to focus on Takashina only, yet ended up here. Menu: Go Inside is refused because the hospital is surely closed. Targets: Surroundings (a memo with DOCT lies on the road), Hospital (no night visits), Entrance (only the night outpatient door is lit), Blood Bus. Eerie hospital-at-night mood.",
+ "tone_profile": "Subdued night mood, a little eerie and uneasy; same dry voice as the day version but quieter.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "conflicted",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0120",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0146",
+   "mood": "eerie, quiet",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [
+  "0126-0128: Jinguji finds a memo on the road with the colored code DOCT; password letters stay plain ASCII capitals ({c2}DOCT{c0} keeps its color marks and trailing space) and he does not know what it means.",
+  "He cannot enter at night; 0116 says the hospital is probably closed so he should not go in.",
+  "Night visiting is not allowed (0130)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain, imperative to self",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He ordered himself to think only of Takashina and still walked to the hospital: a tell that Eddie weighs on him."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The memo reads DOCT only; no reading is given. The second sentence is his puzzled question 'what does this mean'."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Visits at night are naturally not allowed; Eddie remains in the hospital."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "General remark about ghost stories at hospitals; he is uneasy but admits it is disrespectful."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

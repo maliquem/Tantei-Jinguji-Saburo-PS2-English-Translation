@@ -1,0 +1,488 @@
+{
+ "summary": "Final scene, the office the next day. Someone is there: Youko has come back and is cleaning up the mess Jinguji made in the five months she was gone. Smoking branches bring back her old scolding about the fan and his health, and the warm old atmosphere. Targets: the room (before, this sight would have been natural), the table she clears in no time, the blue sky she finds refreshing, and Youko herself, who looks at him with clear, resolute eyes. Talk: Aiko called, her wedding goes ahead and her fiancé understood everything; a comfortable silence; Jinguji's summing-up (the yakuza are yakuza, Kuma is a cop, and he is a detective, through and through); Youko answers that this is why he could save Aiko, that she must learn more of his work, and, asked about New York, that nobody but she can support him: she will not regret it, she has to recover what was missing. Last lines: 'It's finally cleared up' and the cleaning.",
+ "tone_profile": "Quiet, tender, restrained; the warmest scene of the game without saying anything outright. Youko polite and warm, a little teasing, firmer than before. Jinguji awkward and short of words. Silences carry the scene. Light comedy in the mess and the beer cans.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "surprise",
+   "pacing_hint": "someone is in the office; do not name Youko yet"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0067",
+   "mood": "nostalgic comfort",
+   "pacing_hint": "smoking branches; new boxes are Youko's scoldings and his relief; each caso stands alone"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0091",
+   "mood": "embarrassed, wistful",
+   "pacing_hint": "room, table and window targets, separate states"
+  },
+  {
+   "start_line_id": "0092",
+   "end_line_id": "0102",
+   "mood": "moved, unsure",
+   "pacing_hint": "looking at Youko; short broken thoughts"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0131",
+   "mood": "tender, resolved",
+   "pacing_hint": "talk branches; 0114-0126 is the core exchange, read in sequence, slow, with the silences"
+  },
+  {
+   "start_line_id": "0132",
+   "end_line_id": "0144",
+   "mood": "light, domestic",
+   "pacing_hint": "TV refusal and cleaning; end on her small order to help"
+  }
+ ],
+ "invariants": [
+  "Youko is back in the office and cleaning; she was away about five months (0085: the office may soon look as it did 'five months ago').",
+  "Youko's lines about the fan and the smoke (0013-0014) echo the opening of the previous game ('Boss, the fan'): keep 'fan' and 'Boss'.",
+  "Aiko contacted Youko: the wedding goes ahead as planned (0105); her fiancé understood everything and accepted it (0107).",
+  "0116-0117 is a three-part parallel with どうしようもなく: those guys (the Meiji-gumi: Imaizumi and his people) are yakuza, Kuma is a cop, and I am a detective, all hopelessly / through and through. Keep the parallel and the same adverb three times.",
+  "Youko: because he is that kind of detective, he could save Aiko (0119).",
+  "0122-0126: asked about New York, Youko answers that no one but she can support him in such hard work; she will not regret it whatever happens. She is choosing to stay as his assistant instead of going to New York. (The summary in resumo.md says she goes to New York; the dialogue says the opposite.)",
+  "欠けていたもの (0126) stays vague: what had been missing (from the office, from her, between them). Why she left is never told.",
+  "Jinguji calls her 'Youko' (洋子君); she calls him 'Boss' (先生).",
+  "0128 やっと晴れたな: the weather has finally cleared; the double sense (things between them, the case) must stay implicit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "someone in the office",
+   "addressee": null,
+   "register_level": "narration, surprised",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unknown visitor; it turns out to be Youko. Neutral 'Who's there…?'."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "you (Jinguji) smoked",
+   "addressee": "Jinguji",
+   "register_level": "polite, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "換気扇回して = with the fan on",
+   "subtext": "Same scolding as in the old days; speech continues in 0014."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "I (hearing it)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "本当に久しぶりだ = it's really been a long time",
+   "subtext": "Quiet joy hidden in a plain line."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite, scolding",
+   "register_shift": null,
+   "idiom_or_pun": "私がいない間 = while I was gone",
+   "subtext": "She names her own absence lightly; continues in 0028."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "you",
+   "addressee": "Jinguji",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": "いいかげん = for once / it's about time",
+   "subtext": "Care behind the scolding."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "後姿 = her back (as she works)",
+   "subtext": "He watches her without her knowing; tender, unsaid."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "this atmosphere",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "忘れかけていた = I had almost forgotten",
+   "subtext": "The old feeling returns with the taste of the cigarette."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite, gently teasing",
+   "register_shift": null,
+   "idiom_or_pun": "我慢してる = holding back",
+   "subtext": "She guesses he is not smoking because of her."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "雰囲気に浸る = soak in the atmosphere",
+   "subtext": "Continues into 0045 as one thought."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "this atmosphere",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fragment completing 0044; keep it a fragment."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "the room's atmosphere",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Peace now comes from the room (Youko), not from smoke; past tense in narration."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "the fresh air (why it feels fresh)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "それとも・・・ = or else…",
+   "subtext": "The unsaid alternative is Youko's return."
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "I (no need to use an item)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Item-use refusal."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "this scene (Youko at work in the office)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "以前なら = once, in the old days",
+   "subtext": "What used to be ordinary now feels precious; 0070 repeats the phrase alone."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "the office",
+   "addressee": "Jinguji",
+   "register_level": "polite, lightly amused",
+   "register_shift": null,
+   "idiom_or_pun": "すごい有様 = quite a state",
+   "subtext": "Gentle teasing about the mess."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "所在ない = at a loose end, out of place",
+   "subtext": "He feels useless standing there while she works."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's thanks, simple 'Thank you'; the ≈ is another speaker."
+  },
+  {
+   "line_id": "0081",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "笑いを噛み殺している = stifling a laugh",
+   "subtext": "She is laughing at his mess."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "まいった = I give up / that does it",
+   "subtext": "Sheepish."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "さすがというべきか = I should've expected no less",
+   "subtext": "Admiration for her efficiency."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "the blue sky",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "清々しい = refreshing, clear-hearted",
+   "subtext": "Blue now feels good to her; contrast with the blue that stung him in S20_001/0090."
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "we (Youko and I) would never meet again",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He had thought he'd lost her for good."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "I (feel like I'm seeing her)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She was around during the case, yet it feels like the first time in ages."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "吹っ切れた = having let go of something, freed of doubt",
+   "subtext": "She has resolved something inside; do not say what."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "凛として = composed, dignified, resolute",
+   "subtext": "She has grown firmer."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "her fiancé",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unfinished question: so the fiancé has accepted it? Youko completes it in 0107."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "the fiancé (understood and accepted)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "全て理解して、納得して = understood everything and accepted it",
+   "subtext": "'Everything' = Aiko's past and the Genda affair; leave it unspecified."
+  },
+  {
+   "line_id": "0111",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "silence",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Long two-line silence in quotes; one '…' per line or a single '…'."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "the silence",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comfortable silence, not heavy."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "silences like this",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "しょっちゅうだった = used to happen all the time",
+   "subtext": "Their old ease together."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": null,
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "要するに = what it comes down to",
+   "subtext": "He finally tries to sum up the case; it sounds abrupt, so she says 'Huh?'."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "あいつら = Imaizumi and the Meiji-gumi; 熊さん = Kumano",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "どうしようもなく = hopelessly, through and through (can't help being)",
+   "subtext": "Everyone did what their nature required: the yakuza settled accounts their way, Kuma took the Lifeboat group in. Speech continues in 0117."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "I (Jinguji)",
+   "addressee": "Youko",
+   "register_level": "casual, wry",
+   "register_shift": null,
+   "idiom_or_pun": "どうしようもなく探偵 = a detective through and through",
+   "subtext": "Self-mocking acceptance of who he is; same adverb as 0116."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "you (Jinguji) could save Aiko",
+   "addressee": "Jinguji",
+   "register_level": "polite, earnest",
+   "register_shift": null,
+   "idiom_or_pun": "だからこそ = that's exactly why",
+   "subtext": "She turns his self-mockery into praise; sentence-final 私 is emphatic ('That's what I think')."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "I (Youko) must learn",
+   "addressee": "Jinguji",
+   "register_level": "polite, halting",
+   "register_shift": null,
+   "idiom_or_pun": "探偵の・・・先生の仕事 = a detective's… your work, Boss",
+   "subtext": "She corrects herself from the general to him; she means to come back to his work."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "(giving up) New York",
+   "addressee": "Youko",
+   "register_level": "casual, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": "いいのか？ = are you sure / is that all right?",
+   "subtext": "He asks if she is sure about giving up New York; do not make it sound like he is sending her off."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "who besides me",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm, gently teasing",
+   "register_shift": null,
+   "idiom_or_pun": "だって = well, after all",
+   "subtext": "Her answer: she stays to support him."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "I (Youko)",
+   "addressee": "Jinguji",
+   "register_level": "polite, resolute",
+   "register_shift": null,
+   "idiom_or_pun": "後悔はしません = I won't regret it",
+   "subtext": "Firm decision; speech continues in 0126."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "I (Youko) must get back",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": "欠けていたもの = what had been missing",
+   "subtext": "Deliberately vague; do not specify what (the work, the two of them, herself)."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At a loss for words in front of her."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "the weather",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "やっと晴れたな = it's finally cleared up",
+   "subtext": "Small talk that means more (the rain, the case, the two of them); keep it plain."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "the office",
+   "addressee": "Jinguji",
+   "register_level": "polite, fond, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "フフッ = Hee hee",
+   "subtext": "She changes the subject to the mess; affectionate."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No time for TV; his mind is on Youko."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "everything (between us, the office)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "As if nothing had changed."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "本当にこれでいいんだろうか = is this really all right",
+   "subtext": "Doubt whether she should give up her plans for him; then 'But…'."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite, exasperated, fond",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic: the beer cans show how he lived without her."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "this (cleaning)",
+   "addressee": "Jinguji",
+   "register_level": "polite, warm",
+   "register_shift": null,
+   "idiom_or_pun": "これも私の仕事 = this is part of my job too",
+   "subtext": "She is his assistant again."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "you (Jinguji) help",
+   "addressee": "Jinguji",
+   "register_level": "polite, lightly bossy",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Last line of the game's story: light, warm, no ceremony."
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,116 @@
+{
+ "summary": "Hazuki's room, close look: Bed (pillow dented), Shelf (lamp, tissues, alarm clock, paperbacks, manga), Blue Bag, Video Rental Bag (membership card for 'Enjoy', Meidaimae store), Stuffed Toy (dog or bear with a tuft). Leads on where she spent time.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0007",
+   "mood": "wry, practical",
+   "pacing_hint": "shared end-of-search prompt: 'I guess I've checked it all' / 'still some left' / End or Continue"
+  },
+  {
+   "start_line_id": "0008",
+   "end_line_id": "0022",
+   "mood": "quiet, attentive, then wry",
+   "pacing_hint": "bed: dented pillow, clean sheets; third look: he will be scolded for fussing over the bedding"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0054",
+   "mood": "musing, plain",
+   "pacing_hint": "shelf repeats ten times: things that gather by one's bed"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0064",
+   "mood": "alert",
+   "pacing_hint": "blue bag then rental bag with a card"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0070",
+   "mood": "gently amused",
+   "pacing_hint": "stuffed toy: a quirky taste again"
+  }
+ ],
+ "invariants": [
+  "The dented pillow is where Hazuki slept (0009); clean sheets, nothing in the bed (0010). Do not make the bed a clue.",
+  "Rental bag: video store 'Enjoy', Meidaimae branch; one Western-film video and a membership card; Hazuki was a member (0060-0061). Note the typo-free name 'Enjoy' and the Meidaimae shop.",
+  "The stuffed toy is a dog or a bear with a tuft on its forehead like bangs (0066); he links its odd look to the pig on the bookshelf (0069); no clue value (0067, 0070)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shared prompt, same in S22_038-S22_054: variant 0000 'It seems I've checked everything', variant 0001 'there may be more, but the main leads are in'; then 'Shall we end the search?' with End / Continue."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "拝借 = borrowed (the desk-drawer key); he locks the drawer again and puts the key back where it was. He had borrowed it earlier in the search, with the family's knowledge.",
+   "subtext": "Do not say he stole it."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Director Ninomiya, Hazuki's father",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He would be scolded for staring at the bedding for nothing; light, wry."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "casual/colloquial (ってのは、集まっちまう)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rougher, more spoken self-talk than usual; keep the colloquial tone."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "レンタルビデオ = rented video (VHS), a video-rental shop.",
+   "subtext": null
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『エンジョイ』 = 'Enjoy' (name of the rental shop); ＤＶＤ = DVD.",
+   "subtext": null
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "犬か・・・クマだろうか？ = he cannot tell if it is a dog or a bear.",
+   "subtext": null
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "the pig in S22_044 (本棚のブタ)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

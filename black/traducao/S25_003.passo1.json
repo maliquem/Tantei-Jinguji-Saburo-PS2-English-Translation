@@ -1,0 +1,79 @@
+{
+ "summary": "Deduction board 1 (hospital): Abe stole drugs from the pharmacy around 11 PM, hid them in his own safe in the Vice Director's Office, and met Nanami there around midnight, bluffing her with a scolding. Three picks: why the safe was open, when Hazuki saw Abe, when Nanami met him.",
+ "tone_profile": "Jinguji's private thinking: dry, clipped, self-checking. Past-case facts as 'I was told'; deductions in plain present; wrong picks answered with a mild self-rebuke.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "reflective",
+   "pacing_hint": "slow; recap of the case"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0016",
+   "mood": "analytic",
+   "pacing_hint": "one question per pick; wrong answers get 2-box rebuke"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0036",
+   "mood": "analytic",
+   "pacing_hint": "time questions; right answers confirm"
+  }
+ ],
+ "invariants": [
+  "Right answers: safe was open because he meant to hide stolen drugs; Hazuki saw Abe in the pharmacy around 11 PM; Nanami met Abe around midnight.",
+  "Nanami said the safe, normally shut, was open and empty; so 'always left open' and 'stolen drugs already inside' are wrong.",
+  "Hazuki's stakeout info was heard yesterday; Nanami's story was heard just now.",
+  "Abe takes the drugs out of his office openly in a bag.",
+  "Option text in dedução, quadro and the scene must use the same words."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Abe (stole), Nanami (met him), Abe (bluffed)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence runs on with ・・・ as a chain of events; keep as a single recap of what he now believes."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "普通にカバンにでも詰めて堂々と = just stuff it in a bag and walk out in the open",
+   "subtext": null
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "張り込み = stakeout",
+   "subtext": "Too late for a 16-year-old to keep watch."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hazuki seeing Abe earlier than Nanami's meeting would contradict Jinguji's own theory."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji's estimate ('probably'), not a witnessed fact."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

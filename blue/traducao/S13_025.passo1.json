@@ -1,0 +1,70 @@
+{
+ "summary": "West side of Shinjuku Central Park, damp path, haze after the rain. Pack variants (no machine in the park), thoughts, menu (entrance, south side, north side) and descriptions: surroundings (damp cool air, haze), payphone (fake phone cards, mobile phones replacing them), bench (wooden vs blue plastic), ashtray (a smoker's last refuge).",
+ "tone_profile": "Cool, damp, reflective; light urban nostalgia.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0122",
+   "mood": "flat, wry",
+   "pacing_hint": "variants, duplicates, ready boxes, menu"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0143",
+   "mood": "calm, reflective",
+   "pacing_hint": "damp air, payphones, benches, ashtray"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore). The park has many ashtrays but no vending machines.",
+  "Payphones are disappearing because of mobile phones; fake phone-card news used to be common."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「偽造テレフォンカード」 = counterfeit telephone cards",
+   "subtext": "a once-common news topic"
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「興ざめ」 = a killjoy / spoils the mood",
+   "subtext": "blue plastic benches would ruin the park's feel"
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "「愛煙家」 = devoted smoker",
+   "subtext": "a place without ashtrays feels uncomfortable"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "smokers",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the ashtray may vanish; the ready English of 0141 sets the 'last stronghold' joke"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

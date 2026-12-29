@@ -1,0 +1,378 @@
+{
+ "summary": "Phone menu on the day Jinguji goes to the hospital to investigate, after the vice director's arrest. Youko answers at the office or on her own cell (she gives her surname Misono); he teases himself into calling her from the same room. Kobayashi, Kumano and Miyoshi at Yodobashi; Hazuki is cheeky and unimpressed; Ninomiya's household says the master is busy with the police; Manami scolds him for calling; Fumie is touched that he worries about her. Name labels and refusals.",
+ "tone_profile": "Light, everyday phone talk. Youko warm and teasing, Kobayashi gruff-affectionate, Miyoshi deadpan, Hazuki sharp, Fumie dignified and grateful, Manami scolding.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral, menu",
+   "pacing_hint": "one box each"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0056",
+   "mood": "warm, teasing",
+   "pacing_hint": "Youko office and cell; short polite exchanges, then Youko's scolding"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0112",
+   "mood": "wry",
+   "pacing_hint": "refusals and the same calls on her cell"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0169",
+   "mood": "comic, affectionate",
+   "pacing_hint": "Kobayashi, Kumano, Miyoshi in turn; each voice distinct"
+  },
+  {
+   "start_line_id": "0170",
+   "end_line_id": "0199",
+   "mood": "cheeky then flat",
+   "pacing_hint": "Hazuki joking; voicemail; household and refusals"
+  },
+  {
+   "start_line_id": "0200",
+   "end_line_id": "0262",
+   "mood": "neutral then light",
+   "pacing_hint": "labels; Kasumi and Manami at the bar"
+  },
+  {
+   "start_line_id": "0263",
+   "end_line_id": "0320",
+   "mood": "gentle, grave",
+   "pacing_hint": "labels; Fumie calls: worry, thanks, tears"
+  }
+ ],
+ "invariants": [
+  "Youko calls him 先生 = Boss; he calls her 洋子君 = Youko. On her cell she answers with her surname 御苑 = Misono.",
+  "0009-0011: he is on his way to the hospital and has to look after someone (お守り): Hazuki; Youko says Hazuki would get angry again if she heard.",
+  "0014: Youko is to stay at the office on standby.",
+  "0123-0125: Kobayashi says the hospital scandal in Setagaya is interesting; he is not on it (not his jurisdiction); Jinguji calls the remark tactless.",
+  "0141: Kumano is close to mandatory retirement.",
+  "0172-0177: Hazuki says she is inside the same office (original contradiction with the hospital; keep as written).",
+  "0184-0186: voicemail message; Jinguji reasons she has her phone off at the hospital.",
+  "0193: the master of the house (Ninomiya) is busy; 0197: Ninomiya is probably dealing with the police.",
+  "0267-0280: Fumie has learned nothing new about her son; Jinguji is still on another job.",
+  "0308: Takehiko is dead; Fumie says he is surely thanking Jinguji in heaven."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺だ = 'it's me'",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お疲れさまです = standard 'good work / hello' greeting between colleagues; no literal 'tired'",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お守り = babysitting",
+   "subtext": "He means Hazuki; a teasing remark, not meant to be heard by her."
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = Youko (no -kun)",
+   "subtext": null
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "遊んでますか = 'are you playing around?'",
+   "subtext": null
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She assumes he just woke up and tells him to come to the workplace instead of calling."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "子供みたいな事 = 'childish things'",
+   "subtext": null
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "御苑です = 'Misono speaking'",
+   "subtext": "Her own cell; she gives her surname."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Kobayashi (unnamed male voice at first)",
+   "addressee": "Jinguji",
+   "register_level": "gruff, loud",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不祥事 = scandal",
+   "subtext": null
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "俺様 = boastful 'I'; 管轄違い = 'not my jurisdiction'",
+   "subtext": null
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kobayashi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild reproach for joking about a serious case."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Kobayashi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちったぁ仕事しろよ = 'do at least a little work'",
+   "subtext": null
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Affectionate: he can't dislike the man despite the mouth."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "定年間近 = close to retirement age",
+   "subtext": null
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まだまだだな = 'I'm not what I used to be'",
+   "subtext": "Joke: being worried about by Jinguji means he's slipping."
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フォッフォッ = his chuckle",
+   "subtext": null
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing that he calls a lot."
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan: the phone rings whenever she passes Kumano's desk."
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "呪われてる = cursed",
+   "subtext": null
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, lecturing",
+   "register_shift": null,
+   "idiom_or_pun": "ご高説 = lecture, said ironically by Jinguji",
+   "subtext": null
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "同じ事務所の中にいるんだから = 'I'm in the same office'",
+   "subtext": "Original contradiction; keep."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "面白味 = 'fun / amusement'",
+   "subtext": null
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ノリが悪い = 'no sense of fun'",
+   "subtext": null
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "a woman at the Ninomiya home",
+   "addressee": "Jinguji",
+   "register_level": "polite, household",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "旦那様 = 'the master / Mr. Ninomiya'",
+   "subtext": null
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reasoning: Ninomiya is busy with police questioning."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Scolding; she is only half angry."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "営業時間外に平然と来るクセ = 'habit of coming by outside business hours as if nothing'",
+   "subtext": null
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "抱えていらっしゃるお仕事 = 'the work you have on hand'",
+   "subtext": null
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He calls out of concern for her."
+  },
+  {
+   "line_id": "0308",
+   "resolved_subject": "Fumie",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She weeps with gratitude; Takehiko is dead."
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "Jinguji",
+   "addressee": "Fumie",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "北川さん = Mrs. Kitagawa",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

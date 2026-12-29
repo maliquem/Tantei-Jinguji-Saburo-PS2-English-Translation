@@ -1,0 +1,36 @@
+{
+ "summary": "Night, pay phone and bench in the park. Same search as S11_036/037 ('='). Pay phone and bench descriptions are ready.",
+ "tone_profile": "Tense, quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0083",
+   "mood": "tense, analytical",
+   "pacing_hint": "mostly ready or '='"
+  }
+ ],
+ "invariants": [
+  "Same deduction chain as S11_036. Stock phrases stay identical wherever they recur: The pack was empty…; I lit a cigarette.; Should I take a look at my notebook?; Not right now.; the save prompt."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he calls her name to himself; trailing"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "inner thought, dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "same as S11_036 0075 but the light here is 灯り (a lamp); keep it consistent"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

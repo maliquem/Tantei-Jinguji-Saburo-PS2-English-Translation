@@ -1,0 +1,101 @@
+{
+ "summary": "Shinjuku Station West Exit area (fugitive or pre-murder tailing). Shared cigarette and fugitive lines plus place-specific smoking reflection on the city's indifference; menus: Other Places, Shinjuku Central Park, Yodobashi Station, Gamou's apartment (the last two refused when hunted). Targets: Surroundings, Station Building, Rotary, Express Bus Stop.",
+ "tone_profile": "Dry noir; the crowd and traffic as music; loneliness in the city he chose; wry fugitive's calculations of where not to go.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "watchful",
+   "pacing_hint": "arrival; vending-machine pack lines"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0089",
+   "mood": "reflective",
+   "pacing_hint": "tailing recap, smoking in the crowd; 0085-0089 is the emotional core: indifference as the city's rule"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0177",
+   "mood": "hunted",
+   "pacing_hint": "shared fugitive lines"
+  },
+  {
+   "start_line_id": "0178",
+   "end_line_id": "0201",
+   "mood": "calculating",
+   "pacing_hint": "destination menu; reasons not to go to the station or Gamou's building"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0245",
+   "mood": "restless",
+   "pacing_hint": "look-at targets: crowds, station building, rotary, buses; urban sketches"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. Station West Exit area is crowded even in rain; no police patrols visible yet.",
+  "0087-0089: in this city people stay indifferent to each other; breaking the rule is taken for meddling or a sales pitch; he picked Shinjuku as his home because of that.",
+  "0193-0194: going to Yodobashi Station would be like turning himself in and would hurt Kuma's position more.",
+  "0196-0197: Gamou's apartment is surely held by police; going there means arrest.",
+  "0208: skyscrapers swallow the flow of commuters in the morning and spit them out at night.",
+  "0223: the station building is about to close."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "カタギの人間",
+   "subtext": "Civilians who work hard; contrast with his own life."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "暇というわけでは決してない",
+   "subtext": "I am not idle at all (wry; he is on a case)."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "city people",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "お節介か、あるいは何かの勧誘",
+   "subtext": "Breaking the unwritten rule gets you taken for a busybody or a solicitor."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "自分から捕まえてくれ",
+   "subtext": "Going to the police station himself would be asking to be arrested."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "袋の鼠",
+   "subtext": "Trapped like a rat in a sack if the exits are sealed."
+  },
+  {
+   "line_id": "0231",
+   "resolved_subject": "the rotary",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The rotary is open to the underground: buses above, taxi stand below."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,139 @@
+{
+ "summary": "Jinguji's notebook recap as three deduction puzzles: where Genda's tumor was (answer: all over the body, so suicide must be considered); who stole Kuki's wallet (Emiko); who hacked Kuki's bank (Saiga). Each wrong answer gets a short rebuttal and 'think again'.",
+ "tone_profile": "Jinguji's dry first-person narration, thinking aloud; short sentences; menu labels bare.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "reflective",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0021",
+   "mood": "somber, logical",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0041",
+   "mood": "deductive",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0042",
+   "end_line_id": "0060",
+   "mood": "deductive, certain at the end",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0061",
+   "end_line_id": "0062",
+   "mood": "placeholder",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "The branch tags in the sheet are shifted. Real wrong-answer replies: 0008 throat, 0011 lung, 0014 pancreas, 0030 Yabunaka, 0033 Takashina, 0036 Saiga, 0048 Genda, 0051 Naoki Aoyama, 0054 Kuki. Correct: 0017 whole body, 0039 Emiko, 0057 Motoharu Saiga.",
+  "Menu labels 0004-0007, 0026-0029, 0044-0047: same grammatical form in each set, must not give away the answer. 0044-0047 are full names: Teruyoshi Genda, Naoki Aoyama, Motoharu Saiga, Yasutaka Kuki.",
+  "Genda's cancer had spread through his whole body and he had little time left. If a doctor told him, the murder verdict is doubtful and suicide must be considered (0017-0021). Not stated as fact.",
+  "Kuki's prints are all over the knife that killed Genda. The leather wrapped on the handle matches Kuki's wallet leather, stolen the day before the crime; known from the matching card case (0022-0024).",
+  "Yabunaka and Takashina were convicted of murder, Saiga of embezzling public funds: none is pickpocketing (0031, 0034, 0037). Emiko has been arrested many times for pickpocketing, bag-lifting and theft (0040).",
+  "Saiga: embezzlement record, Aiko's companion, personal grudge against Kuki (0058-0059). Naoki Aoyama is a top hacker but had no link to Kuki (0052). Genda is no expert: an amateur cannot hack a bank (0049). Kuki would not hack a bank to build an account that incriminates himself (0055).",
+  "0043: 'someone who did such a thing before' hints at Naoki (the MO disk) but he is a wrong answer.",
+  "0061-0062: the dummy placeholder; translate 'Dummy'. Boxes marked = are filled automatically."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "腫殤 is a typo for 腫瘍 (tumor): translate as tumor",
+   "subtext": "らしい = hearsay from the autopsy"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji asking himself",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "喉頭癌 = laryngeal cancer; 'throat cancer' is fine",
+   "subtext": "'the symptoms were more severe': the guess is too mild"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the cause of death was external (stabbing) yet he was already terminally ill"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'if a doctor had told him': he may have known; trails off"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "皮 is used both for the handle's leather and for the wallet's leather",
+   "subtext": "すられた = was picked from a pocket, the day before"
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji already knows who; a nudge to the player"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "rhetorical question",
+   "register_shift": null,
+   "idiom_or_pun": "朝飯前 = a piece of cake",
+   "subtext": null
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Saiga",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aiko's companion with a private grudge against Kuki"
+  },
+  {
+   "line_id": "0060",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'almost certainly': keep the hedge"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

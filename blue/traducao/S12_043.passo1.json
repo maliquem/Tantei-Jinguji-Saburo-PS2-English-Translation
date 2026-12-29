@@ -1,0 +1,81 @@
+{
+ "summary": "Shinjuku Station West Exit, at night. Jinguji drifts here with the crowd, buys cigarettes, goes through the usual recap and plan boxes, move menu, save prompt. Descriptions: bright traffic circle, noise of people and cars, the station joined to a department store, buses and taxis, tour buses.",
+ "tone_profile": "Dry narration; busy, bright, a city that does not sleep. Mild irony about how many people are out now the rain has stopped.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "drifting",
+   "pacing_hint": "arrives carried by the crowd"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0012",
+   "mood": "light",
+   "pacing_hint": "buying cigarettes (or not enough money)"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0101",
+   "mood": "brooding",
+   "pacing_hint": "settled recap and plan boxes; Zippo click lost in traffic noise"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0171",
+   "mood": "neutral",
+   "pacing_hint": "move menu, save prompt"
+  },
+  {
+   "start_line_id": "0172",
+   "end_line_id": "0194",
+   "mood": "bustling",
+   "pacing_hint": "descriptions: lights, noise, the station, the traffic circle, highway buses"
+  }
+ ],
+ "invariants": [
+  "Narration by Jinguji only.",
+  "The West Exit has cigarette vending machines nearby (unlike the park).",
+  "Everyone seems grateful the rain has stopped in the middle of the rainy season (0176).",
+  "Real place names stay in usual English (Shinjuku, West Exit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "人の流れに身を任せ = letting the crowd carry him",
+   "subtext": "he has no goal"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "the crowd",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "梅雨の最中 = in the middle of the rainy season",
+   "subtext": "thankful that it stopped raining"
+  },
+  {
+   "line_id": "0177",
+   "resolved_subject": "a long-established camera store chain",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "老舗のカメラ店 = a long-established camera shop",
+   "subtext": "no brand named; keep it generic"
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "the taxis",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "終電 = the last train",
+   "subtext": "taxi count peaks around the last train"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,58 @@
+{
+ "summary": "Shinjuku Station West Exit rotary, daytime in rain: taxis and buses packed, smoking musings about the town's mutual indifference. Menu to Central Park, Yodobashi, Gamou's apartment, save; targets: surroundings, station buildings, rotary, highway buses.",
+ "tone_profile": "Wistful, wry; city noise as an orchestra; the loner's comfort in anonymity.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "atmospheric",
+   "pacing_hint": "crowded rotary; empty pack variants"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0100",
+   "mood": "reflective",
+   "pacing_hint": "smoking in the din; indifference as the town's rule"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0157",
+   "mood": "calm",
+   "pacing_hint": "menu: park, police station, apartment, save"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0180",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, station buildings, rotary, buses"
+  }
+ ],
+ "invariants": [
+  "The homeless who collect cardboard here are underground because of the rain (0159-0161).",
+  "Station-building rooftops become beer gardens in this season (0166-0167).",
+  "Taxis outnumber highway buses in the rain; walking might be faster (0174).",
+  "Reflection: mutual indifference is the unspoken rule of this city; he chose it for that (0097-0099).",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0090",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "カタギ = civilians (honest working folk, vs yakuza/underworld)",
+   "subtext": "He feels the gap between busy workers and himself; keep as 'civilian' register carefully (here 'ordinary working people')."
+  },
+  {
+   "line_id": "0097",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "暗黙のルール: unspoken rule. Not a complaint; he likes it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

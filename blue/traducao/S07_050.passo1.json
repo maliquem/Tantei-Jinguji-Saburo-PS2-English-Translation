@@ -1,0 +1,129 @@
+{
+ "summary": "Evening/night outside Sawaguchi's apartment building in Ichigaya after the visit. Jinguji leaves with his gains, plans to report to SO-WHAT, returns to the building; empty-pack lines with no shop nearby; smoking beside the rain-chilled, silent residential street; a thought-summary where he pieces the case together (the tape is only fragments, the other Eddie fan with the boat Apocalypse seems too much of a coincidence); menus; descriptions of surroundings, building, entrance and shrubs.",
+ "tone_profile": "Dry, lonely, damp; reflective rather than comic; direct thoughts in present tense where he reasons. No quotes on thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "tired, purposeful",
+   "pacing_hint": "leaving, deciding to organize the facts for SO-WHAT"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0014",
+   "mood": "resigned",
+   "pacing_hint": "no vending machine nearby (fixed lines)"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0080",
+   "mood": "resolute",
+   "pacing_hint": "reused monologues"
+  },
+  {
+   "start_line_id": "0081",
+   "end_line_id": "0089",
+   "mood": "quiet, damp",
+   "pacing_hint": "smoking in the silent rain-chilled residential street"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0147",
+   "mood": "tense, thoughtful",
+   "pacing_hint": "pieces fall into place; suspicion of the Apocalypse man"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0157",
+   "mood": "neutral",
+   "pacing_hint": "destination menu"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0180",
+   "mood": "observant",
+   "pacing_hint": "look-at: street, building, entrance, shrubs"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The apartment building (マンション) is a concrete-walled, no auto-lock block; Sawaguchi lives here.",
+  "The tape from Sawaguchi is only fragmentary; the lead left is the other Eddie fan (a man who is clearly not a civilian and owns a boat called 'Apocalypse'); this lead is for tomorrow (Hayama).",
+  "Jinguji's suspicion in 0145 is a question, not a fact: he asks whether the man who killed Gamou is involved. Keep it a question.",
+  "Rain and the early-summer rainy season; cold evening."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He will first sum up what he has so as to report the investigation's progress to SO-WHAT."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Silence loud enough to ring in his ears feels unsettling to someone used to Shinjuku's din."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「天と地の差」 = a world of difference (heaven and earth)",
+   "subtext": null
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'堤の言っていた' = the one Tsutsumi mentioned: another devoted Eddie fan; the thought runs on through 0144 as one sentence."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「符丁が合いすぎる」 = the signs/clues match too neatly",
+   "subtext": "Links Eddie-fan + yakuza look + boat named after Revelation with the man who killed Gamou. Keep as a worried question."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'推理' = the Deduction menu (notebook); he says it is better to deduce and sum up."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reply to choosing 'Go Inside': his purpose here is done; he needn't see Sawaguchi again."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「巨大な墓石」 = like a giant gravestone",
+   "subtext": "0169 'ominous, isn't it' (縁起でもないか) is a self-correcting aside."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

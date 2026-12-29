@@ -1,0 +1,79 @@
+{
+ "summary": "Study search: Notebook (with a hidden password XLEE), File, Ashtray, Table Lamp, Chair, Desk, File again (reused). He copies the progress of cases from his pocket notebook here; his handwriting looks like code.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "dry, self-aware",
+   "pacing_hint": "notebook: first look 0001-0003, short look 0004, third look finds XLEE (0009-0011)"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0032",
+   "mood": "wry, rueful",
+   "pacing_hint": "file left lying around; ashtray with a mountain of butts; lamp; chair"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0057",
+   "mood": "plain, repeats",
+   "pacing_hint": "desk: first look 0033-0035; the rest reuses earlier boxes"
+  }
+ ],
+ "invariants": [
+  "This is the study (書斎) desk. After each finished case he copies the investigation progress from his pocket notebook (手帳) into this big notebook (0001).",
+  "His writing is so sloppy others cannot read it; it looks like a cipher (0003-0004).",
+  "Hidden text in the notebook: {c2}XLEE{c0} (0010) is a bonus-menu password, ASCII capitals; he has no idea what he meant by it (0011).",
+  "The File holds material for a past case; it was barely useful and was never put away (0013-0015).",
+  "He uses the ashtray heavily; right now it is clean (0019-0023)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "This block is the study; the first target is the Notebook (the desk notebook), not his pocket 手帳."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "手帳 = the pocket notebook; ノート = the notebook on the desk. Keep the two apart.",
+   "subtext": null
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＸＬＥＥ is a password: write XLEE in plain ASCII, keep the {c2}…{c0} marks, do not explain.",
+   "subtext": null
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He treats it as his own private cipher he cannot remember; no hidden meaning for the player to decode."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "割と = rather; mild fondness",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

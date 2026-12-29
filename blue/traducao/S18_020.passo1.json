@@ -1,0 +1,212 @@
+{
+ "summary": "Genda's bare room in his Nishi-Shinjuku apartment house, scene of the death. Arrival variants, no smoking inside, the shared progress thoughts of the Genda inquiry (0017-0047, reused by '=' in every S18 block), menus, and the deduction monologue (0085-0101): the crime-scene photo left no room for a killer between body and wall; the autopsy found cancer throughout Genda's body; the leather on the knife handle matches Kuki's stolen card case; the knife and the scar hidden by the calendar line up; the scar's height matches Genda's heart. Room targets (surroundings, window, TV, shelf) are melancholy: a tidy, empty room of a man with nothing.",
+ "tone_profile": "Somber, terse, building to a quiet click of understanding; Jinguji thinking aloud in short sentences. Room descriptions are low, sad, slightly self-mocking. Past tense narration; direct thought in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "grave anticipation",
+   "pacing_hint": "arrival; 0001 breaks off before the word 'suicide'"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0084",
+   "mood": "restless, focused",
+   "pacing_hint": "smoking branches and progress thoughts by stage; each pair stands alone"
+  },
+  {
+   "start_line_id": "0085",
+   "end_line_id": "0101",
+   "mood": "revelation building",
+   "pacing_hint": "deduction: list the facts one by one, then the two self-corrections, ending on 'his heart'"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0135",
+   "mood": "melancholy",
+   "pacing_hint": "menus, then slow room descriptions"
+  }
+ ],
+ "invariants": [
+  "Do not say 'suicide' anywhere in this block: 0001 and 0093 break off on purpose; the word comes only in S18_032/0185.",
+  "Facts of the deduction: the crime-scene photo shows body and wall too close for anyone to stand between them; the autopsy (at a university hospital, heard today) found cancerous tumors; Genda was riddled with cancer and had little time left; the leather wrapped on the murder knife is the same as Kuki's business card case, pickpocketed before the incident.",
+  "The scar on the wall was hidden by the calendar; its position and size matter; knife and scar are joined by a straight line; the key is the scar's height against the height of Genda's heart.",
+  "Two different sounds: the loud noise (thud) the landlord heard in the night = the moment of death, when Kuki was NOT there; the footsteps the landlord heard = Kuki arriving at Genda's room.",
+  "0043-0045 and 0047: before revealing everything Jinguji calls 'that person', one of 'the members who devised this plan', and then goes to talk with 'them'. Keep who it is unnamed.",
+  "腫殤 is a typo for 腫瘍: tumor."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "源田は・・・ trails off: he suspects Genda killed himself but won't say it yet. Keep the cut-off ('Genda…')."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Revisit variant: he has already finished examining the room; nothing more to find."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Genda (passive: riddled with)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "腫殤 is a typo: read it as 'tumor'. 侵されていた = eaten away / riddled with tumors. 九鬼の容疑 = the charge against Kuki."
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He dislikes working on Kuki's orders (Kuki is his client from the detention house) but won't drop the case."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの人物 = 'that person': deliberately unnamed. He calls ahead to arrange the meeting at the Lifeboat."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "この計画を考えた、あのメンバー = one of / those members who thought up this plan (メンバー can be singular or plural). Stay vague; 0047 says 'them'."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "事件の全貌 = the whole picture of the case; he has it, but keeps it to himself."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Jinguji (his first question)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "現場の写真 = the crime-scene photo(s). 犯人 = 'the killer' as everyone assumed; the point is that no one could have stood there."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今日聞いた = what Miyoshi told him today. 大学病院での検死 = the autopsy done at a university hospital (not said which)."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "すられていた = had been pickpocketed (not 'lost'). Do not name the thief here."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "the knife and the scar",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": "climax of the thought",
+   "idiom_or_pun": "見えない糸 (an invisible thread, the cliché of fate) corrected to 直線 (a straight line, literal geometry)",
+   "subtext": "Keep the self-correction: 'not an invisible thread — a straight line!' The knife's handle was braced in the wall."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "音 = the noise (the thud) the landlord heard at night, not the footsteps; it explains how the stabbing happened with nobody between wall and Genda."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "その大きな音 = that loud thud. Kuki was not in the room when it happened: he arrived later (0097)."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-correction continues into 0100: 'Genda's height… no… the height of his heart!' Keep both steps."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "the room",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "So neat and empty it feels inhuman: dramatic irony (a dying man had put his life in order). Jinguji doesn't know yet; don't hint more than the text."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Genda (guessed)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0119-0122 are innocent guesses (new tenant? odd man? didn't care for things? no money?). Keep them as idle speculation."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "テレビデオ = trade name for a TV with built-in VCR",
+   "subtext": "A TV/VCR combo; 'what people call a TV-video' can stay as a gentle aside."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "古い時計 on the shelf = an old clock, not a wristwatch."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-mocking: the old shelf makes him feel he's getting old himself."
+  }
+ ],
+ "model_used": "claude-opus"
+}

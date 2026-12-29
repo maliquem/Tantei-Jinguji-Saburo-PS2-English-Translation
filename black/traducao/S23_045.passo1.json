@@ -1,0 +1,37 @@
+{
+ "summary": "Kumano's quiz, photo choice: he asks which of four photos (upper left, upper right, lower left, lower right) fits the place, in two variants (first time, and retry).",
+ "tone_profile": "Short quiz prompts, Kumano's familiar bluster.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "procedural",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "The right answer, from S23_047/0046, is the upper-right photo: it shows the shrine (神社). The other three photos are not described in this text (S23_046 playground, S23_048 station, S23_049 street are the other photo sets by choice list).",
+  "Two variants of the same prompt: 0000-0001 (first time, asks 'which place there', then 'from these four photos') and 0006 (shorter). Keep the choice names Upper Left, Upper Right, Lower Left, Lower Right identical in both."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "そこにある = in what the cipher indicated (the place already worked out)",
+   "subtext": "Follows the place-name question."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": "選んどくれ = please pick",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,64 @@
+{
+ "summary": "Another corner of Shinjuku Central Park (west side), dark under rain clouds. Same variants, menu to entrance/south/north, targets: surroundings, payphones, benches, ashtray.",
+ "tone_profile": "Quiet and a little rueful; smoker's small comforts and a dated payphone.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "atmospheric",
+   "pacing_hint": "rain clouds darken the shade"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0011",
+   "mood": "dry",
+   "pacing_hint": "no cigarettes"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0096",
+   "mood": "wry",
+   "pacing_hint": "job reminders (copies) and idle smoking"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0152",
+   "mood": "calm",
+   "pacing_hint": "menu to entrance/south/north, save"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0171",
+   "mood": "observational",
+   "pacing_hint": "targets: surroundings, payphones, benches, ashtray"
+  }
+ ],
+ "invariants": [
+  "Payphones: two different types side by side; only phone cards or 10-yen coins work; Jinguji once got burned by that (0160-0161); he has barely used payphones since getting a cell phone (0162).",
+  "Benches have attached ashtrays: a rare comfort for smokers (0169-0171).",
+  "The homeless usually seen in the park are not there (0156).",
+  "The target (灰皿) already has the English 'Ashtray'.",
+  "Smoking lines: 'The pack was empty...' and 'I lit a cigarette.' are the series' fixed lines; the rest are one-box variants shown at random or by game state, each must stand alone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I got hurt because of this once': a past mishap implied (no change/card when he needed a call). Do not invent details."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "肩身の狭い = smokers who feel squeezed out; ashtrays are a welcome sight."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

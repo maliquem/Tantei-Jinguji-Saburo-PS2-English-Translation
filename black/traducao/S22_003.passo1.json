@@ -1,0 +1,42 @@
+{
+ "summary": "Study: window, oil heater, general-books shelf.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0014",
+   "mood": "wry",
+   "pacing_hint": "Kabukicho view; heater; shelf of books he gets lost in"
+  }
+ ],
+ "invariants": [
+  "The study window overlooks Kabukicho."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キリのもの = ones he read once and stopped",
+   "subtext": "Wording: books he's read once and mostly forgotten."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "キリがない = 'there's no end to it'",
+   "subtext": "Pun on 'endless' with the previous box."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

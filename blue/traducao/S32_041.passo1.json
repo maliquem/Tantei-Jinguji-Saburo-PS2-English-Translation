@@ -1,0 +1,60 @@
+{
+ "summary": "Light switch (he decides not to turn on the lights; it would cause trouble later), phone stand (must get closer; then an answering-machine phone sits silent and he feels watched by it).",
+ "tone_profile": "Tense, hushed, clinical: Jinguji alone in the dark with the body, thinking like a detective; short sentences, dry understatement, unease under the calm.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "tense",
+   "pacing_hint": "menu in the dark; the silent phone personified"
+  }
+ ],
+ "invariants": [
+  "Setting: Gamou's apartment, dark, rainy night. Jinguji was knocked out, woke beside Gamou's body, and is searching before calling the police. He will not turn on the light and wants to leave no traces.",
+  "Gamou is dead (shot with a pistol); who did it and why stay unknown. Jinguji does not know why he himself was left alive. Do not guess the culprit.",
+  "The people who hit Gamou and Jinguji left and shut the door behind them; the door was open when Jinguji came in.",
+  "Same object = same English name in every box and every block (targets shared across S32_040-064).",
+  "The phone has an answering-machine function.",
+  "He doesn't turn on the light.",
+  "Pause prompt: 戻る leads to 'time to call the police'; 戻らない leads to 'let me look a bit more first'. Keep the choice labels identical to S32_021."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same pause prompt as S32_040 0000-0005."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks of phones as noisy; a silent one feels strange."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "固唾を飲んで見守る = watch with bated breath.",
+   "subtext": "Personification: the mute phone seems to watch him."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Under this pressure even the phone seems to monitor him; paranoia."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

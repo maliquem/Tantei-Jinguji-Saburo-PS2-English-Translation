@@ -1,0 +1,94 @@
+{
+ "summary": "In front of Yodobashi Police Station, two days after Gamou's death. Jinguji went there while trying to shake off bad memories of being held as a suspect. Free-roam set with police-station flavor: Kuki must not see him, Kuma would get in trouble; descriptions of the entrance and the police shield with 'SHYD' on it.",
+ "tone_profile": "Uneasy and wry; the station is a place he used to enter casually and now can't.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "uneasy",
+   "pacing_hint": "arrival; empty pack"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0120",
+   "mood": "dry, self-conscious",
+   "pacing_hint": "smoking in front of a police station, plan variants"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0152",
+   "mood": "neutral",
+   "pacing_hint": "items and menus; refusal to go inside"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0173",
+   "mood": "heavy, wry",
+   "pacing_hint": "surroundings, station, entrance, shield"
+  }
+ ],
+ "invariants": [
+  "Two days have passed since the incident (Gamou's murder); the killer is still free and the station is tense.",
+  "Jinguji was held there as a suspect for 'a whole day' (0162, kept even though other scenes say half a day).",
+  "He does not go inside: Kuki must not see his face, and it would cause Kuma trouble again (Kuki forbade contact with Kumano). 'Kuma' = 熊さん.",
+  "Destination labels: Go Inside, Shinjuku Central Park, Shinjuku Station, West Exit, In Front of the FM Building, Somewhere Else, Cancel.",
+  "The shield bears the letters {c2}SHYD{c0}: copy letter by letter, unexplained."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「その場面が行われた場所」 = the place where it (his detention) happened: the police station."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「また熊さんに迷惑がかかる」",
+   "subtext": "Kuki ordered him to stay away from Kumano. 熊さん = Kuma."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「出直そう」 = 'I'll come back later'",
+   "subtext": "出直す is in the original, so 'come back later' is right here."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "the police",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「犯人が捕まるまでの間」",
+   "subtext": "'Until the culprit is caught' = Gamou's killer; do not say who or imply Jinguji."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「容疑者として捕まった」",
+   "subtext": "Held/detained as a suspect; avoid 'arrested' as a formal charge."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "the shield",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ジュラルミン製の防護盾」 = duralumin riot shield",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

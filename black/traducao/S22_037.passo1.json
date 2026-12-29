@@ -1,0 +1,65 @@
+{
+ "summary": "Whole first-floor survey: Chair, Table, Bookshelf, Stairs, Door, Refrigerator, Sink, Computer, Printer, Youko's Desk, Whiteboard, Map. Almost all reused; new text only for Computer, Printer and small variants.",
+ "tone_profile": "Dry first-person noir, Jinguji alone in his own office; short plain sentences, mild self-mockery, concrete nouns. One object per target; first look (caso 0) is fuller, repeat look (caso 1) is a short variant, so each must stand alone. Targets and buttons are plain menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0050",
+   "mood": "plain, reused",
+   "pacing_hint": "furnishing boxes copied from earlier blocks"
+  },
+  {
+   "start_line_id": "0051",
+   "end_line_id": "0056",
+   "mood": "idly curious, then dry",
+   "pacing_hint": "computer: sticky notes with phone numbers; he owns only one PC"
+  },
+  {
+   "start_line_id": "0057",
+   "end_line_id": "0063",
+   "mood": "admiring, self-deprecating",
+   "pacing_hint": "printer: Youko uses it a lot"
+  },
+  {
+   "start_line_id": "0064",
+   "end_line_id": "0078",
+   "mood": "plain, reused",
+   "pacing_hint": "desk, whiteboard, map"
+  }
+ ],
+ "invariants": [
+  "The office has only one computer; Youko is its main user; he sees no need for more for now (0054-0056).",
+  "Several sticky notes with phone numbers are stuck on the monitor; he does not know whose they are (0052-0053). Do not name a place or person.",
+  "Youko uses the latest inkjet printer often; he rarely does; he feels he should learn it so he is not looked down on (0058-0061)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0053",
+   "resolved_subject": "phone numbers of 'somewhere' (どこだか)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He truly does not know whose; vague 'some place'."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "必要に迫られてから = only when forced by need.",
+   "subtext": "Dry shrug about being behind the times."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "馬鹿にされない程度に = well enough not to be mocked (by Youko).",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,112 @@
+{
+ "summary": "Second deduction board (Hazuki's phone). Three questions: (1) is she mixed up in a crime (right: Low); (2) why is her phone off (right: her father won't stop calling; wrong: she wants to ignore Nanami, she's watching a movie); (3) where is she in the daytime (right: No Idea; wrong: School, A Friend's House). The right 'No Idea' leads to the plan: stake out the shops in Higashi-Shinjuku and ask the clerks to help.",
+ "tone_profile": "Jinguji thinking aloud in the present tense, dry and practical. Wrong answers get a short rebuttal and 'recall what was said and think it through properly'; the right ones get a short explanation. Board labels are one clipped line each.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "weighing",
+   "pacing_hint": "Q1: High is rejected, Low is confirmed"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0022",
+   "mood": "reasoning",
+   "pacing_hint": "Q2: three wrong reasons rejected, father's calls confirmed"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0038",
+   "mood": "reasoning toward a plan",
+   "pacing_hint": "Q3: school and friend's house rejected, the plan to stake out Higashi-Shinjuku"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0049",
+   "mood": "label",
+   "pacing_hint": "board headers"
+  }
+ ],
+ "invariants": [
+  "Q1 right: the chance Hazuki is caught up in a crime is Low. Reason: she told Nanami 'I'm safe, don't worry' and answered the phone twice without a change in manner; if in danger she would ask for help.",
+  "Q2 right: the phone is off because her father keeps calling. Fact: Director Ninomiya said he calls every five minutes; Nanami said she could not be reached for about five hours; assume the phone is switched off, not out of range. Wrong: she wants to ignore Nanami (she answered twice before); she is watching a movie (five hours is too long).",
+  "Q3 right: No Idea (can't be pinned down). Wrong: School (Ninomiya said she isn't going); friend's house (friends are students; they are at school on weekdays).",
+  "Her friends are all students; she is moving from friend to friend; probably staying with junior-high classmates, since the same high school is awkward; she dislikes shutting herself in; she will go where she is comfortable: the shops in Higashi-Shinjuku.",
+  "Board labels match menu words: High, Low, Her father won't stop calling, She wants to ignore Nanami, She's watching a movie, School, A Friend's House, No Idea."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "事件性",
+   "subtext": "'Whether it involves a crime such as a kidnapping'."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Hazuki",
+   "addressee": "Nanami",
+   "register_level": "quoted line",
+   "register_shift": null,
+   "idiom_or_pun": "無事でいるから大丈夫",
+   "subtext": "Her reassurance to Nanami: 'I'm safe, so I'm fine'; Jinguji quotes it in Japanese quotes."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Out of range' is possible; he proceeds on the assumption the phone is switched off."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rebuttal: she picked up twice before, so there is no reason to suddenly start doing this; recall what was said."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "いい加減、嫌気がさして",
+   "subtext": "'Fed up' with calls every five minutes; a touch of sympathy for the Director."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is said to be staying from friend's house to friend's house; he doubts she would sit in a house on a weekday daytime."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She will probably never go back to school (she would be taken home), so she likely stays with junior-high classmates."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Pretending to go to school, parting from her friends, wandering the town'; at a time like this she goes to a place she knows."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

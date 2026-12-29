@@ -1,0 +1,177 @@
+{
+ "summary": "The 'Saburo Jinguji' quiz: 15 questions (8 about earlier games, then 7 about characters and Shinjuku), each with 4 answer choices, then a score screen. Perfect score gives the new password BACC. Low scores get a comic 'sing this song' lyric box with timing codes.",
+ "tone_profile": "Cheerful game-show host in desu/masu, light teasing ('well, well...'), gentle scolding for low scores; the lyric box is a goofy karaoke song in casual speech.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "upbeat",
+   "pacing_hint": "Heading, rules, first question."
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0052",
+   "mood": "playful quiz",
+   "pacing_hint": "Questions 1-8 on earlier games: header box naming the game, question box, choices."
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0095",
+   "mood": "playful quiz",
+   "pacing_hint": "Questions 9-15 on characters and Shinjuku."
+  },
+  {
+   "start_line_id": "0096",
+   "end_line_id": "0132",
+   "mood": "teasing then congratulating",
+   "pacing_hint": "Score by score responses, from gentle ribbing to a prize."
+  },
+  {
+   "start_line_id": "0133",
+   "end_line_id": "0136",
+   "mood": "neutral",
+   "pacing_hint": "Password reveal, closing heading, menu."
+  }
+ ],
+ "invariants": [
+  "Rules: first 8 questions come from past games; total 15; aim for all correct.",
+  "Q1 (Central Park): which of these can NOT be picked up in Shinjuku Central Park? Choices: knife, string/cord, ring, lighter. The ring, the cord and the lighter were found in the park (main story); the knife is the one that cannot be found. Keep the four choices distinct and the answer derivable.",
+  "Q2 (Yokohama): Eva's home country? Choices: Baraga Republic, Bamos Republic, Bacarat Republic, Baraka Republic. Correct: Baraka (S39_029 names the Republic of Baraka). The wrong ones are sound-alikes; keep them as near-misses.",
+  "Q3 (Dangerous Duo): the circuit Jinguji and Youko went to. Choices: Tsukuba Circuit, Suzuka Circuit, Twin Ring Motegi, Fuji Speedway. Correct: Suzuka (S39_029).",
+  "Q4 (As Time Goes By): the dog Jinguji looked after. Choices: Tarou, Boro, Chibi, Zuta. The right answer is not given in this file.",
+  "Q5 (Unfinished Report): what can be done in the action parts. Choices: boxing, race, car chase, training. Correct not given in this file; 'boxing' is the same word as in Q10 (pre-filled).",
+  "Q6 (At the End of the Dream): what appears in Miki Nagata's commands. Choices: touch cheek (頬さわる), touch hair (髪さわる), touch ear (耳さわる), stroke nose (鼻さする). Note the last verb differs (さする); keep the oddity if it is the answer-giveaway; the right answer is not stated in the file.",
+  "Q7 (Before the Lamp Goes Out): the foreign country Jinguji and Youko went to. Choices: Furukia (invented-sounding), Switzerland, Germany, Austria. Correct: Austria (S39_030).",
+  "Q8 (Innocent Black): which painting is NOT hung in the vice-director's office. Choices: The Scream, The Gleaners, Soft Watches, The Clothed Maja. The right answer is not given in this file.",
+  "Q9: the name of Jinguji's father. Choices 春彦, 晴彦, 治彦, 波留彦: all are read Haruhiko; they differ only in kanji. The question cannot work in English as it stands; pass 2 needs a decision (different romanizations or another distinguishing device). Flag to her.",
+  "Q10: Jinguji's sport in university: basketball, boxing, soccer, wrestling. Correct: boxing (the lighter/ boxing facts in the main series; 0063 is pre-filled from 0031).",
+  "Q11: Youko's university major: economics, foreign languages, business administration, psychology. Correct not given here.",
+  "Q12: Kumano's blood type: A, B, O, AB. Correct: O (character file).",
+  "Q13: what Imaizumi calls himself (his verbal habit): ワシ, アタシ, アタイ, ジブン. Correct: アタシ. This question is about Japanese first-person pronouns and cannot work in English as written (the bible makes Imaizumi's アタシ a plain 'I'). Needs her decision (replace with a question about another trait or recreate).",
+  "Q14: Miyoshi's career path after university: graduate school, part-time job, civil servant, pharmaceutical company. Correct not given here (she is a forensics officer, so civil servant is plausible but unconfirmed).",
+  "Q15: which station name near Shinjuku does not exist: Kita-Shinjuku, Shinjuku-sanchome, Tochomae, Nishi-Shinjuku-gochome. Likely correct: Kita-Shinjuku (the other three are real subway stations); this file does not state it.",
+  "Score messages: 0 to 3 points: sorry, you don't know Jinguji yet (0099-0100 shared; 0104, 0106, 0108 pre-filled); 4 to 6: 'hmm...'; 7 to 11: 'so close to perfect'; 12 to 14: 'so close, N more'; 15: congratulations, new password BACC as ＢＡＣＣ in {c2} (ASCII BACC).",
+  "Lyric box 0102: countdown '3 2 1' then a goofy song: Jinguji's name is Jinguji, cool; 'I'm a beauty and cool, Youko'; 'we solve the case'; 'hey hey, don't forget me (Kumano, ワシ)'. Each kana carries an {xfeNN} timing code that stays attached to its syllable; the English must keep every code once each in a usable position (karaoke timing).",
+  "Pre-filled: Q10 choice 0063, score lines 0104/0106/0108, 0112, 0114, 0118/0120/0122/0124, 0135/0136."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0006",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "拾えないものはなに？ = what can't be picked up?",
+   "subtext": "A negative question: the answer is the thing NOT found in the park."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "婚約者 = fiancee; バラガ/バモス/バカラ/バラカ = near-sound-alike nation names (Baraga, Bamos, Bacarat, Baraka)",
+   "subtext": "The distractors are deliberate sound-alikes; keep them close in sound."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "永田美貴のコマンド = Miki Nagata's commands (the touch/ask commands in game 6)",
+   "subtext": "The nose option uses a different verb (さする, stroke), not さわる."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "フルキア = invented-sounding country name next to real ones",
+   "subtext": "Treat as a fake name; romanize Fulkia or similar."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "副院長室 = vice-director's office; 掛けられていない絵 = painting not hung",
+   "subtext": "Paintings: The Scream (Munch), The Gleaners (Millet), Soft Watches (Dali; usual English title The Persistence of Memory), The Clothed Maja (Goya; Spanish La Maja Vestida). Use one consistent title policy."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "春彦, 晴彦, 治彦, 波留彦",
+   "subtext": "All Haruhiko by reading; only kanji differ. Flag for pass 2."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "口癖で自分の事をなんと呼ぶ？ = what does he call himself, as a verbal habit?",
+   "subtext": "ワシ/アタシ/アタイ/ジブン are first-person pronouns; English has one 'I'. Flag for pass 2 (needs her decision)."
+  },
+  {
+   "line_id": "0085",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "大学院 = graduate school; 公務員 = civil servant; 製薬会社 = pharmaceutical company",
+   "subtext": "Which one is correct is not shown here."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "実際にはない駅名 = a station name that doesn't actually exist",
+   "subtext": "Likely answer Kita-Shinjuku; the three others exist. Keep station names consistent with the subway riddle (S15)."
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "わかっていないようですねぇ = 'it seems you don't understand yet, hmm' (playful condescension)",
+   "subtext": "Gentle roasting; keep the trailing ellipsis."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "a singing trio (Jinguji, Youko, Kumano)",
+   "addressee": "the player",
+   "register_level": "comic song",
+   "register_shift": null,
+   "idiom_or_pun": "かっこいい ぞ〜; びじ〜んで クールな ようこ〜; おいおい ワシのことわすれないでおくれよ〜",
+   "subtext": "A parody theme song: Jinguji brags he is cool, Youko calls herself a cool beauty, Kumano (ワシ) complains 'hey, don't forget me'. Each syllable has its {xfe..} timing code; the English version needs the same number of codes in the same order."
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "うーん、おしい = 'so close!'",
+   "subtext": "Counts down how many are left to 15."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "the host",
+   "addressee": "the player",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "{c2}ＢＡＣＣ = BACC",
+   "subtext": "Reward password; copy in ASCII, no explanation; box begins with an empty line and long spaces."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

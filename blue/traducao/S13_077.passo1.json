@@ -1,0 +1,53 @@
+{
+ "summary": "At Yabunaka's door in daylight: nobody home, nameplate, intercom, meter and window. Jinguji notes the punks are not around today.",
+ "tone_profile": "Dry detective routine; short deductions.",
+ "beats": [
+  {
+   "start_line_id": "S13_077_0000",
+   "end_line_id": "S13_077_0098",
+   "mood": "arrival, relief, menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "S13_077_0099",
+   "end_line_id": "S13_077_0120",
+   "mood": "routine inspection",
+   "pacing_hint": "flat"
+  }
+ ],
+ "invariants": [
+  "Yabunaka seems not to be in; the meter barely moves and the window shows nobody.",
+  "Entering someone's room uninvited is a crime, so he does not go in.",
+  "The nameplate reads Yabunaka; Jinguji notes the punks (チンピラ) from before are absent today."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S13_077_0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「今日は・・・」",
+   "subtext": "Trailing opener; 0001 completes the thought: today the punks aren't here (implies they were here on an earlier visit)."
+  },
+  {
+   "line_id": "S13_077_0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「今や、こんな物を見てもあてにはならない」",
+   "subtext": "A resident can just stop using electricity to fake being out (0115)."
+  },
+  {
+   "line_id": "S13_077_0119",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「空き巣」",
+   "subtext": "Peering through windows could get him mistaken for a burglar."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

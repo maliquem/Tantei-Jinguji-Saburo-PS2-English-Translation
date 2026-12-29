@@ -1,0 +1,27 @@
+{
+ "summary": "Handle: a handle prompt 'Shall I look inside?' with choices Examine / Cancel; the same prompt appears at the beginning of the block.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "plain, procedural",
+   "pacing_hint": "question and two choices"
+  }
+ ],
+ "invariants": [
+  "The only content is the question 'Shall I look inside?' with Examine / Cancel; it reuses S22_060 0010 wording."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Handle = a drawer or door pull: the target name is just 'Handle'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,126 @@
+{
+ "summary": "In front of Yodobashi Police Station at night. He arrives (dodging spray from cars) or leaves the station; cannot light up comfortably in front of police, but there is an ashtray by the guardrail. Menus (go in, Central Park, Gamou's place, West Exit), then descriptions of surroundings, the station (a city that never sleeps, ties with yakuza since the postwar black markets), the entrance and the riot shield.",
+ "tone_profile": "Rainy night, uneasy; the police building weighs on a man who smokes under its nose; dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "wet, uneasy",
+   "pacing_hint": "arrival / leaving"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0011",
+   "mood": "wry",
+   "pacing_hint": "can't smoke here; empty pack"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0086",
+   "mood": "wry",
+   "pacing_hint": "shared thoughts"
+  },
+  {
+   "start_line_id": "0087",
+   "end_line_id": "0141",
+   "mood": "guilty, humorous",
+   "pacing_hint": "smoking in front of a police station; ready boxes"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0157",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0158",
+   "end_line_id": "0179",
+   "mood": "heavy, observational",
+   "pacing_hint": "building and shield descriptions"
+  }
+ ],
+ "invariants": [
+  "0000: the cars splash water as he walks past them; he is not driving.",
+  "'Yodobashi Police Station' is the same as the map label elsewhere.",
+  "Narrator is Jinguji (ore), past tense, dry and tired. Branches are not read in sequence: each box must stand alone.",
+  "Series phrases are filled in (ready): 'The pack was empty…', 'I lit a cigarette.', 'Well… Now what…', 'Not right now.'. New smoking/empty-pack variants keep the same dry voice and never repeat a stock line.",
+  "Shared boxes (=) from S02_028 recur in every block: Imaizumi hired Jinguji for a background check on Gamou (deputy underboss, out of prison); places Gamou might frequent: his apartment in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the Pink Angels hostess club. Same English everywhere.",
+  "Kumano (Kuma) was cold on the phone; Jinguji will meet him tomorrow. Do not explain why he is distant.",
+  "Menu labels with the same Japanese are the same English in every block (park, station, Gamou's place, West Exit, Kabukicho, Toutensou, Pink Angels, In Front of Koma Theatre, Quit)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He dodges spray thrown up by cars (on foot) and reaches the front of the station."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "立ち煙草",
+   "subtext": "Smoking while standing in the street is not praised, 'and it is in front of a police station'."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "An ashtray by the guardrail means smoking is allowed; 'but…' the police presence spoils it."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Taxis slow down here, not only because it is night: the building's presence does it."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "不夜城",
+   "subtext": "'a city that never sleeps' used for the station: it is a sleepless place like Kabukicho."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "百戦錬磨の男達",
+   "subtext": "Since the black-market days after the war Shinjuku has been tied to yakuza, so there are seasoned (battle-hardened) men everywhere; ambiguous whether cops or gangsters: keep both readings open."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Behind the doors lies the world the public does not usually see, 'the kind shown on TV specials'."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shield against shooting incidents 'a few times a year'; keep plain."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

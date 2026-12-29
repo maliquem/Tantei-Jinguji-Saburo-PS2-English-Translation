@@ -1,0 +1,87 @@
+{
+ "summary": "Lifeboat office. Jinguji talks to Mika about the pamphlet, her work, the bag and the found ring; she teases him and later apologizes for Chau and the others and asks him to forgive them. Room descriptions.",
+ "tone_profile": "Mika bright, teasing, sincere under it; Jinguji casual and a little flustered.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0090",
+   "mood": "light, teasing",
+   "pacing_hint": "short exchanges per item"
+  },
+  {
+   "start_line_id": "0101",
+   "end_line_id": "0138",
+   "mood": "calm",
+   "pacing_hint": "descriptions of the office"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0154",
+   "mood": "earnest, then upbeat",
+   "pacing_hint": "Mika apologizes, then perks up"
+  }
+ ],
+ "invariants": [
+  "Mika is a volunteer with another job; she apologizes for the five attacking him and asks him to forgive Chau and the others.",
+  "Jinguji is not angry at them (0149-0151).",
+  "The bag is a woman's bag he bought in an antique shop and gave to nobody; the ring was found, not a gift.",
+  "He does not say he suspects the Lifeboat staff; Mika knows nothing about the attack details (0018-0019)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0049",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual teasing",
+   "register_shift": null,
+   "idiom_or_pun": "気がある",
+   "subtext": "'Are you into me?' playful, not serious."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "いい品はいい",
+   "subtext": "'A good thing is just good': brand doesn't matter."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "普通に働いていれば",
+   "subtext": "'If I worked a normal job' she says she cannot afford it, since the group is volunteer-based."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Chau and the others (the five)",
+   "addressee": "Jinguji",
+   "register_level": "casual-polite",
+   "register_shift": null,
+   "idiom_or_pun": "周さん達に襲われた",
+   "subtext": "'Chau and the others' attacked him; Mika says Chau (周さん) without title."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "the five",
+   "addressee": "Jinguji",
+   "register_level": "casual, earnest",
+   "register_shift": null,
+   "idiom_or_pun": "根はいい人達",
+   "subtext": "'Good people at heart', getting better thanks to Aiko."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "俺じゃあるまいし",
+   "subtext": "Self-mocking: he is the messy one, so a messy office has to be about work."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

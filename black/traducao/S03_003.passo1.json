@@ -1,0 +1,34 @@
+{
+ "summary": "Reception room at home/office: light, smoking lines, items and details of the sofa; mostly ready.",
+ "tone_profile": "Quiet and domestic; Youko's taste is praised.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "quiet",
+   "pacing_hint": "description and smoking"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0060",
+   "mood": "routine",
+   "pacing_hint": "item texts and object descriptions"
+  }
+ ],
+ "invariants": [
+  "Spare cigarettes are not kept here; they are in the main room (the office).",
+  "Youko has good taste; the sofa has stayed clean."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "(thought)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has to go to the office for cigarettes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

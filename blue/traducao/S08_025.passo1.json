@@ -1,0 +1,62 @@
+{
+ "summary": "Front of Koma Theatre in Kabukicho, where street musicians may gather; he wonders if any plays sax. Vending machine and smoking lines, shared recap thoughts (= S08_015), neon thoughts (= S08_023). Map choices, save prompt. Descriptions: the plaza ringed by cinemas lit at night, film posters, drunks and women who work in the district, couples.",
+ "tone_profile": "Dry, relaxed, observational; lightly wistful about not having time for movies.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "searching",
+   "pacing_hint": "Arrival and the street-musician idea"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0065",
+   "mood": "idle",
+   "pacing_hint": "Smoking, shared recap, neon thoughts"
+  },
+  {
+   "start_line_id": "0117",
+   "end_line_id": "0145",
+   "mood": "calm, lightly wistful",
+   "pacing_hint": "Descriptions: plaza, cinemas, signs, people"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense.",
+  "Boxes 0015-0054 are the shared recap thoughts (= S08_015/0022-0061); 0056-0063 = S08_023/0058-0065 (neon).",
+  "The plaza by the Koma Theatre is calm compared with the rest of Kabukicho."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「路上ミュージシャン」 = street musicians",
+   "subtext": "A place where they might gather."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "Doubtful that anyone plays sax here."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「取分け」 = especially",
+   "subtext": "Calm even for Kabukicho."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「それどころではない」 = no time for that",
+   "subtext": "He would like a movie but is busy."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「この街で働いている女性達」 = women who work in this district",
+   "subtext": "Left vague (hostesses implied, not said)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

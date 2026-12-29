@@ -1,0 +1,77 @@
+{
+ "summary": "Kumano shows the cipher memo and explains the rules of the quiz: the cipher gives a place and a date/time; time uses 1-12 with no AM/PM; a map of the Shinjuku area names the districts used; four photos (his own staged ones) show the four candidate places; first pick the place, then the exact meeting spot within it.",
+ "tone_profile": "Kumano expounds with relish; Jinguji and Youko react drily.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "explanatory",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0018",
+   "mood": "comic",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0022",
+   "mood": "explanatory",
+   "pacing_hint": "moderate"
+  },
+  {
+   "start_line_id": "0023",
+   "end_line_id": "0025",
+   "mood": "dummy",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "The memo mixes kanji, katakana and the alphabet and encodes both the place and the date/time; do not confuse them.",
+  "Time: only 1 to 12, no AM or PM.",
+  "Step 1: choose, among four places shown in photos, the one the cipher means. Step 2: say where exactly in it (e.g. in a park, in front of the slide).",
+  "The photos were prepared by Kumano and do not show real scenery, but they contain everything needed; the map shows the district names that appear in the cipher; he will explain a photo briefly if asked.",
+  "Example of a meeting spot: in front of the aquarium at Sunshine in Ikebukuro.",
+  "Joke: Jinguji asks when Kumano set up the photos; Kumano shouts that this is not to be poked at."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0012",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji / Youko",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = to start with",
+   "subtext": "Not 'for now'."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Kumano",
+   "addressee": "both",
+   "register_level": "jovial",
+   "register_shift": null,
+   "idiom_or_pun": "池袋のサンシャインの水族館前 = in front of the aquarium at Sunshine City, Ikebukuro",
+   "subtext": "Real landmark; keep specific."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "dry, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "いつの間にそんな写真を用意したんだ？ = when did you ever set these up?",
+   "subtext": "Meta joke about the staged photos."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "bluster",
+   "register_shift": null,
+   "idiom_or_pun": "シャーラップ = Shut up (mock English)",
+   "subtext": "Comic."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

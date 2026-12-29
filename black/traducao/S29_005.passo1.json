@@ -1,0 +1,69 @@
+{
+ "summary": "Profiles of Manga Castle's manager Joujima and clerk Yukari Higashiyama.",
+ "tone_profile": "Light and affectionate with small comic touches.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "light, comic",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0017",
+   "mood": "light, teasing",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0019",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Joujima: 36, Apr 4, blood B; manga-cafe manager; left a big company five years ago on a voluntary-retirement offer, tempted by the severance, and opened the cafe with it; loves manga, shoujo most, and cries over them; finds modern shoujo too extreme; happiest reading on the job with a store drink; his main worry is the falling attendance at his monthly review meeting for regulars.",
+  "Yukari: 20, Oct 21, blood AB; Saitama high school; studies at a welfare vocational school while working at the cafe; sends warm looks at manager Joujima hoping to be hired; shy but bold about what she likes; jumps to conclusions and often troubles others; still waiting for a destined person."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Joujima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "退職希望者を募る = a company call for voluntary retirees; 目が眩んで = dazzled by the amount",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Joujima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "評論会 = a regulars' review/critique gathering",
+   "subtext": null
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Yukari; the 'warm gaze' is aimed at Joujima",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a crush played lightly; do not state romance more clearly than the original"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Yukari",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "恋に恋して、早２０年 = in love with the idea of love for 20 years; plays on her age 20",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

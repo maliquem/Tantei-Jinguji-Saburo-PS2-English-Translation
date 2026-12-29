@@ -1,0 +1,79 @@
+{
+ "summary": "Files of Eiichirou Tsutsumi (44, Jan 29, O, music director) and Tadao Sawaguchi (42, Sep 2, A, jazz critic): Tsutsumi the successful director who secretly loves 70s folk, especially Garo's 'Gakusei-gai no Kissaten'; Sawaguchi the proud, courteous critic and former drummer who loves women (not men), is picky and single, and has his Italian greyhound groomed daily.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Light, gently teasing.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "warm",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0015",
+   "mood": "comic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0018",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Tsutsumi: music director. Sawaguchi: jazz critic.",
+  "Tsutsumi 44; Jan 29; O. Sawaguchi 42; Sep 2; A.",
+  "Tsutsumi: also works on songs of a famous talent; wanted to be a musician but felt his skill had limits and switched; secretly loves 70s folk; favorite: Garo's 'Gakusei-gai no Kissaten' (0005-0006).",
+  "Sawaguchi: writes for jazz magazines; a drummer who collected recordings and became a critic (0011); now very proud as a pro (0012); courteous and old-fashioned, good aesthetic sense (0013); 'often misunderstood, but his romantic interest is women' (0014); likes beauty in women and in art, so his standards are high and he stays single; dog: Italian greyhound 'Mitchem' (ミッチェム君), trimmed daily (0015).",
+  "Sawaguchi is a man (decided). Do not make the 0014 line a joke at his expense."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "７０年代フォークソング = 70s folk songs",
+   "subtext": "a secret love"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "『学生街の喫茶店』（ガロ） = the song title, by the group Garo",
+   "subtext": "a song title: curly quotes per bible"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Sawaguchi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "だが = 'but' ties to his critic status",
+   "subtext": "pride is now very high"
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Sawaguchi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勘違いされがち = people tend to get the wrong idea",
+   "subtext": "clarifies that his interest is women"
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ミッチェム君 = the dog's name with 君 (Mitchem; kana could also be Mitchum)",
+   "subtext": "君 is affectionate; drop it in English"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

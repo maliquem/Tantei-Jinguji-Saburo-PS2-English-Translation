@@ -1,0 +1,40 @@
+{
+ "summary": "In front of Koma Theatre, empty plaza in the rain. Smoking with the shared monologue, move menu, targets (passersby and others, mostly ready).",
+ "tone_profile": "Quiet, rain-emptied, dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0122",
+   "mood": "neutral",
+   "pacing_hint": "arrival, smoking (0014-0066 = S19_005), menus"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0149",
+   "mood": "observational",
+   "pacing_hint": "targets"
+  }
+ ],
+ "invariants": [],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "young people",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "座り込んでいる = sit around on the ground",
+   "subtext": "Usually there, gone today."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Koma Theatre",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stage shows with famous actors draw crowds at certain hours."
+  }
+ ],
+ "model_used": "claude-opus"
+}

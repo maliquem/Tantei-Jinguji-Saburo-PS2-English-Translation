@@ -1,0 +1,147 @@
+{
+ "summary": "At the door of Sawaguchi's apartment 701: ringing the intercom, repeat visits with growing annoyance and later warmth, door/mailbox/lock/electric meter/nameplate observations, and Sawaguchi himself (appears at the door). Jinguji must not reveal his job and decides to Insist or Hold Off. Sawaguchi speaks in an affected, theatrical camp register (a man).",
+ "tone_profile": "Comic tension: a fussy, vain man and a patient detective. Sawaguchi's lines are camp (word choice, not a caricature); Jinguji is polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "wary",
+   "pacing_hint": "arrival at the door; second attempt"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0139",
+   "mood": "dry",
+   "pacing_hint": "smoking variants, items, secret recording"
+  },
+  {
+   "start_line_id": "0140",
+   "end_line_id": "0150",
+   "mood": "resolute",
+   "pacing_hint": "menus: Insist / Hold Off; phone refusal"
+  },
+  {
+   "start_line_id": "0151",
+   "end_line_id": "0202",
+   "mood": "observant, comic",
+   "pacing_hint": "door, mailbox, lock, intercom, nameplate, electric meter"
+  },
+  {
+   "start_line_id": "0203",
+   "end_line_id": "0216",
+   "mood": "tense, comic",
+   "pacing_hint": "Sawaguchi's mood ladder from irritated to welcoming"
+  }
+ ],
+ "invariants": [
+  "Sawaguchi is a man with affected, theatrical speech (decided); use camp wording, never 'she'. He says 私 and ～わよ/～のよ endings.",
+  "Jinguji must not reveal he is a detective to Sawaguchi (0109-0111) and must not show items before stating his business (0112).",
+  "He introduces himself via Tsutsumi of TOKYO JAZZ FM; Sawaguchi's reply: 'Anyone Tsutsumi sends is trouble'.",
+  "Sawaguchi's mood ladder over repeat visits: annoyed -> grudging -> 'I'll hear you out' -> eager and flattering (0216).",
+  "The unknown 'voice' at the intercom (声) is Sawaguchi; the narration says 'a man's voice, but the tone…'.",
+  "Menu: 聞き込む = Insist, やめておく = Hold Off; 外に出る = Go Out; やめる = Cancel.",
+  "Mysterious mark under the nameplate = burglar gang marks (窃盗団) or salesman marks; he will check his own nameplate."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「長期で旅行などには行っていない」",
+   "subtext": "Logic: the mailbox is not full of newspapers or flyers, so Sawaguchi has not been away for long; so he is probably home."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「ピッキング」 = lock-picking",
+   "subtext": "Detective's habit: judging the lock type; then he scolds himself for worrying about others' locks."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Sawaguchi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「聞こえたのは男の声だが、声音が」",
+   "subtext": "A man's voice, but the tone is camp; do not describe it as female."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "camp, irritated",
+   "register_shift": null,
+   "idiom_or_pun": "「いい加減にしてよ」",
+   "subtext": "'Enough already.' Camp softeners (わね, わよ) show in word choice, not in pronouns."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「窃盗団やセールスマンによるもの」",
+   "subtext": "Marks left to record a house's situation; burglars would be serious."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "monologue",
+   "register_shift": null,
+   "idiom_or_pun": "「探偵のイロハ」 = the ABCs of detective work",
+   "subtext": "「居留守」 = pretending to be out; the electric meter spinning shows power use, so someone is home."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「シナを作っている」 = affecting a coquettish manner",
+   "subtext": "A man who acts coquettish by nature; do not imply a woman."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "camp, brusque",
+   "register_shift": null,
+   "idiom_or_pun": "「ロクなのじゃなさそう」 = 'nothing good'",
+   "subtext": "He expects trouble from anything Tsutsumi sends."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "camp, haughty",
+   "register_shift": null,
+   "idiom_or_pun": "「あなたのせいで機嫌が悪い」",
+   "subtext": "He blames Jinguji for his mood and wants him gone."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "camp, grudging",
+   "register_shift": null,
+   "idiom_or_pun": "「お願いを聞いてあげるかどうかは別」",
+   "subtext": "Will talk a little longer but promises nothing."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Sawaguchi",
+   "addressee": "Jinguji",
+   "register_level": "camp, delighted",
+   "register_shift": null,
+   "idiom_or_pun": "「話が合いそう」",
+   "subtext": "Top of the ladder: he thinks Jinguji is a kindred spirit."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,121 @@
+{
+ "summary": "Deduction board on Takehiko's death: Abe wanted to treat Takehiko and was standing by because he knew he would be brought in; he mistook another emergency patient for him and Fujisaki refused the handover. An accomplice must have steered Takehiko to the hospital; Mitsuki protected the staffing agency; the death was poison (no wounds). Implies serial insurance murders run by an organization, with Abe only signing certificates.",
+ "tone_profile": "Jinguji's private thinking: dry, clipped, self-checking. Past-case facts as 'I was told'; deductions in plain present; wrong picks answered with a mild self-rebuke. Longest, most speculative chain; keep hedges ('probably', 'must').",
+ "beats": [
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "analytic",
+   "pacing_hint": "Abe on the day Takehiko died"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0027",
+   "mood": "analytic",
+   "pacing_hint": "Abe was standing by; what happened that night; self-reproach"
+  },
+  {
+   "start_line_id": "0028",
+   "end_line_id": "0043",
+   "mood": "dark",
+   "pacing_hint": "who Abe needs; murder; Mitsuki as accomplice"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0066",
+   "mood": "dark",
+   "pacing_hint": "what Mitsuki shielded; mastermind; Abe's suicide"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0076",
+   "mood": "resolved",
+   "pacing_hint": "method: poison"
+  }
+ ],
+ "invariants": [
+  "Right answers: Wanting to Treat Takehiko; Was Standing By; Accomplice; Staffing Agency; Poisoning.",
+  "Fujisaki called Abe's wish to take Takehiko something that never normally happens; Fujisaki declined to hand over, so Abe only explained to the family.",
+  "Abe was on night duty on 26/1 because he was waiting for Takehiko; this is Jinguji's inference, hedged.",
+  "Takehiko is one of four patients brought in similarly; insurance-payout murders; probably organized.",
+  "Mitsuki is probably an accomplice for Takehiko's case only; each case likely has its own beneficiary like her.",
+  "Her sham-marriage confession and claim that she got Takehiko the Nitta job were lies; Nobu's account is to be trusted.",
+  "Abe likely only wrote death certificates; his suicide is probably a murder to destroy evidence; a mastermind exists (unnamed).",
+  "Fujisaki says nothing suspicious about the death; no external wounds point to drugs or poison."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence ends with ・・・; the options complete it."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Fujisaki, Abe",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "藤崎助手 = assistant Fujisaki (Jinguji's way of naming him)",
+   "subtext": null
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (self)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Regret that he did not investigate more thoroughly at the time; keep wry, not melodramatic."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": "bitter",
+   "idiom_or_pun": null,
+   "subtext": "Anger at being fooled; she cried convincingly."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "モノ = a thing/entity (not 人)",
+   "subtext": "Deliberately vague: the thing she protected is the staffing agency; keep it as 'something' until the choice appears."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Mitsuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She confessed to a sham marriage to cover that the agency is an insurance-murder outfit, calling the agency a marriage broker."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Abe...no, it can't be' about the mastermind; he is a tool who just writes certificates."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "unknown killer",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abe's suicide may be murder; hedged as 'would mean'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,681 @@
+{
+ "summary": "Bar Kasumi. Arrival variants: an early visit after his release in the Gamou case (Kasumi worried; the police questioned them; 'looks like I was framed'), and Kasumi alone teasing him (Manami out with friends). Long ready section of item talk (card, photo, Django matchbook, Eddie's song, records, bags, watch, netsuke). Bar and sister targets. Daytime drink scene: Kasumi pours 'the usual' on the house and asks advice for 'a friend' who can't confess to the person she loves; the friend is plainly herself and the person is Jinguji, who doesn't see it. Manami later notices her sister acting strange and calls him dense. Drink menu.",
+ "tone_profile": "Warm, gentle, lightly comic; Kasumi soft and polite with veiled feeling; Manami bubbly and teasing; Jinguji kind but oblivious. Past tense narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0032",
+   "mood": "relief / light teasing",
+   "pacing_hint": "arrival variants; each branch alone"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0400",
+   "mood": "light banter",
+   "pacing_hint": "smoking and item talk, quick exchanges"
+  },
+  {
+   "start_line_id": "0401",
+   "end_line_id": "0561",
+   "mood": "cozy",
+   "pacing_hint": "bar and sister descriptions"
+  },
+  {
+   "start_line_id": "0562",
+   "end_line_id": "0622",
+   "mood": "tender, veiled confession",
+   "pacing_hint": "slow, hesitant; Kasumi's pauses matter"
+  },
+  {
+   "start_line_id": "0623",
+   "end_line_id": "0656",
+   "mood": "light comedy",
+   "pacing_hint": "drink menu; Kasumi flustered, Manami teasing"
+  },
+  {
+   "start_line_id": "0657",
+   "end_line_id": "0761",
+   "mood": "cozy",
+   "pacing_hint": "jukebox and drinks, mostly ready"
+  }
+ ],
+ "invariants": [
+  "In the advice scene Kasumi never says the friend is herself, nor who the loved one is; keep her cover thin but intact. Jinguji never catches on.",
+  "Choices are Jinguji's advice/answers and must be parallel: 告白するべき / 無理する事はない; 気まずくなる / そうはならない; おかわりを頼む / 様子を見る.",
+  "It is daytime (昼から): Kasumi offering a drink at midday, on the house, is unusual.",
+  "0003 (both sisters in front of him) and 0004 (Manami not here) are alternatives depending on who is present: not read in sequence."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Manami",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Variant of 0003 for when Manami is absent: 'She didn't seem to be in right now, but Kasumi's sister Manami ran it with her.'"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ハメられた = framed: the Gamou murder (early-game branch of this bar block)."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'…I see. That's a relief.' Quiet, real concern."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Manami",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Manami's not around today, huh…'"
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "teasing",
+   "idiom_or_pun": null,
+   "subtext": "'Am I not enough on my own?' Half a joke (0032), half not."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": "flustered",
+   "idiom_or_pun": null,
+   "subtext": "Stammers: 'N-no, not at all.'"
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "the card",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yeah, though the address hasn't changed…'"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "the matchbook's bar (Django)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She recognizes the place from the matchbook: a bar known for real jazz (0128); she only heard of it from a customer (0130)."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji (made it?)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "それ = the cute item he shows (not named); 0146: he dodges; 0147: someone else made it."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "the flexi disc",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "味のある色 = a color with character."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "the item",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yes. But what is it, exactly?'"
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "the flexi disc",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Can you really play music on something this flimsy?'"
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "the record",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "おじさん = 'old man/mister', the word Manami uses to tease Jinguji",
+   "subtext": "レコードのおじさん = 'an old geezer of a record' (older than she is). Find a playful English equivalent ('a granddaddy of a record')."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "the computer",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "innocent jab",
+   "idiom_or_pun": null,
+   "subtext": "'Oh my. And the computer?' He has none; hence his silence."
+  },
+  {
+   "line_id": "0178",
+   "resolved_subject": "the bag",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opens the gift/jealousy thread (0180-0183)."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "the bag",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He doesn't know the maker, but it's a nice bag."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No, it's not like that…' (also = in 0188)."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "the recipient",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "veiled jealousy",
+   "idiom_or_pun": null,
+   "subtext": "Such an expensive present: 'she can't be just an acquaintance, can she?'"
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "the watch",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Released about twenty years ago."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "netsuke",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The old days… how long ago?'"
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yes, it gave me a little start.'"
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "the netsuke",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "猿回し = monkey trainer",
+   "subtext": "'Oh, is that a monkey trainer?'"
+  },
+  {
+   "line_id": "0402",
+   "resolved_subject": "the bar",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The dim room settles him; he could lose track of time."
+  },
+  {
+   "line_id": "0405",
+   "resolved_subject": "Kasumi and Manami",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sisters are a big part of the draw, of course."
+  },
+  {
+   "line_id": "0560",
+   "resolved_subject": "Kasumi",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her singular air has a strange charm."
+  },
+  {
+   "line_id": "0562",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Here you are… The usual, right?'"
+  },
+  {
+   "line_id": "0563",
+   "resolved_subject": "Kasumi",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "昼から酒をすすめる = unusual for her to offer a drink in the daytime."
+  },
+  {
+   "line_id": "0564",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "playful",
+   "idiom_or_pun": null,
+   "subtext": "'What if I said it's on me today?' (she wants something)."
+  },
+  {
+   "line_id": "0566",
+   "resolved_subject": "Kasumi's acquaintance (herself)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "hesitant",
+   "idiom_or_pun": null,
+   "subtext": "私の知り合い = 'a friend of mine' troubled in love: transparently herself. 相談に乗って = would you give some advice."
+  },
+  {
+   "line_id": "0567",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not sure his opinion will help, but he'll listen."
+  },
+  {
+   "line_id": "0568",
+   "resolved_subject": "the friend",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "前々から好きな人 = someone she has loved for a long time; can't bring herself to confess. Avoid a pronoun for the loved one ('that person')."
+  },
+  {
+   "line_id": "0569",
+   "resolved_subject": "the friend",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "But she does want that person to know how she feels."
+  },
+  {
+   "line_id": "0570",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice prompt: what should she do?"
+  },
+  {
+   "line_id": "0571",
+   "resolved_subject": "the friend",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: she should confess (tell them). Parallel with 0602 'no need to force it'."
+  },
+  {
+   "line_id": "0572",
+   "resolved_subject": "the friend",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "So as not to regret it later, she should tell."
+  },
+  {
+   "line_id": "0574",
+   "resolved_subject": "the friend",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Her fear: if the other person isn't interested, things get awkward between them."
+  },
+  {
+   "line_id": "0575",
+   "resolved_subject": "the loved one",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Depends on what kind of person the other one is."
+  },
+  {
+   "line_id": "0576",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "the real question",
+   "idiom_or_pun": null,
+   "subtext": "'What if it were you, Mr. Jinguji?' i.e. if someone confessed to you: she is asking about herself."
+  },
+  {
+   "line_id": "0577",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice prompt: how would it be (for me)?"
+  },
+  {
+   "line_id": "0578",
+   "resolved_subject": "things between them",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: it would get awkward. Parallel with 0581 'it wouldn't'."
+  },
+  {
+   "line_id": "0579",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'…It would get awkward, I suppose.' Kasumi's 'I see' (0580) hides her hurt."
+  },
+  {
+   "line_id": "0581",
+   "resolved_subject": "things between them",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: it wouldn't (get awkward)."
+  },
+  {
+   "line_id": "0583",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Surprised, yes, but not awkward; he'd be glad. Unknowingly encouraging her."
+  },
+  {
+   "line_id": "0584",
+   "resolved_subject": "the friend",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'But what if she gets turned down…'"
+  },
+  {
+   "line_id": "0585",
+   "resolved_subject": "the friend",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Then that's that; at least she can move on."
+  },
+  {
+   "line_id": "0587",
+   "resolved_subject": "Kasumi",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Oblivious: 'Kasumi, what's wrong…?'"
+  },
+  {
+   "line_id": "0590",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He breaks the moment by asking for a refill."
+  },
+  {
+   "line_id": "0591",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "startled",
+   "idiom_or_pun": null,
+   "subtext": "'…Oh, yes.' Pulled out of her thoughts."
+  },
+  {
+   "line_id": "0593",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Here you are…'"
+  },
+  {
+   "line_id": "0595",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No, I should thank you… That helped.' (for 'my friend')."
+  },
+  {
+   "line_id": "0597",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: wait and see (say nothing). Parallel with 0589 'Ask for Another'."
+  },
+  {
+   "line_id": "0599",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks his advice was useless; she denies it (0600)."
+  },
+  {
+   "line_id": "0602",
+   "resolved_subject": "the friend",
+   "addressee": null,
+   "register_level": "label",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Choice: no need to force it."
+  },
+  {
+   "line_id": "0603",
+   "resolved_subject": "the friend",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I don't think she needs to push herself.' 0604: Kasumi agrees, deflated."
+  },
+  {
+   "line_id": "0605",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After the advice: thanks; then Manami bursts in (0607)."
+  },
+  {
+   "line_id": "0607",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Jinguji! Welcome!' (Manami says Jinguji without Mr.)"
+  },
+  {
+   "line_id": "0613",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami, then Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He asks Kasumi, in front of Manami, what she was about to say; she backs off (0614)."
+  },
+  {
+   "line_id": "0615",
+   "resolved_subject": "Manami",
+   "addressee": "both",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What? What is it?' (nosy)."
+  },
+  {
+   "line_id": "0617",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Changing the subject: 'Another one?'"
+  },
+  {
+   "line_id": "0619",
+   "resolved_subject": "the friend",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Irony: 'Tell your friend to hang in there.' He is unknowingly talking to her."
+  },
+  {
+   "line_id": "0621",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Later visit: just offering a refill; 0622 he declines politely."
+  },
+  {
+   "line_id": "0628",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Please don't overdo it.'"
+  },
+  {
+   "line_id": "0647",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Manami asks what's going on; he starts to tell her about the 'friend' (0648)."
+  },
+  {
+   "line_id": "0649",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "flustered",
+   "idiom_or_pun": null,
+   "subtext": "お、おかわり = stammering, she cuts him off with a refill so he won't tell Manami. Keep the stammer."
+  },
+  {
+   "line_id": "0650",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Declines: drinking too much in the daytime isn't good."
+  },
+  {
+   "line_id": "0651",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "flustered",
+   "idiom_or_pun": null,
+   "subtext": "'O-of course, you're right.'"
+  },
+  {
+   "line_id": "0652",
+   "resolved_subject": "Kasumi",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Sis, why are you in such a rush?'"
+  },
+  {
+   "line_id": "0653",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "polite",
+   "register_shift": "flustered",
+   "idiom_or_pun": null,
+   "subtext": "'N-no, it's nothing…'"
+  },
+  {
+   "line_id": "0654",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Manami: her sister is acting strange today."
+  },
+  {
+   "line_id": "0656",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "exasperated",
+   "idiom_or_pun": null,
+   "subtext": "鈍い = dense, clueless: Manami sees what he doesn't."
+  }
+ ],
+ "model_used": "claude-opus"
+}

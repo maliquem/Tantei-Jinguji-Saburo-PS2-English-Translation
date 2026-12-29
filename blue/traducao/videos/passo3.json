@@ -1,0 +1,145 @@
+{
+ "EVENT_002": {
+  "approved": true,
+  "issues": [],
+  "summary": "Reads as one slow, lyrical thought; list of three kept; title unchanged. Approved."
+ },
+ "EVENT_003": {
+  "approved": true,
+  "issues": [],
+  "summary": "Bourbon order and the unnamed Pegasus man match passo1 (no origami, no Toba). Voice is dry Jinguji. Approved."
+ },
+ "EVENT_004": {
+  "approved": true,
+  "issues": [],
+  "summary": "Checked: Gamou is not said to be dead, 'and on top of that' stays open, echoes 'The worst…' and the hunch lines. Approved."
+ },
+ "EVENT_005": {
+  "approved": true,
+  "issues": [],
+  "summary": "Kuki and Kumano memories reuse the game's English (S03_017_0216, S03_021_0164); motives limited to Kuki and Kuma. Approved."
+ },
+ "EVENT_006": {
+  "approved": true,
+  "issues": [],
+  "summary": "Youko never speaks, only named; 'something is missing' matches S05_006_0183; 'illusion' matches S10_016_0019. Approved."
+ },
+ "EVENT_007": {
+  "approved": true,
+  "issues": [],
+  "summary": "Short and quiet; Kumano speaks, Jinguji answers only in thought. Approved."
+ },
+ "EVENT_008": {
+  "approved": true,
+  "issues": [],
+  "summary": "Culprits stay anonymous ('they'); two hypotheses in parallel; 'dying message' per glossary. Approved."
+ },
+ "EVENT_009": {
+  "approved": false,
+  "issues": [
+   {
+    "inicio": 60.167,
+    "kind": "glossary",
+    "detail": "'a pale horse' is the Revelation wording, but the game renders the same 蒼ざめた馬 as 'the Pale Horse' (S08_039_0239: 'The name of the one who rides the Pale Horse is Death.') and the glossary locks The Pale Horse. Echo must match.",
+    "fix": "Behold… the Pale Horse has appeared.\nThe name of the one who rides it is… Death!",
+    "blocks_approval": true
+   }
+  ],
+  "summary": "One glossary slip: the Revelation line says 'a pale horse' while the game (S08_039_0239) and the glossary lock 'the Pale Horse'. Fix given. Rest is accurate: Toba unnamed, both 'Sorry to disappoint' lines identical, 'Revelation, chapter six, verse eight' matches the game."
+ },
+ "EVENT_010": {
+  "approved": true,
+  "issues": [],
+  "summary": "Toba's mock-polite turn at 42.8 and 49.1 comes through; Jinguji dry; no contradiction with S08_039_0250. Approved."
+ },
+ "EVENT_011": {
+  "approved": true,
+  "issues": [],
+  "summary": "Play-acting vs. real pain is kept ambiguous; Chau's scripted lines are plain; Emiko speaks of herself in third person. Approved (speaker doubts at 61.3, 64.0, 67.1 stay open as in passo1)."
+ },
+ "EVENT_012": {
+  "approved": false,
+  "issues": [
+   {
+    "inicio": 24.8,
+    "kind": "glossary",
+    "detail": "'Pale Horse…?!' drops the locked article ('Nunca só Pale Horse'). 'The Pale Horse?!' is 16 letters: 19.2 letras/s in 0.83 s. Extending the end to 26.0 (next entry starts 26.067) gives 13.3 letras/s; mede 0 warnings with the fix.",
+    "fix": [
+     24.8,
+     26.0,
+     "The Pale Horse?!"
+    ],
+    "blocks_approval": true
+   }
+  ],
+  "summary": "Only problem: 24.8 'Pale Horse…?!' lacks the locked article. 'The Pale Horse?!' needs 16 letters in at least 0.94 s, so the end is stretched from 25.633 to 26.0 (next entry starts 26.067; 0.37 s after the line, within the 0.5 s allowed). Rest fine."
+ },
+ "EVENT_013": {
+  "approved": true,
+  "issues": [],
+  "summary": "Checked: 事務所 = the Lifeboat office (the game has a Lifeboat office where Mika works: S10_036, S11_055). 'Mika told me at the Lifeboat office' is correct. Youko polite with Jinguji ('Boss'), casual with Aiko; going back is a plan, never coming back a possibility. Approved."
+ },
+ "EVENT_015": {
+  "approved": true,
+  "issues": [
+   {
+    "inicio": 42.0,
+    "kind": "naturalness",
+    "detail": "'I follow.' reads as translated; Imaizumi is loose and friendly. 16.7 letras/s, under the limit.",
+    "fix": "If that's what the old man wants, I'll follow.\nI'd die happy!",
+    "blocks_approval": false
+   }
+  ],
+  "summary": "Accurate and in voice. One small stiffness: Imaizumi's 'I follow' sounds translated; optional fix."
+ },
+ "EVENT_016": {
+  "approved": true,
+  "issues": [],
+  "summary": "Checked: 手前 = Gamou ('He came to us himself… his bosses'), not 'you'. APOCALYPSE, neocons, Samurai of New York, go to ground and X-Day all match the game's English. Toba's offer, Jinguji's 'I could be the same' and the mirrored 'A total fool.' work. Approved."
+ },
+ "EVENT_017": {
+  "approved": true,
+  "issues": [],
+  "summary": "Hearsay kept ('I hear'); the unforgivable line is not spelled out; subject of the second half is Aiko, as in passo1. Approved. (S39_022_0013 words it differently from a different Japanese phrase, so no echo is required.)"
+ },
+ "EVENT_018": {
+  "approved": true,
+  "issues": [],
+  "summary": "Both 刺し違える/差し違える give the same idea; nothing added beyond the Japanese. Approved."
+ },
+ "EVENT_019": {
+  "approved": true,
+  "issues": [],
+  "summary": "Echoes 'parasite' and 'turn a blind eye' match S03_017; Kumano's speech has the right blustering, fatherly voice; Togashi's lines are clear. Approved."
+ },
+ "EVENT_020": {
+  "approved": true,
+  "issues": [],
+  "summary": "Two short lines, nothing added; song not named. Approved."
+ },
+ "EVENT_022": {
+  "approved": true,
+  "issues": [],
+  "summary": "Short, matches S20_003_0120 'Youko…'; does not anticipate that she stays. Approved."
+ },
+ "EVENT_024": {
+  "approved": true,
+  "issues": [],
+  "summary": "Subject of the opening fragment is left implied as in the Japanese; woman not named. Approved."
+ },
+ "EVENT_032": {
+  "approved": true,
+  "issues": [],
+  "summary": "One sentence split in two by the source timing; as good as it gets without adding a subject. Approved."
+ },
+ "EVENT_033": {
+  "approved": true,
+  "issues": [],
+  "summary": "'Never forgive' (x3) and 'I love you' (x2) kept literal; whose moves were blocked stays neutral. Approved."
+ },
+ "EVENT_034": {
+  "approved": true,
+  "issues": [],
+  "summary": "Compared by time (the TV caption 0.0-8.0 is intentionally outside passo2). 'Welcome back…' keeps the double target; echoes 'bounce back', 'Good grief…' fine. Approved."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "summary": "West Exit again, a later state in which Maeda is nearby. Standard texts plus two lines about looking at or talking to Maeda.",
+ "tone_profile": "Plain and short.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0041",
+   "mood": "plain",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "0040-0041 are verb lines: 'look at Maeda' and 'talk to Maeda' (he addresses Maeda as Maeda)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda is the former elite salaryman who now lives in Central Park; keep his bare name."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

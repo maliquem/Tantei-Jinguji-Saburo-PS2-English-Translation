@@ -1,0 +1,98 @@
+{
+ "summary": "Shinjuku Station West Exit in the rain. Narration of the crowds, station building, traffic circle, highway buses; Maeda's target boxes and small talk; hint talk 'About Ren' (Maeda's advice on handling Ren Asahina: patience, no pushing, care with words about his honor, objects with feeling move him, ask Chou).",
+ "tone_profile": "Gloomy, rainy, observational narration; Maeda is polite, educated and kind.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "gray, rainy",
+   "pacing_hint": "entry with or without Maeda; separate branches"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0243",
+   "mood": "dry, idle",
+   "pacing_hint": "smoking, items, menus; each caso is a separate branch"
+  },
+  {
+   "start_line_id": "0244",
+   "end_line_id": "0271",
+   "mood": "reflective, wry",
+   "pacing_hint": "target descriptions; three variants each"
+  },
+  {
+   "start_line_id": "0272",
+   "end_line_id": "0287",
+   "mood": "calm, friendly",
+   "pacing_hint": "Maeda target and small talk"
+  },
+  {
+   "start_line_id": "0288",
+   "end_line_id": "0306",
+   "mood": "thoughtful, advisory",
+   "pacing_hint": "hint talk 'About Ren'; speech spans boxes (open quote in each, close in the last)"
+  }
+ ],
+ "invariants": [
+  "Maeda says 'Mr. Jinguji'; Jinguji calls him Maeda.",
+  "Maeda calls Asahina 'Ren' (漣さん) and says Chou knows him.",
+  "Hint about Ren: do not press him on what he will not say; let him want to talk; explain patiently; avoid words that hurt his honor; things carrying feeling move him more than words."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0245",
+   "resolved_subject": "people passing",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "地下に潜り込んだ: most people ducked into the underground passages to escape the rain"
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "some people",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "地下に潜ればいいという問題ではない: some noticed that going underground does not solve the rain problem, so people start coming back; keep the gentle irony"
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": "Maeda",
+   "addressee": "Jinguji",
+   "register_level": "polite, educated",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "また、聞き込みでしょう: 'Another round of questions, I take it'; friendly teasing"
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Jinguji",
+   "addressee": "Maeda",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "差し入れ: a gift of food or supplies for the homeless group"
+  },
+  {
+   "line_id": "0298",
+   "resolved_subject": "Ren Asahina",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "人の名誉を傷つけたりするような言葉: words that hurt someone's honor; Ren may feel hurt even when none is meant"
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maeda points to Chou as another source who knows Ren; it works as a lead for the player"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

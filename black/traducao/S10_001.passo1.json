@@ -1,0 +1,320 @@
+{
+ "summary": "Morning at the office. Youko arrives with her hair done up and keeps touching it, hoping Jinguji will notice; he does not and reads her glum look as worry. He sends her on with the Mitsuki stakeout, says he will go alone to meet Kishi at 6, and Kumano calls with what the local station has on Takehiko's death.",
+ "tone_profile": "Light, gently comic with Youko (his obliviousness, her hurt); then flat, factual police talk with Kumano; Kumano old-fashioned and fatherly.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "uneasy then relieved",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0067",
+   "mood": "routine, wry",
+   "pacing_hint": "shared smoking boxes"
+  },
+  {
+   "start_line_id": "0068",
+   "end_line_id": "0120",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text, one line each"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0145",
+   "mood": "oblivious comedy turning to plan-making",
+   "pacing_hint": "quick exchanges, Youko goes quiet"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0173",
+   "mood": "businesslike, fatherly",
+   "pacing_hint": "Kumano reports in long boxes, Jinguji probes"
+  }
+ ],
+ "invariants": [
+  "Day is February 10: Kinoshita was killed the night of the 8th (news says early morning of the 9th, Imaizumi says 'the night before last'). The Kishi meeting is at 6 p.m.",
+  "Yokoyama is Maeda's acquaintance, a former homeless man; Jinguji asked him yesterday to get his family register extract and was told to come back after noon today.",
+  "Youko did her hair specially; Jinguji never works out why (0122-0132). Do not state a reason; her 'appointment' comes up only in S10_010.",
+  "Jinguji will go to the 6 p.m. meeting alone: Youko meeting Kishi may be dangerous, and he only needs to see Kishi's face (0139).",
+  "Youko is to keep investigating Mitsuki Kitagawa (stakeout).",
+  "Takehiko was found dead around midnight on January 26 in a park near Ninomiya General Hospital, face down, nothing unnatural at the scene, no witnesses; the 119 caller was a man, gone before the ambulance arrived (0154-0163).",
+  "Jinguji asks Kumano to keep the fire department's recording of the 119 call for a voiceprint test, since the caller may be the culprit (0165-0171).",
+  "Kumano's station record is the local station's (管轄の署), not his own.",
+  "Stock smoking and menu boxes (pack empty, I lit a cigarette, notebook, cell phone, camera, card, where-to, save prompt) are shared across S10 and must read the same everywhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "定時５分前 = five minutes before official start",
+   "subtext": "Youko is normally early"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual boss",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "gently teasing, not scolding"
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "starts to say 'my hair' and breaks off; embarrassed"
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "髪のセット = styling her hair, not a haircut",
+   "subtext": "true reason, but not the whole reason"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he misses the point: generic 'women take a long time getting ready'"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "apologizing for spacing out"
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Youko",
+   "addressee": "herself / half to Jinguji",
+   "register_level": "muttered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "sharp for suspects, blind about her; trails off, do not complete"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こっちの電話 = his cell phone",
+   "subtext": "the ringing one is the office phone on Youko's desk"
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite sarcasm",
+   "register_shift": "polite but barbed",
+   "idiom_or_pun": null,
+   "subtext": "he is staring at a card instead of at her; cool, pointed"
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "トゲ = a barb",
+   "subtext": "he senses it but not why"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "her hair looks fine to him"
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she looks let down; he cannot tell why"
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "何か気が付きませんか = notice anything (different)?",
+   "subtext": "she wants him to notice her hair"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "box is cut off; he does not get it"
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he reads it as worry; comic misfire"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "boss, brisk",
+   "register_shift": null,
+   "idiom_or_pun": "戸籍をもらってくる = collect Yokoyama's register extract",
+   "subtext": null
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual boss",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "protective; he only wants Kishi's face, no contact"
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "subdued",
+   "idiom_or_pun": "張り込み = stakeout",
+   "subtext": "hurt, goes along"
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he notices she is down, not why"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "ワシ = old-man 'I'; calls Jinguji 君",
+   "subtext": "phone opening, genial"
+  },
+  {
+   "line_id": "0150",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual friend",
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": null
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly cop",
+   "register_shift": null,
+   "idiom_or_pun": "管轄の署 = the station with jurisdiction",
+   "subtext": "hearsay from colleagues"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly cop",
+   "register_shift": null,
+   "idiom_or_pun": "そうだ = so I'm told",
+   "subtext": "a report relayed, not witnessed"
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "おらん = old-fashioned 'not around'",
+   "subtext": null
+  },
+  {
+   "line_id": "0160",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "期待に添えない = sorry to let you down",
+   "subtext": null
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "通報者 = the person who called it in",
+   "subtext": null
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "消防局 = fire department dispatch (it handles 119)",
+   "subtext": "he is already thinking voiceprint"
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "quick catch: the caller as the culprit"
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kumano",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "声紋判定 = voiceprint analysis",
+   "subtext": "he suspects murder; not stated outright"
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "agrees, eager to help"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

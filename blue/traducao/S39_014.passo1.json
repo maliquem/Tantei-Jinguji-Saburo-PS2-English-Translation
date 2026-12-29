@@ -1,0 +1,79 @@
+{
+ "summary": "Files of Emiko Asou (28, Sep 23, AB, former jewelry sales clerk) and Kenichi Yabunaka (23, Jan 3, O, unemployed), Lifeboat members: Emiko the kleptomaniac with a suspended sentence who reunited with her old friend Aiko; Yabunaka, a street-gang leader who stabbed a rival leader to death counting on the Juvenile Act, lost his gang and came to the Lifeboat.",
+ "tone_profile": "Character file: third-person profile, plain and friendly, light dry humor; present tense for habits, past for background. Sympathetic, plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "sympathetic",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0018",
+   "mood": "blunt",
+   "pacing_hint": "steady"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0021",
+   "mood": "menu",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Labels 氏名 (name), 職業 (occupation), 年齢 (age), 誕生日 (birthday), 血液型 (blood type) are colored {c2}...{c0}: keep the marks once each around the English labels. Furigana in parentheses gives the reading; in English show the name once, given name first. Emiko Asou: former jewelry sales clerk. Kenichi Yabunaka: unemployed.",
+  "Emiko 28; Sep 23; AB. Yabunaka 23; Jan 3; O.",
+  "0003 and 0014 = S39_013/0021 (a 'member of Shinjuku Lifeboat' line), supplied.",
+  "Emiko: parents divorced in her childhood; she turned delinquent and met Aiko then (0004); stealing began then (0005); takes goods from her own shop, pickpockets, lifts bags (0006); not for money but to fill an emptiness in her heart, i.e. love (0007); got a suspended sentence through leniency (0009); went to the Lifeboat out of anxiety, met her old friend Aiko by chance and now has counseling with her (0010).",
+  "Yabunaka: a few years ago led street gangs; counting on the Juvenile Act, stabbed a rival leader to death and went to juvenile detention (0016); his gang was taken over by juniors and the rivals hunt him; out of places to go, he ran to the Lifeboat (0018). Matches S35_009: Yabunaka's past crime is murder."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Emiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Aiko was a delinquent too in those days"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Emiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "心の隙間＝愛情 = the gap in her heart = love",
+   "subtext": "kleptomania from loneliness"
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Emiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "情状酌量 = leniency; 執行猶予 = suspended sentence",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Yabunaka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "少年法が適用される = being treated under the Juvenile Act",
+   "subtext": "deliberate and calculated; the file is blunt"
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Yabunaka",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "危ない橋を渡る = take risky chances; 駆け込む = rush in for refuge",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

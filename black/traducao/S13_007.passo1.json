@@ -1,0 +1,88 @@
+{
+ "summary": "Inside the mansion, Jinguji finds a terrified middle-aged woman, the housekeeper, who thinks he is a threat. After he shows his card and says his name, she tells him her master (Gouzou) is further in and begs him to hurry. He tells her to stay put and goes on. Stock lines for smoking, items, targets and menu.",
+ "tone_profile": "Tense and hurried. Jinguji: polite and calm with her (私-register), firm. The woman: stammering, panicked, polite.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0034",
+   "mood": "tense, functional",
+   "pacing_hint": "stock texts and her stammering lines, short"
+  },
+  {
+   "start_line_id": "0035",
+   "end_line_id": "0047",
+   "mood": "wary, sympathetic",
+   "pacing_hint": "short boxes per target"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0056",
+   "mood": "urgent, reassuring",
+   "pacing_hint": "she pleads in bursts; he answers calmly and leaves"
+  }
+ ],
+ "invariants": [
+  "The woman is the housekeeper; the label 'middle-aged woman' / 'older woman' is used until Jinguji recalls who she is (0043), then 'housekeeper'. Same person.",
+  "She calls Gouzou 旦那様 (the master); he is further in (0050).",
+  "Jinguji says he is an acquaintance of Gouzou, named Jinguji, and tells her to stay where she is; he promises to come back (0048-0053).",
+  "No one else is in the room (0036-0037); the killer is not here.",
+  "She is not an enemy; do not make her sound dangerous or hostile."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the woman",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A startled gasp on seeing someone."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "polite, panicked",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Don't come near me!' She does not know who he is yet."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "the housekeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After seeing the card: 'you really are Mr. Jinguji'."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": "the housekeeper",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He speaks politely to a stranger; he calls Gouzou 'Boss Gouzou'."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "the housekeeper",
+   "addressee": "Jinguji",
+   "register_level": "polite, panicked",
+   "register_shift": null,
+   "idiom_or_pun": "何とぞ命だけは",
+   "subtext": "'Please, just spare my life': she takes him for an attacker."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "addressee": "the housekeeper",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'Stay here for now': he plans to come back for her."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

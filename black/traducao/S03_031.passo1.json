@@ -1,0 +1,30 @@
+{
+ "summary": "Inside the vice director's office at night. Jinguji decides not to smoke (traces), notes the room mirrors the director's office, and can choose to start the search.",
+ "tone_profile": "Quiet, careful, intruder's caution.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0042",
+   "mood": "caution",
+   "pacing_hint": "fragments"
+  }
+ ],
+ "invariants": [
+  "He does not smoke so as not to leave traces.",
+  "The room has the same layout and desk/sofa as the director's office.",
+  "He must find the drugs Abe stole.",
+  "The spare key's job is done for now."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0038",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'People clean it for him' (source says that's what he's heard) but he might be tidy by nature; keep as hearsay"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

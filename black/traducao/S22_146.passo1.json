@@ -1,0 +1,37 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Close looks at the sake bottles, the sake barrel and the offering stand. Two states: the first look (guess) and the later one once he knows it is a shrine offering.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "curious, light",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The bottles carry noshi paper (gift wrapping); the barrel wears a celebratory straw mat and is unopened.",
+  "The stand holds fruit, later clearly red apples, offered to the household shrine."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お神酒 = sacred sake offered to the gods",
+   "subtext": "the bottles stand in for the offering sake"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "三方 = small wooden offering stand",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

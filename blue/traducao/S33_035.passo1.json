@@ -1,0 +1,57 @@
+{
+ "summary": "Bonus case, solution of the first riddle: 3 o'clock; the minute hand points to the bear (12 o'clock), the hour hand to the cat (3 o'clock). Bear + cat = 熊猫 = panda in Chinese; the characters in order 上 and 野 read Ueno: the gang is at the pandas at Ueno Zoo. A child and mother react to Youko.",
+ "tone_profile": "Youko triumphant and smug, shouting aloud; the child's remark is a deflating gag.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "Eureka, then comic deflation",
+   "pacing_hint": "Rapid-fire reasoning then the bystanders' line"
+  }
+ ],
+ "invariants": [
+  "The time 3 o'clock picks the animals: long (minute) hand at 12 points to the bear; short (hour) hand at 3 points to the cat; the clock face order is how the characters are read: 上 then 野.",
+  "Bear + cat = panda (熊猫 reads パンダ); the characters in order spell Ueno; the gang waits at the pandas of Ueno Zoo.",
+  "Per decision 2026-12-18: recreate this riddle in English with the same logic (same answer: Ueno, the panda), consistent with S33_033/034; Opus in pass 2.",
+  "Gag: a child calls Youko 'scary sis' to Mom; Mom says 'don't look'."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "長針/短針",
+   "subtext": "Long (minute) hand = first animal, short (hour) hand = second; works because the hour hand at 3 and minute hand at 12 point to bear then cat."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊猫",
+   "subtext": "Chinese 熊猫 = panda (bear + cat); the pun does not work in English: recreate with another pair of animals/words that form the target word."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "上と野・・・上野",
+   "subtext": "Two kanji on the statues joined spell Ueno."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "child",
+   "addressee": "mother",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Child is scared of the loud woman: dry comic punchline; mother: 'Don't look.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

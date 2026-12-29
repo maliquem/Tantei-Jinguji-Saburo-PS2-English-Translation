@@ -1,0 +1,63 @@
+{
+ "summary": "Galley: an electric range (no gas on boats, explosion risk), a small spotless sink (unlike a certain detective agency), a window with a view of the neighboring boat, and two trash cans, both empty. A sticker says burnable trash.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "calm, curious",
+   "pacing_hint": "appliances"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0024",
+   "mood": "dry",
+   "pacing_hint": "trash bins"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "Both bins are empty (0016): nothing found.",
+  "The sink is spotless: 'unlike a certain detective agency' = his own office."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Electric stoves run on power from the engine generator."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jab at his own office's mess."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both bins are empty (どちらも)."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The original is garbled (ゴミがこの上には); it means the sticker on the bin says 'burnable'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

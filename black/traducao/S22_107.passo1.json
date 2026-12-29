@@ -1,0 +1,17 @@
+{
+ "summary": "Abe's room: blinds (menu only).",
+ "tone_profile": "Dry first-person noir (Jinguji, past tense for narration, present for direct thought). Room-search text: concrete, physical, one object per box; menu words plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "menu",
+   "pacing_hint": "menu-only"
+  }
+ ],
+ "invariants": [
+  "Only menu boxes: Blinds, End, Continue."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

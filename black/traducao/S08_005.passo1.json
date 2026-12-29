@@ -1,0 +1,61 @@
+{
+ "summary": "Outside and around the office building with the evening crowds far off. Jinguji weighs going back to the office against stopping at Bar Kasumi when Kuma may already be waiting.",
+ "tone_profile": "Dry, quiet. Short thoughts, a little guilty about the detour.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0036",
+   "mood": "calm, hushed",
+   "pacing_hint": "one description per box"
+  },
+  {
+   "start_line_id": "0037",
+   "end_line_id": "0049",
+   "mood": "wry, self-checking",
+   "pacing_hint": "he debates and sensibly talks himself out of the bar"
+  },
+  {
+   "start_line_id": "0050",
+   "end_line_id": "0065",
+   "mood": "routine",
+   "pacing_hint": "menus and street description"
+  }
+ ],
+ "invariants": [
+  "Jinguji has agreed to meet Kuma (熊さん) at the office; he does not know whether Kuma is there yet (0037-0038, 0041).",
+  "Going back to the office ends today's investigation (0035).",
+  "He already stopped at the bar once and should not go again (0049).",
+  "The Chinese restaurant here stays open late (0064).",
+  "Smoking and empty-pack lines are small, wry and keep the series wording; the 'I lit a cigarette' family stays identical wherever it recurs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "うち in 0045 = 'my place', the office, where Kuma is expected.",
+   "subtext": "He feels it would be rude to keep Kuma waiting."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕方ない: do not render as 'it can't be helped'; use what an American would say ('Oh, all right').",
+   "subtext": "Gives in to temptation."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dry: the wise choice is not to go."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,92 @@
+{
+ "summary": "Outside Mitsuki Kitagawa's apartment, where Youko is staking out. Youko is surprised to see him. She reports: since Mitsuki came home nothing has happened, she is probably asleep. Jinguji checks on her, teases lightly, then says he's leaving; Youko asks him not to stay too long since they'd stand out.",
+ "tone_profile": "Soft, intimate, slightly teasing; Youko professional but warm. Quiet neighborhood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "surprise",
+   "pacing_hint": "one line"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0058",
+   "mood": "smoking, menu, destination choices",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0059",
+   "end_line_id": "0074",
+   "mood": "neighborhood and apartment description",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "0075",
+   "end_line_id": "0085",
+   "mood": "report, teasing, parting",
+   "pacing_hint": "gentle, quick"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "Mitsuki came home earlier and nothing has happened since; probably sleeping.",
+  "He avoids phone calls and entering the building during the stakeout; a clash with Mitsuki would ruin everything."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "張り込み中 = while on stakeout"
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "鉢合わせしでも is a typo for しても (running into)",
+   "subtext": null
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he's looking around too much"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "居留守 = pretending to be out",
+   "subtext": null
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "half playful, half hurt: 'Do you not trust me?'"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "悪目立ち = to stand out in a bad way",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

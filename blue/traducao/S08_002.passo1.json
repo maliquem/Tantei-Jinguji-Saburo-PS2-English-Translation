@@ -1,0 +1,33 @@
+{
+ "summary": "The study (書斎) of the office on June 14: fixed lines (smoke smell, spares in the drawer) and a few observations; the unique lines are about the mess and the shelves getting disordered.",
+ "tone_profile": "Dry, resigned housekeeping grumbles.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0114",
+   "mood": "routine",
+   "pacing_hint": "fixed lines (prepared)"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0130",
+   "mood": "resigned",
+   "pacing_hint": "mess and shelves"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji. The study holds spare Marlboro packs in the desk and cabinet; the room is messy."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0115",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual internal",
+   "register_shift": null,
+   "idiom_or_pun": "「掃除する気にもならん」 = I can't even feel like cleaning",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

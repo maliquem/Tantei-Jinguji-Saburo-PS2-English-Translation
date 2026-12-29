@@ -1,0 +1,96 @@
+{
+ "summary": "Map menu with the four shops (Manga Castle, Burger Burger, Smile Mart, Karako) plus the hospital and Ninomiya's house. Revisit refusals depend on how the shop clerk was handled: wary, cooperating, or useless.",
+ "tone_profile": "Plain first-person narration and menu text, short, dry, lightly self-talking; choices are fixed labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0011",
+   "mood": "neutral, functional",
+   "pacing_hint": "one line each"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0045",
+   "mood": "wary, practical",
+   "pacing_hint": "two or three lines per shop: ask, go/don't go, then reason"
+  },
+  {
+   "start_line_id": "0046",
+   "end_line_id": "0057",
+   "mood": "neutral",
+   "pacing_hint": "ready echoes"
+  }
+ ],
+ "invariants": [
+  "Choices Hold Off / Go Somewhere Else are fixed labels (0001, 0003): the question 0000 must lead into them.",
+  "Manga Castle clerk is on guard and may call the police (0018); the clerk is apparently the owner (0019).",
+  "Burger Burger clerk already promised cooperation (0028); Karako clerk too (0043-0044).",
+  "Smile Mart: the earlier clerk was useless; go back when a different clerk is on (0036)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain self-question",
+   "register_shift": null,
+   "idiom_or_pun": "『まんがキャッスル』",
+   "subtext": "Shop name: Manga Castle (漫画喫茶 = manga cafe). Keep the quotation marks style for names (『』 = a title/name)."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji; 店員 (clerk, gender unspecified here)",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": "本当に通報される",
+   "subtext": "'Might actually get reported (to the police)'. The clerk is suspicious of him; 成果が上がらないどころか = 'not only would I get nowhere, but…'."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji; the clerk is the owner",
+   "addressee": null,
+   "register_level": "plain, wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "オーナーらしい = apparently the owner (hearsay/inference). 取れないだろう: he can't afford to arouse more suspicion."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "日を改めて = come back on another day."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji; clerk of Burger Burger",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "約束している: the clerk has already agreed to help; no reason to return today."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji; the clerk at Smile Mart",
+   "addressee": null,
+   "register_level": "plain, rueful",
+   "register_shift": null,
+   "idiom_or_pun": "話にならない",
+   "subtext": "話にならない = 'useless to talk to'. 違う店員がいるとき = when another clerk is working. Do not name the clerk."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji; the Karako clerk",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "不安は残るが = misgivings remain, but he has the clerk's cooperation. 取り付けた = secured."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

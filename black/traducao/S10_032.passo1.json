@@ -1,0 +1,35 @@
+{
+ "summary": "Stairs and trees in the park, skyscrapers behind; smoking lines, menu, descriptions.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense, short sentences; wry about smoking; plain concrete description of place.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "arrival",
+   "pacing_hint": "one image"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0028",
+   "mood": "smoking, plans",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0066",
+   "mood": "menu and descriptions",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "0067",
+   "end_line_id": "0069",
+   "mood": "trees and skyscrapers",
+   "pacing_hint": "wry"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

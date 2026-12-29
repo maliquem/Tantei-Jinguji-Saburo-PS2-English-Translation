@@ -1,0 +1,57 @@
+{
+ "summary": "The study again, a second entry variant: cigarette-stash lines, items, then look-around targets: room, desk, file shelf, newspapers.",
+ "tone_profile": "Dry, lived-in, self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "entering the study",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0138",
+   "mood": "idle and items",
+   "pacing_hint": "two-line patterns"
+  },
+  {
+   "start_line_id": "0139",
+   "end_line_id": "0162",
+   "mood": "cozy mess",
+   "pacing_hint": "short descriptive lines"
+  }
+ ],
+ "invariants": [
+  "Same facts as the first study block (S07_002): no date card here; Kuma nags about the clutter (0149)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "熊さん = 'Kuma' (Kumano)",
+   "subtext": "his nagging is affectionate"
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": "アナログな上に手抜き = old-fashioned and sloppy; 救いようがない = beyond saving",
+   "subtext": null
+  },
+  {
+   "line_id": "0161",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "新聞勧誘 = door-to-door newspaper subscription salesmen",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,410 @@
+{
+ "summary": "Same phone menu, a second state of the same stage. Office, Miyoshi (sleepy) and Kuma at Yodobashi; a hot-headed unnamed Meiji-gumi member who flies into a rage whenever Jinguji says Imaizumi's name bare, then a comic string of calls where Jinguji cannot place him; Bar Kasumi, Django, SO-WHAT office and the hospital as in S31_011. At Lifeboat: Sai (Mama Sai act) or Mika, who lets Jinguji hear a melodramatic fake breakup skit with Sai joining as the outraged father, ending in laughter and a request for an affair-themed one next time. Another Mika call is cut short by Sai showing her something he found in the yard. Hasegawa: no news. Last boxes: contact names.",
+ "tone_profile": "Dry noir with comic phone play. Jinguji is short and resigned; the Meiji-gumi thug is cartoonishly loud (threats are childish); Mika and Sai put on a big stage melodrama that Jinguji hates. Never real menace.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "wry, hollow",
+   "pacing_hint": "same as S31_011"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0052",
+   "mood": "comic, resigned",
+   "pacing_hint": "sleepy Miyoshi; busy Kuma"
+  },
+  {
+   "start_line_id": "0053",
+   "end_line_id": "0108",
+   "mood": "comic, exasperated",
+   "pacing_hint": "thug shouts in short bursts; Jinguji flat and tired; ends on 'who is he?'"
+  },
+  {
+   "start_line_id": "0109",
+   "end_line_id": "0217",
+   "mood": "warm, easy",
+   "pacing_hint": "short friendly exchanges"
+  },
+  {
+   "start_line_id": "0218",
+   "end_line_id": "0244",
+   "mood": "routine, flat",
+   "pacing_hint": "no gig; rehearsal"
+  },
+  {
+   "start_line_id": "0245",
+   "end_line_id": "0312",
+   "mood": "polite, subdued",
+   "pacing_hint": "hospital: receptionist formal, Shimizu gentle, Ishigami blunt"
+  },
+  {
+   "start_line_id": "0313",
+   "end_line_id": "0332",
+   "mood": "comic, awkward",
+   "pacing_hint": "Sai booming, Jinguji flat"
+  },
+  {
+   "start_line_id": "0333",
+   "end_line_id": "0388",
+   "mood": "farcical, escalating",
+   "pacing_hint": "Mika's skit escalates, Sai joins; Jinguji increasingly bewildered; then laughter"
+  },
+  {
+   "start_line_id": "0389",
+   "end_line_id": "0411",
+   "mood": "light, comic",
+   "pacing_hint": "Mika shifts to brisk; Sai shouts something about the yard; no-call boxes"
+  },
+  {
+   "start_line_id": "0412",
+   "end_line_id": "0426",
+   "mood": "neutral",
+   "pacing_hint": "polite, nothing new"
+  },
+  {
+   "start_line_id": "0427",
+   "end_line_id": "0428",
+   "mood": "neutral",
+   "pacing_hint": "contact names only"
+  }
+ ],
+ "invariants": [
+  "Unlabelled boxes are Jinguji's own thoughts or narration; most are short present-tense thoughts about whether to dial (direct thought: present tense is fine) or short past/reaction beats. Each box or branch must stand alone: no 'again' unless the original says it (S31_011/0029 'just called', 0288 'call again').",
+  "Menu structure: phone-contact targets 1 office, 2 Yodobashi Station, 3 Kanto Meiji-gumi, 4 Bar Kasumi, 5 Django, 6 SO-WHAT office, 7 Seihokudai General Hospital, 8 Lifeboat, 9 Hasegawa, 10 Naoki Aoyama, 11 Sai Kazuo. The last one or two boxes of a block are bare contact-list names (not speech). Branches are by time of day and by earlier calls: 'no need to call, I'm already there' boxes are for when he is at that place.",
+  "Jinguji says Imaizumi's name bare (今泉); Mizuno calls Imaizumi 兄貴 = 'Boss' (no 'aniki'). Jinguji addresses Kobayashi as 小林さん = 'Kobayashi', Kumano as 熊さん = 'Kuma', Miyoshi bare, Kasumi and Manami bare, Sai as 崔さん = 'Sai' (polite verbs), Hasegawa and hospital staff politely.",
+  "The Meiji-gumi voice (男の声) is never named and Jinguji never learns who he is in these boxes; do not name or describe him beyond a loud junior member. His rage is triggered because Jinguji calls Imaizumi by bare name (呼び捨て, 0061/0064/0077/0082/0095). English must keep that trigger: he objects to being called by the bare name instead of 'Mr.'/'Boss'.",
+  "Threats are comic, childish and mostly cut off: step outside, sink you, spill/cut you, bury you; keep each a different threat, never graphic.",
+  "In the Mika skit Jinguji plays the cold lover, Mika the mistress, Sai (overhearing) the outraged father; Mika calls Sai 所長 (Director) in real life and お父さん (Dad) only in the skit. It is a game; nobody is really breaking up. 'Informer' (密告者, 0345) is an in-joke about Mika passing him news on Aiko: keep it ambiguous.",
+  "Mika says that Aiko's mood is somehow different from usual (0341) without saying why. Do not add a reason.",
+  "0399-0408: Sai found something in the yard and wants Mika to see it; never say what. Sai, hearing it is Jinguji, starts 'I want...' and is cut off (0408).",
+  "Hospital, Django, SO-WHAT office, Kasumi, Manami, Miyoshi, Kuma and Hasegawa: same facts as S31_011 (see its invariants)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0056",
+   "resolved_subject": "Meiji-gumi member",
+   "addressee": "caller",
+   "register_level": "rough yakuza shout",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unnamed. Mizuno is not the speaker (Mizuno is labelled 水野)."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're the one who should say who you are': thought retort."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough, shouting",
+   "register_shift": null,
+   "idiom_or_pun": "呼び捨て = using a person's bare name without honorific; 表に出る = step outside (to fight)",
+   "subtext": "Outrage that Jinguji said 'Imaizumi' with no title."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He never expected to be told such a thing over the phone: the thug's step-outside challenge by phone is the joke."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "沈めるぞ = I'll sink you (threat)",
+   "subtext": null
+  },
+  {
+   "line_id": "0067",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off mid-word (このや...)."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You're that guy from back then': he recognises the voice; the earlier incident is never specified."
+  },
+  {
+   "line_id": "0075",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He cannot tell if it is the same person as before."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "バラすぞ = I'll cut you up / spill you (threat)",
+   "subtext": null
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "なめた真似 = disrespectful stunt",
+   "subtext": "Earlier incident (not specified)."
+  },
+  {
+   "line_id": "0092",
+   "resolved_subject": "gang member",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "埋めるぞ = I'll bury you",
+   "subtext": "He refuses to give his name."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Jinguji",
+   "addressee": "gang member",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is trying to place him by asking how long he has been in the gang; the answer is cut off (0106)."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He stops caring who it is."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Already supplied as 'Nothing. I was just wondering…'."
+  },
+  {
+   "line_id": "0336",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A woman answers; the speaker is Mika but is not labelled until 0339."
+  },
+  {
+   "line_id": "0337",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not Aiko; therefore Mika (he guesses)."
+  },
+  {
+   "line_id": "0340",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Casual aside asking about Aiko."
+  },
+  {
+   "line_id": "0345",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "casual, mock tragic",
+   "register_shift": null,
+   "idiom_or_pun": "密告者 = informer",
+   "subtext": "Starts the melodrama; she hints that giving him news on Aiko feels like informing."
+  },
+  {
+   "line_id": "0348",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I need your help' is a real line he says to stop the skit; keep it plain."
+  },
+  {
+   "line_id": "0351",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "mock tragic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Let's end this relationship here, for both our sakes': melodrama, deliberately stagey."
+  },
+  {
+   "line_id": "0354",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mika",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He senses it is an act."
+  },
+  {
+   "line_id": "0355",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "giggling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She admits she always wanted to say such lines."
+  },
+  {
+   "line_id": "0358",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A third party would get the wrong idea."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough, booming",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He heard from the office extension; he calls Jinguji 探偵 (Detective) and Mika 美加ちゃん (Mika)."
+  },
+  {
+   "line_id": "0366",
+   "resolved_subject": "Mika",
+   "addressee": "Sai",
+   "register_level": "melodramatic",
+   "register_shift": "Mika drops 所長 and calls him お父さん (Dad) only in the skit",
+   "idiom_or_pun": null,
+   "subtext": "Father-daughter act."
+  },
+  {
+   "line_id": "0369",
+   "resolved_subject": "Jinguji",
+   "addressee": "Sai",
+   "register_level": "weary",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = (avoid 'for now'); just 'Sorry'",
+   "subtext": "He apologises out of weary reflex (0370 asks why he is the one apologising)."
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "booming, theatrical",
+   "register_shift": null,
+   "idiom_or_pun": "謝れば済むと思いやがって = you think saying sorry fixes everything",
+   "subtext": null
+  },
+  {
+   "line_id": "0375",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "booming",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He ends the act with a big laugh: 'That was fun.'"
+  },
+  {
+   "line_id": "0377",
+   "resolved_subject": "Mika",
+   "addressee": "Sai",
+   "register_level": "bright",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Right, Director?' She goes back to calling him 所長."
+  },
+  {
+   "line_id": "0381",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": "見栄を張る = put on a front",
+   "subtext": "He doesn't believe Jinguji is busy."
+  },
+  {
+   "line_id": "0386",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "bright, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "不倫もの = a story about an affair",
+   "subtext": "She wants the next skit to be an affair story."
+  },
+  {
+   "line_id": "0397",
+   "resolved_subject": "Mika",
+   "addressee": "Jinguji",
+   "register_level": "mock-annoyed, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'We're not that idle either': she shows she is playing busy."
+  },
+  {
+   "line_id": "0399",
+   "resolved_subject": "Sai",
+   "addressee": "Mika",
+   "register_level": "excited, off-stage",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Background voice. What he found stays unnamed."
+  },
+  {
+   "line_id": "0404",
+   "resolved_subject": "Mika",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Gah…': she realises Sai will notice the call."
+  },
+  {
+   "line_id": "0408",
+   "resolved_subject": "Sai",
+   "addressee": "Mika",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut off: he wants to say something to Jinguji too."
+  },
+  {
+   "line_id": "0411",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not want to disturb the Lifeboat at night."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

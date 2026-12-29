@@ -1,0 +1,77 @@
+{
+ "summary": "Bonus case, the deduction quiz: Youko chooses two animals, then what the animal pair means (dolphin, panda, loyal dog, owl, Jizo, tower), then what the written characters mean (Shinjuku, Shibuya, Ikebukuro, Sugamo, Ueno, Tokyo). Correct answer: bear + cat = panda, 上+野 = Ueno.",
+ "tone_profile": "Youko thinking aloud, hesitant, quiz-like; confirmation questions.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0123",
+   "mood": "Hesitant, deductive",
+   "pacing_hint": "Choice prompts; echo lines per choice"
+  }
+ ],
+ "invariants": [
+  "Correct: first animal bear, second animal cat; bear+cat = panda (熊猫); the characters read 上野 = Ueno.",
+  "Animal choices (same 12 as S33_033), the pair-meaning options (dolphin, panda, loyal dog, owl, jizo, tower), the place options (Shinjuku, Shibuya, Ikebukuro, Sugamo, Ueno, Tokyo).",
+  "Each wrong pair of animals matches a different place name: decoys are built on the same character logic. Recreated English riddle must keep one right answer and fair decoys.",
+  "0082-0112 are echo lines per choice (e.g. 'first animal: bear'): keep wording uniform.",
+  "Prefilled lines repeat the earlier animal choices: same English as S33_034/0007-0029.",
+  "Uniform choice width: the Japanese choices are padded with full-width spaces (not required in English)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko reasons the time (3 p.m.) matters: she must pick the two animals the letter promised."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do the chosen animals mean?': asking for the combined meaning (panda from bear + cat)."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "忠犬なんて犬の種類あったかしら",
+   "subtext": "'Is there a breed of dog called loyal dog?': a gag about faithful dog (Hachiko)."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Two animals make a Jizo?': wrong-option mutter."
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'What do the written characters mean?': place name from the two characters."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "On a wrong answer she starts the choices over."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

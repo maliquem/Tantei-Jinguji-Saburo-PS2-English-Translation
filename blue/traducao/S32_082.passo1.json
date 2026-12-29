@@ -1,0 +1,29 @@
+{
+ "summary": "On the cruiser: the curtain target. Copies of S32_078 except the last line: he had better leave early so it does not end badly.",
+ "tone_profile": "Jinguji's dry narration while trespassing on a boat: wary, a little amused at himself. Short idle observations.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "tense",
+   "pacing_hint": "curtain, no escape"
+  }
+ ],
+ "invariants": [
+  "Setting: a luxury cruiser moored at the marina, engine off; Jinguji is trespassing. The owner is never named or met.",
+  "Never name the owner of the boat or the man from the jazz club.",
+  "Same facts as the S32_078 curtain lines."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0014",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only new line: 'Let's wrap up here early, so it doesn't come to the worst.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

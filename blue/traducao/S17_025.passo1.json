@@ -1,0 +1,59 @@
+{
+ "summary": "Yasukuni Street. Jinguji follows Aiko's taxi to Shinjuku; she hops out and vanishes into the crowd, passes in front of Alta and heads fast toward the South Exit. When he returns she is gone and he can only guess she went to the South Exit. Other boxes are ready.",
+ "tone_profile": "Urgent, rainy, tight.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "wry",
+   "pacing_hint": "cars as a river around Shinjuku"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0008",
+   "mood": "urgent, then empty",
+   "pacing_hint": "the chase; three entry variants; separate branches"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0204",
+   "mood": "dry, idle",
+   "pacing_hint": "smoking thoughts and street targets; separate branches"
+  }
+ ],
+ "invariants": [
+  "Aiko's taxi stopped in Shinjuku; she got out fast and was swallowed by the crowd.",
+  "Jinguji parked late, stepped onto Yasukuni Street and saw her pass Alta toward the South Exit.",
+  "On return he does not find her; he thinks she went toward the South Exit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "はじき出されたように: she tumbled out as if spat out of the taxi, in a hurry"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "遅れて俺も車を停め: he stopped his car (parked), so he is a bit behind her"
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "さっき俺が見たのに間違いがなければ: he is not fully sure what he saw; hedged"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

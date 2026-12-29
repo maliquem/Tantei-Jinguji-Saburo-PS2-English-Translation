@@ -1,0 +1,22 @@
+{
+ "approved": true,
+ "has_real_conflict": false,
+ "issues": [
+  {
+   "line_id": "0064",
+   "kind": "glossary",
+   "detail": "Choice 'Staffing Company' vs locked 人材派遣会社 = staffing agency (used in 0067, 0124, 0127). Ready box, shared elsewhere: decide once.",
+   "fix": null,
+   "blocks_approval": false
+  },
+  {
+   "line_id": "0083",
+   "kind": "naturalness",
+   "detail": "最近の様子 = how things are lately; 'Recent Behavior' reads oddly (whose behavior?). Ready box; suggest 'Recent Situation' if changed globally.",
+   "fix": null,
+   "blocks_approval": false
+  }
+ ],
+ "summary": "Faithful; three minor label/quote points.",
+ "model_used": "claude-sonnet"
+}

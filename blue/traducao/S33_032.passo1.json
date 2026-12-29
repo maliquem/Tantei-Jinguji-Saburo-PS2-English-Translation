@@ -1,0 +1,75 @@
+{
+ "summary": "Bonus case: Youko arrives at Hanamaru Park and examines the sandbox, slide, jungle gym, clock and animal statues; the main clue is the giant sunflower-shaped clock tower ringed by 12 animal statues, and some writing on the statues she cannot yet see.",
+ "tone_profile": "Youko investigating aloud: chatty, a bit silly, self-mocking asides; the clue lines are deadpan.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0028",
+   "mood": "Light, exploratory",
+   "pacing_hint": "Each target gets a brief remark; clue lines matter"
+  }
+ ],
+ "invariants": [
+  "The meeting place is Hanamaru Park, a giant sunflower-shaped clock tower with 12 animal statues around it.",
+  "The statues have something written on them that she cannot see from here (the kanji appear in S33_033).",
+  "Sandbox, slide and jungle gym are throwaway jokes; keep each target name identical wherever it appears.",
+  "'Still investigate / Enough' is the standard exit choice (prefilled in S33_033)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0007",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sterilised sand for kids to prevent illness: a small modern-day aside."
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Saying that makes me feel suddenly like an old lady': self-mocking."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Slides are not very slippery: harmless aside."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "なんでジャングルジムって言うのかしら",
+   "subtext": "Why 'jungle gym'? In English the joke is a different one; keep the curious tone."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The clock tower is shaped like a giant sunflower: Hanamaru Park."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ordinary parks have 2-3 statues; 12 is far too many."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

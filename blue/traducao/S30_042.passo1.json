@@ -1,0 +1,30 @@
+{
+ "summary": "Map menu variant used for the phone/selection screen: the same stay/leave prompt, then one fixed line per place saying which place was picked ('X was selected'), plus extra places that appear only here (Bar Kasumi, Gouzou Fuurin's house, Alto Music, Satin Doll, lottery booth, Garandou, Ward Office).",
+ "tone_profile": "Plain menu and system text; Jinguji's one-line self-talk. No mood.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0091",
+   "mood": "neutral",
+   "pacing_hint": "menu: prompt, choices, then a long list of one-line 'chose X' confirmations"
+  }
+ ],
+ "invariants": [
+  "Each place keeps the same English name as in the other map blocks (target names and the 'chose' line must match).",
+  "0001 'やめておく' already has its English (Hold Off); 0003 is the other choice ('go somewhere else'), keep it parallel.",
+  "風林豪造宅 = Gouzou Fuurin's house; 楽器のアルト = Alto Music; サテンドール = Satin Doll; バード = Bird; 宝くじ売場 = lottery booth.",
+  "The 'chose X' lines are pure confirmations, no story content."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji (system line)",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'X wo eranda' = confirmation that this place was picked; short and flat, not a decision to go yet."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

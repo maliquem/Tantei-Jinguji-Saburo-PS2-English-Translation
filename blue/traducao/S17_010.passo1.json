@@ -1,0 +1,85 @@
+{
+ "summary": "Central Park entrance, midday in the rain. Look-around boxes (plaza, sky, building) and the smoking boxes whose progress-dependent thoughts are copies of S17_009.",
+ "tone_profile": "Melancholy, rain-soaked, quiet; dry self-irony ('I'm here, though').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "gloomy",
+   "pacing_hint": "entry variants, separate branches"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0112",
+   "mood": "reflective",
+   "pacing_hint": "smoking boxes; '=' copies of S17_009, independent branches"
+  },
+  {
+   "start_line_id": "0186",
+   "end_line_id": "0206",
+   "mood": "lonely, wistful",
+   "pacing_hint": "look-around boxes, each stands alone"
+  }
+ ],
+ "invariants": [
+  "Midday, rain, almost nobody in the park.",
+  "Smoking-thought boxes are copies of S17_009 (filled automatically)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the park",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "お昼時 = lunchtime",
+   "subtext": null
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "the downtown streets",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Contrast: the busy streets would be as packed as ever, unlike this park."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-irony: nobody would come here in this rain… except me."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "切なく = it aches a little",
+   "subtext": null
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "the sky (personified)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "機嫌は悪い = in a bad mood",
+   "subtext": "He has given up expecting the sky to clear."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "the greenery",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The trees around soften the building's look."
+  }
+ ],
+ "model_used": "claude-opus"
+}

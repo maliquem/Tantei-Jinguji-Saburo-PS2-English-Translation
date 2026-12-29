@@ -1,0 +1,555 @@
+{
+ "summary": "Gouzou, hurt but alive in a hospital bed, talks with Jinguji and Imaizumi. Jinguji questions Imaizumi on the stabbings, the victims, Li, the Iwabe-gumi and insurance murders; Gouzou promises to settle with Iwabe and sends bodyguards, Imaizumi explains why he came to the agency earlier. Narration lines in the room, item remarks and Imaizumi's side talks.",
+ "tone_profile": "Dry noir for narration; Gouzou gruff, drawling old yakuza; Imaizumi courteous, loose; Jinguji short and respectful ('Boss').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0014",
+   "mood": "relief, tired, guilt",
+   "pacing_hint": "slow, silences"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0042",
+   "mood": "irritated, comic",
+   "pacing_hint": "short items"
+  },
+  {
+   "start_line_id": "0043",
+   "end_line_id": "0114",
+   "mood": "investigative",
+   "pacing_hint": "long Q&A, one topic per choice"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0161",
+   "mood": "awed, unsettled",
+   "pacing_hint": "exposition about Li"
+  },
+  {
+   "start_line_id": "0162",
+   "end_line_id": "0201",
+   "mood": "probing",
+   "pacing_hint": "Q&A"
+  },
+  {
+   "start_line_id": "0202",
+   "end_line_id": "0222",
+   "mood": "wrapping up, warm",
+   "pacing_hint": "goodbye"
+  },
+  {
+   "start_line_id": "0223",
+   "end_line_id": "0266",
+   "mood": "observation, uneasy",
+   "pacing_hint": "scene-setting then dialogue"
+  },
+  {
+   "start_line_id": "0267",
+   "end_line_id": "0306",
+   "mood": "stern, protective",
+   "pacing_hint": "Gouzou lectures"
+  },
+  {
+   "start_line_id": "0307",
+   "end_line_id": "0351",
+   "mood": "apologetic",
+   "pacing_hint": "Imaizumi talks"
+  }
+ ],
+ "invariants": [
+  "Gouzou is hurt but not seriously: no broken bones, no lasting damage; hospital room, no smoking.",
+  "The stabbing victims were all drug dealers kept by Iwabe (Halcion and drugs); they were killed because they were about to betray the Iwabe-gumi, as a warning to others.",
+  "Iwabe-gumi are ex-members expelled (破門) from Meiji-gumi a long time ago; Meiji-gumi did not know of the connection before; Imaizumi found out through their own investigation; a Meiji-gumi member investigating them was killed.",
+  "Li Zongyi: Chinese national, hitman, free agent (belongs to no organisation), worked from Kowloon until a few months ago, took jobs from the Chinese mafia 'Chi'ao' for 2 to 3 years as a client, never a member; never turns down or accepts jobs by money alone.",
+  "The wrestler story: a 2 m pro-wrestler type, a knife expert (30 cm survival knife), killed bare-handed by Li in 1 to 2 seconds, on video from a hitman audition for Chi'ao.",
+  "Li told them he was ordered to torment the boss before killing him: this clashes with Li not joining organisations.",
+  "Iwabe-gumi: about 20 core members, under 50 in total; office in Kabukicho, in a building they own; money looks dirty.",
+  "Insurance murder: Imaizumi has no new facts and cannot yet confirm it. Gouzou and Imaizumi believe someone newly arrived in Iwabe-gumi is the brains behind it.",
+  "Jinguji has met Li twice before; today was the third time. Gouzou and Imaizumi saw Li for the first time today.",
+  "Jinguji told the police nothing in the previous case; Gouzou has decided to tell the police everything but wanted to consult Jinguji first; Gouzou told the police the attacker was an unknown man.",
+  "Jinguji's earlier words that saved Gouzou were a lie; Gouzou knows this and says Jinguji is now in danger too.",
+  "Gouzou will talk to Iwabe himself today or tomorrow; offers bodyguards; Jinguji refuses; Gouzou tells him to move 'the young woman' (Youko) somewhere safe.",
+  "Imaizumi visited the agency earlier to ask Jinguji to investigate this; gave up when Jinguji had a job; Gouzou had not known."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "rough, old-school",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "すまなかったな: apology for being seen weak; gruff warmth."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji, narrating",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "安堵と戸惑い: relief that he lives, shock at seeing the boss in bed."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Gouzou",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "殺されるのがオチだ: you'd only end up dead",
+   "subtext": "Gouzou says even Imaizumi could not have stopped 'that one': the attacker (Li)."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cut-off: he starts to take out a cigarette in a hospital room."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "Mild warning to irritated (いい加減にしろ tone).",
+   "idiom_or_pun": "ケンカを売ってんのか: are you picking a fight with me?",
+   "subtext": null
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, stern",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sarcastic scolding: using a cell phone in a hospital is just not done."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "今更…もんもらったって仕方ねえ: no use handing me that now",
+   "subtext": "Jinguji pulled out his card at a bad moment; Gouzou grumbles."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの時 = the time Imaizumi came to Jinguji's agency, before the stabbings were tied to Iwabe-gumi."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji, thinking",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "阿部が流していたもの: the drugs Abe supplied from the hospital; he wonders if the dealers handled them. Do not state more."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gouzou has already decided to tell the police everything."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not expect talking to the police to achieve much without proof."
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "任意同行 = voluntary questioning; 強制捜査 = compulsory investigation",
+   "subtext": "At best police can only ask them in; no raid."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "助長 (probably 増長): Iwabe getting more arrogant and unchecked",
+   "subtext": "'Iwabe the fool' keeps growing more bold."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "化け物 = monster",
+   "subtext": "Calls Li a monster."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He says 'that man' and avoids repeating 化け物."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Name read リ ソーイー: Li Zongyi (pinyin)."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Li",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Killed the wrestler by smashing the bone between the eyes with a hand strike."
+  },
+  {
+   "line_id": "0129",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Having met Li himself, he vouches for the rumors."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "赤傲 (Chi'ao): reading not given; keep the decided romanization."
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一クライアント: a single client",
+   "subtext": "Li worked for them like a contractor, not a member."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji, thinking",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Why would such a man work for Iwabe-gumi? The question that leads to the 0147 contradiction."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Li, spoken of by Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Li had said he was ordered to torment the boss before killing him; so Li is taking orders: conflicts with the rumor."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks Li changed his mind or is bought; Jinguji doubts it (0156). Keep the doubt."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飼う: keep like a pet",
+   "subtext": "Iwabe-gumi have 'taken in' a monster."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi, Gouzou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is probing whether Li also warned them as he warned Jinguji. Don't explain the warning."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "Dismisses his own question.",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Iwabe's way is ambush, so a prior warning would be almost kind."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "準構成員 = associates; they count only the full members."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "指南役: advisor / mastermind who coaches them",
+   "subtext": "Someone besides Li recently joined Iwabe-gumi and teaches them insurance murder."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "組を抜けた連中 = the men who left Meiji-gumi for Iwabe-gumi; none was smart enough."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": "gruff",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "若僧: he calls Jinguji a kid; mock refusal of being looked after."
+  },
+  {
+   "line_id": "0236",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looks away from Jinguji's face, silent: he has some idea about the man."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "くたばる: croak",
+   "subtext": "I'm not dying from this."
+  },
+  {
+   "line_id": "0246",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タマ: sort of man",
+   "subtext": "Teasing, close; he is not the type to die easily."
+  },
+  {
+   "line_id": "0248",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい薬: good medicine, a lesson",
+   "subtext": "Take the rest; Imaizumi and Jinguji will handle things."
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Told police it was a man he didn't know."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "Gouzou",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "First time he saw Li was today."
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He states what he guesses: the man is an Iwabe-gumi messenger and the Shinjuku stabber. Gouzou's やはりな shows he suspected."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Suspected it already; silence follows."
+  },
+  {
+   "line_id": "0277",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is tired and passes the details to Imaizumi."
+  },
+  {
+   "line_id": "0280",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Everything Jinguji said to save Gouzou was a lie (a bluff). Gouzou sees through it. Keep exactly vague: the bluff was about evidence."
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "恩返し: repaying Jinguji's debt by protecting him."
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Gouzou",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その体ってどの体だ: 'what body?'",
+   "subtext": "Gouzou snaps back at being treated like an old man."
+  },
+  {
+   "line_id": "0291",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "タマ",
+   "subtext": null
+  },
+  {
+   "line_id": "0297",
+   "resolved_subject": "Jinguji",
+   "addressee": "Gouzou",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "ボディーガード = bodyguards; he turns it down."
+  },
+  {
+   "line_id": "0301",
+   "resolved_subject": "Gouzou",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "若い女 = Youko; do not name her in the line (Gouzou does not name her)."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Iwabe-gumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They will not spare a woman."
+  },
+  {
+   "line_id": "0315",
+   "resolved_subject": "Jinguji",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あの男 = Li."
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "破門: the Iwabe-gumi people were expelled long ago, a family shame."
+  },
+  {
+   "line_id": "0324",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At the agency Imaizumi had meant to hire him for this investigation."
+  },
+  {
+   "line_id": "0327",
+   "resolved_subject": "Gouzou",
+   "addressee": "Imaizumi",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gouzou did not know about that visit."
+  },
+  {
+   "line_id": "0329",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dragging outsiders (カタギ) into it is not what a yakuza does."
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "御苑さん = Ms. Misono (Youko); an apology passed through Jinguji."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

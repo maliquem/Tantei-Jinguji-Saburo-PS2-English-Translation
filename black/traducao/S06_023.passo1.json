@@ -1,0 +1,123 @@
+{
+ "summary": "Jinguji returns to Takehiko's cheap apartment house (Shimizusou). A suspicious landlady catches him at the door; once he shows he acts for Takehiko's mother she answers questions: Takehiko was a model tenant, always paid rent, lived alone though he turns out to have had a wife, and had an odd homeless friend with a scarred head. Jinguji thinks of Maeda.",
+ "tone_profile": "Dry noir narration; landlady chatty, blunt, warm underneath; Jinguji polite with her.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "wary, comic friction with landlady",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0043",
+   "mood": "routine item checks",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0093",
+   "mood": "gossipy, then quietly sad",
+   "pacing_hint": "let landlady run on; Jinguji's silences land"
+  },
+  {
+   "start_line_id": "0094",
+   "end_line_id": "0201",
+   "mood": "procedural, settling",
+   "pacing_hint": "short observations"
+  }
+ ],
+ "invariants": [
+  "Takehiko moved in about a year ago (去年の今頃), dirty and unkempt, then cleaned up fast.",
+  "He lived alone in a one-person apartment; the landlady never met his wife and learned of the marriage only after his death; the paperwork and clearing out went through the realtor and contractors.",
+  "He never missed rent.",
+  "His odd friend: homeless-looking, about 50, bald, round face, big head scar, secondhand clothes; visited often.",
+  "Jinguji says he acts for Takehiko's mother; the photo (taken at New Year two years ago, from the mother) wins the landlady over.",
+  "The job is to investigate the two years of his life.",
+  "Maeda usually sleeps near the West Exit."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "the landlady (unnamed woman)",
+   "addressee": "Jinguji",
+   "register_level": "rough, scolding",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she takes him for a burglar"
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the two years are the span of Takehiko's disappearance, not only the year at Shimizusou"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "landlady",
+   "register_level": "polite client-style",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "去年の今頃 = around this time last year"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "landlady",
+   "addressee": "Jinguji",
+   "register_level": "chatty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she only learned of the wife after his death; gossip, not accusation"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "landlady",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "風変わりな友達 = quoting her word 'odd/eccentric friends'",
+   "subtext": null
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "landlady",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'homeless-type' is her impression, not confirmed"
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": "woman",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he does not yet know she is the landlady"
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": "landlady",
+   "register_level": "formal",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he says he is the mother's representative; true enough, keep that wording"
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": "landlady",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "行方不明 refers to the two years he vanished from his mother; do not reveal he was homeless or married to Mitsuki beyond what she already said"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

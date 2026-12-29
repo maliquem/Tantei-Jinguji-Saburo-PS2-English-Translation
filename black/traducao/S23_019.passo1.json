@@ -1,0 +1,35 @@
+{
+ "summary": "Third menu: roof, scene, footprints. Same facts as before: snow from the men's roof; several hundred kilos of snow, death by suffocation; one set of footprints behind the planting from the staff entrance.",
+ "tone_profile": "Deadpan investigator; Kumano grumbles.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "neutral",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0021",
+   "mood": "deadpan, grim",
+   "pacing_hint": "moderate"
+  }
+ ],
+ "invariants": [
+  "Snow weighs several hundred kilograms; he could not move and suffocated.",
+  "One set of footprints from the staff entrance behind the planting to the scene.",
+  "Years bring a few such deaths."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'A nasty way to die.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

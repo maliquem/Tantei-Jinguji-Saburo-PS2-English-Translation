@@ -1,0 +1,88 @@
+{
+ "summary": "Study: address book (with a stray WBST note), photos, fingerprint copy, coupon (two copies), corkboard.",
+ "tone_profile": "Jinguji's dry, wry office room descriptions; understated, a bit self-mocking; one object per group of boxes; each target has two or three variants and any may appear.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral",
+   "pacing_hint": "menu"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0010",
+   "mood": "wry",
+   "pacing_hint": "address book; the WBST scrawl"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0020",
+   "mood": "wry",
+   "pacing_hint": "photos; fingerprint copy"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0030",
+   "mood": "wry",
+   "pacing_hint": "blood-stained coupon from Kabukicho"
+  },
+  {
+   "start_line_id": "0031",
+   "end_line_id": "0036",
+   "mood": "wry",
+   "pacing_hint": "corkboard and wine"
+  }
+ ],
+ "invariants": [
+  "WBST (0008) is a bonus password: copy letter by letter in ASCII, keep the {c2}{c0} marks, never explain it.",
+  "The coupon is evidence from an old case, not Jinguji's own."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He does not remember writing it; he shrugs it off."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Coy: the fingerprint is someone he would rather not name."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "風俗店 = adult entertainment shop",
+   "subtext": "Keep it matter-of-fact."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Defensive joke: it is work, not a hobby."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "コルク/ワイン: cork brings wine to mind",
+   "subtext": "He wants wine just by touching it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

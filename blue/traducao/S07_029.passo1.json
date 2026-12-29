@@ -1,0 +1,56 @@
+{
+ "summary": "South side of Central Park at night in drizzle. Same free-roam set as the park entrance: empty-pack variants, smoking and day-plan variants, item descriptions, menus (destinations: park entrance, under the footbridge), and surroundings: the bright edge facing the towers, the walkway toward the Metropolitan Government Building, the streetlamps.",
+ "tone_profile": "Quiet, damp, solitary narration; dry self-mockery in single lines.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0012",
+   "mood": "subdued",
+   "pacing_hint": "arrival and empty-pack lines"
+  },
+  {
+   "start_line_id": "0013",
+   "end_line_id": "0119",
+   "mood": "dry, reflective",
+   "pacing_hint": "smoking and plan variants"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0149",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0150",
+   "end_line_id": "0163",
+   "mood": "atmospheric",
+   "pacing_hint": "surroundings, walkway, lamps: 2-3 boxes each"
+  }
+ ],
+ "invariants": [
+  "Night, drizzle. Destinations: Park Entrance, Under the Footbridge (歩道橋下).",
+  "Same English as the other park blocks for the shared boxes (they are marked = or ⇒).",
+  "The Metropolitan Government Building (都庁) is some dozens of meters ahead along the walkway but looks farther in the mist."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0152",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「不夜城新宿」 = Shinjuku, 'the city that never sleeps'",
+   "subtext": "Pockets of darkness inside a bright district: irony."
+  },
+  {
+   "line_id": "0158",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "「切ないものはない」 = 'nothing sadder than…'",
+   "subtext": "Self-mocking: slipping on the wet walkway, alone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

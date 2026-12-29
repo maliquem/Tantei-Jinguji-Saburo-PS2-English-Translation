@@ -1,0 +1,211 @@
+{
+ "summary": "Central Park hub (south side, walkway, streetlamp, buildings). Night after the rain has stopped (drizzle and haze remain). Jinguji wanders Shinjuku trying to remember where he heard the tenor melody (Eddie's song) and drifts toward the faint sax under the footbridge (Ren Asahina). The long 'se' branches (0022-0061) are the day's recap thoughts reused by every block of the group: he has the Hayama lead (Eddie-fan man, yacht APOCALYPSE), met Toba, got the bootleg record, worries about Imaizumi's call, and plans to question Ren. Plus smoking lines (empty pack, lighting up), map choices, save prompt and short descriptions of walkway, streetlamp (a cord is wrapped round one) and buildings.",
+ "tone_profile": "Dry, tired noir; short sentences; quiet self-mockery in the smoking lines; damp, lonely park atmosphere; uneasy curiosity about Toba and the pegasus origami; no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "quiet, searching",
+   "pacing_hint": "Arrival at the south side; sax sound faint, then gone (several variants)"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0061",
+   "mood": "reflective, uneasy",
+   "pacing_hint": "Recap thoughts while smoking: Hayama lead, APOCALYPSE, pegasus, Toba, record, Imaizumi's call, Asahina. Each pair of boxes stands alone"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0128",
+   "mood": "still",
+   "pacing_hint": "Smoking, map choices, save prompt"
+  },
+  {
+   "start_line_id": "0129",
+   "end_line_id": "0168",
+   "mood": "damp, lonely",
+   "pacing_hint": "Look-at descriptions: park air, walkway to the Metropolitan Government Building, streetlamps, buildings. Two or three boxes each"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji (ore), past tense. Rain has stopped for the day (noon) but drizzle and haze remain; it will rain again later.",
+  "Boxes 0022-0061 are reused in every block of this group (= S08_015/00xx). One English per box, no reference to the place the block is set in.",
+  "Ren Asahina is the homeless tenor-sax player under the footbridge; Jinguji calls him 'Ren' (漣さん). He is not named in 0001-0009 (just the sax sound).",
+  "Tsutsumi's tip: the Eddie-fan man keeps a cruiser at the Hayama marina; the boat is named APOCALYPSE (copy in ASCII capitals; the name means 'Revelation').",
+  "The pegasus on the ceiling are origami pegasus (cf. the blue origami of the men in black). Do not state a link, only the 'I knew it' feeling.",
+  "Toba is only 'this man Toba'; no rank, no yakuza word. Nobody knows yet why Imaizumi's men tail him: Jinguji only guesses.",
+  "Nobody is named for the drunk pair or any murder in this block; keep the 'that night' references vague."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "subtext": "Walks the promenade (遊歩道) with leftover puddles to the south side of Central Park."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "subtext": "The sax sound comes from under the footbridge (歩道橋) in the south of the park; the player is not named here."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「昨日得た手がかり」 and 「エディファンの男」 are in apposition: 'yesterday's lead, the Eddie-fan man'.",
+   "subtext": "The man is the yacht owner Tsutsumi told him about; Toba is not named yet."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Tsutsumi (the one who said it)",
+   "addressee": "self",
+   "subtext": "「言っていた」 has no subject: it is Tsutsumi's tip, not the man himself."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「カタギじゃない」 = not a civilian / not in the straight world",
+   "subtext": "Hints at a gangster without saying 'yakuza'. Keep the deduction tentative (可能性は高そう)."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "subtext": "Explains Hayama as a seaside town in Kanagawa; he has been there a few times."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「黙示録」 = the Book of Revelation (Apocalypse)",
+   "subtext": "The ship name gives him a foreboding. Keep it a feeling, no mention of the Pale Horse or 6:8."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "subtext": "Joy at nearing the goal is overshadowed by an inexplicable unease."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "subtext": "Origami pegasus (ペガサス) hang from the ceiling of the boat; he has seen them before."
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「やはり」 = 'just as I thought'",
+   "subtext": "Confirmation of a suspicion he does not spell out."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "「この鳥羽という男」: wary, curious, trails off; no rank or title."
+  },
+  {
+   "line_id": "0040",
+   "resolved_subject": "Jinguji",
+   "subtext": "「手に入れたこのレコード」: the bootleg record he got on the boat; he will report it to the client side (SO-WHAT)."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "subtext": "「鳥羽を見かけたジャズクラブ」 = the jazz club (Django) where he had seen Toba; he met SO-WHAT there."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ようなものだ」 = 'in a way'",
+   "subtext": "Because Toba was a fan he happened to be there; it does not say Toba arranged anything."
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "subtext": "「足を運んでいた」: Toba had been going to Django; this explains why."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Jinguji",
+   "subtext": "Taking SO-WHAT's job and meeting Toba again was not entirely chance (全くの偶然というわけではなさそう): a hunch, not a fact."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "subtext": "「依頼終了」: the job is not over just because he has the record."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "subtext": "「今泉からの電話」: Imaizumi's call is already received; its content is not shown."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「今泉の手のもの」 = Imaizumi's men; 「マーク」 = keeping tabs on",
+   "subtext": "Pure guess (おそらく): Imaizumi's people always watch Toba, so they knew about the meeting."
+  },
+  {
+   "line_id": "0051",
+   "resolved_subject": "Jinguji",
+   "subtext": "A hunch that he will meet Toba again, left open."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Jinguji",
+   "subtext": "「さっき聴かせてもらったメロディ」 = the tune played for him (cf. 0054: SO-WHAT's members played it); he thinks he knows it."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Jinguji",
+   "subtext": "He heard the melody only recently (最近聴いたばかり) but cannot place it yet. Sets up Ren."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "subtext": "「前田が話していた朝比奈の過去」: Maeda told him about Asahina's past; details are not given here."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "subtext": "Trails off while recalling where he met Asahina; do not complete the thought."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「付き合わせてもらう」 = humbly ask to keep him company / take up his time",
+   "addressee": "self"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「曇りが１日だけ」 = only one day of overcast (no rain)",
+   "subtext": "After many rainy days a single dry day has not cleared the damp."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「不夜城」 = the city that never sleeps",
+   "subtext": "Dark pockets in the park do not suit it."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「霧雨」 = fine drizzle, not heavy rain",
+   "subtext": "The sax comes from the dark depths of the park."
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Jinguji",
+   "subtext": "By day many people cross this walkway between the Metropolitan Government Building (都庁) and the park."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ひも」 = a cord/string (it becomes an item)",
+   "subtext": "Something is wound round the streetlamp; he guesses cord."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「存在の善し悪しは別として」 = whether they are good or bad aside",
+   "subtext": "Buildings as a symbol of prosperity, with mild irony."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

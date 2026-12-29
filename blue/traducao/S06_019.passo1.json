@@ -1,0 +1,186 @@
+{
+ "summary": "West side of Shinjuku Central Park, puddles and wet benches, few people. Arrival, filler, menus, targets: surroundings, payphone, bench, ashtray.",
+ "tone_profile": "Dry and wry about smokers' exile, payphones and benches; gentle sympathy for the homeless men.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "idle",
+   "pacing_hint": "arrival avoiding puddles"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0143",
+   "mood": "idle",
+   "pacing_hint": "shared filler, menus"
+  },
+  {
+   "start_line_id": "0144",
+   "end_line_id": "0151",
+   "mood": "dry",
+   "pacing_hint": "target Surroundings: holidays vs weekdays, wet benches, absent homeless men"
+  },
+  {
+   "start_line_id": "0152",
+   "end_line_id": "0158",
+   "mood": "wry",
+   "pacing_hint": "target Payphone: nobody uses it, cell phone era"
+  },
+  {
+   "start_line_id": "0159",
+   "end_line_id": "0166",
+   "mood": "wry",
+   "pacing_hint": "target Bench: wet, empty"
+  },
+  {
+   "start_line_id": "0167",
+   "end_line_id": "0173",
+   "mood": "wry",
+   "pacing_hint": "target Ashtray: the smokers' last stronghold"
+  }
+ ],
+ "invariants": [
+  "Narrator is Jinguji. After rain: puddles, wet benches, few people.",
+  "Targets: Surroundings, Payphone (公衆電話 = payphone), Bench, Ashtray (灰皿 ⇒ Ashtray).",
+  "0168 and 0172: the ashtray as the smokers' 'last stronghold' and a bit of peace for smoking salarymen: wry, not bitter.",
+  "0166: the pity is for the homeless men who cannot sit on wet benches; no mockery."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "水溜りを避けながら",
+   "subtext": "Walking around leftover puddles."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "憩いの場",
+   "subtext": "'A place to relax': busy with families and couples on holidays."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "営業途中のサラリーマンのサボリの場と化している",
+   "subtext": "On weekdays it turns into a skiving spot for salesmen on their rounds; 'but…' trails off."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やっかいな問題の一つ",
+   "subtext": "Rain is one of the troublesome problems of their daily life; sympathetic."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "narration",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "見向きもされない",
+   "subtext": "The payphone gets no glance from anybody."
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wistful",
+   "register_shift": null,
+   "idiom_or_pun": "携帯電話全盛の時代 / 撤去されなければいいが",
+   "subtext": "In the cell-phone heyday users are rare; he hopes it is not removed."
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "めっきり減った",
+   "subtext": "'Fallen off sharply': he used payphones far less after he got a cell."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "まさに最悪の状況だな",
+   "subtext": "'Truly the worst': wry about the wet bench."
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こいつ",
+   "subtext": "'This fellow' = the bench; personification, he feels sorry for it."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "少し気の毒に思えてくる",
+   "subtext": "He pities the homeless men who will not sit on wet benches."
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "最後の砦",
+   "subtext": "'Last stronghold of smokers': the ashtray alone in a big park; jokey."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "この辺は親切な方",
+   "subtext": "This park is kind to smokers compared with other places."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "行く気もするのだが",
+   "subtext": "'I have a feeling it ends up dirtier': a mild argument against removing ashtrays."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ひと時の安らぎ",
+   "subtext": "The ashtray gives smoking salarymen a moment's peace."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "どう思うだろうか？",
+   "subtext": "A question to himself about when it is gone."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

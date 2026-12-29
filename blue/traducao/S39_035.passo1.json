@@ -1,0 +1,80 @@
+{
+ "summary": "Bonus menu: Fuyuki, jazz clerk at the shop Alto Music, gives a short lecture on the album Kind of Blue (1959, Miles Davis): masterpiece of modal jazz, who Miles was, why he introduced modal playing, what 'modal' means. Ends with an invitation to listen to it. Menu: back to start / quit.",
+ "tone_profile": "Eager, chatty jazz-shop clerk; informal-polite (desu/masu with casual asides), enthusiastic, a bit self-aware about talking too much.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "friendly, upbeat",
+   "pacing_hint": "title card, greeting from the clerk, topic: the album Kind of Blue"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0014",
+   "mood": "enthusiastic, explanatory",
+   "pacing_hint": "facts about the album, Miles Davis, hard bop to modal, what modal means"
+  },
+  {
+   "start_line_id": "0015",
+   "end_line_id": "0020",
+   "mood": "relaxed, inviting",
+   "pacing_hint": "he could say more but would bore you; read books; just listen once; closing card, menu"
+  }
+ ],
+ "invariants": [
+  "Speaker: Fuyuki (Kimio Fuyuki, clerk at Alto Music, in charge of jazz). Greeting: 'Welcome to Alto Music.'",
+  "Facts: Kind of Blue is the album Miles Davis released in 1959; the supreme masterpiece of modal jazz and a definitive album of modern jazz; Miles was born in 1926 in Illinois, a genius trumpeter and central creator of most modern jazz styles (cool jazz, hard bop, modal jazz, fusion); nickname 'Emperor of Jazz' (ジャズの帝王); many famous musicians came out of his band.",
+  "In the late 1950s Miles was no longer satisfied with hard bop, the central style until then; to renew exhausted music he introduced a new idea called 'mode'; this album is the result, which is what Fuyuki means by 'the dawn of modal' (a phrase he says he used earlier).",
+  "Modal: set a scale that fits over a chord and improvise on it; pieces played on a single chord (ippatsu-mono, 'one-chord pieces') are often called modal.",
+  "He wants to say more but 'customers cool off' if he does; read books about Miles; best of all, listen to it once.",
+  "The shop 'Alto Music' is the same shop as in S06_042_p2."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Fuyuki",
+   "addressee": "the player (a customer)",
+   "register_level": "clerk greeting; ジャズ担当 = 'in charge of jazz'",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Fuyuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": "Has no opening quote mark: it continues the speech of 0004; quote logic: open in each box, close only in the last.",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "モードの夜明け = 'the dawn of modal', a phrase said earlier; keep the allusion natural ('the dawn of modal jazz') since the earlier box may not be in the same branch.",
+   "subtext": "The album marked the start of modal jazz."
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "一発もの = a tune built on one chord, a 'one-chord piece'; jazz-shop slang.",
+   "subtext": null
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "Casual confession; お客さん冷めちゃう = customers lose interest.",
+   "register_shift": "from lecture to relaxed chat",
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

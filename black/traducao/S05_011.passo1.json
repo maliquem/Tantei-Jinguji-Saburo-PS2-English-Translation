@@ -1,0 +1,66 @@
+{
+ "summary": "Outside Ninomiya General Hospital (February 4). Police are still working. Hazuki goes in to see her father and will pump people for information; Jinguji will look around the hospital; they agree to meet in the second-floor lounge. Menu: Go In, Akio Ninomiya's House, Go Elsewhere, Cancel. Smoking lines show Jinguji's plan: question the people who were around Abe, pick up info before meeting Hazuki. Targets: patrol car, hospital, sky.",
+ "tone_profile": "Brisk, purposeful, quietly tense; Hazuki trades cheeky info-gathering offers; wry narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "arrival, agreement to meet",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0032",
+   "mood": "smoking, planning",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0061",
+   "mood": "menus",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0062",
+   "end_line_id": "0073",
+   "mood": "patrol car, hospital, sky: grave but calm",
+   "pacing_hint": "short"
+  }
+ ],
+ "invariants": [
+  "Meeting place: the second-floor lounge (談話室) of the hospital.",
+  "Hazuki will visit her father first and ask around for information; Jinguji goes to see the state of the hospital.",
+  "Police are still investigating (patrol car outside).",
+  "Jinguji's plan: question the people who were around Abe."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You want me to dig up information, right?': she sees through him."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず",
+   "subtext": "'I'll count on her for now'; do not use 'For now' mechanically."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The patrol car reminds him of last night; keep the event vague."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

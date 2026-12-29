@@ -1,0 +1,18 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Distant views of the rug, the Japanese room, the unknown shelf-like thing at the back and the mini bar.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0015",
+   "mood": "dim, cautious",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The room is dark and lit only by the Maglite; the far end is out of its reach.",
+  "The '？' target is an unidentified object seen from afar; no detail may be given."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

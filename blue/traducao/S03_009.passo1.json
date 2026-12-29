@@ -1,0 +1,121 @@
+{
+ "summary": "The lottery booth by the station. Young clerk (Kisae Oota) in 2000s gal slang, filing her nails; calls him 'Million-Yen Mister'. Jinguji feels deja vu. Menu of talk topics (work, lottery, Gamou, Kuki, anything noticed). Her comments on items: card, canned coffee, bags, watch, ring. He may buy a scratch ticket.",
+ "tone_profile": "Comic, bubbly, shallow gal talk against Jinguji's weary patience; she is harmless.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "amused, vaguely uneasy deja vu",
+   "pacing_hint": "she shouts at him"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0081",
+   "mood": "habitual",
+   "pacing_hint": "smoking boxes"
+  },
+  {
+   "start_line_id": "0082",
+   "end_line_id": "0137",
+   "mood": "comic mismatch",
+   "pacing_hint": "item banter; she wants the bag"
+  },
+  {
+   "start_line_id": "0138",
+   "end_line_id": "0298",
+   "mood": "comic, chatty",
+   "pacing_hint": "repeat visits shorten her lines; talk-topic menu answers are 2-3 boxes"
+  }
+ ],
+ "invariants": [
+  "The clerk is Kisae (キサエ); she speaks about herself in the third person once (0126 'キサエ的には'). She calls him オジサン; 'the million-yen mister' (100万円のオジサン). She says she is 20 (0240); ficha says 18, keep 20.",
+  "He has a deja vu about her (0003, 0185) and hates the nickname.",
+  "Scratch ticket: ¥200 each, match three identical numbers, top prize ¥1,000,000. She does not buy them herself.",
+  "Jinguji has never been married (0129-0131). He found the ring (0134); selling found property would be wrong (0137).",
+  "She does not know Gamou (がもう) or Kuki (くき: 'sounds like a villain's name'). Rainy days cut sales."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Series callback: the clerk is a returning character; keep it as a vague 'I've seen her before'."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "100万円のオジサン",
+   "subtext": "Nickname; shouted, drawn-out 'オジサーン'."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She thinks the canned coffee is a pick-up gift; narrator 0093: he showed the wrong thing to the wrong person."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ベリ / ソッコー / テル",
+   "subtext": "ベリ = very (decided); ソッコー = right away; テル = phoned."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "キモ良かった？",
+   "subtext": "キモ = clipped 気持ち ('did it feel good?'); Jinguji hears the other キモ (gross) and repeats it (0221)."
+  },
+  {
+   "line_id": "0229",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ハッピー配達人",
+   "subtext": "Likely a lottery-ad catchphrase ('happy deliverer'); meaning not fully certain; she says she would be the one delivering happiness."
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "プーちゃん",
+   "subtext": "Her boyfriend is jobless (プー = jobless drifter) and may also be a pet name; she calls herself hardworking. Choose one natural English reading."
+  },
+  {
+   "line_id": "0247",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "枯れたリーマン",
+   "subtext": "Burned-out salarymen are most of her customers; she adds that he is 'a bit off in the head' (a cheeky insult)."
+  },
+  {
+   "line_id": "0285",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "gal slang",
+   "register_shift": null,
+   "idiom_or_pun": "ケンメー",
+   "subtext": "= 懸命 (一生懸命): she says she is selling flat out so does not notice surroundings (irony)."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

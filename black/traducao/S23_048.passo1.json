@@ -1,0 +1,28 @@
+{
+ "summary": "Station photo set: pick the spot (Ticket Gate, Kiosk, Ticket Machine, Bicycle, Fast Food, Police Box, Go Back). Same neutral replies as the other photo sets.",
+ "tone_profile": "Neutral quiz host.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0017",
+   "mood": "neutral quiz",
+   "pacing_hint": "quick"
+  }
+ ],
+ "invariants": [
+  "Each pick gets the shared neutral 'I see…'; Go Back restarts at the photo choice. This is a wrong-photo branch (the right photo is the shrine, upper right).",
+  "Choice names are already fixed in English; keep Police Box as in the glossary (交番)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same prompt as S23_046/0000."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

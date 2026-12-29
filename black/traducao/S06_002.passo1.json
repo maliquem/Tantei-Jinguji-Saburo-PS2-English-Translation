@@ -1,0 +1,61 @@
+{
+ "summary": "Jinguji alone in his study. Radio news: Abe, released last night, disappeared and was found at dawn dead after a fall from a building in Setagaya; a note was found and police lean toward suicide though they are investigating murder and suicide. Then unrelated celebrity gossip about singer Mika Kunimura's affair. Jinguji sighs and decides not to linger.",
+ "tone_profile": "Quiet, tired, flat; news delivered neutrally; Jinguji's one 'Good grief' dry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0110",
+   "mood": "quiet room, tobacco, details of the study",
+   "pacing_hint": "short observational lines"
+  },
+  {
+   "start_line_id": "0111",
+   "end_line_id": "0115",
+   "mood": "grim news, numb",
+   "pacing_hint": "flat newsreader, then silence"
+  },
+  {
+   "start_line_id": "0116",
+   "end_line_id": "0122",
+   "mood": "tabloid gossip, wry dismissal",
+   "pacing_hint": "newsreader, then short remark"
+  }
+ ],
+ "invariants": [
+  "Abe Susumu, 45, doctor of Ninomiya General Hospital, Setagaya Ward, Tokyo, was held by Meidaimae Station police on suspicion of stealing drugs.",
+  "He was released temporarily last night, disappeared, and was found at dawn today (本日未明) dead after falling from a building in Setagaya.",
+  "Police are investigating both murder and suicide; because of a suicide note, suicide is considered more likely. Keep it officially 'suicide likely', not decided.",
+  "Second story: singer Mika Kunimura's divorce was just announced; she was seen meeting a man at an Osaka hotel while on tour; a witness says he resembled her ex-husband, actor Keisuke Tojima. Media are chasing the man.",
+  "Kunimura/Tojima readings have no kana in the original; use the glossary renderings."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0112",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "newscaster",
+   "register_shift": null,
+   "idiom_or_pun": "容疑者",
+   "subtext": "Formal Japanese news register: 'suspect' only for the drug-theft allegation."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "newscaster",
+   "register_shift": null,
+   "idiom_or_pun": "本日未明",
+   "subtext": "'In the early hours of today': after midnight, before dawn."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ",
+   "subtext": "Series phrase 'Good grief'; about the media circus, not Abe."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

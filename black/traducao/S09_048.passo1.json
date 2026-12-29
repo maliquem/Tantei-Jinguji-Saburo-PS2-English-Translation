@@ -1,0 +1,55 @@
+{
+ "summary": "At Takehiko's room door at Shimizusou: Jinguji looks at the newspaper slot, the tape and the door and knocks without result. The place is damp and cheap.",
+ "tone_profile": "Subdued and observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0045",
+   "mood": "subdued",
+   "pacing_hint": "short narration, one object per box"
+  }
+ ],
+ "invariants": [
+  "Takehiko's newspaper slot is sealed with duct tape; nobody answers when Jinguji knocks (0033, 0042-0045).",
+  "The last tenant went missing not long ago (0044)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "アパートの前まで出る = go out to the front of the apartment house",
+   "subtext": null
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お世辞にも、設備の整ったアパートとは言えんな = hardly well-equipped, even flatteringly",
+   "subtext": "Dry."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "日が射し込まない = no sun gets in",
+   "subtext": null
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "かつて = once, in the past",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

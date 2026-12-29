@@ -1,0 +1,36 @@
+{
+ "summary": "Jinguji at West Exit, daytime: smoking lines, items, destination menu and short descriptions of the surroundings.",
+ "tone_profile": "Jinguji's dry first-person narration, past tense, short sentences; wry about smoking; plain concrete description of place.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "arrival",
+   "pacing_hint": "one image"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0032",
+   "mood": "smoking, plans, menu",
+   "pacing_hint": "short thoughts"
+  },
+  {
+   "start_line_id": "0033",
+   "end_line_id": "0064",
+   "mood": "destination menu and descriptions",
+   "pacing_hint": "plain"
+  },
+  {
+   "start_line_id": "0065",
+   "end_line_id": "0070",
+   "mood": "closing description",
+   "pacing_hint": "plain"
+  }
+ ],
+ "invariants": [
+  "Recurring 'pack empty / lit a cigarette' lines are fixed series phrases; keep them identical across all scenes.",
+  "Choices include Construction Site (where Yokoyama works), Shinjuku Central Park and Yodobashi Police Station."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

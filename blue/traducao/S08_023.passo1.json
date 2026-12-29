@@ -1,0 +1,147 @@
+{
+ "summary": "Kabukicho at night, brighter than day and artificial. He may return from the antique shop. Vending-machine and smoking lines, shared recap thoughts (= S08_015), neon thoughts (the city denies the dark). Map choices (Koma Theatre, Garandou), save prompt. Descriptions: surroundings, shops, signs (so many that many are unknown to him), the antique shop Garandou (old building, same shop once in Nakano), and Chou the homeless man (a brief friendly talk: 'Don't catch a cold').",
+ "tone_profile": "Dry noir, neon-lit, tired fondness for the district; gentle warmth with Chou.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "noisy, artificial",
+   "pacing_hint": "Arrival in Kabukicho; or coming back from Garandou"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0067",
+   "mood": "idle, neon",
+   "pacing_hint": "Smoking, shared recap thoughts, six neon reflections"
+  },
+  {
+   "start_line_id": "0302",
+   "end_line_id": "0309",
+   "mood": "neutral",
+   "pacing_hint": "Map choices and save prompt"
+  },
+  {
+   "start_line_id": "0310",
+   "end_line_id": "0339",
+   "mood": "wry",
+   "pacing_hint": "Descriptions: the district, shops, signs, Garandou"
+  },
+  {
+   "start_line_id": "0340",
+   "end_line_id": "0364",
+   "mood": "warm",
+   "pacing_hint": "Chou: his description, then short friendly talks"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. Rain has stopped tonight, so the district is crowded; clouds suggest it will rain again.",
+  "Boxes 0017-0056 are the shared recap thoughts (= S08_015/0022-0061).",
+  "Garandou (ガラン堂) is an antique and pawn shop in Kabukicho; map label Garandou. The shop 'in Nakano' (0339) is left ambiguous: the same shop once stood there.",
+  "Chou (長さん) calls Jinguji 'kid' (兄ちゃん); Jinguji calls him Chou. 'Chou' stays Chou."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "subtext": "Bright as day at night, but the brightness feels unnatural."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「喧躁」 = typo for 喧騒 (clamor)",
+   "subtext": "He wonders whether he heard the sax melody in this din."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "subtext": "He has just left Garandou and is back in Kabukicho."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「アイデンティティー」 = identity",
+   "subtext": "Night is the district's identity; nobody can deny it."
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「光と音の二重奏」 = a duet of light and sound",
+   "subtext": "As if totally denying that it is night."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "subtext": "The piercing neon overlaps with the smoke he exhales."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「妖艶な空気」 = bewitching, seductive air",
+   "subtext": "A moment when he feels he is truly in Shinjuku."
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "Jinguji",
+   "subtext": "Walks to Garandou (map label 'Garandou')."
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Jinguji",
+   "subtext": "'The district that hates darkness most.'"
+  },
+  {
+   "line_id": "0321",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「不景気」 = recession",
+   "subtext": "Makes him wonder whether Japan is really in a slump, though it seems less lively than before."
+  },
+  {
+   "line_id": "0325",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「喧躁」 = typo for 喧騒 (clamor)",
+   "subtext": "The noise has become the sound that represents the district."
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "Jinguji",
+   "subtext": "Even he, who knows the district well, has never seen many of the shops."
+  },
+  {
+   "line_id": "0334",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "He spots a shop; the next box names it (variant)."
+  },
+  {
+   "line_id": "0336",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「古さだけが目立つ」 = only its age stands out",
+   "subtext": "An old-looking shop."
+  },
+  {
+   "line_id": "0338",
+   "resolved_subject": "Jinguji",
+   "subtext": "Standing out may help it attract customers."
+  },
+  {
+   "line_id": "0339",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「同じ店が中野にあった」 = the same shop used to be in Nakano",
+   "subtext": "Ambiguous: probably the shop's former location. Do not specify more."
+  },
+  {
+   "line_id": "0355",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "register_level": "casual",
+   "subtext": "Summer is near but nights are still cool; take care not to catch a cold."
+  },
+  {
+   "line_id": "0361",
+   "resolved_subject": "Jinguji",
+   "addressee": "Chou",
+   "subtext": "Same as 0355."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

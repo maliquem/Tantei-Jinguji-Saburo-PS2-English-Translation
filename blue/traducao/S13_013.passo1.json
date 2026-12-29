@@ -1,0 +1,41 @@
+{
+ "summary": "Outside White Road (the rehearsal studio), June 20. He arrives with his pulse up; on later visits the sight of the old men calms him. Fillers, thought branches, map choices (Go Inside, South Exit Station, South Exit Vision, Takashina's house), targets: surroundings, building, sign, car (a kei van; his own car sulks if not driven).",
+ "tone_profile": "Charged, then calmer; mild humour about his car.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "charged, then calmer",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0124",
+   "mood": "resolute",
+   "pacing_hint": "fillers, thought branches, items, menus"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0147",
+   "mood": "calm, wry",
+   "pacing_hint": "targets: surroundings, building, sign, car"
+  }
+ ],
+ "invariants": [
+  "White Road is on the second floor; the ground floor is parking (0135, 0137).",
+  "The studio is where SO-WHAT rehearse (0126-0131).",
+  "The yellow sign with a guitar logo is a landmark (0139-0141)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration, wry",
+   "register_shift": null,
+   "idiom_or_pun": "機嫌が悪くなる = 'gets in a mood'",
+   "subtext": "His own car sulks if he never drives it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

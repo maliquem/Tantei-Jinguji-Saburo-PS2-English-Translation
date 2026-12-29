@@ -1,0 +1,87 @@
+{
+ "summary": "Shinjuku South Exit, before the meeting with Hiiragi. Smoking branches depend on what is done: heading to the BLACK cafe, then phoning Fumie for the thing he asked her (the family register), then Mitsuki, and finally returning to the office. Menus and move choices (BLACK, Alta, Kabukicho, Yasukuni Street); he spots the cafe across from the station. Descriptions of the crowd and the Alta screen are mostly translated.",
+ "tone_profile": "Dry noir, wry smoker, brisk with a little weary humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "wry, purposeful",
+   "pacing_hint": "smoking branches, short; the next step always pushes him to move"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0062",
+   "mood": "functional",
+   "pacing_hint": "menus, phone, items, move choices"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0083",
+   "mood": "descriptive",
+   "pacing_hint": "crowd, cafe location, the screen"
+  }
+ ],
+ "invariants": [
+  "The meeting is with Hiiragi at the cafe BLACK, which Hiiragi said is near the South Exit; it turns out to be across from the station.",
+  "What he asked Fumie for is the family register extract; he waits for her to finish checking it.",
+  "After the phone call with Fumie (0035: 'so that's how it was... everything is finally connected'), he goes to confront Mitsuki.",
+  "When the investigation is fully done, only the report to Fumie remains."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Cafe name recalled; 『ブラック』 = BLACK, quotes mark a shop name."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "煙草より、電話が先だ = 'phone before smoke'",
+   "subtext": null
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頼んでおいたもの = what he asked Fumie for (the family register extract)",
+   "subtext": null
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "After the call to Fumie, everything fits; do not say what."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "報告 = reporting to Fumie / closing the case",
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spots the cafe: across from the station."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,58 @@
+{
+ "summary": "Yasukuni Street at night, in the rain. Cigarette lines, a flood of taxis, drunks, buildings full of bars, an all-night movie queue, menu (In Front of Alta). Jinguji narrates in past tense, tired, with a wish for a drink at Bar Kasumi once the work lets up.",
+ "tone_profile": "Dry, wry, night-weary observation; the night side of S02_052.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0101",
+   "mood": "weary, detached",
+   "pacing_hint": "copies of S02_052 and job reflections"
+  },
+  {
+   "start_line_id": "0102",
+   "end_line_id": "0152",
+   "mood": "neutral",
+   "pacing_hint": "menus and ready boxes"
+  },
+  {
+   "start_line_id": "0153",
+   "end_line_id": "0178",
+   "mood": "night, slightly melancholy",
+   "pacing_hint": "look-at-target flavor text"
+  }
+ ],
+ "invariants": [
+  "Setting: night, constant rain for days (0164); Jinguji is tempted to stop at Bar Kasumi when the work lets up.",
+  "The Big Underpass (大ガード): a low underpass, so tall trucks seldom use this road."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "informational",
+   "register_shift": null,
+   "idiom_or_pun": "大ガード = the Big Underpass under the rail tracks (local nickname)",
+   "subtext": "It limits vehicle height."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two red-faced drunks walk down the roadway arm in arm with no umbrellas."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "interior thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'When the job lets up, I'll stop by Bar Kasumi.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

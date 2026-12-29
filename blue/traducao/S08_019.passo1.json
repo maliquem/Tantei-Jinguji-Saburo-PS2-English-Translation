@@ -1,0 +1,77 @@
+{
+ "summary": "Shinjuku Station, West Exit: station building, traffic circle, highway bus stop. At the start he may buy a pack from a vending machine (or lacks the change, ready lines). Shared recap thoughts (= S08_015), map choices (Yodobashi, FM station building), save prompt. Descriptions: commuters and revelers crossing, no homeless people tonight, last-train rush for taxis, buses already gone.",
+ "tone_profile": "Dry, city-at-night, observant; short and neutral; some weary irony about the recession.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0054",
+   "mood": "idle",
+   "pacing_hint": "Arrival, buying cigarettes, shared recap thoughts, smoking"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0122",
+   "mood": "neutral",
+   "pacing_hint": "Map choices and save prompt"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0152",
+   "mood": "busy, detached",
+   "pacing_hint": "Descriptions: crowds, station building, traffic circle, bus stop; mail arrives (ready)"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense.",
+  "Boxes 0013-0052 are the shared recap thoughts (= S08_015/0022-0061).",
+  "0145 and 0150 (ready) announce that mail has arrived; no sender is named."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「横目で見ながら」 = glancing sideways at",
+   "subtext": "He watches the passing cars out of the corner of his eye."
+  },
+  {
+   "line_id": "0118",
+   "resolved_subject": "Jinguji",
+   "subtext": "「ＦＭ局に足を向けた」: heads for the FM station building (TOKYO JAZZ FM)."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ホームレスの人達」",
+   "subtext": "He usually sees homeless people in the flow of passersby; not tonight."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「駅ビル」 = the station building (commercial building at the station)",
+   "subtext": "Swallowing the waves of commuters going home."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「不景気」 = the recession",
+   "subtext": "Taxi use is down but the circle is still full of taxis."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「終電」 = last train",
+   "subtext": "Rain plus last-train time means long lines at the taxi stand."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "subtext": "When the lights of 'that building' go out, crowds will pour toward the circle for taxis."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "subtext": "No bus in sight, so the day's departures are probably over."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

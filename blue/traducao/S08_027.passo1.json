@@ -1,0 +1,130 @@
+{
+ "summary": "Outside the apartment building where Sawaguchi lives (near Ichigaya). He doubts whether it is right to visit so late, or has drawn a blank. Smoking lines, shared recap thoughts (= S08_015), map choices (go in, Seihokudai General Hospital), save prompt. Descriptions: a residential area of similar apartments, a worker smiling as he enters his house, the concrete apartment block, the unlocked arch entrance and bike area, the evergreen planting.",
+ "tone_profile": "Dry, humane; a small warm beat about a man coming home to his family; wary of intruding at this hour.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "hesitant",
+   "pacing_hint": "Doubts about calling this late; or a blank draw"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0111",
+   "mood": "idle",
+   "pacing_hint": "Smoking and recap thoughts (mostly = S08_015)"
+  },
+  {
+   "start_line_id": "0112",
+   "end_line_id": "0159",
+   "mood": "calm",
+   "pacing_hint": "Choices; descriptions of the area, building, entrance, planting"
+  }
+ ],
+ "invariants": [
+  "Narrator Jinguji (ore), past tense. Sawaguchi is a man who lives alone in a concrete designer apartment building.",
+  "Boxes 0017-0056 are the shared recap thoughts (= S08_015/0022-0061).",
+  "出直す in 0001: 'come back' (later); 0128 says Sawaguchi seems out and he will look elsewhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "subtext": "Worried it is too late to visit Sawaguchi."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「門前払い」 = being turned away at the door; 「出直す」 = come back later",
+   "subtext": "He expects to be refused."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「空振り」 = a swing and a miss",
+   "subtext": "Drew a blank."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "subtext": "Hope that Sawaguchi (jazz critic) might find a lead for him."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "subtext": "He starts to doubt his own ears: did he really hear that sound somewhere?"
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "subtext": "「マンションの中に入って」: he goes into Sawaguchi's apartment building."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "idiom_or_pun": "「他を当たる」 = try elsewhere",
+   "subtext": "He gives up for now."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「一軒家」 = a detached house",
+   "subtext": "A tired man enters it smiling."
+  },
+  {
+   "line_id": "0140",
+   "resolved_subject": "Jinguji",
+   "subtext": "Guesses the man does not want to show his family his tiredness; the smile is genuine."
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「コンクリート打ちっ放し」 = bare (exposed) concrete",
+   "subtext": "Popular with young people because of the plain look."
+  },
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「デザイナーズマンション」 = designer apartment building",
+   "subtext": "More of them lately."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「木のぬくもり」 = the warmth of wood",
+   "subtext": "Wry; maybe only he wants it."
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「無骨な鉄骨」 = rough, plain steel frame",
+   "subtext": "An arch at the entrance."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「俺のような目的のある人間」 = someone like me with an errand",
+   "subtext": "Easy access is handy but careless."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "subtext": "No bicycle parking, so the entrance doubles as one."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「常緑樹」 = evergreens",
+   "subtext": "No seasonal feel; a bit lonely."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "idiom_or_pun": "「ぼーっと浮かびあがる」 = floating up dimly",
+   "subtext": "Creepy."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

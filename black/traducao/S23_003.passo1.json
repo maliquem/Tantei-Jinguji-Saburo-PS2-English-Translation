@@ -1,0 +1,71 @@
+{
+ "summary": "Bonus mystery 1: told by Jinguji to the player (speaker plate 神宮寺, not first-person narration). Kumano says they cannot find the photographers; the Suzuki problem; Jinguji asks if the photos are composites; forensics say no; if the photos are genuine, neither woman is the culprit, which Kumano cannot accept. Jinguji spots something, says he understands, the culprit made a big mistake, but refuses to explain: he wants the player to name the culprit and the mistake, with repeat explanations and hints on request. The last three boxes are dummy.",
+ "tone_profile": "Kumano: bluff and flustered (ふもっ！). Jinguji: relaxed, teasing the player (君).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "stuck, bluff",
+   "pacing_hint": "Kumano's frustrations"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0016",
+   "mood": "spark, flustered",
+   "pacing_hint": "sudden turn"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0025",
+   "mood": "playful challenge",
+   "pacing_hint": "speech to the player, then dummy"
+  }
+ ],
+ "invariants": [
+  "The photographers cannot be found; Suzuki is too common a surname to trace.",
+  "Forensics checked the photos for compositing and ruled it out; the photos are genuine.",
+  "If both photos are genuine, neither woman can be the culprit; Kumano cannot believe that.",
+  "Jinguji notices something in the photos; the culprit did not realize they made a big mistake.",
+  "The player must name the culprit and the culprit's mistake; Jinguji will explain again or give hints on request.",
+  "Box 0010 is already English (What's wrong?). Boxes 0023-0025 are 'Dummy'. Do not name the culprit or the mistake."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the quote runs on into 0004 (no closing mark in 0003)"
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "flustered, comic",
+   "register_shift": null,
+   "idiom_or_pun": "ふもっ！ = a startled grunt of Kumano's",
+   "subtext": null
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player (君)",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "楽しみを奪わない = not to spoil your fun",
+   "subtext": "breaks off to hand the puzzle to the player"
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": "the player",
+   "register_level": "playful",
+   "register_shift": null,
+   "idiom_or_pun": "寸法 = 'that's the plan'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

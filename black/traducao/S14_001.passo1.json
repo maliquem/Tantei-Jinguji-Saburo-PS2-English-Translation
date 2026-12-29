@@ -1,0 +1,59 @@
+{
+ "summary": "At the pier, Jinguji chooses to run to the north, south or east side of the warehouse district to find the numbered door Yoshii mentioned. Nothing found yet.",
+ "tone_profile": "Urgent, anxious; short boxes.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "anxious",
+   "pacing_hint": "quick refusals then menu"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0033",
+   "mood": "urgent",
+   "pacing_hint": "run lines, menu"
+  },
+  {
+   "start_line_id": "0034",
+   "end_line_id": "0042",
+   "mood": "hushed",
+   "pacing_hint": "two boxes per target"
+  }
+ ],
+ "invariants": [
+  "He is certain Youko is in the area Yoshii described (0000).",
+  "Choices: north, south, east of the warehouse district; button 'Cancel'. (0021-0029). Doors have numbers painted above, hard to read from afar (0038).",
+  "Only birdsong is heard (0036). A building looks like a management office (0041). Stock lines recur across the game and must stay identical: pack empty, I lit a cigarette, Not right now, the save prompt, button words (Look/Don't Look, Call/Don't Call, Cancel, Yes/No)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "吉井が言っていた = what Yoshii told him"
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "どこだ！ = shouted/pressed 'Where is she?!'"
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "r": null,
+   "sh": null,
+   "idiom_or_pun": null,
+   "subtext": "管理事務所か何か = a management office or the like"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

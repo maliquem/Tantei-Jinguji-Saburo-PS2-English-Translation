@@ -1,0 +1,23 @@
+{
+ "summary": "Another visit to a place with a music menu (likely the bar): out of cigarettes, he decides to buy a pack; menus including changing the music. Nearly all translated.",
+ "tone_profile": "Dry, easy.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0053",
+   "mood": "wry, functional",
+   "pacing_hint": "smoking and menus"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0056",
+   "mood": "light",
+   "pacing_hint": "changing the music: Change / Keep"
+  }
+ ],
+ "invariants": [
+  "The choice Change/Keep concerns the music."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

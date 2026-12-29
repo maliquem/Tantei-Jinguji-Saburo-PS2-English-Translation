@@ -1,0 +1,51 @@
+{
+ "summary": "Jinguji finds himself in front of White Road (SO-WHAT's rehearsal studio near the South Exit) with no real business there. Cigarette variants, plan thoughts, look-around of the quiet street, the building, the signboard and a parked kei car.",
+ "tone_profile": "Quiet, unhurried; faint nostalgia.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "idle, wry",
+   "pacing_hint": "arrival"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0200",
+   "mood": "calm",
+   "pacing_hint": "look-around descriptions"
+  }
+ ],
+ "invariants": [
+  "The studio is on the upper floor of the building; the ground floor is parking (0185, 0189)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "self-mocking",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Maybe it has become a habit to come here without noticing': his feet bring him back."
+  },
+  {
+   "line_id": "0180",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「オールドジャズマン達」 = the old SO-WHAT men; they are fond of this quiet place."
+  },
+  {
+   "line_id": "0197",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "「昔のミニ」 = the old (classic) Mini car; the size comparison is about the kei van."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

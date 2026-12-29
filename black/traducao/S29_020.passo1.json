@@ -1,0 +1,78 @@
+{
+ "summary": "Profiles of Iwabe-gumi members Kazunori Kishi and Ryousuke Hara.",
+ "tone_profile": "Dry, comic and unflattering to both men, without cruelty.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "dry, comic",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0017",
+   "mood": "dry, rueful",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0019",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Kishi: 31, Mar 2, blood AB; until two years ago a drug dealer tied to the Iwabe-gumi, then joined for the better money; single, married three times: first wife a 'Narita divorce' (filed three days after the marriage registration), second ran off with his friend two months in and sent divorce papers a month later, third changed so drastically soon after the wedding that he himself asked for the divorce; done with marriage but wants a girlfriend.",
+  "Hara: 26, Feb 4, blood O; until six months ago a small-time thug loitering in Kabukicho, then joined by chance; petty, backs away from big jobs; a bad kid who flattered the neighborhood boss and has been a nobody ever since; no woman has taken him seriously in 26 years; every promising woman has a man behind her who beats him up and takes his money."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Kishi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "成田離婚 = 'Narita divorce': a couple splitting right after the honeymoon; 婚姻届 = marriage registration (locked)",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Kishi's second wife",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "蒸発 = vanishing, running off",
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Kishi's third wife",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "姿が変わり果てた = she became unrecognizable; he ended it himself",
+   "subtext": "the text does not say how she changed"
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Hara",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ゴロを巻く = hang around making trouble",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Hara",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "下っぱ = lowly underling; ガキ大将 = the neighborhood bully/boss kid",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

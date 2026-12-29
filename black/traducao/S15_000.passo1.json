@@ -1,0 +1,87 @@
+{
+ "summary": "Feb 15, outside Jinguji's own agency building, now a crime scene full of police. He sees Kuma (Kumano) talking to officers and leaves unseen: he cannot get caught up with the police now. Menu: Bar Kasumi (can't drag them in), Meiji-gumi Office (worried about them, goes), going in (impossible, he would be held as a person of interest).",
+ "tone_profile": "Tense, hushed, short sentences; first-person past; the first boxes are quick reaction thoughts (present for direct thought).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "startled, wary",
+   "pacing_hint": "very short lines"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0038",
+   "mood": "menu",
+   "pacing_hint": "functional"
+  },
+  {
+   "start_line_id": "0039",
+   "end_line_id": "0051",
+   "mood": "watchful",
+   "pacing_hint": "short descriptive lines"
+  }
+ ],
+ "invariants": [
+  "Jinguji is avoiding the police and Kumano (Kuma) on purpose; he would be taken in as a person of interest if he went in.",
+  "Not to Bar Kasumi: he cannot cause Kasumi and the others trouble. He worries about the Meiji-gumi and goes to the Kanto Meiji-gumi office.",
+  "No Iwabe-gumi men in sight, because of the police.",
+  "The target 'Office Building' says it is a 'murder scene' (title in quotes)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "reaction",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'!?' only."
+  },
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "現場検証",
+   "subtext": "Police crime-scene investigation of his own building."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'And Kuma too…' trails off: he does not want to meet him either, so as not to involve him."
+  },
+  {
+   "line_id": "0029",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "参考人",
+   "subtext": "参考人 = a witness the police want to question (person of interest); 身柄を拘束 = be held. Do not say 'suspect'."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "inner monologue",
+   "register_shift": null,
+   "idiom_or_pun": "張る",
+   "subtext": "Stake out the building; with police there the Iwabe-gumi cannot."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "『殺人現場』",
+   "subtext": "The quotes mark the label or tape; write 'Murder Scene' in quotes."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

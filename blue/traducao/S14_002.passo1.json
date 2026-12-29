@@ -1,0 +1,190 @@
+{
+ "summary": "June 21, Jinguji wakes at the office around noon, sore from yesterday's fight with Takashina. Boxes are reactions to cigarettes, the study, the desk, files and newspapers, plus his deductions in the study: Takashina's group alibi only works if Aiko backs it, so Aiko is surely involved in Genda's death; next he wants to ask Kuki about Aiko and the suspicious account list.",
+ "tone_profile": "Dry first-person noir, tired and self-mocking; short sentences; guilt about Youko's question; analytical in the study; lonely domestic idling at the desk and files.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "weary, irritable, nagging doubt",
+   "pacing_hint": "slow, fragmentary, ellipses; wakes bruised and replays Takashina's line"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0074",
+   "mood": "resolute, then guilty about Youko's words; cold dread at Imaizumi's name",
+   "pacing_hint": "short two or three line thoughts, one per game state; each stands alone"
+  },
+  {
+   "start_line_id": "0127",
+   "end_line_id": "0153",
+   "mood": "analytical, cold",
+   "pacing_hint": "measured chain of deduction, then the plan to question Kuki"
+  },
+  {
+   "start_line_id": "0161",
+   "end_line_id": "0206",
+   "mood": "idle, introspective, mildly comic",
+   "pacing_hint": "relaxed musing on room, desk, files, newspapers; each target 2-4 short boxes"
+  }
+ ],
+ "invariants": [
+  "Date is June 21; the fight with Takashina was yesterday (June 20) and its cheers are still in his ears.",
+  "Takashina's claim, heard by the whole group: all five were together at the Lifeboat (みんな一緒だった。ライフボートにいた).",
+  "Youko gave him the videotape; he is still checking her testimony; he will have Kuma hand it to Forensics and wait for Kuma's reply.",
+  "His reasoning: Takashina's claim only holds if Aiko Hibino supports it; Aiko is involved in Genda's case and cooperates with the five (his inference, not proven).",
+  "He thinks the Lifeboat alibi is meant for the police 'just in case' and also shields Aiko from his investigation.",
+  "Aiko's name was not on Kuki's account list; he wants to ask Kuki about their link and about the suspicious list.",
+  "Two missing pieces: what Kuki hides and what Chau and the others hide.",
+  "Kuki is still in the detention house.",
+  "Imaizumi's abduction by The Pale Horse and Toba's name appear only in the branch after Gouzou's briefing.",
+  "He cannot smoke at Gouzou's mansion.",
+  "Fixed lines (keep the same English): 'The pack was empty…', 'I lit a cigarette.', 'Not right now.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0015",
+   "resolved_subject": "Takashina (quoted by Jinguji)",
+   "addressee": null,
+   "register_level": "quoted gruff speech inside narration",
+   "register_shift": null,
+   "idiom_or_pun": "‘ライフボートにいた’ = we were all at the Lifeboat; the quote spans 0015, close it in 0015",
+   "subtext": "the group alibi for the night Genda died; Jinguji has not verified it"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Takashina's statement, true or false",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘それは・・・’ trails off; keep the sentence unfinished",
+   "subtext": "the thought is cut off before its conclusion (it points to Aiko, said in 0133)"
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Youko (gave him the tape)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘彼女の言う通りのもの’ = what she told him it shows",
+   "subtext": "he assumes the tape shows what she claims but cannot stop himself from checking; do not say what it shows"
+  },
+  {
+   "line_id": "0044",
+   "resolved_subject": "Youko (remembered outburst)",
+   "addressee": "Jinguji (先生 = Boss)",
+   "register_level": "polite but sharp, emotional",
+   "register_shift": "she drops her usual gentleness",
+   "idiom_or_pun": "‘探偵って何なんですか’ = what even is a detective?",
+   "subtext": "rhetorical accusation that haunts him; the same question returns in 0049-0050"
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘探偵というのは・・・・・’ left unfinished",
+   "subtext": "he has no answer"
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Jinguji (asks Kuma)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘渡してもらって’ = have someone hand it over (causative-receptive)",
+   "subtext": "Kuma, named in 0056, takes the tape to Forensics; Jinguji only waits"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘珍しい’ = rare",
+   "subtext": "the boss phoning him directly is unusual and worrying"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Imaizumi (just abducted)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘まさか、今泉が’ unfinished",
+   "subtext": "shock; 0063 links Toba (鳥羽) to The Pale Horse only by juxtaposition, nothing is stated"
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Kuki / Chau and the five",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘周達’ = Chau and the others (the five Lifeboat clients)",
+   "subtext": "he needs both secrets to see the truth"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Takashina",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘プライドをかけて答えた言葉’ = the words he gave staking his pride",
+   "subtext": "the five will not retract the alibi"
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Aiko Hibino",
+   "addressee": null,
+   "register_level": "thought, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "‘関わっている’ is Jinguji's conclusion, not a fact; keep it as his belief"
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘協力している’ = is cooperating with the five",
+   "subtext": "explains why the five hid their alibi and lied to him; stays inference"
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "the five",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘警察向け’ = aimed at the police",
+   "subtext": "the Lifeboat story is a backup in case the police ask"
+  },
+  {
+   "line_id": "0149",
+   "resolved_subject": "Aiko and Kuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘因縁’ = grudge or tie",
+   "subtext": "does Aiko share with Kuki the same entanglement as the other five?"
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘どこか疑わしい口座リスト’ = the vaguely suspicious account list",
+   "subtext": "he doubts the list is complete or honest"
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "‘躇躊’ is a typo for 躊躇",
+   "subtext": "he hesitates to throw the old desk away"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,38 @@
+{
+ "summary": "Short map scene at the park's stairs and north side. Narration only; the player can pick the next place. A choice to go near the bench by Maeda's description is available until Nobu has been questioned.",
+ "tone_profile": "Quiet and dry city narration; pay-phone and trees give a calm, slightly lonely view of the skyscrapers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0112",
+   "mood": "calm",
+   "pacing_hint": "short; smoking asides and menu text"
+  }
+ ],
+ "invariants": [
+  "The bench in 0094 is the one Maeda had described (前田の言っていたベンチ); it names Maeda without explanation.",
+  "By 0096, Jinguji has already heard most of what Nobu had to say, so he does not need to go back to the bench.",
+  "Target and place names match the other scenes: Near the Bench, West Shinjuku skyscrapers."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0094",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A question asked to himself: 'Could that be the bench Maeda mentioned?'"
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reached only after Nobu has been questioned; no 'again'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

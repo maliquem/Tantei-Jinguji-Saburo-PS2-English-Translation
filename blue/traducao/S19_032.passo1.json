@@ -1,0 +1,475 @@
+{
+ "summary": "Lifeboat office. Sai and Youko, both pale: Aiko came back from the police, showed her face and vanished at once, leaving her work ready to hand over and a note: she wants to face it herself in the place where her grandfather and her father once faced each other. Sai blames himself for knowing nothing, gives Jinguji his cell number and rushes out to search. Youko: Jinguji apologizes for driving Aiko into a corner; she says Aiko had been cornering herself, admits she never truly saw her, that she has been a coward and something was missing in her; she smiles once and leaves. Targets: cluttered office, rain-grey window, Aiko's desk with NWFU on it, bookshelf, Sai's dark face.",
+ "tone_profile": "Shocked and low, intimate. Sai's booming humor gone, guilt and helplessness; Youko composed and resolute under pain, polite to 'Boss'; Jinguji guilty, gentle, polite with Sai.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0009",
+   "mood": "alarm",
+   "pacing_hint": "arrival variants; beat before Youko's name"
+  },
+  {
+   "start_line_id": "0010",
+   "end_line_id": "0142",
+   "mood": "urgent",
+   "pacing_hint": "smoking, monologue, items, menus"
+  },
+  {
+   "start_line_id": "0143",
+   "end_line_id": "0176",
+   "mood": "grey, reflective",
+   "pacing_hint": "targets; NWFU discovery 0161-0165"
+  },
+  {
+   "start_line_id": "0177",
+   "end_line_id": "0192",
+   "mood": "guilt, helplessness",
+   "pacing_hint": "Sai's halting lines, pauses"
+  },
+  {
+   "start_line_id": "0193",
+   "end_line_id": "0245",
+   "mood": "shock, urgency",
+   "pacing_hint": "the news, the note, Sai rushes out"
+  },
+  {
+   "start_line_id": "0246",
+   "end_line_id": "0286",
+   "mood": "intimate, painful, resolute",
+   "pacing_hint": "slow; Youko's long confession; quiet exit"
+  },
+  {
+   "start_line_id": "0287",
+   "end_line_id": "0305",
+   "mood": "grey",
+   "pacing_hint": "targets repeated"
+  }
+ ],
+ "invariants": [
+  "Aiko came back from the police (after the group was taken in), showed up at the Lifeboat and vanished right after.",
+  "She had set up her work to be handed over, then left a note.",
+  "Note (0226, 0228) and Jinguji's echo (0227): fixed English “the place where my grandfather and my father once faced each other” (first person; かつて is there, so 'once').",
+  "Sai knew nothing of the plot or of Aiko's suffering; he blames himself.",
+  "Sai gives Jinguji his cell number; Youko will call Jinguji's cell and he hers.",
+  "Youko saw Aiko the day before yesterday and saw then how she had cornered herself; Jinguji had said so earlier.",
+  "NWFU is a bonus-menu password: copy as ASCII inside {c2}{c0}; its meaning is never explained.",
+  "What Youko was a coward about and what was 'missing' in her are not said: keep vague (no object, no romance spelled out)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Sai and Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "・・・洋子君がいた = a beat before her name: his surprise; 洋子君 = 'Youko'",
+   "subtext": null
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Sai",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつ戻ってきたのか = he'd come back at some point (from searching)",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Forget the smoke I can't have; listen first."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Item use refused: hear what happened first."
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "雨が降る世界へと戻った = went back out into the rain-soaked world",
+   "subtext": null
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She seems to want to say something, so he stays."
+  },
+  {
+   "line_id": "0151",
+   "resolved_subject": "she = Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0152: looking out won't tell him how she felt."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "the rain",
+   "addressee": null,
+   "register_level": "literary narration",
+   "register_shift": null,
+   "idiom_or_pun": "化石となってしまったように = as if turned to fossils",
+   "subtext": null
+  },
+  {
+   "line_id": "0157",
+   "resolved_subject": "she = Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "書き置き = the note she left",
+   "subtext": "0158: bringing her back to work here is his job now."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "the staff and clients",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "周などをふくめたクライアント = clients, Chau among them",
+   "subtext": "0160: 'And so do I…'"
+  },
+  {
+   "line_id": "0164",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ＮＷＦＵ = NWFU in ASCII, inside {c2}{c0}",
+   "subtext": "Password; never explain."
+  },
+  {
+   "line_id": "0167",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tempting as a detective, wrong as a human being."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "the books",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "彼女 = Aiko; they healed visitors but not her."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trailing 'the only one who can save her heart now is…': do not complete."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Sai",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "いつもの崔さん = 'the usual Sai'",
+   "subtext": null
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Sai",
+   "addressee": null,
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "やれやれ = fixed 'Good grief' (a weary sigh here)",
+   "subtext": null
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "I (Sai)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He knew nothing of the plot or her pain."
+  },
+  {
+   "line_id": "0186",
+   "resolved_subject": "she (Aiko)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "苦しかったんだろうなぁ = she must have been suffering so",
+   "subtext": null
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "you (Sai)",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is polite with Sai (desu/masu)."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "I (Sai)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そう思わんよ = I don't see it that way",
+   "subtext": null
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Sai's reason for calling",
+   "addressee": "Sai",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "用件というのは = what you called me about",
+   "subtext": null
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "藍子君 = 'Aiko'; 消えちまった = she's gone, vanished",
+   "subtext": null
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "警察から戻ってきて = after she came back from the police",
+   "subtext": "She showed her face and was gone right after."
+  },
+  {
+   "line_id": "0211",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu choice",
+   "register_shift": null,
+   "idiom_or_pun": "藍子の行方 = 'Where Aiko Went' / 'Aiko's Whereabouts'",
+   "subtext": null
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "仕事が引継ぎできるようにしてあって = she'd left her work ready to be handed over",
+   "subtext": "Premeditated; ominous."
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "I (Sai)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "俺とした事が = what was I thinking",
+   "subtext": "Self-blame."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "携帯のメモリー = my phone's memory (contacts)",
+   "subtext": null
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Sai",
+   "addressee": "Jinguji and Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "二人とも = both of you",
+   "subtext": null
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "menu choice",
+   "register_shift": null,
+   "idiom_or_pun": "書き置きの内容 = 'What the Note Said'",
+   "subtext": null
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Aiko (the note)",
+   "addressee": "Jinguji",
+   "register_level": "written, plain",
+   "register_shift": null,
+   "idiom_or_pun": "向かい合った / 向き合いたい = faced each other / I want to face (it) too: keep the echo; object unsaid (her past, herself)",
+   "subtext": "Fixed phrase: 'the place where my grandfather and my father once faced each other'. Sai quotes it haltingly."
+  },
+  {
+   "line_id": "0227",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "かつて、祖父と父が向かい合った場所 = same fixed phrase, first person kept (he echoes her words)",
+   "subtext": null
+  },
+  {
+   "line_id": "0228",
+   "resolved_subject": "Aiko (the note)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same note as 0226, same English, plus 'that's what the note said'."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "プロのあんた = a pro like you",
+   "subtext": "Trails off: '…you'd find her'."
+  },
+  {
+   "line_id": "0251",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "彼女らしい意志の強さ = the strength of will so like her",
+   "subtext": null
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "崔さん = 'Sai'",
+   "subtext": null
+  },
+  {
+   "line_id": "0255",
+   "resolved_subject": "I",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "悪かった = I'm sorry",
+   "subtext": "An apology to her for what happened to Aiko."
+  },
+  {
+   "line_id": "0258",
+   "resolved_subject": "I",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "追い詰める事しかできなかった = all I managed was to drive her into a corner",
+   "subtext": "His deduction exposed them."
+  },
+  {
+   "line_id": "0261",
+   "resolved_subject": "you (Jinguji) said",
+   "addressee": "Jinguji",
+   "register_level": "polite (おっしゃった)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Just as you said before…'"
+  },
+  {
+   "line_id": "0263",
+   "resolved_subject": "I (Youko)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "一昨日 = the day before yesterday",
+   "subtext": null
+  },
+  {
+   "line_id": "0264",
+   "resolved_subject": "I (Youko)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "self-correction mid-sentence",
+   "idiom_or_pun": null,
+   "subtext": "'…did nothing but watch her… no, I couldn't even really see her': keep the correction."
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "you (Jinguji)",
+   "addressee": "Jinguji",
+   "register_level": "polite, affectionate",
+   "register_shift": null,
+   "idiom_or_pun": "先生が捜すんですもの = after all, you're the one looking",
+   "subtext": "Her faith in him."
+  },
+  {
+   "line_id": "0273",
+   "resolved_subject": "I (Youko)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "携帯の方に = on my cell",
+   "subtext": null
+  },
+  {
+   "line_id": "0279",
+   "resolved_subject": "I (Youko)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "臆病になっていた = I've been a coward",
+   "subtext": "About her own life; foreshadows her own decision; keep vague."
+  },
+  {
+   "line_id": "0282",
+   "resolved_subject": "I (Youko)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "何かが欠けていた = something was missing in me",
+   "subtext": "Unspecified; do not add what."
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一度微笑みかけてから = smiled at me once, then",
+   "subtext": null
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "I",
+   "addressee": null,
+   "register_level": "thought",
+   "register_shift": null,
+   "idiom_or_pun": "彼女の期待 = Youko's faith in me",
+   "subtext": "'…Time I went too.'"
+  }
+ ],
+ "model_used": "claude-opus"
+}

@@ -1,0 +1,175 @@
+{
+ "summary": "Same night. A man who knows Jinguji comes in uninvited through the unlocked door and warns he could be the next corpse. Jinguji recognizes him as the man from Yodobashi Police Station (0156) but the text never names him. Branches: card exchange, the origami warning (whoever owns the origami: burns worse than a flame; Gamou was a poor moth), a rare-bottle small talk, items. Ends: 'Charges cleared, but it is not over, it all starts now. What will you do, Detective?' Jinguji refuses to back down. The man leaves; the cat meows.",
+ "tone_profile": "Cool, mocking verbal sparring in low register; the man is ironic and menacing but oddly courteous; Jinguji answers dry and stubborn. Narration: past tense, tired.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "irritated, then startled",
+   "pacing_hint": "snap exchange at the door; 0002 shock, 0003 recognition"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0059",
+   "mood": "tired, tense",
+   "pacing_hint": "shared smoking-stage library (same as S05_005)"
+  },
+  {
+   "start_line_id": "0060",
+   "end_line_id": "0106",
+   "mood": "sparring, ironic",
+   "pacing_hint": "item-by-item small talk; the man probes, Jinguji parries"
+  },
+  {
+   "start_line_id": "0107",
+   "end_line_id": "0147",
+   "mood": "wary, fatigued",
+   "pacing_hint": "item descriptions and targets while the man waits"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0186",
+   "mood": "menacing, then defiant",
+   "pacing_hint": "the man's real message; Jinguji's refusal; he leaves with a toast"
+  }
+ ],
+ "invariants": [
+  "The visitor (男) is never named. Jinguji recognizes him as 'the man who was at Yodobashi Station' (0156). He calls Jinguji 'Detective' (探偵さん). Gender: man. Do not identify his role beyond that; he is not Kuki.",
+  "0001: the first words: 'then at least lock the door; next time you could be the corpse' (a warning, referring to Gamou's death).",
+  "Origami warning 0077: 'if you get involved with the owner of that origami, a burn will be the least of it'. The origami = the blue Pegasus origami of The Pale Horse. 0080: 'a poor moth like Gamou': Gamou died by flying too close to the flame.",
+  "The man says 'it is cleared (Jinguji's suspicion) but it is not over; everything starts now' (0173-0176); Jinguji answers NO to 'will you slink away?' (0178) and adds 'if I took orders from threats I wouldn't be in this business' (0180-0181).",
+  "Jinguji is 'toasting' alone with the cat (0165-0167); the man's 'alone?' and Jinguji's 'we're both in a bad mood' includes the cat. The cat hisses (0168) and meows at the end (0185).",
+  "Whisky/bottle small talk is the shared item set (see S06_004): the man's comments differ per bottle (Canadian 0086-0091; American 0092-0095; fine bottle that is a gift 0096-0101; rare bottle not his own money 0102-0106). Jinguji's 'it is not my money either' = the bottle was a gift/prize.",
+  "0141: 消化器 is a typo for 消火器: fire extinguisher. 0138: old-fashioned type: pull the pin, squeeze the lever.",
+  "Fixed items: 'Save your investigation up to here?'; 'Not right now.'; 'That's enough smoking.'; 'I lit a cigarette.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "rough, cold",
+   "register_shift": null,
+   "idiom_or_pun": "そっちが死体になる番 = it might be your turn to be the body",
+   "subtext": "He knows what happened to Gamou; deliberate menace."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual, amused",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji offers his card; the man refuses to give his own: Jinguji says he can guess who he is (0062); the man: 'then you don't need a card' (0063)."
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch: Jinguji already gave him a card once; 'Are you really solving cases like that?'"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's unusual for you to get this rattled': implies Jinguji has seen him calm before."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "火遊び = playing with fire; fire attracts people",
+   "subtext": "Defiant answer; 'fire has its charm' is a flirtation with danger."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "casual, sarcastic",
+   "register_shift": null,
+   "idiom_or_pun": "高給取り = well-paid man",
+   "subtext": "Suggests the man is a rich or elite official; do not specify."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "アメリカ大統領だってコーラ位飲む",
+   "subtext": "Even the US president drinks cola: status does not decide taste."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "外れた時に恥ずかしい = embarrassing if you guess wrong",
+   "subtext": "Jinguji hinted the man's work 'goes with drinking'; he deflects."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "American whiskey as the 'taste of one's youth': bitter, not sweet. Jinguji lived in the US when young (see S06_004/0271)."
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "酔狂な人 = an eccentric person",
+   "subtext": "'Somebody gave you this? Odd people around.'"
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'No doubt: the man from Yodobashi Station.' This is branch-dependent; other branches only say 'this man…' or 'what is he here for'."
+  },
+  {
+   "line_id": "0165",
+   "resolved_subject": "Jinguji",
+   "addressee": "the man",
+   "register_level": "casual, curt",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Spoiled toast; 'my mood is bad: ours' (0167) = Jinguji and the cat."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Even if something is missing…': inner thought; vague on purpose (his pride, or what he lacks)."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "the man",
+   "addressee": "Jinguji",
+   "register_level": "casual, almost kind",
+   "register_shift": "from menacing to friendly",
+   "idiom_or_pun": null,
+   "subtext": "'That's all I wanted to hear. Good night, and enjoy your toast.' He tested Jinguji's resolve."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

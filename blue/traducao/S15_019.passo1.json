@@ -1,0 +1,115 @@
+{
+ "summary": "Forensics room at Yodobashi Police Station with Miyoshi. Jinguji does not smoke around her; item-showing comedy (card, MO she says she could crack, netsuke, the Bokusatsu-kun lighter she wants, dog tag, nazar boncuk, bullet, keychains, string, 100-yen lighter, ring), then updates on Kuma and the case. Descriptions of the machines and PC.",
+ "tone_profile": "Light, deadpan banter with Miyoshi (polite, odd, bright); Jinguji dry and indulgent; narration respectful of her competence.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0020",
+   "mood": "wry",
+   "pacing_hint": "refusing to smoke in front of Miyoshi"
+  },
+  {
+   "start_line_id": "0021",
+   "end_line_id": "0144",
+   "mood": "light, deadpan",
+   "pacing_hint": "item-by-item banter, Miyoshi's lab-talk and odd asides"
+  },
+  {
+   "start_line_id": "0145",
+   "end_line_id": "0156",
+   "mood": "neutral",
+   "pacing_hint": "menus and save prompt"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0174",
+   "mood": "dry, respectful",
+   "pacing_hint": "descriptions of the equipment, the room, Miyoshi"
+  },
+  {
+   "start_line_id": "0175",
+   "end_line_id": "0186",
+   "mood": "quiet, slightly tense",
+   "pacing_hint": "short exchange about progress, Kuma, the case"
+  },
+  {
+   "start_line_id": "0187",
+   "end_line_id": "0194",
+   "mood": "dry",
+   "pacing_hint": "PC target"
+  }
+ ],
+ "invariants": [
+  "Miyoshi (Shiho Miyoshi, forensics officer) addresses him as Mr. Jinguji (神宮寺さん); he calls her Miyoshi.",
+  "Miyoshi could probably crack the MO protection but is too busy; Jinguji has to ask someone else.",
+  "The ring, string and 100-yen lighter were found in the park; Miyoshi offers to test them as possible evidence.",
+  "Jinguji's smoking is something Miyoshi lectures about, so he abstains here.",
+  "Kuma has been assigned to help with press handling and cannot go to scenes."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She would lecture him at length on the harm of smoking."
+  },
+  {
+   "line_id": "0176",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, a little downbeat",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No progress; 'same as ever'."
+  },
+  {
+   "line_id": "0179",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kuma was put on press-handling support and cannot go out to scenes, so he is very stressed."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This case' = the Genda killing and Kuki's arrest."
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "Jinguji",
+   "addressee": "Miyoshi",
+   "register_level": "casual, thoughtful",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence trails off: strange, even among all the cases he has dealt with."
+  },
+  {
+   "line_id": "0183",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": "polite, musing",
+   "register_shift": null,
+   "idiom_or_pun": "ですけどねえ = 'but...' (implies something does not fit)",
+   "subtext": "At first glance it looks like an ordinary murder; she implies it is not."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko's PC has only a word processor and accounting software; a mild contrast with forensic software."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

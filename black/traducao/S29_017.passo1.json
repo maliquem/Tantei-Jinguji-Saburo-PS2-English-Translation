@@ -1,0 +1,60 @@
+{
+ "summary": "Profiles of Nobuhiro Fuyuki and Kouichi Yokoyama, men who lived on the street.",
+ "tone_profile": "Plain, sad but unsentimental.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "plain, sad",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0018",
+   "mood": "plain, matter-of-fact",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0020",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Fuyuki: 57, Feb 6, blood O; homeless in Shinjuku Central Park; head scar from a mob beating by drunks a year ago, wounds in head and heart that have not healed; younger of two sons, always felt inferior to his excellent brother; left home at 18, worked construction, now jobless because of age and recession but managing with his friends; his look-alike brother is a bank managing director who still worries and is searching for him by every means.",
+  "Yokoyama: 41, May 25, blood B; construction company employee, homeless until three months ago when someone offered him work; local university graduate, sales at a food company, drifted into alcoholism and left; unmarried, lived with old parents until both died three years ago, sold the house to cover debts and went homeless; moved around Ueno and elsewhere, then stayed put in Shinjuku until the job."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Fuyuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頭と心に癒えない傷 = wounds on both his head and his heart",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Fuyuki's brother",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "双子のように = as alike as twins (he is not a twin); 常務 = managing director",
+   "subtext": null
+  },
+  {
+   "line_id": "0009",
+   "resolved_subject": "Fuyuki's brother (the one looking for him)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

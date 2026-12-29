@@ -1,0 +1,78 @@
+{
+ "summary": "Inside Gamou's apartment building, on his floor. Cigarette-denial variants (cannot smoke in the corridor), item descriptions (Imaizumi's memo ready), map choices (cannot enter the room: 'That's out of the question'; go outside), surroundings (no sign of life), door (listens for sounds, nothing), a katsudon bowl outside a door, and the intercom (decides not to press it).",
+ "tone_profile": "Quiet, tense, wry; short stealthy thoughts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0076",
+   "mood": "restrained",
+   "pacing_hint": "smoking denial variants, 1-2 short boxes"
+  },
+  {
+   "start_line_id": "0077",
+   "end_line_id": "0098",
+   "mood": "neutral",
+   "pacing_hint": "menu, choices"
+  },
+  {
+   "start_line_id": "0099",
+   "end_line_id": "0135",
+   "mood": "watchful, slightly wry",
+   "pacing_hint": "target descriptions; short"
+  }
+ ],
+ "invariants": [
+  "Jinguji must not contact Gamou: he is only watching from a distance (0133). He will not press the intercom, and it is a detective's no-no (0128).",
+  "'Enter the room' is refused ('That's out of the question'), not forbidden by law.",
+  "The katsudon bowl and the delivery habit show Gamou eats delivery; 若頭補佐 (deputy underboss) is mentioned wryly (0115).",
+  "He can sense (not hear) that nobody is in; he guesses Gamou is back in Kabukicho."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0092",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "それは無理な話だ = 'that's out of the question'",
+   "subtext": "Choice 'enter the room' is rejected by common sense."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From the gang's viewpoint Gamou's actions are clearly undesirable (extortion)."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": "若頭補佐 = deputy underboss",
+   "subtext": "'Even if he's a deputy underboss' = a single middle-aged man's diet."
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both are single; they just like different takeout."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "遠巻きに = from a distance",
+   "subtext": "Job rule: no contact with Gamou, only a background check."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

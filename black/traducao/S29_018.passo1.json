@@ -1,0 +1,69 @@
+{
+ "summary": "Profiles of journalist Touko Himuro and Iwabe-gumi boss Keiichirou Iwabe.",
+ "tone_profile": "Brisk and cool for Touko; blunt, comic for Iwabe's tiger obsession.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "brisk, cool",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0017",
+   "mood": "blunt, comic",
+   "pacing_hint": "one fact per box, 2-3 short lines"
+  },
+  {
+   "start_line_id": "0018",
+   "end_line_id": "0019",
+   "mood": "neutral",
+   "pacing_hint": "two one-line buttons"
+  }
+ ],
+ "invariants": [
+  "Profile sheets keep the same labels in the same order (Name, Occupation / Age, Birthday, Blood Type) with {c2}...{c0} around each label; the line breaks inside a pair are real breaks.",
+  "Profile sheets are written in the present tense and say nothing about later events (no hint of anyone's fate in the main story).",
+  "Touko: 28, Jan 15, blood AB; from Kanagawa; joined, after graduating, the publisher where she had worked part-time (translate as written); drawn to the media since middle school, set on it in high school after feeling outrage at the press's soft handling of a social incident; hobby motorbikes, solo touring; trousers at work, skirts off duty.",
+  "Iwabe: 43, Feb 29, blood A; boss of the fighting-type Iwabe-gumi; from Kansai; hot-tempered and rough; not very bright but uses anything useful and would kill whatever is in the way; a huge Hanshin fan, now attached to tigers in general, surrounded by tiger goods; watching games on TV he offers sake at the household altar and cheers with megaphone and happi coat."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Touko",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the publisher job is stated as fact; do not hint at anything else"
+  },
+  {
+   "line_id": "0011",
+   "resolved_subject": "Iwabe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "武闘派 = the militant, fighting-type faction; 関西出身 = from Kansai (no dialect in the English)",
+   "subtext": null
+  },
+  {
+   "line_id": "0014",
+   "resolved_subject": "Iwabe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "虎 = tiger, the Hanshin Tigers' symbol",
+   "subtext": null
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Iwabe",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "神棚 = household Shinto shelf; 棒げ in the original is a typo for 捧げ (to offer); ハッピ = happi coat",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

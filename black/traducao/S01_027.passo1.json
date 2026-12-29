@@ -1,0 +1,122 @@
+{
+ "summary": "At the nurses' station of Cardiovascular Surgery. After the conversation with Nanami she is out making rounds. Smoking is refused again, menu text, remarks on the ward, then the first meeting: he sees a nurse through the glass, recognises Nanami Sugihara and speaks to her. She was expecting him.",
+ "tone_profile": "Dry, quiet noir; Nanami is polite and hesitant.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "quiet, mild",
+   "pacing_hint": "short narration"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0048",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu and item text"
+  },
+  {
+   "start_line_id": "0049",
+   "end_line_id": "0065",
+   "mood": "observational",
+   "pacing_hint": "two short boxes per target"
+  },
+  {
+   "start_line_id": "0066",
+   "end_line_id": "0083",
+   "mood": "polite, hesitant",
+   "pacing_hint": "short exchange; Nanami falters"
+  }
+ ],
+ "invariants": [
+  "The nurse Nanami Sugihara works in Cardiovascular Surgery and is said to be a friend of Hazuki Ninomiya (0065).",
+  "Nanami already knows about his visit; she says she was told (0069).",
+  "She leads him to a spot away from the station (0070).",
+  "If shown the photo of Hazuki she reacts but says nothing (0023).",
+  "No smoking and no phone in the hospital (0002-0006, 0015).",
+  "The pass: if shown, Nanami notes he has a proper pass (0036)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "病室でも回っているのだろうか: she may be doing her rounds",
+   "subtext": "she is out; do not say where"
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he came to listen, not to smoke"
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite, nervous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she reacts to the photo with a stumble; the line is cut off, do not complete it"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "she is relieved that he has a pass"
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": "そうだが: reportedly, but...",
+   "subtext": "hearsay from the director; his trailing doubt"
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "a one-word reaction, then the line continues in 0069"
+  },
+  {
+   "line_id": "0069",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite, nervous",
+   "register_shift": null,
+   "idiom_or_pun": "お話はうかがっております: I've been told about you",
+   "subtext": "the director told her he was coming; the line runs on into 0070"
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite, nervous",
+   "register_shift": "hesitates, then recovers",
+   "idiom_or_pun": null,
+   "subtext": "あちらの方: over there, a spot away from the station; do not name the lounge"
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": "himself",
+   "register_level": "inner thought",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he confirms the surname on the name tag"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

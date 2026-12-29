@@ -1,0 +1,53 @@
+{
+ "summary": "Outside Yabunaka's house and the street. Jinguji arrives (or comes back), finds nobody, notes punk-like men loitering; cigarette lines, map choices (his room, Hanazono Shrine, Lifeboat), and descriptions of the surroundings, apartment, bicycles and a utility pole. Most boxes are already done.",
+ "tone_profile": "Plain, dry, past-tense narration with mild jokes at his own expense; short sentences.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "wary",
+   "pacing_hint": "arrival and 'nobody here'"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0200",
+   "mood": "idle, dry",
+   "pacing_hint": "cigarette boxes, menus and one-or-two line target descriptions; the utility pole is a joke ('so what? I'm not climbing it')"
+  }
+ ],
+ "invariants": [
+  "Yabunaka is not home and may not return soon; punk-like men loiter nearby (0003).",
+  "Targets and place names (Yabunaka's room/house, Hanazono Shrine, Lifeboat) match the other blocks; apartment is the building.",
+  "電柱 text is a comic non-description; keep it flat."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "チンピラみたいな奴ら = the loiterers look like punks; he infers Yabunaka stays away because of them; keep 'punk' consistent with the series."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yabunaka looks more like a motorbike guy than a bicycle guy'; character judgment, harmless."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "・・・ただの電柱だ。 登る気はない。 = 'just a pole; I'm not about to climb it' - dry gag, no hidden clue."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

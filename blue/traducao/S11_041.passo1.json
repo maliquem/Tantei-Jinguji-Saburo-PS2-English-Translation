@@ -1,0 +1,44 @@
+{
+ "summary": "Kabukicho at night, arriving fresh or returning from Garandou. Cigarette variants, thought boxes, menu texts; targets: surroundings (rough youths, yakuza, crowds, night), shops, signs, and Garandou. One sign has an odd name: ＥＸＳＴ.",
+ "tone_profile": "Neon-night noir; wry, observational.",
+ "beats": [
+  {
+   "start_line_id": "S11_041_0000",
+   "end_line_id": "S11_041_0014",
+   "mood": "lively, rainy",
+   "pacing_hint": "arrival, then cigarette variants"
+  },
+  {
+   "start_line_id": "S11_041_0164",
+   "end_line_id": "S11_041_0195",
+   "mood": "wry",
+   "pacing_hint": "short descriptive boxes; 0186-0188 is a small discovery"
+  }
+ ],
+ "invariants": [
+  "The odd shop name is ＥＸＳＴ; write EXST in ASCII capitals and keep the {c2} and {c0} marks once each; this is also a password string.",
+  "Night is Kabukicho's identity; it's always crowded.",
+  "Garandou boxes are the same as in S11_038."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_041_0187",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "ＥＸＳＴ = copy letter by letter",
+   "subtext": "かわった店の名前 = an odd shop name; do not explain or translate; 0188 says shops change constantly but such a name is rare"
+  },
+  {
+   "line_id": "S11_041_0169",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "そのせいか = because of that fame; many people visit"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

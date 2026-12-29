@@ -1,0 +1,382 @@
+{
+ "summary": "Jinguji waits at the stairs near the Metropolitan Government Building in Central Park for Mitsuki. When she is with him (after the trap), she admits the trap, he asks her what was true, and she answers his questions one by one. He then persuades her to turn herself in and hand over the evidence. Also holds the wiretap tape scene and smoking/item/target lines.",
+ "tone_profile": "Night, cold, quiet. Jinguji dry and gentle with a broken woman; Mitsuki drained, no longer guarded, bitter at herself. Little humor.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "tense, waiting",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0011",
+   "mood": "quiet reckoning after the trap",
+   "pacing_hint": "slow, long silences"
+  },
+  {
+   "start_line_id": "0012",
+   "end_line_id": "0028",
+   "mood": "smoke lines, idle",
+   "pacing_hint": "very short"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0053",
+   "mood": "items; phone call cut by a scream",
+   "pacing_hint": "brisk"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0077",
+   "mood": "the tape: Yoshii's contempt; Mitsuki hurt",
+   "pacing_hint": "slow, heavy"
+  },
+  {
+   "start_line_id": "0078",
+   "end_line_id": "0164",
+   "mood": "questioning: lies, insurance, Yoshii, Li, Wang, Touko, Takehiko",
+   "pacing_hint": "measured, one topic per menu pick"
+  },
+  {
+   "start_line_id": "0165",
+   "end_line_id": "0203",
+   "mood": "surroundings; her tired face",
+   "pacing_hint": "short"
+  },
+  {
+   "start_line_id": "0204",
+   "end_line_id": "0254",
+   "mood": "persuasion; Fumie's phone call; she decides to turn herself in",
+   "pacing_hint": "slow, warming"
+  }
+ ],
+ "invariants": [
+  "This is a night meeting in Shinjuku Central Park by the stairs near the Metropolitan Government Building; Jinguji earlier unloaded the gun on purpose, 'as a precaution', and Mitsuki now realizes he saw the trap coming (she and Yoshii teamed up to trap him).",
+  "Mitsuki's lies to Jinguji: that she married for the baby in her belly, and that her lover died. Everything else she told him was true (0082-0087). Takehiko found out about the sham marriage, she told him the same story, he sympathized and went along; he cried when she said she lost the baby.",
+  "She knew Takehiko was insured but did not think they would kill him ('at most to scam hospital fees'). A stand-in took Takehiko's health check. Yoshii told her Takehiko died of 'sudden death' and to handle the payout.",
+  "Yoshii (Makoto) approached her after high school, got her into hostess work through an acquaintance and took a finder's fee. She says she knows neither Li Zongyi nor Wang Longjing. Wang is described as a broker of illegal entry.",
+  "Touko Himuro was killed 'the other day'; Mitsuki never met her, heard it on the news, and was told afterwards the Iwabe-gumi did it. Touko's lover was killed by the Iwabe-gumi for investigating insurance murders. Mitsuki is a witness and could be killed.",
+  "Abe is already dead. Fumie called Mitsuki again: 'I want you to be happy for Takehiko's share too.'",
+  "Mitsuki has fled from Yoshii and is a traitor to the Iwabe-gumi now. At the end she agrees to turn herself in and asks Jinguji for the evidence he hinted at when he visited her in the daytime; she guesses he really has it.",
+  "She is not 'cured' of love: the tape hurts, but the text never says she stops loving Yoshii."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, women's speech",
+   "register_shift": "drops her guarded polite tone for good",
+   "idiom_or_pun": "none",
+   "subtext": "'Did you know from the very start?' = that it was a trap. She is not angry, she is deflated."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "He says it flatly: 'you and Yoshii teamed up to trap me'. No accusation tone, just fact."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'That' (あれ) = pulling the bullets from the gun. 'I figured something like this was possible.'"
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "敵わない: I'm no match for you",
+   "subtext": "Resigned, a little admiring."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "narration",
+   "addressee": "N",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "The caso 1 path: the pack is empty and Mitsuki is beside him, so the next lines ask her permission to smoke."
+  },
+  {
+   "line_id": "0054",
+   "resolved_subject": "henchman",
+   "addressee": "Yoshii",
+   "register_level": "casual yakuza underling",
+   "register_shift": "none",
+   "idiom_or_pun": "アニキ: do not write aniki; use 'boss' or just no address",
+   "subtext": "He is flattering/needling Yoshii; 'The guy who has other women' is Yoshii himself."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Yoshii",
+   "addressee": "henchman",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "俺ぁ、人間できちゃいねえ: I'm not that good a man",
+   "subtext": "Boasts about cheating on Mitsuki."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Yoshii",
+   "addressee": "henchman",
+   "register_level": "rough",
+   "register_shift": "none",
+   "idiom_or_pun": "客でも取らそうか: put her to work with customers",
+   "subtext": "Means selling her off / making her take clients. Cruel and cold; keep it that blunt but not graphic."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "henchman",
+   "addressee": "Yoshii",
+   "register_level": "slangy",
+   "register_shift": "none",
+   "idiom_or_pun": "カッチョいい: cool, smooth; スケコマシ: womanizer, lady-killer",
+   "subtext": "Sycophantic."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "ええ… after 大丈夫か？",
+   "subtext": "Means 'Yes (I'm okay)...' then she changes the subject. The pre-filled English for this exact string reads 'No…': check it."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Why didn't you let me hear it yesterday? I might have helped you.' Regret at her own wrong choice."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "He is quoting what she said earlier ('I love Yoshii') to show he knows how it hurts."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "偽装結婚",
+   "subtext": "She earlier claimed the sham marriage was for the baby (the lie)."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Yoshii (誠) told her to use the baby story if anyone smelled the sham marriage, to hide the insurance."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "ええ… answering 'Takehiko too?'",
+   "subtext": "Means 'Yes, that was true too.' The auto-filled 'No…' for this string is wrong here."
+  },
+  {
+   "line_id": "0090",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "戸籍だけ書き換える",
+   "subtext": "Rewrite Takehiko's family register without telling him."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "替え玉: stand-in",
+   "subtext": "A man posing as Takehiko for the medical."
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "素性: her background",
+   "subtext": "Vague on purpose (her Chinese birth is not stated here); keep vague."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "教えてもらって",
+   "subtext": "Does not say who told her the Iwabe-gumi did it. Keep the speaker unnamed."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'A woman killed for the first time': she was shaken that they now kill women."
+  },
+  {
+   "line_id": "0159",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "gentle",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'Takehiko too' wouldn't hold it against you: offers absolution."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "リダイヤル: redial",
+   "subtext": "He had called her number before; 'the number from earlier'."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "Series gag: Jinguji dislikes using a cell phone; 'honestly' gives a dry tone."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "unknown",
+   "addressee": "N",
+   "register_level": "N",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "The voice is not named yet; Jinguji guesses Mitsuki in the next box."
+  },
+  {
+   "line_id": "0207",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "まだ自首するつもりはない",
+   "subtext": "He has urged this before; 'still not going to turn yourself in?'"
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "売る: sell out",
+   "subtext": "'Betray Yoshii to the police.'"
+  },
+  {
+   "line_id": "0215",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "とりあえず: first of all",
+   "subtext": "Not 'for now'."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'A photograph of Fumie Kitagawa' is something he saw a moment ago; do not invent where."
+  },
+  {
+   "line_id": "0223",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "北川さん",
+   "subtext": "Here = Fumie (Mrs. Kitagawa), not Mitsuki."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "あのおばあさん: that old lady",
+   "subtext": "She means Fumie."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Fumie (quoted)",
+   "addressee": "Mitsuki",
+   "register_level": "very polite old woman",
+   "register_shift": "none",
+   "idiom_or_pun": "武彦の分まで: for Takehiko's share too",
+   "subtext": "Quote inside Mitsuki's speech: nested quotes need single quotes."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "悪徳医師: crooked doctor",
+   "subtext": "Abe is dead but the system is not."
+  },
+  {
+   "line_id": "0245",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "polite again",
+   "register_shift": "she uses a respectful name now",
+   "idiom_or_pun": "神宮寺さん",
+   "subtext": "Use 'Mr. Jinguji' (address table). Pre-filled ≈ line from Hazuki says 'Jinguji…' and should not be copied."
+  },
+  {
+   "line_id": "0250",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "soft",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'You're not someone who lies easily'. Ironic: he lied (registered mail), and she knows now. Keep it earnest, not sarcastic."
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Jinguji",
+   "addressee": "Mitsuki",
+   "register_level": "plain",
+   "register_shift": "none",
+   "idiom_or_pun": "none",
+   "subtext": "'…All right.' He agrees to hand over the evidence, after a pause."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

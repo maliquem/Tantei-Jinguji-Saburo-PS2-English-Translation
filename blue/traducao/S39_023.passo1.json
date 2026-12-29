@@ -1,0 +1,132 @@
+{
+ "summary": "Character files, page 4: Masaharu Momoi (29, hired manager of the hostess club Pink Angels), Mitsuteru Sakata (53, manager of mahjong parlor Toutensou, yakuza associate), Yamato Kojima (28, unemployed, game-cafe regular, kept-man lifestyle). Same menu.",
+ "tone_profile": "Plain reference prose with sharp, wry character sketches (puffed-up coward, wistful would-be tough guy, bruiser who got burned).",
+ "beats": [
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0010",
+   "mood": "wry, mocking",
+   "pacing_hint": "Boasting exterior vs fearful interior; final box reveals his secret affair."
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0019",
+   "mood": "wry, wistful",
+   "pacing_hint": "Money squeeze, romantic self-image, keirin bets; ends on a note of poverty."
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0026",
+   "mood": "wry",
+   "pacing_hint": "Tough guy sketch, then deflation (amateur), ending on his newfound caution."
+  }
+ ],
+ "invariants": [
+  "Momoi: Masaharu Momoi, 29, born June 27, blood type O, manager (hired) of the hostess club Pink Angels; big attitude, weak to power, a coward; two-faced (servile in front, insults behind); thinks being a manager is his calling yet eyes going independent; believes money is the only power and tries to solve everything with money; secretly has a relationship with a girl at the club and is careful about leaks, since being found out would force him to quit.",
+  "Sakata: Mitsuteru Sakata, 53, born April 16, blood type O, manager of mahjong parlor Toutensou; not sworn in (never took the sake cup) but an associate of the yakuza; pays protection money to the Kanto Meiji-gumi and several other groups despite low sales; dreamed of being a chivalrous old-style yakuza but chose business in an era with few rackets; resents yakuza who skim the protection money; keirin fan who bets on riders from his home region; always losing.",
+  "Kojima: Yamato Kojima, 28, born June 3, blood type A, unemployed; hangs out at game cafes, pachinko and women, kept-man lifestyle; strong fighter, hits even women and kids; only fights amateurs; once got caught in a badger game (beaten half to death by yakuza) and now approaches women with caution.",
+  "Stat labels {c2}...{c0} keep marks once each; 'Pink Angels', 'Toutensou' and 'Kanto Meiji-gumi' are fixed terms."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Momoi",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Family name before given name on card; reading ももい まさはる (voice sheet gives Masaharu)."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Momoi",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "肝っ玉の小さな = small-hearted, faint-hearted",
+   "subtext": "Tough front, no courage."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Momoi",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "表裏の激しい = very two-faced; 平身低頭 = bowing and scraping; 悪口雑言の限りを尽くす = hurling every insult",
+   "subtext": "Boxes 0004-0005 are one run."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Momoi",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "天職 = true calling; 虎視眈々 = waiting like a tiger for his chance",
+   "subtext": "Brags that he is made for the job, yet still plots to open his own place."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Momoi",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "事気を使う = typo-like phrase for 'is particularly careful (事に気を使う)'",
+   "subtext": "He is in a relationship with one of the club's girls; leak = fatal."
+  },
+  {
+   "line_id": "0013",
+   "resolved_subject": "Sakata",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "杯は受けていないが = hasn't taken the ceremonial sake cup (not formally a member); 準構成員 = associate",
+   "subtext": "Close to yakuza without being in."
+  },
+  {
+   "line_id": "0015",
+   "resolved_subject": "Sakata",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "義侠心のある渡世人 = chivalrous old-style gambler/yakuza figure; シノギ = illicit income",
+   "subtext": "He dreamed of the romantic outlaw; reality pushed him to run a business."
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Sakata",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "みかじめを掠め取るヤクザ = yakuza who skim the protection money",
+   "subtext": "He resents it; ties to main plot (Gamou did exactly this)."
+  },
+  {
+   "line_id": "0017",
+   "resolved_subject": "Sakata",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "買い目 = the combination he bets on (keirin)",
+   "subtext": "Bets on riders from his hometown rather than for the gambling thrill."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Kojima",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "ヒモのような生活 = living like a kept man (lives off women)",
+   "subtext": "Pachinko and women."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Kojima",
+   "addressee": null,
+   "register_level": "reference prose",
+   "register_shift": null,
+   "idiom_or_pun": "美人局 = badger game (woman lures man, her yakuza partner shakes him down)",
+   "subtext": "He was beaten half to death; now wary but still chases women."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,18 @@
+{
+ "summary": "Menu card for the Excellent Diet Belt item with Start Playing / Finish buttons.",
+ "tone_profile": "Menu labels.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "menu",
+   "pacing_hint": "title then two buttons"
+  }
+ ],
+ "invariants": [
+  "Title in quotes: Excellent Diet Belt (glossary); same name as in S30_000 0033",
+  "Button wording: Start Playing / Finish"
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

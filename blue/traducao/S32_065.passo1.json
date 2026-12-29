@@ -1,0 +1,122 @@
+{
+ "summary": "Gamou's apartment, night of June 10. Jinguji, who woke next to the body with a gun in his hand, checks the dead man: head, neck pulse, wrist, blood, blood writing (target only; its text is in S32_070). The 'Gamou' target is repeated three times. Branches: early remarks (is he dead?) versus later reasoning (cash left behind, why was I left alive, I was framed) and a closing beat: 'time to call the police... wait, that phone!'",
+ "tone_profile": "Jinguji's dry first-person narration, past tense; thoughts in short trailing fragments. Wry, wary, a little self-mocking.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0023",
+   "mood": "stunned, grim",
+   "pacing_hint": "terse, fragmentary"
+  },
+  {
+   "start_line_id": "0024",
+   "end_line_id": "0071",
+   "mood": "grim",
+   "pacing_hint": "repeated target; short checks"
+  },
+  {
+   "start_line_id": "0072",
+   "end_line_id": "0119",
+   "mood": "grim",
+   "pacing_hint": "repeated; same reasoning chain as the head target"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0126",
+   "mood": "clinical",
+   "pacing_hint": "one-line observations"
+  }
+ ],
+ "invariants": [
+  "Gamou is dead: no breath, no pulse (neck and wrist), bleeding has stopped, body already cooling (0028). The wound is a gunshot.",
+  "Jinguji concludes he was framed (ハメられた): Gamou dead, the pistol in HIS hand, and he was left alive. His bad hunch came true, in the worst way.",
+  "Open questions stay questions: who killed Gamou, why, and why the witness (Jinguji) was left alive. No culprit is named or hinted.",
+  "Cash left behind means the killer was not a thief; the aim was Gamou (0012-0016). Phrased as deduction ('likely'), not certainty.",
+  "The unease (違和感) about 'that phone' (0005-0006) is only hinted here; the reason is given in S32_071. Do not explain it in this block.",
+  "'Time to call the police...' (0003) trails off and is cut short by the realization about the phone."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: he was about to call the police, then realizes something is wrong with the phone (0005-0006)."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "違和感 = a sense that something was off, felt earlier without knowing why",
+   "subtext": "あの時 = back when he first came into the room."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの電話 = the phone in this room, not a phone call",
+   "subtext": "Hint only; explained in S32_071."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Plain statement of the frame-up premise: Gamou dead and the gun in my hand."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "勘が当たった = his foreboding came true",
+   "subtext": "Bitter irony: the bad hunch turned out right."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "術中にはまる = fall into someone's scheme; 迂闊にも = carelessly",
+   "subtext": "Dry self-reproach."
+  },
+  {
+   "line_id": "0026",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = just to be sure (not 'for now')",
+   "subtext": null
+  },
+  {
+   "line_id": "0125",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Bleeding will stop because he is dead; observation, not hope."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Looking at the pool of blood: it will stop on its own soon."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,209 @@
+{
+ "summary": "Jinguji drops in on Bar Kasumi in the daytime, before opening (6 pm). Kasumi and Manami (sisters who run the bar left by their parents) greet him; Manami teases Kasumi about being soft on him. He asks for a non-alcoholic drink, shows Hazuki's photo and asks both to call him if they see the girl. Most of the block is a cocktail game: he picks base, then ingredient; Kasumi names and makes the drink and chats about its history, and a repeat order gets 'the same as last time'. Ends with a choice to change the jukebox music.",
+ "tone_profile": "Warm, light, a little flirty bar banter. Kasumi: polite, gentle, flustered when teased. Manami: very casual, teasing, quick. Jinguji: dry, courteous. Drink trivia is told in a relaxed conversational way with hedges (確か, でしたっけ).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0016",
+   "mood": "warm, teasing",
+   "pacing_hint": "alternative greetings by state; short quick exchanges"
+  },
+  {
+   "start_line_id": "0017",
+   "end_line_id": "0026",
+   "mood": "affectionate narration, then playful",
+   "pacing_hint": "narration explains the bar and sisters, then the first order"
+  },
+  {
+   "start_line_id": "0027",
+   "end_line_id": "0053",
+   "mood": "functional, wry",
+   "pacing_hint": "cigarette and item exchanges"
+  },
+  {
+   "start_line_id": "0054",
+   "end_line_id": "0186",
+   "mood": "light, teasing",
+   "pacing_hint": "items shown to the sisters, then the first drink orders"
+  },
+  {
+   "start_line_id": "0187",
+   "end_line_id": "0595",
+   "mood": "easy, convivial",
+   "pacing_hint": "cocktail orders: each is a short chain of boxes (order, recipe, serve, comment) or the 'same as last time' variant"
+  },
+  {
+   "start_line_id": "0596",
+   "end_line_id": "0598",
+   "mood": "relaxed",
+   "pacing_hint": "change-the-music choice"
+  }
+ ],
+ "invariants": [
+  "The bar opens at 6 pm (0014); he is there outside opening hours, which both sisters point out (0001, 0007-0009, 0014).",
+  "Kasumi and Manami Amanuma run Bar Kasumi alone; it is a keepsake of their parents, who died in a car accident (0018, 0019).",
+  "Manami calls Kasumi 'sis' (お姉ちゃん), Kasumi calls Jinguji 'Mr. Jinguji', Manami just Jinguji.",
+  "He asks for something that is not alcohol (0023) and Manami offers her 'lovely smile' as a joke, which he accepts (0024, 0025).",
+  "He asks both to call him at once if they see the girl in the photo (0066); they agree and will watch the street (0067, 0068).",
+  "Drink names (travado): White Rose (0187), John Collins (0219-0224), New York (0244), Olympic (0265), Between the Sheets (0289), Jack Rose (0295, 0301), Alexander (0307), Planter's (0325, 0333), Platinum Blonde (0370). A repeat order always prompts: 'same as last time'.",
+  "Trivia as told, each hedged by the speaker: White Rose = flower meaning purity (0189); John Collins is named after its creator, a London bartender of the late 19th century, unlike the gin version Tom Collins (0221-0223); Olympic was supposedly created when the Games were held in Paris (0266); Jack Rose is the most popular cocktail with apple brandy as base (0297); Alexander was presented at the wedding of King Edward VII and Queen Alexandra (0311).",
+  "Between the Sheets is a nightcap (0282, 0283); Alexander is a dessert-style sweet drink (0308, 0309); Platinum Blonde is a dessert cocktail with milky white color (0371-0373).",
+  "Jinguji once drank so much he got drunk, in the past, because others made him; Kasumi wants to hear all about those days someday, and he says 'someday' (0237-0241)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji (about Kasumi, in front of her)",
+   "register_level": "very casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ほーんと甘い: 'such a pushover for you'",
+   "subtext": "Kasumi has a soft spot for Jinguji; Manami exposes it."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Kasumi",
+   "addressee": "Manami",
+   "register_level": "flustered",
+   "register_shift": "gentle politeness cracks into a stammer",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "誰かさん: 'a certain someone'",
+   "subtext": "'Someone' is Kasumi: stay longer for her sake."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It's my fault for coming, so don't fuss over me.'"
+  },
+  {
+   "line_id": "0016",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, soft",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'If that's true, I'm glad': mild shy flirtation."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji asked for a non-alcoholic drink; she jokes her smile qualifies."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teases that he likes very young girls (the photo is a teenager); his reaction is a quick denial. Keep it a joke."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "very casual",
+   "register_shift": null,
+   "idiom_or_pun": "なまじ探偵を常連に持っている訳じゃない: 'it's not for nothing that I have a detective for a regular'",
+   "subtext": "She boasts she has picked up detective skills."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "うちの店には来ない: the girl won't come to the bar (she is a minor)",
+   "subtext": null
+  },
+  {
+   "line_id": "0191",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お口に合う: 'suit your taste'",
+   "subtext": null
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'This one' = John Collins, the whiskey version, which really carries its creator's name (the gin version is Tom Collins)."
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual, wary",
+   "register_shift": null,
+   "idiom_or_pun": "Between the Sheets = in bed: 'nightcap' is the innocent reading",
+   "subtext": "He warns her not to say things that sound suggestive; she does not get it (0286)."
+  },
+  {
+   "line_id": "0286",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Puzzled: she missed the innuendo."
+  },
+  {
+   "line_id": "0371",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kasumi",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "銀髪 / 白髪: silver hair vs white (old) hair",
+   "subtext": "Jokes that the drink looks like white hair rather than a platinum blonde; keeps it friendly."
+  },
+  {
+   "line_id": "0376",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, modest",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deflects his praise: egg white and cream drinks expose a bartender's skill."
+  },
+  {
+   "line_id": "0378",
+   "resolved_subject": "Kasumi",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "flustered stammer",
+   "idiom_or_pun": "図に乗る: 'let it go to my head'",
+   "subtext": null
+  },
+  {
+   "line_id": "0597",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He picks 'Change': a change of pace."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

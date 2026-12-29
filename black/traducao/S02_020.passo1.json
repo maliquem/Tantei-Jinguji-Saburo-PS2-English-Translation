@@ -1,0 +1,77 @@
+{
+ "summary": "Outside the variety shop Karako: arrival or return (the shop was closed on an earlier try), stock smoking lines and menus, outcome branches and observation boxes about the fashionable shop, the quiet street and the few customers at this hour.",
+ "tone_profile": "Dry first-person noir; a little rueful about not fitting in at a trendy shop.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "observant, neutral",
+   "pacing_hint": "entry or return line"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0021",
+   "mood": "wry, reflective",
+   "pacing_hint": "stock smoking lines plus outcome of the approach"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0070",
+   "mood": "neutral, functional",
+   "pacing_hint": "menu text"
+  },
+  {
+   "start_line_id": "0071",
+   "end_line_id": "0082",
+   "mood": "observant, wry",
+   "pacing_hint": "one or two boxes per target"
+  }
+ ],
+ "invariants": [
+  "The shop is Karako, a trendy variety shop; Jinguji is out of place there (0077, 0082).",
+  "0000 vs 0001: he returns; 0001 = the shop was shut when he first came and is open now.",
+  "0018-0019 = approach succeeded, Karako will phone if Hazuki Ninomiya comes in.",
+  "0052 = no more cooperation to hope for here; 0053 = the clerk already agreed.",
+  "0056 = Jinguji avoids the manga cafe because that girl will scream; 0057 = she already agreed.",
+  "0080 = it is daytime: students and office workers are not out yet."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さすがに = as one would expect by now",
+   "subtext": "the shop was shut before"
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あの女店員 = Yukari",
+   "subtext": "fears another scene"
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "間違っても...縁のない = a shop that has nothing to do with me, ever",
+   "subtext": "wry: he would never normally set foot in it"
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ＯＬ = office lady",
+   "subtext": "the crowd is thin because school and work are not yet out"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

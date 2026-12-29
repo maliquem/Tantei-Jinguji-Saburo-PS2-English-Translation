@@ -1,0 +1,17 @@
+{
+ "summary": "Bonus menu header page: 'About Drinks 2/2': introduces the favorite drinks of the main cast. Menu: Back, Quit.",
+ "tone_profile": "Neutral, plain guide voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "neutral",
+   "pacing_hint": "title card, one intro line, menu"
+  }
+ ],
+ "invariants": [
+  "Title: About Drinks, page 2 of 2 (お酒の紹介２／２), matching the page 1 title (S39_045). Intro: 'Here we introduce the favorite drinks of the main cast.' Menu labels are copies of 037 and 033."
+ ],
+ "cjk_notes": [],
+ "model_used": "claude-sonnet"
+}

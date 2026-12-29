@@ -1,0 +1,68 @@
+{
+ "summary": "Free-roam hub on Sakura Street (the street of the game cafe King) at night. Examine targets: Surroundings (ramen shops, empty-street silence), Game Cafe (people entering furtively; gambling of all kinds), Signs (photos on signs used to pick tonight's partner), Passersby (people come to satisfy desire and leave with brief satisfaction; the town feels cold in the crowd). Move menu: Kabukicho, In Front of Koma Theatre, Chau's house.",
+ "tone_profile": "Dry, detached, slightly moralizing noir; self-mocking where he includes himself.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "evening, plain",
+   "pacing_hint": "scene-setting"
+  },
+  {
+   "start_line_id": "0113",
+   "end_line_id": "0122",
+   "mood": "neutral",
+   "pacing_hint": "menu answers"
+  },
+  {
+   "start_line_id": "0123",
+   "end_line_id": "0145",
+   "mood": "wry, lonely",
+   "pacing_hint": "two to three lines per target, three variants each"
+  }
+ ],
+ "invariants": [
+  "0116 and 0117 are copies of S13_053/0312 and S13_053/0313; 0118 is the same decision as S13_053/0314 but says 'I decided to go' for Chau's mansion.",
+  "Targets: Surroundings, Game Cafe, Sign, Passersby (prepared labels; Game Cafe = ゲーム喫茶).",
+  "Sakura Street is where the game cafe is; Gamou's card/matchbook story is elsewhere, nothing about Gamou is stated here."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0127",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "'a nation of ramen lovers' turned into: Kabukicho is no exception",
+   "subtext": "Mildly amused generalization, not a complaint."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-deprecating: he gambles/wastes time too, so he is in no position to judge."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "passersby (implied)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Photos on the signs are of the hostesses/hosts; people pick 'tonight's partner' from them. Keep it suggestive, not explicit."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical question: is he the only one who feels the coldness of the town?"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

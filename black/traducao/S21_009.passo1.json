@@ -1,0 +1,370 @@
+{
+ "summary": "Phone menu later in the day. Youko is out investigating (answering machine at the office), then on her cell heading to Mitsuki's apartment, later back, finally in a car on her way home. Jinguji tells her he met Takehiko's former boss. Kumano apologises for something earlier, mentions the Meiji-gumi killing, Touko is arch and says to meet at Woody on Yasukuni Street. Manami at the bar, SV Staff's Kishi, Aoba Life's Yoshizawa repeat; Jinguji leaves Aoba Life to Touko.",
+ "tone_profile": "Brisk working-day tone. Youko cheerful and capable, teasing back; Kumano apologetic and busy; Touko knowing, confident, a little smug; Manami scolding; Kishi rough; Yoshizawa formal.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "neutral, menu",
+   "pacing_hint": "one box each"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0028",
+   "mood": "wry",
+   "pacing_hint": "office answering machine; short"
+  },
+  {
+   "start_line_id": "0029",
+   "end_line_id": "0096",
+   "mood": "warm, working",
+   "pacing_hint": "Youko on her cell across the afternoon; ends with a worried check on her"
+  },
+  {
+   "start_line_id": "0097",
+   "end_line_id": "0145",
+   "mood": "busy, apologetic",
+   "pacing_hint": "Kumano; Miyoshi; labels"
+  },
+  {
+   "start_line_id": "0146",
+   "end_line_id": "0206",
+   "mood": "teasing, knowing",
+   "pacing_hint": "Touko: playful, ironic; she sets a meeting"
+  },
+  {
+   "start_line_id": "0207",
+   "end_line_id": "0302",
+   "mood": "scolding",
+   "pacing_hint": "Manami and labels"
+  },
+  {
+   "start_line_id": "0303",
+   "end_line_id": "0350",
+   "mood": "hostile, formal",
+   "pacing_hint": "Kishi, then Aoba Life; refusal"
+  }
+ ],
+ "invariants": [
+  "Youko is doing her own investigation (調査中) and is not at the office; she heads for Mitsuki Kitagawa's apartment (0035) and has already spoken to a building manager (0062).",
+  "0048: Jinguji met the owner of Takehiko's former workplace (Nitta); he will report later and won't discuss it on the phone.",
+  "0075-0078: he is going back to the office; Youko has already finished and is heading back.",
+  "0084-0089: Youko, in a car, is not home yet; Jinguji worries about her safety; she asks if he has met the person he has an appointment with: not yet (Touko at Woody).",
+  "0103-0108: Kumano apologises about something earlier; Jinguji says it's not his fault; keep the cause unstated.",
+  "0133-0138: Kobayashi told Kumano he talked to Jinguji about the Meiji-gumi; a Meiji-gumi member was a victim; Kumano gets extra investigators.",
+  "0152-0158: Touko says she gave him a real number; she wants his news later and she is 'looking forward' (0168).",
+  "0203: the meeting place is Woody on Yasukuni Street.",
+  "0310-0322: SV Staff: same job-seeker pretext as before; Kishi dismisses him.",
+  "0331-0346: same Aoba Life call as before; Yoshizawa refuses payout details.",
+  "0350: the Aoba Life inquiry is left to Touko Himuro."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko (answering machine)",
+   "addressee": null,
+   "register_level": "recorded, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: Youko is out working her own case."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "お疲れさまです = standard greeting",
+   "subtext": null
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She is on the way to Mitsuki's apartment, about to board a train."
+  },
+  {
+   "line_id": "0042",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: she may have silenced the phone."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "元職場の社長 = the owner of Takehiko's former workplace",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "His hesitation shows what he heard was serious."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "polite, a little proud",
+   "register_shift": null,
+   "idiom_or_pun": "助手 = assistant",
+   "subtext": null
+  },
+  {
+   "line_id": "0065",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sincere praise."
+  },
+  {
+   "line_id": "0087",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "子供じゃないんですから = 'I'm not a child'",
+   "subtext": null
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ちまた = 'out there / on the street'",
+   "subtext": "Hint of dangers in the case."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "約束した方 = 'the person you promised to meet'",
+   "subtext": "Touko; unnamed."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "familiar, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0106",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "その調査とやら = 'that investigation of yours'",
+   "subtext": null
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Miyoshi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She finds it odd that he asks for Kobayashi."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "さっき、署に来た = Jinguji came to the station earlier",
+   "subtext": null
+  },
+  {
+   "line_id": "0135",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "明治組 = Meiji-gumi; Kobayashi told Jinguji about it",
+   "subtext": null
+  },
+  {
+   "line_id": "0136",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "組員が犠牲になる = a gang member became a victim",
+   "subtext": null
+  },
+  {
+   "line_id": "0141",
+   "resolved_subject": "Kumano",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ワシは君じゃないんだから = 'I'm not you'",
+   "subtext": null
+  },
+  {
+   "line_id": "0143",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フォフォッ = chuckle",
+   "subtext": null
+  },
+  {
+   "line_id": "0152",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0154",
+   "resolved_subject": "Jinguji",
+   "addressee": "Touko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He is testing that her phone number is real."
+  },
+  {
+   "line_id": "0155",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "嘘の番号 = a fake number",
+   "subtext": null
+  },
+  {
+   "line_id": "0168",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "フフン、さすがじゃない = 'hmm, impressive'",
+   "subtext": "She wants to hear what he found, for her own purposes."
+  },
+  {
+   "line_id": "0171",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "含みを持たせる = 'leaves hints'",
+   "subtext": "Narration: Touko never says everything."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "confident, crude",
+   "register_shift": null,
+   "idiom_or_pun": "その辺に転がっているド素人 = 'any run-of-the-mill amateur'",
+   "subtext": null
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "やっぱり行けないっていうのはナシ = 'no backing out'",
+   "subtext": null
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "靖国通りの『ウッディ』 = Woody on Yasukuni Street",
+   "subtext": null
+  },
+  {
+   "line_id": "0306",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "polite pretext",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0311",
+   "resolved_subject": "Kishi",
+   "addressee": "Jinguji",
+   "register_level": "rough",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0314",
+   "resolved_subject": "Kishi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "死んだ北川 = 'the Kitagawa who died'",
+   "subtext": null
+  },
+  {
+   "line_id": "0320",
+   "resolved_subject": "Kishi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "職探しかよ = 'you're just job hunting?'",
+   "subtext": "Relieved and irritated."
+  },
+  {
+   "line_id": "0331",
+   "resolved_subject": "Jinguji",
+   "addressee": "Aoba Life",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "担当者の吉澤さん = Mr. Yoshizawa, the officer in charge",
+   "subtext": null
+  },
+  {
+   "line_id": "0350",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Narration: he decides to leave this to Touko."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

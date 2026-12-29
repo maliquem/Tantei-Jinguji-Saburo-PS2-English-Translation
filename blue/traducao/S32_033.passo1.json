@@ -1,0 +1,50 @@
+{
+ "summary": "Main room recap: whiteboard, map, chair (he drinks here and falls asleep here; rubbish builds on the table), study door, fridge, trash, sink, dish rack, trash bags (he swears he'll take them out next collection: 'I mean it'), toilet door, water heater, PC (Youko's; she'd be cross if he turned it on), desk (cardboard box of documents; it got dirty fast and she'd be angry), printer, table (empty cans and bottles; the phone is his only work tool).",
+ "tone_profile": "Dry, self-mocking first-person inventory of the messy office; wry and lonely, never sentimental out loud. Short plain statements about objects; habits and thoughts in present.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0068",
+   "mood": "wry",
+   "pacing_hint": "menu; many targets, jokes about garbage and Youko's disapproval"
+  }
+ ],
+ "invariants": [
+  "Office = Jinguji's own detective office (agency, 6th floor, also his home). Youko is his former assistant, gone for months; he calls her Youko (洋子君). Where the text says only 'she' or 'the woman who used to be my assistant', keep her unnamed.",
+  "He drinks mostly beer these days (cans, bottles, snacks) and rarely cleans; rubbish piles up with nobody to take it out. Keep the self-mocking admission, no moralizing.",
+  "Same object = same English name in every box and every block (targets are shared across S32_021-039).",
+  "The chair: he drinks and often spends the night here; rubbish piles on the table.",
+  "Desk and PC were Youko's workspace; he imagines her annoyed.",
+  "Keep 0043 as deadpan: 'I mean it.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "調査 = the case he is working on; 戻る = stop poking at the furniture and get back to it. Pause prompt copied in every block; same English everywhere."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Deadpan insistence that he'll throw out the bags, undercut by the whole scene."
+  },
+  {
+   "line_id": "0056",
+   "resolved_subject": "Youko (imagined)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks she would be in a bad mood if he turned on her PC; she is not around."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

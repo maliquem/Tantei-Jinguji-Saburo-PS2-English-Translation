@@ -1,0 +1,65 @@
+{
+ "summary": "Day card of February 9 at the agency, then Jinguji is woken from a nap by Youko: Kumano is on the phone. Two dummy test boxes.",
+ "tone_profile": "Drowsy, grumbling, brief.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0000",
+   "mood": "day card",
+   "pacing_hint": "static"
+  },
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0004",
+   "mood": "half-asleep grumble",
+   "pacing_hint": "slow"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0008",
+   "mood": "Youko wakes him; call from Kumano",
+   "pacing_hint": "quick"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0011",
+   "mood": "dummy text",
+   "pacing_hint": "n/a"
+  }
+ ],
+ "invariants": [
+  "Card reads 'February 9' and 'Jinguji Detective Agency' (day-card rule: one line per Japanese line, no leading spaces, colors kept).",
+  "Youko calls him 先生 = Boss; he answers 熊さん = Kuma (his name for Kumano).",
+  "0009-0011 ダミー = 'Dummy' (test text of the original)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji (half-asleep thought)",
+   "addressee": "self",
+   "register_level": "mumbling",
+   "register_shift": "none",
+   "idiom_or_pun": "やっと静かに… = 'finally some quiet…'",
+   "subtext": "He had just managed to get to sleep; the sentence trails off."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "Youko, off screen (洋子の声)",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": "none",
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "casual",
+   "register_shift": "none",
+   "idiom_or_pun": "熊さん = Kuma",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

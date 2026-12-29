@@ -1,0 +1,27 @@
+{
+ "summary": "Park West Side at night; unready: arrival, payphone glow, bench, ashtray details. Mood quiet and lonely.",
+ "tone_profile": "Night, wry about smokers.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0147",
+   "mood": "lonely night",
+   "pacing_hint": "short boxes"
+  }
+ ],
+ "invariants": [
+  "Place label: Park West Side. Ashtray joke: this one is clean, unlike 'a certain detective's' ashtray (Jinguji's own)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0144",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "どこぞの探偵事務所の灰皿 = a certain detective agency's ashtray",
+   "subtext": "Self-deprecating: it means his own office's overflowing ashtray."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

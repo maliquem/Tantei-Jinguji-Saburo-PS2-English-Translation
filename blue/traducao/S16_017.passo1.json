@@ -1,0 +1,83 @@
+{
+ "summary": "Front of Yodobashi Police Station. Jinguji came to get news from Miyoshi, expecting little; later he returns thinking Aoyama's analysis may be done. No cigarettes, shared reflections. Map menu (go inside, Central Park, Shinjuku West Exit). Look-around: the quiet after Kuki's arrest, who inside knows Kuki hired him, the riot shield.",
+ "tone_profile": "Dry, wary noir narration; ironic pity for Kuki; faint unease at being back at a police station.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0003",
+   "mood": "low expectations",
+   "pacing_hint": "arrival captions"
+  },
+  {
+   "start_line_id": "0004",
+   "end_line_id": "0057",
+   "mood": "idle",
+   "pacing_hint": "smoking and shared reflections; independent branches"
+  },
+  {
+   "start_line_id": "0114",
+   "end_line_id": "0124",
+   "mood": "neutral",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0125",
+   "end_line_id": "0148",
+   "mood": "wry, uneasy",
+   "pacing_hint": "look-around boxes, independent"
+  }
+ ],
+ "invariants": [
+  "Kuki (Superintendent) has been arrested and is in detention; Jinguji works for Kuki as his client.",
+  "Press who swarmed the station at Kuki's arrest have mostly gone; the Kuki case is unresolved.",
+  "淀橋署 = Yodobashi Police Station in narration; map label 'Yodobashi Station' belongs elsewhere."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Recently there was a stretch when he could not come to this station: he was on the run after Gamou's death. Keep it implicit."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He wonders how many people inside know that Kuki hired him."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration, sardonic",
+   "register_shift": null,
+   "idiom_or_pun": "哀れなエリート警視 = pitiable elite Superintendent",
+   "subtext": "Kuki could not trust his own colleagues and had to hire an outsider."
+  },
+  {
+   "line_id": "0138",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "拘置所 = the detention center where Kuki is held",
+   "subtext": "Glass-walled separation here recalls the visiting booths in the detention center."
+  },
+  {
+   "line_id": "0147",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Overseas police and parts of the police' is clumsy in the original: read as 'police abroad and some forces here are issued reinforced-plastic shields'."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

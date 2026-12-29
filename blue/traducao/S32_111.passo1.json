@@ -1,0 +1,51 @@
+{
+ "summary": "Open the cabinet door: medicine bag with Genda's name, unopened rat poison, nothing else; trash can patient card from the same hospital.",
+ "tone_profile": "Jinguji's dry first-person narration in past-tense-free thought: short, musing, concrete.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0052",
+   "mood": "Uneasy, suspicious",
+   "pacing_hint": "Medium, building unease"
+  }
+ ],
+ "invariants": [
+  "Genda lived alone in a bare, Showa-style one-room apartment; only a small TV/VCR combo is a luxury.",
+  "Everything shown is repeated menu text: the same object gets the same English every time it appears.",
+  "Do not reveal how Genda died or who did it: Jinguji only suspects Kuki and doubts it.",
+  "Medicine bag bears Genda's name; no prescription inside.",
+  "Patient card in the trash is from the same hospital as the medicine bag.",
+  "Rat poison is unopened and recently made; it is the only other thing in the cabinet, which is strange.",
+  "Jinguji does not need Genda's medical details now; the autopsy results are already out."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0009",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sentence ends without a period in the original: unfinished thought."
+  },
+  {
+   "line_id": "0012",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'後も箱' is the original's typo for ゴミ箱 (trash can): the card thrown in the trash can."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubts the rat poison was meant for its real purpose: leaves open a hint of suicide without stating it."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

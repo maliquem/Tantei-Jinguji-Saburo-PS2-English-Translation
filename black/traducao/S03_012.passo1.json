@@ -1,0 +1,27 @@
+{
+ "summary": "A run-down back street in Kabukicho in the afternoon. Smoking and loitering there makes him feel like a failure; smoke stings his eyes. Shops are shuttered, packed side by side down the alley.",
+ "tone_profile": "Dry, world-weary, self-deprecating.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0057",
+   "mood": "tired, self-deprecating",
+   "pacing_hint": "short boxes, trailing thoughts"
+  }
+ ],
+ "invariants": [
+  "Setting: Kabukicho back street, afternoon, shops not yet open."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0005",
+   "resolved_subject": "Jinguji",
+   "addressee": "self",
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "駄目な人間 = a good-for-nothing",
+   "subtext": "Self-mocking, not genuine despair."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

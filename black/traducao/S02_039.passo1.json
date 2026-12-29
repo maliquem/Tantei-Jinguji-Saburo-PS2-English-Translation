@@ -1,0 +1,144 @@
+{
+ "summary": "Nurses' station on the second floor, cardiovascular surgery. Nanami is there; he greets her. She tells him to turn his phone off (pacemakers and life-critical equipment). He asks about Hazuki: Nanami has had no contact, Hazuki's phone seems to be off or out of range. Nanami asks him to find her.",
+ "tone_profile": "Polite, a little warm and worried; Nanami nervous and kind.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "warm",
+   "pacing_hint": "greeting"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0043",
+   "mood": "neutral",
+   "pacing_hint": "menus and item lines"
+  },
+  {
+   "start_line_id": "0044",
+   "end_line_id": "0046",
+   "mood": "observant",
+   "pacing_hint": "description of Nanami"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0062",
+   "mood": "worried, polite",
+   "pacing_hint": "conversation about Hazuki"
+  },
+  {
+   "start_line_id": "0063",
+   "end_line_id": "0068",
+   "mood": "neutral",
+   "pacing_hint": "short remarks"
+  }
+ ],
+ "invariants": [
+  "Nanami has had no word from Hazuki; her phone seems to be off or out of range (0053-0055).",
+  "Jinguji thanks her for 'yesterday' (0047) and says he expects to find Hazuki within a few days (0057).",
+  "Nanami asks him to find Hazuki and trusts him (0058, 0062).",
+  "Nanami and Hazuki are close as sisters (0046)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Notices Nanami and decides to speak."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite, nervous",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reproaches him for ignoring the phone warning: hurt, not angry (ひどい = 'that's awful of you')."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mild joke: she already got a card, but another would be welcome."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nanami is Hazuki's friend, as close as sisters."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": "friendly, apologetic",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Yesterday' refers to an earlier scene."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks about Hazuki."
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He has leads but no result yet."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She keeps trying to call Hazuki."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Phone is off or Hazuki is out of range (圏外)."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Jinguji",
+   "addressee": "Nanami",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reassures her: many measures are in place."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Nanami",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "頼りにしています = 'I'm counting on you'",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

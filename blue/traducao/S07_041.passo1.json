@@ -1,0 +1,46 @@
+{
+ "summary": "Kabukicho at night, neon and crowds. Empty-pack and smoking variants (neon, noise, thoughts about the city's night), items, menus (only Somewhere Else/Cancel are listed), and surroundings: rough youths and yakuza, shops, signboards.",
+ "tone_profile": "Neon-lit noir narration, dry and observant.",
+ "beats": [
+  {
+   "start_line_id": "0001",
+   "end_line_id": "0013",
+   "mood": "lively",
+   "pacing_hint": "arrival; buying a pack"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0120",
+   "mood": "dry, atmospheric",
+   "pacing_hint": "neon smoking variants and plan lines"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0147",
+   "mood": "neutral",
+   "pacing_hint": "items and menus"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0168",
+   "mood": "observant",
+   "pacing_hint": "street, shops, signs"
+  }
+ ],
+ "invariants": [
+  "Night; neon so bright that it is 'no longer night'.",
+  "ヤクザ = yakuza."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "「今、新宿にいる事を実感する瞬間だ」",
+   "subtext": "Blowing smoke at the neon, he feels fully in Shinjuku."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

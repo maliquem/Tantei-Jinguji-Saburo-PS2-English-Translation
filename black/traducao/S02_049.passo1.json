@@ -1,0 +1,391 @@
+{
+ "summary": "South Exit of Shinjuku Station. The phone rings with tips; or he tails Hazuki to the exit, then calls out to her. Tipsters: Youko, Kawanishi, Ichikawa, Kisae, Kanazawa, Yukari (flustered). He hails her as Ms. Ninomiya; she asks how he knows her name; he gives her his card; she turns and hurries off.",
+ "tone_profile": "Tense, brisk; comic calls; the confrontation brief and awkward.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "alert, impatient",
+   "pacing_hint": "phone ringing or tailing Hazuki"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0089",
+   "mood": "brisk, comic",
+   "pacing_hint": "phone calls"
+  },
+  {
+   "start_line_id": "0090",
+   "end_line_id": "0120",
+   "mood": "tense, observant",
+   "pacing_hint": "menus, items, targets"
+  },
+  {
+   "start_line_id": "0121",
+   "end_line_id": "0128",
+   "mood": "tense, awkward",
+   "pacing_hint": "first contact with Hazuki"
+  }
+ ],
+ "invariants": [
+  "Hazuki Ninomiya is in the crowd near the station; features match (0107, 0118).",
+  "The call set is the same as in the shop scenes but Yukari is flustered and Kawanishi is added (0031-0038, 0078-0084).",
+  "Jinguji calls out 'Ms. Ninomiya', then 'You're Hazuki Ninomiya, aren't you?' (0121-0124).",
+  "He hands her his card; she barely glances at it and walks away fast (0126-0128).",
+  "Kawanishi and Kanazawa call Hazuki his sister (妹さん) (0033, 0068)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subject (she) unstated: Hazuki has reached the South Exit without stopping."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "尾ける = to tail; 仕方ない not 'can't be helped'",
+   "subtext": "Decides to approach rather than tail forever."
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He did not know she had been working the shops on her own; mild surprise."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Earlier today she asked a part-timer at the shop to tell her if Hazuki showed up."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He found that part-timer curt and unpleasant, so he is baffled it worked for her."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: the clerk was rude to him but obliging to Youko; he is stewing. Leave it unfinished."
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'anyway / right, I'm on my way', not 'for now'",
+   "subtext": null
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ご対面 = face to face",
+   "subtext": "Eager: 'Stay put until I get there...'"
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": "casual, drawn-out, cocky",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Clerk of the Burger Burger."
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "あんた + 妹さん",
+   "subtext": "Rude-casual; Hazuki as Jinguji's sister."
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Kawanishi",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "妹さんに俺の事、よろしく = 'put in a good word for me with your sister'",
+   "subtext": "He has an eye on Hazuki; comic."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, hesitant",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Uses Hazuki's given name + さん: he knows her personally and has feelings for her."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He realizes the clerk knows Hazuki personally."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": "polite slips into casual (～だけど) as he gets emotional",
+   "idiom_or_pun": null,
+   "subtext": "He almost did not call at all."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He thinks the man searching for her (Jinguji's side) is rich and would make her happier: the heir story (see S02_032). He is giving her up."
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Understands the boy is in love with Hazuki."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Ichikawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He renounces her and asks Jinguji to take care of her; Jinguji is only the detective, so the request is ironic."
+  },
+  {
+   "line_id": "0049",
+   "resolved_subject": "Jinguji",
+   "addressee": "Ichikawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "とりあえず = 'anyway'",
+   "subtext": "Awkward; he cuts it short and goes."
+  },
+  {
+   "line_id": "0053",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": "teen club slang, giggly, drawn out",
+   "register_shift": null,
+   "idiom_or_pun": "answers the phone with her own name",
+   "subtext": "Playful."
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "オジサン = 'mister / old guy'",
+   "subtext": "Teasing: calls a 32-year-old uncle."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Kisae",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Estimate: she will stay about another 30 minutes eating the mousse."
+  },
+  {
+   "line_id": "0064",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": "casual, young, drawn-out (～ですかあ)",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Sing-song, over-friendly."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gushing and flirty, pleased to be remembered. The heart mark is not in the English font: carry it in tone."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "妹さん = 'your little sister'",
+   "subtext": "Cover story: Hazuki is passed off as Jinguji's younger sister."
+  },
+  {
+   "line_id": "0070",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "紅茶バナムース = shop item, probably tea-flavored banana mousse (バナナ shortened)",
+   "subtext": "Product name; keep consistent in every scene."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "売り物の雑誌 = magazines for sale: she'll read them in the shop without buying; comic detail."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Kanazawa",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Dismayed: 'How am I supposed to do that?!'"
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kanazawa",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "適当に考えてくれ = 'think of something / improvise'",
+   "subtext": "Hands the problem to him; no real plan."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": "polite, flustered",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nervous stutter on every line: render it in English (repeated sounds, broken starts). Yukari is shy (see 引っ込み思案 in the other versions)."
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Stuttering: し、写真 / お、お見えに"
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Heavy stutter (たた / まま / しししばらく): keep the comic stammer; content = she took the whole Three Kingdoms set, will stay a while."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Yukari",
+   "addressee": "Jinguji",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hangs up in a fluster."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No time for the phone now."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hazuki is blended into the crowd."
+  },
+  {
+   "line_id": "0121",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": "polite, stranger",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Calls out to her by surname with さん."
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Hazuki",
+   "addressee": "Jinguji",
+   "register_level": "casual, startled, stammering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Alarmed that a stranger knows her name."
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hazuki",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "こういう者だが = 'I'm someone like this'",
+   "subtext": "Hands her his business card (see 0127)."
+  },
+  {
+   "line_id": "0127",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She barely looks at the card."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Realizes she is running."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

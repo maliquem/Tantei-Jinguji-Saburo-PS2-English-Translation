@@ -1,0 +1,261 @@
+{
+ "summary": "In the reception room of the office, Jinguji meets Kuki's court-appointed lawyer Hasegawa. Business-card gag, then the item gags (watch, lighter, bottles of whisky), then the question menu: murder time (0:20 a.m. in a Nishi-Shinjuku apartment), victim Genda (58, four prior convictions, jobless), stabbed in the back, Kuki's prints on the knife, Kuki as client who denies it, and the job: Kuki wants Jinguji to clear him. Jinguji is stunned that Kuki asks him; he agrees only to meet Kuki first. Plus look-around texts.",
+ "tone_profile": "Formal, controlled dialogue with Hasegawa (polite masu forms, no emotion); Jinguji's inner voice dry and surprised. Light comic beats in the card and item gags. Information must be exact.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0008",
+   "mood": "neutral",
+   "pacing_hint": "entry lines and smoking branches"
+  },
+  {
+   "start_line_id": "0009",
+   "end_line_id": "0135",
+   "mood": "routine",
+   "pacing_hint": "fixed thought branches and item descriptions"
+  },
+  {
+   "start_line_id": "0136",
+   "end_line_id": "0196",
+   "mood": "polite, comic, probing",
+   "pacing_hint": "short exchanges with Hasegawa; polite small talk with a slight edge"
+  },
+  {
+   "start_line_id": "0197",
+   "end_line_id": "0216",
+   "mood": "decisive",
+   "pacing_hint": "prompts, leaving for the detention center"
+  },
+  {
+   "start_line_id": "0217",
+   "end_line_id": "0260",
+   "mood": "idle, wistful",
+   "pacing_hint": "room musings; Hasegawa observation texts"
+  },
+  {
+   "start_line_id": "0261",
+   "end_line_id": "0305",
+   "mood": "tense, then stunned",
+   "pacing_hint": "question and answer, brisk; the final reveal about the job lands slowly"
+  }
+ ],
+ "invariants": [
+  "Hasegawa calls Kuki 依頼人 (his client); Jinguji says 九鬼警視.",
+  "Time/place: last night, exactly 0:20 a.m. this morning, a Nishi-Shinjuku apartment.",
+  "Victim: Teruyoshi Genda, 58, four prior convictions, unemployed; stabbed in the back with a knife, near-instant death, blade reached the heart.",
+  "Evidence: Kuki's fingerprints on the knife handle. Kuki says he has no idea: never saw the knife, never touched it.",
+  "Kuki visited to receive information; Genda was likely his informant (Hasegawa: 'probably', Kuki won't say clearly). He found Genda dead and was arrested after an anonymous call to the police (110). Kuki denies the charge: a wrongful charge.",
+  "Jinguji has not accepted the job; he only asks to meet Superintendent Kuki first.",
+  "Kuki's quoted words (0303): he trusts a capable enemy more than the incompetents who arrested him."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Invites questions; measured and formal."
+  },
+  {
+   "line_id": "0137",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "very polite",
+   "register_shift": null,
+   "idiom_or_pun": "御丁寧に",
+   "subtext": "0137 has no closing bracket: one speech continues in 0138 (thanks for the card, then admits he is out of his own). Open quote in 0137, close in 0138."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "名刺はもう、頂きましたが",
+   "subtext": "Jinguji hands his card a second time; comic embarrassment."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, slightly sly",
+   "register_shift": null,
+   "idiom_or_pun": "実入りがいい",
+   "subtext": "Asks if detective work pays so well; Jinguji's honest, self-mocking reply comes in the next box."
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "晩酌 = the evening drink at home",
+   "subtext": null
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": "余生",
+   "subtext": "Dreams of retirement; small humanizing moment."
+  },
+  {
+   "line_id": "0193",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "貰い物",
+   "subtext": "The expensive bottle was a gift; do not say from whom. 0194 has no closing bracket and continues in 0195."
+  },
+  {
+   "line_id": "0206",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "選ぶ権利はある",
+   "subtext": "He has the right to refuse; curiosity pulls him toward Kuki anyway."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "お気遣いなく = please don't trouble yourself",
+   "subtext": "Declines tea."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "依頼人の元に",
+   "subtext": "依頼人 = Kuki, in the detention center."
+  },
+  {
+   "line_id": "0234",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "彼女の希望",
+   "subtext": "彼女 = Youko, unnamed; the painting was bought at her request. Do not name her or explain her absence."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "落ち着くどころか",
+   "subtext": "Calming painting, but now it only stings; wistful, unexplained."
+  },
+  {
+   "line_id": "0252",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "品定め",
+   "subtext": "Feels appraised by Hasegawa."
+  },
+  {
+   "line_id": "0257",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "引き受けると決めたわけではない",
+   "subtext": "Speech continues into 0258 (no closing bracket in 0257): not yet accepting, but asks to meet Kuki first."
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "殺人と言われましたね",
+   "subtext": "Hasegawa already said it was murder in the cutscene before this."
+  },
+  {
+   "line_id": "0270",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite, flat",
+   "register_shift": null,
+   "idiom_or_pun": "前科４犯",
+   "subtext": "Four prior convictions; 0270 continues in 0271 (no closing bracket)."
+  },
+  {
+   "line_id": "0284",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "不利ですね",
+   "subtext": "Understated: it looks very bad for Kuki. The next box answers: very much so."
+  },
+  {
+   "line_id": "0290",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hasegawa",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "情報屋",
+   "subtext": "Informant; a question, Jinguji inferring."
+  },
+  {
+   "line_id": "0293",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "１１０番通報",
+   "subtext": "An anonymous emergency call to the police (Japan's 110). Do not write 911."
+  },
+  {
+   "line_id": "0296",
+   "resolved_subject": "Hasegawa",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "冤罪",
+   "subtext": "A wrongful charge: Kuki insists he is innocent."
+  },
+  {
+   "line_id": "0302",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "嫌われているのは承知していた",
+   "subtext": "He knew Kuki hated him."
+  },
+  {
+   "line_id": "0303",
+   "resolved_subject": "Hasegawa quoting Kuki",
+   "addressee": "Jinguji",
+   "register_level": "Kuki's rough 俺 voice inside Hasegawa's polite frame",
+   "register_shift": "from rough quote to polite 'those were my client's words'",
+   "idiom_or_pun": "能無しども",
+   "subtext": "A capable enemy beats incompetent cops: backhanded praise. 敵 in 0304 echoes it: 'Enemy, huh.'"
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "あの男らしい",
+   "subtext": "'That's him all over.'"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,28 @@
+{
+ "summary": "Iwabe's office room in the dark, searched with a Maglite while Youko is held by the Iwabe-gumi. Tiger-skin rug: bared fangs gleam in the Maglite; 'tigers again' joke; and a remark about nouveau riche buying useless expensive things.",
+ "tone_profile": "Room search: precise, physical description; dry first-person noir, past tense for action, present only for direct thought. Menu words are plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0038",
+   "mood": "sardonic",
+   "pacing_hint": "one object per box, short"
+  }
+ ],
+ "invariants": [
+  "The rug is a tiger skin with fangs bared.",
+  "Remark: people who suddenly get money and do not know how to spend it buy things like this."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "トレードマーク = trademark",
+   "subtext": "mock-serious: is the tiger the gang's logo"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

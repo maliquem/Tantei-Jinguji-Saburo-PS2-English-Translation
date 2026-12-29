@@ -1,0 +1,40 @@
+{
+ "summary": "Config menu: exit confirmation, confirmation lines for speed, color, stereo and mono settings, and five setting titles.",
+ "tone_profile": "Neutral system text: short, plain, polite; no character voice.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0002",
+   "mood": "procedural",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0003",
+   "end_line_id": "0006",
+   "mood": "confirmations",
+   "pacing_hint": "fast"
+  },
+  {
+   "start_line_id": "0007",
+   "end_line_id": "0011",
+   "mood": "menu titles",
+   "pacing_hint": "fast"
+  }
+ ],
+ "invariants": [
+  "Yes/No (0001, 0002) supplied. Titles 0007-0011: message display speed, sound output, BGM volume, SE (sound effects) volume, window design.",
+  "0003-0006 are results shown after choosing: set to this speed, set to this color, set to stereo, set to mono."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0011",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ウインドウデザイン = the look of the message window",
+   "subtext": null
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

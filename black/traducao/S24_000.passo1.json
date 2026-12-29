@@ -1,0 +1,641 @@
+{
+ "summary": "Jinguji's in-game notebook (case log), covering Jan 30 to Feb 16: a dated entry per story beat, from Ninomiya's runaway-daughter job through the Abe drug theft, Fumie's son Takehiko, the insurance-murder trail, Touko's death, Gouzou, Youko's kidnapping and the Iwabe-gumi leads. Also holds menu texts (close notebook? Yes/No, mark limit) and per-branch variants of the same entry (e.g. help succeeds or fails with each shopkeeper).",
+ "tone_profile": "Clipped notebook shorthand written by Jinguji for himself: noun-phrase bullets, no full narrative, no quotes except Touko's mail and Gouzou's one remark. Dry, factual, with question-mark hunches (Abe in on it? Meiji-gumi?). Names marked {m} go into the notebook. Entries are short headers in angle brackets followed by bulleted facts.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0021",
+   "mood": "system",
+   "pacing_hint": "menu text and date headers, one short line each"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0046",
+   "mood": "routine, setting up the job",
+   "pacing_hint": "short entries: Ninomiya's job, Nanami's tip, Kumano's stabbing case, bankbook withdrawal"
+  },
+  {
+   "start_line_id": "0047",
+   "end_line_id": "0069",
+   "mood": "light, comic-routine",
+   "pacing_hint": "per-shopkeeper outcomes (helped or refused), same pattern repeated"
+  },
+  {
+   "start_line_id": "0070",
+   "end_line_id": "0099",
+   "mood": "tense, then relieved, then uneasy",
+   "pacing_hint": "Hazuki found and brought home, her account of Abe, Ninomiya's confession, Fumie's request"
+  },
+  {
+   "start_line_id": "0100",
+   "end_line_id": "0119",
+   "mood": "procedural, building to a break-in",
+   "pacing_hint": "safe, key, Abe's schedule book, arrest, threat, Abe found dead"
+  },
+  {
+   "start_line_id": "0120",
+   "end_line_id": "0141",
+   "mood": "patient detective work",
+   "pacing_hint": "Takehiko's two missing years: Mitsuki, landlady, Nitta, Chou and Nobu, Hiiragi, sham marriage"
+  },
+  {
+   "start_line_id": "0142",
+   "end_line_id": "0163",
+   "mood": "mounting suspicion",
+   "pacing_hint": "the woman's three deaths, death certificates, Fujisaki, vecuronium, Touko named, Nitta threatened"
+  },
+  {
+   "start_line_id": "0164",
+   "end_line_id": "0190",
+   "mood": "tightening net, then shock",
+   "pacing_hint": "Meiji-gumi, Maeda and Yokoyama, Kishi, Mitsuki's lover, Yoshii; Touko dead in the park"
+  },
+  {
+   "start_line_id": "0191",
+   "end_line_id": "0212",
+   "mood": "violent, urgent",
+   "pacing_hint": "Touko's autopsy, Gouzou rescued, Li named, Youko taken and found"
+  },
+  {
+   "start_line_id": "0213",
+   "end_line_id": "0223",
+   "mood": "closing in on Iwabe-gumi",
+   "pacing_hint": "wiretap tape, Mitsuki, Reika, Touko's site, Wang's apartment"
+  }
+ ],
+ "invariants": [
+  "Dates are written in full-width numerals: January 30 to February 16, one header per day (0004-0021); cards use the month/day form.",
+  "Marks limit: up to 10 marks may be used (0000). Close-notebook prompt 0001 has Yes (0002) / No (0003), the standard menu words.",
+  "Hazuki Ninomiya is 16; she left home 'last night' as of the job (0024). Later she says she sneaked into the hospital 3 days earlier (0077); keep as written.",
+  "Abe: vice director, cardiovascular surgeon; chooses his own night-duty days and acts suspiciously; the stolen drugs are hidden in the safe of the Vice Director's Office.",
+  "Head Nurse Takagi is Abe's lover and accomplice in the theft but was not told about the diverting (0090, 0086, 0119).",
+  "Safe: 8-digit PIN changed weekly, no spare key (0100); Abe's schedule book has 'Shinjuku N' written the day after every night duty (0108).",
+  "Takehiko Kitagawa, 45, died of acute respiratory failure, brought in at midnight on Jan 26 (Abe's duty night); missing two years; Mitsuki collected the body; Fumie did not know he was married.",
+  "Takehiko's apartment: Shimizusou room 101, Okubo 1-chome, moved in about a year before; guarantor Nitta, boss of Nitta Auto Repair, Hyakunincho 2-chome; lease signed by Mitsuki.",
+  "Mitsuki lives at Sun Royal Okubo, Okubo 2-chome; does not know Takehiko's birthday (Nov 3); she is a hostess in Kabukicho; she is Chinese (maiden name Chen) and the marriage was a sham to give her child Japanese nationality; the staffing agency is a sham-marriage broker.",
+  "Takehiko's life insurance: 30 million yen, beneficiary Mitsuki; insurer Aoba Life, rep Yoshizawa (0150, 0188).",
+  "The three earlier victims: Shouji Souma, Kazuhiko Naitou, Masaru Hirata; Naitou in his 30s, the others in their 40s; each insured for about 100 million yen; all homeless, then married and employed a year before death; all had Abe as attending doctor.",
+  "Murder drug assumed: vecuronium bromide, a muscle relaxant, chosen so the deaths look like disease.",
+  "Touko Himuro is a freelance journalist; she is first called only 'the woman' until 0159; she introduced Jinguji to Fumie (0174). Her follow-up on Naitou was dropped after threats and an insurer's protest.",
+  "Needle-shaped weapon about 6 mm across, stabbed into the back of the neck; Touko was killed with the same weapon but with the brainstem centre missed, so she died in agony (0044, 0195).",
+  "Kishi is development section chief at SV Staff Co., Ltd.; Yokoyama (homeless, now at a construction site near the West Exit) was recruited by him 3 months earlier.",
+  "Yoshii Makoto: ex-Meiji-gumi, expelled 3 years ago with Iwabe Keiichirou, now Iwabe-gumi; Mitsuki's lover; owner of the car with the alarm.",
+  "Li Zongyi is the stabber: Chinese hitman, in Hong Kong until a few months ago, belongs to no gang. Wang (Wang Longjing) is the planner; both Reika's old friends and former soldiers; Wang's accident in training ended their service.",
+  "Iwabe-gumi: about 20 members, office in Kabukicho; Youko held in Harumi Pier warehouse HK-6 (full-width in the original); Iwabe ordered her killed.",
+  "Touko's site: ID tohko, password will, URL www.workjam.com/tohko (0218). Wang's apartment: Shinjuku Center Park 2404, near Central Park.",
+  "Gouzou's remark (0202): there must be an adviser behind the insurance murders.",
+  "Reader should not learn who the mastermind is beyond what each entry states: the 'man' from the hospital and 'woman' stay unnamed in their entries."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (own to-do list)",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Two bullets: no job yet / 'go to Bar Kasumi' as the plan; the entry shows a state of the day, not a quote."
+  },
+  {
+   "line_id": "0024",
+   "resolved_subject": "Ninomiya (client)",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "ケンカ？",
+   "subtext": "'Argument?' is Jinguji's own guess at why Hazuki left; contact is entirely cut off; police and school not yet told."
+  },
+  {
+   "line_id": "0028",
+   "resolved_subject": "Joujima (Manga Castle manager)",
+   "addressee": null,
+   "register_level": "descriptor header",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Header-with-colon pattern (character sketch: ), then the outcome lines below; the sketch is Jinguji's first impression, keep it short and blunt."
+  },
+  {
+   "line_id": "0034",
+   "resolved_subject": "Oota (Smile Mart clerk)",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "遊び人風　言語は理解不能",
+   "subtext": "Flashy, playboy-type look; 'language incomprehensible' means her club slang, said wryly."
+  },
+  {
+   "line_id": "0052",
+   "resolved_subject": "Kawanishi",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He offers to help in place of the girl Takanobu (she is absent), not to fill in for her shift."
+  },
+  {
+   "line_id": "0058",
+   "resolved_subject": "Oota",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Showing the photo the day before paid off; she turns out to be Kisae, who helped on a previous case. Oota and Kisae are the same person."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Hazuki",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Reports Hazuki's account: she sneaked into the hospital 3 days ago to tail Abe, who always picks his own night-duty days; she told her father and was brushed off."
+  },
+  {
+   "line_id": "0078",
+   "resolved_subject": "Ninomiya (suspicious act); Hazuki (the cause)",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "つるんでいる？",
+   "subtext": "'Is he in cahoots with Abe?' is Jinguji's question about Ninomiya's evasive behavior; the runaway was caused by the scolding for sneaking in."
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "deduction summary",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Inference only: Abe stole drugs from the pharmacy. How far Ninomiya was involved is explicitly put on hold."
+  },
+  {
+   "line_id": "0082",
+   "resolved_subject": "Ninomiya",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "黙認",
+   "subtext": "He did not take part in diverting drugs but silently tolerated Abe's actions; Abe's threatening phone call came before the fight with Hazuki, which is why he scolded her harshly."
+  },
+  {
+   "line_id": "0086",
+   "resolved_subject": "Abe; head nurse Takagi",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "水増し",
+   "subtext": "Inflated amounts in operation records; every pharmacy ledger entry for those operations carries her name, so she is the likely accomplice. 'Today' is Abe's duty day."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'The woman' seen earlier in front of the hospital stays unnamed (she is Touko); do not give her a name or description."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Nanami",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The safe was placed at Abe's own insistence a year earlier; a desk calendar had fallen in front of it."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Fumie",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "杉原奈々美？",
+   "subtext": "Fumie heard of Jinguji from a nurse; the question mark is Jinguji guessing it was Nanami. 0103 shows it was not."
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Fumie; Mitsuki",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Mitsuki was cold on the phone and gave no details."
+  },
+  {
+   "line_id": "0103",
+   "resolved_subject": "Jinguji; Fumie",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "一体、誰が？",
+   "subtext": "Nanami never mentioned Jinguji, so who did? Left open; Fumie came to the hospital with a grandchild. Do not answer."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "Ninomiya; Fujisaki",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "かばっている",
+   "subtext": "Fujisaki dislikes Abe, so he is unlikely to be covering for him; he flatly says Takehiko's death looked normal."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "新宿Ｎ",
+   "subtext": "Written in quotes; 'a place where the drugs are handed over?' is a guess. Keep 'Shinjuku N' as an unexplained label."
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "動かぬ証拠",
+   "subtext": "Hard, irrefutable evidence; he is arrested."
+  },
+  {
+   "line_id": "0113",
+   "resolved_subject": "Hazuki; Takagi",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "黙秘権",
+   "subtext": "Abe uses his right to remain silent; Takagi claims she acted alone, shielding him."
+  },
+  {
+   "line_id": "0115",
+   "resolved_subject": "a man",
+   "addressee": "Jinguji",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A 'mysterious man' threatens him in the hospital elevator; 'an associate of Abe's?' is only a guess. Keep the man unnamed."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Abe",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He was released and vanished last night."
+  },
+  {
+   "line_id": "0120",
+   "resolved_subject": "Takehiko",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "出世頭",
+   "subtext": "The star of his cohort, assistant section chief at Urakawa Trading; vanished suddenly two years ago."
+  },
+  {
+   "line_id": "0128",
+   "resolved_subject": "Shimizusou landlady",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "友達にホームレス？",
+   "subtext": "'A friend who's homeless?' is Jinguji's takeaway from her description: a man around 50, bald, round face, big head scar, secondhand clothes. Takehiko looked shabby when he moved in; no sign of a woman."
+  },
+  {
+   "line_id": "0132",
+   "resolved_subject": "Chou",
+   "addressee": "Jinguji",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "条件に",
+   "subtext": "Chou agrees to introduce Nobu on condition that Jinguji finds Chou's lost keychain; the promise is Chou's."
+  },
+  {
+   "line_id": "0133",
+   "resolved_subject": "Nobu",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "責任を負わされて",
+   "subtext": "Takehiko was made to take the blame for the failed project and forced out; Hiiragi, his cohort best friend, was also in charge and is still at the company."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "the woman",
+   "addressee": "Jinguji",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "知人",
+   "subtext": "She calls the three dead men acquaintances; 0159 says she was not their friend and knew from reporting. Keep both."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Only the attending doctor differs from Takehiko's case; the deaths are about three months apart."
+  },
+  {
+   "line_id": "0146",
+   "resolved_subject": "Fujisaki",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Abe swapped patients that night and volunteered to talk to the family, which he normally avoids."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Fujisaki",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Found in a park near the hospital around midnight; no finder known; nobody there when the ambulance came; no wounds; no alcohol or drugs in the stomach."
+  },
+  {
+   "line_id": "0156",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "被害届",
+   "subtext": "Without physical proof or a witness he cannot request an investigation; Abe's fall is closed as suicide; Jinguji has him check if any complaint was filed."
+  },
+  {
+   "line_id": "0162",
+   "resolved_subject": "Nitta",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji leans on him a little; Nitta says the agency people forced him to hire Takehiko and made him an accomplice; they came a year ago."
+  },
+  {
+   "line_id": "0163",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "明治組？",
+   "subtext": "A guess only: the yakuza who threatened Nitta may be the Meiji-gumi."
+  },
+  {
+   "line_id": "0166",
+   "resolved_subject": "Yokoyama",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "開発課長",
+   "subtext": "Kishi's title at SV Staff is development section chief; he is over thirty, long hair, sharp features."
+  },
+  {
+   "line_id": "0170",
+   "resolved_subject": "Kobayashi",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "延髄に穴",
+   "subtext": "Hole in the medulla; the Meiji-gumi insists it has no idea who is behind it."
+  },
+  {
+   "line_id": "0172",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji has Youko phone Kishi; the meeting with Kishi is tomorrow at 6 pm, South Exit."
+  },
+  {
+   "line_id": "0174",
+   "resolved_subject": "Touko; Jinguji (自分)",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "画策した",
+   "subtext": "Reading: Touko once covered a case Jinguji was involved in, and schemed to use him when he passed the hospital. She is the one who sent Fumie to him, to get material for her reporting."
+  },
+  {
+   "line_id": "0175",
+   "resolved_subject": "Touko",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Keep her account as stated (publisher job until six months ago, article on insurance investigators, threats, quit to keep reporting); do not hint it is false."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji; Youko",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Photo of Kishi taken at the South Exit; Youko phones that a man who looks like Mitsuki's boyfriend turned up."
+  },
+  {
+   "line_id": "0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "車の窓を壊す",
+   "subtext": "He breaks a car window on purpose to set off the alarm and draw out Mitsuki's lover (the car is Yoshii's)."
+  },
+  {
+   "line_id": "0185",
+   "resolved_subject": "Touko",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "命を省みず",
+   "subtext": "Her lover, the insurance investigator mentioned yesterday, runs around heedless of his own life for revenge; he was run over, the driver was caught at once, and it was ruled an accident."
+  },
+  {
+   "line_id": "0187",
+   "resolved_subject": "Imaizumi",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "面通し",
+   "subtext": "Jinguji asks him to identify the faces in the photos; he does not know Kishi; on the stabbings he will wait for Gouzou's orders."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "30 million yen on Takehiko, payee Mitsuki. Touko then announces she will work alone and leaves unilaterally."
+  },
+  {
+   "line_id": "0189",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "mail, polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quoted mail: 'I'm in Central Park. Come right away.' Short and urgent."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Jinguji is questioned by Kumano at Yodobashi Station."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Kumano",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "中枢部を外されていた",
+   "subtext": "The weapon was the same, but the brainstem centre was missed, so she suffered; possibly a different killer, 'police or an accomplice of the perpetrator'. Keep the guess open."
+  },
+  {
+   "line_id": "0196",
+   "resolved_subject": "a man",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The man seen at the hospital visits the office; purpose unknown; 'did he kill Touko?' is only a suspicion."
+  },
+  {
+   "line_id": "0198",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At Gouzou's house a lookout has been killed; Jinguji calls 110 after checking the body."
+  },
+  {
+   "line_id": "0199",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "虚偽の脅し",
+   "subtext": "He bluffs that he holds key evidence against the Iwabe-gumi, which gets Gouzou released; 'yesterday's man' is the stabber."
+  },
+  {
+   "line_id": "0201",
+   "resolved_subject": "Gouzou; Imaizumi",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "子飼い",
+   "subtext": "Except Touko and the Meiji-gumi man, every victim was an Iwabe-gumi drug dealer killed for trying to betray it; the dead Meiji man had been investigating the Iwabe-gumi."
+  },
+  {
+   "line_id": "0202",
+   "resolved_subject": "Gouzou",
+   "addressee": null,
+   "register_level": "notebook shorthand, one quote",
+   "register_shift": null,
+   "idiom_or_pun": "牽制",
+   "subtext": "Gouzou was targeted as a warning (to hold the Meiji-gumi in check); his remark that the murders need a mastermind is in quotes."
+  },
+  {
+   "line_id": "0203",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He tells Youko to stay away from the office for a while in case of danger."
+  },
+  {
+   "line_id": "0205",
+   "resolved_subject": "Li",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Li kills Enami and Aizawa, demands proof and tries to kill Jinguji; Youko offers herself in exchange and is carried off; Li tells him to bring the evidence to the gang office."
+  },
+  {
+   "line_id": "0208",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "失敬した",
+   "subtext": "He swipes the tape from the receiver and listens live; Wang is a second Chinese man; Yoshii waited for Youko but Li sent him home."
+  },
+  {
+   "line_id": "0210",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hara; Yoshii",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He roughs up Hara, who knows nothing; Yoshii tells him Youko is in the Iwabe-gumi warehouse HK-6 at Harumi Pier and that Iwabe ordered her killed."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "解雇する",
+   "subtext": "Literal: dismiss Youko, bare of any reason. Translate the word as written; do not add an explanation or soften it."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "From the tape: members fear their own gang; 'Wang's full name is Wang Longjing?' is a hunch; Wang gives Li orders though they seem close; both are regulars at Night Hag, a Kabukicho bar."
+  },
+  {
+   "line_id": "0216",
+   "resolved_subject": "Reika",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "昔なじみ",
+   "subtext": "Reika is Chinese and has known Li and Wang a long time; they were soldiers who left the army after Wang's training accident, then entered the underworld."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Touko",
+   "addressee": "Jinguji",
+   "register_level": "mail, polite-casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Full-width characters in the original; write the URL, ID and password in plain ASCII (ID tohko, password will)."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": "のす",
+   "subtext": "He knocks Yoshii out right away; Mitsuki had teamed up with Yoshii to set him up."
+  },
+  {
+   "line_id": "0222",
+   "resolved_subject": "Mitsuki",
+   "addressee": "Jinguji",
+   "register_level": "notebook shorthand",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She hesitates to protect Yoshii but finally agrees to turn herself in; she seemed to know nothing about the murders."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

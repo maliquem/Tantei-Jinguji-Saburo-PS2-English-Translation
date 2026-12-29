@@ -1,0 +1,255 @@
+{
+ "summary": "Shinjuku Station south exit in the rain. Jinguji has lost sight of Aiko and keeps hunting for her; the many branches are his thoughts depending on what he has already done: Kuki's call to the detention house, Toba on the yacht, Aiko's job and absence from the Lifeboat, SO-WHAT, Ren in the park, Genda's tumor and the autopsy, Miyoshi's invitation for tomorrow. Then the move menu (somewhere else, lottery booth, South Exit Vision, White Road) and the Look-around targets (surroundings, station, lottery booth, overpass).",
+ "tone_profile": "Dry, tired first-person noir narration, short thoughts, self-addressed. Rain and crowds set the mood. In the investigation thoughts he is resolute and a bit grim; the sheet repeats many variants of the same thought, so keep each distinct but plain.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0010",
+   "mood": "tense, hunting",
+   "pacing_hint": "arrival; glimpse and loss of Aiko; short, abrupt"
+  },
+  {
+   "start_line_id": "0011",
+   "end_line_id": "0021",
+   "mood": "wry, small comedy",
+   "pacing_hint": "empty pack and vending machine; one thought per box"
+  },
+  {
+   "start_line_id": "0022",
+   "end_line_id": "0118",
+   "mood": "brooding, determined",
+   "pacing_hint": "post-cigarette reflections; each branch is a different stage of the case; two short boxes per thought"
+  },
+  {
+   "start_line_id": "0119",
+   "end_line_id": "0187",
+   "mood": "routine",
+   "pacing_hint": "menu and save prompt; tiny"
+  },
+  {
+   "start_line_id": "0188",
+   "end_line_id": "0253",
+   "mood": "observational, weary",
+   "pacing_hint": "targets: surroundings, station, lottery booth, overpass, each two or three descriptive boxes"
+  }
+ ],
+ "invariants": [
+  "Jinguji sees Aiko in the crowd (0002-0003) but loses her (0005-0006). She is not in this scene; later branches say she is not here (0054).",
+  "Kuki phoned him and he is Jinguji's client; Jinguji is unwilling to meet him but goes anyway (0027-0029). Kuki's story about Aiko was 'shocking' (0048).",
+  "Toba: Jinguji recalls seeing him on the sea (0023); his guess that Toba will hide until the plan is carried out is a guess (`おそらく`). Do not state it as fact.",
+  "Ren Asahina was told or is told about Eddie and Aiko's past (0099-0101): reason Aiko hates Eddie, reason Eddie hums the song; `ブルー、オーバー・ザ・ブルー` as a symbol of the happy years of her family. Do not give the details.",
+  "Genda: a tumor was found in his body (0105); Miyoshi told him to come to Yodobashi tomorrow; autopsy result tomorrow (0112-0113).",
+  "Station figure: about 500,000 users a day at the south exit (0195). Keep the number.",
+  "Weather: cloudy for days, now the rain is back and people assumed the rainy season was ending (0189-0191)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`九鬼の話を頭の中から追い払おうとしているうちに` he walked here without thinking, trying to forget what Kuki said."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`対畤` is a typo for 対峙 (to face off against).",
+   "subtext": "He wonders how he will feel facing Toba, or whether they will meet again."
+  },
+  {
+   "line_id": "0027",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`九鬼からの呼び出し` Kuki summoned him; 一応は俺の依頼者だ he is technically a client, so he must go."
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`小萱` is a typo for 小菅 (Kosuge, where the Tokyo Detention House is).",
+   "subtext": null
+  },
+  {
+   "line_id": "0033",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`とりあえず` here = 'first of all'; avoid 'for now' / 'for the time being' as a reflex.",
+   "subtext": null
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`どうして俺はこんな場所に来てしまったのだろう` he walked away from where he needed to be: reluctance to see Kuki."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`俺の中の黒い心` the dark side of him",
+   "subtext": "He admits a petty pleasure at keeping Kuki waiting."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`急がば回れ` proverb: the long way round is the safe way (more haste, less speed).",
+   "subtext": "Learn Kuki's character first before facing him."
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`気分が悪くてライフボートを休んでいた` Aiko took the day off from the Lifeboat feeling unwell; 0063 らしくないな it is unlike her."
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`初めて俺が藍子に会ったのは` he first met Aiko at the hospital where Eddie is."
+  },
+  {
+   "line_id": "0068",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`車の中から` he saw her from inside his car (the sheet's 0198 in S17_008 shows he has a car)."
+  },
+  {
+   "line_id": "0076",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`すぐにその煙草を携帯灰皿にねじ込み` he crushes the cigarette he had just lit into his pocket ashtray and looks where Aiko vanished."
+  },
+  {
+   "line_id": "0077",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`洋子君` appears in the crowd; he calls her `Youko` (the 君 is his own warm-but-distant habit)."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "SO-WHAT members",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`知らないでいるという事が、彼らなりの優しさ` by not knowing (not prying) they show their own kind of kindness."
+  },
+  {
+   "line_id": "0089",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`漣さん` Jinguji calls him Ren (no -san in English).",
+   "subtext": "Ren is Takayuki's younger brother; Takayuki is dead."
+  },
+  {
+   "line_id": "0101",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`『ブルー、オーバー・ザ・ブルー』` = “Blue Over the Blue”",
+   "subtext": "A symbol of the happy period of Aiko's family. Do not explain the title."
+  },
+  {
+   "line_id": "0105",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "`腫殤` is a typo for 腫瘍 (tumor).",
+   "subtext": "He wonders if Genda was ill; the answer is not known yet."
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`三好の言うように` as Miyoshi said: she told him to visit tomorrow."
+  },
+  {
+   "line_id": "0114",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`それが悲しい結末であろうと` even if it ends sadly he has to face the answer; 0115 he believes it can heal Aiko and Eddie."
+  },
+  {
+   "line_id": "0117",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`彼なら` 'he' is a person already chosen in the scene, not named in this box: use 'he' without naming."
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "passersby",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`早く目的地にたどり着きたいのだろう` his guess about why they walk fast."
+  },
+  {
+   "line_id": "0195",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "`１日約５０万` about 500,000 people a day use the south exit."
+  },
+  {
+   "line_id": "0213",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sentence runs across two boxes: `利用者は仕事人より` ends 0213 and 0214 completes it (more shoppers than workers). Keep the split natural."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

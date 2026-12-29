@@ -1,0 +1,28 @@
+{
+ "summary": "Kabukicho in the rain, with the Garandou and street targets. Almost every box is ready; one unready narration at the entry.",
+ "tone_profile": "Rainy, busy, dry observation.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0204",
+   "mood": "dry, busy",
+   "pacing_hint": "entry variants, smoking thoughts and street targets; branches are separate"
+  }
+ ],
+ "invariants": [
+  "The scene is Kabukicho in the rain; he is on foot.",
+  "Garandou (antiques shop) used to have a twin shop in Nakano."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0002",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "たくさんの雨と人ごみ: rain and crowds hit his eyes together as he steps out"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

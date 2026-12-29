@@ -1,0 +1,29 @@
+{
+ "summary": "Park North Side under trees, cloudy. Unready: arrival, Surroundings (brighter because open sky), Ground (puddles), Metropolitan Government Building, Stairs. Still empty and quiet.",
+ "tone_profile": "Quiet, observational.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0149",
+   "mood": "quiet",
+   "pacing_hint": "short descriptive pairs"
+  }
+ ],
+ "invariants": [
+  "Place label: Park North Side.",
+  "Rain stopped two or three days ago; puddles remain.",
+  "The Government Building is the Tokyo Metropolitan Government Building seen from the park."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0143",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain narration",
+   "register_shift": null,
+   "idiom_or_pun": "長たる都知事 = the governor who heads it",
+   "subtext": "Muses whether the building or the governor draws more attention; light irony."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

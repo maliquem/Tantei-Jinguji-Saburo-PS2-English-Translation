@@ -1,0 +1,70 @@
+{
+ "summary": "12 June, the reception room (応接室). Cigarette lines (shared), items, menus, and targets: room (the only decent room), glass table, painting, plant. The painting and the dying plant carry traces of Youko, who is only 'she' here; no reason for her absence is given.",
+ "tone_profile": "Quiet, melancholy, understated. Jinguji half-confesses neglect and loneliness through objects; no melodrama.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0078",
+   "mood": "uneasy, quiet",
+   "pacing_hint": "smoking lines; he is uncomfortable smoking in the guest room"
+  },
+  {
+   "start_line_id": "0079",
+   "end_line_id": "0129",
+   "mood": "neutral",
+   "pacing_hint": "items and menus; exit to other rooms"
+  },
+  {
+   "start_line_id": "0130",
+   "end_line_id": "0154",
+   "mood": "wistful",
+   "pacing_hint": "room, table, painting, plant"
+  }
+ ],
+ "invariants": [
+  "Place: the client reception room, kept for clients: he doesn't want to make it smell of smoke (0074-0077).",
+  "0144-0148: the painting was bought by 'her' (彼女): to calm clients; traces of people are hard to erase unless you try; now a keepsake, 'both good and bad'. Do NOT name Youko; do not say why she is gone.",
+  "0150-0154: the plant is dying for lack of water and fertilizer: guilt; 'it can't live without help: it makes me ache'.",
+  "0131: now the only decent room in the office. 0140-0141: no butts in the ashtray; he hasn't stayed here long lately.",
+  "0125: exit line: 'I decided to leave the reception room.'"
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0144",
+   "resolved_subject": "彼女 (the woman who left; not named)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'It was her, I think, who bought this painting': first hint of Youko; leave 'her' unnamed."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "消し去ろうとでもしない限り = unless you try to wipe it out",
+   "subtext": "Hints he is not erasing her traces on purpose; keep gender 'her' only where the original says 彼女 (0144)."
+  },
+  {
+   "line_id": "0148",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "いい意味でもあれば、嫌な意味でも",
+   "subtext": "Both fond and painful sense of the keepsake."
+  },
+  {
+   "line_id": "0153",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The plant's helplessness mirrors his own situation without saying so."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

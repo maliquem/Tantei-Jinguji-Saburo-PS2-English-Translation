@@ -1,0 +1,43 @@
+{
+ "summary": "Second-floor elevator hall. All lines are repeats of S08_035/S08_036 or menu text; new content is the options for the Director's Office on the fifth floor and the elevator buttons up and down.",
+ "tone_profile": "Dry, brief narration.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0019",
+   "mood": "quiet, impatient",
+   "pacing_hint": "one-liners"
+  },
+  {
+   "start_line_id": "0020",
+   "end_line_id": "0072",
+   "mood": "neutral",
+   "pacing_hint": "menu text"
+  }
+ ],
+ "invariants": [
+  "Director's Office is on the fifth floor; Ninomiya told Jinguji to wait at the nurses' station once he has what he needs.",
+  "Boxes marked = repeat earlier boxes and must stay identical."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0044",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "言われた通り = as he was told; Ninomiya told him to wait at the nurses' station."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Ninomiya has already left the office."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

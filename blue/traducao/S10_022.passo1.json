@@ -1,0 +1,119 @@
+{
+ "summary": "Park, under the footbridge where Jinguji first met Ren while fleeing as a suspect after Gamou's death. Ren is not there. The block holds smoking boxes (no cigarette machine in the park, only ashtrays), shared mood boxes, the move menu (Park South Side) and Surroundings, Walkway, Streetlight and Sky looks: a dark, cloudy day, no rain yet, with memories of the night he ran.",
+ "tone_profile": "Quiet, gloomy first-person narration with a tired humor about the lack of cigarettes. The looks dwell on darkness and gray sky; the blue-sky wish is a leitmotif.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0013",
+   "mood": "flat, a little irritated",
+   "pacing_hint": "arrival, then short smoking gripes"
+  },
+  {
+   "start_line_id": "0014",
+   "end_line_id": "0054",
+   "mood": "idle, reflective",
+   "pacing_hint": "shared mood boxes, two short thoughts each"
+  },
+  {
+   "start_line_id": "0055",
+   "end_line_id": "0114",
+   "mood": "neutral",
+   "pacing_hint": "prompts, menu choices, save prompt"
+  },
+  {
+   "start_line_id": "0115",
+   "end_line_id": "0135",
+   "mood": "gloomy, haunted",
+   "pacing_hint": "look boxes in any order, each one a short reflection"
+  }
+ ],
+ "invariants": [
+  "The footbridge is where he met Ren (朝比奈漣) after he fled from Gamou's body; Ren plays the sax. Ren is not here in this visit (0001).",
+  "The park has ashtrays but no cigarette machine (0003, 0011).",
+  "It is cloudy, not raining. The sky 'above the clouds' is blue (0134)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "漣さん = Ren",
+   "subtext": "the footbridge where they met"
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "he out of cigarettes with nowhere to buy them"
+  },
+  {
+   "line_id": "0110",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "map label is Park South Side without a comma; this is the follow-up box"
+  },
+  {
+   "line_id": "0116",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "つい最近 = only recently, yet it feels long ago"
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the place looks different now that he is not running"
+  },
+  {
+   "line_id": "0123",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "サックスの音に導かれて: Ren's sax led him here in the dark"
+  },
+  {
+   "line_id": "0126",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "被疑者として逃亡 = running as a suspect",
+   "subtext": "he fled after Gamou's death"
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "dry",
+   "register_shift": null,
+   "idiom_or_pun": "闇、そのもの = darkness itself",
+   "subtext": "a self-mocking dig at his own mood"
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji (narration)",
+   "addressee": null,
+   "register_level": "reflective",
+   "register_shift": null,
+   "idiom_or_pun": "澄み切った青空 = clear blue sky",
+   "subtext": "the clouds hide a blue he wants back; the blue leitmotif"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,44 @@
+{
+ "summary": "Kabukicho, in front of the Koma Theatre, by day in rain. Cigarette variants, thought boxes, menus; targets: surroundings (open plaza, calm), buildings (cinemas), signs, passersby. Jinguji sees a movie he'd like to watch and forces himself to resist.",
+ "tone_profile": "Calm, relaxed observation; light longing for movies.",
+ "beats": [
+  {
+   "start_line_id": "S11_040_0000",
+   "end_line_id": "S11_040_0012",
+   "mood": "open, calm",
+   "pacing_hint": "arrival, then cigarette variants"
+  },
+  {
+   "start_line_id": "S11_040_0162",
+   "end_line_id": "S11_040_0189",
+   "mood": "light, wry",
+   "pacing_hint": "short descriptive boxes; 0180-0185 is a small beat of temptation"
+  }
+ ],
+ "invariants": [
+  "Koma Theatre plaza is calmer and more open than the rest of Kabukicho; daytime and rain; youths who usually sit around the plaza are absent due to rain.",
+  "The cinemas of Kabukicho are concentrated here.",
+  "Jinguji spots a movie he wants to see and decides to hold back (can't afford the time)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_040_0176",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "観たくても観れない状況 = a situation where he can't watch even if he wants",
+   "subtext": "he has an urgent case; seeing one would tempt him"
+  },
+  {
+   "line_id": "S11_040_0184",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "holding back (next box)",
+   "subtext": "やはり、見つけてしまった = as feared, he found one he wants; comic resignation"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

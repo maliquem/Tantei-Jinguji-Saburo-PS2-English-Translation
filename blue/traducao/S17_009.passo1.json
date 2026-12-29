@@ -1,0 +1,1217 @@
+{
+ "summary": "SO-WHAT's studio, around June 23. Jinguji comes to ask the three old men (Shiohama, Kirino, Hidari) about Eddie's past, his family and his old rival. Key scene: nobody can remember the rival's name until Jinguji offers 'Asahina' (from Maeda and Ren); the old men's half-memories ('three kanji', Eddie's parting shot after a street fight) confirm it. Also: Jinguji's progress-dependent thoughts when he tries to smoke (Toba underground, Kuki's call from Kosuge, the hunt for Aiko, the sudden sight of Youko, Ren's story, Genda's tumor), and his own recap of what SO-WHAT told him (comando 4).",
+ "tone_profile": "Warm, bickering and comic: three old jazzmen who tease each other about senility, women and grandkids, and are moved when the name finally comes back. Jinguji is polite and patient with them, and quietly heavy-hearted (they notice his grim face). His thoughts are dry, somber, sometimes self-mocking (Kuki).",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "quiet / concerned",
+   "pacing_hint": "two entry variants: empty studio (0000-0001) or the band there (0002-0004); separate branches"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0115",
+   "mood": "somber, reflective",
+   "pacing_hint": "smoking boxes; each 'caso' is a separate progress-dependent thought, never read in sequence"
+  },
+  {
+   "start_line_id": "0254",
+   "end_line_id": "0271",
+   "mood": "reflective, piecing it together",
+   "pacing_hint": "Jinguji's recap; 0254-0263 before the name is found, 0264-0271 after; separate branches"
+  },
+  {
+   "start_line_id": "0272",
+   "end_line_id": "0285",
+   "mood": "neutral",
+   "pacing_hint": "move/save menus and goodbyes"
+  },
+  {
+   "start_line_id": "0296",
+   "end_line_id": "0419",
+   "mood": "warm, comic, then nostalgic",
+   "pacing_hint": "Shiohama's talk; the name-guess menu 0309-0327; topic menu 0336-0419, each topic a separate branch"
+  },
+  {
+   "start_line_id": "0420",
+   "end_line_id": "0538",
+   "mood": "warm, teasing",
+   "pacing_hint": "same structure with Kirino as the main speaker"
+  },
+  {
+   "start_line_id": "0539",
+   "end_line_id": "0662",
+   "mood": "warm, comic",
+   "pacing_hint": "same structure with Hidari as the main speaker"
+  },
+  {
+   "start_line_id": "0663",
+   "end_line_id": "0676",
+   "mood": "neutral",
+   "pacing_hint": "instrument target and its menu"
+  }
+ ],
+ "invariants": [
+  "Answer of the name guess: the surname 'Asahina' (choice 0317/0446/0570). Only that choice makes the old men remember; Kuki, Togashi and Toba are rejected; picking Jinguji's own name is taken as a joke ('are you pulling our leg?').",
+  "Riddle (her decision 2026-12-18, pass 2 by Opus): 漢字三文字 ('the name had three kanji') must become an English clue that fits Asahina and excludes Kuki, Togashi and Toba, with the same wording in every line that gives it (0312, 0319, 0408, 0439, 0518, 0572; 0445 is '='). Suggestion: 'four syllables' (A-sa-hi-na; Kuki 2, Togashi 3, Toba 2, Jinguji 3). The old men's wrong guesses (0406-0409, 0520) should be names that fit the clue; Tanaka/Suzuki/Yoshida (0647) are rejected as too common, and Yamagata/Kusakabe (0516-0517) because they are other people, so those work with any clue.",
+  "In 0319 and 0572 the speaker starts repeating the clue and realizes mid-sentence that Jinguji's 'Asahina' fits it; the English must let the clue itself trigger the memory.",
+  "SO-WHAT never met the rival and never heard him play; they know the name only from rumor and from Eddie's shout after a street fight. They do not know Ren exists. Jinguji knows (from Maeda and Ren) that the rival is Takayuki Asahina, Ren's older brother, who died last year and once tried to kill Ren out of jealousy.",
+  "Eddie's parting shot: 'not half the fight [name] was' with 'that guy' (0397, ready 0398 'That guy?'), 'So-and-so' (0639) and 'Asahina' (0411, 0653) in the name slot; same frame each time.",
+  "Facts from SO-WHAT: band formed nearly 20 years ago; Eddie was already alone, a solo sax player with no band; his son and the son's wife died together (心中, hearsay, cause unknown) about 20 years ago; Aiko was in elementary school then, did not live with Eddie, and uses her mother's surname Hibino. They learned she was nearby only from Jinguji. Kirino (0503) says that before the tragedy Eddie lived with son, daughter-in-law and granddaughter: keep as said.",
+  "Do not say who killed whom in the son's death, nor what Ren told Jinguji (0094-0099 give only 'the reason Aiko hates Eddie' and 'the reason Eddie hums that song').",
+  "Genda: a tumor (腫殤 = 腫瘍, typo) was found in his body; results come tomorrow at Yodobashi via Miyoshi. Do not say cancer, terminal or suicide.",
+  "0072-0073: Jinguji suddenly sees Youko where Aiko vanished. No reason is given; do not explain or hint at her link to the Lifeboat.",
+  "Kuki is in the Kosuge detention center (小萱 = 小菅, typo) and has called Jinguji in; he is 'technically' Jinguji's client. Kuki's 'shocking story' (0043) stays unstated here.",
+  "Toba has gone underground until 'the plan' is carried out; do not name the plan or hint at his death.",
+  "兄貴 in 0265-0266 = Ren's older brother, not a yakuza boss (glossary 'boss' does not apply here).",
+  "Ready boxes that do not fit this block: 朝比奈の事 ⇒ 'About Ren' (0414, 0526, 0657): here the old men talk about the rival Asahina, whom they know only by surname, so the menu should read 'About Asahina'. 0482 ⇒ 'Coming.' answers 'please take care of it' and should be 'I will.' or 'Yes.'",
+  "Mottos: ジャズは奇跡を起こす = 'Jazz works miracles' (0558). ジャズを愛する者の前に壁は無し (0341, 0469; 0593 '=') gets the same English each time.",
+  "Hospital: 西北大学総合病院 = Seihokudai General Hospital (lot decision), Aiko first met there."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "the SO-WHAT members",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Nobody has come in yet today; mild disappointment after 0000's hope."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji's face",
+   "addressee": "Jinguji",
+   "register_level": "casual, kindly",
+   "register_shift": null,
+   "idiom_or_pun": "顔色が悪い = you look pale / unwell",
+   "subtext": "The weight of the case shows on him; the old man notices first."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He hadn't noticed he was wearing such a grim look."
+  },
+  {
+   "line_id": "0019",
+   "resolved_subject": "Toba",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "地下に潜伏 = go underground, lie low",
+   "subtext": "計画 = the Pale Horse plan; keep it as 'the plan', no details."
+  },
+  {
+   "line_id": "0020",
+   "resolved_subject": "Jinguji; ヤツ = Toba",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "対畤 = 対峙 (typo): face off",
+   "subtext": "He doesn't know how he will feel facing Toba as an enemy; mixed respect and hostility."
+  },
+  {
+   "line_id": "0021",
+   "resolved_subject": "Jinguji and Toba",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Doubt whether they will ever meet again; leave it open, no hint of death."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Kuki (summoned Jinguji)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "呼び出し = being summoned (Kuki phoned, see 0028)",
+   "subtext": null
+  },
+  {
+   "line_id": "0023",
+   "resolved_subject": "Kuki",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一応は俺の依頼者 = technically my client",
+   "subtext": "Grudging: he dislikes Kuki but took the job of proving his innocence."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "小萱 = 小菅 (typo): the detention center in Kosuge",
+   "subtext": null
+  },
+  {
+   "line_id": "0030",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Self-reproach: he wandered somewhere useless instead of going to Kosuge."
+  },
+  {
+   "line_id": "0031",
+   "resolved_subject": "Kuki, cursing Jinguji for being late",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "俺の中の黒い心 = a mean streak in me",
+   "subtext": "Self-mocking: part of him enjoys picturing Kuki fuming."
+  },
+  {
+   "line_id": "0037",
+   "resolved_subject": "Jinguji (must make Kuki talk)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "口を緩めて = loosen his tongue",
+   "subtext": null
+  },
+  {
+   "line_id": "0039",
+   "resolved_subject": "an unnamed person who knows Kuki well",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Do not name or gender the person; 'someone who knows Kuki well'."
+  },
+  {
+   "line_id": "0041",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "急がば回れ = more haste, less speed (take the long way round)",
+   "subtext": "Before pressing Kuki, first learn what kind of man he is (0042)."
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Kuki's story",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Content not stated here; keep vague."
+  },
+  {
+   "line_id": "0045",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "鍵を握る = holds the key",
+   "subtext": "Conclusion drawn from Kuki's story; no details."
+  },
+  {
+   "line_id": "0046",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "一人の人間に正面からぶつかって = face her head-on as a person",
+   "subtext": "Not as Eddie's granddaughter or a suspect, but as a human being."
+  },
+  {
+   "line_id": "0048",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "目星は付いている = I already had a good idea (where to look)",
+   "subtext": null
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "the person in front of Jinguji (unnamed)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Generic: whoever he is facing; keep neutral."
+  },
+  {
+   "line_id": "0057",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She stayed home from the Lifeboat, feeling unwell (he was told so there). 0058: 'not like her.'"
+  },
+  {
+   "line_id": "0059",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "A shadow behind her gloom he can't yet know; keep the secret unnamed."
+  },
+  {
+   "line_id": "0061",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "西北大学総合病院 = Seihokudai General Hospital",
+   "subtext": null
+  },
+  {
+   "line_id": "0063",
+   "resolved_subject": "Jinguji (in his car) sees Aiko leave a taxi",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "南口 = the South Exit (of Shinjuku Station)",
+   "subtext": null
+  },
+  {
+   "line_id": "0066",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She should have been walking this way from Yasukuni Street."
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "その煙草 = the cigarette he has just lit (previous box 'I lit a cigarette'); 携帯灰皿 = pocket ashtray",
+   "subtext": "Starts with だが: continues the lighting box; he stubs it out at once and watches where Aiko vanished."
+  },
+  {
+   "line_id": "0072",
+   "resolved_subject": "Youko (Jinguji sees her)",
+   "addressee": null,
+   "register_level": "narration, murmured thought",
+   "register_shift": null,
+   "idiom_or_pun": "洋子君 = 'Youko' (no title)",
+   "subtext": "A shocked murmur in his head, not spoken to her; no quotes. Do not explain why she is there."
+  },
+  {
+   "line_id": "0073",
+   "resolved_subject": "Youko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "まさか、こんな所で = no… not here, of all places",
+   "subtext": "Disbelief; nothing more."
+  },
+  {
+   "line_id": "0074",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "今日も: she came to Eddie's hospital again today; she avoids him yet cares how he is."
+  },
+  {
+   "line_id": "0083",
+   "resolved_subject": "SO-WHAT",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not knowing (never prying) was their own kind of kindness to Eddie."
+  },
+  {
+   "line_id": "0084",
+   "resolved_subject": "Takayuki Asahina; 弟 = Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Takayuki is dead; Ren is his younger brother."
+  },
+  {
+   "line_id": "0088",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong place: Ren is in Central Park, and he came all this way."
+  },
+  {
+   "line_id": "0091",
+   "resolved_subject": "Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "エディ達 = Eddie and his people (his family)",
+   "subtext": "How much does this gentle man really know?"
+  },
+  {
+   "line_id": "0093",
+   "resolved_subject": "an unnamed person who could open Ren up",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "It turns out to be Chou (0112), but here keep 'someone'."
+  },
+  {
+   "line_id": "0094",
+   "resolved_subject": "Ren (told Jinguji the past)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The content of Ren's story is not given; don't add any."
+  },
+  {
+   "line_id": "0095",
+   "resolved_subject": "Aiko; Eddie",
+   "addressee": null,
+   "register_level": "narration, two noun phrases",
+   "register_shift": null,
+   "idiom_or_pun": "あの歌 = that song (the phrase Eddie hums in his coma)",
+   "subtext": "Name the reasons only as 'the reason why', never what they are."
+  },
+  {
+   "line_id": "0096",
+   "resolved_subject": "Blue Over the Blue",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The song stands for the happy days of Aiko's family."
+  },
+  {
+   "line_id": "0099",
+   "resolved_subject": "the new fact",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "彼女への扉 = the door to her (to reaching Aiko)",
+   "subtext": null
+  },
+  {
+   "line_id": "0100",
+   "resolved_subject": "Genda",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "腫殤 = 腫瘍 (typo): tumor",
+   "subtext": "First hint of his illness; do not jump to cancer or suicide."
+  },
+  {
+   "line_id": "0102",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "三好の言うように: Miyoshi asked him to come to Yodobashi tomorrow."
+  },
+  {
+   "line_id": "0104",
+   "resolved_subject": "the fragments of the case",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "不思議な運命で = as if by a strange fate",
+   "subtext": null
+  },
+  {
+   "line_id": "0107",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "司法解剖 = autopsy",
+   "subtext": null
+  },
+  {
+   "line_id": "0109",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He senses the truth will be sad and resolves to face it anyway; foreshadowing, no detail."
+  },
+  {
+   "line_id": "0112",
+   "resolved_subject": "彼 = Chou",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Box reached in front of Chou; 'he' is enough."
+  },
+  {
+   "line_id": "0254",
+   "resolved_subject": "Eddie",
+   "addressee": null,
+   "register_level": "narration (recap)",
+   "register_shift": null,
+   "idiom_or_pun": "天涯孤独の独り身 = alone in the world",
+   "subtext": null
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Eddie's son and the son's wife",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "心中 = died together by their own hand",
+   "subtext": "Hearsay level (らしい). Avoid wording that says who killed whom; the truth comes later."
+  },
+  {
+   "line_id": "0262",
+   "resolved_subject": "Maeda and Ren",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rhetorical: hadn't they mentioned a rival?"
+  },
+  {
+   "line_id": "0265",
+   "resolved_subject": "Takayuki Asahina",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "朝比奈の兄貴 = Asahina's older brother (not yakuza 'boss')",
+   "subtext": "Jealous of Ren's talent, he even tried to kill him (Maeda's account)."
+  },
+  {
+   "line_id": "0266",
+   "resolved_subject": "Ren said it",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "兄貴 = his big brother; ケンカを売れる = could pick a fight with",
+   "subtext": "Only Takayuki was a match for Eddie."
+  },
+  {
+   "line_id": "0271",
+   "resolved_subject": "Ren as the last lead",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "細い一本の糸 = a single thin thread",
+   "subtext": null
+  },
+  {
+   "line_id": "0274",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "無人のスタジオ: branch where the band wasn't there."
+  },
+  {
+   "line_id": "0281",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "casual, old-man warmth",
+   "register_shift": null,
+   "idiom_or_pun": "頑張っておくれよ = keep at it",
+   "subtext": null
+  },
+  {
+   "line_id": "0283",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Thanks for coming / for all you're doing."
+  },
+  {
+   "line_id": "0299",
+   "resolved_subject": "Jinguji (hadn't noticed his own grim face)",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": null
+  },
+  {
+   "line_id": "0304",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ボケが始まってる = he's going senile (running gag)",
+   "subtext": "Affectionate ribbing between old friends."
+  },
+  {
+   "line_id": "0305",
+   "resolved_subject": null,
+   "addressee": "Kirino",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "桐さん = 'Kiri'; そりゃないだろう = that's not fair!",
+   "subtext": null
+  },
+  {
+   "line_id": "0309",
+   "resolved_subject": "the rival",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Unfinished sentence completed by the chosen name in the menu."
+  },
+  {
+   "line_id": "0312",
+   "resolved_subject": "the rival's name",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "漢字三文字 = three kanji: the riddle clue; recreate in English (see invariants)",
+   "subtext": null
+  },
+  {
+   "line_id": "0319",
+   "resolved_subject": "the rival's name",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": "mid-sentence realization",
+   "idiom_or_pun": "漢字三文字？ = he hears that Asahina fits the clue",
+   "subtext": "The recreated clue must be repeated here and visibly match 'Asahina'."
+  },
+  {
+   "line_id": "0326",
+   "resolved_subject": "Jinguji (offered his own name)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "からかってんのかい = are you pulling our leg?",
+   "subtext": null
+  },
+  {
+   "line_id": "0332",
+   "resolved_subject": "SO-WHAT",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Rueful: they realize they never really knew Eddie."
+  },
+  {
+   "line_id": "0341",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": "casual, quoting a saying",
+   "register_shift": null,
+   "idiom_or_pun": "ジャズを愛する者の前に壁は無し = no walls stand before those who love jazz",
+   "subtext": "Band saying; same English in 0469."
+  },
+  {
+   "line_id": "0344",
+   "resolved_subject": "Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "天涯孤独のジャズマン = a jazzman with nobody in the world",
+   "subtext": null
+  },
+  {
+   "line_id": "0346",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "どうしてたんだろうな: how did she get by after that?"
+  },
+  {
+   "line_id": "0357",
+   "resolved_subject": "SO-WHAT",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "They only learned Aiko lived nearby when Jinguji told them."
+  },
+  {
+   "line_id": "0359",
+   "resolved_subject": "Aiko",
+   "addressee": null,
+   "register_level": "casual, musing",
+   "register_shift": null,
+   "idiom_or_pun": "顔を出してくれない = won't come to see (Eddie)",
+   "subtext": null
+  },
+  {
+   "line_id": "0360",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "母方の姓 = her mother's maiden name",
+   "subtext": "Speculation: maybe her mother's relatives took her in."
+  },
+  {
+   "line_id": "0364",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'You'd know better than us'; Jinguji's silence (0365) shows he doesn't either."
+  },
+  {
+   "line_id": "0370",
+   "resolved_subject": "the son and his wife",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "不幸な亡くなり方 = died an unhappy death (euphemism)",
+   "subtext": null
+  },
+  {
+   "line_id": "0376",
+   "resolved_subject": "Eddie and the rival",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Opposites in style and outlook, equally obsessed with jazz (0377)."
+  },
+  {
+   "line_id": "0379",
+   "resolved_subject": "Shiohama",
+   "addressee": "Shiohama",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Same senility gag as 0304."
+  },
+  {
+   "line_id": "0382",
+   "resolved_subject": "Kirino (can't remember either)",
+   "addressee": "Shiohama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic comeuppance."
+  },
+  {
+   "line_id": "0387",
+   "resolved_subject": "Eddie",
+   "addressee": "Hidari",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'That thing Eddie said, back when he got into that fight.'"
+  },
+  {
+   "line_id": "0391",
+   "resolved_subject": "SO-WHAT",
+   "addressee": "Jinguji",
+   "register_level": "casual, storytelling",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "On the way home from drinks they got into a fight with a salaryman."
+  },
+  {
+   "line_id": "0394",
+   "resolved_subject": "the salaryman",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "四つんばいになってアタフタ = scrambling off on all fours",
+   "subtext": "Shiohama gets carried away; Kirino cuts him off (0395)."
+  },
+  {
+   "line_id": "0395",
+   "resolved_subject": null,
+   "addressee": "Shiohama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "先！ = get on with it!",
+   "subtext": null
+  },
+  {
+   "line_id": "0397",
+   "resolved_subject": "Eddie (to the fleeing salaryman)",
+   "addressee": "Jinguji",
+   "register_level": "rough, quoted shout",
+   "register_shift": null,
+   "idiom_or_pun": "半分も手応えねぇ = not half the fight (that guy was)",
+   "subtext": "あいつ is Shiohama's stand-in for the forgotten name; 0398 ready 'That guy?', 0399 corrects it."
+  },
+  {
+   "line_id": "0399",
+   "resolved_subject": "Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Eddie did not literally say 'that guy': he shouted a name."
+  },
+  {
+   "line_id": "0402",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": "casual, smug",
+   "register_shift": null,
+   "idiom_or_pun": "まんざらじゃなかった = not so bad after all",
+   "subtext": "Kirino deflates him (0403): only because the Detective said it."
+  },
+  {
+   "line_id": "0406",
+   "resolved_subject": "the rival's name",
+   "addressee": null,
+   "register_level": "casual, muttering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wrong guesses: in English they should fit the recreated clue (near misses)."
+  },
+  {
+   "line_id": "0411",
+   "resolved_subject": "Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『朝比奈の半分も手応えない』 = same frame as 0397 with the name",
+   "subtext": null
+  },
+  {
+   "line_id": "0413",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "心当たり = do you know him?",
+   "subtext": null
+  },
+  {
+   "line_id": "0416",
+   "resolved_subject": "Eddie and Asahina",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "犬猿の仲 = like cats and dogs",
+   "subtext": null
+  },
+  {
+   "line_id": "0425",
+   "resolved_subject": "the song search; Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: did Aiko agree to help?"
+  },
+  {
+   "line_id": "0427",
+   "resolved_subject": "SO-WHAT",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "無理なお願い = asking a lot",
+   "subtext": null
+  },
+  {
+   "line_id": "0428",
+   "resolved_subject": "Jinguji",
+   "addressee": "Kirino",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "別件 = a different matter",
+   "subtext": null
+  },
+  {
+   "line_id": "0434",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "年寄りの知恵も馬鹿にしたもんじゃない = don't sneeze at old folks' wisdom",
+   "subtext": null
+  },
+  {
+   "line_id": "0448",
+   "resolved_subject": null,
+   "addressee": "Hidari",
+   "register_level": "casual, excited",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Both remember at once (0449)."
+  },
+  {
+   "line_id": "0457",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I know it's a hassle, but keep at it.'"
+  },
+  {
+   "line_id": "0461",
+   "resolved_subject": "SO-WHAT",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "憧れとる = we've longed for (that song)",
+   "subtext": null
+  },
+  {
+   "line_id": "0474",
+   "resolved_subject": "Eddie before SO-WHAT",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "とんがってた = prickly, all sharp edges",
+   "subtext": null
+  },
+  {
+   "line_id": "0476",
+   "resolved_subject": "Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Fought with his rival every time they met."
+  },
+  {
+   "line_id": "0478",
+   "resolved_subject": "the rival",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "らしい: hearsay, a sax player as gifted as Eddie."
+  },
+  {
+   "line_id": "0484",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He always thought he'd be the first one to land in hospital; Hidari scolds him (0485)."
+  },
+  {
+   "line_id": "0488",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "きかん妨 = きかん坊 (typo): headstrong kid",
+   "subtext": "He pictures her as a willful girl, like Eddie; he has never met her."
+  },
+  {
+   "line_id": "0490",
+   "resolved_subject": null,
+   "addressee": "Kirino",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "いずれ、ぜひ = someday, by all means",
+   "subtext": "Polite non-promise."
+  },
+  {
+   "line_id": "0494",
+   "resolved_subject": "Aiko",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kirino's eye for women; Shiohama scolds his 'bad habit' (0495)."
+  },
+  {
+   "line_id": "0503",
+   "resolved_subject": "Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Before the tragedy: Eddie, son, daughter-in-law and granddaughter, four of them."
+  },
+  {
+   "line_id": "0505",
+   "resolved_subject": "SO-WHAT",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Label says Shiohama but he uses Kirino's あたしら; plain 'we' works either way."
+  },
+  {
+   "line_id": "0512",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "叉聞き = 又聞き (typo): secondhand",
+   "subtext": null
+  },
+  {
+   "line_id": "0513",
+   "resolved_subject": "the name",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "喉のところまで出掛かってる = on the tip of my tongue",
+   "subtext": null
+  },
+  {
+   "line_id": "0516",
+   "resolved_subject": "Kirino",
+   "addressee": null,
+   "register_level": "casual, muttering",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Comic false start: Yamagata is a producer, Kusakabe (0517) a bar owner."
+  },
+  {
+   "line_id": "0518",
+   "resolved_subject": "the name",
+   "addressee": "Shiohama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "漢字三文字 = the riddle clue (same English as 0312)",
+   "subtext": null
+  },
+  {
+   "line_id": "0523",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "casual, joking",
+   "register_shift": null,
+   "idiom_or_pun": "のどにつかえてた餅が取れた = like a rice cake stuck in my throat finally came loose",
+   "subtext": "Old man's joke (mochi choking); Shiohama's 'Hey now…' (0524) reacts to it."
+  },
+  {
+   "line_id": "0527",
+   "resolved_subject": "the rival Asahina",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "朝比奈 here = Takayuki (the old men know only the surname)."
+  },
+  {
+   "line_id": "0530",
+   "resolved_subject": "the rival",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Half thought he was a legend, not a real person."
+  },
+  {
+   "line_id": "0531",
+   "resolved_subject": "the rival",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hearsay: he quit because of the fight with Eddie."
+  },
+  {
+   "line_id": "0534",
+   "resolved_subject": "the rival",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Known as a genius around Shinjuku, but no TV or radio star."
+  },
+  {
+   "line_id": "0545",
+   "resolved_subject": "the old men",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Maybe this is what growing old well looks like."
+  },
+  {
+   "line_id": "0548",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "At his age he needs breaks."
+  },
+  {
+   "line_id": "0550",
+   "resolved_subject": "Shiohama",
+   "addressee": "Shiohama",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "年寄りの冷や水 = an old man overdoing it (acting like a spring chicken)",
+   "subtext": null
+  },
+  {
+   "line_id": "0558",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ジャズは奇跡を起こす = Jazz works miracles",
+   "subtext": "Hidari's catchphrase; Kirino: 'that's all you ever say' (0559)."
+  },
+  {
+   "line_id": "0563",
+   "resolved_subject": "the rival's name",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "悪人みたいな名前 = a villain's name: the kanji of Kuki (0562) read as 'nine demons'",
+   "subtext": "In English Kuki doesn't sound sinister; keep the shape ('nothing that sinister') without explaining."
+  },
+  {
+   "line_id": "0567",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "だそうだ = so there you have it",
+   "subtext": null
+  },
+  {
+   "line_id": "0579",
+   "resolved_subject": null,
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "そりゃないだろう = oh, come on",
+   "subtext": null
+  },
+  {
+   "line_id": "0582",
+   "resolved_subject": "SO-WHAT (じいさん = old men)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "じいさんのわがまま = an old man's selfish request",
+   "subtext": "Self-deprecating: he has humored the old men's whim for so long."
+  },
+  {
+   "line_id": "0586",
+   "resolved_subject": "Aiko; Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "If Aiko came to see him, Eddie might pull through."
+  },
+  {
+   "line_id": "0602",
+   "resolved_subject": "Eddie's granddaughter",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "ちらっと = only in passing",
+   "subtext": null
+  },
+  {
+   "line_id": "0612",
+   "resolved_subject": "Jinguji (saw Aiko at the hospital)",
+   "addressee": "Jinguji",
+   "register_level": "casual, mock-complaint",
+   "register_shift": null,
+   "idiom_or_pun": "水臭い = keeping us in the dark, not like a friend",
+   "subtext": null
+  },
+  {
+   "line_id": "0614",
+   "resolved_subject": "Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "In nearly 20 years Eddie never properly mentioned a grandchild."
+  },
+  {
+   "line_id": "0615",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "ジジ馬鹿 = doting grandpa",
+   "subtext": "Unlike Hidari, who never stops talking about his own grandkids; 'Hmph' (0616)."
+  },
+  {
+   "line_id": "0624",
+   "resolved_subject": "Hidari (heard it as rumor)",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not from Eddie himself."
+  },
+  {
+   "line_id": "0635",
+   "resolved_subject": "Hidari",
+   "addressee": "Hidari",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Hidari looked anything but cool in that fight; 0636 he protests about his punch."
+  },
+  {
+   "line_id": "0639",
+   "resolved_subject": "Eddie",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "何とか = So-and-so (placeholder for the forgotten name); 大勝利 = mock-epic 'big victory'",
+   "subtext": "Same frame as 0397."
+  },
+  {
+   "line_id": "0643",
+   "resolved_subject": "Hidari",
+   "addressee": "Hidari",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Shiohama turns the senility gag on Hidari."
+  },
+  {
+   "line_id": "0648",
+   "resolved_subject": "the rival's name",
+   "addressee": "Hidari",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Tanaka, Suzuki, Yoshida are the commonest surnames; it was something rarer."
+  },
+  {
+   "line_id": "0656",
+   "resolved_subject": "Jinguji",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Impressed he knew the name."
+  }
+ ],
+ "model_used": "claude-opus"
+}

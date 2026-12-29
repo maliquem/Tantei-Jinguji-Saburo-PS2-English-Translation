@@ -1,0 +1,54 @@
+{
+ "summary": "Hanazono Shrine by day under a thick cloud cover: no worshippers, quiet, torii and komainu descriptions, a choice to go to the Lifeboat building next door.",
+ "tone_profile": "Calm, melancholy, nostalgic narration; short sentences; rain and quiet.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0109",
+   "mood": "quiet, nostalgic",
+   "pacing_hint": "reflective; he lights up with no one around"
+  },
+  {
+   "start_line_id": "0157",
+   "end_line_id": "0188",
+   "mood": "peaceful",
+   "pacing_hint": "descriptions by target (shrine, torii, komainu)"
+  }
+ ],
+ "invariants": [
+  "The Lifeboat is in a building behind Hanazono Shrine.",
+  "Rain and cloud: no sun, the shrine's vermilion looks faded.",
+  "0105 recalls a man he met here before; he is not named, do not name him.",
+  "Temple furniture: torii (gate), komainu (guardian lion-dogs); keep them as such."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0103",
+   "resolved_subject": "the shrine",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "蝉の声",
+   "subtext": "Cicadas in summer; 'out of place in Shinjuku' is a mild joke. 0104: it is still far from summer."
+  },
+  {
+   "line_id": "0108",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": "中央公園に次いで",
+   "subtext": "After Central Park, the quietest place in Shinjuku."
+  },
+  {
+   "line_id": "0169",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": null,
+   "register_level": "plain",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Wonders whether quiet places like this will disappear; wistful, no politics."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

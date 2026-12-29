@@ -1,0 +1,60 @@
+{
+ "summary": "Daytime, rain, the walkway under the south footbridge of Central Park. Jinguji does not like coming here. Smoking-supply variants, shared thought boxes, menu texts, and target descriptions (surroundings, walkway, streetlight, sky). Mood: silence broken only by the rain.",
+ "tone_profile": "Quiet, melancholy, rain-soaked, personifying the streetlight and sky.",
+ "beats": [
+  {
+   "start_line_id": "S11_036_0000",
+   "end_line_id": "S11_036_0013",
+   "mood": "reluctant, grey",
+   "pacing_hint": "short arrival, then cigarette variants"
+  },
+  {
+   "start_line_id": "S11_036_0014",
+   "end_line_id": "S11_036_0160",
+   "mood": "reflective",
+   "pacing_hint": "same shared thought boxes; leave identical"
+  },
+  {
+   "start_line_id": "S11_036_0161",
+   "end_line_id": "S11_036_0182",
+   "mood": "lonely, still, slightly absurd",
+   "pacing_hint": "short mood boxes about silence, rain and a dim lamp"
+  }
+ ],
+ "invariants": [
+  "This visit is by day (昼にも関わらず); the sibling scene S11_037 is the same place at night.",
+  "Jinguji doesn't want to come here (it's where he fled after Gamou's murder).",
+  "Central Park has no cigarette machine; many ashtrays.",
+  "Shared thought boxes match S11_032 wording."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "S11_036_0001",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "あまり、ここへは来たくはない = bad memories of this spot; cause not stated here"
+  },
+  {
+   "line_id": "S11_036_0172",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "雨宿り = taking shelter from the rain",
+   "subtext": "the place suits shelter but the mood keeps people away"
+  },
+  {
+   "line_id": "S11_036_0177",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "the streetlight is personified as hiding from sight (0178); mood only, no plot"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

@@ -1,0 +1,80 @@
+{
+ "summary": "Night, the residential street outside Yabunaka's building, June 19. Jinguji comes back to look for Yabunaka and decides to try elsewhere. Targets: surroundings, the old-looking building, bicycles (the Suzuki name gag), a utility pole (a small gag). Choosing 'Go Inside' walks him to Yabunaka's door.",
+ "tone_profile": "Dry, slightly bored observational humour in the targets; musings are the usual case-planning.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "restless",
+   "pacing_hint": "arrival; first visit failed (0003)"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0015",
+   "mood": "flat",
+   "pacing_hint": "cigarette fillers"
+  },
+  {
+   "start_line_id": "0016",
+   "end_line_id": "0102",
+   "mood": "pensive",
+   "pacing_hint": "musing branches (copies of S12_079)"
+  },
+  {
+   "start_line_id": "0103",
+   "end_line_id": "0168",
+   "mood": "flat",
+   "pacing_hint": "smoke remarks, map and save menus"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0192",
+   "mood": "wry",
+   "pacing_hint": "targets: surroundings, building, bicycles, utility pole"
+  }
+ ],
+ "invariants": [
+  "The block is the second visit (0002-0004): 'As expected, he wasn't in' means a first attempt at his door already happened (S12_078/S12_082).",
+  "Suzuki is a real surname repeated on nameplates; keep it as Suzuki. The gag is that there are far too many (0181-0186).",
+  "Map choices here: Go Inside (to his room), Hanazono Shrine, Lifeboat (already fixed)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0176",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Such flats are cramped but near the centre, so the rent should be high; 'is Yabunaka even paying?' is a sly dig at an unemployed young man."
+  },
+  {
+   "line_id": "0181",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration, mock-serious",
+   "register_shift": "drifts into pseudo-maths (0184), then stops (0185-0186)",
+   "idiom_or_pun": "鈴木 repeated on every bicycle tag. Mechanism: none (not a pun, an observational running gag on the commonest surname). Role: GAG.",
+   "subtext": "He tries to compute the odds, gives up with '…' and decides not to waste brainpower."
+  },
+  {
+   "line_id": "0188",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Does Yabunaka even ride a bike?': a throwaway doubt."
+  },
+  {
+   "line_id": "0192",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'I never thought I would care this much about a utility pole': self-mocking; the gag of three utility-pole boxes (0190-0192). Role: GAG."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

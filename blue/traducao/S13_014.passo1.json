@@ -1,0 +1,128 @@
+{
+ "summary": "Inside White Road, June 20. SO-WHAT's old men (Shiohama, Kirino, Hidari) look at him; he gives cards, shows items, they chat. Shiohama asks about Eddie's granddaughter; the three share quiet lines about jazz miracles (a strong wish brings a bigger miracle) and see through his restlessness. Kirino asks him to bring Aiko and Eddie together to help Eddie. Hidari still believes the song will work a miracle; all want to hear the finished song. Targets: surroundings, instruments, Shiohama, Kirino, Hidari, tape deck (listen to 'Blue Over the Blue' or hold off).",
+ "tone_profile": "Gentle, warm, a little old-fashioned; the old men tease each other; Jinguji respectful (polite forms) with them; narration soft and moved.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0001",
+   "mood": "warm",
+   "pacing_hint": "entering the studio"
+  },
+  {
+   "start_line_id": "0002",
+   "end_line_id": "0193",
+   "mood": "fond, light",
+   "pacing_hint": "fillers, cards, items, whisky talk (mostly ready)"
+  },
+  {
+   "start_line_id": "0194",
+   "end_line_id": "0211",
+   "mood": "reflective",
+   "pacing_hint": "menus, surroundings, instruments"
+  },
+  {
+   "start_line_id": "0212",
+   "end_line_id": "0256",
+   "mood": "moving, gently teasing",
+   "pacing_hint": "Shiohama, Kirino, Hidari chats, 2-4 lines each"
+  },
+  {
+   "start_line_id": "0257",
+   "end_line_id": "0265",
+   "mood": "tender",
+   "pacing_hint": "tape deck prompt"
+  }
+ ],
+ "invariants": [
+  "Shiohama uses ワシ and Jinguji calls him 'Shiohama'; Hidari calls him 'Shio' (0225). Kirino says あたし/ワシ (a man) and calls Aiko 'Aiko'.",
+  "SO-WHAT do not know what happened between Eddie and Aiko (0236); they ask Jinguji to reunite them to help Eddie (0237).",
+  "The jazz-miracle slogan in 0222 (jazz does work miracles, but only with strong feeling), 0224 (stronger feeling, bigger miracle), 0251 (jazz, no, that song, will work a miracle): keep one wording.",
+  "The song is unfinished; Hidari and Kirino wish to hear the finished version (0253, 0256).",
+  "Jinguji keeps his deeper restlessness (the case) to himself; Shiohama and Kirino notice (0227-0230, 0241-0245).",
+  "'Blue Over the Blue' is the title of the song they played; menu: Listen, Stop the Song, Hold Off."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0218",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly, old-fashioned",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Asks after Eddie's granddaughter (Aiko), an open question; 0219 Jinguji answers politely 'It's proving difficult'."
+  },
+  {
+   "line_id": "0221",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "apologetic",
+   "register_shift": null,
+   "idiom_or_pun": "損な役 = 'a thankless role'",
+   "subtext": "He feels guilty for asking him."
+  },
+  {
+   "line_id": "0225",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": "塩さん = 'Shio' (nickname)",
+   "subtext": "'You say something good now and then': affectionate ribbing."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": "想い = a heartfelt wish / feeling",
+   "subtext": "Pick one English word for 想い and keep it in 0222-0226 and 0224."
+  },
+  {
+   "line_id": "0230",
+   "resolved_subject": "Jinguji (thinking)",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'These old men saw I was only pretending to be calm.'"
+  },
+  {
+   "line_id": "0241",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "blunt, fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "落ち着かない (you are restless) vs 落ち着けない (you cannot settle). Mechanism: GRAMMAR contrast (plain negative vs potential negative). Role: character beat, not a gag.",
+   "subtext": "He says: not that you won't settle, but that you can't, something is holding you. Keep the contrast of 'won't' versus 'can't'."
+  },
+  {
+   "line_id": "0244",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "blunt, gruff",
+   "register_shift": "あたし earlier (0236); ワシ here",
+   "idiom_or_pun": null,
+   "subtext": "'Don't spray it around, the air gets edgy; I was the same when I was young.'"
+  },
+  {
+   "line_id": "0253",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, wistful",
+   "register_shift": null,
+   "idiom_or_pun": "口ずさんでいる = humming softly",
+   "subtext": "Eddie hums an unfinished tune; ready."
+  },
+  {
+   "line_id": "0256",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual, wistful",
+   "register_shift": null,
+   "idiom_or_pun": "完成したもの = 'the finished version'",
+   "subtext": "The song is unfinished; the wish is to hear it completed."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

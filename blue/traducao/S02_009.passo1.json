@@ -1,0 +1,196 @@
+{
+ "summary": "Jinguji's main office room (the work room), rainy day, early in the Gamou case. The stray cat sleeps and begs for food; Jinguji grabs a pack from his Marlboro stash. Branching thoughts follow each cigarette: Imaizumi's job (a background check on Gamou, with Gouzou's knowledge), Gamou as a stray dog cut loose by his gang, the four haunts to visit, Momoi at the Pink Angels, Kuma's odd phone manner. Menus (notebook, cell phone, where to go, save) and targets (Room, Table, Window, Phone, Cat, Newspapers) close the block.",
+ "tone_profile": "Dry, tired first-person noir narration in short sentences; self-mocking about smoking and idleness; lonely office with rain outside. Cat boxes are gentle and comic. Gamou reflections are cold but not unsympathetic.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0018",
+   "mood": "drowsy, lonely, wry",
+   "pacing_hint": "one thought per box; cat meows are single words; ends on a worry about Kuma"
+  },
+  {
+   "start_line_id": "0019",
+   "end_line_id": "0103",
+   "mood": "routine, dry",
+   "pacing_hint": "smoking-state gag boxes are one or two short lines; thought branches about Gamou and Imaizumi run 2-4 boxes"
+  },
+  {
+   "start_line_id": "0104",
+   "end_line_id": "0168",
+   "mood": "idle, then practical",
+   "pacing_hint": "short prompts and menu words; do not add narration"
+  },
+  {
+   "start_line_id": "0169",
+   "end_line_id": "0198",
+   "mood": "wry, observational",
+   "pacing_hint": "each target has three short descriptive branches; rain, mess, cat"
+  }
+ ],
+ "invariants": [
+  "Boxes marked '=' repeat S02_009 lines word for word; they must read the same in every block. Cigarette-state lines (empty pack / lit cigarette / vending machine) are variants of one recurring gag: vary the wording but keep the beats.",
+  "Job: Imaizumi (senior underboss of the Kanto Meiji-gumi) hired Jinguji for a background check on Gamou. Gouzou knows and approves but wants it to be Imaizumi's own request (0050): hints at something behind it. Nothing says Gamou is already expelled: an expulsion notice is only a possibility (0062).",
+  "Gamou's four haunts, in this order: his home apartment building in Nishi-Shinjuku, the game cafe King, the mahjong parlor Toutensou, the hostess club Pink Angels (0059, 0069). Jazz Club Django comes from the matchbook (0075).",
+  "Gamou's backstory (0055-0058): he came back expecting a welcome and found someone younger above him (Imaizumi); too loyal, felt betrayed. Dog metaphor: collar removed, a stray who still thinks he is a pet dog (0071, 0077, 0078). Keep one consistent dog image.",
+  "Recent facts: Gamou rampaged at King and hit the mahjong parlor manager (0079). Momoi (Pink Angels) is the one Jinguji must get talking (0093-0103).",
+  "Kuma: Jinguji plans to meet him tomorrow (0088, 0091). An earlier phone call with him felt distant, as if he were hiding something (0085, 0086). Kuma would be angry at yakuza, detective and cop being lumped together (0081).",
+  "0034: Imaizumi's call is the first job in a week. 0173 'It hadn't been like this before' is about the office: imply the earlier tidy state (Youko), never say why she is gone.",
+  "0189: the answering machine light is off, no messages."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0010",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "サビついた = rusted (out of practice from idleness); not the music 'chorus' (the glossary entry サビ = chorus is wrong here)",
+   "subtext": null
+  },
+  {
+   "line_id": "0018",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He worries about Kuma's mood; ties to 0085-0086"
+  },
+  {
+   "line_id": "0032",
+   "resolved_subject": "Jinguji, thinking about yakuza",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ナリで飯食ってる = (a trade) that lives off looks and appearance; 同じ穴のムジナ = same kind of rascal (birds of a feather)",
+   "subtext": "Wry: he and yakuza are the same breed, yet his present outfit would not earn him a cent"
+  },
+  {
+   "line_id": "0035",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "使いっ走り = errand boy",
+   "subtext": "Self-mocking"
+  },
+  {
+   "line_id": "0036",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "仕事があるうちが華 = while you have work you are in bloom (be glad of any job)",
+   "subtext": null
+  },
+  {
+   "line_id": "0043",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Branch where he walked to the Meiji-gumi but went elsewhere without seeing Imaizumi: he scolds himself for acting oddly lately"
+  },
+  {
+   "line_id": "0047",
+   "resolved_subject": "Imaizumi",
+   "addressee": "Jinguji",
+   "register_level": "polite, light tease",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Teasing: Jinguji is smoking instead of working. 0049 'before it lowers my standing' = before Imaizumi thinks less of him"
+  },
+  {
+   "line_id": "0050",
+   "resolved_subject": "Gouzou (knows) / Imaizumi (client)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Gouzou approved but the job is framed as Imaizumi's own: Jinguji smells a back story"
+  },
+  {
+   "line_id": "0055",
+   "resolved_subject": "Gamou (奴); 自分より若い奴 = Imaizumi",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "0057 野良にした = made him a stray"
+  },
+  {
+   "line_id": "0062",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "破門状が回って破門になる = once the expulsion notice goes round to other gangs he is out",
+   "subtext": "Pity, but being alive is plenty (命があるだけでも上等)"
+  },
+  {
+   "line_id": "0071",
+   "resolved_subject": "Gamou (the stray dog)",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "飼い主 = owner, 首輪 = collar: metaphor for the gang",
+   "subtext": "Pathos: aimless wandering of a cut-loose man"
+  },
+  {
+   "line_id": "0079",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ピンクエンジェル = short for Pink Angels",
+   "subtext": null
+  },
+  {
+   "line_id": "0080",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Yakuza, detective, cop: 'much the same?' Kuma would be furious"
+  },
+  {
+   "line_id": "0098",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "地回りのヤクザ = local yakuza who work the area; 警らする警察官 = patrol officer",
+   "subtext": "Three sources who might know Momoi: neighbors, local yakuza, patrol cops"
+  },
+  {
+   "line_id": "0173",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Subtext: the office used to be tidy (Youko did it). Do not name her or say why"
+  },
+  {
+   "line_id": "0182",
+   "resolved_subject": "narrator",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "ブラインド = blinds; 雨の手助けも借りて = with the rain's help",
+   "subtext": "Rain keeps Kabukicho's neon out"
+  },
+  {
+   "line_id": "0190",
+   "resolved_subject": "Jinguji",
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "厄介事の９０％ = ninety percent of trouble",
+   "subtext": "Hyperbole"
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

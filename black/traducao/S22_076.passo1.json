@@ -1,0 +1,36 @@
+{
+ "summary": "Hair Salon Jam membership card (Pink Card / Salon Card targets): a beauty-salon member's card near Meidaimae Station; Hazuki was a member.",
+ "tone_profile": "Jinguji searching the bedroom of the missing 16-year-old Hazuki: dry noir, quieter and more careful than in his own office, a bit awkward in a girl's room, reading her habits from objects; light gentle guesses, never conclusions. One object per target; first look fuller, repeat looks short; some targets are seen from a distance ('can't see well from here').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0006",
+   "mood": "plain, matter-of-fact",
+   "pacing_hint": "three short boxes"
+  }
+ ],
+ "invariants": [
+  "Pink Card: 'Hair Salon Jam' members' card, salon near Meidaimae Station (0000-0001); Salon Card: 'Hair Salon Jam' near Meidaimae Station; Hazuki was a member (0006)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": "美容院 = hair salon / beauty salon; the card reads Hair Salon Jam.",
+   "subtext": null
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": null,
+   "addressee": null,
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Near Meidaimae Station' (駅近く) vs 'at Meidaimae Station' (駅にある) elsewhere: both mean the station area; do not make a contradiction."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

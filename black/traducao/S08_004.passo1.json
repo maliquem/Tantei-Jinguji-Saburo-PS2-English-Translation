@@ -1,0 +1,82 @@
+{
+ "summary": "Bar Kasumi, afternoon opening: Kasumi is home cleaning, Manami minds the bar; Jinguji buys cigarettes and idles with guilt. Includes the jukebox and its hidden code.",
+ "tone_profile": "Light, flirty with Manami; Jinguji dry; underneath, restlessness about wasting time.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0025",
+   "mood": "easy banter",
+   "pacing_hint": "short teasing exchanges; narration slows when he smokes"
+  },
+  {
+   "start_line_id": "0026",
+   "end_line_id": "0047",
+   "mood": "routine",
+   "pacing_hint": "menus"
+  },
+  {
+   "start_line_id": "0048",
+   "end_line_id": "0271",
+   "mood": "idle searching",
+   "pacing_hint": "hidden lines are targets and the jukebox; keep descriptions terse and lightly wry"
+  }
+ ],
+ "invariants": [
+  "Kasumi is not at the bar (she is cleaning her home; the big cleaning left Manami to prepare the opening) (0006).",
+  "Jinguji calls himself a customer who came outside business hours (0003).",
+  "Manami calls Kasumi 'sis' (おねえちゃん) (0008).",
+  "Manami sells him Marlboros from under the counter (0014-0016).",
+  "He tells Manami to say hello to Kasumi (0044); Manami says 'Jinguji' without Mr. (0045).",
+  "Nobody has hired him for the insurance matter, so he is under no obligation to investigate (0022); he still feels he should get to the truth (0023).",
+  "The jukebox code JQBX and the code TJCT belong to the bonus menu: copy letter by letter.",
+  "Smoking and empty-pack lines are small, wry and keep the series wording; the 'I lit a cigarette' family stays identical wherever it recurs."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0003",
+   "resolved_subject": "Jinguji",
+   "addressee": "Manami",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "Self-mocking: he is the kind of customer who ignores business hours.",
+   "subtext": null
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Kasumi is the one he likes; she needles him."
+  },
+  {
+   "line_id": "0010",
+   "resolved_subject": "Manami",
+   "addressee": "Jinguji",
+   "register_level": "complaining, flirty",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "She wants him to sound sincere when he answers."
+  },
+  {
+   "line_id": "0022",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "No client, no duty; yet he cannot sit still."
+  },
+  {
+   "line_id": "0025",
+   "resolved_subject": "Jinguji (thought)",
+   "addressee": "himself",
+   "register_level": null,
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Quiet self-irritation at wasting time."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

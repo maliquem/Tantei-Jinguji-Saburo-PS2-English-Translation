@@ -1,0 +1,223 @@
+{
+ "summary": "Inside the White Road studio with SO-WHAT. The members greet him warmly; they notice his worries ('it shows on your face'). Prepared lines on cigarettes (no smoking here), items he shows them (the tape, a record, a magazine, the business card), and Eddie. New boxes: Shiohama says there is no lead to the song but his tape or sheet music; Jinguji says that is enough as a start; Shiohama gives the office contact; the three praise Eddie's songwriting and thank him; Jinguji says it is too early to thank him; the tape is badly stored so it cannot be played further; Shiohama's remark that life is like jazz and Hidari's tease; targets Kirino and Hidari (Hidari believes the song will work a miracle); exit.",
+ "tone_profile": "Warm, fatherly, teasing old men; Shiohama rambles and jokes, Kirino blunt and gentle, Hidari dry; Jinguji respectful (polite speech but he says 'ore').",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0004",
+   "mood": "warm, wry",
+   "pacing_hint": "arrival; they read his face"
+  },
+  {
+   "start_line_id": "0005",
+   "end_line_id": "0117",
+   "mood": "waiting",
+   "pacing_hint": "no smoking in the studio; same story-state thoughts; prepared talk"
+  },
+  {
+   "start_line_id": "0118",
+   "end_line_id": "0147",
+   "mood": "hopeful",
+   "pacing_hint": "the song, the lead, the contact card, praise for Eddie, magazine and tape"
+  },
+  {
+   "start_line_id": "0148",
+   "end_line_id": "0198",
+   "mood": "neutral",
+   "pacing_hint": "record, menus, leaving"
+  },
+  {
+   "start_line_id": "0199",
+   "end_line_id": "0241",
+   "mood": "intimate, quiet",
+   "pacing_hint": "targets Shiohama, Kirino, Hidari; each trait and a short talk"
+  },
+  {
+   "start_line_id": "0242",
+   "end_line_id": "0255",
+   "mood": "musical",
+   "pacing_hint": "instruments; stop-the-song and hold-off choices"
+  }
+ ],
+ "invariants": [
+  "The members call Jinguji 'Detective'; Jinguji uses polite forms with them.",
+  "The only lead to the song is what Jinguji has (0119); no tape or sheet music from them.",
+  "The tape is poorly preserved and cannot be listened to beyond what they heard (0145).",
+  "Hidari: the song will work a miracle; Jinguji took the job to see that miracle (0237-0238).",
+  "Nobody has heard the song Eddie hums (0241)."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0001",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "friendly, casual",
+   "register_shift": null,
+   "idiom_or_pun": "『探偵さん』 = Detective",
+   "subtext": "No -san; 'Detective'."
+  },
+  {
+   "line_id": "0003",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "friendly, casual",
+   "register_shift": null,
+   "idiom_or_pun": "『顔に出ている』 = it shows on your face",
+   "subtext": "They read him easily; 0004 he cannot beat these old men."
+  },
+  {
+   "line_id": "0119",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual, rambling",
+   "register_shift": null,
+   "idiom_or_pun": "『テープ一本、楽譜一枚もね』 = not even a single tape or a sheet of music",
+   "subtext": "They have no clue to the song other than Jinguji's; Shiohama uses ワシ."
+  },
+  {
+   "line_id": "0122",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The clue alone will not find the song but is a good start."
+  },
+  {
+   "line_id": "0124",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『うちの事務所』",
+   "subtext": "The SO-WHAT office; 0125: they are out a lot, so the office knows where to reach them."
+  },
+  {
+   "line_id": "0130",
+   "resolved_subject": "Shiohama",
+   "addressee": "Kirino and Hidari",
+   "register_level": "casual, moved",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Praise for Eddie as a composer after hearing the song."
+  },
+  {
+   "line_id": "0131",
+   "resolved_subject": "Kirino",
+   "addressee": "Shiohama",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『最高傑作といっても過言じゃない』",
+   "subtext": "'No exaggeration to call it his masterpiece'."
+  },
+  {
+   "line_id": "0134",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Not everything is finished; too early for thanks."
+  },
+  {
+   "line_id": "0139",
+   "resolved_subject": "Jinguji",
+   "addressee": "Shiohama",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The magazine is a back issue from an acquaintance as research material."
+  },
+  {
+   "line_id": "0142",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "The sound is bad but just about listenable."
+  },
+  {
+   "line_id": "0145",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": "『保存環境が悪かった』 = stored badly",
+   "subtext": "The tape cannot be played any further."
+  },
+  {
+   "line_id": "0194",
+   "resolved_subject": "Jinguji",
+   "addressee": "SO-WHAT",
+   "register_level": "polite-casual",
+   "register_shift": "uses 'ore' while polite",
+   "idiom_or_pun": null,
+   "subtext": "Plain 'I'm off now' leave-taking."
+  },
+  {
+   "line_id": "0212",
+   "resolved_subject": "Shiohama",
+   "addressee": null,
+   "register_level": "narration",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He mops his sweat with a handkerchief; he would sweat more while playing."
+  },
+  {
+   "line_id": "0218",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "fatherly",
+   "register_shift": null,
+   "idiom_or_pun": "『一発で』 = in one hit",
+   "subtext": "Listen to music you love and you calm down at once."
+  },
+  {
+   "line_id": "0219",
+   "resolved_subject": "Shiohama",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『人生はジャズに似ている』",
+   "subtext": "One of his out-of-the-blue pronouncements; Hidari teases (0220-0221)."
+  },
+  {
+   "line_id": "0220",
+   "resolved_subject": "Hidari",
+   "addressee": "Shiohama",
+   "register_level": "casual, teasing",
+   "register_shift": null,
+   "idiom_or_pun": "『突拍子のない』 = out of the blue",
+   "subtext": "He scolds Shio for his bad habit."
+  },
+  {
+   "line_id": "0226",
+   "resolved_subject": "Kirino",
+   "addressee": "Jinguji",
+   "register_level": "blunt, gentle",
+   "register_shift": null,
+   "idiom_or_pun": "『あんた』 = you",
+   "subtext": "If Eddie were here, he might have answered your worry; Kirino is a man."
+  },
+  {
+   "line_id": "0237",
+   "resolved_subject": "Hidari",
+   "addressee": "Jinguji",
+   "register_level": "casual",
+   "register_shift": null,
+   "idiom_or_pun": "『奇跡』 = miracle",
+   "subtext": "He believes the song itself will work a miracle."
+  },
+  {
+   "line_id": "0238",
+   "resolved_subject": "Jinguji",
+   "addressee": "Hidari",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "He took the job wanting to see that miracle."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}

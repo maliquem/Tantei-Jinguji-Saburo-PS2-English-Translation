@@ -1,0 +1,91 @@
+{
+ "summary": "Good ending: the detective, praising Jinguji's deduction, vows to arrest Jinyeong at once. Youko mocks him for not having known the culprit. The manager (clerk) accuses them of dining and dashing; Youko holds the detective to his promise; he pays, grumbling. Youko gushes about how kind Koreans are, and Jinguji sulks that he solved the case.",
+ "tone_profile": "Comic payoff; the detective gives in; Youko sunny; Jinguji deflated and wry.",
+ "beats": [
+  {
+   "start_line_id": "0000",
+   "end_line_id": "0005",
+   "mood": "Detective's praise and the bill reckoning",
+   "pacing_hint": "Quick comic exchanges"
+  },
+  {
+   "start_line_id": "0006",
+   "end_line_id": "0008",
+   "mood": "Youko's glee; Jinguji's sulk",
+   "pacing_hint": "Last line is the joke"
+  }
+ ],
+ "invariants": [
+  "The detective did not know the culprit before Jinguji's explanation (0001): Youko says so. Stay consistent with S33_059-061.",
+  "The detective pays the bill as promised ('a promise is a promise') (0004-0005).",
+  "0002 repeats S33_063/0001 (silence). Speaker of 0003 is the clerk (店員), not the manager.",
+  "0007-0008: Jinguji is the one who solved the case; Youko is looking elsewhere (at the detective).",
+  "Test text 'Dummy' (ダミー): 'Dummy'; the repeated boxes are prefilled."
+ ],
+ "cjk_notes": [
+  {
+   "line_id": "0000",
+   "resolved_subject": "the detective",
+   "addressee": "Jinguji",
+   "register_level": "polite",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "見事な推理 = 'a brilliant deduction'; the detective flatters Jinguji."
+  },
+  {
+   "line_id": "0001",
+   "resolved_subject": "Youko",
+   "addressee": "the detective",
+   "register_level": "teasing",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'So the detective didn't know the culprit.' Statement said to the detective's face."
+  },
+  {
+   "line_id": "0004",
+   "resolved_subject": "Youko",
+   "addressee": "the detective",
+   "register_level": "polite, firm",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Youko holds him to the promise of paying the bill."
+  },
+  {
+   "line_id": "0005",
+   "resolved_subject": "the detective",
+   "addressee": "Youko",
+   "register_level": "grudging",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "仕方がない: say what an American would say ('Fine'); 約束は約束 = 'a deal's a deal'."
+  },
+  {
+   "line_id": "0006",
+   "resolved_subject": "Youko",
+   "addressee": "Jinguji",
+   "register_level": "delighted",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Koreans are so kind!' gleeful; asks Jinguji to come back with her."
+  },
+  {
+   "line_id": "0007",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "Trails off: he solved the case, not her thanks."
+  },
+  {
+   "line_id": "0008",
+   "resolved_subject": "Jinguji",
+   "addressee": "Youko",
+   "register_level": "wry",
+   "register_shift": null,
+   "idiom_or_pun": null,
+   "subtext": "'Where are you looking when you say that?' she is looking at the detective, not at him."
+  }
+ ],
+ "model_used": "claude-sonnet"
+}
