@@ -12,8 +12,8 @@ English fan-translation scripts and **`.xdelta` patches** (distributed via [Rele
 
 | # | English Title | Japanese Title | Serial | Release | Patch Version |
 | :-: | :--- | :--- | :--- | :-: | :-: |
-| 1 | **Innocent Black** | 探偵 神宮寺三郎 Innocent Black | `SLPM-65173` | 2002 | **0.3.3** |
-| 2 | **Kind of Blue** | 探偵 神宮寺三郎 Kind of Blue | `SLPM-65576` | 2004 | **0.2** |
+| 1 | **Innocent Black** | 探偵 神宮寺三郎 Innocent Black | `SLPM-65173` | 2002 | **1.0.0** |
+| 2 | **Kind of Blue** | 探偵 神宮寺三郎 Kind of Blue | `SLPM-65576` | 2004 | **1.0.0** |
 
 Download the `.xdelta` patches from the **[Releases](../../releases)** page.
 
@@ -81,8 +81,8 @@ Binary `.xdelta` patches are attached exclusively to **[Releases](../../releases
 
 | Game | Original `.iso` SHA-1 | Patched `.iso` SHA-1 | Patch File | Patch SHA-1 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Innocent Black** (`SLPM-65173`) | `4357501082fe6b942adbb242a685fae80c674ef9` | `8e091ffe4160190451a02eea003b6c7bb04d6aa4` | `Innocent Black (English) 0.3.3.xdelta` | `57b271bd24b3f3b543cfe5b79447f7074d0bee75` |
-| **Kind of Blue** (`SLPM-65576`) | `8f9b959292f8524faade42a968df377dcd358a3f` | `3ab828cc26f84459398813e509322ef71574a48f` | `Kind of Blue (English) 0.2.xdelta` | `2607a51ef770990bca1ef48dfa67b5cda8950eb5` |
+| **Innocent Black** (`SLPM-65173`) | `4357501082fe6b942adbb242a685fae80c674ef9` | `8e091ffe4160190451a02eea003b6c7bb04d6aa4` | `Innocent Black (English) 1.0.0.xdelta` | `57b271bd24b3f3b543cfe5b79447f7074d0bee75` |
+| **Kind of Blue** (`SLPM-65576`) | `8f9b959292f8524faade42a968df377dcd358a3f` | `3ab828cc26f84459398813e509322ef71574a48f` | `Kind of Blue (English) 1.0.0.xdelta` | `2607a51ef770990bca1ef48dfa67b5cda8950eb3` |
 
 ---
 
