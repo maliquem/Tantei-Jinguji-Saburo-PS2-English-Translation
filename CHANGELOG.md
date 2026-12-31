@@ -1,5 +1,22 @@
 # Changelog
 
+## Innocent Black v0.3.3 / Kind of Blue v0.2 (2026-12-31)
+
+### Innocent Black (*SLPM-65173*) — Version 0.3.3
+- **Native subtitles for all 24 audio-only spoken tracks (`STMV/*.STM`)**: added timed English subtitles (248 lines across 13 script blocks) rendered directly in the native PS2 dialogue box for every previously unsubtitled audio-only recording in the game:
+  - **Cassette tapes (`S14_007`, Tapes 1–3)**: `41.STM`–`44.STM` aligned with the game's translated second-listen transcripts, preserving mystery-fairness speaker reveals.
+  - **Wiretap recordings (`S22_172`, 3rd–5th Floor bugs)**: `35.STM`–`40.STM`.
+  - **Voiced story scenes & flashbacks**: `32.STM`–`34.STM`, `46.STM`–`51.STM`, `54.STM`–`56.STM` (including Ninomiya & Hazuki's flashback argument in `S02_010`, Touko's farewell in `S11_042`, Aizawa/Enami crime-scene clips, and Li's scenes; pure-SFX tracks `45`, `52`, `53` remain unsubtitled).
+  - **Unlockable bonus audio dramas**: `57.STM` (*"Elevator"*, `S29_032`) and `58.STM` (*"Excellent Diet Belt"*, `S29_033`), with full button-skip support and automatic dialogue-box close during silence/outro.
+- **Engine enhancement (`SLPM_651.73`)**: lightweight, idempotent MIPS32/R5900 patch (repurposing unused `op 0x92` with 356/560 bytes) providing instant crisp-white subtitle rendering immune to Config Text Speed, automatic line clearing/box closing without button prompts, and PS2 frame-accurate drift compensation (≤ `0.083s` across all 24 tracks).
+- **Verified**: in-place `.DAT` patching keeps exact ISO size (`3,902,478,336` bytes), round-trip `.xdelta` reconstruction matches ISO SHA-1 `8e091ffe4160190451a02eea003b6c7bb04d6aa4` byte-for-byte, and live PCSX2 testing verified crisp white rendering, clean transitions, and clean boot/New Game.
+
+### Kind of Blue (*SLPM-65576*) — Version 0.2
+- **No changes** (remains at version **0.2**, ISO SHA-1 `3ab828cc26f84459398813e509322ef71574a48f`).
+- **Audited**: inspected all `STM/`, `STM2/30..39.STM`, and all 96 streams in `STM2/VOICE.DAT` — confirmed zero unsubtitled spoken cassette tapes exist (Eddie's tape `34.STM` is wordless vocal jazz scat; Toba's answering-machine messages `36`–`38.STM` already have native timed subtitles translated to English).
+
+---
+
 ## Innocent Black v0.3.2 / Kind of Blue v0.2 (2026-12-29)
 
 ### Innocent Black (*SLPM-65173*) — Version 0.3.2

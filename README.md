@@ -12,7 +12,7 @@ English fan-translation scripts and **`.xdelta` patches** (distributed via [Rele
 
 | # | English Title | Japanese Title | Serial | Release | Patch Version |
 | :-: | :--- | :--- | :--- | :-: | :-: |
-| 1 | **Innocent Black** | 探偵 神宮寺三郎 Innocent Black | `SLPM-65173` | 2002 | **0.3.2** |
+| 1 | **Innocent Black** | 探偵 神宮寺三郎 Innocent Black | `SLPM-65173` | 2002 | **0.3.3** |
 | 2 | **Kind of Blue** | 探偵 神宮寺三郎 Kind of Blue | `SLPM-65576` | 2004 | **0.2** |
 
 Download the `.xdelta` patches from the **[Releases](../../releases)** page.
@@ -26,6 +26,9 @@ Download the `.xdelta` patches from the **[Releases](../../releases)** page.
 - **FMV videos**:
   - **Innocent Black**: English subtitles (Noto Sans) across all 26 spoken FMVs (347 lines), plus translated on-screen text/captions
   - **Kind of Blue**: English subtitles across all 23 spoken FMVs, plus translated on-screen text, logo, fiction notice, series title cards, TV captions, and credits (27 modified movies total)
+- **Spoken audio-only tracks (cassette tapes, wiretaps, voiced scenes & bonus audio dramas)**:
+  - **Innocent Black**: native timed English subtitles rendered directly in the PS2 dialogue box across all 24 previously unsubtitled spoken `STMV/*.STM` tracks (248 lines, including the cassette tapes in `S14_007`, wiretap recordings in `S22_172`, voiced dramatic clips, and both unlockable bonus audio dramas *"Elevator"* and *"Excellent Diet Belt"*), with instant crisp-white rendering, frame-accurate sync, and full skip support on bonus tracks
+  - **Kind of Blue**: fully audited across `STM/`, `STM2/`, and `VOICE.DAT` — no unsubtitled spoken cassette tapes exist (answering-machine messages already have native timed subtitles translated to English)
 - **Custom English typography** using **Noto Serif** with proportional spacing and DTE-style glyph grouping so English dialogue fits naturally inside the original PS2 text boxes
 
 Original Japanese voice acting is preserved. Background street signs and decorative posters remain in Japanese.
@@ -54,7 +57,7 @@ Only translation data and series documentation are stored in Git:
 _series/
   biblia_serie.md         # Series-level style & continuity guide
   glossario_serie.md      # Shared series glossary
-black/traducao/           # Innocent Black (SLPM-65173) — scene passes, fixed strings, names, videos
+black/traducao/           # Innocent Black (SLPM-65173) — scene passes, fixed strings, names, videos, vozes_stm.json
 blue/traducao/            # Kind of Blue (SLPM-65576) — scene passes, fixed strings, names, videos
 CHANGELOG.md              # Version history
 ```
@@ -78,7 +81,7 @@ Binary `.xdelta` patches are attached exclusively to **[Releases](../../releases
 
 | Game | Original `.iso` SHA-1 | Patched `.iso` SHA-1 | Patch File | Patch SHA-1 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Innocent Black** (`SLPM-65173`) | `4357501082fe6b942adbb242a685fae80c674ef9` | `4ec5022be2b014da83f280d7aeeb14ff57a4f9b2` | `Innocent Black (English) 0.3.2.xdelta` | `96753c44b1c292b3f9927b0e4821c44c1df79674` |
+| **Innocent Black** (`SLPM-65173`) | `4357501082fe6b942adbb242a685fae80c674ef9` | `8e091ffe4160190451a02eea003b6c7bb04d6aa4` | `Innocent Black (English) 0.3.3.xdelta` | `57b271bd24b3f3b543cfe5b79447f7074d0bee75` |
 | **Kind of Blue** (`SLPM-65576`) | `8f9b959292f8524faade42a968df377dcd358a3f` | `3ab828cc26f84459398813e509322ef71574a48f` | `Kind of Blue (English) 0.2.xdelta` | `2607a51ef770990bca1ef48dfa67b5cda8950eb5` |
 
 ---
