@@ -1,5 +1,22 @@
 # Changelog
 
+## Version 1.1.0 (2027-01-02)
+
+### Both Games — Full Editorial Revision & Texture Cleanup
+- Completed 100% of recurring character `VoiceProfile`s in both game Bibles, followed by a full 4-phase editorial pass (Phase 0 diagnostics, Phase 1 comedy/drama/voice polish with locked IDs, Phase 2 term/tag/menu/VWF syntactic reflow, and Phase 3 parallel Map + blinded 3A/3B A/B judging adopting only strict monotonic wins).
+
+### Innocent Black (*SLPM-65173*) — Version 1.1.0
+- **Editorial & dialogue**: 100 Phase 1 comedy/pun/drama/voice fixes (`1,748` IDs locked), eliminated all `AI_SLOP` (`9 -> 0`) and `WOODEN` (`1 -> 0`) flags, reduced `CRUTCH_REPETITION` (`142 -> 104`), fixed `S21_006_0215` (*Miyoshi*) and `新宿南口` (*Shinjuku's South Exit* across 14 blocks), adopted **102 strict monotonic A/B wins** across 71 blocks, and tightened 5 `STMV` subtitle cues (`<= 21.0 CPS`). **5,792** changed lines vs v1.0.0.
+- **Menus & textures**: fixed `S13_014` (`Mob`) so **all 662 multi-column menus have 0 overflows**; cleaned the 5 rounded pill verb buttons in `exe/SLPM_651_d5850.png` (exact per-row fill, zero glyph ghosts).
+- **Verified**: `teste_reescreve.py black` 868/868 OK; round-trip `.xdelta` reconstruction matches ISO SHA-1 `324253147e1e47b4394926bd96cc40c0fdaaf352` byte-for-byte (`9ff3f5caaac305e5813ce6fb78b2e50cdd32200c`).
+
+### Kind of Blue (*SLPM-65576*) — Version 1.1.0
+- **Editorial & dialogue**: 669 Phase 1 comedy/pun/voice edits (`3,473` IDs locked; `S33_033–041` puzzles preserved byte-identically), fixed `源田 -> Nishiwaki`, unified Togashi's unit (`Special Affairs Unit 1`) and `Pegasus` plurals, fixed malformed tag `S34_000_0092`, reduced `voice_similarity_alerts` (`122 -> 8`) and `CRUTCH_REPETITION` (`296 -> 252`), and adopted **81 strict monotonic A/B wins**. **22,933** changed lines vs v1.0.0.
+- **Menus & textures**: shortened overflowing `op 54` menu labels (**0 gameplay overflows** across 998 multi-column menus); redrawn `"Examination"` button (`SPR_S35_000_28380.png`) with zero letter overlap.
+- **Verified**: `teste_reescreve.py blue` 1,190/1,190 OK; all 27 FMVs re-verified (`0.00–0.08 s` max delay); round-trip `.xdelta` reconstruction matches ISO SHA-1 `d7255ecd549f993c73fcf836d13133bce3911ce0` byte-for-byte (`0f3e3fe03abd53fba7eeb76c43e992eeee807958`).
+
+---
+
 ## Version 1.0.0 (2026-12-31)
 
 ### Innocent Black (*SLPM-65173*) — Version 1.0.0

@@ -12,10 +12,32 @@ English fan-translation scripts and **`.xdelta` patches** (distributed via [Rele
 
 | # | English Title | Japanese Title | Serial | Release | Patch Version |
 | :-: | :--- | :--- | :--- | :-: | :-: |
-| 1 | **Innocent Black** | 探偵 神宮寺三郎 Innocent Black | `SLPM-65173` | 2002 | **1.0.0** |
-| 2 | **Kind of Blue** | 探偵 神宮寺三郎 Kind of Blue | `SLPM-65576` | 2004 | **1.0.0** |
+| 1 | **Innocent Black** | 探偵 神宮寺三郎 Innocent Black | `SLPM-65173` | 2002 | **1.1.0** |
+| 2 | **Kind of Blue** | 探偵 神宮寺三郎 Kind of Blue | `SLPM-65576` | 2004 | **1.1.0** |
 
 Download the `.xdelta` patches from the **[Releases](../../releases)** page.
+
+---
+
+## Screenshots (v1.1.0)
+
+### Innocent Black (`SLPM-65173`)
+<p>
+  <img src="images/capas/innocent_black.png" alt="Innocent Black Cover" width="180" />
+  <img src="images/fotos/1_black_1_title.png" alt="Innocent Black Title" width="260" />
+  <img src="images/fotos/1_black_2.png" alt="Innocent Black Dialogue 1" width="260" />
+  <img src="images/fotos/1_black_3.png" alt="Innocent Black Dialogue 2" width="260" />
+  <img src="images/fotos/1_black_4.png" alt="Innocent Black FMV Subtitle" width="260" />
+</p>
+
+### Kind of Blue (`SLPM-65576`)
+<p>
+  <img src="images/capas/kind_of_blue.png" alt="Kind of Blue Cover" width="180" />
+  <img src="images/fotos/2_blue_1_title.png" alt="Kind of Blue Title" width="260" />
+  <img src="images/fotos/2_blue_2.png" alt="Kind of Blue Dialogue 1" width="260" />
+  <img src="images/fotos/2_blue_3.png" alt="Kind of Blue Dialogue 2" width="260" />
+  <img src="images/fotos/2_blue_4.png" alt="Kind of Blue Dialogue 3" width="260" />
+</p>
 
 ---
 
@@ -81,8 +103,8 @@ Binary `.xdelta` patches are attached exclusively to **[Releases](../../releases
 
 | Game | Original `.iso` SHA-1 | Patched `.iso` SHA-1 | Patch File | Patch SHA-1 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Innocent Black** (`SLPM-65173`) | `4357501082fe6b942adbb242a685fae80c674ef9` | `8e091ffe4160190451a02eea003b6c7bb04d6aa4` | `Innocent Black (English) 1.0.0.xdelta` | `57b271bd24b3f3b543cfe5b79447f7074d0bee75` |
-| **Kind of Blue** (`SLPM-65576`) | `8f9b959292f8524faade42a968df377dcd358a3f` | `3ab828cc26f84459398813e509322ef71574a48f` | `Kind of Blue (English) 1.0.0.xdelta` | `2607a51ef770990bca1ef48dfa67b5cda8950eb3` |
+| **Innocent Black** (`SLPM-65173`) | `4357501082fe6b942adbb242a685fae80c674ef9` | `324253147e1e47b4394926bd96cc40c0fdaaf352` | `Innocent Black (English) 1.1.0.xdelta` | `9ff3f5caaac305e5813ce6fb78b2e50cdd32200c` |
+| **Kind of Blue** (`SLPM-65576`) | `8f9b959292f8524faade42a968df377dcd358a3f` | `d7255ecd549f993c73fcf836d13133bce3911ce0` | `Kind of Blue (English) 1.1.0.xdelta` | `0f3e3fe03abd53fba7eeb76c43e992eeee807958` |
 
 ---
 
@@ -91,7 +113,7 @@ Binary `.xdelta` patches are attached exclusively to **[Releases](../../releases
 - Neither game has been played from start to finish in English yet.
 - Not yet tested on real PlayStation 2 hardware (verified in PCSX2).
 - **Innocent Black**: the map and notebook screens have not been checked in PCSX2 yet; background TV voiceover in `EVENT_025` is intentionally left unsubtitled (on-screen TV text is translated).
-- **Kind of Blue**: mid-game FMVs were checked frame by frame rather than played through in PCSX2; the pawnshop and bonus content have not been checked in-game yet; some 3+ option menus still exceed the box width and are planned for a future patch.
+- **Kind of Blue**: mid-game FMVs were checked frame by frame rather than played through in PCSX2; the pawnshop and bonus content have not been checked in-game yet.
 - Because the translation is AI-assisted, occasional phrasing quirks or nuance slips may still exist.
 
 See [CHANGELOG.md](CHANGELOG.md) for version history.
